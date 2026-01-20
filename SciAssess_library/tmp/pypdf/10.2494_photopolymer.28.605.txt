@@ -1,0 +1,477 @@
+ 
+Study of Photoelectric Conversion in Benzotrithiophene-Based 
+Conjugated Semiconduc ting Polymers 
+ 
+Eman Al-Naamani,† Marina Ide,†Anesh Gopal,† Akinor i Saeki,†,* Itaru Osak a,‡ and Shu Seki†,* 
+ 
+ †Department of Applied Chemistry, Graduate School of Engineering, Osaka University,  
+Osaka 565-0871, Japan.  
+‡Emergent Molecular Function Research Group, RIKE N Center  for Emergent Matter Science (CEMS),  
+Wako, Saitama 351-0198, Japan. 
+*saeki@chem.eng.osaka-u.ac.jp (A.S.) seki@chem.eng.osaka-u.ac.jp (S.S.) 
+ 
+Benzotr ithiophene (BTT), where three thiophenes are fused to a central benzene, was polymerized with three kinds 
+of electron accepting units, thiadiazolopyridine (TP), difluor obenzothiadiazole (FT), or na phthobisthiadiazole (NTz). 
+Thes e low bandgap polymers exhibited deep HOMO level (-5.4 ~ -5.6 eV) which ca n lead to increasing open circuit 
+voltage ( VOC) of bulk heterojunction organic photovoltaics (OPV). One of the BTT polymers and methano[60]fullerene 
+(PCBM) blend showed a high VOC of 0.99 V, owing to the deep HOMO level and low energy loss. The best power 
+conversion efficiency (PCE) of 2.7% was obtained for the BTT-NTz polymer blended with methano[70]fullerene. We have in tensively characterized optoelectroni c and morphological features of the new polymers by atomic force 
+microscopy, 2-dimensional X-ray diffraction, and time-resolved microwave conductivity. This work highlights the potential of BTT-based polymers for an increase of PCE, because there are extra rooms for further improvement.  
+ 
+keyw ords: low bandgap polymer, organic solar cell, time-resolved microwave conductivity
+  
+ 
+1. Introduction 
+Bulk heterojunction (BHJ)-based organic 
+photovoltaics (OPV) that typically consist of polymeric materials as electron donor with fullerene derivatives as electron acceptor are studied intensively.
+1-3) Polymers app lied in OPVs 
+are mostly made of two alternating monomers with different electron affinities.
+4) Hence, the 
+polymer backbone has repeating units of electron donor (D) and electron acceptor (A) molecules, referred to as D-A copolymers. Utilizing D-A copolymers is an effective strategy to narrow optical bandgap via intramolecular charge transfer (CT) band.
+5-7)  
+The optical band gap of D-A copolymer is 
+main ly dependent on the highest occupied 
+molecular orbital (HOMO) of donor moiety and 
+the lowest unoccupied molecular orbital (LUMO) of the acceptor moiety. Therefore, selection of D and A monomers has a direct impact on the device efficiency. High performing D-A copolymers have been synthesized using benzodithiophene (BDT), cyclopentaditiophene 
+(CPDT), or napthodithiophene (NDT) as donor moie ty with benzothiadiazole (BT), thieno
+ 
+pyrroledione (TPD), or thiazolothiazole (TTz) as 
+acceptor moiety. A successful example of D-A copolymer is poly(thieno[3,4-b]-thiophene- co- 
+benzodithiophene) (PTB7) and its derivative whose power conv ersion efficiencies (PCE) 
+approached 10% recently.
+8,9) Optimization of D-A 
+polymers require matching of their 
+HOMO–LUMO energy levels  with that of the 
+acceptor fullerene in order to enhance charge dissociation and minimize recombination. On the other hand, the difference between HOMO of the polymer and LUMO of fullerene needs to be mainta ined large in order to achieve high open 
+circuit voltage ( V
+OC). In addition to the energy 
+alignment, the morphology of the blend films plays a significant role in the device performance.
+10-12) Therefore, mole cular weight, 
+backbone planarity, and solubility are important factors need to be considered. 
+ 
+ReceivedApril  
+Accepted May  7,2015
+11,2015
+605Journal of Photopolymer Science and Technology
+Volume 28, Number 4 (2015) GGGGGGGGGGG୉GGGGGGGGGGG ׉ 2015SPST 605605610610
+
+In th is work, photovoltaic properties are 
+investigated for three novel conjugated polymers incorporating benzotrithiophene unit as the D unit and thiadiazolopyridine (TP), difluorobenzo thiadiazole (FT) or naphthobisthiadiazole (NTz) as the A unit (Figure 1). BTT is a fused terthiophene ZLWKSODQDUDQGH[WHQGHGʌ -electron 
+system that could bring the advantage of intermolecular hole transport and intramolecular CT absorption.
+13) An intrigued feature of BTT is 
+the possibility to form seven structural isomers.14) 
+Out of them, C2v-symmetr ic benzo[1,2- 
+b:3,4-b':5,6-c''] tr ithiophene ( bbc-BTT) and 
+asymmetric benzo [1,2- b:-3,4-b':5,6-b''] 
+trithiophene (BTT) have been often incorporated into backbone of S-conj ugated polymers. The 
+rare example of the former bbc-BTT is a BTT-BT 
+polymer which has shown a high field-effect transistor (FET) hole mobility.
+15) On the other 
+hand, the latter BTT has been polymerized with many ki nds of electron accepting units for OPV 
+applications, including TTz (PCE = 1.4%),
+17) BT 
+(PCE = 2.2%),16) diketopyrrolo pyrrole (PCE = 
+5.1%),18) bisthiazole (PCE = 5.1%),19) 
+benzooxadiazole (PCE = 6.2%),20) and 
+benzothiadiazole-5,6- dicarboxylic imide (PCE = 8.3%).
+21) In a ddition to the asymmetry, the 
+slightly bent structure of BTT molecule leads to backbone curvature which enhances the solubility of polymers.
+22) 
+Density functional theory (DFT) calculations 
+predicted that BTT unit has 0.19 eV deeper HOMO level than the well-known BDT (Figure 
+2), which may merit to V
+OC of the OPV devices, 
+because the energy gap between HOMO of p-type material and LUMO of n-type material roughly scales with V
+OC.23) However, the VOC of 
+aforementioned BTT-based polymers are typically less than 0.8 V . In contrast, our BTT polymers (BTT-TP, FTT-FT, and BTT-NTz) 
+demonstrate the high V
+OC of 0.79–0.99 V , due to 
+their deep HOMO levels. We have characterized the morphological, and optoelectronic properties of the polymers:fullerene blend films.   
+ 2. Experimental  
+Synthesis of monomers. BTT un it was 
+synthesized according to the previous report
+22) 
+IROORZHGE\OLWKLD WLRQDWWKHWZRĮ -positions with 
+tert-butyl lithium and quenching with trimethyltin chloride to afford the 2,8-distannylated BTT. Bis(5-bromo-4-(2-alkylthienyl)) derivatives of TP, FT, and NTz were synthesized according to previous reports.
+24,25)  
+Synthesis of BTT-TP. 2,8-Bis(trimethyl 
+stannyl)-5-(1-octylnonyl)benzo[1,2-b:3,4-b':6,5-b'
+']trithiophene (44 mg, 0.054 mmol) and 
+4,7-bis[5-bromo-4-(2-octyldodecyl)-2-thienyl]-2,1,3-thiadiazolepyridine (55.4 mg, 0.054 mmol) in anhydrous chlorobenzene (1 mL) was degassed via fr eeze-pump-thaw cycles. Tris 
+(dibenzylideneacetone)dipalladium(0) (Pd
+2(dba) 3) 
+(1.24 mg, 1.35 Pmol purchased from Sigma 
+Aldrich) and tri( o-tolyl)phosphine (1.65 mg, 5.42 
+Pmol) were added to the degassed solution under 
+nitrogen gas flow. Then the reaction mixture was refluxed at 110°C for 3 hours. Followed end-capping by subsequent addition of bromobenzene (0.1 mL) and trimethyltinbenzene (0.1 mL) and refluxed for 1 hour after each addition. The resulted reaction mixture was diluted with chlorobenzene (10 mL) and precipitated  in methanol. The precipitate was 
+filtered and dried in a vacuum desiccator overnight. The precipitate was dissolved in chloroform and purified by column chromatography with alternatively packed acid, NH, and NH
+2 silica gels.26) The obta ined solution 
+further was filtered through celite filtration and concentrated by vacuum evaporators, and then precipitated in acetone. The obtained precipitate was dried to afford the product as dark blue solid (20 mg, yield: 27%).  
+Synthesis of BTT-FT. A solu tion of 
+2,8-Bis(trimethylstannyl)-5-(1-octylnonyl)benzo[
+1,2-b:3,4-b':6,5-b'']trithiophene (47.6 mg, 59 
+Pmol) and 4,7-bis(5-bromo-4-(2-octyldodecyl)- 
+thiophen-2-yl)-5,6-difluorobenzo[c][1,2,5] thia- Figure 1. Chemical structures of BTT polymers.  S
+S SC8H17 C8H17
+NNSN
+SS
+C10H21C8H17C10H21C8H17
+n S
+S SC8H17C8H17
+S
+SC12H25
+N
+NS
+NN
+SS
+S
+nC12H25
+C12H25C10H21
+C10H21C12H25
+NSN
+SS
+C10H21C8H17C10H21C8H17
+F FS
+S SC8H17 C8H17
+nBTT-TP
+BTT-FTBTT-NTz  
+Figure  2. Energy levels of the conjugated unit 
+calculated by DFT (B3LYP/6-31G*) method.  
+S
+S SSSNNS
+NNSS
+SNSN
+SS
+F FNNSN
+SS
+S S
+-0.90
+-5.19-5.05-5.24-2.56
+-5.13-2.70-0.85
+-4.84-0.84
+-5.10-2.78BTT BDT CPDT TP FT NTz
+-
+505
+524
+4
+-
+0
+-
+48 4
+LUMO
+HOMO
+606J. Photopolym. Sci. Technol., Vol. 28, No. 4, 2015
+diazole (63.5 mg, 60 Pmol) in anhydrous 
+chlorobenzene (1 mL) was degassed via “freeze-pump-thaw” cycles. Pd
+2(dba) 3 (1.34 mg, 
+1.46 Pmol) a nd tri( o-tolyl)phosphine (1.79 mg, 
+5.88 Pmol) were added to the degassed solution 
+under nitrogen gas flow. Then the reaction mixture was refluxed at 110°C for 24 hours. End 
+capping and purification processes were conducted as described above to afford the final product as dark green solid (60 mg, yield:74%).  
+Synthesis of BTT-NTz.  A solu tion of 
+2,8-Bis(5-trimethylstanyl-3-dodecylthiophen-2-yl)-5-(1-octylnonyl) benzo[1,2-b:3,4-b':6,5-b''] 
+trithiophene (46 mg, 35 Pmol) and 
+4,7-bis[5-bromo-4-(2-dodecyltetradecyl)-2-thieny
+l]naphtho[1,2- c:5,6-c'] -bis[1,2,5] thiadiazole (43 
+mg, 35 Pmol) in anhydrous chlorobenzene (2 
+mL) was de gassed via “freeze-pump-thaw” 
+cycles. The mixture transferred to a microwave reactor vail and tetrakis-(triphenylphosphine) palladium(0) (Pd(PPh
+3)4, 2.00 mg, 1.73 Pmol) 
+was added to the degassed solution under argon gas flow . Then in the microwave reactor the 
+solution was heated to 180°C for 70 min. After end capping the product was purified as described above to afford the final product as dark green solid (60 mg, yield: 84%). 
+General meas urements. Weight and 
+number-averaged molecular weights for the three polymers were measured by gel permeation chromatography (GPC) using tetrahydrofuran eluent and polystyrene standard. Photoelectron yield sp ectroscopy (PYS) measurements of 
+polymer films on an ITO glass were performed by a Sumitomo Heavy Industry Co. PCR-202. Atomic force microscopy (AFM) observations were performed by a Seiko Instruments Inc. model Nanocute OP and Nanonavi II. Xe-flash 
+time-resolved microwave conductivity 
+(Xe-TRMC, 9 GHz)
+27) experiment using a 
+pseudo-sunlight white light pulse (0.3 mJ cm-2 
+pulse-1) as an excitation was conducted in order to 
+study the photovoltaic performance of polymer: [6,6]-phenyl-C
+61-butyric aci d methyl ester 
+(PC 61BM, purchased from Frontier Carbon Inc.) 
+blends prior to device fabrication.24,28-31) The 
+blend samples were prepared by drop-casting chlorobenzene (CB) solution of polymer:PC
+61BM 
+onto quartz plate and dried under vacuum. The photoconductivity '
+V was obtained by 'Pr/AP r, 
+wher e 'Pr, A, and Pr, are the transient power 
+change of reflected microwave power, sensitivity factor, and reflected microwave power, respectively. All TRMC measurements were conducted at ambient conditions. The 2-dimensional grazing-incidence X-ray 
+diffraction (2D-GIXRD) experiments were conducted at the SPring-8 (Japan Synchrotron Radia tion Research Institute, JASRI) on the beam 
+OLQH%/%RU%/;8XVLQJNH9Ȝ Å) X-ray. The GIXRD patterns were recorded 
+with a 2-D image detector (Pilatus 300K). 
+OPV devi ce fabrication. OPV devices were 
+fabricated according to the previous report.
+32) The 
+GHYLFH FRQILJXUDWLRQ ZDV ,72 ínm)/ZnO (30 nm)/ BHJ active layer/MoO
+3 (10 
+nm)/ Ag (100 nm) with an active area of 7.1 mm2. 
+PC 61BM and [6,6]-phenyl-C 71-butyric acid 
+methyl ester (PC 71BM) were purchased from 
+Frontier Carbon Inc. and used as the n-type materials. Curr ent-voltage ( J-V) curves were 
+measured using a source-measure unit (ADCMT 
+Corp., 6241A) under AM 1.5 G solar illumination at 100 mW cm
+-2 (1 sun,  monitored by a calibrated 
+standard cell, Bunko Keiki SM-250KD) using a 300 W solar simulator (SAN-EI Corp., XES-301S). The EQE spectra were measured by 
+a Bunko Keiki model BS-520BK equipped with a Keithley model 2401 source meter. The 
+monochromatic light power was calibrated by a 
+silicon photovoltaic cell, Bunko Keiki model 6í%4  
+ 3. Results and discussion   
+The UV/Vis photoabsorption spectra for 
+BTT-TP, BTT-FT, and BTT-NTz in  dilute 
+chloroform solution and in thin films are shown in Figure 3. The absorption peaks in solution appeared at 560, 570 and 613 nm for BTT-TP, BTT-FT, and BTT-NTz, respec tively. Whereas, 
+the absorption peaks showed slight red shift in thin film samples, indicating the ordering of polymer backbone. The optical bandgap ( E
+g) was 
+estimated from the absorption onset in the film state, which displayed a clear narrowing in BTT-NTz (1.68 eV) compared with BTT-TP 
+(1.75 eV) and BTT-FT (1.78 eV). The HOMO levels were determined by PYS experiments and found to be -5.60, -5.52, and -5.41 eV for BTT-TP, BTT-FT and BTT-NTz, respectively. Accordingly, 
+LUMO levels were calculated to be -3.85, -3.74, and -3.73 eV for these polymers, respectively. 
+The optical, electrochemical, and polymeric 
+properties are summarized in Table 1.  
+ 
+Figure 3. Norm alized photo absorption spectra for 
+BTT-TP, BTT-FT , and BTT-NTz (a) in chloroform 
+solution and (b) in thin films. 
+ 
+607J. Photopolym. Sci. Technol., Vol. 28, No. 4, 2015
+The photoconductivity transient maxima 
+('Vmax) obtained from TRMC experiments 
+provide information about the charge carrier lifetime, mobility, and density, all of which impact the device performance.
+27) The TRMC 
+results of all polymers showed an increase in '
+Vmax when blended with PC 61BM. The p eaks are 
+located at ~75% PC 61BM for BTT-TP (Figure 4a), 
+~50% for BTT-FT (Figure 4b) and BTT-NTz 
+(Figure 4c). The high PC 61BM loading of 70-80% 
+is sometimes require d to maxi mize PCE6) and 
+'Vmax27) in amorphous or semi-crystalline low 
+bandgap polymers (LBPs). This is assumed due to an essential role of electron delocalization in PCBM aggregates for efficient charge separation. In the case of crystalline polymers such as 
+poly(3-hexylthiophene)
+33,34) and high performing 
+LBPs,35) the 1:1 blend ratio (50 wt%) is often 
+optimal, because self-assembling nature of 
+polymer concurrently promotes the growth of PCBM aggregates. In the present case, BTT-TP is amorphous, while BTT-FT and BTT-NTz are more crysta lline, as evidenced by X-ray 
+diffraction ( vide infra ). Therefore, the trend in p/n 
+blend ratio of these polym ers is consistent with 
+the previous OPV polymers.  
+  The photovoltaic performance of BTT-TP, 
+BTT-FT, and BTT-NTz blended with PC
+61(71)BM 
+were inve stigated at around the optimized blend 
+ratios from the observed maximum 'Vmax. 
+Inverted OPV devices were  fabricated from CB 
+solution of the polymer:PCBM blend in the 
+presence of 3 vol% solvent additive (1,8-diiodeoctane, DIO). Table 2 lists the photovoltaic performance of the three polymers. As seen in the J-V curves in Figure 5a, the 
+devices showed the high V
+OC of 0.99, 0.92 and 
+0.78 V for BTT-TP, BTT-FT and BTT-NTz 
+respectively. The increase of VOC is in pr oportion 
+to the deepening of HOMO levels (Table 1) with relatively small energy loss. For example, poly[ N-9”-hepta-decanyl-2,7-carbazole- alt-5,5-(4
+’,7’-di-2-thienyl-2’,1’,3’-benzothiadiazole)], 
+PCDTBT  ( V
+OC = 0.88 V, HOMO = -5.5 eV)36) 
+showed almost similar to VOC of BTT-FT (0.92 V, 
+HOM O = -5.52 eV).  
+Although BTT-TP showed the highest VOC 
+yet it exhibited a very low PCE of about 0.35%. 
+On the other hand, BTT-FT showed higher PCE of 1.0%. Increased molecular weight as well as enhanced polymer packing due to fluorine modification in BTT-FT results in enhanced intra- 
+and intermolecular charge transport as predicted  
+Figure 5. (a) J-V curves of polymer:PC 61BM OPV 
+under 100 mW cm-2, AM1.5G  illumination 
+(see Table 2). (b) EQE spectra.  
+Table 1. Summ ary of electrochemical and polymeric 
+properties of BTT-based polymers. 
+Polymer Eg/eVa HOMO  
+/ eVb LUMO  
+/ eVc Mw 
+/ kg mol-1 d PDI e 
+BTT -TP 1.75 -5.60 -3.85 16.4 1.59 
+BTT-FT 1.78 -5.52 -3.74 24.8 1.24 
+BTT-NTz  1.68 -5.4 1 -3.7 3 62.7 1.57 
+a Optical ba ndgap d etermined from photoabsorption onset in the 
+film states. b Measured by PYS. c HOMO+ Eg. d Weight-a veraged 
+molecular weight. e Polydispersity  index.  
+ Table 2. Summary of photovoltaic performance of 
+BTT-based polymers with PCBM processed from CB 
+with 3 vol%  DIO.  
+Polymer p:n JSC 
+/ mA cm-2 VOC 
+/ V FF PCE /%  
+BTT-TP 1:3 0.764 0.993 0.468 0.35 
+BTT-FT 1:2 2.04 0.919 0.540  1.01 
+BTT-NTz 1:2 4.31 0.787 0.551 1.87 
+BTT-NTz  1:1 
+(PC 71BM) 5.98 0.755 0.605  2.73 
+ 
+ 
+Figure 4. Plot of photoconductivity transient 
+maxima ( 'Vmax) versus wt. % of PC 61BM for (a) 
+BTT-TP, (b) BTT-FT and (c) BTT- NTz. The 
+yellow area represents the optimal blend ratio to 
+maximize 'Vmax.  
+608J. Photopolym. Sci. Technol., Vol. 28, No. 4, 2015
+by TRMC mesurements. The order of external 
+quantum efficiency (EQE) is consistent with the observed short circuit current density ( J
+SC), 
+BTT-NTz > BTT-FT> BTT-TP (Figure 5b). At wavelengths from 550 nm to 800 nm, the EQE spectrum for BTT-NTz device drops to lower than 20 % which can be attributed to the low efficiency of charge carrier generation from the polymer exciton. A small exciton diffusion length which becomes pronounced in the case of short exciton lifetime
+29) and/or large polymer domain is 
+noted as one of the causes.  
+The 2D-GIXRD imag es of the blend films 
+are shown in Figure 6a-c, which highlights the 
+amorphous nature and isotropic orientation of BTT-TP, while BTT-FT displayed more intense diffraction band at low q region along with the 
+appearance of S-staking  diffraction ( d = 3.68 Å) 
+in the out-of-plane direction. This resulted in the increase of J
+SC from 0.76 mA cm-2 for BTT-TP to 
+2.04 mA cm-2 for BTT-FT. However, the 
+orientation of crystalline BTT-FT was random 
+and the fraction of preferred face-on orientation is likely less than half, which is necessary for vertical hole transport in OPV device.  
+ Among the polymers, BTT-NTz showed the 
+highest PCE of 1.87% with PC
+61BM and it 
+further improved to 2.73% with PC 71BM, th anks 
+to the increased JSC via enhanced photoabsorption 
+of PC 71BM in the visible region. The increased 
+efficiency of BTT-NTz can be attributed to the highest molecular weight, lowest bandgap, and improved polymer face-on orientation. The 2D-GIXRD pattern of BTT- NTz f ilm in Figure 6c 
+shows more distinct but slightly extended S-staking diffraction at d = 3.74 Å. However, the 
+polymer orientation is still isotropic, which 
+hampers the further boost of PCE.  
+The morphologies of the active layers of the 
+best performing devices were examined by atomic force microscopy (AFM). The AFM images of BTT-TP:PC
+61BM blend showed large 
+spherical aggregates of ~ 600 nm size with surface roughness of 12 nm (Figure 6d). Compar ed to BTT-TP:PC
+61BM blend, the 
+BTT-FT:PC 61BM blen d showed very less surface 
+roughness of 2 nm with fibrous structures which must re sult in higher J
+SC (Figure 6e). On the other 
+hand, AFM images of BTT-NTz: PC 61BM 
+showed ~260 nm-sized large aggregates with 
+comparably high surface roughness of ~ 25 nm (Figure 6f). Such phase separation is a typical example of coarse morphology without nano-scaled interpenetrating BHJ network. We have examined the effect of DIO concentration (1, 3, and 5 vol%) for BTT-NTz:PC
+61BM; however, 
+the phase separation could not be mitigated (3 vol% is optimal). Since the solvent mixture (CF 
+and CB or o-dichlor obenzene) sometimes 
+improves the device efficiency,
+37) we fu rther 
+examined solvent mixture of CF/CB with/without DIO additive. However, a large phase separation 
+still persisted (PCE was also lower than CB+DIO). Despit e the formation of relatively 
+large aggregates, the BTT-NTz showed PCE of 1.87 % for PC
+61BM and 2.73% for PC 71BM. This 
+indicates that further improvement in device efficiency may be possible by controlling the morphology via alkyl side-chain and/or by 
+changing the molecular weight.  
+ 
+4. Conclusion 
+We desi gned and synthesized three 
+BTT-based copolymers (BTT-TP, BTT-FT, 
+BTT-NTz). They showed deep HOMO and 
+LUMO levels of -5.4 ~ -5.6 eV and -3.7 ~ -3.9 eV , respectively. Owing to these electrochemical properties, high V
+OC of 0.79–0.99 V were 
+obtained. However, the PCEs were constrained to stay at low values (0.4–1.8 %), mainly due to the low J
+SC. The low JSC is readily explained by the 
+extremely coarse BHJ morphology with several hundred nanometer-sized aggregates. The  
+Figure 6. 2D-GIXRD images of best-performing OPV 
+devices, (a) BTT-TP, (b) BTT-FT, and (c) 
+BTT-NTz. (d-f) AFM topol ogical images of the 
+best-performing devices. The images scale is 
+2Pm × 2Pm and the scale bars are 500 nm in 
+length.  
+609J. Photopolym. Sci. Technol., Vol. 28, No. 4, 2015
+BTT-NTz showed the best PCE of 2.73% by the 
+use of visible light absorbing PC 71BM. The 
+higher molecular weight, lower bandgap, and 
+slightly-improved face-on orientation are responsible for the higher PCE of BTT-NTz. We should note that the large phase separation in BTT-NTz:PCBM was unable to be alleviated by 
+either solvent mixture or additive concentration. In light of observed high V
+OC, there is a great 
+possibility for BTT-based polymers to improve the efficiency by controlling morphology via alkyl side-chain and/or molecular weight.   Acknowledgements   T h e  a u t h o r s  a c k nowledge Dr. Yoshiko Koizumi, 
+Dr. Vijayakumar C. Nair, and Dr. Bijitha Balan at Osak a University for the initiation of this work.  
+This work was supported by KAKENHI from 
+MEXT, Japan. The authors thank Dr. Tomoyuki Koganezawa at JASRI, Japan for th e 2D-GIXRD 
+experiments (Proposal 2014A1530 / 2014B1583).  References 
+1. M. A. Green, K. Emery, Y. Hishikawa, W. 
+Warta, E. D. Dunlop, Progress in Photovoltaics , 23, 
+(2015) 1.  
+2. L. Pandey, C. Risko, J. E. Norton, J.-L. 
+Bréd as Macromolecules  45 (2012) 6405. 
+3. R. S. Kularatne, H. D. Magurudeniya, P. 
+Sista, M. C. Biewer, M. C. Stefan, J. Polym. Sci. Part A: Polym. Chem.  51 (2013) 743. 
+4. J. M. Szark o, B. S. Rolczynski, S. J. Lou, 
+T. X u, J. Strzalka, T. J. Marks, L. Yu, L. X. Chen, 
+Adv. Funct. Mater.  24 (2014) 10. 
+5. D. Gendron, M. Leclerc, Energy En viron. 
+Sci.  4 (2011) 1225. 
+6. Y. Li, Acc. Chem. Res. 45 (2012) 723. 
+7. L. Dou, J. You, Z. Hong, Z. Xu, G. Li, R. 
+A. Street, Y. Yang, Adv. Mater . 25 (2013) 6642. 
+8. J. Kong, I.-W. Hwang, K. Lee, Adv. Mater.  
+24 (2014) 6275. 
+9. Z. He, B. Xiao, F. Liu, H. Wu, Y. Yang, S. 
+Xiao, C. Wang, T. P. Russell, Y. Cao, Nature Photo.  
+9 (2015) 174.  10. N. D. Trea t, M. L. Chabinyc, Annu. Rev. 
+Phys. Chem . 65 (2014) 59. 
+11. M. He, M. Wang, C. Lin, Z. Lin, 
+Nanoscale . 6 (2014) 3984. 
+12. K. Va ndewal, S. Himmelberger, A. Salleo, 
+Macromolecules  46 (2013) 6379.  
+13. C. B. Nielsen, J. M. Fraser, B. C. 
+Schroeder, J. Du, A. J. P. White, W. Zhang, I. 
+McCulloch, Org. Lett. , 13 ( 2011) 2414. 
+14. X. Guo, S. Wang, V. Enkelmann, M. 
+Baumgarten, K. Müllen, Org. Lett. 13 (2011) 6062.  
+15. X. Guo, S. R. Puniredd, M. Baumgarten, 
+W. Pisula, K. Mu
+llen, J. Am. Chem. Soc.  134 
+(2012
+) 8404.  16. L. Bian, J. Miao, J. Hai, E. Zhu, J. Yu, G. 
+Ge, H. Wu, W. Tang, RSC Adv. 4 (2014) 53939.  
+17. C. B. Nielsen, B. C. Schroeder, A. 
+Hadipour, B. P. Rand, S. E. Watkins, I. McCulloch, 
+J. Mater. Chem. 21 (2011)17642.  
+18. C. B. Nielsen, R. S. Ashraf, B. C. 
+Schroeder, P. D’Angelo, S. E. Watkins, K. Song, T. D. Anthopoulos, I. McCulloch, Chem. Commun.   
+48 (2012) 5832.  
+19. X. Zha o, D. Yang, H. Lv, L. Yin, X. Yang, 
+Polym. Chem.  4 (2013) 57.  
+20. S.-C. Lan, C.-K. Chang, Y.-C. Wang, 
+K.-H. Wei, ChemPhys Chem.  DOI: 10.1002/ 
+cphc.201402735. 
+21. C. B. Nielsen, R. S. Ashraf, N. D. Treat, B. 
+C. Schroeder, J. E. Donaghey, A. J. P. White, N. 
+Stingelin, I. McCulloch, Adv. Mater.  27 (2015) 948.  
+22. B. C. Schroeder, C. B. Nielsen, Y. Ju Kim, 
+J. Smit h, Z. Huang, J. Durrant, S. E. Watkins, K. 
+Song, T. D. Anthopoulos, I. McCulloch. Chem. 
+Mater. 23 (2011) 4025.  
+23. R. A. Street, S. A. Hawks, P. P. Khlyabich, 
+G. Li, B. J. Schwartz, B. C. Thompson, Y. Yang, J. 
+Phys. Chem. C  118 (2014) 21873.  
+24. A. Gopal, A. Saeki, M. Ide, S. Seki, ACS 
+Sustainable Chem. Eng. 2 ( 2014) 2613. 
+25. I. Osaka, T. Kakara , N. Takemura, T. 
+Koganezawa, K. Takimiya, J. Am. Chem. Soc.  135 
+(2013) 8834. 
+26. Y. Koizum i, M. Id e, A. Sa eki, C. 
+Vijaya kumar , B. Balan, M. Kawamoto, S. Seki, 
+Polym. Chem.  4 (2013) 484. 
+27. A. S aeki, S. Yoshikawa, M. Tsuji, Y. 
+Koizumi, M. Ide, C. Vijayakumar, S. Seki, J. Am. 
+Chem. Soc. 134 (2012) 19035. 
+28. M. Tsuji, A. Saeki, Y. Koizumi, N. 
+Matsuyama, C. Vija yakumar, S. Seki, Adv. Funct. 
+Mater. 24 (2014) 28. 
+29. M. Ide, Y. Koizumi, A. Saeki, Y. Izumiya, 
+H. Ohkita, S. Ito, S. Seki, J. Phys. Chem. C  117 
+(2013) 26859. 30. M. Ide, Y. Koizum i, A. Saeki, S. Seki, J. 
+Photopolym. Sci. Tech. 26  (2013) 217. 
+31. T. Mikie, A. Saeki, N. Ikuma, K. Kokubo, 
+S. Seki, J. Photopolym. Sci. Tech.  27 (2014) 553. 
+32. A. Saeki, M. Tsuji, S. Yoshikawa, A. 
+Gopal, S. Seki, J. Mater. Chem. A  2 (2014) 6075. 
+33. G. Li, V. Shrotriya, J. Huang, Y. Yao, T. 
+Moriarty, K. Emery, Y. Yang, Nature Mater.  4 
+(2005) 864. 34. A. Saeki, M. Tsuji, S. Seki, Adv. Energy 
+Mater.  1 (2011) 661.  
+35. Y. Liu, J. Zhao, Z. Li, C. Mu, W. Ma, H. 
+Hu, K. Jiang, H. Lin, H. Ade, H. Yan, Nature 
+Commun. 5 (2014) 5293. 
+36. Y. Sun , J. H. Seo, C. J. Takacs, J. Seifter, 
+A. J. Heeg er, Adv. Mater.  23 (2011) 1679. 
+37. J. Huang, Y. Ie, M. Karakawa, M. Saito, I. 
+Osaka, Y. Aso, Chem. Mater.  26 (2014) 6971. 
+610J. Photopolym. Sci. Technol., Vol. 28, No. 4, 2015

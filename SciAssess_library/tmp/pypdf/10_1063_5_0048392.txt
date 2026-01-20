@@ -1,0 +1,885 @@
+
+View
+Online
+Export
+CitationRESEARCH ARTICLE| APRIL 26 2021
+Amide-based deep eutectic solvents containing LiFSI and
+NaFSI salts as superionic electrolytes for supercapacitor
+applications 
+Special Collection:  Chemical Physics of Deep Eutectic Solvents
+Samia Amara ; Warda Zaidi ; Laure T imperman  
+ ; Georgios Nikiforidis  
+ ; Mérièm Anouti 
+J. Chem. Phys.  154, 164708 (2021)
+https://doi.org/10.1063/5.0048392
+Articles Y ou May Be Interested In
+Interface stabilization via lithium bis(fluorosulfonyl)imide additive as a key for promoted performance of
+graphite ǁ LiCoO2 pouch cell under − 20   ○ C
+J. Chem. Phys.  (March 2020)
+Localized high concentration electrolytes decomposition under electron-rich environments
+J. Chem. Phys.  (March 2021)
+Cation ef fect on small phosphonium based ionic liquid electrolytes with high concentrations of lithium salt
+J. Chem. Phys.  (January 2018)
+ 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+Amide-based deep eutectic solvents containing
+LiFSI and NaFSI salts as superionic electrolytes
+for supercapacitor applications
+Cite as: J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392
+Submitted: 22 February 2021 •Accepted: 1 April 2021 •
+Published Online: 26 April 2021
+Samia Amara, Warda Zaidi, Laure Timperman,
+ Georgios Nikiforidis,
+ and Mérièm Anoutia)
+AFFILIATIONS
+Laboratoire PCM2E, Université de Tours, Parc de Grandmont, 37200 Tours, France
+Note: This paper is part of the JCP Special Topic on Chemical Physics of Deep Eutectic Solvents.
+a)Author to whom correspondence should be addressed: meriem.anouti@univ-tours.fr
+ABSTRACT
+This work proposes two deep eutectic solvents (DESs) based on lithium bis(fluorosulfonyl)imide and sodium bis(fluorosulfonyl)imide
+together with N-methylacetamide and formamide as electrolytes for activated carbon (AC) electrochemical double-layer capacitors (EDLCs)
+at 25○C. The formulated DESs exhibit a large electrochemical window ( ΔE>2.5 V), good thermal stability ( ∼150○C) and ionic con-
+ductivity (3–4 mS cm−1), and moderate viscosity (11.3 mPa s). Through the Vogel–Tamman–Vulcher fitting equation, the evolution of
+pseudo-energy activation was delineated with respect to the nature of the H-bond donor or alkali salt. These electrolytes present a supe-
+rionic character gleaned from the Walden classification, and their ionicity exceeds that of standard organic electrolytes based on similar
+alkali salts. The performance of the AC-based EDLC was assessed by cyclic voltammetry, electrochemical impedance spectroscopy, and
+galvanostatic charge/discharge, yielding 140 F g−1with an 8% capacity retention during 200 h of floating. Based on the physicochemi-
+cal properties and electrochemical performance of these DESs, they represent a promising green-alternative electrolyte for supercapacitor
+applications.
+Published under license by AIP Publishing. https://doi.org/10.1063/5.0048392 .,s
+INTRODUCTION
+With the global pressure caused by climate change and air pol-
+lution, traditional energy users are steadily moving toward using
+clean energy alternatives such as solar, wind, and hydropower. The
+increasing use of renewable energy sources has favored the emer-
+gence of numerous energy storage systems capable of regulating
+an intermittent energy supply to the grid and readily available for
+an array of applications in the power sector from e-mobility and
+behind-the-meter applications to utility-scale use cases.1
+Supercapacitors (SCs) are a compelling choice when either
+energy density or capacity has to be balanced with power density.
+They have attracted significant interest in both academia and indus-
+try (e.g., hybrid electric vehicles2,3) owing to their high power den-
+sity (due to a low equivalent series resistance), load currents, long
+cycle life, stability, operating temperature span ( −40 to 25○C), and
+safety.4–6Their electrochemical properties can fill the gap between
+the conventional plane and parallel capacitors and batteries.Depending on the energy storage mechanism and active mate-
+rials, supercapacitors are divided into two types, namely, electro-
+chemical double-layer capacitors (EDLCs) and pseudocapacitors.4
+The capacitance of EDLCs is attributed to the electrical charge stored
+at the electrode/electrolyte interface. In contrast, the capacitance of
+pseudocapacitors is ascribed to the fast and reversible redox process
+of active materials such as transition metal oxides/hydroxides and
+conducting polymers.4Carbon-based materials have been widely
+used in supercapacitors since their inception as they possess diver-
+sified morphologies with high stability and conductivity.7EDLCs
+based on activated carbon (AC) boast a high specific surface area
+(i.e., activated carbon YP-17, 1640 m2g−18), low cost (15$/kg), and
+commercialized status.9
+The implementation of other carbon allotropes such as
+graphene as well as metal oxides and conducting polymers is steadily
+progressing.10Additionally, the physical and chemical properties of
+the electrolyte are equally important in ensuring the robust per-
+formance of the SC. The attainable voltage of any SC device is
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-1
+Published under license by AIP Publishing 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+controlled by the electrolyte potential window, while the perfor-
+mance (e.g., power density and cyclability) hinges on both the nature
+of the electrode and the electrolyte properties. To date, no elec-
+trolyte meeting all these requirements has been reported. Aqueous
+electrolytes are environmentally friendly and low-cost and possess
+high conductivity and capacitance. Yet, they exhibit a low energy
+density, cycling instability, and leakage.11Organic electrolytes dis-
+play a higher potential window, which is advantageous for high-
+energy applications, but suffer from low ionic conductivity and are
+volatile.11Solid-state electrolytes may avoid the potential leakage
+problem of liquid electrolytes but are hindered by the low ionic
+conductivity.12
+To this end, on the basis of their unique properties, namely,
+high chemical, thermal, and electrochemical stability, moderate con-
+ductivity, low volatility, non-flammability, and recyclability, room
+temperature molten salts (RTMSs) can lead to the development
+of novel and safe electrochemical devices.13In the class of ambi-
+ent temperature fluid systems, deep eutectic solvents (DESs) are
+now referred to as an RTMS subgroup. DESs are formed from a
+eutectic mixture of an H-bond donor (HBD) and ion-acceptors
+within a variety of anionic and/or cationic species.14They are
+typically obtained by hydrogen-bond complex formation between
+ions and a hydrogen-bond donor.15,16The donor–acceptor effects
+stemming from the hydrogen bonds define the nature and phys-
+ical properties (e.g., low vapor pressure, wide liquid range, and
+non-flammability14,17) of these emerging electrolytes and thus their
+potential applications. There are four types of DESs resulting from
+the combination of quaternary ammonium salts with a metal chlo-
+ride (type I), metal chloride hydrate (type II), hydrogen bond donor
+(type III), and metal chloride hydrate with a hydrogen bond donor
+(type IV).18
+DESs exhibit similar physical properties to ionic liquids (ILs)
+(e.g., non-reactive with water, non-volatile, and biodegradable) and
+are easily scalable and adaptable to any type of application. Their
+diverse chemical properties, however, differentiate the scope of
+their application area markedly; DESs are used as extractants or as
+absorption solvents for the purification of gas and liquid streams
+as opposed to ILs. In contrast with room temperature ILs, the spe-
+cific cost, biodegradability, and biocompatibility of DESs are solely
+dependent on the components used, which are synthesized from nat-
+ural compounds or low-cost organic components such as choline
+chloride and ethylene glycol.19
+Of late, DESs have emerged as the electrolyte of choice in var-
+ious electrochemical energy storage devices such as batteries,20–22
+redox flow batteries,23and supercapacitors.24–26In SCs, the elec-
+trostatic charge storage in activated carbons depends essentially on
+the pore distribution and size. Activated carbon comprises small
+graphitic crystallites, whose random stacking shapes their poros-
+ity.27This feature of ACs is essential for amplifying the SC per-
+formance. Furthermore, in the electrolyte solution, ions are sur-
+rounded by a shell of solvent molecules, the solvation sphere. The
+material’s ability to desolvate, polarize, and insert the naked ion in
+a confined environment governs the ion absorption process. The
+resulting layer is usually a few nanometers thick. Therefore, it is
+imperative to understand the roles of anions, cations, hydrogen
+bond donors (HBDs), and material pores during EDLC operation
+with DESs. In this vein, we synthesized DESs based on alkaline salts
+and amides and systematically evaluated the adsorption of ions inthe activated carbon and, in turn, their stability and performance in
+EDLCs.
+In this study, DESs based on lithium and sodium salts (LiFSI
+and NaFSI) and N-methylacetamide (NMA) and formamide (FMD)
+were formulated, their physicochemical properties characterized,
+and their applicability validated through symmetric SCs with acti-
+vated carbon as the electrodes of choice. Owing to their high dielec-
+tric constants ( εNMA = 178.9 and εFMD = 113.3)28and large dipole
+moment ( μNMA = 3.81 and μFMD = 3.99),29the two HBDs pro-
+mote the dissociation of salts30,31and contribute to the adsorption
+on the polarized surface of activated carbon.32,33NMA, or FMD,
+together with Li+or Na+and the microporous activated carbon, par-
+ticipate in the adsorption phenomenon, which we explored with a
+detailed study of the thermal and transport properties in solution
+as well as electrochemical testing of SCs through accelerated aging,
+cyclic voltammetry, and electrochemical impedance spectroscopy.
+This study highlights the use of ionic media in SCs and distinguishes
+them from standard organic media. In the latter, there is solvation
+of the ions, while the DESs are the seat of ionic dissociation and
+coordination between HBD and an alkali-cation.
+EXPERIMENTAL SECTION
+Materials
+Anhydrous N-methyl formamide (FMD, 99.99%) and N-
+methylacetamide (NMA, 97%) were obtained from Sigma-Aldrich
+and distilled before use. Lithium bis(fluorosulfonyl)imide (LiFSI,
+99.90%) and sodium bis(fluorosulfonyl)imide (NaFSI, 99.90%) were
+obtained from Solvionic and Sigma-Aldrich, respectively.
+Preparation of DES
+To prepare the DESs, a measured quantity of LiFSI (or NaFSI)
+was dissolved in FMD (or NMA) to give a transparent low-viscous
+liquid with the desired mole fraction, x, of alkali salt in HBD .
+The eutectic mixtures were formed by heating (30–50○C) and stir-
+ring (300 rpm) the components until a fluid–liquid was formed.
+The DESs were stored in a glove box (MBraun, H 2O<0.1 ppm,
+O2<0.1 ppm) prior to use. The residual water content for the
+DES mixtures (in ppm) was measured by a Karl Fisher Coulometer
+(Metrohm, France) and was less than 200 ppm.
+Thermal, physicochemical, and electrochemical
+measurements
+The thermal stability of the DESs was recorded by differen-
+tial scanning calorimetry (DSC) using a Perkin-Elmer DSC 4000
+under nitrogen atmosphere, coupled with an Intracooler SP VLT
+100. The heating rate was 5○C min−1, and the temperature range
+spanned from −60 to 250○C under nitrogen flow (i.e., 20 ml min−1).
+The viscosity of the DESs was measured using an Anton Parr digi-
+tal vibrating tube densitometer (model 60/602, Anton Parr, France)
+and an Anton Parr rolling-ball viscometer (model Lovis 2000M/ME,
+Anton Parr, France), respectively. The temperature in the viscome-
+ter was regulated to within ±0.02○C. The ionic conductivity of the
+DESs was measured from −20 to 100○C with a multichannel con-
+ductivity meter (BioLogic, France) based on a frequency response
+analyzer (MCM 10) connected to a Peltier-based temperature
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-2
+Published under license by AIP Publishing 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+control unit with ten slots (WTSH 10). Simultaneous measurements
+were performed using sealed cells with Pt parallel electrodes protect-
+ing the samples from air exposure. Prior to measurement, the con-
+ductometer was calibrated by standard KCl solutions at three differ-
+ent concentrations. Quantum chemical calculations were performed
+with the Gaussian 09W package. Orbital molecular optimization was
+obtained with B3PW91/6-31G (d). The molecular orbital energies
+were calculated with a larger basis set 6–311++G (d, p).
+Electrochemical measurements were carried out on a multi-
+channel potentiostat (BioLogic, VMP-300) piloted by an EC Lab
+v.10.20 interface. Galvanostatic charge–discharge experiments and
+cyclic voltammetry were conducted using Swagelok®-type cells in
+a three-electrode (or two-electrode) configuration. The diameter of
+the activated carbon (AC) serving as the working and counter elec-
+trode was 12 mm, and an Ag wire (Sigma-Aldrich) was used as a
+pseudoreference. The AC electrodes were supplied by “Blue Solu-
+tion” (France) and have a composition of AC/poly(vinylidene diflu-
+oride(PVdF)/carbon black of 80/10/10 wt. %. Their specific surface
+area was∼1500 m2g−1, and the porosity was less than 1 mm. The
+average loading of AC per unit area was 5 mg cm−2. A porous
+Whatman®TM GF/C glass microfiber filter was soaked in the DES
+electrolyte, serving as a separator. An electrolyte volume of 150 μl
+was added dropwise from a micropipette (Mettler Toledo) between
+each layer. Galvanostatic electrochemical impedance spectroscopy
+(EIS) was performed using a VSP-300 BioLogic potentiostat (Bio-
+Logic Sciences Instruments). The AC amplitude was 10 mV, while
+the frequencies varied between 0.01 Hz and 500 kHz.
+RESULTS AND DISCUSSION
+Physicochemical properties of LiFSI/HBD
+and NaFSI/HBD DESs
+Thermal properties
+Figure 1(a) presents the DSC thermograms of the pure DES
+components (LiFSI, NaFSI, NMA, and FMD) recorded at a scanrate of 5○C min−1during heating from −50 to 150○C. The solid
+compounds have different melting points ( Tm), following the order
+FMD<NMA<NaFSI<LiFSI [2, 36.5, 112, and 143.3○C, respec-
+tively; Fig. 1(a)]. LiFSI/NMA and NaFSI/FMD deep eutectic mix-
+tures were formulated by mixing lithium or sodium salts with dis-
+tilled amides at room temperature in different molar fractions ( xAFSI
+lies between 0.1 and 0.8). Since the process of freezing in some deep
+eutectic solvents is prolonged, the freezing point here cannot be
+accurately delineated.
+The corresponding DSC plots for the NaFSI/NMA liquid mix-
+tures [0.2<xNaFSI<0.8, Fig. 1(b)] reveal that they are liquid at ambi-
+ent temperatures and stable at temperatures up to 150○C. For the
+mole fraction of 0.1, a glass transition temperature ( Tg) is notice-
+able at −20○C, followed by an endotherm with an onset tempera-
+ture of −15○C. We postulate that the peak at 0○C corresponds to
+NaFSI/H 2O or NMA/H 2O eutectic melting.34,35This type of ther-
+mal behavior is consistent with the cold crystallization of a glass,
+followed by melting. For the molar fraction of 0.8, an exotherm with
+an onset temperature of −60○C was observed. The rest of the com-
+positions did not show any thermal processes within the investigated
+temperature range. Therefore, they are suitable for room temper-
+ature operation [e.g., LiFSI/HBD and NaFSI/HBD (HBD = FMD,
+NMA)] and can be thermally stable from 0 to 150○C for xAFSI= 0.10
+and xAFSI = 0.25.
+Transport properties
+Conductivity . Figure 2 presents the ionic conductivity of the
+NaFSI and LiFSI salts with NMA in different molar fractions, within
+a temperature range spanning from 0 to 80○C.
+The ionic conductivity increased with elevated temperatures,
+reaching 22 mS cm−1at 80○C (xNaFSI = 0.25). At room tempera-
+ture, the values linger between 3 and 4 mS cm−1, in line with other
+reported DESs.36–38In terms of higher σ, the order of DESs is as fol-
+lows: LiFSI <NaFSI ( xAFSI = 0.1)<NaFSI ( xAFSI = 0.25). A more
+detailed DC conductivity plot with numerous molar fractions (i.e.,
+FIG. 1 . DSC thermograms of (a) pure FMD, NMA, LiFSI, and NAFSI and (b) NaFSI/NMA DESs at different molar fractions ( x).
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-3
+Published under license by AIP Publishing 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+FIG. 2 . Evolution of the ionic conductivity, σ, as a function of temperature of the NaFSI/NMA and NaFSI/FMD DESs ( xNaFSI = 0.1) and (b) NaFSI/NMA at different molar
+fractions ( xNaFSI). The inset of (b) shows σvs molar fraction at 25○C.
+xAFSI = 1%–20%) for the NaFSI/NMA DES is given in Fig. 2(b). The
+inset of Fig. 2(b) pinpoints the optimal conductivity ( xAFSI = 0.1,
+A = Li, Na) at room temperature. These conductivities are consistent
+with ionic liquids and other DESs.39–42
+Viscosity . There are a number of parameters that affect vis-
+cosity, η, namely, alkalinity, relative capacity to form hydrogen
+bonds, van der Waals interactions of anionic species, and the size
+of the cation.43,44Figure 3 displays the evolution of the viscositywith temperature for two different DESs (NaFSI/NMA) and
+(NaFSI/FMD) at xNaFSI = 0.1 [Fig. 3(a)] and (LiFSI/NMA) at xLiFSI
+= 0.1 and 0.25 [Fig. 3(b)]. The viscosity was recorded between 20
+and 60○C. For the case of NaFSI, the use of different HBDs does
+not seem to have an impact on the viscosity values, viz., 14 mPa s
+at 20○C decreases to 5 mPa s at 60○C due to the greater mobility
+of ions. In the case of the LiFSI/NMA DES [Fig. 3(a)], the effect of
+molar fraction ( xLiFSI) is evident. Specifically, at room temperature,
+FIG. 3 . Evolution of the viscosity with temperature for different DESs: (a) NaFSI/NMA ( xNaFSI = 0.10) and NaFSI/FMD ( xNaFSI = 0.10) and (b) LiFSI/NMA and LiFSI/FMD
+(xLiFSI= 0.10, 0.25).
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-4
+Published under license by AIP Publishing 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+the DES with xLiFSI = 0.25 shows a viscosity of 35 mPa s, three times
+as large as in the case of xLiFSI = 0.1 and also higher than NaFSI/NMA
+(i.e., 13.3 mPa s vs 11.3 mPa s). This is attributed to the size and the
+charge density of the Na cation, which prevents ion–ion and ion–
+HBD associations by comparison with the Li cation. The viscosity
+values, η, obtained here follow other reported DESs used in super-
+capacitor applications.37,38,45In general, high ηvalues render such
+electrolytes inefficient for high power applications such as symmet-
+ric AC capacitors. High salt concentrations (e.g., xLiFSI = 0.25), on
+the other hand, are suitable for applications requiring large amounts
+of cations in systems such as Li-ion capacitors.
+Abbott et al.46classified concentrated mixtures gleaned from
+alkali metal salts and glycerol as not “true eutectics” (i.e., the melt-
+ing point does not have a minimum as a function of concentration).
+Yet, they have densities, viscosities, and ionic conductivities compa-
+rable to DESs and ILs. Thus, we can deduce that the DESs in this
+study are amide-based whose coordination with the H bond is exac-
+erbated. We have previously reported that such DESs show a eutectic
+behavior.47
+Fitting parameters and ionicity
+The σand ηvalues of the DESs exhibit a non-Arrhenius
+behavior typical for glass-forming liquids,48are described by theVogel–Tamman–Fulcher (VTF) model,49and depicted graphically
+in Figs. 4(a)–4(d). The equations for the fitting of the σand ηvalues
+are as follows:
+σ=σ0exp[−Bσ
+T−T0], (1)
+η=η0exp[Bη
+T−T0], (2)
+where B represents the pseudo-activation energy B=Ea
+R,σ0is the
+pre-exponential factor, Tis the absolute temperature, and T0is the
+ideal glass transition temperature. T0was determined by adjusting
+the measured data according to the VTF equation. The values of T0,
+B, and R2are given in Table I. The VTF method was employed to
+delineate the product B ×R (R is the molar gas constant), which is
+expressed as a dimension of the pseudo-activation energy (Table I),
+linked to the ideal glass transition temperature ( T0).50,51
+The values for the DESs obtained from the ionic conductiv-
+ity and viscosity align well with those of ionic liquids, highlighting
+the fragility of these solutions according to Angell’s concept.51,52
+Fragility is related to the profile of the potential energy surface, and
+it increases with the mean amplitude and variance of the activa-
+tion barriers. In this vein, liquids that follow the Arrhenius-law are
+FIG. 4 . VTF plots showing the evolution of the ionic conductivity and viscosity temperature dependence of the investigated DESs, namely, [(a) and (c)] NaFSI/NMA and
+NaFSI/FMD and [(b) and (d)] LiFSI/NMA and LiFSI/FMD. The solid lines represent the VTF fitting.
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-5
+Published under license by AIP Publishing 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+TABLE I . VTF equation parameters for the conductivity and the viscosity temperature dependence. T 0(K) and Eσ,η
+a= B×R
+(J mol11) of the AFSI/HBD system (A = Li, Na and HBD = NMA and FMD).
+Physical property DES system T0(K)±2 Eσ,η
+a= B×R (J mol−1)±5 R2
+Conductivity ( σ) NaFSI/FMD ( x= 0.10) 183 −437 0.999
+NaFSI/NMA ( x= 0.10) 171 −523 0.999
+LiFSI/NMA ( x= 0.10) 166 −566 0.999
+LiFSI/NMA ( x= 0.25) 168 −704 0.998
+Viscosity ( η) NaFSI/FMD ( x= 0.10) 167 +598 0.999
+NaFSI/NMA ( x= 0.10) 173 +581 0.999
+LiFSI/NMA ( x= 0.10) 162 +681 0.998
+LiFSI/NMA ( x= 0.25) 163 +820 0.999
+described as “strong” while those following the VTF equation are
+classified as “fragile.” A higher ratio of LiFSI ( xLiFSI = 0.25) reveals
+higher values of the pseudo-activation energy (B ×R), signifying
+a greater “fragility” of the DESs. Table I indicates that the glass
+transition temperatures ( T0) lie between 162 and 183 K ( −90 and
+−107)○C, i.e., notably lower than the temperature limit of the DSC
+thermograms in Fig. 1. The activation pseudo-energies ( Ea) from the
+VTF fitting range from 437 to 820 Jmol−1.
+The nature of the salt has a marginal effect ( ∼8%) on Ea(viz., Ea
+LiFSI/NMA = 523 J mol−1forxLiFSI = 0.10 vs EaNaFSI/NMA = 566 J mol−1
+forxNaFSI = 0.10), while the concentration of salt leads to an increase
+of 24% in Ea(viz., EaLiFSI/NMA = 566 J mol−1forxLiFSI = 0.10 vs
+EaNaFSI/NMA = 704 J mol−1forxNaFSI = 0.25). Furthermore, η
+exhibits a higher energy barrier than σfor the same system and
+follows the same order as that of the ion mobility, i.e., LiFSI/NMA
+(xLiFSI = 0.25)>LiFSI/NMA ( xLiFSI = 0.10)>NaFSI/NMA ( xLiFSI
+= 0.10)>NaFSI/FMD ( xLiFSI = 0.10), by virtue of the HBD/HBD
+interactions that are favorable to the dimerization of NMA.
+Such associations influence ηmore significantly than ionic
+mobility, which is under the influence of ion/HBD interactions.This effect is more prevalent in NMA. The latter exhibits a greater
+induced polarizability than FMD due to its higher permittivity (viz.,
+εNMA = 178.9 vs εFMD = 113.3),28resulting in a stronger NMA–NMA
+association. Concerning the NaFSI/FMD DES, its lower pseudo-
+activation energy barrier is advantageous in kinetic terms. The
+species move more easily in bulk and are further mobile at high
+temperatures.
+Ionicity and Walden plot
+One way to describe the ionicity of electrolytes is through the
+Walden plot.51,53The ionic dissociation is represented by the equiv-
+alent conductivity against the fluidity of the medium in which the
+ions move. The ideal line on the Walden curve is obtained on the
+basis that the ions have a mobility that is not determined by the
+viscosity of the medium and that all ions contribute equally.54The
+points on such plots (e.g., Fig. 5) illustrate the classification of the
+electrolytes with respect to KCl, which is considered as a strong elec-
+trolyte (i.e., ideality line). Thus, the electrolytes above this median
+line are “superionic.”54
+FIG. 5 . Walden plot of the investigated DESs. Comparison (a) between NaFSI/FMD and NaFSI/NMA ( xNaFSI = 0.1) and (b) against other reported organic electrolytes55
+containing 1M NaFSI.
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-6
+Published under license by AIP Publishing 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+Figure 5(a) displays the variation of log( Λ) against log(1/ η)
+between 10 and 60○C for the DESs studied here, and Fig. 5(b) com-
+pares them with mixtures containing NaFSI and alkyl carbonate
+(EC/DMC and PC) or acetonitrile (ACN), highlighting the effect of
+the HBD in the case of NaFSI/HBD. From Fig. 5, we can deduce the
+superionic character of the formulated DESs as opposed to the less
+ionic electrolytes of NaFSI in PC, EC/DMC, and CAN.55The ions in
+DESs do not diffuse like a single solvated ion, possess a high degree
+of ion pairing, and are coordinated by the HBD. As the temperature
+increases, the electrolytes under investigation become more “ionic”
+emerging from the low pseudo-energy barrier of viscous flow and
+ionic mobility (Table I).
+The study of Wang et al. classified several DES systems accord-
+ing to their ionicity, including those based on LiTFSI/NMA.56They
+compare the ionicity of DESs derived from the Walden plot against
+the one determined by pulsed-field gradient nuclear magnetic res-
+onance (PFG-NMR). They found that for the LiTFSI/NMA-based
+DESs, the dissociation is as close as ∼7%–9%, claiming that the
+Walden curve neglects the ions’ size, which, in turn, influences dif-
+fusion. Yet, the PFG-NMR method focuses on the self-diffusion of
+ions and not their mobility in electric fields (determined from con-
+ductivity measurements). It is therefore prudent to distinguish these
+two methods. On top of the above discussion, it is not practical to
+compare the ionicity of DESs without identifying their residual water
+content. It has been reported that the presence of water markedly
+enhances the molecular dynamics of the species.46
+Electrochemical study
+Three-electrode voltammetry
+Three-electrode cyclic voltammograms on an activated carbon
+working electrode are depicted in Fig. 6(a) at 25○C and a scan rate
+of 5 mV s−1. Rectangular-shaped CV curves were obtained here,which are typical of the electric double-layer capacitance (EDLC)
+behavior of activated carbon materials,57validating the feasibility of
+these electrolytes for energy storage applications. LiFSI/FMD ( xLiFSI
+= 0.25) has an extended electrochemical oxidation window at 25○C,
+reaching 1.5 V vs Ag|Ag+, owing to the more negative HOMO
+[Fig. 6(b)]. On the reduction side, LiFSI/NMA ( xLiFSI = 0.25) can
+reach more negative potentials [i.e., due to the more positive LUMO
+level, Fig. 6(b)]. The pronounced symmetric peak of NMA ( x= 0.25)
+at∼0.25 V vs Ag|Ag+is a common feature in carbonaceous mate-
+rials,58reflecting the adsorption/desorption phenomena of anion
+intercalation.
+Figure 7(a) depicts the specific capacitance (C sp, normal-
+ized by the mass of one electrode59) as a function of cell volt-
+age of LiTSI/FMD ( xLiFSI = 0.10) at different voltage sweep rates
+(2–10 mV s−1). Both CVs show nearly rectangular shapes and
+EDLC-like behavior60in the voltage range from −1 to 1.5 V. The
+non-perfect rectangular shape stems from the non-vertical shift in
+current density upon altering the electrode polarity near −1 and
+1.5 V, indicating polarization resistance. As expected, the specific
+capacitance decreases with an increase in the scan rate due to the
+inefficient use of dynamic electrode sites by electrolyte ions.61The
+extended electrochemical window, comparable with other DESs and
+ILs,62–64suggests that the DES can operate within the oxygen evolu-
+tion reaction (OER) and hydrogen evolution reaction regions. The
+absence of any redox peaks ensures that the charge storage mecha-
+nism is solely double layer in nature. In addition, the specific capaci-
+tance remains constant for a small number of repetitive CV cycles
+[Fig. 7(b)] under three-electrode voltammetry, indicating a stable
+interface between the activated carbon and the DES. Similar spe-
+cific capacitances were recorded for LiTSI/NMA ( xLiFSI = 0.1) for a
+voltage range ( ΔE) of 2.5 V, as illustrated in Fig. 7(c), and also for
+NaFSI/NMA and NaFSI/FMD ( xNaFSI = 0.1) within normalized cur-
+rent densities ranging between 0.5 and 4 A g−1(Fig. 1 and Table S1
+of the supplementary material).
+FIG. 6 . (a) Cyclic voltammograms of activated carbon at 5 mV s−1and room temperature in DESs containing LiFSI/FMD and LiFSI/NMA ( x= 0.25). (b) Theoretical calculations
+of the HOMO–LUMO energy gap of FMD and NMA. Geometry optimization was performed with B3LYP/6-31G∗.
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-7
+Published under license by AIP Publishing 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+FIG. 7 . (a) Specific capacitance of the activated carbon in a LiFSI/FMD (x = 0.10) DES at different scan rates. (b) Specific capacity as a function of CV cycles. (c) Specific
+capacitance vs voltage range (electrochemical window) for the LiFSI/NMA ( x= 0.10) DES.
+FIG. 8 . Cyclic voltammetry of a symmetrical two-electrode SC in the presence of (a) LiFSI/FMD and LiFSI/NMA ( x= 0.25) DESs and (b) NaFSI/FMD and NaFSI/NMA
+(x= 0.25). (c) Specific capacitance as a function of floating time for the NaFSI/FMD and NaFSI/NMA ( x= 0.10) DESs. The inset shows a snapshot of the floating procedure.
+(d) Specific capacitance vs number of cycles for the NaFSI/FMD ( x= 0.10) DES. The inset shows the galvanostatic charging and discharging curve of the SC on the positive
+voltage region.
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-8
+Published under license by AIP Publishing 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+SC—repetitive CV cycling and stability
+We tested the DESs in a two-cell configuration comprising acti-
+vated carbon electrodes. In this symmetrical system, the mass of the
+active material is the same for the two electrodes. Hence, the spe-
+cific capacitance, Csp(F⋅g−1
+active material ), is related to the cell’s capac-
+itance through Csp= 2×C/m, where mis the mass of the active
+material per electrode. We sought to evaluate the stability of the
+DES upon continuous cycling [Figs. 8(a) and 8(b)]. We performed
+accelerated aging tests on DESs, namely, NaFSI/FMD, NaFSI/NMA,
+LiFSI/FMD, and LiFSI/FMD, all with xequals to 0.25. Although the
+transport properties of DESs are better with a lower molar frac-
+tion, we decided to include both x= 0.10 and 0.25 since more
+concentrated solutions allow more ions to be adsorbed per surface
+area.
+The LiFSI/NMA DES electrolyte [Fig. 8(a)] displayed a cathodic
+peak at −0.45 V vs Ag|Ag+, indicative of the reversible cation
+(Li+) intercalation at room temperature.65The peak at the oxida-
+tion (i.e., 0.35 vs Ag|Ag+; charge process) signifies de-intercalation.
+Both peaks become more pronounced with cycling, suggesting that
+the intercalation de-intercalation mechanism becomes more elec-
+trochemically irreversible. The peak ascribed to Na intercalation
+[Fig. 8(b), NaFSI/NMA, −0.38 V vs Ag|Ag+] is less pronounced,
+owing to the low Na polarizability (i.e., desolvated Na+ions need a
+lower electric field to enter the graphene layers65). Overall, the DESs
+exhibited good cyclability on activated carbon electrodes at room
+temperature with a fill factor between 75% and 85%. The electro-
+chemical window of the voltammograms reached 2.5 V, in line with
+the three-electrode cyclic voltammetry studies.
+We performed aging tests using the floating method, in line
+with commonly adopted standards66in order to validate the SC
+performance through a smaller timeframe. The tests commenced
+with five charge/discharge cycles at an applied current density of
+0.2 A g−1between −2.0 and 2.0 V. Conventionally, it is meaningless
+to cycle within negative and positive in two-electrode system voltageregions as voltage is a scalar with a sign. However, the nature of
+the DESs investigated here entails the insertion of Na+and Li+into
+the activated carbon. This means that we cycle at negative poten-
+tials in a manner resembling battery operation characteristics. After
+five cycles, we implemented a potentiostatic stage (i.e., floating) at
+±2.0 A g−1for 1.5 h. This sequence was repeated for 200 h. A snap-
+shot of such a procedure is shown in Fig. 8(c) for NaFSI/FMD, along
+with a typical galvanostatic charge–discharge plot [Fig. 8(d)].
+Figure 8(c) shows a specific capacitance retention of 15% for
+NaFSI/FMD for 200 h of floating compared to 8% for NaFSI/NMA.
+Thus, the performance of the latter is poorer, reaching 130 F g−1,
+in agreement with other SCs hosting activated carbon as electrodes
+in organic and aqueous electrolytes as well as ionic liquids.67–70The
+SC using the NaFSI/NMA DES depicts a steady and almost linear
+behavior, suggesting better suitability for long-term cycling.
+The triangular symmetric shape of the galvanostatic charge/
+discharge curves at 0.2 A g−1[inset of Fig. 8(d)] is typical of an
+EDLC. Upon the inversion of polarity (for the positive side), there
+is a voltage drop from which we can delineate the equivalent series
+resistance (ESR). The latter describes the cell’s overall resistance and
+is crucial in determining the power density and energy of the SC.
+The SC’s ESR initially stood at 24.75 Ω and demonstrates good elec-
+trolyte conductivity. With aging (i.e., tfloating = 25 and 100 h), the
+ESR increased to 33.24 and 53.6 Ω, showing a 2.2-fold increase. As
+per the SC degradation mechanism,71this increase in ESR reduces
+the SC’s capacitance. With this in mind, we implemented electro-
+chemical impedance spectroscopy (EIS) to monitor the trend in the
+capacitance of the SCs.
+Electrochemical impedance spectroscopy
+EIS measurements performed before and after the floating pro-
+cess for LiFSI/NMA ( xLiFSI = 0.25) revealed an increase in the charge
+transfer process for both the negative and positive electrodes, man-
+ifested by the significant broader semi-circles [Figs. 9(a) and 9(b)]
+FIG. 9 . Nyquist plots before and after the floating process for the (a) positive and (b) negative electrodes of the symmetrical two-electrode SC. The inset in (b) shows an
+expanded region of the plot at high frequency (0.5 MHz–50 kHz).
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-9
+Published under license by AIP Publishing 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+FIG. 10 . Real and imaginary capacitance of the SC vs frequency, measured at the beginning and the end of the floating process at a current density of 0.2 A g−1for the [(a)
+and (b)] positive electrode and [(c) and (d)] negative electrode.
+at medium to low frequencies (i.e., 200–0.1 Hz). The modified Ran-
+dle equivalent circuit (Fig. S2a) for the pristine positive and negative
+sides of the SCs includes a contact resistance, R1, primarily stem-
+ming from the electrolyte, the contact leads, and the porous carbon
+materials, also known as the equivalent series resistance (ESR); theESR is connected in series with the double layer capacitance C2
+between the ionic charge of the DES and the electronic charges of
+the activated carbon, which is in parallel with R2(interfacial charge
+transfer resistance and mass transport through the porous activated
+carbon) and a Warburg element that models the diffusion of charges
+FIG. 11 . Bode plots of phase angle vs frequency of (a) the positive electrode and (b) the negative electrode.
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-10
+Published under license by AIP Publishing 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+inside the microporous activated carbon.72This element is typically
+observed for mass transport in porous electrodes with a blocking
+boundary and is common in energy storage devices. C3represents
+the ideal polarizable capacitance, which would give rise to a straight
+line parallel to the imaginary axis. For the SCs after floating, the
+addition of a constant phase element ( Q3) gives rise to a resis-
+tive element ( R3, Fig. S2b) associated with the non-ideal polarizable
+capacitance.73
+The results of the equivalent circuit fitting revealed a signifi-
+cant increase in R2for both negative and positive electrodes (0.713
+→1.935 Ω for the negative electrode and 2.57 →15.8 Ω for the
+positive one; Tables S2 and S3) and a decrease in the capacitance
+(1.33 ×10−3→39×10−5F for the negative electrode and 91 ×10−6
+→33×10−6F for the positive one; Tables S2 and S3) with longer
+tfloating , following the ESR values, signifying slow-moving mass trans-
+port. The plot of the real part of the impedance (Z′) as a function of
+the inverse square root of angular frequency yields a slope ( σ, Fig.
+S3) from which the chemical diffusion coefficient ( D) of the Na ions
+into the activated carbon can be determined. The Dvalues presented
+in Table S4 reach 5.03 ×10−8cm2s−1before cycling (pristine) and
+are markedly lower after floating (e.g., in the range of 10−10cm2s−1),
+denoting sluggish ion transfer.
+Figure 10 shows the variation of real and imaginary capaci-
+tances with frequency, representing the electrolyte ion penetration
+inside the activated carbon at each frequency. The capacitance ( C′)
+at low frequencies reflects the bulk capacitance of the SC, while the
+variation of the imaginary capacitance ( C′′) with frequency reveals
+the knee frequency ( τo), defined as the frequency where the system
+deviates from responding to the floating protocol and becomes mass
+transfer controlled.74For the positive side, a 70% decrease [0.0725
+vs 0.0195 F, Fig. 10(a)] is evidenced after the floating procedure
+together with a reduction in the dielectric relaxation time constant
+[i.e., τo= 20 s vs τo= 14.2 s, see Fig. 10(b)], the latter signifying hin-
+dered mass transport. Dielectric relaxation occurs when the charge
+is slowed down by the material’s resistance (i.e., slow insertion of
+anions into the micropores of the activated carbon electrode sup-
+ported by the large τovalues). The same findings hold for the nega-
+tive side [i.e., bulk capacitance decrease of 72%, Fig. 10(c)]. Yet, here,
+FIG. 12 . Ragone plot for AC supercapacitors containing different organic, aque-
+ous, and DES electrolytes. The data for the organic and aqueous electrolytes are
+adapted from Ref. 76.theτovalues are markedly smaller [i.e., 0.53 and 0.5 s, Fig. 10(d)],
+indicating fast diffusion on this side (i.e., low time required to deliver
+the stored energy efficiently) and rendering the positive side the lim-
+iting factor. At low frequencies [0.01 Hz, Figs. 11(a) and 11(b)],
+the phase angle’s negative values corroborate the activated carbons’
+purely capacitive behavior under the DESs.75
+Ragone plot
+Activated carbon-based supercapacitors in classical aqueous
+electrolytes or organic electrolytes suffer from (i) low specific energy
+because of their restricted potential window of ∼1.0 V and (ii) spe-
+cific power due to limited conductivity.11With this in mind, DESs
+are placed in an intermediate position that distinguishes them from
+the standard organic and aqueous media as demonstrated in the
+Ragone plot of Fig. 12, making them promising alternatives for SC
+applications.
+CONCLUSION
+Overall, we formulated and analyzed the physicochemical and
+electrochemical properties of a series of DESs suitable for acti-
+vated carbon electrochemical double-layer capacitors (EDLCs) at
+25○C. The studied DESs exhibit a large electrochemical window
+(ΔE = 2.5 V), good thermal stability ( ∼150○C) and ionic conductiv-
+ity (3–4 mS cm−1), and moderate viscosity (11.3 mPa s). The DESs
+further revealed a superionic character from the Walden classifica-
+tion. The oxidation and reduction limits on activated carbon of the
+two DES systems are directly linked to the nature of the HBDs and
+are related to the LUMO and HOMO orbital levels. Thus, FMD is
+more stable in oxidation, and NMA promotes stability in reduc-
+tion. The performance of the EDLC was assessed by cyclic voltam-
+metry, electrochemical impedance spectroscopy, and galvanostatic
+charge/discharge, yielding 140 F g−1with an 8% capacity retention
+during 200 h of floating. The impedance results revealed lower bulk
+capacitances (capacitance decrease of 72% for the negative side) and
+higher cell impedance with floating and chemical diffusion coeffi-
+cients of the Na ion of the order of 2 ×10−8cm2s−1. The results of
+this study corroborate the viability of SCs with such DES electrolytes
+and activated carbon as the electrode material at operating voltages
+reaching 2.0 V, portrayed by the Ragone plot.
+SUPPLEMENTARY MATERIAL
+See the supplementary material for specific capacitance for
+supercapacitors at different normalized current densities (Fig. S1
+and Table S1) and for equivalent circuits, fitting values, and diffusion
+coefficients D (Na+) extracted from EIS measurements (Figs. S2–S4
+and Table S2 and S3).
+ACKNOWLEDGMENTS
+The authors acknowledge “Le Studium Loire Valley Institute
+for Advanced Studies” and “Region Centre Val de Loire” through
+the “Obama” project under Lavoisier II for financial support.
+The authors declare that they have no known competing finan-
+cial interest or personal relationships that could have influenced the
+work reported in this paper.
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-11
+Published under license by AIP Publishing 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+DATA AVAILABILITY
+The data that support the findings of this study are available
+within the article and its supplementary material.
+REFERENCES
+1G. Nikiforidis, M. C. M. van de Sanden, and M. N. Tsampas, “High and inter-
+mediate temperature sodium–sulfur batteries for energy storage: Development,
+challenges and perspectives,” RSC Adv. 9(10), 5649–5673 (2019).
+2B. E. Conway, Electrochemical Supercapacitors: Scientific Fundamentals and
+Technological Applications (Kluwer Academic Plenum, New York, 1999), p. 698.
+3A. K. Cuentas-Gallegos et al. , “Nanocomposite hybrid molecular materials for
+application in solid-state electrochemical supercapacitors,” Adv. Funct. Mater.
+15(7), 1125–1133 (2005).
+4R. Wang, M. Yao, and Z. Niu, “Smart supercapacitors from materials to devices,”
+InfoMat 2(1), 113–125 (2020).
+5P. K. Panda et al. , “Progress in supercapacitors: Roles of two dimensional
+nanotubular materials,” Nanoscale Adv. 2(1), 70–108 (2020).
+6Poonam et al. , “Review of supercapacitors: Materials and devices,” J. Energy
+Storage 21, 801–825 (2019).
+7B. Xu et al. , “High-capacitance carbon electrode prepared by PVDC carboniza-
+tion for aqueous EDLCs,” Electrochim. Acta 54(8), 2185–2189 (2009).
+8T. Hiraoka et al. , “Compact and light supercapacitor electrodes from a surface-
+only solid by opened carbon nanotubes with 2200 m2g−1surface area,” Adv.
+Funct. Mater. 20(3), 422–428 (2010).
+9W. Zuo et al. , “Battery-supercapacitor hybrid devices: Recent progress and future
+prospects,” Adv. Sci. 4(7), 1600539 (2017).
+10E. E. Miller, Y. Hua, and F. H. Tezel, “Materials for energy storage: Review of
+electrode materials and methods of increasing capacitance for supercapacitors,” J.
+Energy Storage 20, 30–40 (2018).
+11B. Pal et al. , “Electrolyte selection for supercapacitive devices: A critical review,”
+Nanoscale Adv. 1(10), 3807–3835 (2019).
+12A. S. Ulihin, Y. G. Mateyshina, and N. F. Uvarov, “All-solid-state asymmetric
+supercapacitors with solid composite electrolytes,” Solid State Ionics 251, 62–65
+(2013).
+13D. Chakrabarty et al. , “Dynamics of solvation and rotational relaxation of
+Coumarin 153 in ionic liquid confined nanometer-sized microemulsions,” J. Phys.
+Chem. B 109(12), 5753–5758 (2005).
+14E. L. Smith, A. P. Abbott, and K. S. Ryder, “Deep eutectic solvents (DESs) and
+their applications,” Chem. Rev. 114(21), 11060–11082 (2014).
+15M. Yoshizawa, W. Xu, and C. A. Angell, “Ionic liquids by proton transfer: Vapor
+pressure, conductivity, and the relevance of ΔpKa from aqueous solutions,” J. Am.
+Chem. Soc. 125(50), 15411–15419 (2003).
+16T. L. Greaves et al. , “Protic ionic liquids: Solvents with tunable phase behav-
+ior and physicochemical properties,” J. Phys. Chem. B 110(45), 22479–22487
+(2006).
+17C. Ma et al. , “Development of low-cost deep eutectic solvents for CO 2capture,”
+Energy Procedia 142, 3320–3325 (2017).
+18H. Cruz, N. Jordão, and L. C. Branco, “Deep eutectic solvents (DESs) as low-cost
+and green electrolytes for electrochromic devices,” Green Chem. 19(7), 1653–1658
+(2017).
+19C. Ruß and B. König, “Low melting mixtures in organic synthesis—An alterna-
+tive to ionic liquids?,” Green Chem. 14(11), 2969–2982 (2012).
+20S.-C. Wu et al. , “High-performance rechargeable aluminum–selenium battery
+with a new deep eutectic solvent electrolyte: Thiourea-AlCl 3,” ACS Appl. Mater.
+Interfaces 12(24), 27064–27073 (2020).
+21G. A. Elia et al. , “An overview and prospective on Al and Al-ion battery
+technologies,” J. Power Sources 481, 228870 (2021).
+22V. A. Elterman et al. , “Development of a novel 1-trifluoroacetyl piperidine-
+based electrolyte for aluminum ion battery,” Electrochim. Acta 323, 134806
+(2019).
+23C. Zhang et al. , “A sustainable redox-flow battery with an aluminum-based,
+deep-eutectic-solvent anolyte,” Angew. Chem., Int. Ed. 56(26), 7454–7459 (2017).24W. Lu et al. , “Use of ionic liquids for π-conjugated polymer electrochemical
+devices,” Science 297(5583), 983–987 (2002).
+25W. Ogihara et al. , “Ionic conductivity of polymer gels deriving from alkali metal
+ionic liquids and negatively charged polyelectrolytes,” Electrochim. Acta 49(11),
+1797–1801 (2004).
+26X. Bu et al. , “Design of highly stretchable deep eutectic solvent-based ionic
+gel electrolyte with high ionic conductivity by the addition of zwitterion
+ion dissociators for flexible supercapacitor,” Polym. Eng. Sci. 61(1), 154–166
+(2021).
+27P. J. F. Harris, Z. Liu, and K. Suenaga, “Imaging the atomic structure of activated
+carbon,” J. Phys.: Condens. Matter 20(36), 362201 (2008).
+28S. J. Bass et al. , “Dielectric properties of alkyl amides. II. Liquid dielectric
+constant and loss,” J. Phys. Chem. 68(3), 509–515 (1964).
+29J. Gao, J. J. Pavelites, and D. Habibollazadeh, “Simulation of liquid amides
+using a polarizable intermolecular potential function,” J. Phys. Chem. 100(7),
+2689–2697 (1996).
+30Y.-H. Tseng et al. , “On-site-coagulation gel polymer electrolytes with a high
+dielectric constant for lithium-ion batteries,” J. Power Sources 480, 228802
+(2020).
+31J. M. Hadi et al. , “Role of nano-capacitor on dielectric constant enhancement in
+PEO:NH 4SCN:xCeO 2polymer nano-composites: Electrical and electrochemical
+properties,” J. Mater. Res. Technol. 9(4), 9283–9294 (2020).
+32M. V. Fedorov and A. A. Kornyshev, “Ionic liquids at electrified interfaces,”
+Chem. Rev. 114(5), 2978–3036 (2014).
+33E. Harder et al. , “Understanding the dielectric properties of liquid amides from
+a polarizable force field,” J. Phys. Chem. B 112(11), 3509–3521 (2008).
+34Y. Nishimoto and Y. Kaneki, “Detection of water–polar solvent interaction
+using melting of a eutectic,” Thermochim. Acta 399(1), 139–144 (2003).
+35L. Timperman et al. , “Triethylammonium bis(tetrafluoromethylsulfonyl)amide
+protic ionic liquid as an electrolyte for electrical double-layer capacitors,” Phys.
+Chem. Chem. Phys. 14(22), 8199–8207 (2012).
+36K. T. T. Tran et al. , “New deep eutectic solvents based on ethylene glycol–LiTFSI
+and their application as an electrolyte in electrochemical double layer capacitor
+(EDLC),” J. Mol. Liq. 320, 114495 (2020).
+37Y.-J. Ju et al. , “Deep eutectic solvent-based ionic liquid electrolytes for electrical
+double-layer capacitors,” J. Chin. Chem. Soc. 59(10), 1280–1287 (2012).
+38M. Zhong et al. , “An alternative electrolyte of deep eutectic solvent by choline
+chloride and ethylene glycol for wide temperature range supercapacitors,” J. Power
+Sources 452, 227847 (2020).
+39K. R. S. Natalia and V. Plechkova, Ionic Liquids Completely Uncoiled: Critical
+Expert Overviews (Wiley-Blackwell, 2015).
+40A. W. Taylor, P. Licence, and A. P. Abbott, “Non-classical diffusion in ionic
+liquids,” Phys. Chem. Chem. Phys. 13(21), 10147–10154 (2011).
+41D. R. MacFarlane et al. , “On the concept of ionicity in ionic liquids,” Phys.
+Chem. Chem. Phys. 11(25), 4962–4967 (2009).
+42A. P. Abbott, “Application of hole theory to the viscosity of ionic and molecular
+liquids,” ChemPhysChem 5(8), 1242–1246 (2004).
+43G.-h. Tao et al. , “New generation ionic liquids: Cations derived from amino
+acids,” Chem. Commun. 28, 3562–3564 (2005).
+44M. Anouti et al. , “Protic ionic liquid as electrolyte for high-densities elec-
+trochemical double layer capacitors with activated carbon electrode material,”
+Electrochim. Acta 64, 110–117 (2012).
+45G. Feng et al. , “Molecular insights into carbon supercapacitors based on room-
+temperature ionic liquids,” J. Phys. Chem. Lett. 4(19), 3367–3376 (2013).
+46A. P. Abbott et al. , “Do group 1 metal salts form deep eutectic solvents?,” Phys.
+Chem. Chem. Phys. 18(36), 25528–25537 (2016).
+47W. Zaidi et al. , “Deep eutectic solvents based on N-methylacetamide and a
+lithium salt as electrolytes at elevated temperature for activated carbon-based
+supercapacitors,” J. Phys. Chem. C 118(8), 4033–4042 (2014).
+48D. Reuter et al. , “Ionic conductivity of deep eutectic solvents: The role of
+orientational dynamics and glassy freezing,” Phys. Chem. Chem. Phys. 21(13),
+6801–6809 (2019).
+49L. Timperman et al. , “Comparative study of two protic ionic liquids as elec-
+trolyte for electrical double-layer capacitors,” J. Electrochem. Soc. 161, A228–
+A238 (2014).
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-12
+Published under license by AIP Publishing 27 May 2025 07:25:27
+
+The Journal
+of Chemical PhysicsARTICLE scitation.org/journal/jcp
+50C. F. J. Francis, I. L. Kyratzis, and A. S. Best, “Lithium-ion battery sep-
+arators for ionic-liquid electrolytes: A review,” Adv. Mater. 32, 1904205
+(2020).
+51W. Xu, E. I. Cooper, and C. A. Angell, “Ionic Liquids: Ion mobilities,
+glass temperatures, and fragilities,” J. Phys. Chem. B 107(25), 6170–6178
+(2003).
+52M. Anouti et al. , “Synthesis and characterization of new pyrrolidinium based
+protic ionic liquids. Good and superionic liquids,” J. Phys. Chem. B 112(42),
+13335–13343 (2008).
+53C. Schreiner et al. , “Fractional Walden rule for ionic liquids: Exam-
+ples from recent measurements and a critique of the so-called ideal
+KCl line for the Walden plot,” J. Chem. Eng. Data 55(5), 1784–1788
+(2010).
+54K. R. Harris, “On the use of the Angell–Walden equation to determine the
+‘ionicity’ of molten salts and ionic liquids,” J. Phys. Chem. B 123(32), 7014–7023
+(2019).
+55S. Amara et al. , “Comparative study of alkali-cation-based (Li+, Na+, K+) elec-
+trolytes in acetonitrile and alkylcarbonates,” ChemPhysChem 20(4), 581–594
+(2019).
+56Y. Wang et al. , “Ionicity of deep eutectic solvents by Walden plot and pulsed
+field gradient nuclear magnetic resonance (PFG-NMR),” Phys. Chem. Chem.
+Phys. 22(44), 25760–25768 (2020).
+57J. Y. Hwang et al. , “Next-generation activated carbon supercapacitors: A simple
+step in electrode processing leads to remarkable gains in energy density,” Adv.
+Funct. Mater. 27(15), 1605745 (2017).
+58C. Zhang et al. , “Ion intercalation into graphitic carbon with a low surface area
+for high energy density supercapacitors,” J. Electrochem. Soc. 161(10), A1486–
+A1494 (2014).
+59A. J. Paleo et al. , “Supercapacitors based on AC/MnO 2deposited onto dip-
+coated carbon nanofiber cotton fabric electrodes,” Energy Storage Mater. 12,
+204–215 (2018).
+60X. Hao et al. , “Nitrogen-doped porous carbon nanospheres from natural Sepia
+ink: Easy preparation and extraordinary capacitive performance,” ChemNanoMat
+3(12), 895–901 (2017).
+61S. Ahmed and M. Rafat, “Hydrothermal synthesis of PEDOT/rGO com-
+posite for supercapacitor applications,” Mater. Res. Express 5(1), 015507
+(2018).
+62A. Eftekhari, “Supercapacitors utilising ionic liquids,” Energy Storage Mater. 9,
+47–69 (2017).63M.-J. Deng et al. , “4.2 V wearable asymmetric supercapacitor devices based on
+a VO x//MnO xpaper electrode and an eco-friendly deep eutectic solvent-based gel
+electrolyte,” J. Mater. Chem. A 6(42), 20686–20694 (2018).
+64U. Mahanta et al. , “Ionic-liquid-based deep eutectic solvents as novel elec-
+trolytes for supercapacitors: COSMO-SAC predictions, synthesis, and characteri-
+zation,” ACS Sustainable Chem. Eng. 8(1), 372–381 (2020).
+65W. Zaidi, L. Timperman, and M. Anouti, “Deep eutectic solvent based on
+sodium cations as an electrolyte for supercapacitor application,” RSC Adv. 4(86),
+45647–45652 (2014).
+66D. Weingarth, A. Foelske-Schmitz, and R. Kötz, “Cycle versus voltage hold—
+Which is the better stability test for electrochemical double layer capacitors?,” J.
+Power Sources 225, 84–88 (2013).
+67K. S. Lee, M. S. Park, and J.-D. Kim, “Nitrogen doped activated carbon with
+nickel oxide for high specific capacitance as supercapacitor electrodes,” Colloids
+Surf., A 533, 323–329 (2017).
+68T. Kou et al. , “Recent advances in chemical methods for activating carbon
+and metal oxide based electrodes for supercapacitors,” J. Mater. Chem. A 5(33),
+17151–17173 (2017).
+69W. Sun et al. , “Hemp-derived activated carbons for supercapacitors,” Carbon
+103, 181–192 (2016).
+70M. Karnan et al. , “The fascinating supercapacitive performance of activated
+carbon electrodes with enhanced energy density in multifarious electrolytes,”
+Sustainable Energy Fuels 4(6), 3029–3041 (2020).
+71P. Kreczanik et al. , “Study of supercapacitor aging and lifetime estimation
+according to voltage, temperature, and RMS current,” IEEE Trans. Ind. Electron.
+61(9), 4895–4902 (2014).
+72G. Nikiforidis and W. A. Daoud, “Thermally modified graphite electrodes for
+the positive side of the zinc-cerium redox flow battery,” J. Electrochem. Soc.
+162(6), A809–A819 (2015).
+73G. Nikiforidis et al. , “Benchmarking the performance of electropolymerized
+poly(3,4-ethylenedioxythiophene) electrodes for neural interfacing,” Macromol.
+Biosci. 20(11), 2000215 (2020).
+74G. Nikiforidis et al. , “A self-standing organic supercapacitor to power bioelec-
+tronic devices,” ACS Appl. Energy Mater. 3(8), 7896–7907 (2020).
+75G.-Q. Zhang et al. , “Electrochemical characteristics and impedance spec-
+troscopy studies of nano-cobalt silicate hydroxide for supercapacitor,” J. Power
+Sources 161(1), 723–729 (2006).
+76E. Frackowiak, “Supercapacitors based on carbon materials and ionic liquids,”
+J. Braz. Chem. Soc. 17, 1074–1082 (2006).
+J. Chem. Phys. 154, 164708 (2021); doi: 10.1063/5.0048392 154, 164708-13
+Published under license by AIP Publishing 27 May 2025 07:25:27
+

@@ -1,0 +1,711 @@
+Contents lists available at ScienceDirect
+Journal of Power Sources
+journal homepage: www.elsevier.com/locate/jpowsour
+Electrical conductivity of solutions of lithium bis( ﬂuorosulfonyl)imide in
+mixed organic solvents and multi-objective solvent optimization for
+lithium-ion batteries
+Johannes Neuhaus, Esther Forte, Erik von Harbou∗, Hans Hasse
+Laboratory of Engineering Thermodynamics (LTD), University of Kaiserslautern, Erwin-Schrödinger Str. 44, D-67663, Kaiserslautern, Germany
+HIGHLIGHTS
+High electrical conductivity for mixtures of planar and cyclic carbonates.
+Multi-objective optimization for the rational design of electrolyte solutions.
+Cost and performance optimization under constraints.
+ARTICLE INFO
+Keywords:
+Lithium bis( ﬂuorosulfonyl)imide
+Lithium-ion batteryMulti-objective optimizationParetoElectrolyte solution
+LiFSIABSTRACT
+Lithium bis( ﬂuorosulfonyl)imide (LiFSI) is an interesting novel electrolyte for lithium-ion batteries. In the
+present work, the electrical conductivity of solutions of LiFSI in binary and ternary mixtures of the solvents
+dimethyl carbonate (DMC), ethylene carbonate (EC) and propylene carbonate (PC) was studied experimentallyfor concentrations of LiFSI up to 0.2 mol mol
+−1at ambient pressure and temperatures between 293 and 333 K.
+Information on the electrical conductivity of LiFSI in the pure solvents DMC, EC, and PC is available fromprevious work. An empirical correlation of the electrical conductivity σof the studied solutions of LiFSI is
+presented that describes the dependence of σon the LiFSI concentration, the solvent composition, and the
+temperature. Based on this correlation, a multi-objective optimization of the LiFSI concentration and the solvent
+composition was carried out with two con ﬂicting objectives relevant to the performance and costs of batteries:
+maximizing electrical conductivity and minimizing the amount of the expensive electrolyte LiFSI. The solubility
+limits of the ternary solvent system DMC-EC-PC were included in the optimization as constraints. The multi-
+objective optimization applied here, is shown to be useful for obtaining a rational basis for decision-making in
+the design of electrolyte solutions for batteries.
+1. Introduction
+Lithium-ion batteries (LiB) are well established for the safe and ef-
+ﬁcient storage of electrical energy and there is a continuously growing
+demand for both smaller and more powerful devices [ 1–3]. Advanced
+electrolyte solutions can contribute to the progress in the ﬁeld of LiB-
+technology [ 4–11].
+A promising new electrolyte for LiB is lithium bis( ﬂuorosulfonyl)
+imide (LiFSI). LiFSI has a higher electrical conductivity in organic sol-
+vents that are commonly used in LiB than the benchmark electrolyte
+LiPF 6[12]. Further, LiFSI has other advantages like a better stability
+regarding hydrolysis and lower aluminium corrosion [ 13–18].
+Commonly used solvents in LiB are dimethyl carbonate (DMC),ethylene carbonate (EC), and propylene carbonate (PC) [ 19]. We have
+recently presented a comprehensive study on physico-chemical prop-
+erties of LiFSI in these solvents, which includes data on the electricalconductivity [ 12]. However in that study, only pure solvents were in-
+vestigated. For solutions of LiFSI in solvent mixtures, up to now, onlyspotty data is available. Table 1 gives an overview of literature data on
+physico-chemical properties of solutions of LiFSI in solvent mixtures.
+In the present work, a systematic experimental study on the elec-
+trical conductivity of solutions of LiFSI in binary and ternary solventmixtures of DMC, EC, and PC, was carried out for concentrations of
+LiFSI up to 0.2 mol mol
+−1at ambient pressure and temperatures be-
+tween 293 and 333 K. Based on the new data and that from our previouswork [ 12], an empirical correlation of the dependence of the electrical
+https://doi.org/10.1016/j.jpowsour.2018.07.065
+Received 28 May 2018; Received in revised form 4 July 2018; Accepted 15 July 2018∗Corresponding author.
+E-mail address: erik.vonharbou@mv.uni-kl.de (E. von Harbou).Journal of Power Sources 398 (2018) 215–223
+Available online 23 July 2018
+0378-7753/ © 2018 Elsevier B.V. All rights reserved.
+T
+conductivity on the temperature and composition of the electrolyte
+solution was developed.
+The identi ﬁcation of an optimal composition of the electrolyte so-
+lution for LiB is a challenging task. The electrical conductivity and the
+costs of the electrolyte solution depend strongly on the concentration of
+the conductive salt (LiFSI). Furthermore, solid precipitation may occur
+at temperatures relevant for technical applications. Hence, there are
+multiple goals, which are con ﬂicting. We solve this multi-objective
+optimization problem by the calculation of so-called Pareto sets. APareto set is deﬁ ned as a set comprising all solutions in which an im-
+provement in any objective can only be achieved by accepting a declinein at least one other objective [ 23–26]. The con ﬂicting objectives that
+are considered here are the electrical conductivity that should be highand the LiFSI concentration that should be low, as LiFSI is expensive.
+The solubility limit of the ternary solvent system DMC-EC-PC is in-
+cluded in the optimization as a constraint. The liquid phase non-ide-
+alities are described by means of the NRTL model [ 27]. The NRTL
+model was parametrized in this work using experimental data of the
+solid-liquid equilibria of the binary solvent systems DMC-EC, DMC-PC,
+and EC-PC, reported by Ding et al. [ 28].
+The multi-objective optimization strategy applied here can be ex-
+tended to include more objectives and constraints. The present study
+provides an example that shows that multi-objective optimization is a
+powerful tool for optimizing battery electrolyte solutions.
+2. Electrical conductivity
+2.1. Chemicals and sample preparation
+Lithium bis( ﬂuorosulfonyl)imide (LiFSI,
+≥−0.999gg1) was supplied
+by Budan Process UG. Dimethyl carbonate (anhydrous, ≥−0.999gg1),
+ethylene carbonate (anhydrous,−0.99gg1), and propylene carbonate
+(anhydrous,−0.997gg1) were purchased from Sigma Aldrich. All che-
+micals were used as received. The water content of the pure compo-
+nents was determined by coulometric Karl-Fischer titration (Metrohm
+831 KF coulometer) and were found to be below 50 ⋅−−10 gg61for all
+solvents, and below 30 ⋅−−10 gg61for LiFSI. All chemicals were handled
+in an inert gas glove box (GS Glovebox Technik) that maintained an
+nitrogen atmosphere with a water content of less than ⋅−−210 gg61.A
+laboratory balance (Mettler-Toledo AG204) with an accuracy of
+±0.0001g according to the calibration protocol was used for the
+gravimetrical sample preparation. The total mass of each preparedsample was larger than
+30g. The samples were hermetically sealed in
+40 ml glass vials. The uncertainty of the mass fraction of the compo-
+nents is estimated to be ±−0.00015gg1.
+Some relevant physico-chemical properties of the employed solvents
+and LiFSI are shown in Table 2, wherein Mis the molar mass, Tnmpand
+Tnbpare the normal melting point and the normal boiling point, re-
+spectively, ρis the density, ηis the shear viscosity, Dis the self-di ﬀusion
+coeﬃcient and εis the dielectric constant.2.2. Method of measurement
+A conductivity meter (Mettler-Toledo Seven Multi equipped with an
+inLab 720 probe) was used for the measurements of the electricalconductivity. The measurements were carried out at ambient pressure.
+The conductivity meter was calibrated at 298.15 K using aqueous so-
+lutions of NaCl with a maximum concentration of NaCl of 0.3 mol l
+−1.
+The reference data were taken from Ref. [ 38]. The maximum relative
+deviation of an individual result from the calibration curve was 0.8%.
+That number is taken for the uncertainty of the measurement of the
+electrical conductivity. The temperature was controlled using a ther-
+mostat (Julabo F32 HE) and measured with the built-in thermometer
+provided by the instruments supplier which was calibrated in our la-
+boratory using a certi ﬁed standard. The uncertainty of the temperature
+measurement is ±0.1K. Before and after each set of measurements the
+apparatus was cleaned with toluene, water, and ethanol and ﬂushed
+with dry nitrogen.
+2.3. Correlation
+For correlating the electrical conductivity of the studied electrolyte
+solutions, a Taylor-series type expression shown in Eq. (1)was found to
+be suitable.
+∑∑ ∑ ⎛
+⎝⎞
+⎠=+ =∼
+−
+== ≠σxσ xxC kjmScm, (DMC,EC,PC)͠ ͠
+km
+kk
+km
+jkn
+kjk j1
+1LiFSI,
+1,
+(1)
+Theﬁrst term describes the normalized sum of the electrical con-
+ductivity of solutions of LiFSI in the pure solvents, wherein x͠kis the
+normalized mole fraction of solvent kthat are deﬁ ned in Eq. (2).
+=++xn
+nn n͠kk
+DMC EC PC (2)
+whereniis the mole number of substance i.
+The description of the electrical conductivity of solutions of LiFSI in
+the pure solvent kσkLiFSI, is adapted from our previous work and shown
+in Eq. (3).
+⎛⎝ ⎞⎠=+ + + +
+−σA A XA XA XA XmScmk
+kk k k kLiFSI,
+10, 1, LiFSI 2, LiFSI2
+3,LiFSI3
+4,LiFSI4
+(3)
+whereXLiFSIis the apparent molar loading of the solvent (mixture) with
+LiFSI.Table 1
+Overview of literature data on physico-chemical properties of solutions of LiFSI
+in organic solvents mixtures.
+Solvent (mixture)acLiFSI/M T/K Properties Reference
+DEC-EC (7:3) 1.0 253 –293 σ,η Takekawa et al. [ 20]
+DMC-EC (1:1, 9:1) 1.0 298 σ,η Uchida and Ishikawa [ 21]
+DMC-EC (1:1) 0.6–5.3 303 σ,η,ρ Wang et al. [ 18]
+DMC-EMC (3:7) 1.0 223 –323 σ Li et al. [ 22]
+EMC-EC (7:3) 1.0 253 –333 σ,η Han et al. [ 13]
+DMC-EMC-EC (2:3:5) 1.0 253 –323 σ Li et al. [ 22]
+σelectrical conductivity, ρdensity, ηshear viscosity.
+Abbr.: DEC: diethyl carbonate; DMC: dimethyl carbonate; EC: ethylene carbo-nate; EMC: ethyl-methyl carbonate.
+aVolume ratio.Table 2
+Overview of pure component physico-chemical properties of substances that
+were used in the present work. The numbers for ρ,η, and εfor DMC, EC, and PC
+refer to the liquid state at 313.15 K and ambient pressure.
+Property DMC EC PC LiFSI
+−M/gmol1 90.1 88.1 102.1 187.1
+T/Knmp 278.2a311.2a220.3a418.2k
+T/Knbp 363.15b517.15b513.15b
+−ρ/gcm3 1.0434c1.3216d1.1893e
+η/mPa s 0.4880f1.9000g1.9120e
+−−D/10 ms92 26.0h,*8.0h5.8h,*
+ε 3.2i89.7j61.4j
+References:a[28].b[29].c[30].d[31].e[32].f[33].g[34].h[35].i[36].j[37].
+k[13].
+*Measured at 303.15 K.J. Neuhaus et al. Journal of Power Sources 398 (2018) 215–223
+216
+=++Xn
+nn nLiFSILiFSI
+DMC EC PC (4)
+TheAik,are empirical temperature-dependent functions
+⎜⎟ =+ ⎛
+⎝⎞⎠ AabT
+Tik ik ik,,,
+0 (5)
+with i=(0, …,4).Tis the absolute temperature and =T273.15K0 .aik,
+andbik,are adjustable parameters reported in our previous work [ 12].
+The second term of Eq. (1)describes non-linear e ﬀects in the mixed
+solvents, wherein the Ckj,are the binary solvent mixture interaction
+parameters that depend on the LiFSI concentration as shown in Eq. (6):
+=++−CcX cX cXmScmkj
+kj kj kj,
+1,,0 L i F S I ,,1 LiFSI2
+,,2LiFSI3
+(6)
+wherein the parameters ckj,,0depend on temperature as given in Eq. (7).
+⎜⎟ =+ ⎛⎝⎞⎠ cc cT
+Tkj kj kj,,0 ,,0 1 ,,0 2
+0 (7)
+The parameters ckj,,1andckj,,2do not depend on temperature. The
+ckji,,with=i(01,02,1,2) are adjustable parameters.
+The adjustable parameters in the correlations presented above were
+determined from a ﬁt to the corresponding experimental data σiexp. The
+sum of the squared relative errors between the experimental data and
+the correlation =−eσ σσ() /jjiicorr exp expwas employed as objective func-
+tion. The optimization was carried out in Matlab (2016b) using the
+solver lsqnonlin .
+2.4. Results
+The experimental data, that were obtained in the present work for
+the electrical conductivity of solutions of LiFSI in binary and ternary
+solvents mixtures of DMC, EC, and PC are reported in Tables 3 and 4.
+The parameters of the correlation are reported in Table 5. For EC-PC
+only one parameter ( bEC,PC,01) is used, all other parameters from Eq. (6)
+were not signi ﬁcant and therefore set to zero. An additional parameter
+for the ternary solvent mixture DMC-EC-PC was not required.
+Fig. 1 shows a parity plot in which the experimental results for the
+electrical conductivity are compared with the results from the corre-
+lation. The data for the pure solvents from our previous study [ 12]i s
+included. The mean absolute deviation is 0.2 mS cm−1, the relative
+deviations are below 10%except for small values of σ. The deviations
+mainly result from the scattering of the experimental data. No sys-tematic trends were found.
+An example of results from the correlation is presented in Fig. 2 ,i t
+shows the electrical conductivity of solutions of LiFSI in DMC-EC-PC at
+298 K and a constant mole fraction of LiFSI of 0.05 mol mol
+−1as a
+function of the normalized mole fractions of the solvents. A triangulardiagram is used for representing the solvent composition in which the
+pure solvents are found on the corners, binary solvent mixtures on the
+sides, and ternary mixtures inside the triangle. The electrical con-
+ductivities in the solutions of LiFSI in the pure solvents (DMC, EC, PC)
+are (4.1, 6.4, 6.1) mS cm
+−1. For the binary solvent mixture EC-PC, the
+electrical conductivity is a linear function of the solvent composition.This is not astonishing as EC and PC are similar (see Table 2).
+In binary solutions of DMC-EC and DMC-PC, the electrical con-
+ductivity shows a strong non-linear dependence on the solvent com-
+position. In the solvent mixture, an important increase of the electrical
+conductivity compared to that of the pure solvents is observed, with
+maxima (11.1, 9.7) mS cm
+−1at a normalized mole fraction of DMC of
+about−0.45molmol1. The positive co-operative e ﬀects in these binary
+mixtures are related to the di ﬀerent structure of the two solvents.
+Planar carbonates like DMC have low viscosities, but the drawback of
+low relative permittivities. In contrast, cyclic carbonates like EC and PC
+have higher viscosity but much higher relative permittivities (see
+Table 2). When mixed, the bene ﬁcial properties of both groups, lowTable 3
+Electrical conductivity in the systems LiFSI-DMC-EC, LiFSI-DMC-PC, and LiFSI-
+EC-PC. Experimental results from the present work.
+T/K −x/molmolLiFSI1 −x/molmolDMC1 −σ/mScm1
+LiFSI-DMC-EC
+293.15 0.0617 0.4879 10.57
+0.1094 0.4212 10.26
+0.1714 0.3801 7.49
+313.15 0.0617 0.4879 14.21
+0.1094 0.4212 14.74
+0.1714 0.3801 12.08
+333.15 0.0617 0.4879 17.51
+0.1094 0.4212 19.61
+0.1714 0.3801 17.15
+LiFSI-DMC-PC
+293.15 0.0724 0.4591 9.77
+0.1325 0.4341 8.56
+0.1761 0.4095 6.15
+313.15 0.0724 0.4591 13.33
+0.1325 0.4341 12.670.1761 0.4095 9.98
+333.15 0.0724 0.4591 17.01
+0.1325 0.4341 17.060.1761 0.4095 14.35
+LiFSI-EC-PC
+293.15 0.0750 0.4662 6.39
+0.1240 0.4380 5.100.1719 0.4216 3.25
+313.15 0.0750 0.4662 9.76
+0.1240 0.4380 8.620.1719 0.4216 6.26
+333.15 0.0750 0.4662 13.55
+0.1240 0.4380 12.820.1719 0.4216 10.20
+Table 4
+Electrical conductivity in the system LiFSI-DMC-EC-PC. Experimental results
+from the present work.
+T/K −x/molmolLiFSI1 −x/molmolDMC1 −x/molmolEC1 −σ/mScm1
+293.15 0.0501 0.3181 0.3158 8.31
+0.0756 0.3083 0.3091 9.87
+0.1279 0.2881 0.2872 8.03
+0.1628 0.2757 0.2753 5.98
+313.15 0.0501 0.3181 0.3158 11.35
+0.0756 0.3083 0.3091 14.12
+0.1279 0.2881 0.2872 12.69
+0.1628 0.2757 0.2753 10.31
+333.15 0.0501 0.3181 0.3158 14.58
+0.0756 0.3083 0.3091 18.57
+0.1279 0.2881 0.2872 17.79
+0.1628 0.2757 0.2753 15.19
+Table 5Parameters of the correlation function Eq. (1)for the electrical conductivity in
+the system LiFSI-DMC-EC-PC.
+system ckj,,01 ckj,,0 2 ckj,,1 ckj,,2
+LiFSI-DMC-EC 15686.23 366.21 −15242.62 6440.98
+LiFSI-DMC-PC 19597.17 395.53 −33141.62 13708.82
+LiFSI-EC-PC 1.87 –– –J. Neuhaus et al. Journal of Power Sources 398 (2018) 215–223
+217
+viscosity and high relative permittivity, are combined synergistically,
+resulting in the observed maxima in the electrical conductivity. This
+ﬁnding is in line with ﬁndings in solutions of LiPF 6and LiClO 4in car-
+bonate solvent mixtures [ 39,40].
+For aﬁxed solvent composition, an increasing concentration of LiFSI
+ﬁrstly results in an increase of the electrical conductivity until a max-
+imum is reached. A further increase of the LiFSI concentration results in
+a decrease of the electrical conductivity. This behavior is well-known
+and related to the interplay of the number of ions and their mobility.
+Hence, for each solvent composition, a salt concentration can be
+found for which the electrical conductivity is maximal. This was done
+for solutions of LiFSI in mixtures of DMC, EC, and PC at 298 K. The
+result is presented in Fig. 3. In panel a) of Fig. 3, the maximal electricalconductivity is shown as a function of the solvent composition, in panel
+b) the corresponding LiFSI concentration is shown. Again, strong sy-
+nergistic e ﬀects are observed in the mixtures DMC-EC and DMC-PC. The
+overall maximum of the electrical conductivity (−12.8mScm1) is found
+in the binary solvent mixture DMC-EC. The corresponding number of
+the solvent mixture DMC-PC is−11.7mScm1. In both systems the
+maxima are observed for a normalized mole fraction of DMC of about
+−0.45molmol1. For ternary solvent mixtures no unexpected e ﬀects are
+observed. It is interesting to see that the maximal electrical conductivitydoes not correspond to a maximum in the LiFSI concentration (compare
+panels a) and b) of Fig. 3). On the contrary, for the solvent mixture
+DMC-EC, the maximal electrical conductivity is found for a remarkablylow salt concentration.
+3. Multi-objective optimization
+3.1. Method
+In the following, it is shown how multi-objective optimization can
+be used for designing the electrolyte solution for LiB. We only discuss
+an example here to illustrate the method. In practical applications other
+objectives, constraints, and design parameters could be relevant. In the
+present example, the decision space contains two con ﬂicting objectives
+corresponding to the performance and costs of the electrolyte solution:the electrical conductivity σ, which shall be maximal, and the LiFSI
+concentration, which shall be minimal (see Table 7). The design space
+comprises the composition of the solvent and the concentration of LiFSI
+as free design parameters, see Table 6. Here, the salt is always LiFSI and
+the mole fraction of LiFSI is below 0.2 mol mol
+−1. The solvent con-
+stituents are DMC, EC, and PC, pure solvents and all mixtures are ad-
+missible. Further, the temperature Tis set as constant in the design
+space. Di ﬀerent temperatures are chosen from the range between 273
+and 333 K. The optimization is carried out individually for each tem-
+perature, and the results are then combined in the decision process. Aconstraint is introduced that requires that no solid precipiation occurs.
+For applying, this constraint the solid-liquid equilibrium in the salt-free
+solvent system DMC-EC-PC is modeled and used. As adding salt leads to
+a freezing point depression, this corresponds to a conservative estimate.
+A detailed description of the modeling is given in Appendix B .
+The multi-objective optimization problem was solved with the ε-
+constraint method. The calculations were carried out in Matlab (2016)
+using the solver fmincon . The ε-constraint method is described in
+detail in the work of Finlayson et al. [ 41]. In this method, the multi-
+objective optimization problem is reformulated to obtain a series of
+single-objective optimization problems. For the present problem, it can
+be written as:
+≤
+≥σx x T st x ε
+TT xmax ( , , ) . .
+(jj
+jfLiFSI solv LiFSI,
+solv) (8)
+where /DoubleCapN∈+j .xsolvis the vector of the solvent concentrations
+xx(,) DMC PC .Txf
+jsolv,is the normal melting temperature at xsolv.εjis the
+constraint of the second objective: xminLiFSI(cf.Table 7 ). For each
+single-objective optimization problem a solution σxx T(,, ) LiFSI solv is
+obtained. Each of these solutions is a point of the Pareto set and for eachof these points also the composition of the solvent is known.
+In the decision process the best compromise between the con ﬂicting
+objectives has to be chosen. In the present case, a solvent composition
+and a salt concentration have to be selected. A strategy to do this based
+on the information from the Pareto sets for the individual temperatures
+is described below. Also that strategy is not unique, it is just an ex-
+ample. More details are given in Appendix A .
+Fig. 1. Parity plot of the electrical conductivity of solutions of LiFSI in the pure
+solvents (DMC, EC, PC), binary (DMC-EC, DMC-PC, EC-PC), and ternary solvent
+mixtures (DMC-EC-PC) at temperatures between 273.15 and 333.15 K and mole
+fractions of LiFSI up to−0.2molmol1. Experimental data from the present work
+and from a previous study on the pure solvents [ 12] are compared to results
+from the correlation developed in the present work.
+Fig. 2. Results from the correlation of experimental data developed in the
+present work. Electrical conductivity of solutions of LiFSI in mixtures of DMC-EC-PC at 298 K and a constant mole fraction of LiFSI of
+−0.05molmol1.J. Neuhaus et al. Journal of Power Sources 398 (2018) 215–223
+218
+3.2. Results
+Fig. 4 depicts the decision space of the multi-objective optimization
+problem described above. Each curve in Fig. 4 represents a Pareto set
+for a di ﬀerent temperature. Symbols on the Pareto sets represent themaxima (squares), and the chosen best compromises (diamonds). They
+were obtained as described in more detail in Appendix A following the
+idea that a certain decline in the electrical conductivity is acceptable ifthe amount of LiFSI which is needed can be reduced substantially. For
+each of these best compromises not only the salt concentration is dif-
+ferent but also the solvent composition. Based on the information of the
+Pareto sets a ﬁnal optimization was performed (see Appendix A )t o
+obtain a single electrolyte solution (
+xx,LiFSI sol v) that minimizes the
+deviations between the chosen best compromises and the ﬁnal solution
+over the complete temperature range of interest; here, 273 –333 K. The
+circles represent the electrolyte solution obtained by the ﬁnal optimi-
+zation. For this solution, both salt concentration and solvent composi-tion are ﬁxed. Numerical values of the solutions, which are represented
+Fig. 3. Results from the correlation of experimental
+data developed in the present work. Electrical con-
+ductivity of solutions of LiFSI in mixtures of DMC-EC-PC at 298 K: for a given solvent composition,
+there is a certain concentration of LiFSI for which the
+electrical conductivity is maximal. Panel a) showsthe maximal electrical conductivity, panel b) the
+corresponding concentration of LiFSI.
+Table 6
+Design parameters of the multi-objective optimization.
+Free design parameter Range
+xLiFSI [0.0 mol mol−1, 0.2 mol mol−1]
+xDMC [0.0 mol mol−1, 1.0 mol mol−1]
+xPC [0.0 mol mol−1, 1.0 mol mol−1]
+T [273.15 K, 333.15 K]
+Table 7
+Objectives of the multi-objective optimization.
+Objective Symbol Goal
+Electrical conductivity σ Maximize
+Mole fraction of LiFSI xLiFSI Minimize
+Fig. 4. Decision space of the two con ﬂicting objectives: maximizing the elec-
+trical conductivity and minimizing the mole fraction of LiFSI for di ﬀerent
+temperatures. The solid lines represent the Pareto set for the given temperature.
+Symbols on the Pareto sets represent the maxima (squares) and the chosen best
+compromises (diamonds). The circles represent the ﬁnal solution and are un-
+derlaid with a dash-line to indicate the constant mole fraction of LiFSI.Table 8
+Overview of the numerical values of the composition and electrical conductivityfor the maxima and the chosen best compromises on the Pareto-sets, and the
+ﬁnal solution.
+T/KxLiFSI /
+mol mol−1xDMC/
+mol mol−1xPC/
+mol mol−1σ/m S c m−1cLiFSIa/
+mol l−1
+Pareto maxima
+273.15 0.0717 0.5423 0.0220 8.84 0.99
+283.15 0.0745 0.4843 0.0000 10.41 1.04293.15 0.0790 0.4646 0.0000 12.00 1.10303.15 0.0835 0.4464 0.0000 13.68 1.15313.15 0.0883 0.4297 0.0000 15.46 1.21323.15 0.0933 0.4144 0.0000 17.33 1.27333.15 0.0989 0.4006 0.0000 19.29 1.33
+Chosen best compromises
+273.15 0.0532 0.5221 0.0428 8.28 0.73
+283.15 0.0549 0.4710 0.0000 9.74 0.77
+293.15 0.0568 0.4413 0.0000 11.16 0.79
+303.15 0.0588 0.4211 0.0000 12.65 0.81313.15 0.0607 0.4023 0.0000 14.21 0.83323.15 0.0625 0.3848 0.0000 15.82 0.85333.15 0.0641 0.3685 0.0000 17.47 0.87
+Final solution
+273.15 8.18 0.96
+283.15 9.70 0.95293.15 11.23 0.94303.15 0.0685 0.3637 0.1488 12.76 0.93
+313.15 14.29 0.92
+323.15 15.82 0.91333.15 17.34 0.90
+aMolarities of LiFSI in mixtures of DMC, EC, and PC calculated with Eq. (12).
+For further details see Appendix 4.2 .J. Neuhaus et al. Journal of Power Sources 398 (2018) 215–223
+219
+by symbols in Fig. 4, are reported in Table 8. Numerical values of each
+of the solutions of the Pareto sets in the studied temperature range are
+reported in Tab. S1 in the Supporting Information.
+The trade-o ﬀbetween the two objectives can be seen in the shape of
+the Pareto sets: for an increase in the electrical conductivity an increase
+in the concentration of conductive salt (LiFSI) has to be accepted. There
+is a concentration at which there is no further con ﬂict: a further in-
+crease of the mole fraction of LiFSI leads to a decrease in the electricalconductivity and thus, this range of solutions is not Pareto-optimal. For
+increasing temperature, the maximum of the electrical conductivity
+increases strongly. In the studied temperature range from 273 to 333 K
+the electrical conductivity rises from 8.8 to 19.3 mS cm
+−1. The mole
+fraction of LiFSI at the maxima of the electrical conductivity shifts from0.07 to 0.10 mol mol
+−1in the studied temperature range.
+Table 8 shows that for temperatures between 283 and 333 K all
+maxima as well as all best compromises on the Pareto sets are located in
+the binary solvent mixture DMC-EC. Only for 273 K an addition of PC is
+required to decrease the melting temperature of the solution. Accord-
+ingly, also the solvent, which is ﬁnally chosen, contains PC. Further, as
+expected, an increase in the concentration of LiFSI has to be accepted,compared to the concentration of LiFSI of the best compromises of the
+individual Pareto-sets. The mean relative deviation in the electricalconductivity of the chosen best compromises for each isotherm and theﬁnal result is below 0.5 %.
+4. Conclusions
+In the present work, the electrical conductivity of solutions of li-
+thium bis( ﬂuorosulfonyl)imide (LiFSI) in binary and ternary solvent
+mixtures of dimethyl carbonate (DMC), ethylene carbonate (EC) andpropylene carbonate (PC) were studied experimentally at temperatures
+between 293 and 333 K, at ambient pressure and concentrations of
+LiFSI up to 0.2 mol mol
+−1. A correlation of the experimental data is
+provided. A multi-objective optimization strategy is presented to ﬁnd
+electrolyte solutions of an optimal composition for the con ﬂicting ob-
+jectives: maximizing electrical conductivity and minimizing conductivesalt (LiFSI) content. These objectives can be seen as representatives of
+the aims: maximization of performance and reduction costs of the LiB,
+respectively. The solubility limits of the ternary solvent system DMC-
+EC-PC were included in the optimization as constraints. The multi-ob-
+jective optimization strategy applied here can easily be extended to
+include more objectives and constraints, and is thus a powerful tool for
+the rational optimization of battery electrolyte solutions.
+Supplementary data
+Supplementary data related to this article can be found at https://doi.org/10.1016/j.jpowsour.2018.07.065 .
+Appendix A. Multi-objective optimization
+In the decision process, the best compromise between the con ﬂicting objectives has to be chosen. Here, we de ﬁned a derivative based weight:
+=
+=∂∂
+→σσ x x T(,, )
+σ
+σx
+xσ
+σx
+x*
+LiFSI*
+solv
+1
+4
+0LiFSI
+LiFSI* LiFSI
+LiFSI (9)
+where we have chosen that an addition of salt is reasonable until the response in the electrical conductivity reaches 25% of its maximum response.
+With the information of the identi ﬁed best compromises, a ﬁnal optimization is formulated as follows:
+∑ =−
+∈xσ xxTσx x T a r g m i n ( , ,) ( , ,)
+x ii iii
+[0,1]LiFSI solv LiFSI,*
+solv,
+(10)
+where=…i(273,283, ,333)K . The solution of this ﬁnal optimization leads to a single electrolyte solution ( =xxx(,)LiFSI solv ) that minimizes the
+deterioration in the electrical conductivity over the complete temperature range of interest; here, 273 –333 K. The obtained electrolyte solution
+remains liquid over the temperature range, which is assured by the constraint introduced (see Eq. (8)). Results of this optimization strategy are
+shown in Section 3.2.
+Appendix B. Solid-liquid equilibrium
+4.1. Correlation
+For the description of the solid-liquid equilibria in the binary solvent systems DMC-EC, DCM-PC, and EC-PC, Eq. (11) wasﬁtted to experimental
+data from Ding et al. [ 28]. It is assumed that the solid phases which are formed contain only a pure solvent. Then, Eq. (11) describes implicitly the
+dependence of the liquidus line (solubility limit) on the temperature and the composition of the mixture:
+⎜⎟⎛
+⎝−⎞⎠+=h
+RTT
+TxγΔ1l n ( ) 0
+if
+ifif
+ii(11)
+where Ris the universal gas constant. TifandhΔifare the normal melting temperature and the enthalpy of fusion of the pure component i(cf.
+Table 2).xiandγiare the mole fraction and the activity coe ﬃcient of component iin the liquid phase. The dependence of the activity coe ﬃcient on
+the temperature and composition is described with the NRTL model [ 27,42].The solubility limit (liquidus surface) in the ternary system DMC-EC-PC
+is obtained by solving Eq. (11) for each component i. For a given composition xthe solution yield three di ﬀerent temperatures Tixf
+,with
+=i(DMC, EC, PC) of which the largest one is that of the solubility limit and the corresponding iindicates which solvent precipitates for the
+chosenx.
+The adjustable parameters in the correlations presented above were determined from a ﬁt to the corresponding experimental activity coe ﬃcients
+γiexp. The sum of the squared relative errors between the experimental data and the correlation ⎜⎟=⎛
+⎝−⎞⎠eγ γγ /
+jji icorr exp ex pwas employed as objective
+function. The optimization was carried out in Matlab (2016b) using the solver lsqnonlin .J. Neuhaus et al. Journal of Power Sources 398 (2018) 215–223
+220
+4.2. Results
+The experimental data of Ding et al. [ 28] and the corresponding NRTL-model ﬁts from this work are shown in Fig. B1 . The parameters of the
+NRTL-model are reported in Table B1 . The correlations describe the experimental data well in all of the three systems. The mean absolute deviation
+between correlation and the experimental data for (DMC-EC, DMC-PC, EC-PC) are (0.5, 0.3, 2.1) K. The calculated values are well within the
+experimental uncertainty, which is to be expected for di ﬀerential scanning calorimetry (DSC) that Ding et al. employed for their measurements.
+By means of the binary interaction parameters of the NRTL-model (cf. Table B1 ) obtained by experimental data of the solid-liquid equilibria in
+the binary systems, the activity of the single solvents in the ternary system DMC-EC-PC can be predicted. Thus, the liquidus area in the ternary system
+DMC-EC-PC can be calculated. The resulting liquidus-surface, which was used for de ﬁning the inequality constraint in the multi-objective opti-
+mization, is depicted in Fig. S1 .
+J. Neuhaus et al. Journal of Power Sources 398 (2018) 215–223
+221
+Fig. B1. Solid-liquid equilibrium in the binary solvent systems a) DMC-EC, b) DMC-PC, and c) EC-PC. Symbols: Experimental data from Ref. [ 28]. Solid Lines: NRTL-
+ﬁts of Eq. (11) with parameters from Table B1 .
+Table B1
+Parameters of the NRTL model [ 27] of the solid-liquid equilibria in the binary carbonate systems DMC-EC, DMC-PC,
+and EC-PC. Based on the experimental data taken from Ref. [ 28].τijdeﬁned as follows: =τijbij
+T
+K.αis 0.3 for all systems.
+Component i DMC DMC EC
+Component j EC PC PC
+b/Kij 685.73 929.09 213.31
+b/Kji −207.31 −408.36 −286.81
+Appendix C. Molarity of LiFSI in mixtures of DMC, EC, and PC
+For the calculation of the molarity of LiFSI in mixtures of DMC, EC, and PC a regular mixing rule is used, see Eq. (12). In that mixing rule, it is
+assumed that no mixed-solvent e ﬀects are present, i.e. excess volumina. The molarity of LiFSI in the mixed solvent is calculated from the molarities of
+LiFSI in the pure solvents DMC, EC, and PC for which data on the densities is available from our previous work [ 12]. Then, Eq. (12) describes
+implicitly the dependence of the molarity of mixture on the temperature and the composition of the mixture:
+∑ ⎛
+⎝⎞
+⎠==−cxc imollwith (DMC,EC,PC)͠
+iiiLiFSI
+1LiFSI,
+(12)
+wherex͠iis the normalized mole fraction of solvent ithat is de ﬁned in Eq. (13).
+=++xn
+nn n͠ii
+DMC EC PC (13)
+TheciLiFSI, are the molarities of LiFSI in the pure solvents ithat can be calculated from Eq. (14).
+⎛⎝⎞⎠=×−c xρ
+M moll 1000i ii
+iLiFSI,
+1LiFSI,
+(14)
+whereρiis the speci ﬁc density taken from Ref. [ 12],Miis the molar mass of mixture and xiLiFSI, is the mole fraction of LiFSI in the pure solvent i.
+References
+[1] B. Scrosati, J. Garche, Lithium batteries: status, prospects and future, J. Power
+Sources 195 (9) (2010) 2419 –2430, https://doi.org/10.1016/j.jpowsour.2009.11.
+048.
+[2]A. Thielmann, A. Sauer, M. Wietschel, Gesamt-roadmap Lithium-ionen-batterien
+2030, Tech. Rep, Fraunhofer-Institut für System- und Innovationsforschung ISI,
+Karlsruhe, 2015 .
+[3]T. Stocker, D. Qin, G.-K. Plattner, M. Tignor, S. Allen, J. Boschung, A. Nauels, Y. Xia,V. Bex, P. Midgley, IPCC, 2013: Climate Change 2013: the Physical Science Basis.Contribution of Working Group I to the Fifth Assessment Report of the
+Intergovernmental Panel on Climate Change, Tech. Rep, Cambridge University
+Press, Cambridge, United Kingdom and New York, NY, USA, 2013 .
+[4]J.-M. Tarascon, M. Armand, Issues and challenges facing rechargeable lithiumbatteries, Materials for Sustainable Energy: a Collection of Peer-reviewed Researchand Review Articles from Nature Publishing Group, World Scienti ﬁc, 2011, pp.
+171 –179.
+[5]Y. Nishi, Lithium ion secondary batteries; past 10 years and the future, J. Power
+Sources 100 (1) (2001) 101 –106.
+[6] H. Ota, K. Shima, M. Ue, J.-I. Yamaki, E ﬀect of vinylene carbonate as additive to
+electrolyte for lithium metal anode, Electrochim. Acta 49 (4) (2004) 565 –572,
+https://doi.org/10.1016/j.electacta.2003.09.010 .
+[7] S.S. Zhang, A review on electrolyte additives for lithium-ion batteries, J. Power
+Sources 162 (2) (2006) 1379 –1394, https://doi.org/10.1016/j.jpowsour.2006.07.
+074.
+[8]G.E. Blomgren, Electrolytes for advanced batteries, J. Power Sources 81 (1999)
+112 –118.
+[9] G.E. Blomgren, Liquid electrolytes for lithium and lithium-ion batteries, J. Power
+Sources 119121 (2003) 326 –329, https://doi.org/10.1016/S0378-7753(03)
+00147-2 .
+[10] C.L. Berhaut, P. Porion, L. Timperman, G. Schmidt, D. Lemordant, M. Anouti, Litdi
+as electrolyte salt for li-ion batteries: transport properties in ec/dmc, Electrochim.Acta 180 (2015) 778 –787https://doi.org/10.1016/j.electacta.2015.08.165 .
+[11] G.E. Blomgren, The development and future of lithium ion batteries, J.
+Electrochem. Soc. 164 (1) (2017) A5019 –A5025, https://doi.org/10.1149/2.
+0251701jes .
+[12] J. Neuhaus, E. von Harbou, H. Hasse, Physico-chemical properties of solutions of
+lithium bis( ﬂuorosulfonyl)imide (LiFSI) in dimethyl carbonate, ethylene carbonate,
+and propylene carbonate, J. Power Sources 394 (2018) 148 –159, https://doi.org/
+10.1016/j.jpowsour.2018.05.038 .[13] H.-B. Han, S.-S. Zhou, D.-J. Zhang, S.-W. Feng, L.-F. Li, K. Liu, W.-F. Feng, J. Nie,
+H. Li, X.-J. Huang, M. Armand, Z.-B. Zhou, Lithium bis( ﬂuorosulfonyl)imide (LiFSI)
+as conducting salt for nonaqueous liquid electrolytes for lithium-ion batteries:physicochemical and electrochemical properties, J. Power Sources 196 (7) (2011)
+3623 –3632, https://doi.org/10.1016/j.jpowsour.2010.12.040 .
+[14] S.-D. Han, O. Borodin, D.M. Seo, Z.-B. Zhou, W.A. Henderson, Electrolyte solvation
+and ionic association V. Acetonitrile-lithium bis ( ﬂuorosulfonyl) imide (LiFSI)
+mixtures, J. Electrochem. Soc. 161 (14) (2014) A2042 –A2053 .
+[15]
+S. Lux, I. Lucas, E. Pollak, S. Passerini, M. Winter, R. Kostecki, The mechanism of HF
+formation in LiPF 6based organic carbonate electrolytes, Electrochem. Commun. 14
+(1) (2012) 47 –50,https://doi.org/10.1016/j.elecom.2011.10.026 .
+[16] G.G. Eshetu, S. Grugeon, G. Gachot, D. Mathiron, M. Armand, S. Laruelle, LiFSI vs.
+LiPF 6electrolytes in contact with lithiated graphite: comparing thermal stabilities
+and identi ﬁcation of speciﬁ c SEI-reinforcing additives, Electrochim. Acta 102
+(2013) 133 –141, https://doi.org/10.1016/j.electacta.2013.03.171 .
+[17] C. Forestier, S. Grugeon, C. Davoisne, A. Lecocq, G. Marlair, M. Armand, L. Sannier,
+S. Laruelle, Graphite electrode thermal behavior and solid electrolyte interphase
+investigations: role of state-of-the-art binders, carbonate additives and lithium bis(ﬂuorosulfonyl)imide salt, J. Power Sources 330 (2016) 186 –194, https://doi.org/
+10.1016/j.jpowsour.2016.09.005 .
+[18] J. Wang, Y. Yamada, K. Sodeyama, C.H. Chiang, Y. Tateyama, A. Yamada,
+Superconcentrated electrolytes for a high-voltage lithium-ion battery, Nat.Commun. 7 (2016) 12032, https://doi.org/10.1038/ncomms12032 .
+[19] K. Xu, Nonaqueous liquid electrolytes for lithium-based rechargeable batteries,
+Chem. Rev. 104 (10) (2004) 4303 –4418, https://doi.org/10.1021/cr030203g .
+[20] T. Takekawa, K. Kamiguchi, H. Imai, M. Hatano, Physicochemical and electro-
+chemical properties of the organic solvent electrolyte with lithium bis( ﬂuor-
+osulfonyl)imide (LiFSI) as lithium-ion conducting salt for lithium-ion batteries, ECS
+Transactions 64 (24) (2015) 11 –16,https://doi.org/10.1149/06424.0011ecst .
+[21] S. Uchida, M. Ishikawa, Lithium bis( ﬂuorosulfonyl)imide based low ethylene car-
+bonate content electrolyte with unusual solvation state, J. Power Sources 359(2017) 480 –486, https://doi.org/10.1016/j.jpowsour.2017.05.090 .
+[22] L. Li, S. Zhou, H. Han, H. Li, J. Nie, M. Armand, Z. Zhou, X. Huang, Transport and
+electrochemical properties and spectral features of non-aqueous electrolytes con-
+taining LiFSI in linear carbonate solvents, J. Electrochem. Soc. 158 (2) (2011)
+A74 –A82, https://doi.org/10.1149/1.3514705 .
+[23] M. Bortz, J. Burger, N. Asprion, S. Blagov, R. Böttcher, U. Nowak, A. Scheithauer,
+R. Welke, K.-H. Küfer, H. Hasse, Multi-criteria optimization in chemical processdesign and decision support by navigation on Pareto sets, Comput. Chem. Eng. 60
+(2014) 354 –363, https://doi.org/10.1016/j.compchemeng.2013.09.015 .
+[24] J. Burger, N. Asprion, S. Blagov, R. Böttcher, U. Nowak, M. Bortz, R. Welke, K.-J. Neuhaus et al.
+Journal of Power Sources 398 (2018) 215–223
+222
+H. Küfer, H. Hasse, Multi-objective optimization and decision support in process
+engineering - implementation and application, Chem. Ing. Tech. 86 (7) (2014)
+1065 –1072, https://doi.org/10.1002/cite.201400008 .
+[25] N. Asprion, S. Blagov, O. Ryll, R. Welke, A. Winterfeld, A. Dittel, M. Bortz, K.-
+H. Küfer, J. Burger, A. Scheithauer, H. Hasse, Decision support for process devel-
+opment in the chemical industry, Chemical Engineering Transaction 24 (2011)
+301 –306, https://doi.org/10.3303/CET1124051 .
+[26] A. Hugo, C. Ciumei, A. Buxton, E.N. Pistikopoulos, Environmental impact mini-
+mization through material substitution: a multi-objective optimization approach,Green Chem. 6 (8) (2004) 407, https://doi.org/10.1039/b401868k .
+[27] H. Renon, J.M. Prausnitz, Local compositions in thermodynamic excess functions
+for liquid mixtures, AIChE J. 14 (1) (1968) 135 –144, https://doi.org/10.1002/aic.
+690140124 .
+[28] M.S. Ding, Liquid-solid phase equilibria and thermodynamic modeling for binary
+organic carbonates, J. Chem. Eng. Data 49 (2) (2004) 276 –282, https://doi.org/10.
+1021/je034134e .
+[29] O. Borodin, G.D. Smith, Quantum chemistry and molecular dynamics simulation
+study of dimethyl carbonate: ethylene carbonate electrolytes doped with LiPF
+6,J .
+Phys. Chem. B 113 (6) (2009) 1763 –1776, https://doi.org/10.1021/jp809614h .
+[30] R. Francesconi, F. Comelli, Vapor-liquid equilibria, excess molar enthalpies, and
+excess molar volumes of dimethyl carbonate + 1,2-epoxybutane at 288.15, 298.15,or 313.15 K, J. Chem. Eng. Data 41 (4) (1996) 736 –740, https://doi.org/10.1021/
+je950298m .
+[31] P.T. Thompson, B. Fisher, R.H. Wood, Viscosities of solutions of electrolytes and
+non-electrolytes in ethylene carbonate at 40
+°C, J. Solut. Chem. 11 (1) (1982) 1 –15,
+https://doi.org/10.1007/BF00664330 .
+[32] J. Barthel, H.-J. Gores, P. Carlier, F. Feuerlein, M. Utz, The temperature dependence
+of the properties of electrolyte solutions. V. Determination of the glass transitiontemperature and comparison of the temperature coe ﬃcients of electrolyte con-
+ductance and solvent viscosity of propylene carbonate solutions, Ber. Bunsen Ges.Phys. Chem. 87 (5) (1983) 436 –443, https://doi.org/10.1002/bbpc.19830870516 .
+[33] A. Rodriguez, A.B. Pereiro, J. Canosa, J. Tojo, Dynamic viscosities of the ternaryliquid mixtures (dimethyl carbonate + methanol + ethanol) and (dimethyl car-
+bonate + methanol + hexane) at several temperatures, J. Chem. Therm. 38 (5)
+(2006) 505 –519, https://doi.org/10.1016/j.jct.2005.07.008 .
+[34] S.-I. Tobishima, K. Hayashi, K.-I. Saito, J.-I. Yamaki, Ethylene carbonate-based
+ternary mixed solvent electrolytes for rechargeable lithium batteries, Electrochim.
+Acta 40 (5) (1995) 537 –544, https://doi.org/10.1016/0013-4686(95)00004-X .
+[35] K. Hayamizu, Y. Aihara, S. Arai, C.G. Martinez, Pulse-gradient spin-echo
+1H,7Li,
+and19F NMR di ﬀusion and ionic conductivity measurements of 14 organic elec-
+trolytes containing LiN(SO 2CF3)2, J. Phys. Chem. B 103 (3) (1999) 519 –524,
+https://doi.org/10.1021/jp9825664 .
+[36] N. Nanbu, M. Takehara, S. Watanabe, M. Ue, Y. Sasaki, Polar e ﬀect of successive
+ﬂuorination of dimethyl carbonate on physical properties, Bull. Chem. Soc. Jpn. 80
+(7) (2007) 1302 –1306 .
+[37] R. Payne, I.E. Theodorou, Dielectric properties and relaxation in ethylene carbonate
+and propylene carbonate, J. Phys. Chem. 76 (20) (1972) 2892 –2900 .
+[38] J.C. Wadsworth, The statistical description of precision conductivity data for aqu-
+eous sodium chloride, J. Solut. Chem. 41 (4) (2012) 715 –729, https://doi.org/10.
+1007/s10953-012-9823-6 .
+[39] O. Borodin, M. Olguin, P. Ganesh, P.R.C. Kent, J.L. Allen, W.A. Henderson,
+Competitive lithium solvation of linear and cyclic carbonates from quantum
+chemistry, Phys. Chem. Chem. Phys. 18 (1) (2016) 164 –175, https://doi.org/10.
+1039/C5CP05121E .
+[40] T. Li, P.B. Balbuena, Theoretical studies of lithium perchlorate in ethylene carbo-
+nate, propylene carbonate, and their mixtures, J. Electrochem. Soc. 146 (10) (1999)3613 –3622 doi:S0013-4651(99)03-062-1 .
+[41] B.A. Finlayson, L.T. Biegler, I.E. Grossmann, K.-H. Küfer, M. Bortz, Mathematics in
+chemical engineering, Ullmann's Encyclopedia of Industrial Chemistry, Wiley-VCH
+Verlag GmbH & Co. KGaA, 2000, pp. 1 –161, , https://doi.org/10.1002/14356007.
+b01_01.pub3 .
+[42] J.M. Prausnitz, R.N. Lichtenthaler, E.G. de Azevedo, Molecular Thermodynamics of
+Fluid-phase Equilibria, third ed. Edition, Prentice-Hall Inc., Englewood Cli ﬀs, New
+Jersey, 1999 (bibtex: prausnitz) .J. Neuhaus et al.
+Journal of Power Sources 398 (2018) 215–223
+223

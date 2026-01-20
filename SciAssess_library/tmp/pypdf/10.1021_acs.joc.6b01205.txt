@@ -1,0 +1,2520 @@
+Subscriber access provided by Northern Illinois University
+The Journal of Organic Chemistry is published by the American Chemical Society.
+1155 Sixteenth Street N.W., Washington, DC 20036
+Published by American Chemical Society. Copyright © American Chemical Society.
+However, no copyright claim is made to original U.S. Government works, or works
+produced by employees of any Commonwealth realm Crown government in the course
+of their duties.Article
+Scope and limitations of typical copper-free bioorthogonal reactions with
+DNA: Reactive 2’-deoxyuridine triphosphates for postsynthetic labeling
+Marcus Merkel, Stefanie Arndt, Damian Ploschik, Gergely B
+Cserép, Ulrike Wenge, Peter Kele, and Hans-Achim Wagenknecht
+J. Org. Chem. , Just Accepted Manuscript  • DOI: 10.1021/acs.joc.6b01205 • Publication Date (Web): 11 Aug 2016
+Downloaded from http://pubs.acs.org on August 17, 2016
+Just Accepted
+“Just Accepted” manuscripts have been peer-reviewed and accepted for publication. They are posted
+online prior to technical editing, formatting for publication and author proofing. The American Chemical
+Society provides “Just Accepted” as a free service to the research community to expedite the
+dissemination of scientific material as soon as possible after acceptance. “Just Accepted” manuscripts
+appear in full in PDF format accompanied by an HTML abstract. “Just Accepted” manuscripts have been
+fully peer reviewed, but should not be considered the official version of record. They are accessible to all
+readers and citable by the Digital Object Identifier (DOI®). “Just Accepted” is an optional service offered
+to authors. Therefore, the “Just Accepted” Web site may not include all articles that will be published
+in the journal. After a manuscript is technically edited and formatted, it will be removed from the “Just
+Accepted” Web site and published as an ASAP article. Note that technical editing may introduce minor
+changes to the manuscript text and/or graphics which could affect content, and all legal disclaimers
+and ethical guidelines that apply to the journal pertain. ACS cannot be held responsible for errors
+or consequences arising from the use of information contained in these “Just Accepted” manuscripts.
+1 
+ Scope and limitations of typical copper-free bioorthogonal react ions with DNA: 
+Reactive 2’-deoxyuridine triphosphates for postsynthetic labeling 
+ 
+Marcus Merkel, a Stefanie Arndt, a Damian Ploschik, a Gergely B. Cserép, b Ulrike Wenge, a 
+Péter Kele b and HansFAchim Wagenknecht* a 
+ 
+aInstitute of Organic Chemistry, Karlsruhe Institute of Technology (K IT), FritzFHaberFWeg 6, 
+76131 Karlsruhe, Germany. EFmail: Wagenknecht@kit.edu  
+bChemical Biology Research Group, Institute of Organic Chemistry, Res earch Centre for 
+Natural Sciences, Hungarian Academy of Sciences. Magyar tudósok krt. 2, HF 1117, 
+Budapest, Hungary.  
+ 
+Abstract 
+Four triphosphates of 2’Fdeoxyuridine were synthesized by organicFchemical me thods 
+which carried the following bioorthogonally reactive groups: Two tri phosphates with 
+tetrazines and one with a cyclopropene moiety were designed for DielsFAlder reactions  with 
+inverse electron demand, and one triphosphate with a tetrazole core  for the “photoclick” 
+cycloaddition. These triphosphates were not only successfully applied for oligonucleot ide 
+preparation by standard DNA polymerases, including Hemo KlenTaq, Vent and Deep Vent , 
+but also bypassed to full length primer extension products. Fluorescent labeling of the primer 
+extension products was achieved by fluorophores with reactive counterparts and analyz ed by 
+PAGE mobility shifts. The tetrazineFoligonucleotide conjugates were react ed with 
+carboxymethylmonobenzocyclooctyneF and bicyclononyneFmodified fluorophores. The yie ld 
+of these postsynthetic reactions could significantly be improved by a more stable, but still 
+reactive nicotinic acidFderived tetrazine and by changing the key experimental  conditions, 
+mainly the pH of 7.2 and temperature of 45F55 °C.  The cyclopropeneFoligonuc leotide 
+conjugate could be successfully labeled with a tetrazineFmodified rhodam ine in very good 
+yields. The “photoclick” cycloaddition between tetrazoleFoligonucleotide conjugates  and a 
+maleimideFmodified dye worked quantitatively. The combination of primer ex tension, bypass 
+and biorthogonal modification works also for dual and triple labeling using the cyclopropene F
+modified 2’Fdeoxyuridine triphosphate. 
+  Page 1 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+2 
+ Introduction 
+Bioorthogonal modifications of biopolymers with fluorescent probes considerably 
+facilitate the understanding of cellular processes e.g. glycosylation of cel l membranes. 1,2  
+Imaging biological events at the molecular level, nowadays called “molecular im aging”, 3 
+offers unique insights into the functioning of biological systems in liv ing cells. The chemistry 
+for attachment of fluorescent labels onto biomolecules in general, 4  and nucleic acids in 
+particular, 5 is therefore of utmost importance in many applications of biological i maging. With 
+respect to DNA and RNA, new strategies for bioconjugation with nucleic acids have been 
+developed over the last decade. The broadly applied Cu(I)Fcatalyzed cycloaddition bet ween 
+acetyleneFmodified nucleic acids and azideFbearing labels is a wellFestablis hed 
+methodology. 6F9 There are also several reports on the synthetically more challenging 
+introduction of azides into RNA 10,11  and DNA 12,13  that react with ethynylFmodified labels. 
+Although copper catalysis in vivo  is highly problematic this “click”Ftype chemistry and other 
+transition metalFmediated ligations have successfully been applied for proteins i n living 
+cells. 14,15  Copper ion impurities, however, have to be removed very carefully from modif ied 
+nucleic acid modifications prior to intracellular transport since they ex hibit significant 
+cytotoxicity.16  Hence it is not surprising that alternatives were elucidated for efficient  copperF
+free and transition metalFfree methods for nucleic acid modifications.  The main alternatives 
+are new DNA and RNA building blocks for strainFpromoted azideFalkyne cyc loadditions. We 
+have recently summarized these reactions, including DielsFAlder reactions w ith normal and 
+inverse electron demand,  “photoclick” cycloadditions, oxime ligations, and thioleFene 
+additions as possible bioorthogonal transformations. 5 The implementation of these 
+fundamentally different types of reactivities into nucleoside triphosphates for DNA 
+polymeraseFassisted modification of oligonucleotides has not yet been fully achi eved. Mainly, 
+nucleoside triphosphate building blocks with azide 13,17,18  for StaudingerFtype ligations and 
+copper catalyzed azideFalkyne cycloadditions (CuAAC) with terminal acetyl enes, with 
+cyclooctynes 19  for strainFpromoted cycloadditions with azides, with dienes 20  for DielsFAlderF
+type ligations,   and transFcyclooctenes/vinyl groups 17,21,22  for inverse electron demand DielsF
+AlderFtype (iEDDA) reactions were realized as bioorthogonally useful functi onalities.  This is 
+disappointing since the DNA polymeraseFassisted preparation and modificati on has the 
+advantage that it works under very mild conditions and allows the synthesis of  longer, 
+biologically relevant and also multilabeled oligonucleotides. In order to extend the 
+bioorthogonal toolbox for nucleic acids, we report herein about the synthesis of  four new 2’F
+deoxyuridine triphosphates, that bear a tetrazine, tetrazole or cyclopropene m oieties as 
+bioorthogonally reactive groups in the 5Fposition. This site of attachment is  typically tolerated 
+by DNA polymerases according to recent results.23  Those structural insights into the 
+processing of nucleobases modified with several different labels or groups showed that  the Page 2 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+3 
+ 5Fposition is generally well tolerated, however, the type of modification may impact the 
+enzymatic efficiency. Incorporation of these modified building blocks into oligonucleotides 
+was achieved as primer extension experiments to test the applicability and toler ance of 
+different DNA polymerases together with the subsequent postsynthetic labeling potentia l with 
+correspondingly functionalized fluorophores. These experiments revealed the scope a nd 
+limitations of the iEDDA and “photoclick” reactions as two important  bioorthogonal 
+modifications. 
+ 
+ 
+Results and discussion 
+In principle, there are two metalFfree, bioorthogonal reactions that are cons idered 
+currently for nucleic acid modifications i.e. the inverse electron demand D ielsFAlder reaction 
+of tetrazines and strained alkenes/alkynes and the light induced cycloaddition of tetrazoles 
+and alkenes (“photoclick”). The rationale behind using these reactions for biomolecul ar 
+transformations is that their reaction rates are comparable to the rates of  copperFcatalyzed 
+azideFacetylene cycloadditions (e.g. k~10F200 M F1sF1, k~1F10 4 MF1sF1, k~60 M F1sF1for CuAAC, 
+iEDDA and “photoclick” reactions, respectively).24F28,29  Tetrazines represent a very delicate 
+bioorthogonally reactive group with respect to nucleic acids since fast and ef ficient reactivity 
+comes together with lability, especially in aqueous media. A phenyl group on one si de of the 
+tetrazine core and a pyrimidine moiety on the other side represents one of the best 
+compromises between high reactivity and necessary stability, 30  and was attached via the 
+rigid aminopropynyl linker as part of triphosphate 1. Recently, we published that the use of 
+nicotinic acid is helpful with respect to the stability under physiologic al conditions 31  and hence 
+we decided to apply it in combination with a methyl group at the other side of the tetrazine in 
+triphosphate 2. Furthermore, very recently we found that a saturated alkyl and thus more  
+flexible linker between the bioorthogonally reacting group and the 5Fposition of the 2’F
+deoxyuridine improves the optical properties of the finally conjugated fluores cent label 
+compared to the rigid aminopropynyl linker. 32  Hence, in the second triphosphate 2, this 
+advanced propyl linker was applied.  One of the most reactive partners for iEDDA  reactions 
+with tetrazines are cyclopropenes. In order to get access to this react ive group for iEDDA 
+with DNA we designed triphosphate 3. It bears again the rigid aminopropynyl linker since the 
+cyclopropene moiety was not stable under the hydrogenation conditions that were applied to 
+reduce this linker to the saturated alkyl chain. With respect to the tetr azole chemistry, our 
+group was the first to present a tetrazole phosphoramidite derivative as DNA bui lding block 
+suitable for solidFstate DNA synthesis and subsequent “photoclick” ligation with a maleimideF
+dye upon excitation by LEDs at 365 nm, which falls out of the nucleic aci d absorption Page 3 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+4 
+ window. 33  This pushFpullFsubstituted diaryltetrazole unit was incorporated into triphosphat e 4 
+using the flexible alkyl linker.  
+The syntheses of the unphosphorylated nucleosides 5F7 (except 8, Scheme 1) started 
+from trifluoroacetylFprotected 5F(3’’Faminopropynyl)F2’Fdeoxyuridine 9 that can be obtained in 
+few steps from commercially available 5FiodoF2’Fdeoxyuridine following lit erature 
+procedures.34  Deprotection by aq. NH 3 at room temperature furnished precursor 10  for 
+nucleoside 5 in 88% yield. The diaryltetrazine unit 11  was synthesized according to the 
+literature 35,36  and reacted with 10  in the presence of EDC/HOAt to obtain nucleoside 5 in 70% 
+yield. 
+The key step to convert the aminopropynyl linker to the respective alky l chain in 
+nucleosides 6 and  7 was the hydrogenation by treatment with HSiEt 3 using 20% Pd(OH) 2/C 
+as catalyst. 37  This reaction gave the protected nucleoside precursor 12  in up to 79% yield. 
+The TFA protecting group of 12 was then removed to obtain amine 13, which is the common 
+precursor for nucleosides 6 and 7. The nicotinic acidFderived tetrazine 1431  was attached to 
+13  using HBTU/HOBt to give nucleoside 6 in 49% yield. Likewise, the diaryltetrazole moiety 
+15  that was obtained according to the literature 33  was coupled to 13  with HBTU/HOBt in 
+order to get nucleoside 7 in 28% yield.  
+The synthesis of the cyclopropeneFmodified nucleoside 8 had to follow a different route 
+since the cyclopropene group was not stable enough for the typical syntheses mentioned  
+above. The TMSFprotected cyclopropene 17 38  was first treated with carbonyldiimidazole and 
+then coupled to propargylamine by urethane linker. Subsequently, the SonogashiraFtype 
+coupling to 5FiodoF2’Fdeoxyuridine 16  gave the TMSFprotected nucleoside 19  in moderate 
+yield (35%). This TMS group could easily be removed by treatment with T BAF and furnished 
+nucleoside 8 in quantitative yield. 
+The unprotected nucleosides 5F8 were directly converted to the corresponding 
+triphosphates using the methodology by Ludwig et al. 39 . Accordingly, nucleoside 5 was 
+phosphorylated using POCl 3 in trimethylphosphate in the presence of a proton sponge, then 
+converted to the cyclic triphosphate using nBu 3N and (nBu 3NH) 2P2O7 in DMF and finally 
+hydrolyzed by TEAB buffer solution. Ion exchange chromatography followed by a r eversed 
+phase C18 chromatography were carried out yielding triphosphate 1 in 3% yield. 
+Triphosphates 2, 3  and 4 were synthesized using the same reagents under slightly different 
+conditions (see Experimental Section). Purification of the latter two t riphosphates required 
+only reversed phase HPLC separation on a preparative C18 column. The 2’Fdeoxyuridine 
+triphosphates 2 and 3 were obtained in yields of 16% and 17%, the triphosphate 4 in 9% 
+yield, respectively. 
+ 
+ Page 4 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+5 
+ 
+ 
+Scheme 1.  Synthesis of nucleosides 5F8 and  nucleoside triphosphates 1F4: a) NH 3, conc, 
+aqueous solution, 17 h, r.t., quant; b) 10 , EDC, HOAt, ( iPr) 2NEt, DMF, 19 h, r.t., 70%; c) 1. 
+POCl 3, proton sponge, trimethylphosphate, 0 °C, 3 h; 2. ( nBu 3NH) 2P2O7, nBu 3N, abs. DMF, 
+15 min, 0 °C; 3. TEAB buffer, 40 min, 0 °CFr.t., 3%; d) Pd(OH) 2, HSiEt 3, MeOH, 24 h, r.t., 
+79%; e) NH 3, conc, aqueous solution, 17 h, r.t., quant; f) 14 , HBTU, HOBt, ( iPr) 2NEt, abs. 
+DMF, 24 h r.t., 49%; g) 1. proton sponge, trimethylphosphate, POCl 3, 6 h, – 5 °C; 2. 
+(nBu 3NH) 2H2P2O7, nBu 3N, 15 min, r.t.; 3. TEAB buffer, 40 min, r.t., 16%; h) 15 , HBTU, HOBt, 
+(iPr) 2NEt, abs. DMF, 24 h, r.t., 28%; i) 1. proton sponge, trimethylphosphate, POCl 3, 6 h, –5 
+°C; 2. (nBu 3NH) 2H2P2O7, nBu 3N, DMF, 15 min, r.t.; 3. 0.1 M TEAB buffer, 40 min, r.t., 17%;  j) 
+1. carbonyldiimidazole, THF, 3 h, r.t.; 2. propargylamine, ( iPr) 2NEt, overnight, r.t., 98%; k) 18 , Page 5 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+6 
+ Pd(OAc) 2, Et 3N, CuI, DMF, 24 h, r.t., 35%; l) 1 M TBAF in THF, DMF, overnight , r.t., 99%; m) 
+1. POCl 3, proton sponge, TMP, F15 °C, 5 h; 2. ( nBu 3NH) 2H2P2O7, nBu 3N, abs. DMF, 15 min, 
+r.t.; 3. TEAB buffer, 4 h, r.t., 9% .  
+ 
+The primer extension setup (Scheme 2) follows our previous work: 40  the primer 
+contains 23 nucleotides and carries a fluorescein label at the 5’Fend to allow fluor escent 
+detection after gel electrophoresis. Templates 1F5 are 35 nucleotides long, and were 
+designed for standing start and running start experiments, respectively. Templ ates 1 and 2 
+bear only one adenosine, either at position 24 (standing start) or at position 27 ( running start) 
+to selectively insert 2’Fdeoxyuridine triphosphates 1F4 at these distinct positions. Templates 3 
+and 4 should give double incorporation, either adjacently or separated by three nucleot ides, 
+and template 5 should yield a triple incorporation. Three different DNA pol ymerases were 
+mainly tested for the primer extension experiments: Vent,41,42  Deep Vent 43  and Hemo 
+KlenTaq polymerase.44  All polymerases lack the 3’F5’Fexonuclease activity.  
+Scheme 2.  Primer and templates 1 (standing start) and 2F5 (running start) fo r primer 
+extension experiments. 
+ 
+In case of the tetrazineFmodified 2’Fdeoxyuridine triphosphate 1, all three DNA 
+polymerases tolerated the tetrazine moiety in running start experiments. Gel  electrophoretic 
+analysis of the primer extension products with template 2 (Figure 1) clearly  revealed the fullF
+length oligonucleotides in all cases. Without 1 or TTP only 26mer truncated extension 
+products were obtained. Remarkably, there is a small shift in gel electrophoreti c mobility 
+between the tetrazineFmodified 35Fmer oligonucleotide and the corresponding elongated 
+unmodified oligomer (with TTP instead of 1) which further supports successful incorporation 
+of the modified triphosphate 1. Only with Hemo KlenTaq polymerase a small amount of 
+misincoporation was detectable according to the occurrence of a second and small band 
+underneath the fully elongated product.  Page 6 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+7 
+  
+Figure 1: PAGE analysis of primer extension experiments with 1; primer (750 nM), template 
+2 (900 nM); polymerase: (0.5 U) dNTPs and 1 (100 µM), 72 °C for Deep Vent and Vent, 
+64 °C for Hemo KlenTaq; lanes „0“: w/o dNTPs; lanes “+T”: with dAT P, dGTP, dCTP, TTP, 
+lanes “FT”: with dATP, dGTP, dCTP; lanes “+ 1”: dATP, dGTP, dCTP, 1.  
+ 
+For the postsynthetic DielsFAlder reaction between the extended and tetrazineF
+modified oligonucleotide and the COMBOFmodified rhodamine dye 20 45  the primer extension 
+experiments were repeated with template 2 on a semiFpreparative scale of 9 .5 µM (1 nmol). 
+Both reacting partners were dissolved in DMSO/water=20:1 and incubated for 30 min.  SDSF
+PAGE analysis (Figure 2) revealed an additional band with slower mobility that  exhibits 
+fluorescence not only in the green range (excitation by LED at 470 nm, emission at 535 nm) 
+but more importantly also in the red range (excitation by LED at 540  nm, emission at 535 
+nm). Although it is not possible to exactly quantify the yield of this postsynthetic labeling step 
+the gel bands indicate a very low yield (5F10%). Extension of reaction t imes and addition of 
+more COMBOFmodified rhodamine 20  did not improve the yield. Hence, it is likely that the 
+stability of this tetrazine moiety is not sufficient to quantitatively “survive” the conditions of 
+primer extension. 
+ 
+Page 7 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+8 
+ 
+ 
+ 
+Figure 2. Reaction scheme and PAGE analysis (inset) of postsynthetic modific ation of the 
+primer extension product by COMBOFmodified rhodamine 20 ; PAGE: lanes “F 1”: primer 
+extension product with with dATP, dGTP, dCTP, TTP, reacted with 20 ; lanes “+ 1”: primer 
+extension  product with dATP, dGTP, dCTP, 1, reacted with 20 ; “DA” marks the DielsFAlder 
+product; green: fluorescence of fluorescein ( λexc =470±20 nm, λem =535±20 nm), red: 
+fluorescence of rhodamine (“clicked” 20 : λexc =540±10 nm, λem =605±10 nm). 
+ 
+As we recently demonstrated with nicotinic acid derived tetrazines, the reacti vity for 
+inverse electron demand DielsFAlder reactions is strongly affected by the el ectronic features 
+and steric demand of the substituents on the tetrazine framework.31  In order to make a 
+compromise between reactivity and stability and thereby aim to improve the postsynthetic 
+modification yield, we aimed at incorporating the methylF and nicoti nic acidFsubstituted 
+tetrazine 14  into DNA for subsequent tagging with fluorophores.31  In the aforementioned 
+study where a phosphoramidite of nucleoside  6 was embedded into oligonucleotides using 
+solidFphaseFoligonucleotideFsynthesis. Due to the general instability of tetrazi ne moieties 
+under harsh basic conditions used for DNA cleavage from the solid support the post synthetic 
+modification with the COMBOFmodified dye as dienophile had to be performed with the DNA 
+on the support (on bead). Thereby, the labile tetrazine converts the more stable diazi ne 
+before the DNA was cleaved from the support. Hence, triphosphate 2 represents an 
+important alternative since it carries the same tetrazine motif as the reported 
+phosphoramidite but allows enzymatic incorporation. The modification at the 5Fposition of 2’F
+deoxyuridine of triphosphate 2 was tolerated by conventional polymerases such as 
+DeepVent and Hemo KlenTaq both in standing start experiments with template 1 (see 
+Supporting Information)  and running start experiments with template 2 (Figure 3). However, Page 8 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+9 
+ the typically applied conditions for primer extension experiments, especially  pH and 
+temperature, were still rather harsh for tetrazines. Due to the l ow yield of tetrazineFinduced 
+rhodamine conjugate in the previous example with triphosphate 1 (see above) the pH for all 
+experiments was set to neutral (7.2) and the temperature was also lowered . These 
+experimental changes required an additional polymerase screening that showed full length  
+extension products within 30 min at 45F55 °C only with KOD XL polymeras e, while Deep 
+Vent  and Hemo Klen Taq required higher temperatures (Figure 3). 
+ 
+Figure 3.  PAGE analysis of primer extension experiments with 2; a) primer (750 nM), 
+template 2 (900 nM); polymerase: (1.0 U) dNTPs and 2 (200 µM), 72 °C for Deep Vent; lanes 
+„0“: w/o dNTPs; lanes “+T”: with dATP, dGTP, dCTP, TTP, lanes  “+ 2”: dATP, dGTP, dCTP, 
+2. b) primer (750 nM), template 2 (900 nM); dATP, dGTP, dCTP and 2 (200 µM), lanes “DV”: 
+Deep Vent used as polymerase (1.0 U), lanes “HE”: Hemo Klen Taq used as polymer ase 
+(0.5 µL), lanes “KOD”: KOD XL as polymerase (0.5 µL) 
+ 
+After succesfull primer extension with KOD polymerase the full lengt h oligonucleotide 
+product containing solution was desalted, concentrated and dissolved in water to r each a 
+final concentration of 10 µM. Ligation steps either with COMBO ( 20 ) or BCN ( 21) containing 
+dyes were performed in DMSO:water 1:1 for up to 120 min. It is evident  from the 
+corresponding gel images (Figure 4) that the yields of dye modification wi th triphosphate 2 
+after primer extension was significantly improved compared to the previous  attempt with the 
+tetrazine triphosphate 1. Approximately, the determined yields ranged between 20F25% ( 20 ) 
+and 35F40% ( 21 ). However, it was still not possible to postsynthetically label tetrazines in 
+primer extension products by quantitative yields as it might be expected for thi s type of 
+bioorthogonal reaction. This problem must be assigned to the chemical lability  of the 
+tetrazine moiety since standing start primer extension with triphosphate 2 revealed similar 
+yields after 30 min in comparison to the natural nucleoside triphosphates . Generally, these Page 9 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+10 
+ results clearly give the limitation of this type of bioorthogonal reaction wi th respect to nucleic 
+acid modification. Tetrazines fail not only in phosphoramidites as chemic al DNA building 
+blocks, but do also not completely convince in corresponding nucleoside triphosphates fo r 
+biochemical DNA preparation.  
+ 
+N
+NNN
+HO
+21 
+N
+NNN
+HO
+NN
+O N NONN
+=HHOO
+H
+HOO
+010 30 60 120 010 30 60 120 t /min DA -21 +21 -21 +21 
+05 15 30 60 05 15 30 60 t /min -20 +20 -20 +20 
+DA 
+ 
+Figure 4. Reaction scheme and PAGE analysis (inset) of postsynthetic modificati on of the 
+primer extension product with template 2 by COMBOF 20  and BCNFmodified rhodamine 21 ; 
+PAGE: primer extension product with dATP, dGTP, dCTP, 2, reacted with 20  and 21 ; “DA” 
+marks the iEDDA product; green: fluorescence of fluorescein ( λexc =470±20 nm, λem =535±20 
+nm), red: fluorescence of rhodamine (“clicked” 21 : λexc =540±10 nm, λem =605±10 nm).  
+ 
+For further acceleration of iEDDA reactions, the HOMO energy of the dienophi le can 
+be increased by the introduction of ring strain such as in cyclopropenes. 46   Devaraj et al.  
+synthesized 1Fmethylcyclopropenes linked by amide or carbamate groups that  showed 
+remarkable second order rate constants with tetrazines 47  and that we applied as reactive 
+group in nucleoside triphosphate 3. It is important to mention that triphosphate 3 was 
+prepared without the TMS group at the cyclopropene. All attempts to deprotect  primer 
+extension products that were obtained with a corresponding TMSFprotected nucleoside 
+triphosphate failed (with TBAF, HFNEt 3 at up to 65°C over up to 24 h, data not shown). As a 
+result, the TMSFprotected primer extension product could not be labeled by the tetrazineFPage 10 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+11 
+ modified dye 22  at all.  Similarily to 2, standing start experiments with template 1 showed 
+incorporation of 3 into the primer by Hemo KlenTaq, Vent and Deep Vent polymerases (see 
+Supporting Information). Running start experiments with template 2 and the sa me 
+polymerases bypassed the modification site and extended the primer to full length within 30 
+min at 37°C (Figure 5).  
+ 
+Figure 5.  PAGE analysis of primer extension experiments with 3; primer (750 nM), 
+template 2 (900 nM); polymerase (Hemo KlenTaq (0.5 µL), Vent (exoF)  (1.0 U), Deep Vent 
+(exoF) (1.0 U)), dNTPs and 3 (200 µM), 37 °C, at different extension times; lanes „0“: w/o 
+dNTPs; lanes “+T”: with dATP, dGTP, dCTP, dTTP, lanes “+ 3”: dATP, dGTP, dCTP, 3  
+ 
+After succesfull primer extension with Vent or Hemo KlenTaq polymerase the f ull 
+length oligonucleotide product was desalted, concentrated and dissolved in water to reach a 
+final concentration of 750 nM. Ligation with tetrazineFmodified rhodamine 22  were performed 
+in DMSO:water 20:1 for up to 90 min and showed successful labeling by an additiona l slower 
+moving gel band (Figure 6). The yield of the labeling was approximately 80% which i s much 
+better than those of the iEDDA reactions with tetrazineFmodified oligonucl eotides (see 
+above).  The reaction between the cyclopropeneFmodified oligonucleotide and tetrazine 22  
+gives regioisomers as products, as mentioned for instance by Devaraj and Houk et al. 48  The 
+two different regioisomers are also enantiomeric mixtures (or diaster eomeric mixture if the 
+chirality of DNA is included), presumably racemic.  Page 11 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+12 
+ 
+ 
+Figure 6. Reaction scheme and PAGE analysis (inset) of postsynthetic modific ation of the 
+primer extension product with template 2 by tetrazineFmodified rhodamine 22 ; PAGE: primer 
+extension product with dATP, dGTP, dCTP, 3, at 37°C, reacted with 22 ; “DA” marks the 
+iEDDA product; green: fluorescence of fluorescein ( λexc =470±20 nm, λem =535±20 nm), red: 
+fluorescence of rhodamine (“clicked” 22: λexc =540±10 nm, λem =605±10 nm). Only one 
+regiosomer of the bioconjugation product is depicted for clarity.  
+ 
+The “photoclick” reaction, which is the lightFinduced cycloaddition between 
+diaryltetrazoles and activated alkenes represents an important alternative to the previously 
+described DielsFAlder reactions with inverse electron demand since it combi nes the reaction 
+rate and specifity of a bioorthogonal reaction with the advantages of a photochemic al 
+process, mainly the spatial and temporal control. 25  The corresponding lightFinduced 
+diarylnitrilimine represents a highly reactive 1,3Fdipolar intermediate. 49  With respect to nucleic 
+acid modification this bioorthogonal reaction can be performed in water but has the intrin sic 
+problem that typical 2,5Fdiphenyltetrazoles require a wavelength range that str ongly overlaps 
+with the nucleic acid absorption. The combination of electronFdonating and –withdraw ing 
+substituents at the phenyl groups solves this problem and allows excitation at  365 nm 50  by 
+LEDs as efficient and cheap light source, and thereby the nucleic acid modificat ion as 
+previously demonstrated by the chemical DNA synthesis.33    
+The primer extension experiments performed with triphosphate 4 revealed that the 
+tetrazole modification at the 5Fposition is perfectly tolerated by the applied  DNA polymerases 
+and allows incorporation within 30 minutes according to standing start experim ents (see 
+Supporting Information). In case of the successful running start experim ents with template 2 
+there is a small upward shift of the primer extension product that is formed in the presence of 
+4 compared to the full length products with the four natural nucleoside triphos phates Page 12 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+13 
+ indicating that the strand is slightly bulkier and the tetrazole moiety of 4 was successfully 
+incorporated (Figure 7). Tetrazols are typically much more stable than t etrazines, and no 
+temperature problems were expected. With regard to potential incorporati on in bacterial or 
+mammalian cells, however, it was demonstrated that successful incorpor ation of 4 can also 
+be achieved at 37 °C using Hemo KlenTaq polymerase.  
+            
+Figure 7: PAGE analysis of primer extension experiments of 4 with primer (750 nM), 
+template 2 (900 nM), polymerase (0.5 U), dNTPs (FdTTP) (100 µM) and 4 (120 µM). Left: 
+Extension time was 30 minutes for all lanes. Lane “0” refers to pure prim er strand, lane “+T” 
+shows the complete product with all four natural dNTPs compared to lane 3,4 and 5 which 
+show the full strand with dTetTP using the three different polymerases: a: Deep Vent, b: 
+Vent, c: Hemo KlenTaq. Right: PAGE analysis of primer extension using H emo Klen Taq 
+polymerase at 37 °C.  
+ 
+SDSFPAGE analysis of the subsequent “photoclick” reaction of the primer ext ension product 
+with 13Ffold excess of the sulfoFCy3 labeling reagent 23  (Figure 8) under irradiation for 30 
+min by 365 nm light from an LED revealed quantitative labeling.  The “photoclick ” reaction 
+with maleimide 23  does not yield any regioisomeric mixture. The product is an enantiomeric 
+mixture (or diastereomeric mixture if the chirality of DNA is included), presumably racemic. 
+0 
++T  
++4 
+a 
+b 
+c 
+23 NT  
+35 NT  
+0 
+t / min  30  60  90  
++
+Hemo KlenTaq  
+23 NT  
+35 NT  Page 13 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+14 
+ 
++16 F16 35 NT clicked 
+ 
+Figure 8.  Reaction scheme and PAGE analysis (inset) of postsynthetic modificat ion of the 
+primer extension product with template 2 by maleimideFmodified sulfoFCy3 23 ; PAGE:  lane “F
+23”:  primer extension product with dATP, dGTP, dCTP, 4, at 37°C, lane “+23”: reacted with 
+23 ; “clicked” marks the “photoclick” product ; green: fluorescence of fluorescein ( λexc =470±20 
+nm, λem =535±20 nm), red: fluorescence of sulfoFCy3 (“clicked” 23 : λexc =540±10 nm, 
+λem =605±10 nm). 
+ 
+ 
+For the iEDDA reaction with cyclopropeneFmodified DNA, the combination of pri mer 
+extension, bypass and biorthogonal labeling was tested with templates 3F5 that should yi eld 
+two and three modifications by providing up to three 2’Fdeoxyadenosines as insert ion sites. 
+Running start experiments with triphosphate 3 and Hemo KlenTaq and Deep Vent (Fexo) 
+polymerases showed complete primer extension after 30F60 min reaction t ime (see 
+Supporting Information). The postsynthetic labeling was again performed with the tetrazineF
+modified rhodamine 22  as reactive counterpart to the cyclopropene moiety. The primer 
+extension product with template 3 could be labeled with approximately 50% yield at bot h 
+adjacent nucleotides (Figure 9). The yield of doubly labeled oligonucleotide from t he primer 
+extension with template 4, where the reactive nucleotides are separated by three base pai rs, 
+is slightly higher, approximately 66%. Most remarkably, the primer extens ion product with 
+template 5 which bears three modification sites adjacent to each other c ould by labeled at all 
+three sites in approximately 70% yield. These results show that this bior thogonal labeling 
+approach can be successfully applied for at least up to three modification sites.  Most 
+importantly, (i) the altered PAGE mobilities of the dyeFlabeled oligonuc leotide products 
+compared to the unlabeled primer extension products, and (ii)  the fact tha t the initial band of 
+the primer extension product vanishes during the labeling reaction nearly com pletely, Page 14 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+15 
+ evidence that there are only very little amounts of misincorporations opposi te to the 2’F
+deoxyadenosine sites during the primer extension. 
+ 
+ 
+Figure 9. PAGE analysis of postsynthetic modifications of the primer extension products with 
+templates 3 (top), 4 (middle) and 5 (bottom), Deep Vent (exoF) poly merase, by tetrazineF
+modified rhodamine 22 ; green: fluorescence of fluorescein ( λexc =470±20 nm, λem =535±20 
+nm), red: fluorescence of rhodamine (“clicked” 22 : λexc =540±10 nm, λem =605±10 nm). Only 
+one regiosomer of the bioconjugation product is depicted for clarity.  
+ 
+ 
+ 
+Page 15 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+16 
+ Conclusions 
+Postsynthetic modifications of DNA (and potentially also RNA) by copperFf ree 
+bioorthogonal reactions represent an important method of choice to introduce fluorescent  
+probes into oligonucleotides. In principle, this works for both, the synt heticFchemical (by 
+phosphoramidites) and the enzymaticFbiochemical (by nucleoside triphosphates) preparation 
+of nucleic acids. We focused herein on the application of iEDDA and “photocli ck” 
+cycloaddition reactions as two typical, copperFfree bioorthogonal reactions that work with 
+second rate order constants that are comparable or even faster than that of  the broadly 
+applied copper(I)Fcatalyzed cycloaddition between azides and acetylenes. Accordingly, 
+primer extension and fluorophore labeling was studied with four nucleoside triphosphates 
+that carried different reactive groups. The triphosphates 1F3 were designed for iEDDA 
+reactions and triphosphate 4 for the “photoclick” cycloaddition. These triphosphates were 
+synthesized as derivatives of 2’Fdeoxyuridines by organicFchemical methods and carried the 
+reactive group in the 5Fposition since DNA polymerases typically accept modifications at this 
+position. 23  Remarkably, all triphosphates 1F4 were successfully applied for oligonucleotides 
+synthesis with templates 1 and 2 by standard DNA polymerases, including H emo KlenTaq, 
+KOD XL, Vent and Deep Vent. Standing start experiments revealed a selective incorpor ation 
+of the modified 2’Fdeoxyuridine triphosphates 1F4 opposite to 2’Fdeoxyadenosine in template 
+1. With template 2, the triphosphates 1F4 were not only incorporated once at the desired sites 
+but also bypassed to full length primer extension products. Fluorescent labeling of the primer 
+extension products was achieved by fluorophores with reactive counterparts and analy zed by 
+PAGE mobility shifts and dual fluorescence readout. The tetrazines of oligonucl eotides 
+prepared with triphosphate 1 and 2 were reacted with COMBOF and bicyclononyneFmodified 
+fluorophores 20  and 21 . The yield of this iEDDA reactions could significantly be improved by 
+a more stable, but still reactive nicotinic acidFderived tetrazine (accordi ng to previous 
+studies, 31  in triphosphate 2), and by changing the key experimental conditions, mainly the 
+neutral pH (7.2) and the comparably low temperature (45F55 °C especiall y with KOD XL 
+polymerase).  The cyclopropene of oligonucleotides that were prepared with triph osphate 3 
+could be successfully labeled with the tetrazineFmodified rhodamine 22  but only if the TMS 
+group was removed from the cyclopropene before the triphosphate synthesis. The 
+“photoclick” cycloaddition between oligonucleotides prepared with 4 and maleimideFmodified 
+dye 23  worked with quantitative yield. Representatively, triphosphate 3 was additionally 
+tested with templates 3F5 that direct the primer extension to incorporate  two or even three 
+cyclopropeneFmodified nucleosides. The fluorescent labeling with the tetrazineFmodi fied 
+rhodamine 22  was successful; however quantitative labeling could not be achieved. 
+In principle, the important advantage of this approach is that it is only necessary to 
+chemically develop single nucleoside triphosphates bearing a chosen reactive functi onal Page 16 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+17 
+ group that can be applied to a variety of different fluorophores. Chemoselectivi ty and 
+bioorthogonality is provided by these postsynthetic labeling methods and should all ow to 
+perform this type chemistry also in living cells (as recently sho wn for the strainFpromoted 
+cycloaddition) 32  or even living organisms, such as zebrafish. Hence, the scope of thes e 
+reactions is –in principleF broad. However, the limitation is set by the l ability of the 
+bioorthogonally reactive groups under primer extension conditions which questions their 
+stability under physiological conditions, too. Not everything that successfull y works for 
+proteins can be accomplished with nucleic acids. According to the results presented herein, 
+especially the tetrazines are problematic not only in phosphoramidites as chem ical DNA 
+building blocks (except modifications on solid phase), 31  but also unexpectedly labile in 
+nucleoside triphosphates and during biochemical DNA preparation.  
+ 
+Experimental Part 
+ Materials and methods. Chemicals and dry solvents were purchased and used 
+without further purification unless otherwise mentioned. Templates and primers were 
+commercially obtained. TLC was performed on 0.20 nm silica gel 60 with 254 nm i ndicator. 
+Flash chromatography was carried out with silica gel 60 (60 – 43 µm). NMR s pectra were 
+recorded on 300 MHz, 400 Mhr and 500 MHz spectrometers in deuterated solvents (1H at 
+300, 400 or 500 MHz, 13 C at 75, 100 or 125 MHz, 31 P at 101 MHz). Mass spectrometry 
+(MALDI) was performed in the linear negative mode (matrix for DNA: 2:1 m ixture of 2,4,6 
+trihydroxyacetophenone (0.3 M in ethanol) and diammoniumcitrate (0.1 M in H 2O).  
+ Synthesis of 5-(3-aminopropynyl)-2’-deoxyuridine (10).  The preparation was 
+performed according to the literature. 34  The spectroscopic data was in agreement.  
+Synthesis of 5-(4-(6-(pyrimidin-2-yl)-1,2,4,5-tetrazin-3-yl )benzoyl)-uridine (5).  In a 
+dry, argon flushed flask 10  (50 mg, 0.2 mmol, 1.0 equiv.) was dissolved in abs. DMF (2 mL). 
+EDC (38 µL, 30 mg, 0.2 mmol, 1.2 equiv.), HOAt (0.21 mL of 1.0 M  solution in abs. DMF, 0.2 
+mmol, 1.2 equiv.), ( iPr) 2NEt (61 µL, 50 mg, 0.4 mmol, 2.0 equiv.) and 11 35,36  (100 mg, 0.3 
+mmol, 1.5 equiv.) were added. After stirring the reaction at room temperat ure for 19 h it was 
+quenched by adding MeOH (10 mL). The solvent was removed under reduced pressure and  
+the crude product was purified by column chromatography (CH 2Cl 2:MeOH 10:1). The purple 
+and solid product was obtained in 70% yield (70 mg, 0.1 mmol). R f  (CH 2Cl 2:MeOH 8:1) = 
+0.3. 1H NMR (300 MHz, DMSOF d6): δ = 2.12 (t, J = 6.5 Hz, 2 H, 2’FH), 3.49F3.69 (m, 2 H, 5’F
+H), 3.80 (q, J = 3.3 Hz, 1 H, 3’FH), 4.22 (q, J = 4.1 Hz, 1 H, 4’F), 4.36 (d, J = 5.5 Hz, 2 H, 
+CH2), 5.12 (t, J = 5.0 Hz, 1 H, 5’FOH), 5.25 (d, J = 4.2 Hz, 1 H, 3’FO H), 6.12 (t, J = 6.7 Hz, 1 
+H, HF1’), 7.85 (t, J = 4.9 Hz, 1 H, ArFH), 8.15F8.26 (m, 3 H, ArFH, HF6), 8.69 (d, J = 8.2 Hz, 2 
+H, ArFH), 9.21 (d, J = 4.9 Hz, 2 H, ArFH), 9.33 (t, J = 5.4 Hz, 1 H, NF H), 11.65 (s, 1H, HF3) 
+ppm. 13 C NMR (126 MHz, DMSOF d6): δ = 29.4, 45.6, 61.0, 70.2, 74.4, 84.7, 87.6, 89.5, 98.1, Page 17 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+18 
+ 123.0, 128.2, 128.4, 134.1, 137.5, 143.8, 149.4, 158.5, 159.1, 161.6, 162.9, 163.2, 165.1 
+ppm. HRMS (ESI) m/z: [MFH]F Calcd for C 25 H20 N9O6F 542.1542; Found 542.1535.  
+Synthesis of 5-(4-(6-(pyrimidin-2-yl)-1,2,4,5-tetrazin-3-yl)b enzoyl)-uridine-5’-
+triphosphate (1). In a dry, argon flushed flask 5 (20 mg, 0.04 mmol, 1.0 equiv.) and proton 
+sponge (12 mg. 0.05 mmol, 1.5 equiv.) were dissolved in trimethylphosphate (0. 7 mL) and 
+cooled down to 0 °C before POCl 3 (4.0 µL, 7 mg, 0.04 mmol, 1.2 equiv.) were slowly added. 
+After stirring at 0 °C for 1.5 h, proton sponge (0.5 equiv.) and POCl 3 (0.5 equiv.) were added. 
+After further 1.5 h of stirring a solution of nBu 3N (43 µL, 34 mg, 0.18 mmol, 5.0 equiv.) and 
+(nBu 3NH) 2P2O7 (0.45 mL of 0.4 M solution in DMF, 0.18 mmol, 5.0 equiv.) was added. Aft er 
+stirring for 15 min, the reaction was quenched by adding TEAB buffer (2.0 mL,  0.1 M, pH = 
+7.5). After stirring at 0 °C for 10 min and at room temperature fo r 30 min, the reaction was 
+completed. The crude product was purified by ion exchange chromatography (DEAE 
+Sephadex AF25) using a gradient (0.1 M TEAB to 1.0 M TEAB buffer) and by rever sed phase  
+HPLC using TEAA (50 mM, pH = 7) and MeCN as eluent. The solvent of the product F
+containing fractions was removed under reduced pressure and the ammonium ions were 
+exchanged by Na + (Dowex 50WX8). The yield was determined by absorption at 260 nm. The 
+product was obtained in 3% yield (0.001 mmol). ε(536 nm) = 375 M F1cm F1. 31 P NMR (101 
+MHz, D 2O): δ = F20.2 ( Pβ), F10.5 ( Pγ), F4.6 ( Pα).  HRMS (ESI) m/z: [MFH] F Calcd for 
+C25 H23 N9O15 P3F 782.0531; Found: 782.0516.  
+Synthesis of 5-(1-trifluoracetamido-prop-3-yl)-uridine (12).34  In a dry, argon 
+flushed flask 934  (250 mg, 0.66 mmol, 1 equiv.) together with Pd(OH) 2 (50 mg of 20 wt% on 
+carbon, 0.07 mmol, 0.11 equiv.) were dried in vacuo overnight. After suspending in abs.  
+MeOH (5 mL), HSiEt 3 (1.05 mL, 6.63 mmol, 10.0 equiv.) was added and stirred at room 
+temperature for 24 h. The crude reaction mixture was filtered by celite and concentrated 
+under reduced pressure. The crude product was purified by column chromatograp hy (CH 2Cl 2: 
+acetone 1:1).  The white and solid product was obtained in 79% yield (200 mg, 0.52 mmol).  Rf  
+(CH 2Cl 2:acetone 1:1) = 0.35.  1H NMR (400 MHz, CDCl 3): δ = 11.31 (s, 1 H, NF H), 9.41 (t, J = 
+5.8 Hz, 1 H, NF H), 7.69 (s, 1 H, 6FH), 6.16 (t, J = 6.8 Hz, 1 H, 1’FH), 5.23 (d, J = 4.0 Hz, 1 H, 
+3’FOH), 5.02 (t, J = 5.2 Hz, 1 H, 5’FO H), 4.24 (s, 1 H, 4’FH), 3.76 (q, J = 3.4 Hz, 1 H, 3’FH), 
+3.57 (m, 2 H, 5’FH), 2.13 (m, 6 H, C H2), 1.64 (m, 2 H, 2’FH) ppm. 13 C NMR (126 MHz, CDCl 3): 
+δ = 163.3 (4FC), 156.8 (q, COFCF 3), 150.8 (2FC), 136.9 (6FC), 117.6 ( CF3), 113.1 (5FC), 87.8 
+(1’FC), 84.4 (4’FC), 70.9 (3’FC), 61.8 (5’FC), 46.2 (2’FC), 39.2 ( CH2), 27.6 ( CH2), 24.3 ( CH2) 
+ppm. MS (EI): m/z (%) = 382.2 (18) [M+H]+. HRMS (EI) m/z:  [M+H]+ Calcd for C 14 H19 F3N3O6+ 
+382.1220; Found: 382.1221.  
+Synthesis of 5-(1-trifluoracetamido-prop-3-yl)-uridine 13.34  12 (288 mg, 1.01 
+mmol) was dissolved in conc. aq. NH 3 (20 mL) and stirred for 17 h at room temperature. The 
+solvent was removed under reduced pressure and the remaining residue was coevaporated Page 18 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+19 
+ with EtOH (three times). The white product was obtained in quantitative yie ld. The product 
+was used without further purification. A small amount was purified by r eversedFphase FC 
+(gradient: H 2O to H 2O/MeCN 5:1) for analytical studies.  1H NMR (600 MHz, DMSOF d6): δ = 
+7.73 (s, 1 H, ArFH), 6.16 (t, J = 6.8 Hz, 1 H, HF1’), 5.27 (br, 1 H, O HF3’), 4.28 – 4.21 (m, 1H, 
+HF3’), 3.78 (q, J = 3.5 Hz, 1H, HF4’), 3.63 – 3.52 (m, 2H, HF5’), 2.76 (t, J = 7.7 Hz, 2H, NF
+CH2), 2.26 (t, J = 7.4 Hz, 2H, FC H2), 2.09 (td, J = 6.1, 5.6, 3.2 Hz, 2H, HF2’), 1.71 (pd, J = 7.3, 
+1.7 Hz, 2H, FCH 2FCH2FCH 2F) ppm. 13 C NMR (151 MHz, CDCl 3) δ = 163.5, 150.3, 136.8, 
+128.3, 112.2, 87.4, 84.0, 70.4, 61.3, 38.4, 26.2, 23.5 ppm. MS (EI): m/ z (%) = 286.2 (15). 
+HRMS (EI) m/z [M+H]+ Calcd. for  C 12 H20 N3O5+
+ 286.1397; Found: 286.1399. 
+Synthesis of 5-(6-(6-methyl-1,2,4,5-tetrazin-3-yl)nicotinoyl )-uridine (6). In a dry, 
+argon flushed flask 13  (114 mg, 0.53 mmol, 1.0 equiv.), HOBt (7.10 mg, 0.050 mmol, 
+0.1 equiv.) and HBTU (219 mg, 0.58 mmol, 1.1 equiv.) were dried in vacuo  overnight. In a 
+separate dry and argon flushed flask 14 31  (150 mg, 0.53 mmol, 1.0 equiv.) were dried in 
+vacuo overnight. To the first flask DMF (10 mL) and ( iPr) 2NEt (121 µL, 91.7 mg, 0.70 mmol, 
+1.35 equiv.) were added. The mixture was stirred at room temperature for 10 m in. 13  was 
+dissolved in DMF (4 mL), added to the reaction mixture and stirred at room t emperature 
+overnight. The solvent was removed under reduced pressure and the crude product was 
+purified by column chromatography (CH 2Cl 2:MeOH 10:1). The purple and solid product was 
+obtained in 49% yield (125 mg, 0.26 mmol). R f  (CH 2Cl 2:MeOH 8:1) = 0.39. 1H NMR (500 
+MHz, DMSOF d6): δ = 11.29 (s, 1 H, HF3), 9.26 (d, J = 2.1 Hz, 1 H, ArFH), 8.90 (t, J = 5.7 Hz, 1 
+H, NFH), 8.60 (d, J = 8.2 Hz, 1 H, ArFH), 8.47 (dd, J = 8.3, 2.2 Hz, 1 H, ArFH), 7.74 (s, 1 H, HF
+6), 6.18 (t, J = 6.8 Hz, 1 H, HF1’), 5.24 (s, 1 H, 3’FO H), 5.04 (s, 1 H, 5’FO H), 4.26 (dt, J = 5.9, 
+3.1 Hz, 1 H, HF3’), 3.77 (q, J = 3.5 Hz, 1 H, HF4’), 3.64 – 3.55 (m, 2 H, HF5’), 3.10 (dd,  J = 
+18.0, 7.4 Hz, 2 H, NFC 2), 3.06 (s, 3 H, C H3), 2.28 (p, J = 7.5 Hz, 2H, FC H2), 1.74 (p, J = 6.9 
+Hz, 2 H, CH 2FCH2FCH 2) ppm. 13C NMR (126 MHz, DMSOF d6) δ = 167.7, 164.1, 163.4, 162.9, 
+152.0, 150.3, 149.2, 136.5, 136.4, 131.9, 123.3, 112.9, 87.3, 83.9, 70.4, 61.3, 38 .7, 27.8, 
+24.0, 21.0 ppm. HRMS  (EI) m/z [M+H] + Calcd for C 21 H25 N8O6+ 485.1892; Found 485.1892 .  
+Synthesis of 5-(6-(6-methyl-1,2,4,5-tetrazin-3-yl)nicotinoyl) -uridine-5’-
+triphosphate (2).  In a dry, argon flushed flask, 6 (50 mg, 0.10 mmol, 1.0 equiv.) and proton 
+sponge (34 mg, 0.16 mmol, 1.5 equiv.) were dried in vacuo overnight. trimethylphosphat e 
+(0.95 mL) were added. The mixture was cooled down to F5 °C. POCl 3 (10 µL, 17 mg, 0.11 
+mmol, 1.05 equiv.) was added rapidly. After stirring at F5 °C for 5 h,  POCl 3 (0.4 equiv.) was 
+added. After stirring for 1 h, nBu 3N (92 µL, 72 mg, 0.39 mmol, 4.0 equiv.) and ( nBu 3NH) 2P2O7  
+(1.24 mL of 0.4 M solution in DMF, 0.62 mmol, 6.2 equiv.) were added and the ice bath was 
+taken away. After 15 min, the reaction mixture was slowly (over 40 m in) dropped to TEAB 
+buffer (6.0 ml, 0.1 M, pH = 7.5). After stirring at room temper ature for 3.5 h, the solution was 
+frozen and lyophilized. The crude product was purified by reverse phase  HPLC  us ing TEAB Page 19 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+20 
+ (50 mM, pH = 6.8) as eluent. The productFcontaining fractions were freezeF dried. The yield 
+was determined by absorption at 260 nm. The product was obtained in 16% yield (0.017 
+mmol).  ε(260 nm) = 14,700 M F1cm F1. 31 P NMR (162 MHz, D 2O) δ = F7.85, F11.11, F21.39 ppm . 
+MS (MALDI): m/z = 722.8 [MFH] F. 
+Synthesis of 5-(4-(2-(4- N,N-(dimethylamino)phenyl)-2H-tetrazol-5-yl)benzoyl)-
+uridine (7). In a dry, argon flushed flask 15 33  (108 mg, 0.35 mmol, 1.4 equiv.), HOBt (4.74 
+mg, 0.040 mmol, 0.1 equiv.) and HBTU (146 mg, 0.39 mmol, 1.1 equiv.)  were dried in vacuo 
+overnight. In a separate dry and argon flushed flask, 13  (100 mg, 0.35 mmol, 1.0 equiv.) 
+were dried in vacuo overnight. 10 ml DMF were added to the first flask, foll owed by 0.12 mL 
+(iPr) 2NEt (90.7 mg, 0.70 mmol, 2.0 equiv.). The mixture was stirred at  room temperature for 
+20 min. 13  was dissolved in DMF (5 mL), added, and the reaction mixture was stirred at 
+room temperature for 24 h. The solvent was removed under reduced pressure and the crude 
+product was purified by column chromatography (CH 2Cl 2:MeOH 20:1). The slightly yellow 
+and solid product was obtained in 28% yield (56.2 mg). 1H NMR (500 MHz, DMSOF d6): δ = 
+11.3 (s, 1 H, HF3), 8.65 (t, J = 5.7 Hz, 1 H, NF H), 8.22 (d, J = 8.4 Hz, 2 H, ArFH), 8.04 (d, J = 
+8.4 Hz, 2 H, ArFH), 7.95 (d, J = 9.1 Hz, 2 H, ArFH), 7.74 (s, 1 H, HF6), 6.92 (d, J = 9.2 Hz, 2 H, 
+ArFH), 6.18 (t, J = 6.8 Hz, 1 H, HF1’), 5.23 (d, J = 4.3 Hz, 1 H, HF3’), 5.04 (t, J = 5.2 Hz, 1 H, 
+5’FOH), 4.25 (m, 1 H, 3’FO H), 3.77 (q, J = 3.6 Hz, 1 H, HF4’), 3.65F3.52 (m, 2 H, HF5’), 3.17F
+2.92 (m, 8 H, NFC H2), 2.33F2.19 (m, 2 H, HF2’), 2.19F2.01 (m, 2 H, C H2), 1.77F1.62 (m, 2 H, 
+CH2) ppm. 13 C NMR (126 MHz, CDCl 3): δ = 165.9, 163.9, 151.7, 150.8, 136.9, 129.5, 128.6, 
+128.3, 127.6, 126.8, 125.9, 124.9, 121.6, 119.6, 113.5, 112.5, 110.2, 87.8, 84.4, 70.9,  61.8, 
+54.0, 46.1, 42.2, 28.4, 24.5, 19.3, 18.6 ppm. MS (FAB): m/z (%) = 577.1 (25). HRMS (EI) 
+m/z: [M+H]+  Calcd for C 28 H33 N8O6+ 577.2518; Found 577.2518.  
+Synthesis of 5-(4-(2-(4- N,N-(dimethylamino)phenyl)-2H-tetrazol-5-yl)benzoyl)-
+uridine-5’-triphosphate (4). In a dry, argon flushed flask, 7 (50 mg, 0.09 mmol, 1.0 equiv.) 
+and proton sponge (28 mg, 0.13 mmol, 1.5 equiv.) were dried in vacuo overnight. 
+trimethylphosphate (0.95 mL) was added, and the mixture was cooled down to F5 °C , before 
+POCl 3 (8.47 µL, 14.0 mg, 0.09 mmol, 1.05 equiv.) was added rapidly. After stirr ing at F5 °C 
+for 5 h, POCl 3 (0.4 equiv.) was added. After stirring for 1 h, nBu 3N (90.7 µL, 70.8 mg, 0.38 
+mmol, 4.4 equiv.) and ( nBu 3NH) 2P2O7 (1.04 mL of 0.4 M solution in DMF, 0.62 mmol, 6.0 
+equiv.) were added and the ice bath was removed. After 15 min the reaction mixtu re was 
+slowly (over 40 min) dropped into TEAB buffer (6.0 ml, 0.1 M, pH =  7.0). After stirring at room 
+temperature for 3.5 h the solution was lyophilized. The crude product was purif ied by reverse 
+phase HPLC using TEAB buffer (50 mM, pH = 6.8) and MeCN as eluents. The product 
+containing fractions were freezeFdried. The yield was determined by absorption at  260 nm. 
+The product was obtained in 17% yield (0.015 mmol).  ε(260 nm) = 10,800 MF1cm F1. 31 P (202 Page 20 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+21 
+ MHz, D 2O) δ = F 10.58 (d, 1 P, J = 20.8 Hz), F11.66 (d, 1 P, J = 20.6 Hz), F23.28 (t, 1 P, J = 
+20.0 Hz). MS (MALDIFTOF): m/z = 785.0 [MFN 2]+.  
+Synthesis of 2,2,2-trifluoro-N-(prop-2-yn-1-yl)acetamide (18).  In a dried, argon 
+flushed flask, 17 38  (200 mg, 1.28 mmol, 1.0 equiv.) was added to a solution of CDI (0.250 g, 
+1.54 mmol, 1.2 equiv.) in abs. THF (4 mL). This mixture was stirred at r oom temperature for 3 
+h. (iPr) 2NEt (2.23 ml, 1.65 g, 12.8 mmol, 10.0 equiv.) and propargylamine (0.16 mL, 0.14 g, 
+2.56 mmol, 2.0 equiv.) were added. This mixture was stirred at room t emperature overnight. 
+The solvent was evaporated under reduced pressure and the crude product was purified b y 
+column chromatography (hexane:EtOAc 10:1). The product was obtained as a yellow ish oil 
+in a 98% yield (0.30 g, 1.26 mmol).  Rf  (hexane:EtOAc 4:1) = 0.61.  1H NMR  (500 MHz, 
+CDCl 3): δ (ppm) = 4.88 (br, 1 H, alkynylFH), 3.97F3.92 (m, 2 H, propa rgylFCH2), 3.89 – 3.86 
+(m, 2 H, cyclopropeneFC H2), 2.21 (s, 1 H, NF H), 2.17 (s, 3 H, cyclopropeneFC H3), 1.52 (t, 
+J = 5.6 Hz, 1 H, HF3), 0.14 (s, 9 H, C H3FSi). 13 C NMR (125 MHz, CDCl 3): δ 
+(ppm) = 156.6 ( C=O), 134.5 (CF1), 111.1 (CF2), 80.2 (alkyne), 74.03 (alkyne), 
+71.45 (cyclopropeneFC H2), 30.9 (CF3), 18.6 (propargylF CH2), 13.33 (cyclopropeneF CH3), F
+1.13 (CH3FSi). MS (EI): m/z (%):  237.2 (46) [M]+. HRMS (EI) m/z : [M]+  Calcd for 
+C12 H19 NO 2Si  237.1185; Found 237.1180.   
+Synthesis of (2-methyl-3-(trimethylsilyl)cycloprop-2-en-1-yl)m ethyl (3-(1-prop-2-
+yn-1-(uridin-5-yl)carbamate (19). In a dried flask and under argon, 16  (552 mg, 1.56 mmol, 
+1.0 equiv.) and PPh 3 (65.5 mg, 0.25 mmol, 0.16 equiv) were dissolved in abs DMF (20 mL) 
+and dry NEt 3 (20 mL). 18   (462 mg, 1.95 mmol, 1.25 equiv.), CuI (29.6 mg, 0.156 µmol, 0.10 
+equiv.) and Pd(OAc) 2 (28.0 mg, 0.125 mmol, 0.08 equiv.) were added and the mixture was 
+stirred at room temperature for 24 h. After the evaporation of the solven t in vacuo, the crude 
+product was purified by reverse phase column chromatography with water and MeCN  as 
+eluent (gradient: 0% to 50% MeCN over 50 min). After lyophilization, the expected product 
+was obtained as a white foam and a yield of 35% (253 mg, 0.55 mmol). R f  (CH 2Cl 2:MeOH 
+10:1) = 0.45.  1H NMR (500 MHz, DMSOF d6) δ = 11.35 (br, 1 H, HF3), 8.13 (s, 1 H, HF6), 7.54 
+(t, J = 5.5 Hz, 1 H, carbamateFN H), 6.10 (t, J = 6.7 Hz, 1 H, HF1’), 5.25 (d, J = 3.9 Hz, 1 H, 5’F
+OH), 5.09 (t, J = 4.4 Hz, 1 H, 3’FO H), 4.22 (p, J = 3.9 Hz, 1 H, HF4’), 3.97 (d, J = 5.8 Hz, 2 
+H,alkynylFC H2), 3.85F3.78 (m, 1 H, cyclopropeneFC H2), 3.72 (dd, J = 11.1, 5.5 Hz, 1 H, HF3’), 
+3.62 – 3.52 (m, 2 H, HF2’), 2.17 (s, 3 H, cyclopropeneFC H3), 2.11 (dd, J = 6.7, 4.5 Hz, 2 H, HF
+5’), 1.45 (t, J = 5.4 Hz, 1 H, cyclopropeneFH), 0.14 (s, 9 H, C H3FSi) ppm. 13 C NMR (126 MHz, 
+DMSOFd6) δ = 161.6 (uracilFC), 156.3 (uracilFC), 156.3 (carbamate -C=O), 149.5 (CF6), 143.6 
+(cyclopropeneFCF1), 134.6 (cyclopropeneFCF2), 110.3 (uracil), 98.2 (CF1’ ), 90.1 (alkyneFC), 
+87.7 (CF4’), 84.7 (CF3’), 72.2 (alkyneFC), 70.3 (CF5’), 61.1 (cyc lopropeneF CH2), 40.1 (CF2’), 
+30.6 (alkynylF CH2), 18.4 (cyclopropeneFCF3), 13.1 (cyclopropeneF CH3), F1.2 (CH3FSi) ppm. Page 21 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+22 
+ MS (ESI): m/z (%) = 462.18 (17) [MFH]F, 498.16 (100) [M+2H 2O]F. HRMS (ESI) m/z: [MFH]F 
+Calcd for C 21 H28 N3O7Si F 462.1702; Found 462.1713.  
+Synthesis of (2-methyl-cycloprop-2-en-1-yl)methyl (3-(1-prop- 2-yn-1-(uridin-5-
+yl)carbamate (8). In a dried, argon flushed flask 19  (70.0 mg, 0.151 mmol, 1.0 equiv.) was 
+dissolved in abs. DMF (0.5 ml). In a similarly dried flask TBAF hydrate (39.5 mg, 0.151 mmol, 
+1.0 equiv.) were dissolved under argon atmosphere in dry THF (0.5 mL) and added to t he 
+reaction mixture. This was stirred at room temperature for 14 h.  After evaporation of the 
+solvent under reduced pressure, the crude product was purified by column chromatog raphy 
+(CH 2Cl 2:MeOH = 20:1, 0.5% NEt 3). The product was dried in vacuo  and was obtained as a 
+white foam in a yield of 99% (58.5 mg, 0.149 mmol). R f  (CH 2Cl 2:MeOH 10:1) = 0.24.   1H 
+NMR (500 MHz, DMSOF d6) δ  = 11.51 (br, 1 H, HF3), 8.14 (s, 1 H, HF6), 7.61F7.49 (m, 1 H, 
+cyclopropeneFHF3), 6.87 (s, 1 H, carbamateFN H), 6.10 (t,  J = 6.7 Hz, 1 H, HF1’), 5.23 (s, 1 H, 
+5’FOH), 5.08 (s, 1 H, 3’FO H), 4.25F4.19 (m, 1 H, HF4’), 4.00F3.96 (m, 2 H, alkynylFC H2), 3.83F
+3.76 (m, 2 H, HF2’), 3.58 (q, J = 11.1 Hz, 2 H, HF3’), 3.38 – 3.25 (m, 2 H, cyclopropeneFC H2), 
+2.14F2.08 (m, 5 H, cyclopropeneFC H3, HF5’), 1.23 (t, J = 7.3 Hz, 1 H, cyclopropeneFHF3) ppm. 
+13 C NMR (126 MHz, DMSOF d6) δ = 162.3 (uracilFC), 157.0 (uracilFC), 156.9 (carbamateF C), 
+150.1 (CF6), 144.3 (cyclopropeneFCF1), 102.9 (uracilFC), 98.9 (CF1’) , 90.7 (alkyneFC), 88.3 
+(CF4’), 85.4 (CF3’), 74.9 (cyclopropeneFCF2), 72.0 (alkyneFC), 71.0 (CF5’), 61.7 (cyclopropeneF
+CH2), 46.4 (CF2’), 31.3 (alkynylF CH2), 17.4 (cyclopropeneFCF3), 13.4 (cyclopropeneFC H3) 
+ppm. MS (ESI): m/z (%) =  390.13 (53) [MFH]F, 781.27 (100) [2MFH ]F. HRMS (ESI) m/z: [MF
+H]F Calcd for C 18 H20 N3O7F 390.1307; Found 390.1307. 
+Synthesis of (2-methyl-3-(trimethylsilyl)cycloprop-2-en-1-yl)m ethyl (3-(1-prop-2-
+yn-1-(uridin-5’-triphosphate-5-yl)carbamate (3). In a dried, argon flushed flask 8 (15.0 mg, 
+38.3 µmol, 1.0 equiv.) and freshly mortarded proton sponge (12.2 mg, 57.5 µmol, 1.5 equiv.) 
+were dried overnight. Trimethylphosphate and nBu 3N were dried overnight over molecular 
+sieve (under argon). 8 and proton sponge were dissolved in trimethylphosphate (0.308 ml) 
+and cooled to F15 °C using a salt/ice bath. POCl 3 (3.76 µL, 6.18 mg, 40.3 µmol, 1.05 equiv.) 
+were quickly added, and this mixture was cooled and stirred for 4 h. Additional  POCl 3 (1.43 
+µL, 0.4 equiv.) were added and the solution was stirred at F15 °C for another hour. A s olution 
+of dried ( nBu 3NH) 2P2O7 (126 mg, 230 µmol, 6.0 equiv.) and nBu 3N (29.8 µL) in abs. DMF 
+(402 µL) was added to the mixture and the cooling bath was removed. This solution was 
+stirred for 15 min and then added (dropwise) over a period of 40 min into TEAB  buffer (3 ml, 
+0.1 M, pH=7.5). This solution was stirred at room temperature for 4 h and lyophilized. The 
+crude product was purified by reverse phase HPLC using TEAB buffer (0.05 M, pH 7. 8) and 
+MeCN as eluent (gradient: 0% F 50% MeCN in 50 min). The yield was determined by 
+absorption at 260 nm. The product was obtained as white foam in a yield of 9% (3. 45 µmol).  Page 22 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+23 
+ ε(260 nm) = 3,300 MF1cm F1. 31 P (202 MHz, D 2O) δ = F7.75 F F8.42 (m, 1 P), F11.37 (d, 1 P, J = 
+20.1 Hz), F22.8 (t, 1 P, J = 20.2 Hz) ppm. MS (MALDIFTOF): m/z = 627.0 [MFH]F.  
+Primer extension experiments. The reaction mixture (9.5 µL) containing primer 
+(1.5 µM), template (1.8 µM) and buffer were incubated at 90 °C for  10 min. After cooling 
+down to room temperature over 1 h the modified nucleoside triphosphate, other dNT Ps (400 
+µM each) and polymerase (0.5 µL, see PAGE analysis for concentration)  were added to a 
+final reaction volume of 20 µL. The primer extension was carried out at  cited temperatures 
+and cited reaction times as mentioned in the figure captions of PAGE analysis. After cooling 
+down to room temperature, EDTAFcontaining loading buffer (20 µL of 20 mM, pH  = 8.0, 
+89 mM TRIS, 89 mM boric acid, 12 % Ficoll, 0.01 % bromophenol, 0.02 % xylene cyanol FF, 
+7.0 M urea) was added to stop further extension. For postsynthetic labeling, the primer 
+extension experiments were carried out as described above without adding loading buffer at  
+the end. To stop further elongation, the reaction mixture was desalted by illustra MicroSpin 
+G-25 Columns  from GE Healthcare Life Sciences  and freezeFdried afterwards. 
+Postsynthetic bioorthogonal labeling. In case of iEDDA reactions with tetrazineF
+modified DNA, the oligonucleotides were dissolved in  highly purified water (10 µM, with 
+respect to fully elongated primer strand). The modified rhodamine dyes were dissolved in 
+DMSO (10 mM for 20  and 5 mM for 21 ). The labeling reactions were carried out by mixing 
+solutions of oligonucleotides (2 µL) and of dye (2 µL), and shaking at room t emperature over 
+cited times. The reaction was stopped by adding loading buffer (4 µL, see above). T he whole 
+volume was immediately loaded on a denaturating polyacrylamide gel.  The freezeFdried 
+residue was solved in highly purified water to get a 750 nM solution (with res pect to fully 
+elongated primer strand). This solution was spread into fractions (20 µL) and mixed with the 
+corresponding tetrazine modified dye 22  (1 µL of 12.5 mM solution in DMSO). The labeling 
+was performed at different reaction times at room temperature and was st opped by adding 
+loading buffer (20 µL, see above) and loading on the denaturating polyacrylamide gel. The 
+PAGE was performed as described in the following section. The “photoclick ” reaction was 
+performed by adding 40 µL of a 252 µM solution of the sulfonylFmodified Cy3 dye t o 300 µL 
+of a crude primer extension mixture (concentrations described above) followed by irradiation 
+at 365 nm for the specified times with two highFpower LEDs at 20 °C. Aft er irradiation a 20 µL 
+sample was removed and 20 µL of loading buffer were added. The experiments were 
+analyzed by PAGE. 
+Denaturating polyacrylamide gel electrophoresis. The analysis of primer 
+extension and bioorthogonal labeling experiments was performed by denaturating 
+polyacrylamide gel electrophoresis (PAGE). The freshly prepared gel mixtures ( 12% 
+acrylamide/bisacrylamide (19:1), urea (8.3 M), TEMED (2.65 mM),  EDTA (2 mM, pH 8.0, 89 
+mM TRISFbase, 89 mM boric acid) was polymerized by  adding ammonium persulfate (4 mM). Page 23 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+24 
+ The PAGE analysis was performed in a Sequi-Gen GT Sequencing Cell (38 x 50 cm) with a 
+PowerPac HV  from Bio-Rad  at 50°C and 45 W for circa 60 min. As electrolyte a TBE buffer 
+(89 mM TRISFbase, 89 mM boric acid, 2 mM EDTA pH 8.0) was used. For the visualization of 
+the synthesized oligonucleotides a Stella 8300  fluorescence imager from Raytest was used. 
+The irradiation of the fluoresceine and rhodamine dyes happened from upside by t he use of 
+different LEDs ( λexc = 470±20 nm, 540±10 nm or 630±10 nm). The emission was detected by 
+a CCDFcamera (cooled to F20 °C) with different emission filters ( 535±20 nm, 605±10 nm, 
+700±17.5 nm). The analysis of the acquired pictures was done with an AIDA Image Analyser  
+software from Raytest. For quantification the 1D Multi Labeling  mode was used.    
+ 
+Associated Content 
+Supporting Information 
+Standing start experiments with 2 and 3, Images of 1H NMR spectra, 13 C nmr spectra and 
+mass analysis of compounds 5, 1, 12 , 13 , 6, 2, 7, 4, 18 , 19 , 8 and 3. 
+ 
+Author Information 
+Corresponding Author 
+*EFmail: Wagenknecht@kit.edu  
+Notes 
+The authors declare no competing financial interest. 
+ 
+Acknowledgements 
+Financial support by DFG (Project ERACHEM Wa 1386/15F2 and GRK 2039F1) and by  KIT is 
+gratefully acknowlegded. DP thanks the CarlFZeissFStiftung for a PhD fel lowship. The work 
+was supported by the Hungarian Scientific Research Fund (OTKA, NNF110214) and the 
+“Lendület” Program of the Hungarian Academy of Sciences (LP2013F55/2013) 
+ 
+ 
+References 
+ (1) Späte, A.FK.; Bußkamp, H.; Niederwieser, A.; Schart, V. F.; Marx, A.; 
+Wittmann, V. Bioconjugate Chem.  2014 , 25 , 147. 
+ (2) Prescher, J. A.; Dube, D. H.; Bertozzi, C. R. Nature  2004 , 430 , 873. 
+ (3) Chang, P. V.; Bertozzi, C. R. Chem. Commun.  2012 , 48 , 8864. 
+ (4) Dean, K. M.; Palmer, A. E. Nature Chem. Biol.  2014 , 10 , 512. 
+ (5) Merkel, M.; Peewasan, K.; Arndt, S.; Ploschik, D.; Wagenknec ht, H.FA. 
+ChemBioChem  2015 , 16 , 1541. 
+ (6) Gramlich, P. M.; Wirges, C. T.; Manetto, A.; Carell, T. Angew. Chem. Int. Ed.  
+2008 , 47 , 8350. Page 24 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+25 
+  (7) Amblard, F.; Cho, J. H.; Schinazi, R. F. Chem. Rev.  2009 , 109 , 4207. 
+ (8) ElFSagheer, A. H.; Brown, T. Chem. Soc. Rev.  2010 , 39 , 1388. 
+ (9) Seela, F.; Ingale, S. A. J. Org. Chem.  2010 , 75 , 284. 
+ (10) Fauster, K.; Hartl, M.; Santner, T.; Aigner, M.; Kreutz, C .; Bister, K.; Ennifar, 
+E.; Micura, R. ACS Chem. Biol.  2012 , 7, 581. 
+ (11) Aigner, M.; Hartl, M.; Fauster, K.; Steger, J.; Bister , K.; Micura, R. 
+ChemBioChem  2011 , 12 , 47. 
+ (12) Beyer, C.; Wagenknecht, H.FA. Chem. Commun.  2010 , 46 , 2230. 
+ (13) Weisbrod, S. H.; Marx, A. Chem. Commun.  2007 , 1828. 
+ (14) Hong, V.; Steinmetz, N. F.; Manchester, M.; Finn, M. G. Bioconjugate Chem.  
+2010 , 21 , 1912. 
+ (15) Yang, M.; Li, J.; Chen, P. R. Chem. Soc. Rev.  2014 , 43 , 6511. 
+ (16) Kennedy, D. C.; McKay, C. S.; Legault, M. C. B.; Danielson, D. C.; Blake, J. 
+A.; Pegoraro, A. F.; Stolow, A.; Mester, Z.; Pezacki, J. P.  J. Am. Chem. Soc.  2011 , 133 , 
+17993. 
+ (17) Ren, X.; ElFSagheer, A.; Brown, T. Analyst  2015 , 140 , 2671. 
+ (18) Baccaro, A.; Weisbrod, S. H.; Marx, A. Synthesis  2007 , 1949. 
+ (19) Ren, X.; Gerowska, M.; ElFSagheer, A. H.; Brown, T. Bioorg. Med. Chem.  
+2014 , 22 , 4384. 
+ (20) Borsenberger, V.; Howorka, S. Nucl. Acids Res.  2009 , 37 , 1477. 
+ (21) AsareFOkai, P. N.; Augustin, E.; Fabris, D.; Royzen, M. Chem. Commun.  
+2014 , 50 , 7844. 
+ (22) Bußkamp, H.; Batroff, E.; Niederweiser, A.; AbdelFRahman,  O. S.; Winter, R. 
+F.; Wittmann, V.; Marx, A. Chem. Commun.  2014 , 50 , 10827. 
+ (23) Hottin, A.; Marx, A. Acc. Chem. Res.  2016 , 49 , 418. 
+ (24) Debets, M. F.; Hest, J. C. M. v.; Rutjes, F. P. J. T . Org. Biomol. Chem.  2013 , 
+11 , 6439. 
+ (25) Lang, K.; Chin, J. W. ACS Chem. Biol.  2014 , 9, 16. 
+ (26) Patterson, D. M.; Nazarova, L. A.; Prescher, J. A. ACS Chem. Biol.  2014 , 9, 
+592. 
+ (27) Ramil, C. P.; Lin, Q. Chem. Commun.  2013 , 49 , 11007. 
+ (28) Csérep, G. B.; Herner, A.; Kele, P. Methods Appl. Fluoresc.  2015 , 3, 042001. 
+ (29) Ramil, C. P.; Lin, Q. Curr. Opin. Chem. Biol.  2014 , 21 , 89. 
+ (30) Karver, M. R.; Weissleder, R.; Hilderbrand, S. A. Bioconjugate Chem.  2011 , 
+22 , 2263. 
+ (31) Cserép, G. B.; Demeter, O.; Bätzner, E.; Kállay, M.; Wagenknecht, H.FA.; 
+Kele, P. Synthesis  2015 , 47 , 2738. Page 25 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+26 
+  (32) Eördögh, Á.; Steinmeyer, J.; Peewasan, K.; Schepers, U.; Wagenk necht, H.F
+A.; Kéle, P. Bioconjugate Chem.  2016 , 27 , 457. 
+ (33) Arndt, S.; Wagenknecht, H.FA. Angew. Chem. Int. Ed.  2014 , 53 , 14580. 
+ (34) Nuzzolo, M.; Grabulosa, A.; Slawin, A. M. Z.; Meeuwenoord, N. J .; Marel, G. 
+A. v. d.; Kamer, P. C. J. Eur. J. Org. Chem.  2010 , 3229. 
+ (35) Schoch, J.; Wiessler, M.; Jäschke, A. J. Am. Chem. Soc.  2010 , 132 , 8846. 
+ (36) Braun, K.; Wiessler, M.; Ehemann, V.; Pipkorn, R.; Spring, H.; Debus, J.; 
+Didinger, B.; Koch, M.; Muller, G.; Waldeck, W. Drug Design Dev. Ther.  2008 , 5576 , 289. 
+ (37) AsareFOkai, P. N.; Agustin, E.; Fabris, D.; Royzen, M. Chem. Commun.  2014 , 
+50 , 7844. 
+ (38) Patterson, D. M.; Nazarova, L. A.; Xie, B.; Kamber, D. N.; Prescher, J. A. J. 
+Am. Chem. Soc.  2012 , 134 , 18638. 
+ (39) Ludwig, J. Acta Biochim. Biophys. Acad. Sci. Hung.  1981 , 16 , 131. 
+ (40) Wenge, U.; Ehrenschwender, T.; Wagenknecht, H.FA. Bioconjugate Chem.  
+2013 , 24 , 301. 
+ (41) Kong, H.; Kucera, R. B.; Jack, W. E. J. Biol. Chem.  1993 , 268 , 1965. 
+ (42) F. B. Perler, D. G. C., W. E. Jack, L. S. Moran, B. Qiang, R. B. Kucera, J. 
+Benner, B. E. Slatko, D. O. Nwankwo, S. K. Hempstead Proc. Natl. Acad. Sci. U. S. A.  1992 , 
+5577. 
+ (43) H. W. Jannasch, C. O. W., S. J. Molyneaux, T. A. Langworthy Appl. Environ. 
+Microbiol.  1992 , 3472. 
+ (44) Kermekchiev, M. B.; Kirilova, L. I.; Vail, E. E.; B arnes, W. M. Nucl. Acids Res.  
+2009 . 
+ (45) Huber, M. C.; Schreiber, A.; Olshausen, P. v.; Varga, B. R.;  Kretz, O.; Joch, 
+B.; Barnert, S.; Schubert, R.; Eimer, S.; Kele, P.; Schill er, S. M. Nature Mat.  2015 , 14 , 125. 
+ (46) Kamber, D. N.; Nazarova, L. A.; Liang, Y.; Lopez, S. A.; Pa tterson, D. M.; 
+Shih, H.FW.; Houk, K. N.; Prescher, J. A. J. Am. Chem. Soc.  2013 , 135 , 13680. 
+ (47) Yang, J.; Šečkutė, J.; Cole, C. M.; Devaraj, N. K. Angew. Chem. Int. Ed.  2012 , 
+51 , 7476. 
+ (48) Yang, J.; Liang, Y.; Seckute, J.; Houk, K. N.; Devaraj, N.  K. Chem. Eur. J.  
+2014 , 20 , 3365. 
+ (49) Clovis, J. S.; Eckell, A.; Huisgen, R.; Sustmann, R. Chem. Ber.  1967 , 100 , 60. 
+ (50) Wang, Y.; Hu, W. J.; Song, W.; Lim, R. K. V.; Lin, Q.  Org. Lett.  2008 , 10 , 3725. 
+ 
+  Page 26 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+27 
+ Graphical Abstract 
+ Page 27 of 27
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60

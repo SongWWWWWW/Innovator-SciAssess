@@ -1,0 +1,780 @@
+Ionic association analysis of LiTDI, LiFSI and LiPF 6in
+EC/DMC for better Li-ion battery performances
+Christopher L. Berhaut,
+ *acDaniel Lemordant,
+aPatrice Porion,
+b
+Laure Timperman,
+aGr´egory Schmidtcand M ´eriem Anouti
+a
+New lithium salts such as lithium bis( ﬂuorosulfonyl)imide (LiFSI) and lithium 4,5-dicyano-2-(tri ﬂuoromethyl)
+imidazole-1-ide (LiTDI) are now challenging lithium hexa ﬂuorophosphate (LiPF 6), the most used electrolyte
+salt in commercial Li-ion batteries. Thus it is now important to establish a comparison of these electrolytecomponents in a standard solvent mixture of ethylene carbonate and dimethyl carbonate (EC/DMC: 50/50 wt%). With this aim, transport properties, such as the ionic conductivity, viscosity and
+7Li self-di ﬀusion
+coeﬃcient have been deeply investigated. Moreover, as these properties are directly linked to the nature
+of the interionic interactions and ion solvation, a better understanding of the structural properties ofelectrolytes can be obtained. The Li salt concentration has been varied over the range of 0.1 mol L
+/C01to
+2 mol L/C01at 25/C14C and the working temperature from 20/C14Ct o8 0/C14C at the ﬁxed concentration of
+1 mol L/C01. Experimental results were used to investigate the temperature dependence of the salt ion-pair
+(IP) dissociation coe ﬃcient ( aD) with the help of the Walden rule and the Nernst –Einstein equation. The
+lithium cation e ﬀective solute radius ( rLi) has been determined using the Jones –Dole–Kaminsky equation
+coupled to the Einstein relation for the viscosity of hard spheres in solution and the Stokes –Einstein
+equation. From the variations of aDand r Liwith the temperature, it is inferred that in EC/DMC LiFSI forms
+solvent-shared ion-pairs (SIP) and that, LiTDI and LiPF 6are likely to form solvent separated ion-pairs
+(S2IP) or a mixture of SIP and S 2IP. From the temperature dependence of aD, thermodynamic parameters
+such as the standard Gibbs free energy, enthalpy and entropy for the ion-pair formation are obtained.
+Besides being in agreement with the information provided by the variations of aDand r Li, it is concluded
+that the ion-pair formation process is exergonic and endothermic for the three salts in EC/DMC.
+1. Introduction
+The current desire to continuously increase the use of renew-
+able and green energy in order to reduce the dependence on
+fossil fuel reserves comes with the necessity to multiply solar,tidal and wind power harvesting technologies. However, greenenergy is intermittent and depends on the weather. An energyshortage (at night, during windless and/or cloudless periods)has as much chance of happening as an energy surplus(summer days, storms). The use of technologies capable ofstoring energy directly where it is produced does not only solve
+the problem of the uncertainty of green energy delivery but also
+relieves the power grid and prevents its expansion. Indeed, theproduced energy does not have to be transported over greatdistances as it is when coming from large-scale power plants,and the line-losses are reduced. Batteries are ideal candidatesfor such an application. Furthermore, stationary batteries can
+buﬀer voltage uctuations to meet the power demands of
+consumers.
+The lithium-ion battery (LiB) is the most popular recharge-
+able battery compared to other technologies due to its highenergy density and its good cycle life.
+1–6Since the commercial-
+ization of its rst generation by Sony in 1990 (ref. 7) LiBs have
+known an impressive increase in performance and a decrease inprice.
+8Today, LiBs can not only be found in all kinds of portable
+electronic devices such as smartphones, portable computersand digital cameras but also in larger systems such as electricvehicles.
+6Thus, because of the increasing use of the LiB tech-
+nology it is important for the future LiB generations to be evenmore performant and safe. To increase the energy density of
+LiBs higher-capacity materials are being explored. Oxygen-
+based and sulfur (Li
+2S) positive electrodes are currently being
+studied9,10while silicon-alloys11–13show promising results as
+negative electrode material. Safety can be improved througha better choice of the battery components.
+The electrolyte is one of the most important component of
+Li-ion batteries and represented a production of 103 kt and 1.4B$ in revenues in 2016.
+14Among all the Li salts that can be usedaLaboratoire PCM2E (EA 6296), Universit ´e François Rabelais de Tours, UFR Sciences et
+Techniques, Parc de Grandmont, 37200 Tours, France. E-mail: christopher.berhaut@outlook.com
+bICMN CNRS - Universit ´e d'Orl ´eans, UMR 7374, 1b rue de la F ´erollerie, 45071 Orl ´eans
+Cedex 02, France
+cARKEMA, rue Henri Moissan, 69493 Pierre B ´enite, FranceCite this: RSC Adv. ,2 0 1 9 , 9,4 5 9 9
+Received 11th October 2018
+Accepted 28th January 2019
+DOI: 10.1039/c8ra08430krsc.li/rsc-advances
+This journal is © The Royal Society of Chemistry 2019 RSC Adv. ,2 0 1 9 , 9,4 5 9 9 –4608 | 4599RSC Advances
+PAPER
+Open Access Article. Published on 06 February 2019. Downloaded on 5/27/2025 8:22:51 AM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+View Journal
+ | View Issue
+as electrolyte salts, only lithium tetra uoroborate (LiBF 4) and
+lithium hexa uorophosphate (LiPF 6) have been commercial-
+ized in current cells. Nevertheless, new salts like lithium bis(-uorosulfonyl)imide (LiFSI) and lithium 4,5-dicyano-2-
+(triuoromethyl)imidazole-1-ide (LiTDI) are now challenging
+LiPF
+6. Despite exhibiting many advantages over LiPF 6,the main
+limitation for their use in commercial batteries is their cost andavailability. One of the objectives of this article is to establisha comparison between LiPF
+6, LiTDI and LiFSI dissolved in
+a standard solvent: a mixture of ethylene carbonate and
+dimethyl carbonate (EC/DMC: 50/50 wt%). Beside securityissues and interface stability with electrode materials, iontransport properties are the most important features for anelectrolyte. Hence, in this work is presented an extendedcomparative study of the electrolyte transport properties, suchas ion conductivity, electrolyte viscosity and self-di ﬀusion
+coeﬃcients. Moreover, from a deep study of these properties,
+are inferred other important parameters such as ion size, ion
+solvation and ion pairing, which can allow a better under-standing of the behavior of lithium salts in solution.
+15,16
+2. Theory
+2.1. Ion-pairing
+Electrolytes for Li-ion batteries generally contain 1 mol L/C01of
+lithium salt dissolved in a mixture of alkylcarbonate solventssuch as EC/DMC. In spite of the relatively high dielectric
+constant of EC, the formation of ion-pairs (IP) may occur. If M
++,
+X/C0and S stand respectively for the metallic cation, the anion
+and a solvent molecule then three kinds of ion-pairs arecommonly described as illustrated in Fig. 1: (M
++X/C0) the contact
+ion-pairs (CIP), (M+SX/C0) the solvent shared ion-pairs (SIP) and
+the (M+SSX/C0) solvent separated ion-pairs (S 2IP) when both ions
+retain their primary solvation shell. In low permittivity solventshigher ion-aggregates (AGG) may exist such as M
++X/C0M+triple
+ions, (M+X/C0)2ion-pair dimers, or even larger species.17,18Ion-
+pair population varies with ion size, solvent properties andtemperature. The thermodynamic parameters describing ionassociation are the molar Gibbs free energy ( DG
+IP) for ion
+pairing and the related enthalpy ( DHIP) and entropy ( DSIP).
+These parameters are linked to each other and to the activityratio ( Qr) and equilibrium constant ( KIP) of the chemical reac-
+tion describing the association, by the following equation.
+DGIP¼DHIP/C0TDSIP¼RTln(Qr/KIP) (1)
+The ionic association process which leads to CIP or SIP is
+generally dominated by a positive DHIP.
+DHIP¼DHel+DHsol (2)
+where DHelandDHsolare the electric and solvation contribu-
+tions to enthalpy.
+The coulombic energy released when two oppositely charged
+ions are brought together, forming an ion pair, is an exothermicprocess ( DH
+el<0Jm o l/C01) but this contribution is over-
+compensated by the de-solvation contribution making the ion-pairing enthalpy DH
+IP(T) positive. As a matter of fact, during
+association, the electric eld becomes smaller around the ions
+that are now paired and consequently, an appreciable number
+of electrostricted solvent molecules are released to the bulk
+solvent. This phenomenon, being the inverse process of solva-tion, leads to a large endothermic solvation enthalpy contri-bution ( DH
+sol) which dominates the overall enthalpy DHIP. The
+entropy variation DSIPcorresponding to the formation of an ion
+pair can also be expressed as the sum of two terms:
+DSIP¼DS+DSsol (3)
+where DSandDSsolare respectively the ion pairing entropy
+variation under vacuum and the entropy variation resultingfrom the change in ion solvation in the considered solvent.
+Ion association leads to a decrease in entropy DS<0JK
+/C01
+mol/C01as a solution containing un-associated ions is more
+disordered than a solution containing ion-pairs. Still, the
+displacement of solvent molecules from the solvation shell ofthe cation or the anion to the bulk solvent leads to a positivecontribution ( DS
+sol>0JK/C01mol/C01) to the global entropy. The
+sign of DSIPdepends on the magnitude of these two opposite
+contributions. O en the resulting ion pairing entropy is
+positive.
+Fig. 1 Schematic view of di ﬀerent types of ion-pairs, (a) contact ion-pair (CIP), (b) solvent-shared ion-pair (SIP) and (c) solvent separated ion-pair
+(S2IP) in the case of the LiTDI salt dissolved in EC.
+4600 |RSC Adv. ,2 0 1 9 , 9,4 5 9 9 –4608 This journal is © The Royal Society of Chemistry 2019RSC Advances Paper
+Open Access Article. Published on 06 February 2019. Downloaded on 5/27/2025 8:22:51 AM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+In the case of CIP and SIP, a large release of solvating
+molecules to the bulk occurs and hence DHIP$0 J mol/C01and
+DSIP>0JK/C01mol/C01. According to the Van't Ho ﬀequation, any
+increase in temperature will favors ion pairing. On the contrary,in the case of S
+2IP only solvent molecules belonging to the
+second solvation shell may be released during ion-pairingleading to a low and possibly negative association enthalpyand entropy. In consequence, any temperature increase willhave no e ﬀect or favor ion-pair dissociation, depending on the
+magnitude of DH
+IP.
+2.2. Lithium e ﬀective ionic radius
+As presented in Fig. 2, the Li+eﬀective solute radius ( rs) repre-
+sents the radius of the sphere englobing the species thatparticipate in the rst solvation layer of the lithium cation, its
+center.
+Two methods were used herein to estimate r
+s.Therst one
+makes use of the Stokes –Einstein equation applied to7Li self-
+diﬀusion coe ﬃcients as:
+D(Li)¼kT/c (4)
+where cand kare the drag coe ﬃcient and the Boltzmann
+constant. For spherical entities, the drag coe ﬃcient is related to
+the eﬀective radius rs,stokes by applying the Stokes law:
+c¼6phrs,stokes (5)
+where his the viscosity of the electrolyte. Thus, from eqn (4) and
+(5) the e ﬀective Stokes radius can be deduced:
+rs,stokes ¼(kT)/(6phD(Li)) (6)
+The second approach for determining rs,is to use both the
+Einstein relation for the viscosity of a solution of hard spheresand its extension to spherical shaped suspensions (8)
+19and the
+Jones –Dole –Kaminsky (JDK) eqn (7):20–23
+hr¼1+AOC+B C+D C2(7)
+In this equation, hris the relative viscosity of the solution ( hr
+¼h/h/C14),Cthe salt concentration and A,B,Dparametersdescribing respectively long-range ion –ion interactions, volume
+eﬀects and short-range interactions. At concentrations higher
+than 0.1 mol L/C01theAOCterm is negligible.24The Bparameter
+is closely linked to the molar volume of the solute as indicatedby the Einstein relation (8). Finally, Dremains an adjustable
+parameter as no equation has yet been found to calculate thisterm. At concentrations lower than 0.1 mol L
+/C01theDC2term
+can be considered negligible compared to the other terms of theJDK equation but is predominant at higher concentrations.
+B¼2:5/C20
+4
+3prs;JDK3NA/C21
+(8)
+where Bis the JDK equation parameter, NAthe Avogadro
+number (6.022 /C21023mol/C01) and rs,JDK the solute e ﬀective
+radius determined by using the JDK equation. Hence, its valueis given by:
+r
+s;JDK¼ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+3
+10pNAB3s
+(9)
+2.3. Ion-pair dissociation coe ﬃcients
+The dissociation coe ﬃcient ( aD) of the lithium salt, dissolved at
+the concentration Cin the solvent mixture, is de ned by the
+equilibrium described in Fig. 3.
+Determining aDis not straightforward when the solute
+activity coe ﬃcient is di ﬃcult to determine and this is the case
+for the present electrolytes.
+Nevertheless, two alternative methods can be used for this
+purpose. The rst one makes use of the Walden rule (Method 1)
+and the second involves the use of the self-di ﬀusion coe ﬃcients
+of the charged species (Method 2).
+2.3.1. Method 1: the Walden rule. The classical Walden
+rule25is an empirical rule stating that the molar conductivity L
+(mS cm2mol/C01) times the viscosity h(mPa s) is constant for the
+same ionic species in di ﬀerent solvents. However, the Lh
+product independence to the solvent is only true at high dilu-tion at which point ionic association is negligible and salt
+concentration does not a ﬀect viscosity.
+26This rule is relatively
+well adapted to the study of aqueous solutions and of a highnumber of organic solutions. Angell has extended the previousrelation to other types of solutions by introducing the “frac-
+tional Walden rule ”
+27(10):
+Lhn¼constant (10)
+where nis a constant 0 < n<1 .28–31
+Fig. 2 Schema presenting the lithium cation e ﬀective solute radius.
+ Fig. 3 Schema de ﬁning the dissociation phenomena.
+This journal is © The Royal Society of Chemistry 2019 RSC Adv. ,2 0 1 9 , 9,4 5 9 9 –4608 | 4601Paper RSC Advances
+Open Access Article. Published on 06 February 2019. Downloaded on 5/27/2025 8:22:51 AM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+By plotting ln( L)vs.ln(h) for the present electrolytes, nwas
+found to be close to 1 as indicated by the values displayed inTable 1.
+The dissociation coe ﬃcients of LiTDI, LiPF
+6and LiFSI could
+then be estimated using eqn (11):33–35
+Lexph
+L/C14h/C14¼aD;Wal (11)
+where Lexp,L/C14(Τ) and h/C14(Τ) are the measured molar conduc-
+tivity, the high dilution limiting molar conductivity (reported inTable 2) and the solvent viscosity, all three depending on the
+temperature.
+The limiting molar conductivity L
+/C14values were obtained by
+extrapolating at high dilution the variations of Lvs. C1/2
+according to the Debye –H¨uckel –Onsager eqn (12):
+Lexp¼L/C14/C0Sﬃﬃﬃﬃ
+C2p
+(12)
+where Sis a constant.
+2.3.2. Method 2: Nernst –Einstein equation. This method
+involves the knowledge of the self-di ﬀusion coe ﬃcient values of
+the ionic species.36The ratio of the experimental molar
+conductivity Lexpto the molar conductivity (S m2mol/C01)
+calculated from the Nernst –Einstein equation ( LNE) represents
+the dissociation coe ﬃcient of the considered salt:
+aD;NE¼Lexp
+LNE(13)
+LNEis calculated using eqn (14):
+LNE¼F2
+RTðDþþD/C0Þ (14)
+where Fis the Faraday constant, Rthe ideal gas constant, D+and
+D/C0the self-di ﬀusion coe ﬃcients of the cation and the anion,
+and Tthe temperature. The measured self-di ﬀusion coe ﬃcients
+of the lithiated species ( D(7Li)) and of the uorinated species
+(D(19F)) were considered close enough to D+and D/C0to consider
+that:
+LNE¼F2
+RTðDð7LiÞþDð19FÞÞ (15)LNEvalues are derived from the assumption that all of the
+diﬀusing lithiated and uorinated species detected during the
+Pulse-Gradient Spin-Echo Nuclear Magnetic Resonance (PGSE-NMR) measurement contribute to the molar conductivity.Hence, the Nernst –Einstein equation gives the molar conduc-
+tivity of the electrolyte as it should be if all ion-pairs weredissociated and/or if all charged species contribute to the bulkconductivity.
+3. Experimental
+3.1. Material and cell preparation
+Highly pure (GC grade, molecular purity >99%) ethylene
+carbonate (EC) purchased from Fluka, and anhydrous dime-thylcarbonate (DMC, molecular purity >99%) purchased from
+Sigma-Aldrich, were used as received. The alkyl-carbonate EC/
+DMC (50/50 wt%) mixture used was prepared using a Sarto-rius 1602 MP balance with a /C61/C210
+/C04g accuracy in an argon
+lled MBraun glove box at 25/C14C with less than 5 ppm of moister
+content. A GeneCust desiccant bag was placed in the mixture toreduce the water content to a minimal level.
+The battery grade lithium hexa uorophosphate (LiPF
+6)
+purchased from Fluorochem was kept and used under the dry
+atmosphere of the glove box.
+The lithium 4,5-dicyano-2-(tri uoromethyl)imidazole-1-ide
+(LiTDI) and lithium bis( uorosulfonyl)imide (LiFSI) were
+supplied by Arkema (Pierre-B ´enite, France). Before use LiTDI
+was dried under vacuum at 120/C14C and then placed under a dry
+atmosphere in the glove box and kept there. LiTDI, LiFSI andLiPF
+6were dissolved in EC/DMC (50/50 wt%) at concentrations
+going from 1 /C210/C04mol L/C01to 2 mol L/C01in the glove box and
+kept there until use.
+Prior to any measurement, the water content of each elec-
+trolyte was measured using an 831 Karl-Fisher Coulometer(Metrohm). The water content of the LiPF
+6and LiFSI electro-
+lytes was lower than 20 /C61 ppm and that of the LiTDI elec-
+trolytes, lower than 100 /C61 ppm as this salt is very hygroscopic.
+3.2. Experimental methods
+3.2.1. Conductivity measurements. Were performed using
+two diﬀerent instruments. The rst is a Crison (GLP 31) digital
+multi-frequencies (1000 –5000 Hz) conductometer. The
+temperature (from 10/C14Ct o8 0/C14C) was controlled by a JULABO
+thermostat bath with an accuracy of 0.2/C14C. Before any
+measurement the conductometer cell was calibrated usingstandard KCl solutions at three di ﬀerent concentrations. The
+second instrument is a BioLogic Multichannel ConductivityMeter based on frequency Response Analyser (MCM 10) con-nected to a Peltier based temperature control unit with 10 slots(WTSH 10). The measurements where made using sealed cellswith Pt parallel plate electrodes protecting the samples from air
+exposure.
+3.2.2. Density and viscosity measurements. Were carried
+out from 10
+/C14Ct o6 0/C14C using respectively an Anton Parr digital
+vibrating tube densitometer (model 60/602, Anton Parr, France)and an Anton Parr rolling-ball viscometer (Lovis 2000M/ME,Table 1 Values of the constant nof the fractional Walden rule for
+LiTDI,32LiPF 6(ref. 32) and LiFSI
+LiTDI LiPF 6 LiFSI
+n 1.0 0.9 0.8
+Table 2 Limiting molar conductivity L/C14values of LiTDI, LiFSI, and LiPF 6
+in EC/DMC (50/50 wt%) at di ﬀerent temperatures
+25/C14C5 0/C14C6 0/C14C8 0/C14C
+L/C14(10/C04/C2Sm2mol/C01) LiTDI 50.5 68.9 76.6 92.2
+LiFSI 43.5 59.2 65.5 78.8LiPF
+6 49.4 63.7 79.4 85.7
+4602 |RSC Adv. ,2 0 1 9 , 9,4 5 9 9 –4608 This journal is © The Royal Society of Chemistry 2019RSC Advances Paper
+Open Access Article. Published on 06 February 2019. Downloaded on 5/27/2025 8:22:51 AM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+Anton Parr, France). In both cases the cell temperature was
+regulated within /C60.02/C14C. Dynamic viscosity values reported in
+this paper were calculated by taking into account the e ﬀect of
+the sample density and the buoyancy of the ball in each sampleas a function of temperature. The densitometer was rstly
+calibrated at all temperatures with degassed water and dehu-midied air at atmospheric pressure as recommended by the
+constructor while ultra-pure water was used to calibrate theviscometer. The uncertainty of the density and viscosity
+measurements were better than 5 /C210
+/C05gc m/C03, and 1%,
+respectively.
+3.2.3. Pulse-gradient spin-echo NMR (PGSE-NMR). Experi-
+ments were performed on a Bruker DSX100 NMR spectrometerwith a 2.35 T superconducting magnet, equipped with a 10 mmmicroimaging probe (Micro5 Bruker) without a lock system. TheLarmor resonance frequencies are 39.91 MHz and 94.20 MHzfor
+7Li and19F nuclei, respectively. All measurements were
+performed with the same NMR pulse sequence. In order to
+determine the activation energy for the di ﬀusion process of
+each species, the NMR runs were carried out over a temperaturerange from 20
+/C14Ct o8 0/C14C within an accuracy of /C61/C14C and a step
+DT¼5/C14C. The samples were prepared and placed in sealed
+glass tubes in a glove box. For NMR measurements, sampleswere thermally equilibrated at each temperature during 30 minbefore any acquisition in order to allow a good homogeneity of
+the set point temperature across the whole samples. Finally, all
+chemical shi references were set to a particular arbitrary value
+for convenience. Self-di ﬀusion data concerning LiPF
+6and LiTDI
+in EC/DMC are taken from the literature.
+4. Results and discussion
+The transport properties of LiTDI, LiFSI and LiPF 6in EC/DMC
+are investigated at xed concentration (1 mol L/C01) over a large
+temperature range or at 25/C14C as a function of the concentration
+in Li salt that ranges from 0 to 2 mol L/C01. From these results, the
+Li+eﬀective radius, the mean ion-pair dissociation coe ﬃcient
+and the thermodynamic parameters for ion-pair formation aredetermined. Finally, the most likely ion-pair structure for thesesalts is proposed.
+4.1. Conductivity, viscosity and self-di ﬀusion coe ﬃcients
+Conductivities and viscosities of the studied electrolytes are
+used here to calculate the ion-pair (IP) dissociation coe ﬃcient
+by using the Walden rule. With this aim, LiFSI conductivitiesand viscosities in EC/DMC have been measured as a function ofthe temperature and the results are presented in Fig. 4.
+The data plotted in Fig. 4 shows that the Arrhenius equations
+for the conductivity and the viscosity are veri ed:
+h¼h
+0exp1
+R/C20Eah
+T/C21
+(16)
+s¼s0exp1
+R/C20/C0Eas
+T/C21
+(17)In eqn (16) and (17), EahandEasare the activation energies for
+the two processes and h0ands0tting parameters. The values
+of these parameters are reported in Table 3 together with thosefor LiTDI and LiPF
+6in EC/DMC. The R2correlation coe ﬃcient
+values, which are over 0.99, show that eqn (16) and (17) t
+perfectly the experimental results obtained over the tempera-ture range investigated.
+The E
+asvalues are a slightly lower than that of Eahbut, by
+taking into account the uncertainty, it can be considered thatE
+asxEah(especially for LiTDI). When Eas¼Eahthe Walden
+product shis strictly independent of the temperature and hence
+remains constant. Thus, this relation in only approximatelyveried.
+Conductivity variations at 25
+/C14C of LiTDI, LiFSI and LiPF 6in
+EC/DMC have been represented as a function of the salt
+concentration in Fig. 5. All curves present a maximum of
+conductivity, which depends on the nature of the anion: at0.75 mol L
+/C01for LiTDI, 1 mol L/C01for LiPF 6and 1.16 mol L/C01for
+LiFSI. The maximum of conductivity smaxfor each electrolyte is
+reported in Table 4. In the case of LiTDI, smaxis only of 6.8
+Fig. 4 Logarithmic plot of the conductivity (blue squares) and the
+viscosity (red discs) of LiFSI at 1 mol L/C01in EC/DMC (50/50 wt%) as
+a function of 1/T.
+Table 3 Arrhenius ﬁtting parameters for the conductivity and viscosity
+of the investigated 1 mol L/C01LiX (X ¼TDI/C0, FSI/C0or PF 6/C0) in EC/DMC
+(50/50 wt%) electrolytes with R2the correlation coe ﬃcient resulting
+from the ﬁt procedure
+Conductivity s0(mS cm/C01) Eas(kJ mol/C01)/C60.5 R2
+LiTDI 1324 13.6 0.9948
+LiFSI 1292 11.6 0.9965
+LiPF 6 1545 12.1 0.9986
+Viscosity h0 Eah(kJ mol/C01)/C60.5 R2
+LiTDI 0.017 14.1 0.9992
+LiFSI 0.009 13.4 0.9979
+LiPF 6 0.011 14.1 0.9984
+This journal is © The Royal Society of Chemistry 2019 RSC Adv. ,2 0 1 9 , 9,4 5 9 9 –4608 | 4603Paper RSC Advances
+Open Access Article. Published on 06 February 2019. Downloaded on 5/27/2025 8:22:51 AM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+mS cm/C01owing to its lower dissociation coe ﬃcient32in EC/
+DMC. This means that LiTDI starts forming ion-pairs ata lower concentration than LiFSI and LiPF
+6. Once the maximum
+conductivity is reached, the conductivity drops more or lesssharply owing to the increase in viscosity that depends on the
+salt anion .
+The
+7Li and19F self-di ﬀusion coe ﬃcients ( D(7Li) and D(19F))
+of the LiTDI, LiPF 6and LiFSI at 1 mol L/C01in EC/DMCelectrolytes were determined by PGSE-NMR as a function of
+the temperature. Results are reported in Fig. 6.
+It can be noticed that D(7Li), which corresponds to the self-
+diﬀusion of all species containing at least one7Li nucleus,
+does not exhibit any signi cate change from one lithium salt to
+the other contrarily to D(19F), the self-di ﬀusion of all species
+containing at least one19F nucleus. D(19F) values are larger than
+D(7Li) and depends on the anion size with the following
+sequence:
+D(19F)TDI<D(19F)FSIFD(19F)PF6
+Hence, the species containing a smaller anion di ﬀuse more
+rapidly.
+4.2. Lithium e ﬀective ionic radius
+Relative viscosities of LiTDI and LiFSI in EC/DMC are plotted
+against the salt concentration in Fig. 7 at several temperatures.All curves have been tted according to the JDK eqn (7). It can be
+noticed that the DC
+2term of this equation becomes predomi-
+nant when the salt concentration is over 0.1 mol L/C01. The tting
+curves exhibit a high correlation constant: R2¼0.99999, justi-
+fying the use of the JDK equation.
+The JDK equation Bparameter values and that of the rs,JDK
+radii, deduced from eqn (9), for the LiTDI, LiFSI and LiPF 6
+Fig. 5 Conductivity of LiTDI, LiFSI and LiPF 6in EC/DMC at 25/C14Ca s
+a function of the salt concentration.
+Table 4 Maximum conductivity ( smax) and concentration in salt at
+which it is obtained ( Cm) in EC/DMC at 25/C14C
+LiTDI LiFSI LiPF 6
+smax(mS cm/C01) 6.8 12.3 11.4
+Cm(mol L/C01) 0.75 1.16 1.00
+Fig. 67Li and19F self-di ﬀusion coe ﬃcients ( D(7Li) and D(19F)) of LiTDI
+(blue squares), LiPF 6(red circles) and LiFSI (green triangles) at 1 mol L/C01
+in EC/DMC as a function of the temperature.
+Fig. 7 Variations of the relative viscosity ( hr/C01) as a function of the
+concentration of LiTDI (a) and LiFSI (b) in EC/DMC at severaltemperatures.
+4604
+|RSC Adv. ,2 0 1 9 , 9,4 5 9 9 –4608 This journal is © The Royal Society of Chemistry 2019RSC Advances Paper
+Open Access Article. Published on 06 February 2019. Downloaded on 5/27/2025 8:22:51 AM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+electrolytes are reported in Table 5. The Li+eﬀective solute
+radius, which has been obtained by using the JDK equationcoupled to the Einstein relation and by applying the Stokes –
+Einstein equation, is plotted against the temperature in Fig. 8.
+The graphs reported in Fig. 8 show that r
+s,JDK values are
+systematically larger than rs,Stokes . The reason for that is not
+clear but in the case of rs,JDK, the ions or ion-pairs are submitted
+to a shear stress but not in the case of rs,Stokes which is deduced
+from self-di ﬀusion measurements. Hence, the transport
+conditions are not strictly equivalent and the number ofsolvating molecules could be di ﬀerent.Regarding the variations of r
+s,JDK and rs Stokes with the
+temperature, the same trend is observed when the temperature
+is increased: rs(Li+, LiTDI) does not vary signi cantly, rs(Li+,
+LiPF 6) increases and rs(Li+, LiFSI) decreases. This suggests that
+the three lithium salts form di ﬀerent types of ion-pairs which
+themselves exhibit a di ﬀerent behavior when the temperature is
+raised. This will be analyzed in the following paragraphs.
+Therst solvation layer of the lithium cation for LiTDI in EC/
+DMC has been modelized using the Conductor-Like Screening
+Model (COSMO) procedure. The results of this simulation are
+represented in Fig. 9. Three solvent molecules and one anionwere arranged around the cation without considering polari-zation and deformation of the electron cloud.
+The black circle having the lithium cation at its center
+corresponds to the section of the JDK solvation sphere (radiusr
+s,JDK). As the rs,Stokes is even smaller, it appears clearly that the
+JDK equation allows a better estimation of the lithium e ﬀective
+solute radius. One possible reason for that is that the rs,Stokes
+values are deduced from D(7Li), the self-di ﬀusion coe ﬃcient of
+all species containing a lithium ion and not D+, that of free
+lithium ions only.
+4.3. Ion-pair dissociation coe ﬃcients
+Variations of the ion-pair dissociation coe ﬃcients with the
+temperature which are obtained by using eqn (11) ( aD,Wal )o r
+eqn (13) ( aD,NE) are plotted in Fig. 10.
+As expected from its lower conductivity, LiTDI is the less
+dissociated salt of the three in EC/DMC even with TDI/C0, a large
+h¨uckel anion with a highly delocalized negative charge.37The
+size of the anion and its delocalized charge should be in favor of
+poor coulombic interactions. It can be noticed that both
+methods lead to aDvalues which are in fair agreement for LiTDI
+and LiFSI but not for LiPF 6as the di ﬀerence reaches 15%. As
+indicated by the graphs reported in Fig. 10, both methods agreeon the variations of a
+Dwith the temperature: aDdoes not
+depend on the temperature in the case of the LiTDI basedelectrolyte, but on the contrary, decreases with the temperaturein the case of LiPF
+6and LiFSI. These observations suggest that
+the ion pairs formed by each salt in EC/DMC do not have the
+same structure. It can also be noted that the temperatureTable 5 Values of Band of rs,JDK obtained by coupling the Einstein
+relation and the JDK equation for LiTDI, LiFSI and LiPF 6in EC/DMC
+T(/C14C) B(L mol/C01) rs,JDK (nm)
+LiTDI 20 0.69 0.48
+30 0.68 0.4840 0.66 0.47
+60 0.66 0.48
+LiFSI 20 0.75 0.49
+30 0.68 0.4750 0.45 0.42
+60 0.40 0.40
+LiPF
+6 20 0.43 0.4130 0.49 0.43
+40 0.55 0.45
+60 0.64 0.47
+Fig. 8 The e ﬀective Li+solute radius calculated from the JDK equa-
+tion (a) and the Stokes –Einstein equation (b) in the electrolytes con-
+taining 1 mol L/C01of LiTDI, LiFSI or LiPF 6in EC/DMC as a function of the
+temperature.
+Fig. 9 Representation of the ﬁrst solvation sphere of Li+in the case of
+LiTDI dissolved in EC/DMC.
+This journal is © The Royal Society of Chemistry 2019 RSC Adv. ,2 0 1 9 , 9,4 5 9 9 –4608 | 4605Paper RSC Advances
+Open Access Article. Published on 06 February 2019. Downloaded on 5/27/2025 8:22:51 AM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+independence of aD(LiTDI) is in agreement with the relation
+between the activation energies EahzEaswhich has been found
+experimentally for LiTDI. Thus, according to eqn (16) and (17),
+the Walden product does not depend on the temperature.
+4.4. Gibbs free energy of association for LiTDI, LiPF6 and
+LiFSI in EC/DMC
+The dissociation coe ﬃcient of LiTDI, LiFSI and LiPF 6in EC/
+DMC, which is strictly below 1 at the selected concentrationof 1 mol L
+/C01, is evidence of the existence of ion-pairs and/or
+larger aggregates within the electrolytes. The equilibriumconstant K
+IPfor ion pair formation:
+Li++X/C0/LiX
+can be deduced from aDvalues by:
+KIP¼ð1/C0aDÞ
+aD2C(18)
+The standard Gibbs free energy for ion pair formation, DG/C14
+IP;
+can be calculated by:
+DG/C14
+IP¼/C0RTlnðKIPÞ (19)
+The temperature dependence of DG/C14
+IPis plotted in Fig. 11.
+DG/C14
+IPvalues calculated with aD,Wal andaD, NE are close exceptedin the case of LiPF 6. Because the LiFSI-EC/DMC electrolyte has
+a higher conductivity than LiPF 6-EC/DMC it is likely that LiFSI is
+in a less associated state in the present experiment conditions.Thus, the considered DG
+/C14
+IP(LiPF 6) was calculated using aD,NE.
+For LiPF 6and LiFSI in EC/DMC, DG/C14
+IPvalues are negative.
+Thus, the entropy contribution to the free energy dominate the
+enthalpy contribution meaning that ion-pair formation herefollows an exergonic process. DG
+/C14
+IPdecreases when the
+temperature rises owing to the weakening of ion –solvent
+interactions. That is also the case for LiTDI even though IPassociation was seen to be very weakly temperature dependent(Fig. 10). DG
+/C14
+IPvariations can be tted by the following poly-
+nomial equation:16
+DG/C14
+IP¼aT2þbTþc (20)
+Values of constants a,band care summarized in Table 6
+along with the correlation coe ﬃcient R2.
+DH/C14
+IPandDS/C14
+IP;respectively the ion-pair formation standard
+enthalpy and entropy can be calculated by using eqn (21) and(22):
+DH
+/C14
+IP¼DG/C14
+IPþTDS/C14
+IP (21)
+DS/C14
+IP¼/C0/C18vDG/C14
+IP
+vT/C19
+P¼/C02aT/C0b (22)
+DH/C14
+IPandDS/C14
+IPvariations with the temperature are presented in
+Fig. 12.
+Fig. 10 Dissociation coe ﬃcients of LiTDI, LiFSI and LiPF 6in EC/DMC at
+1 mol L/C01measured using the Walden rule (a) and the Nernst –Einstein
+equation (b), as a function of the temperature.
+Fig. 11 Standard Gibbs free energy DG/C14
+IPfor ion pair formation as
+a function of the temperature for LiTDI, LiPF 6and LiFSI at 1 mol L/C01in
+EC/DMC.
+Table 6 Values of the a,bandcconstants in eqn (20) for LiTDI, LiPF 6
+and LiFSI at 1 mol L/C01in EC/DMC. R2is the correlation coe ﬃcient
+a(J mol/C01K/C02) b(J mol/C01K/C01) c(J mol/C01) R2
+LiTDI /C00.06 17.02 /C04193 0.994
+LiPF 6 /C00.23 128.82 /C020117 0.97
+LiFSI /C00.25 135.16 /C018685 0.92
+4606 |RSC Adv. ,2 0 1 9 , 9,4 5 9 9 –4608 This journal is © The Royal Society of Chemistry 2019RSC Advances Paper
+Open Access Article. Published on 06 February 2019. Downloaded on 5/27/2025 8:22:51 AM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+DH/C14
+IPandDS/C14
+IPvalues both increase with the temperature.
+DH/C14
+IPis negative only for LiPF 6below 300 K and DS/C14
+IPis always
+positive. For these lithium salts in EC/DMC, ion-pairing is anendothermic process excepted for LiPF
+6at temperatures below
+300 K.
+Entropy can be taken as a measure of disorder resulting from
+the formation of ion-pairs. During the association process, thenumber of molecules is reduced from 2 to 1 which means that
+a change in ion solvation occurs: more than one solvent mole-
+cule is released and this number is likely to increase when thetemperature is raised. However, increasing the electrolytetemperature has a low impact on the association entropy of theLiTDI-based electrolyte. This could be explained by consideringthat the kind of ion-pairs formed by LiTDI in EC/DMC are of theS
+2IP type. Owing to weaker interactions between solvated ions
+in the ion-pairs, the ion pairing process will be less a ﬀected by
+temperature variations. Thus, fewer solvent molecules are
+released during the association process of LiTDI than duringthat of LiPF
+6and LiFSI.
+4.5. Discussing the ion-pair structure of LiTDI, LiPF 6and
+LiFSI in EC/DMC
+Association of free ions into ion-pairs is an endothermic ( DH/C14
+IP>
+0) and an exergonic ( DG/C14
+IP< 0) phenomenon for LiTDI, LiFSI and
+LiPF 6in EC/DMC. Due to the nature of EC, a strongly polar
+molecule with a high dielectric constant preferentially solvatingLi
++in EC/DMC,38the formation of CIP is unlikely. This kind ofion-pairs are found in solvents of low dielectric constant like
+dioxanne, benzene or cyclohexane. A positive value for DH/C14
+IP
+indicates that the desolvation, which occurs during the forma-
+tion of the ion-pairs, brings a predominant positive contribu-tion ( DH
+sol) to the standard enthalpy over the negative
+contribution due to the released coulombic energy ( DHel). Thus,
+the formation of a SIP structure appears more likely for LiPF 6
+and LiFSI. Concerning LiTDI, for which the DH/C14
+IPðTÞslop is
+weaker than that of LiFSI and LiPF 6, the modulus of the two
+diﬀerent contributions of the association enthalpy might be
+close enough to nearly compensate each other which is in fairagreement with a S
+2IP type of ion-pairing as stated previously.
+It was also noticed that the average Li+eﬀective solute radius,
+which takes into account free solvated lithium ions and thoseengaged in IP or larger aggregates, could vary with thetemperature. A reduction of this radius a er a rise in temper-
+ature (LiFSI) would suggest the formation of ion-pairs of the SIP
+type. On the contrary, an increase or no variation of the e ﬀective
+solute radius with the temperature (LiTDI) would more likelysuggest the formation of S
+2IP.
+Finally, LiPF 6presents a peculiar behavior. The Li+eﬀective
+solute radius increases with the temperature and, it is the onlysalt that exhibits a negative standard enthalpy at roomtemperature or below. As the number of free ions within thesolution decreases when the temperature is raised, this
+phenomenon can be explained by the transformation of
+a number of SIP into S
+2IP. This also explains the change in sign
+ofDH/C14
+IPfor LiPF 6-based electrolyte in EC/DMC.
+5. Conclusion
+The conductivity and viscosity study of LiFSI, LiTDI and LiPF 6
+solutions in EC/DMC show that these two transport processes
+are not strictly coupled as their activation energies di ﬀer by 1 to
+2 kJ mol/C01. The reason for that could be the formation of ion-
+pairs when the concentration in salt in solution is increasedto 1 mol L
+/C01. The best conductivity at room temperatures is
+obtained for LiFSI followed closely by LiPF 6, the reason for this
+being a lower dissociation coe ﬃcient for LiTDI. In addition, the
+maximum in conductivity is obtained in the case of LiFSI andLiPF
+6around 1 mol L/C01but only 0.75 mol L/C01for LiTDI.
+The ion-pair dissociation coe ﬃcient ( aD) and the lithium
+cation e ﬀective solute radius ( rs) of the LiTDI, LiFSI and LiPF 6
+salts in an EC/DMC binary solvent were investigated at
+temperatures ranging from 25/C14Ct o8 0/C14C. The ion-pair struc-
+tures of these salts, i.e.solvent-shared ion-pair (SIP) and solvent
+separated ion-pair (S 2IP), were deduced from the study of the
+variations of aDand rs.aDwas determined by using the Walden
+rule and also by using the self-di ﬀusion coe ﬃcients values and
+the Nernst –Einstein equation. Both methods gave results in fair
+agreement for the variations of aDwith the temperature. In
+a similar way, rswas calculated using the Jones –Dole –Kaminsky
+equation coupled with the Einstein relation and the Stokes –
+Einstein equation. Even though the rst method leads to higher
+values for rsthan the other, there was a good agreement con-
+cerning the variations of rswith the temperature. By analyzing
+the variations of aDand rswith the temperature, LiFSI and LiPF 6
+Fig. 12 Standard enthalpy DH/C14
+IP(a) and entropy DS/C14
+IP(b) for ion-pair
+formation as a function of the temperature for LiTDI, LiPF 6and LiFSI at
+1 mol L/C01in EC/DMC.
+This journal is © The Royal Society of Chemistry 2019 RSC Adv. ,2 0 1 9 , 9,4 5 9 9 –4608 | 4607Paper RSC Advances
+Open Access Article. Published on 06 February 2019. Downloaded on 5/27/2025 8:22:51 AM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+ion-pairs could be characterized as SIP. However, in the case of
+LiPF 6DH/C14
+IPexhibits a sign change above room temperature
+meaning that SIP and S 2IP could co-exist at room temperature
+and that a number of SIP transform to S 2IP when the solution
+temperature is raised. In the case of the LiTDI-based electrolyte,a
+D,rs,DH/C14
+IPandDS/C14
+IPare not temperature dependent. This has
+been assigned to the fact that LiTDI ion-pairs are of the S 2IP
+type.
+The temperature dependence of the Gibbs free energy,
+enthalpy and entropy for the ion-association process thermo-
+dynamic parameters allowed us to con rm the selected ion-pair
+structure for each lithium salt. Moreover, the standard Gibbsfree energy DG
+/C14
+IPfor ion-pair formation is negative for all elec-
+trolytes meaning that this process is exergonic. DS/C14
+IPis positive
+at all temperature investigated indicating that there is a netincrease in the number of free solvent molecules during the ionassociation process. DH
+/C14
+IPis positive excepted for LiPF 6at room
+temperature or below. It can be concluded that the desolvation
+process is more energetic than the coulombic contribution tothe overall ion-pair formation. Future work will now be devotedto Raman spectroscopy in order to con rm the ion-pair
+structures.
+Conﬂicts of interest
+There are no con icts to declare.
+References
+1 J. M. Tarascon and M. Armand, Nature , 2001, 414, 359 –367.
+2 M. Armand and J. M. Tarascon, Nature , 2008, 451, 652 –657.
+3 B. Scrosati and J. Garche, J. Power Sources , 2010, 195, 2419 –
+2430.
+4 E. M. Erickson, C. Ghanty and D. Aurbach, J. Phys. Chem.
+Lett., 2014, 5, 3313 –3324.
+5 D. Linden, Handbook of Batteries , 3rd ednn, McGraw-Hill,
+2002.
+6 A. Yoshino, Angew. Chem., Int. Ed. , 2012, 51, 5798 –5800.
+7 Y. Nishi, H. Azuma and A. Omaru, US Pat. , No. 4 959 281,
+1990.
+8 H. U. Sverdrup, Resour., Conserv. Recycl. , 2016, 114, 112 –129.
+9 Y. Yang, M. T. McDowell, A. Jackson, J. J. Cha, S. S. Hong and
+Y. Cui, Nano Lett. , 2010, 10, 1486 –1491.
+10 B. L. Ellis, K. T. Lee and L. F. Nazar, Chem. Mater. , 2010, 22,
+691–714.
+11 R. Petibon, V. L. Chevrier, C. P. Aiken, D. S. Hall, S. R. Hyatt,
+R. Shunmugasundaram and J. R. Dahn, J. Electrochem. Soc. ,
+2016, 163, A1146 –A1156.
+12 N. Liu, H. Wu, M. T. McDowell, Y. Yao, C. Wang and Y. Cui,
+Nano Lett. , 2012, 12, 3315 –3321.13 T. Li, Y. L. Cao, X. P. Ai and H. X. Yang, J. Power Sources , 2008,
+184, 473 –476.
+14 M. Sanders, Lithium-Ion Battery Raw Material & Demand
+2016 -2025 , San Francisco, CA, 2017.
+15 L. Li, S. Zhou, H. Han, H. Li, J. Nie, M. Armand, Z. Zhou and
+X. Huang, J. Electrochem. Soc. , 2011, 158, A74.
+16 A. Borun and A. Bald, J. Chem. Eng. Data , 2016, 61, 3788 –
+3793.
+17 M. Bachelin, P. Gans and J. B. Gill, J. Chem. Soc., Faraday
+Trans. , 1992, 88, 3327 –3330.
+18 P. Gans, J. B. Gill and P. J. Longdon, J. Chem. Soc., Faraday
+Trans. 1 , 1989, 85, 1835 –1839.
+19 D. G. Thomas, J. Colloid Sci. , 1965, 20, 267 –277.
+20 G. Jones and M. Dole, J. Am. Chem. Soc. , 1929, 51, 2950 –2964.
+21 M. Kaminsky, Z. Phys. Chem. , 1957, 12, 206.
+22 K. G. Lawrence, A. Sacco, A. De Giglio and A. Dell'Atti, J.
+Chem. Soc., Faraday Trans. 1 , 1989, 85,2 3–32.
+23 N. Martinus, D. Crawford, D. Sinclair and C. A. Vincent,
+Electrochim. Acta , 1977, 22, 1183 –1187.
+24 A. A. M. M. Lencka, S. J. Sanders and R. D. Young, Int. J.
+Thermophys. , 1998, 19.
+25 P. Z. Walden, Physik Chem. , 1906, 55, 207 –246.
+26A Dictionary of Chemistry , ed. J. Daintith, Oxford University
+Press, 6th edn, 2008, Print ISBN-13: 9780199204632, DOI:10.1093/acref/9780199204632.001.0001.
+27 W. Xu, E. I. Cooper and C. A. Angell, J. Phys. Chem. B , 2003,
+107, 6170 –6178.
+28 C. Austen Angell, Y. Ansari and Z. Zhao, Faraday Discuss. ,
+2012, 154,9–27.
+29 C. A. Angell, Solid State Ionics , 1983, 9,3–16.
+30 M. P. Longinotti and H. R. Corti, J. Phys. Chem. B , 2009, 113
+,
+5500 –5507.
+31 W. X. Masahiro Yoshizawa and C. Austen Angell, J. Am.
+Chem. Soc. , 2003, 125, 15411 –15419.
+32 C. L. Berhaut, P. Porion, L. Timperman, G. Schmidt,
+D. Lemordant and M. Anouti, Electrochim. Acta , 2015, 180,
+778–787.
+33 A. Ferry, G. Or ¨add and P. Jacobsson, Electrochim. Acta , 1998,
+43, 1471 –1476.
+34 M. P. Longinotti and H. R. Corti, J. Phys. Chem. B , 2009, 113,
+5500 –5507.
+35 C. Schreiner, S. Zugmann, R. Hartl and H. J. Gores, J. Chem.
+Eng. Data , 2009, 55, 1784 –1788.
+36 Y. Aihara, K. Sugimoto, W. S. Price and K. Hayamizu, J.
+Chem. Phys. , 2000, 113, 1981 –1991.
+37 L. Niedzicki, S. Grugeon, S. Laruelle, P. Judeinstein,
+M. Bukowska, J. Prejzner, P. Szczeci ˜nski, W. Wieczorek
+and M. Armand, J. Power Sources , 2011, 196, 8696 –8700.
+38 K. Xu and A. Von Cresce, ECS Trans. , 2012, 41, 187 –193.
+4608 |RSC Adv. ,2 0 1 9 , 9,4 5 9 9 –4608 This journal is © The Royal Society of Chemistry 2019RSC Advances Paper
+Open Access Article. Published on 06 February 2019. Downloaded on 5/27/2025 8:22:51 AM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online

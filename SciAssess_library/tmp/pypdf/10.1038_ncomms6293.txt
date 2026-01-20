@@ -1,0 +1,858 @@
+ARTICLE
+Received 24 Jul 2014 |Accepted 17 Sep 2014 |Published 10 Nov 2014
+Aggregation and morphology control enables
+multiple cases of high-efﬁciency polymer solar cells
+Yuhang Liu1,*, Jingbo Zhao1,*, Zhengke Li1,*, Cheng Mu1, Wei Ma2,w, Huawei Hu1, Kui Jiang1, Haoran Lin1,
+Harald Ade2&H eY a n1,3
+Although the ﬁeld of polymer solar cell has seen much progress in device performance in the
+past few years, several limitations are holding back its further development. For instance,current high-efﬁciency ( 49.0%) cells are restricted to material combinations that are based
+on limited donor polymers and only one speciﬁc fullerene acceptor. Here we report theachievement of high-performance (efﬁciencies up to 10.8%, ﬁll factors up to 77%) thick-ﬁlmpolymer solar cells for multiple polymer:fullerene combinations via the formation of a near-ideal polymer:fullerene morphology that contains highly crystalline yet reasonably small
+polymer domains. This morphology is controlled by the temperature-dependent aggregation
+behaviour of the donor polymers and is insensitive to the choice of fullerenes. The uncoveredaggregation and design rules yield three high-efﬁciency ( 410%) donor polymers and will
+allow further synthetic advances and matching of both the polymer and fullerene materials,potentially leading to signiﬁcantly improved performance and increased design ﬂexibility.DOI: 10.1038/ncomms6293 OPEN
+1Department of Chemistry, The Hong Kong University of Science and T echnology, Clear Water Bay, Kowloon, Hong Kong.2Department of Physics and
+ORaCEL, North Carolina State University, Raleigh, North Carolina 27695, USA.3HKUST-Shenzhen Research Institute, No. 9 Yuexing 1st RD, Hi-tech Park,
+Nanshan, Shenzhen 518057, China. * These authors contributed equally to this work. wCurrent Address: XJTU-HKUST Joint School of Sustainable
+Development, Xi’an Jiaotong University, Xi’an, P.R. China. Correspondence and requests for materials should be addressed to W.M. (email: wma5@ncs u.edu)
+or to H.A. (email: harald_ade@ncsu.edu) or to H.Y. (email: hyan@ust.hk).
+NATURE COMMUNICATIONS | 5:5293 | DOI: 10.1038/ncomms6293 | www.nature.com/naturecommunications 1
+&2014 Macmillan Publishers Limited. All rights reserved.
+Conventional inorganic solar cells can achieve high
+efﬁciencies but are produced through complicated, costly
+processes. The desirability of lower costs is driving the
+development of several third-generation solar technologies.Among these, polymer solar cell (PSC)1–6technology is an
+excellent example of low-cost production because PSCs can be
+produced using extremely high-throughput roll-to-roll printing
+methods similar to those used to print newspapers7. PSCs also
+offer several other advantages: vacuum processing and high-
+temperature sintering are not needed, and no toxic materials are
+used in the end product. Most importantly, a tandem cell
+architecture6,8–10can be easily implemented with PSCs and has
+proven to improve PSC efﬁciency by B40–50% (refs 6,8). As
+PSCs are two-component, donor–acceptor material systems, it is
+generally important to control the morphology of the
+donor:acceptor blends and to ﬁnd an optimal materials
+combination with excellent optical and electronic properties. In
+the last few years, record-efﬁciency PSCs were achieved with only
+three donor polymers (which all belong to a speciﬁc polymer
+family based on ﬂuorinated thieno[3,4- b]thiophene, for example,
+PTB7) that are, furthermore, constrained to be used with a
+speciﬁc fullerene, PC 71BM, to achieve their best performance11–13.
+In general, the morphologies14–16and thus performance of state-
+of-the-art donor polymers (for example, PTB7 (refs 11,17) and
+PBDT-DTNT18) are sensitive to the choice of fullerene and
+replacing PC 71BM with another C 60-based or non-PCBM
+fullerene decreases PSC efﬁciency to 6-7% (refs 11,18–20) The
+dominant role of PC 71BM places serious constraints on PSC
+material development, because the properties of the polymers
+must be precisely matched with ﬁxed targets set by PC 71BM.
+As tandem PSCs require two sets of perfectly matching polymer/
+fullerene materials, the constraint on their development is
+compounded. It has thus been pointed out that it is crucial
+to have the ﬂexibility of being able to use different fullerenes and
+more generally to remove material constraints to achieve
+tandem PSCs with 15–20% efﬁciency envisioned by Brebac
+and colleagues9,10,21. The development of polymer:fullerene
+material systems that are morphologically insensitive to
+fullerene choice will remove these material constraints, and
+greatly accelerate material development for single-junction and
+tandem PSCs10,22.
+Another important fundamental issue for the PSC ﬁeld is how
+to control the morphology of polymer:fullerene blends to achieve
+the best PSC performance. There is likely more than one near-
+optimum PSC morphology. The famous PTB7 family donor
+polymers enabled one type of the near-optimum PSC morphol-
+ogy, as high external quantum efﬁciencies (EQEs B80%) have
+been reported for PTB7-based cells11. However, the PTB7-based
+PSC materials and devices have certain limitations. Besides the
+sensitivity of the choice of fullerenes, another important
+limitation for PTB7 family polymers is that they cannot
+perform well when relatively thick active layers ( B300 nm) are
+used in the PSC device. Thick-ﬁlm PSCs are important for the
+industrial application of PSCs, and thick ﬁlms should also further
+increase the absorption strength of the solar cell and thus cell
+efﬁciency. The reason why PTB7 does not perform well in
+thick-ﬁlm PSCs is partially owing to the relatively low hole
+transport ability (space charge limited current (SCLC) mobility
+B6/C210/C04cm2V/C01s/C01; ref. 17) related to the low crystallinity
+of the PTB7 polymer. There has been also evidence that high
+purity of the polymer domain may be an important factor to
+achieve efﬁcient thick-ﬁlm PSCs14,23,24. The PTB7-based
+materials systems are characterized by relatively impure
+polymer domains25, which could be a reason why these
+polymers do not perform well in thick-ﬁlm PSCs. Clearly, there
+is a need for new materials systems that explore a different ‘near-optimum’ PSC morphology in order to achieve thick-ﬁlm PSCs
+that have comparable or higher efﬁciencies than state-of-the-art
+PTB7 materials systems.
+In the following, we report the achievement of high-
+performance (efﬁciencies up to 10.8% and ﬁll factors (FFs) up
+to 77%) thick-ﬁlm PSCs based on three different donor polymers
+and 10 polymer:fullerene combinations, all of which exhibit
+efﬁciencies higher than the previous state of the art. In contrast to
+state-of-the-art PTB7-based materials systems, the high PSC
+performances in this report are achieved via the formation of an
+‘optimum PSC morphology’ that contains highly crystalline,
+sufﬁciently pure, yet reasonably small polymer domains. The high
+polymer crystallinity and thus excellent hole transport ability,
+combined with sufﬁciently pure polymer domains, are the main
+reasons why the PSCs exhibit high FFs and efﬁciency even when
+the active layer is 300 nm thick. Importantly, this ipso facto near-
+perfect morphology is controlled by the temperature-dependent
+aggregation behaviour of the donor polymers during casting and
+is insensitive to the choice of fullerenes. Taking advantage of the
+robust polymer:fullerene morphology enabled by the three donor
+polymers, many non-traditional fullerenes are also used. Tradi-
+tional PCBMs, the most dominant fullerenes in PSCs, are out-
+performed by several other non-traditional fullerenes, clearly
+indicating the beneﬁts of exploring different fullerenes and the
+robust morphology formation. Comparative studies on several
+structurally similar polymers reveal that the 2-octyldodecyl
+(2OD) alkyl chains sitting on quaterthiophene is the key
+structural feature that causes the polymers’ highly temperature-
+dependent aggregation behaviour that allows for the processing of
+the polymer solutions at elevated temperature, and, more
+importantly, controlled aggregation and strong crystallization of
+the polymer during the ﬁlm cooling and drying process. The
+branching position and size of the branched alkyl chains are
+critically important in enabling an optimal aggregation beha-
+viour. With our approach, PSC production is no longer
+constrained by the use of a single fullerene or by a very thin
+active layer. Our aggregation and morphology control approachand polymer design rules can be applied to multiple polymer:
+fullerene materials systems and will allow the PSC community to
+explore many more polymers and fullerene materials and to
+optimize their combinations (energy offsets, bandgap and so on)
+under a well-controlled morphological landscape, which would
+greatly accelerate the materials and process development towards
+improved PSCs.
+Results
+PSC device performance . Among the three donor polymers, we
+developed that achieved power conversion efﬁciency 410%, we
+ﬁrst focus on poly[(5,6-diﬂuoro-2,1,3-benzothiadiazol-4,7-diyl)-
+alt-(3,3
+000-di(2-octyldodecyl)-2,20;50,200;500,2000-quaterthiophen-
+5,5000-diyl)], PffBT4T-2OD (Fig. 1a). PffBT4T-2OD is a material
+that enables six cases of high-efﬁciency (9.6–10.8%), high FF
+(73–77%) and thick-ﬁlm (250–300 nm) PSCs (Table 1) when
+combined with traditional PCBM and many non-traditional
+fullerenes (Fig. 1b). A typical J–Vplot of a PffBT4T-2OD:fuller-
+ene PSC is shown in Fig. 1c, with EQE spectra shown in the inset.
+The beneﬁts of thick-ﬁlm PSCs are obvious. The thick cell
+exhibits 10–20% higher EQE values, and the effective absorption
+bandwidth of a thick PSC can be increased as the result of a
+B20 nm red-shift of the ‘leading, low energy edge’ of a PSC’s
+EQE spectrum. Combined, these account for a B30% increase in
+short circuit current ( JSC). Taking advantage of PffBT4T-2OD’s
+excellent aggregation properties (as delineated further below),
+we synthesized more than a dozen known or new fullerene
+derivatives (Fig. 1b) to ﬁnd the best acceptor match for PffBT4T-ARTICLE NATURE COMMUNICATIONS | DOI: 10.1038/ncomms6293
+2 NATURE COMMUNICATIONS | 5:5293 | DOI: 10.1038/ncomms6293 | www.nature.com/naturecommunications
+&2014 Macmillan Publishers Limited. All rights reserved.
+2OD. All of these fullerenes form similar morphologies with
+PffBT4T-2OD and can produce PSCs with high efﬁciencies in
+the range of 8.6–10.8% (Table 1 and Supplementary Table 1).
+The best efﬁciency (10.4%) in the C 60family was achieved by
+PC61PM (Fig. 1b), and the most commonly used C 60-based full-
+erene, PC 61BM, is not the best match for PffBT4T-2OD.
+Polymer crystallinity and hole mobility . Grazing incident wide-
+angle X-ray diffraction (GIWAXS)26reveals the molecular
+packing and orientational texture of pure PffBT4T-2OD andPffBT4T-2OD:fullerene blend ﬁlms. Both exhibit a high
+degree of molecular order, as evidenced by strong lamellar
+(100), (200) and even (300) reﬂection peaks and, more
+importantly, a large (010) coherence length (GIWAXS 2D
+patterns shown in Fig. 2a,b and Supplementary Fig. 1).
+The (010) coherence length (that is, extent of ordering) of
+PffBT4T-2OD:PC 61PM blend ﬁlms was calculated using
+Scherrer analysis27to beB8.5 nm, which corresponds to B24
+p-stacked copolymers. In contrast, the (010) coherence length of
+PTB7:PC 61BM, for example, is only B2n m ( r e f . 1 6 ) . O w i n g t o
+the high crystallinity and preferential face-on orientation of
+polymer domains, relatively high SCLC hole mobility of
+1.5–3.0 /C210/C02cm2V/C01s/C01were obtained for various
+PffBT4T-2OD:fullerene blend ﬁlms in a hole-only diode device
+conﬁguration (Supplementary Fig. 2). The importance of
+mobility for good FF was recently illustrated23.
+Polymer:fullerene domain size and average domain purity .I n
+addition, resonant soft X-ray scattering14,15,25,28–30(R-SoXS;
+Fig. 2c) and atomic force microscopy (AFM; Supplementary
+Fig. 3) analysis reveals that the various PffBT4T-2OD:fullerene
+ﬁlms all exhibit multi-length scale morphologies with reasonably
+small median domain sizes of B30–40 nm, which is similar to
+previous cases of high-performance polymers16,25. R-SoXS can
+also reveal the average composition variations, which are
+indicative of the average purity of the polymer and fullerene
+regions as well as a possible third phase of polymer-
+rich domains26,31. An annealing sequence on PffBT4T-
+2OD:fullerene blends revealed that the non-annealed devicesC10H21 C10H21 C10H21 C10H21C10H21
+C10H21C8H17 C8H17 C8H17 C8H17C8H17
+C8H17S
+S S
+SS
+SSSS
+SS
+PNT4T-2OD PBTff4T-2OD PffBT4T-2OD
+Ar1
+TC71BM, Ar 1 =
+PC71BM, Ar 1 =PC61MM: m = 0, R 1 = Me;TC61PM: n = 2;
+TC61BM: n = 3.PC61PM: m = 2, R 1 = Me;
+PC61BM: m = 3, R 1 = Me;
+PC61BE: m = 3, R 1 = Et.COOMe COOR 1COOMe N Ar2
+TFP: Ar 2 =
+S
+OMeICMA: R 2 = H;
+ICMM: R 2 = COOMe;
+ICEM: R 2 = CH 2COOMe;NCMM: R 3 = COOMe.NCMA: R 3 = H;PFP: Ar 2 =
+MOPFP: Ar 2 =R2R3
+Snm
+V (V)100
+8060
+40
+20
+0
+300 400 500 600 700 800
+Wavelength (nm)‘Red-edge’ shiftEQE (%)
+Normalized absorption1.0
+0.8
+0.6
+0.40.20.0
+0.8 0.6 0.4 0.2 0.0J (mA cm–2)0
+–5
+–10
+–15
+–20
+Wavelength (nm)Temperature (°C) 85
+7565
+4555
+35
+25
+Film
+400 500 600 700 800SS
+Snn
+FFN
+N NNS
+SF F nN NS
+N N
+Figure 1 | Chemical structures and optical and photovoltaic properties. (a,b) Chemical structures of donor polymers and fullerenes; ( c)J–Vcurve
+of a PffBT4T-2OD:PC 71BM cell under AM1.5G illumination with an irradiation intensity of 100 mWcm/C02(one Sun). Inset: representative EQE spectra of
+PSCs with a thick (300 nm) and thin (150 nm) active layer. The arrow indicates the shift of the ‘low energy edge’ of the PSCs. ( d) Ultraviolet–visible
+(UV-Vis) absorption spectra of a PffBT4T-2OD ﬁlm and a PffBT4T-2OD solution (0.02 mg ml/C01in DCB) at temperatures as indicated.
+Table 1 | PSC performance of 10 high-efﬁciency
+polymer:fullerene material combinations.
+Active layer VOC(V) JSC(mA cm/C02) FF PCE (%)
+PffBT4T-2OD:TC 71BM 0.77 18.8 0.75 10.8 (10.3)*
+PffBT4T-2OD:PC 71BM 0.77 18.4 0.74 10.5 (10.2)
+PffBT4T-2OD:PC 61PM 0.77 17.7 0.76 10.4 (10.1)
+PffBT4T-2OD:ICMA 0.78 16.4 0.77 9.8 (9.4)
+PffBT4T-2OD:TC 61PM 0.75 17.4 0.74 9.7 (9.3)
+PffBT4T-2OD:PC 61BM 0.77 17.1 0.73 9.6 (9.3)
+PBTff4T-2OD:PC 71BM 0.77 18.2 0.74 10.4 (10.0)
+PBTff4T-2OD:TC 71BM 0.76 18.7 0.68 9.7 (9.4)
+PBTff4T-2OD:PC 61PM 0.76 18.6 0.69 9.6 (9.2)
+PNT4T-2OD:PC 71BM 0.76 19.8 0.68 10.1 (9.7)
+FF, ﬁll factor; PCE, power conversion efﬁciency; PSC, polymer solar cell.
+*The values in parentheses stand for the average PCEs from over 20 devices for PffBT4T-2ODand from over 10 devices for PBTff4T-2OD and PNT4T-2OD.NATURE COMMUNICATIONS | DOI: 10.1038/ncomms6293 ARTICLE
+NATURE COMMUNICATIONS | 5:5293 | DOI: 10.1038/ncomms6293 | www.nature.com/naturecommunications 3
+&2014 Macmillan Publishers Limited. All rights reserved.
+presented here exhibited almost 90% average purity compared
+with the asymptotic limit (Fig. 3a,b), which corresponds to an
+unusually low residual concentration of 3.2% fullerene averaged
+over all PffBT4T-2OD domains in the ﬁlm as measured by X-ray
+microscopy (Fig. 3c)25,32,33. In general, PSCs with signiﬁcantly
+impure polymer phases exhibit detrimental bimolecular charge
+recombination when the polymer ﬁlm is too thick, whereas
+pure phases can help to minimize recombination23. These
+morphological data show that PffBT4T-2OD can form a
+polymer:fullerene morphology containing highly crystalline and
+sufﬁciently pure yet reasonably small polymer domains. Note that
+PTB7-type polymers have been the best donor polymer in PSCs
+for the past few years. By its very nature of high performance in
+thin ﬁlms, PTB7 can form a ‘near-optimum’ PSC morphology
+characterized by relatively low molecular ordering, relatively low
+hole mobilities and impure polymer domains25. PffBT4T-2OD
+exhibits high molecular ordering (‘crystallinity’), high hole
+mobilities and purer polymer domains, which appears to be a
+different ipso facto ‘near-optimum’ PSC morphology. Although
+PTB7 enabled great thin-ﬁlm PSC performance, PffBT4T-2OD
+offers high performance even in thick-ﬁlm PSCs owing to the
+high mobility of the highly ordered and sufﬁciently pure polymer
+domains it forms.
+Morphology control via temperature-dependent aggregation .
+We attribute PffBT4T-2OD’s excellent performance and robust
+morphology to its signiﬁcant temperature-dependent aggregation
+behaviour that can be exploited during device fabrication.
+The UV-Vis absorption spectra exhibit a marked red-shift when alow concentration PffBT4T-2OD solution in 1,2-dichlorobenzene
+(DCB) is lowered from 85 to 25 /C176C (Fig. 1d). At elevated
+temperature, PffBT4T-2OD is well dissolved and disaggregated.
+At progressively lower temperatures, a strong 0-0 transition peak
+atB700 nm emerges with signiﬁcant strength at 25 /C176C, indicating
+strong aggregation of the polymer chains in solution at that
+temperature. Note that the absorption spectrum of the 25 /C176C
+solution of PffBT4T-2OD is almost identical to that of the opti-
+mized PffBT4T-2OD solid ﬁlm (Fig. 1d), which is observed to be
+highly crystalline by GIWAXS. Consequently, devices are always
+cast from warm solutions (60–80 /C176C) of PffBT4T-2OD, which
+then aggregates during the cooling and ﬁlm-forming process.
+To understand details of PffBT4T-2OD’s aggregation beha-
+viour during the ﬁlm-forming process, the critical p–pmolecular
+ordering ((010) coherence length and intensity of the (010) peak)
+is determined with X-ray diffraction (XRD) for a series of
+PffBT4T-2OD ﬁlms spun at different rates. As shown in Fig. 2d
+and Supplementary Table 2, the p–pordering decreases markedly
+with increasing spin rates. As PffBT4T-2OD exhibits a strong yet
+progressively evolving aggregation property, the extent of
+PffBT4T-2OD’s aggregation depends upon temperature and
+concentration changes, the ﬁlm drying time and the kinetics of
+aggregation. During a slow spin process (for example, 700 r.p.m.),
+it takes a relatively long time for the solution and ﬁlm to dry,
+during which the temperature of the substrate and the wet ﬁlm
+also decreases signiﬁcantly. When using an ultra-fast rate (for
+example, 5,000 r.p.m.), however, the solvent evaporates more
+quickly, which results in kinetically quenched, poorly ordered
+ﬁlms, whereas slow spin rates provides PffBT4T-2OD sufﬁcient
+qz (Å–1)
+qz (Å–1)10–6
+10–73.6
+3.2
+2.8
+2.4
+Log(010)(010)
+SiO
+2 background
+(300)
+(200)
+(100)(300)
+(200)
+(100)PC61PMPC
+61PM
+Aggregation
+10–8
+10–2264 210086 4 22/afii9843 q–1 (nm)
+PffBT4T-2OD:PC61BM
+PffBT4T-2OD:ICMA
+PffBT4T-2OD:PC61PM
+PffBT4T-2OD:PC71BM
+46 810–12 4
+q (nm–1)2.0
+1.0
+1.02.0
+1.02.6
+0.0
+0.0Intensity
+Absorbance700 ; 5.7
+1,000 ; 5.2
+2,000 ; 3.5
+3,000 ; 1.0
+5,000 ; 0.9Spinrate
+(r.p.m.)1,800
+1,500
+1,200
+900
+600
+300
+1.6 1.7 1.8 1.95,000 r.p.m.
+3,000 r.p.m.
+1,000 r.p.m.
+800 r.p.m.
+600 r.p.m.
+500 600 700 800
+Wavelength (nm)5,000 r.p.m.
+poor crystallinity600 r.p.m.
+high crystallinity
+q (nm–1)–1.0
+qxy (Å–1) qxy (Å–1)
+Intensity q2 (nm–2)
+–2.0 0.0 –1.0 –2.0
+1.5
+1.0
+0.5
+0.0CL
+(nm)
+Figure 2 | Morphological characterization data. (a) Two-dimensional (2D) GIWAXS pattern of a pure PffBT4T-2OD ﬁlm. ( b) 2D GIWAXS pattern
+of a PffBT4T-2OD:PC 61PM. ( c) R-SoXS proﬁles in log scale for four samples of PffBT4T-2OD:fullerene blends. Blue line: PC 61BM; red line: PC 71BM;
+black line: ICMA; green line: PC 61PM. ( d) (010) diffraction peak (obtained from XRD) of PffBT4T-2OD pure ﬁlms spun at different rates, the inset indicates
+the (010) coherence length (CL) of the ﬁlms. ( e) UV-Vis absorption spectra of PffBT4T-2OD:PC 61PM blend ﬁlms obtained with different
+spin rates and substrate temperatures. Blue line, 5,000 r.p.m./110 /C176C; dark green line, 3,000 r.p.m./100 /C176C; red line, 1,000 r.p.m./90 /C176C; pink line,
+800 r.p.m./80 /C176C; emerald line, 600 r.p.m./70 /C176C. All spectra are normalized based on the intensity of their 0-1 transition peak (at B640 nm) to
+highlight the change of the intensity of 0-0 transition peaks.ARTICLE NATURE COMMUNICATIONS | DOI: 10.1038/ncomms6293
+4 NATURE COMMUNICATIONS | 5:5293 | DOI: 10.1038/ncomms6293 | www.nature.com/naturecommunications
+&2014 Macmillan Publishers Limited. All rights reserved.
+time to aggregate and to form crystalline polymer domains with
+large coherence lengths. Importantly, studies for PffBT4T-2OD
+pure ﬁlms and PffBT4T-2OD blend ﬁlms with two different
+fullerenes yield similar trends (Supplementary Table 2 and
+Supplementary Fig. 4), demonstrating that the aggregation of
+PffBT4T-2OD is insensitive to the presence of fullerenes. Not
+surprisingly, high substrate temperatures were found to have a
+similar effect to fast spin rates. PffBT4T-2OD:fullerene ﬁlms
+prepared with fast spin rates/high substrate temperatures show a
+decrease in the 0-0 transition peaks and a pronounced shift in the
+0-0 transition energy in their UV-Vis absorption spectra,
+indicative of signiﬁcant disorder (Fig. 2e). The corresponding
+hole-only and PSC devices fabricated using high
+spin rates and high substrate temperature also exhibit
+markedly decreased hole mobilities (3.1 /C210/C03cm2V/C01s/C01;
+Supplementary Table 3) and PSC efﬁciencies (3.6%;
+Supplementary Table 4). These morphological, spectroscopic
+and electric data demonstrate that PffBT4T-2OD’s morphology is
+mainly controlled by the progress of its aggregation during the
+ﬁlm-casting process until the ﬁlm is dry, which locks-in the
+length scale of the morphology. PffBT4T-2OD’s strong yet well-
+controllable aggregation property allows for convenient optimi-
+zation of processing conditions that led to a near-ideal
+polymer:fullerene morphology that is insensitive to the choices
+of fullerene. This approach of controlling the extent of polymer
+aggregation during a warm solution casting process is differentfrom the common processing protocol of PTB7 family polymers
+that are typically processed at room temperature.
+Discussion
+The key structural feature of PffBT4T-2OD that enables its
+pronounced, yet gradual temperature-dependent aggregation
+(Fig. 1d) is the second-position branched alkyl chains (2OD)
+on a quaterthiophene (4T-2OD). To elucidate this aspect, we
+contrast PffBT4T-2OD with two structurally very similar
+polymers. These two polymers have the same backbone but their
+alkyl chains are branched at the ﬁrst or third side-chain carbon
+atom (for ease of comparison, these two polymers are named as
+PffBT4T-1ON and PffBT4T-3OT; Fig. 4a). In contrast to
+PffBT4T-2OD, PffBT4T-1ON is disaggregated at 85 /C176C, and
+more importantly, also disaggregated at 25 /C176C (Fig. 4b). As a
+result, PffBT4T-1ON cannot aggregate easily during the ﬁlm-
+forming process, leading to ﬁlms with poor crystallinity
+(GIWAXS pattern shown in Fig. 4c) and thus PSC devices of
+onlyB0.6% efﬁciency. PffBT4T-3OT exhibits the other extreme,
+showing excessive aggregation at both 25 and 85 /C176C. During our
+attempt to process PffBT4T-3OT, the PffBT4T-3OT solution
+quickly becomes a gel (Fig. 4d) even before the start of spin
+casting. These comparisons indicate that PffBT4T-1ON’s alkyl
+chains cause too much steric hindrance, which results in poor
+aggregation and crystallinity. PffBT4T-3OT’s alkyl chains provide
+too little steric hindrance that makes aggregation of PffBT4T-
+3OT too strong even at 85 /C176C and makes it difﬁcult to process.
+PffBT4T-2OD’s second-position branched alkyl chains offer an
+optimal tradeoff that allows for controllable aggregation of
+PffBT4T-2OD during the ﬁlm-forming process. More discussionson the impact of alkyl chain branching positions are provided in
+Supplementary Note 1.
+Several structurally similar donor polymers containing
+quaterthiophene substituted with second-position branched alkyl
+chains were reported in the literature34–37, including a recent
+report in which a polymer with longer alkyl chains, FBT-Th 4(1,4)
+(named as PffBT4T-2DT for simplicity in this paper, structure
+shown in Fig. 4a), achieved 7.64% efﬁciency34. The difference of
+PffBT4T-2OD and PffBT4T-2DT devices can be understood from
+the following results. R-SoXS (Fig. 4e) and prior AFM studies34
+show that the average domain size of PffBT4T-2DT:fullereneﬁlms is too large ( B100 nm). The R-SoXS data furthermore show
+that the average purity of the polymer/polymer-rich domains in
+an PffBT4T-2DT:fullerene ﬁlm is B87% of that in PffBT4T-
+2OD:fullerene ﬁlm. Lower purity of average polymer/polymer-
+rich domains can result in signiﬁcant recombination for
+thick-ﬁlm PSC devices and thus lower performance14,23,24.
+Regarding molecular ordering, the two-dimensional GIWAXS
+mapping of PffBT4T-2DT:PC 71BM ﬁlms34shows that PffBT4T-
+2DT:fullerene ﬁlms exhibit weak laminar packing peaks, which
+are signiﬁcantly weaker than those of PffBT4T-2OD:fullerene
+ﬁlms. The smaller degree of laminar packing of PffBT4T-2DT is
+consistent with the lower average purity of PffBT4T-2DT
+polymer domains compared with that of PffBT4T-2OD’s, as
+more fullerene is expelled by the crystalline polymer domains of
+PffBT4T-2OD. Lastly, the absorption coefﬁcient of PffBT4T-2DT
+is lower than that of PffBT4T-2OD owing to longer alkyl chains
+that does not contribute to light absorption (Supplementary
+Fig. 5). These studies show that the branching position and the
+size of the alkyl chains are critically important in obtaining the
+optimal aggregation properties of PffBT4T-2OD. Insufﬁcient
+aggregation (for example, PffBT4T-1ON) and unnecessarily
+long alkyl chains (for example, PffBT4T-2DT) resulted in
+low crystallinity and/or impure polymer domains. Excessive
+aggregation (for example, PffBT4T-3OT) makes the processingRelative purity
+0 40 80 120
+Annealing time (min)0.900.920.940.961.00
+0.98
+04 0 8 0 1 2 0
+Annealing time (min)0.900.920.940.960.981.00Relative purity
+Ener gy (eV)300 295 290 285 400 3501.4
+1.2
+1.0
+0.80.6
+0.4
+0.2Absorbance (OD)3.2% wt
+Figure 3 | Domain purity data and analysis. (a) R-SoXS results revealing
+relative purity of PffBT4T-2OD:ICMA and ( b) PffBT4T-2OD:PC 71BM blends
+annealed at 130 /C176C. (c) Following methodology developed by Collins
+et al. ,40residual ICMA in PffBT4T-2OD is only 3.2% after a PffBT4T-
+2OD:ICMA blend has been annealed extensively until all excess ICMA has
+agglomerated into macro-phase domains or crystals. Red lines/symbols are
+near edge X-ray absorption ﬁne structure data/uncertainty and black linesare ﬁts. Yellow and blue lines are PffBT4T-2OD and fullerene reference
+spectra used in the ﬁt. Error bars represent the average of three different
+spots on the sample. A value of 3.2% indicates that there are 3.2% (w.t)
+fullerene in the average polymer domains that includes polymer crystals
+and the mixed, amorphous phase.NATURE COMMUNICATIONS | DOI: 10.1038/ncomms6293 ARTICLE
+NATURE COMMUNICATIONS | 5:5293 | DOI: 10.1038/ncomms6293 | www.nature.com/naturecommunications 5
+&2014 Macmillan Publishers Limited. All rights reserved.
+and aggregation difﬁcult to control. Similar to recent
+observations32,36,38, the molecular weight of PffBT4T-2OD has
+a signiﬁcant impact on its aggregation property and performance.
+Lower molecular weight ( Mn¼16.6 kDa, Mw¼29.5 kDa) batches
+of PffBT4T-2OD exhibit weaker aggregation and thus lower
+efﬁciency (7.7%) than the high molecular weight ( Mn¼47.5 kDa,
+Mw¼93.7 kDa) PffBT4T-2OD batches (Supplementary Table 5
+and Supplementary Fig. 6). The impacts of polymer molecular
+weight on PSC performances are discussed in details in the
+Supplementary Note 2.
+Following the rationale described above, we synthesized two
+other polymers (poly[(2,1,3-benzothiadiazol-4,7-diyl)- alt-(40,300-
+diﬂuoro-3,3000-di(2-octyldodecyl)-2,20;50,200;500,2000-quaterthiophen-5,5000
+-diyl)] (PBTff4T-2OD) and poly[(naphtho[1,2- c:5,6-c0]bis[1,2,5]
+thiadiazol-5,10-diyl)- alt-(3,3000-di(2-octyldodecyl)-2,20;50,200;500,2000-
+quaterthiophen-5,5000-diyl)] (PNT4T-2OD); Fig. 1a) with
+signiﬁcantly different polymer backbones but with similar
+arrangements of 2OD alkyl chains. Both PBTff4T-2OD and
+PNT4T-2OD exhibit signiﬁcant temperature-dependent aggrega-
+tion behaviour that leads to processing and morphology control
+and thus efﬁciency (including 410% for thick-ﬁlm PSCs; Table 1,
+Supplementary Table 1 and Supplementary Fig. 7) comparable to
+those achieved by PffBT4T-2OD-based PSCs. R-SoXS and AFM
+studies conﬁrmed that the polymer domain size of these two new
+polymers are similar to that of PffBT4T-2OD (30–40 nm). XRD
+characterization of PBTff4T-2OD:fullerene and PNT4T-2OD:
+fullerene ﬁlms also showed strong (010) p–pstacking peaks that
+are similar to those observed for PffBT4T-2OD. Note that
+PNT4T-2OD also signiﬁcantly outperforms its analogue polymer
+with 2-decyltetradecyl (2DT) alkyl chains35, providing another
+example that supports the critical importance of the size of
+the alkyl chains. The synthesis, characterization and device
+performance of PBTff4T-2OD and PNT4T-2OD are described indetail in the Supplementary Information (Supplementary Fig. 7,
+Table 1 and Supplementary Table 1).
+Although second-position branched alkyl chains are a well-
+known structural motif and have been previously used on
+quaterthiophene-based polymers, previous work did not utilize a
+polymer with the most suitable alkyl chains nor were warm-
+casting methods used that optimally harnessed aggregation. They
+thus failed to reveal the connections between chemical structure,
+polymer aggregation during warm processing, morphology
+formation, polymer crystallinity and consequently PSC perfor-
+mance. Our study uncovered a new approach of aggregation and
+morphology control enabled by a structural feature (2OD alkyl
+chain) that is seemingly simple and commonly known, yet has
+surprisingly profound impact on PSC performances. The wide
+ranging applicability of our morphology control approach is
+supported by the three polymers and over 10 polymer:fullerene
+combinations that all yielded similar blend morphology and
+high-efﬁciency thick-ﬁlm PSCs. Furthermore, the aggregation
+behaviour as observed by UV-Vis might serve as a useful
+screening tool to identify materials that yield good devices when
+cast from warm solutions.
+Note that the chemical structures of the three donor polymers
+presented in the paper are distinctively different from previous
+state-of-the-art PTB7 family of polymers12,13,17. The PTB7 family
+polymers consist of an electron deﬁcient ﬂuorinated thieno
+[3,4- b]thiophene unit and a benzodithiophene unit with alkoxy,
+alkylthienyl or alkylthiothienyl substitution groups. The three
+polymers in this paper consist of an electron deﬁcient unit
+(either diﬂuorobenzothiadiazole or benzothiadiazole or
+naphthobisthiadiazole) combined with a quaterthiophene unit
+with two 2OD alkyl chains sitting on the ﬁrst and fourth
+thiophenes. The difference in the chemical structures caused
+different aggregation properties, based on which differentC8H17
+C8H17C8H17S
+S SS
+S
+SS
+S SS
+S
+S SS
+Sn
+Normalized absorption1.0
+0.8
+0.6
+0.4
+0.2
+0.0
+2.6
+2.0
+1.0
+–1.0
+Intensity q2 (nm–2)10–6
+10–7
+10–8
+10–21002/afii9843 q–1 (nm)
+222
+46PffBT4T-2OD 40 nm
+100 nm100%
+87% PffBT4T-2DTDomain size: Purity:6 6
+2 44 4
+88
+10–1
+q (nm–1)–2.0
+qxy (Å–1)qz (Å–1)
+0.0
+0.0400 500 600 700 800
+Wavelengh (nm)PffBT4T-1ON, 85 °C
+PffBT4T-1ON, 25 °C
+PffBT4T-3OT, 85 °C
+PffBT4T-3OT, 25 °C n
+nF
+F
+F FPffBT4T-2DT
+(FBT-Th 4[1,4])PffBT4T-1ON
+PffBT4T-3OT
+F11
+3
+2FN
+N
+NN
+NN
+C8H17
+C8H17 C8H17C10H21 C10H21
+C10H21 C10H21C12H25 C12H25
+Figure 4 | Comparative studies on structurally similar polymers. (a) Chemical structures of PffBT4T-1ON, PffBT4T-3OT and PffBT4T-2DT.
+(b) Normalized UV-Vis absorption spectra of PffBT4T-1ON and PffBT4T-3OT in a 85 /C176C DCB solution and in a DCB solution at room temperature as indicated
+on the plot. ( c) Two-dimensional GIWAXS pattern of a pure PffBT4T-1ON ﬁlm. ( d) Uneven ﬁlm formed by the PffBT4T-3OT solution forming a gel before being
+able to be spun. ( e) R-SoXS proﬁles in log scale for PffBT4T-2OD and PffBT4T-2DT, the inset indicates the domain size and relative purity.ARTICLE NATURE COMMUNICATIONS | DOI: 10.1038/ncomms6293
+6 NATURE COMMUNICATIONS | 5:5293 | DOI: 10.1038/ncomms6293 | www.nature.com/naturecommunications
+&2014 Macmillan Publishers Limited. All rights reserved.
+processing protocols are used. While PTB7 family polymers
+do not exhibit a strong tempera ture-dependent aggregation
+property and are often processed from room temperature
+solutions, the 4T-2OD based polymers are processed from warmsolutions to utilize their temperature-dependent aggregation
+property so that the morphol ogy and extent of molecular
+ordering can be explicitly controlled during casting.
+To summarize, we report that exquisite control of aggregation
+results in high-performance thick-ﬁlm PSCs for three different
+donor polymers and 10 polymer:fullerene combinations, all of
+which yielded efﬁciencies higher than the previous state of the art
+(9.5%). The common structural feature of the three donor
+polymers, the 2OD alkyl chains on quaterthiophene, causes a
+temperature-dependent aggregation behaviour that allows for the
+processing of the polymer solutions at moderately elevated
+temperature, and more importantly, controlled aggregation and
+strong crystallization of the polymer during the ﬁlm cooling and
+drying process. This results in a near-ideal polymer:fullerene
+morphology (containing highly crystalline, preferentially orien-
+tated, yet small polymer domains) that is controlled by polymer
+aggregation during casting and thus insensitive to the choice of
+fullerenes. The branching position and size of the branched alkyl
+chains are critically important in enabling a well-controllable
+aggregation behaviour. Unnecessarily long alkyl chains (for
+example, 2DT) cause several detrimental effects including weaker
+laminar stacking, poorer absorption properties and less pure
+polymer domains. Our structural design rationales and aggrega-
+tion and morphology control approach offer a new route to
+achieve high-performance thick-ﬁlm PSCs that cannot be
+obtained from previous state-of-the-art material systems. Given
+that the ﬁeld and record performance in the last few years has
+been mostly dominated by a single system (PTB7 family with
+PC
+71BM), the 10 material systems and three polymers based on a
+single and simple design feature presented here point to a
+plethora of possible materials combinations that should further
+improve the performance. Our approach will allow the PSC
+community to explore many more polymers and fullerenematerials and to optimize their combinations (energy offsets,
+bandgap and so on) under a well-controlled morphological
+landscape that would greatly accelerate the materials and process
+development towards improved PSCs.
+Methods
+X-ray diffraction .XRD data were obtained from a PANanalytical XRD instrument
+(model name: Empyrean) using the parallel beam mode that is recommended by the
+instrument manufacturer to characterize thin-ﬁlm samples. All XRD samples werespin cast on Si substrates to avoid strong scattering background of glass substrates.
+To rule out the effect of substrate properties on the crystallinity of polymer ﬁlm
+samples, we also investigated polymer ﬁlms on Si/ZnO substrates and found that thepolymer ﬁlms have similar scattering proﬁles (Supplementary Fig. 8) on these two
+types of substrates (Si/ZnO and Si). The polymer crystallinity is thus rather insen-
+sitive to the surface properties of the substrates. More details of XRD characteriza-
+tions are provided in Supplementary Note 3.
+Cyclic voltammetry
+.Cyclic voltammetry was performed in an electrolyte solution
+of 0.1 M tetrabutylammonium hexaﬂuorophosphate in acetonitrile, both workingand counter electrodes were platinum electrode. Ag/AgCl electrode was used as the
+reference electrode; the Fc/Fcþredox couple was used as an external standard
+(Supplementary Fig. 9 and Supplementary Table 6).
+UV-Vis absorption .UV-Vis absorption spectra were acquired on a Gary
+50 UV-Vis spectrometer. All ﬁlm samples were spin cast on ITO/ZnO substrates.
+Hole-only device .The hole mobility were measured using the SCLC method by
+using a device architecture of ITO/V 2O5/PffBT4T-2OD (300 nm)/V 2O5/Al by
+taking current–voltage curves and ﬁtting the results to a space charge limited form,
+where the SCLC is described by:
+J¼9e0ermV2=8L3ð1ÞWhere e0is the permittivity of free space, eris the dielectric constant of the
+polymer, mis the hole mobility, Vis the voltage drop across the device and Lis the
+thickness of the polymer. The dielectric constant eris assumed to be B3, which is a
+typical value for conjugated polymers.
+GIWAXS characterization .GIWAXS measurements were performed at beamline
+7.3.3 at the Advanced Light Source (ALS)39. Samples were prepared on Si
+substrates using identical blend solutions as those used in devices. The 10 keV
+X-ray beam was incident at a grazing angle of 0.11 /C176–0.15 /C176, which maximized the
+scattering intensity from the samples. The scattered X-rays were detected using aDectris Pilatus 1 M photon counting detector.
+Resonant soft X-ray scattering.R-SoXS transmission measurements were per-
+formed at beamline 11.0.1.2 at the ALS30. Samples for R-SoXS measurements were
+prepared on a PSS modiﬁed Si substrate under the same conditions as those used
+for device fabrication, and then transferred by ﬂoating in water to a 1.5 /C21.5 mm,
+100-nm thick Si 3N4membrane supported by a 5 /C25 mm, 200 mm thick Si frame
+(Norcada Inc.). Two dimensional scattering patterns were collected on an
+in-vacuum CCD camera (Princeton Instrument PI-MTE). The beam size at thesample is B100mm by 200 mm. The composition variation (or relative domain
+purity) over the length scales probed can be extracted by integrating scattering
+proﬁles to yield the total scattering intensity. The purer the average domains
+are, the higher the total scattering intensity. Owing to a lack of absolute ﬂux
+normalization, the absolute composition cannot be obtained by only R-SoXS.In order to get a sense of how pure the domains are, we annealed the PffBT4T-
+2OD/fullerene blend at 130 /C176C for different length of time, 0, 10, 20, 40 and
+120 min. The unannealed sample exhibits very pure domains, that is, almost 90%of the saturated value.
+AFM characterization
+.AFM measurements were performed by using a Scanning
+Probe Microscope-Dimension 3100 in tapping mode. All ﬁlm samples were spincasted on ITO/ZnO substrates.
+Photoluminescence quenching measurements.Photoluminescence spectra were
+measured on samples on ITO/ZnO substrates upon excitation of a 671-nm laserbeam. The PL quenching efﬁciency of PffBT4T-2OD was estimated from the ratio
+of the PL intensity of a PffBT4T-2OD:fullerene ﬁlm sample to that of the PffBT4T-
+2OD control sample. (Supplementary Fig. 10)
+Solar cell fabrication and testing.Pre-patterned ITO-coated glass with a sheet
+resistance of B15Oper square was used as the substrate. It was cleaned by
+sequential sonications in soap DI water, DI water, acetone and isopropanol for15 min at each step. After ultraviolet/ozone treatment for 60 min, a ZnO electron
+transport layer was prepared by spin coating at 5,000 r.p.m. from a ZnO precursor
+solution (diethyl zinc). Active layer solutions (D/A ratio 1:1.2) were prepared in
+CB/DCB (1:1 volume ratio) with or without 3% of DIO (polymer concentration:
+9m gm l/C01). To completely dissolve the polymer, the active layer solution should
+be stirred on a hot plate at 110 /C176C for at least 3 h. Before spin coating, both the
+polymer solution and ITO substrate are preheated on a hot plate at B110 /C176C.
+Active layers were spin coated from the warm polymer solution on the preheatedsubstrate in a N
+2glovebox at 800 r.p.m. to obtain thicknesses of B300 nm.
+(The spin casting of high-performance PSC ﬁlms is described in Supplementary
+Note 4 in details. The processing of PNT4T-2OD also requires the use of a metal
+chuck as described in Supplementary Note 4. High-temperature and high spin rate
+samples are described in Supplementary Note 5). The polymer/fullerene ﬁlms werethen annealed at 80 /C176C for 5 min before being transferred to the vacuum chamber
+of a thermal evaporator inside the same glovebox. At a vacuum level of 3 /C210/C06
+Torr, a thin layer (20 nm) of MoO 3or V 2O5was deposited as the anode interlayer,
+followed by deposition of 100 nm of Al as the top electrode. All cells were
+encapsulated using epoxy inside the glovebox. Device J–Vcharacteristics was
+measured under AM1.5G (100 mW cm/C02) using a Newport solar simulator.
+The light intensity was calibrated using a standard Si diode (with KG5 ﬁlter,
+purchased from PV Measurement) to bring spectral mismatch to unity. J–V
+characteristics were recorded using a Keithley 236 source meter unit. Typical cells
+have devices area of B5.9 mm2, which is deﬁned by a metal mask with an aperture
+aligned with the device area. EQEs were characterized using a Newport EQE systemequipped with a standard Si diode. Monochromatic light was generated from a
+Newport 300 W lamp source. One of our best cells was sent to an accredited solar
+cell calibration laboratory (Newport Corporation) for certiﬁcation, conﬁrming anefﬁciency of 10.36 ±0.22%, with V
+OC¼0.7743±0.0077 V, ISC¼0.00079±0.00001
+A, area ¼0.0425±0.0001 cm2,F F¼72.0±1.5 (Supplementary Fig. 11).
+References
+1. Yu, G., Gao, J., Hummelen, J. C., Wudl, F. & Heeger, A. J. Polymer photovoltaic
+cells-enhanced efﬁciencies via a network of internal donor-acceptor
+heterojunctions. Science 270, 1789–1791 (1995).
+2. Halls, J. J. M. et al. Efﬁcient photodiodes from interpenetrating polymer
+networks. Nature 376, 498–500 (1995).NATURE COMMUNICATIONS | DOI: 10.1038/ncomms6293 ARTICLE
+NATURE COMMUNICATIONS | 5:5293 | DOI: 10.1038/ncomms6293 | www.nature.com/naturecommunications 7
+&2014 Macmillan Publishers Limited. All rights reserved.
+3. Li, G. et al. High-efﬁciency solution processable polymer photovoltaic cells by
+self-organization of polymer blends. Nat. Mater. 4,864–868 (2005).
+4. Chen, H. Y. et al. Polymer solar cells with enhanced open-circuit voltage and
+efﬁciency. Nat. Photon. 3,649–653 (2009).
+5. Guo, X. G. et al. Polymer solar cells with enhanced ﬁll factors. Nat. Photon. 7,
+825–833 (2013).
+6. You, J. et al. A polymer tandem solar cell with 10.6% power conversion
+efﬁciency. Nat. Commun. 4,1446 (2013).
+7. Sondergaard, R., Hosel, M., Angmo, D., Larsen-Olsen, T. T. & Krebs, F. C. Roll-
+to-roll fabrication of polymer solar cells. Mater. Today 15,36–49 (2012).
+8. Kim, J. Y. et al. Efﬁcient tandem polymer solar cells fabricated by all-solution
+processing. Science 317, 222–225 (2007).
+9. Dennler, G. et al. Design rules for donors in bulk-heterojunction tandem solar
+cells-towards 15% energy-conversion efﬁciency. Adv. Mater. 20,579–583
+(2008).
+10. Li, N. et al. Environmentally printing efﬁcient organic tandem solar cells with
+high ﬁll factors: a guideline towards 20% power conversion efﬁciency. Adv.
+Energy Mater. 4,1400084 (2014).
+11. He, Z. C. et al. Enhanced power-conversion efﬁciency in polymer solar cells
+using an inverted device structure. Nat. Photon. 6,591–595 (2012).
+12. Liao, S. H., Jhuo, H. J., Cheng, Y. S. & Chen, S. A. Fullerene derivative-doped
+zinc oxide nanoﬁlm as the cathode of inverted polymer solar cells with low-bandgap polymer (PTB7-Th) for high performance. Adv. Mater. 25,4766–4771
+(2013).
+13. Ye, L., Zhang, S., Zhao, W., Yao, H. & Hou, J. Highly efﬁcient 2D-conjugated
+benzodithiophene-based photovoltaic polymer with linear alkylthio side chain.Chem. Mater. 26,3603–3605 (2014).
+14. Ma, W. et al. Domain purity, miscibility, and molecular orientation at donor/
+acceptor interfaces in high performance organic solar cells: paths to further
+improvement. Adv. Energy Mater. 3,864–872 (2013).
+15. Collins, B. A. et al. Polarized X-ray scattering reveals non-crystalline
+orientational ordering in organic ﬁlms. Nat. Mater. 11,536–543 (2012).
+16. Chen, W. et al. Hierarchical nanomorphologies promote exciton dissociation in
+polymer/fullerene bulk heterojunction solar cells. Nano Lett. 11,3707–3713
+(2011).
+17. Liang, Y. et al. For the bright future-bulk heterojunction polymer solar
+cells with power conversion efﬁciency of 7.4%. Adv. Mater. 22,
+E135–E138
+(2010).
+18. Yang, T. B. et al. Inverted polymer solar cells with 8.4% efﬁciency by conjugated
+polyelectrolyte. Energy Environ. Sci. 5,8208–8214 (2012).
+19. Wang, M. et al. Donor-acceptor conjugated polymer based on naphtho[1,2-
+c:5,6-c]bis[1,2,5]thiadiazole for high-performance polymer solar cells. J. Am.
+Chem. Soc. 133, 9638–9641 (2011).
+20. Morinaka, Y. et al. Synthesis and photovoltaic properties of acceptor materials
+based on the dimerization of fullerene C60 for use in efﬁcient polymer solarcells. Chem. Commun. 49,3670–3672 (2013).
+21. Li, N. et al. Towards 15% energy conversion efﬁciency: a systematic study of the
+solution-processed organic tandem solar cells based on commercially availablematerials. Energy Environ. Sci. 6,3407–3413 (2013).
+22. Scharber, M. C. & Sariciftci, N. S. Efﬁciency of bulk-heterojunction organic
+solar cells. Prog. Polym. Sci. 38,1929–1940 (2013).
+23. Albrecht, S. et al. Quantifying charge extraction in organic solar cells: the case
+of ﬂuorinated PCPDTBT. J. Phys. Chem. Lett. 5,1131–1138 (2014).
+24. Stuart, A. C. et al. Fluorine substituents reduce charge recombination and drive
+structure and morphology development in polymer solar cells. J. Am. Chem.
+Soc. 135, 1806–1815 (2013).
+25. Collins, B. A. et al. Absolute measurement of domain composition and
+nanoscale size distribution explains performance in PTB7:PC71BM solar cells.Adv. Energy Mater. 3,65–74 (2013).
+26. Mu ¨ller-Buschbaum, P. The active layer morphology of organic solar cells
+probed with grazing incidence scattering techniques. Adv. Mater. doi:10.1002/
+adma.201304187 (2014).
+27. Smilgies, D. M. Scherrer grain-size analysis adapted to grazing-incidence
+scattering with area detectors. J. Appl. Crystallogr. 42,1030–1034 (2009).
+28. Ma, W., Ye, L., Zhang, S. Q., Hou, J. H. & Ade, H. Competition between
+morphological attributes in the thermal annealing and additive processing ofpolymer solar cells. J. Mater. Chem. C 1,5023–5030 (2013).
+29. Swaraj, S. et al. Nanomorphology of bulk heterojunction photovoltaic thin
+ﬁlms probed with resonant soft X-ray scattering. Nano Lett. 10,2863–2869
+(2010).
+30. Gann, E. et al. Soft x-ray scattering facility at the Advanced light source
+with real-time data processing and analysis. Rev. Sci. Instrum. 83,045110
+(2012).31. Ye, L. et al. From binary to ternary solvent: morphology ﬁne-tuning of D/A
+blends in PDPP3T-based polymer solar cells. Adv. Mater. 24,6335–6341
+(2012).
+32. Bartelt, J. A. et al. Controlling solution-phase polymer aggregation with
+molecular weight and solvent additives to optimize polymer-fullerene bulk
+heterojunction solar cells. Adv. Energy Mater. 4,1301733 (2014).
+33. Kilcoyne, A. L. D. et al. Interferometer-controlled scanning transmission X-ray
+microscopes at the Advanced Light Source. J. Synchrotron Rad. 10,125–136 (2003).
+34. Chen, Z. et al. Low band-gap conjugated polymers with strong interchain
+aggregation and very high hole mobility towards highly efﬁcient thick-ﬁlm
+polymer solar cells. Adv. Mater. 26,2586–2591 (2014).
+35. Osaka, I. et al. Synthesis, characterization, and transistor and solar cell
+applications of a naphthobisthiadiazole-based semiconducting polymer. J. Am.
+Chem. Soc. 134, 3498–3507 (2012).
+36. Osaka, I., Saito, M., Mori, H., Koganezawa, T. & Takimiya, K. Drastic change of
+molecular orientation in a thiazolothiazole copolymer by molecular-weight
+control and blending with PC61BM leads to high efﬁciencies in solar cells.Adv. Mater. 24,425–430 (2012).
+37. Wang, Y. et al. Substituent effects on physical and photovoltaic properties of
+5,6-diﬂuorobenzo[c][1,2,5]thiadiazole-based D-A polymers: toward a donor
+design for high performance polymer solar cells. Macromolecules 46,
+9587–9592 (2013).
+38. Li, W. et al. Controlling molecular weight of a high efﬁciency donor-acceptor
+conjugated polymer and understanding its signiﬁcant impact on photovoltaic
+properties. Adv. Mater. 26,4456–4462 (2014).
+39. Hexemer, A. et al. A SAXS/WAXS/GISAXS beamline with multilayer
+monochromator. J. Phys. Conf. Ser. 247, 012007 (2010).
+40. Collins, B. A. et al. Molecular Miscibility of Polymer-Fullerene Blends. J. Phys.
+Chem. Lett. 1,3160–3166 (2010).
+Acknowledgements
+We thank the Ministry of Science and Technology through project no.2013CB834701,
+Hong Kong ITC for ﬁnancial support through project ITS/354/12 and PolyeraCorporation, USA for conducting GPC measurements. X-ray characterization andanalysis by North Carolina State University supported by the US Department of Energy,
+Ofﬁce of Science, Basic Energy Science, Division of Materials Science and Engineering
+under Contract DE-FG02-98ER45737. X-ray data was acquired at beamlines 11.0.1.2,7.3.3 and 5.3.2.2 at the ALS, which is supported by the Director, Ofﬁce of Science, Ofﬁceof Basic Energy Sciences, of the US Department of Energy under contract no. DE-AC02-05CH11231. A.L.D. Kilcoyne, E. Schaible, P. Stewart Jr., A. Hexemer, C. Wang, and
+A. Young of the ALS (DOE) assisted with the measurements and/or provided instrument
+maintenance. The work described in this paper was partially supported by a grant fromthe Research Grants Council of the Hong Kong Special Administrative Region, China,under Theme-based Research Scheme through project no. T23-407/13-N.
+Author contributions
+Y.L. synthesized PffBT4T-2OD; J.Z. designed PNT4T-2OD, synthesized 5,10-Dibromo-
+naphtho[1,2-c:5,6-c’]bis[1,2,5]thiadiazole and carried out AFM measurements;
+Z.L. synthesized PBTff4T-2OD; J.Z., H.L., Y.L., H.H. and Z.L. synthesized fullerenes;C.M., H.H., K.J. and H.Y. fabricated and tested PSC devices; W.M. carried out GIWAXSand R-SoXS measurements and analysis; K.J. carried out XRD analysis; H.L. synthesizedPNT4T-2OD; H.A. supervised GIWAXS and R-SoXS work, and helped design experi-
+mental protocols; H.Y. conceived and directed the project; H.A. and H.Y. wrote the paper
+with input from all authors who reviewed the ﬁnal paper.
+Additional information
+Supplementary Information accompanies this paper at http://www.nature.com/
+naturecommunications
+Competing ﬁnancial interests: The authors declare no competing ﬁnancial interests.
+Reprints and permission information is available online at http://npg.nature.com/
+reprintsandpermissions/
+How to cite this article: Liu, Y. et al. Aggregation and morphology control enables
+multiple cases of high-efﬁciency polymer solar cells. Nat. Commun. 5:5293
+doi: 10.1038/ncomms6293 (2014).
+This work is licensed under a Creative Commons Attribution 4.0
+International License. The images or other third party material in this
+article are included in the article’s Creative Commons license, unless indicated otherwisein the credit line; if the material is not included under the Creative Commons license,users will need to obtain permission from the license holder to reproduce the material.To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/ARTICLE NATURE COMMUNICATIONS | DOI: 10.1038/ncomms6293
+8 NATURE COMMUNICATIONS | 5:5293 | DOI: 10.1038/ncomms6293 | www.nature.com/naturecommunications
+&2014 Macmillan Publishers Limited. All rights reserved.

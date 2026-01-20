@@ -1,0 +1,831 @@
+1
+2
+3
+4
+5
+6
+78
+9
+10
+11
+12
+13
+1415
+16
+17
+18
+19
+20
+2122
+23
+24
+25
+26
+27
+2829
+30
+31
+32
+33
+34
+3536
+37
+38
+39
+40
+41
+4243
+44
+45
+46
+47
+48
+4950
+51
+52
+53
+54
+55
+56
+57zElectro, Physical &Theoretical Chemistry
+Lithium Bis(fluorosulfony)imide-Lithium
+Hexafluorophosphate Binary-Salt Electrolytes for
+Lithium-Ion Batteries: Aluminum Corrosion Behaviors and
+Electrochemical Properties
+Lan Xia,*[a, b]Yabei Jiang,[a]Yueyang Pan,[b]Shiqi Li,[b]Jason Wang,[b]Yiting He,[b]
+Yonggao Xia,*[a]Zhaoping Liu,[a]and George Z. Chen[b]
+Aluminum corrosion behaviors and electrochemical properties
+of Lithium bis(fluorosulfony)imide (LiFSI)-lithium hexafluoro-
+phosphate (LiPF6) binary-salt electrolytes containing mixtures of
+LiFSI and LiPF6(with a total salt content of 1.2 mol L/C01) with
+different molar ratios in EC/EMC (3:7, by vol.) solutions are
+systematically investigated. Our experimental results from cyclic
+voltammetry, scanning electron microscopy (SEM), chronoam-
+perometry and the charge-discharge measurements of Li/LiNi1/3
+Co1/3Mn1/3O2half-cells demonstrate that the LiFSI-LiPF6binary-
+salt electrolytes with the LiFSI concentrations lower than0.3 mol L
+/C01exhibit not only passivating aluminum currentcollectors at 4.3 V vs. Li+/Li, but also improved cycling perform-
+ance. Meanwhile, Artificial Graphite/LiNi1/3Co1/3Mn1/3O2(AG/
+NMC111) pouch cells made with the LiFSI(0.2)-LiPF6 (1.0) electro-
+lyte with the LiFSI concentration of 0.2 mol L/C01display an
+excellent cycling stability with 93.9% capacity retention at 1 C
+rate after 360 cycles, and enhanced capacity retention at
+/C0208C, 608C and after 55 8C storage for 30 days compared to
+cells with 1.2 mol L/C01LiPF6/EC-EMC conventional electrolyte.
+This work confirms that binary-salt electrolytes system, such as
+LiFSI-LiPF6, may be a promising method to enhance the
+longevity and storage properties of Li-ion batteries.
+Introduction
+Nowadays, most of commercial lithium-ion batteries widely uselithium hexafluorophosphate (LiPF
+6)-containing carbonate-
+based electrolytes. LiPF6is used almost exclusively as conduct-
+ing salt, which is mainly attributed to the fact that the LiPF6-
+based electrolyte displays high ionic conductivity, good electro-
+chemical stability, and passivating aluminum current collectors
+at high potentials.[1]Nevertheless, LiPF6is thermally instable
+and also extremely sensitive to traces of moisture and alcohol,which result in the formation of hydrofluoric acid HF and
+correspondingly lead to a severe deterioration of the cycling
+performance and safety.
+[2–4]Therefore, great efforts have been
+made on exploring new lithium salts as an alternative for this
+common salt LiPF6.
+Some new imides salts have emerged, such as lithium bis
+(trifluoromethylsulfonyl)imide Li[N(SO2CF3)2] [(LiTFSI)[5]and Lith-
+ium bis(fluorosulfonyl)imide Li[N(SO2F)2] (LiFSI).[6]Compared toLiTFSI, LiFSI is smaller and lighter, and LiFSI-based electrolytes
+have a higher ionic conductivity, a higher Li+transference
+numbers of 0.5 ~0.6, a higher solubility up to 5 mol L/C01, along
+with a better thermal stability up to 180 8C.[7–9]In few years ago,
+the FSI/C0anion is commonly used in ionic liquids (ILs), these ILs
+show a good compatibility not only with Li metal electrode,[10]
+Si[11]or electrodeposited Ge electrode[12,13], but also with
+graphitized carbon electrode,[14–16]which is not previously
+observed from ILs based on other anions. Recently, LiFSI hasbeen dissolved in gel polymer electrolytes
+[9,17]or liquid electro-
+lytes[7]with a better ionic conductivity and cycling performance
+than LiPF6.[18]LiFSI outperforms LiPF6and exhibits improved
+electrochemical performances of nanosilicon electrodes[19]us-
+ing LiFSI as conductive salt in carbonates solvents. A long-term
+cycling lithium-metal cells is observed in the concentrated
+electrolytes based on the LiFSI salt and ether solvents, whichobviously suppress dendrite growth due to the highly compact
+feature of the SEI structure on the highly concentrated LiFSI-
+based electrolytes.
+[20,21]Additionally, another advantage of LiFSI
+is the better stability toward hydrolysis than LiPF6, which result
+in the excellent cyclability of lithium-ion batteries.[8]However,
+impurities have been constantly plaguing this new salt.[22]On
+the one hand, LiFSI displays good anticorrosive propertiestoward aluminum, especially when a salt of high purity is
+used.
+[8,23]On the other hand, it should be noted that, its severe
+corrosion behaviors towards aluminum current collector are
+observed at potentials above 4.0 V vs. Li+/Li and several studies
+are focused on this phenomenon.[7,24,25][a]Dr. L. Xia, Y. Jiang, Prof. Y. Xia, Prof. Z. Liu
+Ningbo Institute of Materials Technology &Engineering (NIMTE)
+Chinese Academy of Sciences (CAS)
+Ningbo, Zhejiang, 315201, P. R. China
+E-mail: Lan.Xia@nottingham.edu.cn
+xiayg@nimte.ac.cn
+[b]Dr. L. Xia, Y. Pan, S. Li, J. Wang, Y. He, Prof. G. Z. Chen
+Department of Chemical and Environmental Engineering
+Faculty of Science and EngineeringUniversity of Nottingham Ningbo ChinaNingbo, Zhejiang, 315100, P. R. China
+Supporting information for this article is available on the WWW under
+https://doi.org/10.1002/slct.201702488
+Full Papers DOI: 10.1002/slct.201702488
+1954 ChemistrySelect 2018 ,3, 1954 – 1960
+ /C23 2018 Wiley-VCH Verlag GmbH &Co. KGaA, Weinheim
+Wiley VCH Dienstag, 13.02.2018
+1807 / 106421 [S. 1954/1960] 1
+
+1
+2
+3
+4
+5
+6
+78
+9
+10
+11
+12
+13
+1415
+16
+17
+18
+19
+20
+2122
+23
+24
+25
+26
+27
+2829
+30
+31
+32
+33
+34
+3536
+37
+38
+39
+40
+41
+4243
+44
+45
+46
+47
+48
+4950
+51
+52
+53
+54
+55
+56
+57To effectively suppress the corrosion of Al collector caused
+by LiFSI-based electrolytes, several methods, including using
+functional additives,[26–28]and the superconcentrated electro-
+lytes,[29,30]have been proposed to prevent the dissolution of Al.
+It is worth noting that using dual-salt electrolytes of LiFSI and
+other lithium salt (such as LiBOB, LiDFOB or LiPF6) can
+effectively suppress the Al corrosion and improve rate perform-
+ance and cycling stability of battery.[31–33]Meanwhile, it was
+reported by Nippon Shokubai Co. Ltd. in 2012 that the additionof 0.2 mol L
+/C01LiFSI into the electrolyte 1.0 mol L/C01LiPF6/EC-
+EMC (3:7, v/v) can effectively improve the cycling performance
+of the LiCoO2/graphite cell. Nevertheless, Zhang et al.[31]
+showed that the corrosion behavior of the Al current collectorin this electrolyte 0.2 mol L
+/C01LiFSI+1.0 mol L/C01LiPF6/EC-EMC
+(3:7, v/v) was observed at potentials above 3.4 V vs. Li+/Li.
+Wang et al.[32]also reported that 1 mol L/C01LiFSI-LiPF6dual-salt
+electrolyte without or with 2% VC can reduce gassing and
+improve storage properties of LiNi1/3Co1/3Mn1/3O2/graphite
+pouch cells at elevated temperatures. However, there is no
+systematic study of the impact of different molar ratios of LiPF6
+and LiFSI on the aluminum current corrosion behaviors andelectrochemical properties of lithium-ion batteries in the
+literature.
+For this reason, in this paper, we prepare different LiFSI-
+LiPF
+6binary-salt electrolytes containing mixtures of LiFSI and
+LiPF6with different molar ratios in EC: EMC (3:7 by volume)
+solutions. The total molarity of Li+is kept constant at 1.2 mol
+L/C01. Then, the cyclic voltammetry (CV), scanning electron
+microscopy (SEM), chronoamperometry and charge-discharge
+measurements are used to investigate the influence of LiPF6/
+LiFSI molar ration on the Al electrode corrosion behaviors and
+cycling performance of Li/LiNi1/3Co1/3Mn1/3O2half-cells. The
+electrochemical properties of artificial graphite/ LiNi1/3Co1/3Mn1/3
+O2pouch cells with the LiFSI-LiPF6binary-salt electrolytes and
+the LiPF6-based conventional blank electrolytes are also
+compared through its long-term cycling stability and its
+capacity retention at /C0208C, 608C and after 55 8C storage for
+30 days.
+Results and Discussion
+Firstly, we prepare the LiFSI-LiPF6binary-salt electrolytes
+containing mixtures of LiFSI and LiPF6with different molar
+ratios in EC/EMC solutions and then examine their ionconductivity at 30 8C. To better understand the ion conductivity
+of the LiFSI-LiPF
+6binary-salt electrolytes, we used the mixture
+solvents EC: EMC (3:7, by Vol.) as the base solvent and make
+the total salt content of 1.2 mol L/C01fixed, as indicated in
+Table 1. Figure 1 displays the ionic conductivity of the LiFSI-
+LiPF6binary-salt electrolytes containing mixtures of LiFSI and
+LiPF6with different molar ratios in EC/EMC solutions at 30 8C.
+As it can be seen from Figure 1 that the conductivity of LiFSI-
+LiPF6binary-salt electrolytes increases with the raise of molar
+ratio of LiFSI. When the molar ratio of LiFSI and LiPF6is 12 to 0,
+that is, the content of LiFSI is 1.2 mol L/C01and the the content
+of LiPF6is 0 mol L/C01, the ion conductivity of the LiFSI-based
+electrolyte 1.2 mol L/C01LiFSI/EC-EMC (3:7, by Vol.) reaches to themaximum value of ~11.44 mS cm/C01. Compared with the same
+salt concentration and temperature, the conductivity of the
+electrolyte 1.2 mol L/C01LiPF6/EC-EMC (3:7, by Vol.) is 10.46 mS
+cm/C01. This result show that the conductivity of LiFSI salt is
+higher than that of LiPF6salt, the use of LiFSI-LiPF6binary-salt
+electrolytes can bring about high ionic conductivity comparedto the LiPF
+6-based electrolytes.
+When Al current corrosion behaviors happen, the current
+flow passing in between the Al foil and active cathode
+electrode layer is restrained to a great extent, which influences
+the charge and discharge of the electrode. Therefore, to
+investigate the corrosion behaviors of Al current collector in
+LiFSI-LiPF6binary-salt electrolytes, Figure 2 gives the CV curves
+measured on Al foil in different electrolytes containing mixtures
+of LiFSI and LiPF6with different molar ratios in EC/EMC
+solutions at a voltage range of 3.0-5.0 V. The scan rate was
+0.1 mV s/C01. As showed in Figure 2, when the electrolyte has no
+LiFSI that is the conventional LiPF6-based electrolyte, at a low
+scan rate of 0.1 mV s/C01, small oxidation current during theTable 1. Composition of LiFSI-LiPF6binary-salt electrolytes with a total salt
+content of 1.2 mol L/C01, EC: EMC (3:7, by Vol.) as the base solvent.
+Mark LiFSI / mol L/C01LiPF6/ mol L/C01
+LiFSI(0.0)-LiPF6 (1.2) 0.0 1.2
+LiFSI(0.1)-LiPF6 (1.1) 0.1 1.1
+LiFSI(0.2)-LiPF6 (1.0) 0.2 1.0
+LiFSI(0.3)-LiPF6 (0.9) 0.3 0.9
+LiFSI(0.4)-LiPF6 (0.8) 0.4 0.8
+LiFSI(0.5)-LiPF6 (0.7) 0.5 0.7
+LiFSI(0.6)-LiPF6 (0.6) 0.6 0.6
+LiFSI(0.7)-LiPF6 (0.5) 0.7 0.5
+LiFSI(0.8)-LiPF6 (0.4) 0.8 0.4
+LiFSI(0.9)-LiPF6 (0.3) 0.9 0.3
+LiFSI(1.0)-LiPF6 (0.2) 1.0 0.2
+LiFSI(1.1)-LiPF6 (0.1) 1.1 0.1
+LiFSI(1.2)-LiPF6 (0.0) 1.2 0.0
+Figure 1. The ionic conductivity of LiFSI-LiPF6binary-salt electrolytes contain-
+ing mixtures of LiFSI and LiPF6with different molar ratios in EC/EMC solutions
+at 308C.
+Full Papers
+1955 ChemistrySelect 2018 ,3, 1954 – 1960
+ /C23 2018 Wiley-VCH Verlag GmbH &Co. KGaA, Weinheim
+Wiley VCH Dienstag, 13.02.2018
+1807 / 106421 [S. 1955/1960] 1
+ 23656549, 2018, 7, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/slct.201702488 by Shanghai Jiaotong University, Wiley Online Library on [27/05/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+1
+2
+3
+4
+5
+6
+78
+9
+10
+11
+12
+13
+1415
+16
+17
+18
+19
+20
+2122
+23
+24
+25
+26
+27
+2829
+30
+31
+32
+33
+34
+3536
+37
+38
+39
+40
+41
+4243
+44
+45
+46
+47
+48
+4950
+51
+52
+53
+54
+55
+56
+57positive direction of the first scan was observed at 3.5 V vs Li+
+/Li, and the oxidative rate continued to increase with increasing
+potential from 4.0 V to 5.0 V. When the direction of potentialchange was reversed, the oxidative rate abruptly decreased
+with decreasing potential. In the subsequent scan, the oxidative
+current became smaller. The results indicated that an AlF
+3and
+LiF passivated layer on the surface of Al collector was formed
+to remarkably suppress Al corrosion, which was consistent with
+the results in previous reports.[26,34]As the LiFSI concentration in
+LiFSI-LiPF6binary-salt electrolytes is increased from 0.1 mol L/C01
+to 0.4 mol L/C01, although the oxidative current during the first
+three successive scans was observed, the currents during the
+fifth scan were approximately equal, which can infer that the
+protective film of AlF3and LiF caused by the presence of LiPF6
+have been formed on Al in these four electrolytes. When theLiFSI concentration in LiFSI-LiPF
+6binary-salt electrolytes rises up
+to>0.4 mol L/C01, the anodic currents were always very large
+until 5.0 V vs. Li+/Li during all the CV scans, which were caused
+by oxidizing the Al electrode, suggesting that the Al corrosion
+cannot be effectively suppressed in LiFSI-LiPF6binary-salt
+electrolytes with the LiFSI concentration over 0.4 mol L/C01.
+Figure 3 compares the SEM images of the surface of the Al
+foil before and after the CV testing in LiFSI-LiPF6binary-saltelectrolytes between 3.0 V and 5.0 V at a scan rate of 0.1 mV
+s/C01. The SEM image of the fresh Al electrode shows rather
+smooth. As the LiFSI concentration is increased from 0.1 molL
+/C01to 0.3 mol L/C01, no obvious change is observed on the
+surface of the Al electrode, which indicates that the Al
+electrode have not been corroded. When the LiFSI concen-
+tration rises up to >0.3 mol L/C01, we find that the SEM images
+display visual changes containing many corroding pits on the
+Al surface, suggesting that the oxidative corrosion of Al
+reported by Zhang[34]cannot be avoided. These results show
+that Al corrosion is effectively suppressed in LiFSI-LiPF6binary-
+salt electrolytes with the LiFSI concentrations lower than
+0.3 mol L/C01, which is similar to the CV results (Figure 2).
+To further explore the Al corrosion characteristics of LiFSI-
+LiPF6binary-salt electrolytes, Figure 4 presents the chronoam-
+perometry profile of Al foil working electrode obtained at 4.3 V
+vs. Li+/Li in LiFSI-LiPF6binary-salt electrolytes of both LiPF6and
+LiFSI salt in EC/EMC solutions for 10 hours at room temper-
+ature. As shown in Figure 4, when the LiFSI concentration rises
+up to>=0.7 mol L/C01, the anodic current always be larger than
+0.005 mA after chronoamperometry for 10 h, which results
+from the Al oxidative corrosion reaction.[2]However, when the
+LiFSI concentration is below 0.4 mol L/C01, the anodic current
+Figure 2. The CV curves measured on Al foil in LiFSI-LiPF6binary-salt electrolytes containing mixtures of LiFSI and LiPF6with different molar ratios in EC/EMC
+(3:7, by vol.) solutions between 3.0 V and 5.0 V at a scan rate of 0.1 mV s/C01.
+Full Papers
+1956 ChemistrySelect 2018 ,3, 1954 – 1960
+ /C23 2018 Wiley-VCH Verlag GmbH &Co. KGaA, Weinheim
+Wiley VCH Dienstag, 13.02.2018
+1807 / 106421 [S. 1956/1960] 1
+ 23656549, 2018, 7, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/slct.201702488 by Shanghai Jiaotong University, Wiley Online Library on [27/05/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+1
+2
+3
+4
+5
+6
+78
+9
+10
+11
+12
+13
+1415
+16
+17
+18
+19
+20
+2122
+23
+24
+25
+26
+27
+2829
+30
+31
+32
+33
+34
+3536
+37
+38
+39
+40
+41
+4243
+44
+45
+46
+47
+48
+4950
+51
+52
+53
+54
+55
+56
+57remarkably decrease to 0 mA after chronamperometry only for
+10 min, which indicates that the oxidative corrosion of Al
+electrode has effectively been suppressed in LiFSI-LiPF6binary-
+salt electrolytes with the LiFSI concent smaller than 0.3 mol L/C01.
+Figure 5 compares the cycling capacities of Li/LiNi1/3Co1/3
+Mn1/3O2half-cells assembled with LiFSI-LiPF6binary-salt electro-
+lytes containing mixtures of LiFSI and LiPF6with different molar
+ratios in EC/EMC solutions at a current density of 40 mA g/C01
+and cut-off voltage of 3.0-4.3 V. It can clearly be seen that the
+Li/LiNi1/3Co1/3Mn1/3O2electrode cycled in LiFSI-LiPF6binary-saltelectrolytes with the LiFSI concentration larger than 0.8 mol L/C01
+exhibits a very poor cyclic stability with the discharge capacity
+quickly down to 0 mAh g/C01(see Table 2). When the LiFSI
+concentration is 0.7 mol L/C01, the electrode shows a low capacity
+retention of 0% after 94 cycles, and its discharge capacity
+decreases to 0 mAh g/C01. As the LiFSI concentration is increased
+from 0.1 mol L/C01(LiFSI(0.1)-LiPF6 (1.1) ) to 0.6 mol L/C01(LiFSI(0.6)-
+LiPF6 (0.6) ), its capacity retention is decreased from 88.8% to
+48.2% after 100 cycles, showing that with the LiFSI concen-
+tration increasing, the oxidative corrosion of Al electrode
+Figure 3. SEM images of Al foil before and after the CV testing in LiFSI-LiPF6binary-salt electrolytes between 3.0 V and 5.0 V at a scan rate of 0.1 mV s/C01.
+Full Papers
+1957 ChemistrySelect 2018 ,3, 1954 – 1960
+ /C23 2018 Wiley-VCH Verlag GmbH &Co. KGaA, Weinheim
+Wiley VCH Dienstag, 13.02.2018
+1807 / 106421 [S. 1957/1960] 1
+ 23656549, 2018, 7, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/slct.201702488 by Shanghai Jiaotong University, Wiley Online Library on [27/05/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+1
+2
+3
+4
+5
+6
+78
+9
+10
+11
+12
+13
+1415
+16
+17
+18
+19
+20
+2122
+23
+24
+25
+26
+27
+2829
+30
+31
+32
+33
+34
+3536
+37
+38
+39
+40
+41
+4243
+44
+45
+46
+47
+48
+4950
+51
+52
+53
+54
+55
+56
+57
+becomes more and more severe. Particularly, when the LiFSI
+concent is 0.2 mol L/C01, the LiNi1/3Co1/3Mn1/3O2cycled in the
+LiFSI(0.2)-LiPF6 (1.0) binary-salt electrolyte (0.2 mol L/C01LiFSI+1.0 mol L/C01LiPF6/EC-EMC (3/7, v/v)) demonstrates good
+cyclability with a reversible capacity of 130.9 mAh g/C01at 100th
+cycle, corresponding to an excellent capacity retention of 88%
+with respect to its capacity at the fifth cycle. Moreover, the
+electrode shows a relatively high initial coulombic efficiency of
+84.7% compared to other LiFSI-LiPF6binary-salt electrolytes.
+Therefore, in the following section, we select the composition,
+LiFSI(0.2)-LiPF6 (1.0) binary-salt [0.2 mol L/C01LiFSI+1.0 mol L/C01
+LiPF6/EC+EMC (3/7, v/v)] as the LiFSI-LiPF6binary-salt electro-
+lytes to investigate the electrochemical performance of full cells
+when using these LiFSI-LiPF6binary-salt electrolytes.
+Figure 6 compares the electrochemical properties of the
+Artificial Graphite/LiNi1/3Co1/3Mn1/3O2(AG/NMC111) pouch cells
+with the LiFSI(0.2)-LiPF6 (1.0) binary-salt electrolyte to those with
+the blank electrolyte 1.2 M LiPF6/EC+EMC (3/7, v/v). As
+presented in Figure 6b, in the initial cycle, the pouch cells withthese two electrolytes show similar charge-discharge curves,
+while the cell delivers a 17 mA higher reversible capacity in the
+LiFSI
+(0.2)-LiPF6 (1.0) binary-salt electrolyte than in the blank
+electrolyte. As the cycle number is increased from 1 to 360, the
+discharge capacity of the pouch cell in the blank electrolyte
+decrease to 933 mA, corresponding to capacity retention of
+90.6%. In contrast, with the LiFSI(0.2)-LiPF6 (1.0) binary-salt
+electrolyte, the cell exhibits highly reversible charge-discharge
+behavior with a discharge capacity of about 983 mA after 360
+cycles, that is, 93.9% of its first capacity, displaying an excellent
+cycling performance of the pouch cell. This result may be due
+to the slightly higher conductivity of the LiFSI(0.2)-LiPF6 (1.0)
+binary-salt electrolyte (10.72 mS cm/C01) than the blank electro-
+lyte (10.46 mS cm/C01). Moreover, it can also be seen from
+Figure 6c that the pouch cell with the LiFSI(0.2)-LiPF6 (1.0) binary-
+salt electrolyte shows a higher discharge capacity with all the
+cycling process than that in the blank electrolyte. This
+comparison indicates that the LiFSI(0.2)-LiPF6 (1.0) binary-salt
+electrolyte can improve the reversible capacity and cyclability
+of the Artificial Graphite/LiNi1/3Co1/3Mn1/3O2(AG/NMC111) pouch
+cells. Additionally, Figure 6d shows a summary of capacityretention of the pouch cells at /C0208C, 608C and after 55 8C
+storage for 30 days. The reversible capacity of the pouch cells
+with the blank electrolyte at /C0208C and 60 8C can still reach
+565 and 1087 mA, corresponding to a capacity retention of
+55.12% and 106.05%, respectively. In contrast, with the
+LiFSI
+(0.2)-LiPF6 (1.0) binary-salt electrolyte, the cell at /C0208C and
+608C exhibits a highly capacity retention of 64.65% and
+107.13%, respectively. After being stored for 30 days at 55 8C,
+the cells assembled with the LiFSI(0.2)-LiPF6 (1.0) binary-salt
+electrolyte show a superior capacity retention of 80.17%, which
+is higher than that assembled with the blank electrolyte
+(77.46%). At the same time, Compared to the cells with the
+blank electrolyte (OCV =4.054 V), the cells with the LiFSI(0.2)-
+LiPF6 (1.0) binary-salt electrolyte (OCV =4.037 V) show a smaller
+voltage drop during the 55 8C storage test, which indicates that
+parasitic reactions at the surface of the positive electrode in the
+LiFSI(0.2)-LiPF6 (1.0) binary-salt electrolyte occurs less than that in
+the blank electrolyte. These results suggest that the LiFSI(0.2)-
+LiPF6 (1.0) binary-salt electrolyte can greatly improve the electro-
+Figure 4. Chronoamperometry profile of Al foil electrode obtained at 4.3 V
+vs. Li+/Li in LiFSI-LiPF6binary-salt electrolytes containing mixtures of LiFSI
+and LiPF6with different molar ratios in EC/EMC solutions.
+Figure 5. Cycle performances of Li/LiNi1/3Co1/3Mn1/3O2half-cells assembled
+with LiFSI-LiPF6binary-salt electrolytes containing mixtures of LiFSI and LiPF6
+with different molar ratios in EC/EMC solutions at a current density of 40 mA
+g/C01and cut-off voltage of 3.0-4.3 V.
+Full Papers
+1958 ChemistrySelect 2018 ,3, 1954 – 1960
+ /C23 2018 Wiley-VCH Verlag GmbH &Co. KGaA, Weinheim
+Wiley VCH Dienstag, 13.02.2018
+1807 / 106421 [S. 1958/1960] 1
+ 23656549, 2018, 7, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/slct.201702488 by Shanghai Jiaotong University, Wiley Online Library on [27/05/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+1
+2
+3
+4
+5
+6
+78
+9
+10
+11
+12
+13
+1415
+16
+17
+18
+19
+20
+2122
+23
+24
+25
+26
+27
+2829
+30
+31
+32
+33
+34
+3536
+37
+38
+39
+40
+41
+4243
+44
+45
+46
+47
+48
+4950
+51
+52
+53
+54
+55
+56
+57chemical properties of the Artificial Graphite/LiNi1/3Co1/3Mn1/3O2
+(AG/NMC111) pouch cells.
+Conclusions
+In summary, we have systematically investigated the aluminum
+corrosion behaviors and electrochemical properties of LiFSI-
+LiPF6binary-salt electrolytes containing various molar ratios of
+LiFSI and LiPF6(a total Li concentration of 1.2 mol L/C01) in EC/
+EMC (3:7, by vol.) solutions. The Al corrosion measurements
+show that when the LiFSI concentration is lower than 0.3 mol
+L/C01, the severe corrosion of the aluminum current collector
+arising from LiFSI salt is effectively suppressed through the
+passivating Al collector effect of LiPF6at high potential. On the
+other hand, Li/LiNi1/3Co1/3Mn1/3O2half-cells exhibit an improved
+cycling stability in the LiFSI-LiPF6binary-salt electrolytes with
+the LiFSI concentrations lower than 0.3 mol L/C01. Moreover,
+Artificial Graphite/ LiNi1/3Co1/3Mn1/3O2(AG/NMC111) pouch cells
+made with the LiFSI(0.2)-LiPF6 (1.0) binary-salt electrolyte with the
+LiFSI concentration of 0.2 mol L/C01display an excellent cycling
+stability with 93.9% capacity retention at 1 C rate after 360cycles, and enhanced capacity retention at /C0208C, 608C and
+after 55 8C storage for 30 days compared to cells with the blank
+conventional electrolyte 1.2 mol L/C01LiPF6/EC-EMC. This work
+confirms that the LiFSI-LiPF6binary-salt electrolyte may be a
+promising electrolyte system in Li-ion battery industry.
+Supporting Information Summary
+Supporting information provides the details of experimental
+methods.
+Acknowledgements
+The authors thank the National Natural Science Foundation of
+China (21503246), the Natural Science Foundation of Ningbo(2017 A610022), and the Ningbo Municipal Government (3315
+Plan and the IAMET Special Fund, 2014 A35001-1). The authors
+also appreciate Chuanshui Wang (Zhejiang Research Institute of
+Chemical Industry, Ltd. (Hangzhou, China)) for providing the LiFSI
+samples.
+Figure 6. (a) Photograph of the 1000 mAh-Artificial Graphite/LiNi1/3Co1/3Mn1/3O2(AG/NMC111) pouch cells, (b) Voltage profiles for the charge–discharge cycles
+and (c) cycling performance according to the CC–CV protocol of the pouch cells within the voltage range of 3.0–4.2 V at the 1C rate, (d) Summary of capaci ty
+retention of the pouch cells at /C0208C, 608C and after 55 8C storage for 30 days.
+Full Papers
+1959 ChemistrySelect 2018 ,3, 1954 – 1960
+ /C23 2018 Wiley-VCH Verlag GmbH &Co. KGaA, Weinheim
+Wiley VCH Dienstag, 13.02.2018
+1807 / 106421 [S. 1959/1960] 1
+ 23656549, 2018, 7, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/slct.201702488 by Shanghai Jiaotong University, Wiley Online Library on [27/05/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+1
+2
+3
+4
+5
+6
+78
+9
+10
+11
+12
+13
+1415
+16
+17
+18
+19
+20
+2122
+23
+24
+25
+26
+27
+2829
+30
+31
+32
+33
+34
+3536
+37
+38
+39
+40
+41
+4243
+44
+45
+46
+47
+48
+4950
+51
+52
+53
+54
+55
+56
+57Conflict of Interest
+The authors declare no conflict of interest.
+Keywords: Aluminum corrosion ·Binary-salt electrolytes ·
+Lithium-ion battery ·Lithium bis(fluorosulfony)imide (LiFSI) ·
+Lithium hexafluorophosphate (LiPF6)
+[1] B. Markovsky, F. Amalraj, H.-E. Gottlieb, Y. Gofer, S.-K. Martha, D. Aurbach,
+J Electrochem Soc 2010 ,157, A423-A429.
+[2] L.-J. Krause, W. Lamanna, J. Summerfield, M. Engle, G. Korba, R. Loch, R.
+Atanasoki, J Power Source 1997 ,68, 320–325.
+[3] W.-K. Behla, E.-J. Plichtab, J Power Sources 1998 ,72, 132–135.
+[4] C. G. Barlowz, Electrochem Solid-State Lett 1999 ,2, 362–364.
+[5] A.-M. Andersson, M. Herstedt, A.-G. Bishop, K. Edstrçm, Electrochim Acta
+2002 ,47, 1885–1898.
+[6] A. Lahiri, F. Endres, J Electrochem Soc 2017 ,164, D597-D612.
+[7] L. Li, S. Zhou, H. Han, H. Li, J. Nie, M. Armand, Z. Zhou, X. Huang, J
+Electrochem Soc 2011 ,158, A74-A82.
+[8] H.-B. Han, S.-S. Zhou, D.-J. Zhang, S.-W. Feng, L.-F. Li, K. Liu, W.-F. Feng, J.
+Nie, H. Li, X.-J. Huang, J Power Sources 2011 ,196, 3623–3632.
+[9] K. Zaghib, P . Charest, A. Guerfi, J. Shim, M. Perrier, K. Striebel, J Power
+Sources 2004 ,134,124-129.
+[10] H. Matsumoto, H. Sakaebe, K. Tatsumi, M. Kikuta, E. Ishiko, M. Kono, J
+Power Sources 2006 ,160, 1308–1313.
+[11] D. M. Piper, T. Evans, K. Leung, T. Watkins, J. Olson, S. C. Kim, S. S. Han, V.
+Bhat, K. H. Oh, D. A. Buttry, S.-H. Lee, Nat Commun 2015 ,6, 6230.
+[12] A. Lahiri, T. J. S. Schubert, B. Lliev, F. Endres, Phys Chem Chem Phys 2015 ,
+17, 11161–11164.
+[13] A. Lahiri, G. Li, M. Olschewski, F. Endres, ACS Appl Mater Interfaces 2016 ,
+8, 34143–34150.
+[14] M. Ishikawa, T. Sugimoto, M. Kikuta, E. Ishiko, M. Kono, J Power Sources
+2006 ,162, 658–662.
+[15] T. Sugimoto, M. Kikuta, E. Ishiko, M. Kono, M. Ishikawa, J Power Sources
+2008 ,183, 436–440.
+[16] A. Guerfi, S. Duchesne, Y. Kobayashi, A. Vijh, K. Zaghib, J Power Sources
+2008 ,175, 866–873.[17] K. Zaghib, P . Charest, A. Guerfi, J. Shim, M. Perrier, K. Striebel, J Power
+Sources 2005 ,146, 380–385.
+[18] H. Zhang, C. Liu, L. Zheng, F. Xu, W. Feng, H. Li, X. Huang, M. Armand, J.
+Nie, Z. Zhou, Electrochim Acta 2014 ,133, 529–538.
+[19] B. Philippe, R. Dedryv/C155re, M. Gorgoi, H. Rensmo, D. Gonbeau, K. Edstrçm,
+J Am Chem Soc 2013 ,135, 9829–9842.
+[20] J. Qian, W.-A. Henderson, W. Xu, P. Bhattacharya, M. Engelhard, O.
+Borodin, J.-G. Zhang, Nat Commun 2015 ,6, 6362.
+[21] I.-A. Shkrob, T.-W. Marin, Y. Zhu, D.-P. Abraham, J Phys Chem C 2014 ,118,
+19661–19671.
+[22] K. Xu, Chem Rev 2014 ,114, 11503–11618.
+[23] C. Michot, M. Armand, J.-Y . Sanchez, Y. Choquette, M. Gauthier, US Patent
+1999 , 5916475.
+[24] X. Wang, E. Yasukawa, S. Mori, Electrochim Acta 2000 ,45, 2677–2684.
+[25] A. Abouimrane, J. Ding, I.-J. Davidson, J Power Sources 2009 ,189, 693–
+696.
+[26] H. Yang, K. Kwon, T.-M. Devine, J.-W. Evans, J Electrochem Soc 2000 ,147,
+4399–4407.
+[27] K. Kanamura, T. Umegaki, S. Shiraishi, M. Ohashi, Z.-I. Takehara, J
+Electrochem Soc 2002 ,149(2) , A185-A194.
+[28] F. Li, Y. Gong, G. Jia, Q. Wang, Z. Peng, W. Fan, B. Bai, J Power Sources
+2015 ,295, 47–54.
+[29] J. Wang, Y. Yamada, K. Sodeyama, C.-H. Chiang, Y. Tateyama, A. Yamada,
+Nat Commun 2016 ,7, 12032.
+[30] Y. Yamada, A. Yamada, J Electrochem Soc 2015 ,162, A2406-A2423.
+[31] L. Zhang, L. Chai, L. Zhang, M. Shen, X. Zhang, V.-S. Battaglia, T.
+Stephenson, H. Zheng, Electrochim Acta 2014 ,127, 39–44.
+[32] D.-Y. Wang, A. Xiao, L. Wells, J.-R. Dahn, J Electrochem Soc 2015 ,162,
+A169-A175.
+[33] X. Shangguan, G. Jia, F. Li, Q. Wang, B. Bai, J Electrochem Soc 2016 ,163,
+A2797-A2802.
+[34] X. Zhang, T.-M. Devine, J Electrochem Soc 2006 ,153, B375-B383.
+Submitted: October 19, 2017
+Revised: January 25, 2018
+Accepted: January 26, 2018Table 2. Cycle stability of Li/LiNi1/3Co1/3Mn1/3O2half-cells assembled with LiFSI-LiPF6binary-salt electrolytes.
+Electrolyte 1st discharge capacity /
+mAh g/C011st coulombic effi-
+ciency/ %5th discharge capacity /
+mAh g/C01100th discharge capacity /
+mAh g/C01100th capacity reten-
+tion / %
+LiFSI(0.0)-LiPF6
+(1.2)148.2 84.7 149.9 130.5 87.0
+LiFSI(0.1)-LiPF6
+(1.1)144.4 84.1 147 130.6 88.8
+LiFSI(0.2)-LiPF6
+(1.0)146.4 84.7 148.7 130.9 88
+LiFSI(0.3)-LiPF6
+(0.9)146 84.6 147.7 128.1 86.7
+LiFSI(0.4)-LiPF6
+(0.8)150.2 85 151.6 131.2 86.5
+LiFSI(0.5)-LiPF6
+(0.7)149.4 83.5 149 99.2 66.6
+LiFSI(0.6)-LiPF6
+(0.6)129.1 83.4 145.7 70.3 48.2
+LiFSI(0.7)-LiPF6
+(0.5)149.1 84.8 149.1 0 (94th) 0
+LiFSI(0.8)-LiPF6
+(0.4)147 83.6 0 (4th) 0 0
+LiFSI(0.9)-LiPF6
+(0.3)147.3 84.9 0 (4th) 0 0
+LiFSI(1.0)-LiPF6
+(0.2)136.6 83.2 105.7 0 (9th) 0
+LiFSI(1.2)-LiPF6
+(0.0)143.4 82.9 112.5 0 (15th) 0
+Full Papers
+1960 ChemistrySelect 2018 ,3, 1954 – 1960
+ /C23 2018 Wiley-VCH Verlag GmbH &Co. KGaA, Weinheim
+Wiley VCH Dienstag, 13.02.2018
+1807 / 106421 [S. 1960/1960] 1
+ 23656549, 2018, 7, Downloaded from https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/slct.201702488 by Shanghai Jiaotong University, Wiley Online Library on [27/05/2025]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+

@@ -1,0 +1,812 @@
+A facile strategy to enhance absorption coefﬁcient
+and photovoltaic performance of two-dimensional benzo[1,2- b:4,5- b
+0]dithiophene and thieno[3,4- c]pyrrole-4,6-dione
+polymers via subtle chemical structure variations
+Kun Lua, Jin Fanga, Han Yana, Xiangwei Zhua, Yuanping Yib,⇑, Zhixiang Weia,⇑
+aNational Center for Nanoscience and Technology, Beijing 100190, China
+bInstitute of Chemistry, Chinese Academy of Sciences, Beijing 100190, China
+article info
+Article history:
+Received 8 April 2013Received in revised form 6 July 2013Accepted 7 July 2013
+Available online 22 July 2013
+Keywords:
+Polymer solar cells
+Absorption coefﬁcient
+Alkyl-thiophene spacersabstract
+Two novel donor–acceptor (D–A) type conjugated polymers using thiophene and hexyl-
+thiophene spacers between two-dimensional alkyl-thiophene substituted benzo[1,2-
+b:4,5- b0]dithiophene (BDT-RT) and alkylthieno[3,4- c]pyrrole-4,6-dione (TPD) units are syn-
+thesized and characterized. The effects of incorporation of alkyl-thiophene spacers in thepolymer backbone on the optical, electrochemical, charge transport and photovoltaic prop-
+erties are studied. The bulk-heterojunction (BHJ) polymer solar cells (PSCs) based on the
+polymer with hexyl-thiophene spacers show much better performance (with power con-version efﬁciency up to 6.08%) than that of polymer without spacers, which is very distinct
+from alkyl-thiophene spacer effect of other BDT-TPD structured polymers reported previ-
+ously. The experimental results and theoretical calculations show that a subtle tuning ofchemical structure can signiﬁcantly inﬂuence the absorption coefﬁcient by insertingalkyl-thiophene spacers in the polymer backbone. This provides an important route for
+designing new materials to obtain higher current density ( J
+sc) and ﬁll factors (FF).
+/C2112013 Published by Elsevier B.V.
+1. Introduction
+As one convenient way to utilize renewable energy
+sources, polymer solar cells (PSCs) have been intensively
+investigated over last few decades due to their unique
+advantages such as simple fabrication techniques, light
+weight, and mechanical ﬂexibility [1–4] . Among the wide
+varieties of PSCs, the bulk-heterojunction (BHJ) solar cells
+show advanced features in realizing high power conver-
+sion efﬁciency (PCE) and easy fabrication procedure. The
+synthesis of new polymers with suitable energy levels,high charge-transport mobilities and reasonable phase
+separation in blend ﬁlms is of great importance for highperformance PSCs [5]. Donor–acceptor (D–A) structural
+copolymers have attracted dense interests recently due
+to their excellent and tunable properties by choosing a
+suitable D–A combination [6–9] .
+To design high-efﬁciency photovoltaic polymers, under-
+standing the correlation between the molecular structures
+and photovoltaic properties of conjugated polymers is of
+critical importance. Recently, several methods were pro-
+posed to improve the photovoltaic properties of conju-
+gated polymers by using p-spacers or conjugated side
+chains, and these works have provided valuable guidelinesfor the design of conjugated molecular structures [10–12] .
+According to reported works, thiophene or alkyl-thiophene
+units are mainly used as
+p-spacers in D– p–A polymers
+[10,11,13,14] . For instance, Hou et al. reported an effective
+molecular design route to control and tune the structural
+ordering and morphology of the polymer based on
+1566-1199/$ - see front matter /C2112013 Published by Elsevier B.V.
+http://dx.doi.org/10.1016/j.orgel.2013.07.006⇑Corresponding authors. Tel.: +86 10 82545565; fax: +86 10 62656765.
+E-mail addresses: ypyi@iccas.ac.cn (Y. Yi), weizx@nanoctr.cn (Z. Wei).Organic Electronics 14 (2013) 2652–2661
+Contents lists available at SciVerse ScienceDirect
+Organic Electronics
+journal homepage: www.else vier.com/loc ate/orgel
+
+benzo[1,2- b:4,5- b0]dithiophene (BDT) and thieno[3,4-
+b]thiophene (TT) units by using thiophene spacers [11].
+The thiophene spacers between the D and A units can de-
+crease the dihedral angle between the adjacent units and
+inhibit the steric hindrance, leading to higher efﬁciency
+[11]. To obtain high-efﬁciency polymers with D– p–A
+(wherein prepresents a conjugated spacer) structures,
+other efforts have also been devoted to the design and syn-
+thesis of new D and A units [11,13,15–23] . Besides band-
+gap, molecular energy level, charge-transport ability, and
+ﬁlm morphology, some other properties, such as solubility
+and absorption ability, also need to be carefully consid-ered for a new design of conjugated polymers for PSCs
+[24,25] .
+In a previous work, we reported that combination of
+two-dimensional (2D) 5-alkylthiophene-2-yl-substituted
+benzo[1,2- b:4,5- b0]dithiophene (BDT-RT) and alkylthie-
+no[3,4- c]pyrrole-4,6-dione (TPD) could lead to a high open
+circuit voltage ( Voc) of about 1 V and a relative high PCE of
+3.87% [26]. TPD unit was used as acceptor in this design
+due to its relatively simple, compact, symmetric and planar
+structure [6,27–34] . Meanwhile, Ma et al. also reported the
+same structure polymer that achieved high efﬁciency up to
+6.17% by optimizing device fabrication process [35]. How-
+ever, insertion of thiophene or alkyl-thiophene units as p-
+spacers in some BDT-TPD type polymers has not been suc-
+cessful up to now for improving PSC performance. Leclerc
+et al. incorporated thiophene or alkyl (–C 8H17) substituted
+thiophene spacers (alkyl chains facing the BDT unit) into
+BDT-TPD copolymers [33]. Unfortunately, the devices
+based on the polymer with alkyl-thiophene spacers tended
+to have PCE lower than 1% due to a bad morphology of the
+active layer, while the polymer without any spacers
+showed a high PCE up to 5.2%. Xie et al. reported the sim-
+ilar structured polymers using –C 12H25substituted thio-
+phene as spacers with the highest efﬁciency of 2.68%,
+which was also much lower than that of polymers without
+spacers [36]. In addition, Bao et al. found that removing the
+thiophene spacers neighbored to the acceptor units in ﬂuo-
+rine–thienopyrazine polymers could enhance the efﬁ-
+ciency from 0.7% to 1.57% [37]. Although the alkyl groups
+substituted to the thiophene spacers were not completely
+same, these results conﬂicted with Hou’s conclusions that
+p-spacers could improve the photovoltaic performance.
+Therefore, it is very worthy to further investigate othercombinations for recognizing the function of thiophene
+and alky-thiophene spacers.
+In this work, we reported the syntheses and character-
+ization of new D– p–A polymers based on 2D BDT-RT and
+TPD units with thiophene or alky-thiophene spacers (cor-
+responding to PBDTTPD-T and PBDTTPD-HT, as illustrated
+inScheme 1 ). The performances for PSCs were investigated
+by forming BHJ with [6,6]-phenyl-C-butyric acid methyl
+ester (PC 61BM or PC 71BM). The effects of inserting spacers
+on the absorption spectra, energy levels, ﬁlm morphology,
+charge-transport property and the resulting PCEs were
+carefully studied. Both experimental and computational
+results showed that the insertion of hexyl-thiophene spac-
+ers in the polymer chain can signiﬁcantly increase the
+absorption coefﬁcient, which could result in a higher PCE
+by obtaining a much higher current density ( Jsc).2. Experimental section
+2.1. General measurement and characterization
+1H NMR (400 MHz) was obtained on a Bruker DMX-400
+NMR Spectrometer using tetramethylsilane as internal
+standard. MS spectra (MALDI-TOF-MS) were determined
+on Micromass GCT-MS spectrometer. The electrochemicalcyclic voltammetry was conducted on an electrochemical
+workstation (VMP3 Biologic, France) with Pt disk coated
+with the polymer ﬁlm, Pt plate, and Ag/Ag
++electrode as
+working electrode, counter electrode and reference elec-
+trode respectively in a 0.1 mol L/C01tetrabutylammonium
+hexaﬂuorophosphate (Bu 4NPF 6) acetonitrile solution. AFM
+images of the blend ﬁlms prepared by spin coating
+10 mg mL/C01polymer:PC 71BM solutions in dry dichloroben-
+zene on the ITO substrates were obtained on a Nanoscope
+Ia AFM (Digital Instruments) in tapping mode. XRD mea-
+surements were carried out in the reﬂection mode at room
+temperature using a 12-Kw D/max-rA X-ray diffraction
+system. The step size for all scans was 4 /C176with a count time
+of 1 min per step. The thickness of the active layer was
+controlled by changing the spin speed during the spin-
+coating process and measured on a Kla-Tencor D-120 pro-
+ﬁlometer. The J–Vcurves were obtained by a Keithley 2420
+source-measure unit. The photocurrent was measured un-
+der illumination using an Oriel Newport 150 W solar sim-
+ulator (AM 1.5G), and the light intensity was calibrated
+with a Newport reference detector (Oriel PN 91150V).
+The EQE measurements of the devices were performed in
+air with an Oriel Newport system (Model 66902).
+2.2. Materials and synthesis
+All reagents and chemicals were purchased from Al-
+drich, Alfa and used as received. Solvents and other com-
+mon reagents were obtained from the Beijing Chemical
+Plant. Toluene, chloroform and tetrahydrofuran (THF) were
+freshly distilled prior to use. The other materials were used
+without further puriﬁcation. 1,3-dibromo-5-octylthie-
+no[3,4- c]pyrrole-4,6-dione (1) [27], 2-tributylstannyl thio-
+phene (2) [38], 2-(tributylstannyl)-4-hexylthiophene (5)
+[38], and 2,6-Bis(trimethyltin)-4,8-bis(5-(2-ethyl-
+hexyl)thiophen-2-yl)benzo[1,2- b:4,5- b0]dithiophene (8)
+[39] were prepared according to the literature procedures.
+1,3-Di(thien-20-yl)-5-octylthieno[3,4- c]pyrrole-4,6-
+dione (3). This compound was prepared according to the
+literature procedure [33]. Compound 1 (4.20 g, 10 mmol)
+was dissolved into dry THF (200 mL), 2-(tributylstan-
+nyl)thiophene (9.35 g, 25 mmol), and bis(triphenylphos-
+phine) palladium (II) dichloride (150 mg) were added to
+the reaction mixture. The solution was reﬂuxed for 24 h
+then cooled and poured into water. The mixture was ex-
+tracted twice with dichloromethane. The organic phased
+were combined, washed with brine, and dried over anhy-
+drous magnesium sulphate. The solvent was removed un-
+der reduce pressure and the crude product was puriﬁed
+by column chromatography using dichloromethane:hex-
+anes as the eluent (ratio 1:1) to afford 3.0 g of the productas a yellow powder (Yield: 70%). MS (EI): m/z= 429.
+1HK. Lu et al. / Organic Electronics 14 (2013) 2652–2661 2653
+NMR (400 MHz, CDCl 3,d): 8.02 (d, 2H), 7.16 (d, 2H), 7.14 (t,
+2H), 3.76 (t, 2H), 1.87 (m, 2H), 1.70 (m, 2H), 1.37 (m, 10H),
+0.91 (m, 3H).13C NMR (400 MHz, CDCl 3,d): 161.38, 134.20,
+132.57, 130.10, 128.77, 127.64, 115.67, 37.64, 30.70, 28.16,
+28.13, 27.40, 25.90, 21.58, 13.06.
+1,3-Di(20-bromothien-50-yl)-5-octylthieno[3,4- c]pyr-
+role-4,6-dione (4). Compound 3 (2.15 g, 5.00 mmol) was
+dissolved in a mixture of acetic acid and chloroform
+(50 mL) (ratio 1:1). The solution was cooled to 0 /C176C and
+kept in the dark. N-bromosuccinimide (NBS) (1.96 g,
+11 mmol) was added to the solution in several portions.
+The cooling bath was removed and the reaction was stirred
+at ambient temperature for 10 h. The reaction solution was
+poured into water and extracted several times with chloro-
+form. The organic phases were combined, washed with
+brine, and dried over anhydrous magnesium sulphate.
+The solvent was removed under reduced pressure and
+the crude product was puriﬁed by column chromatography
+using dichloromethane:hexane as the eluent (ratio 1:1) to
+afford 2.63 g of the product as a bright yellow solid (Yield:
+90%). MS (MALDI): m/z= 584.1H NMR (400 MHz, CDCl 3,d):
+7.67 (d, 2H), 7.09 (d, 2H), 3.67 (t, 2H), 1.67 (m, 2H), 1.32–
+1.26 (m, 10H), 0.87(t, 3H).13C NMR (400 MHz, CDCl 3,d):
+161.35, 134.13, 132.73, 130.13, 128.74, 127.66, 115.71,
+37.69, 30.77, 28.15, 28.14, 27.43, 25.93, 21.60, 13.06. Ele-
+mental analysis calcd (%) for C 22H21Br2NO 2S3: C44.98,
+H3.60; found: C44.55, H3.31.
+1,3-Di(40-hexylthien-20-yl)-5-octylthieno[3,4- c]pyrrole-
+4,6-dione (6). This compound was synthesized as de-scribed for compound 3 using 1(2.10 g, 5 mmol), dry THF(50 mL), 2-(tributylstannyl)-4-hexylthiophene (5.72 g,
+12.5 mmol), and bis(triphenylphosphine) palladium (II)dichloride (80 mg) to afford 1.49 g of the product as a
+sticky orange oil (Yield:51%). MS (MALDI): m/z= 597.
+1H
+NMR (400 MHz, CDCl 3,d): 7.87 (s, 2H), 7.02 (s, 2H), 3.67
+(t, 2H), 2.66 (t, 4H), 1.67–1.61 (m, 6H), 1.39–1.26 (m,
+30H), 0.91(t, 9H).13C NMR (400 MHz, CDCl 3,d): 162.34,
+145.09, 136.94, 132.34, 131.25, 127.68, 112.63, 37.93,
+30.31, 30.06, 28.60, 28.50, 28.21, 28.18, 27.95, 27.51,
+26.00, 21.64, 21.55, 13.06.
+1,3-Di(50-bromo-40-hexylthien-20-yl)-5-octylthie-
+no[3,4- c]pyrrole-4,6-dione (7). This compound was syn-
+thesized as described for compound 4 using 6 (0.60 g,
+1 mmol), a mixture of acetic acid and chloroform (15 mL,
+ratio 1:1) at 0 /C176C, and NBS (0.39 g, 2.2 mmol) to afford
+0.60 g of the product as a yellow solid (Yield:80%). MS
+(MALDI): m/z= 753.1H NMR (400 MHz, CDCl 3,d): 7.62 (s,
+2H), 3.66 (t, 2H), 2.69 (t, 4H), 1.66–1.60 (m, 6H), 1.33–
+1.28 (m, 30H), 0.87 (t, 9H).13C NMR (400 MHz, CDCl 3,d):
+161.43, 142.73, 134.47, 130.86, 129.26, 127.34, 112.51,
+37.67, 30.77, 30.56, 28.61, 28.52, 28.18, 28.15, 27.90,
+27.49, 25.97, 21.60, 21.58, 13.06. Elemental analysis calcd
+(%) for C 34H45Br2NO 2S3: C54.04, H6.00; found: C54.29,
+H5.76.
+General method of polymerization. The polymerization
+was prepared according to the literature procedure [26,40] .
+Pd(PPh 3)4(50 mg, 0.043 mmol), compound 8 (1 mmol),
+compound 4 or compound 7 (1 mmol) were put into a
+three-neck ﬂask. The mixture was ﬂushed with argon for10 min and then 10 mL toluene was added. Under the
+Scheme 1. Synthesis route of the polymers. (i and iii) Pd(tppp)Cl 2, THF, reﬂux; (ii) and iv) NBS, chloroform:acetic acid (1:1), 0 /C176C, in dark; (v) [Pd(PPh 3)4],
+toluene, reﬂux, 18 h.2654 K. Lu et al. / Organic Electronics 14 (2013) 2652–2661
+protection of argon, the reactant was heated to reﬂux for
+18 h. The mixture was cooled to room temperature and a
+solution of KF (5 g) in water (10 mL) was added and stirred
+at room temperature for 2 h to remove the tin impurity.
+The mixture was extracted with toluene (2 /C2150 mL),
+washed with water (2 /C2150 mL), and dried over anhy-
+drous MgSO 4. The solution was concentrated to 5 mL and
+poured into 30 mL of methanol and then ﬁltered into a
+Soxhlet thimble. Soxhlet extraction was performed with
+methanol, hexanes, and chloroform. The polymer was
+recovered from the chloroform fraction by rotary evapora-
+tion. Finally, the polymer was further puriﬁed by sizeexclusion column chromatography over Bio-Rad Bio-Beads
+S = X1 eluting with chloroform and only chosen the med-
+ium narrow fraction of the column to afford a solid. The so-
+lid was dried under vacuum overnight. The yield and
+molecular weight of the polymers are as follows.
+PBDTTPD-T, yield = 40%, M
+n= 18.9 kDa, Mw= 34.0 kDa,
+PDI = 1.8;1H NMR (400 MHz, CDCl 3,d): 7.90–7.40 (br,
+2H), 7.00–6.95 (br, 8H), 3.66–3.49 (br, 2H), 2.97–2.94 (br,
+4H), 1.58–1.25 (br, 30H), 0.87 (br, 15H). Elemental analysis
+calcd (%) for C 56H61NO 2S7: C66.96, H6.12; found: C65.82,
+H6.78. PBDTTPD-HT, yield = 56%, M n= 14.6 kDa,
+Mw= 23.4 kDa, PDI = 1.6;1H NMR (400 MHz, CDCl 3,d):
+7.92–7.35 (br, 2H), 7.20–7.12 (br, 4H), 7.00–6.92 (br, 2H),
+3.76–3.52 (br, 2H), 2.91–2.82 (br, 8H), 1.60–1.23 (br,
+46H), 0.91–0.85 (br, 21H). Elemental analysis calcd (%)
+for C 68H85NO 2S7: C69.64, H7.30; found: C68.95, H7.99.
+2.3. Calculation methods
+The ground-state geometries were optimized by den-
+sity functional theory (DFT) at the B3LYP/6-31G** level.
+Based on the optimized geometries, the low-lying optical
+excited states were evaluated by time-dependent density
+functional theory (TDDFT) with the long-range corrected
+(LRC) functional wB97X and 6-31G** basis set. The xval-
+ues for the LRC functional were tuned by a gap-ﬁtting pro-
+cedure so as to gain a better description of the fundamental
+gap and thereby of charge-transfer excitations [41]. All
+these calculations were performed in the gas phase with
+the GAUSSIAN-09 program [42]. Optical absorption spectra
+were simulated through a Gaussian broadening of the verti-
+cal transition energies and associated oscillator strengths;
+the full width at half maximum (FWHM) was set to
+0.35 eV. In order to obtain the polymer limits of the HOMO
+and LUMO energies, an Kuhn exponential ﬁt was imple-
+mented [43], which was based on the following equation:
+EðNÞ¼E1þð E1/C0E1Þexp½/C0aðN/C01Þ/C138 ð 1Þ
+where E(N) is the energy for a system with Nrepeat units;
+parameters E1 and E1represent the energies for the
+monomer and polymer, respectively; and parameter ade-
+scribes how quickly E(N) saturates from the monomer to
+the polymer limit E1.
+2.4. OFET devices fabrication and measurement
+OFETs were constructed on OTS modiﬁed SiO 2/Si sub-
+strates with top-contact conﬁguration. The 10 mg mL/C01
+O-dichlorobenzene (ODCB) solutions of the polymers werespin-coated on the substrates in air at room temperature.
+The source and drain electrodes were patterned through
+the mask using thermal evaporation method. The channel
+length were 100 lm and the ratio of channel width to
+channel length W/L= 110. The mobility in the saturation
+regime was determined using the Equation: IDS=(lFETWC i/
+2L)(VG/C0VT)2, where IDSis the drain–source current in the
+saturated regime, lFETis the ﬁeld-effect mobility, W the
+channel width, Lthe channel length, Cithe capacitance of
+SiO 2dielectric layer, VGthe gate voltage and VTthe thresh-
+old voltage.
+2.5. PSC devices fabrication and measurement
+Polymer solar cell devices with the structure indium/tin
+oxide (ITO)/poly(3,4-ethylenedioxythiophene):poly(sty-
+renesulfonate) (PEDOT:PSS)/polymer:PCBM(w/w)/Ca/Al
+were fabricated as follows: after spin-coating a 40 nm
+layer of PEDOT:PSS onto a cleaned ITO coated glass sub-
+strates, the polymer/PCBM blend solution used in this
+study for spin-coating was 8 mg mL/C01or 10 mg mL/C01chlo-
+robenzene (CB), ODCB or chloroform (CF) solutions. The
+additive (1,8-diiodooctane, DIO; 1,6-diiodohexane, DIH or
+1-chloronaphthalene, CN), was added prior to spin-coating
+process. The thickness of the active layer was controlled by
+changing the spin speed during the spin-coating process
+and distributed around 90 nm. The resulting ﬁlms were
+dried in Petri dish for 15 h at room temperature. The de-
+vices were completed by evaporating Ca/Al metal elec-
+trodes with an area of 4 mm2as deﬁned by masks. These
+layers were thermally evaporated at a pressure of
+2/C210/C06Torr. To optimize device performance, different
+acceptors (PC 61BM or PC 71BM), different D/A weight ratios
+and different additive ratios (v/v) were used during the de-
+vice fabrication process.
+3. Results and discussion
+3.1. Polymer design
+The synthetic routes for monomers and polymers were
+shown in Scheme 1 . It is expected that the spacers in this
+2D system could well release the steric hindrance between
+side thiophene chains and TPD units, and additional alky-
+chains substituted in spacers could ensure good solubility
+of the polymers. Polymer with unsubstituted thiophene
+spacers (corresponding to PBDTTPD-T) was found to have
+very low solubility in most common organic solvents and
+be very difﬁcult to characterize, which was consistent with
+similar BDT-TPD polymers reported by Leclerc et al. [33].
+However, PBDTTPD-HT with hexyl-thiophene spacers was
+found to have very good solubility in solvents such as CB,
+ODCB and CF. Therefore, PBDTTPD-HT was chosen for a de-
+tailed characterization to compare with the polymer with-
+out spacers (PBDTTPD).
+3.2. Optical and electrochemical properties
+The absorption spectra in the UV–vis range from 300 to
+700 nm for the two polymers were shown in Fig. 1 . The
+PBDTTPD-HT in CF solution and ﬁlm showed maximumK. Lu et al. / Organic Electronics 14 (2013) 2652–2661 2655
+absorption peaks at 522/590 and 540/611 nm, respectively.
+An obvious red shift (20 nm) from solution to ﬁlm for
+PBDTTPD-HT was observed. This typical behavior observed
+in the ﬁlms of conjugated polymers could be related to an
+increase in effective conjugation length due to more copla-
+nar backbone geometry in the solid state. No obvious red
+shift from solution to ﬁlm for PBDTTPD was observed,
+which implied that similar molecular geometries would
+be found in the solution and the solid state. It is well
+known that the commonly seen red-shift in ﬁlm spectra
+of conjugated polymers is the result of intermolecular
+interactions brought on from close p-stacking of polymer
+backbones. The fact that PBDTTPD-HT showed a red-shift
+while PBDTTPD did not, indicated that the thiophene
+bridge allowed for better p-stacking. Although the main
+absorption peaks of PBDTTPD-HT in solution and ﬁlm were
+both blue shifted compared to PBDTTPD, the band edge
+and corresponding optical bandgap remained almost the
+same. On the other hand, it was found that the peak at
+/C24600 nm of PBDTTPD was much stronger than that of
+PBDTTPD-HT, illustrating that the electron-rich spacer
+weaken the intra-molecular charge-transfer (ICT)
+transitions.
+The most important advantage of incorporating alkyl-
+thiophene spacers was a much increased absorption coefﬁ-
+cient revealed by the UV–vis spectra as shown in Fig. 1 and
+summarized in Table 1 . As is commonly known, materials
+with high absorption coefﬁcient can absorb more sunlight
+at the same ﬁlm thickness, which is beneﬁcial for the
+photo-harvesting when it is used as donor in PSCs [22].
+Obviously, polymer with alkyl-thiophene spacer showed
+higher relative absorption in the range of 300–590 nm in
+both solution (concentration: 1 /C210/C05mol L/C01) and ﬁlm
+(thickness: /C2430 nm). The absorbance of PBDTTPD-HT solu-
+tion had a maximum absorption coefﬁcient of 5.4 /C2104-
+L mol/C01cm/C01at 590 nm, which was /C2454% higher than
+that of PBDTTPD solution (3.5 /C2104L mol/C01cm/C01)a t
+612 nm. The absorbance per unit thickness of PBDTTPD-
+HT ﬁlm at maximum absorption peak reached
+5.6/C2104cm/C01, which was /C2419% higher than that of
+PBDTTPD ﬁlm (4.7 /C2104cm/C01).
+The electrochemical property of the PBDTTPD-HT was
+investigated by cyclic voltammetry (CV). The polymer
+showed reversible p-doping/dedoping (oxidation/re-
+reduction) and n-doping/dedoping (reduction/re-oxida-tion) processes (see Fig. S1 in Supplementary data ). The en-
+ergy levels of the highest occupied molecular orbital
+(HOMO), the lowest unoccupied molecular orbital (LUMO)
+and the electrochemical bandgaps ( Eec
+g) can be calculated
+according to the equation [40]:
+HOMO ¼/C0eðEox
+onþ4:71ÞðeVÞð 2Þ
+LUMO ¼/C0eðEred
+onþ4:71ÞðeVÞð 3Þ
+Eec
+g¼ðEox
+on/C0Ered
+onÞðeVÞð 4Þ
+The results of the CV were also listed in Table 1 . The
+HOMO level and the LUMO level of PBDTTPD-HT were esti-
+mated to be at /C05.30 eV and /C03.59 eV, respectively. It was
+found that the HOMO level of PBDTTPD-HT was slightly
+higher than that of PBDTTPD, which was ascribed from
+the addition of electron rich hexyl-thiophene units, being
+consistent with previous work reported [33,36] .
+3.3. Theoretical calculation
+To provide further insight into the fundamentals of sub-
+tle change of molecular architecture, theoretical calcula-
+tions were carried out. For the sake of dealing with a
+long oligomer, all the alkyl groups in PBDTTPD and
+PBDTTPD-HT were replaced by a methyl group in calcula-
+tions (In our test calculations on short oligomers, there
+were no substantial differences in the backbone geome-
+tries between the molecules used in experiments and cal-
+culations; for instance, the differences in torsion angles
+among the thiophene rings are within 5 /C176).
+All the oligomers for the same type of system displayed
+similar geometries. The optimized geometries for the olig-
+omers with 4 repeat units were shown in Fig. S2 . For
+PBDTTPD, the electron-donating and withdrawing moieties
+on the main chain were almost fully coplanar while the
+side thiophene groups present a twist angle of about 54 /C176
+against the BDT moieties. Turning to PBDTTPD-HT, the tor-
+sion angles between the side thiophene and the BDT
+groups were kept to about 52 /C176. In contrast, although the
+new inserted alkyl-thiophenes remain coplanar to theacceptor units, the main chain becomes distorted with a
+twist angle of about 23 /C176between the BDT and the acceptor
+moieties.
+Fig. 1. UV–vis absorption spectra of (a) polymers in chloroform solution and (b) ﬁlms on a quartz plate.2656 K. Lu et al. / Organic Electronics 14 (2013) 2652–2661
+The evolution of the oligomer HOMO and LUMO ener-
+gies as a function of the inverse number of repeat units
+was showed in Fig. S3 . Due to the enhanced conjugation
+length by the inserted alkyl-thiophene with respect to
+the monomer of PBDTTPD, the HOMO level was raised by
+about 0.4 eV while the LUMO level was dropped by
+0.15 eV for the monomer of PBDTTPD-HT. As the number
+of repeat units increased, because of the reduction of effec-
+tive conjugation resulted from the extra distortion in the
+main chain, the changes in both HOMO and LUMO energies
+for the oligomers of PBDTTPD-HT were smaller than thoseof PBDTTPD, especially in the LUMO energy. In the case of
+two and more repeat units, the LUMO levels for the oligo-
+mers of PBDTTPD got lower than those of PBDTTPD-HT.
+Also, the HOMO/LUMO energy of the oligomers of
+PBDTTPD-HT ﬁrst began leveling off after about 3 repeat
+units. This was consistent with that the electronic wave-
+functions of the frontier orbitals distribute across less/more
+than 3 repeat units for the tetramer of PBDTTPD-HT/
+PBDTTPD (as seen in Fig. 2 ). Finally, according to the poly-
+mer limits extrapolated by the Kuhn ﬁts, the HOMO and
+LUMO energies were higher for PBDTTPD-HT with respect
+to PBDTTPD by about 0.15 and 0.3 eV, respectively; which
+was in consistent with the experimental measurements.
+In addition, in Fig. 2 , the electron density in the LUMO
+wave function was more localized on the acceptor unit of
+TPD or TPD-HT, while the electron density associated withthe HOMO wave function remained delocalized over both
+the donor and acceptor units. The localization of the LUMO
+decreased the orbital overlap with the HOMO, which could
+weaken the strength of the lowest S0–S1absorption [44].
+When the alkyl-thiophene was absent, the LUMO wave
+function of PBDTTPD was more localized on the TPD unit,
+while the HOMO wave function still remained well delo-
+calized. In contrast, the LUMO wave function of
+PBDTTPD-HT was more delocalized over both the TPD unit
+and the hexyl-thiophene spacers. This should favor HOMO/
+LUMO overlap in PBDTTPD-HT and enhance the extinctioncoefﬁcient for the lowest and dominated charge transfer
+(HOMO ?LUMO) electronic excitation [25].
+Fig. 3 displayed the calculated optical absorption spec-
+tra of the oligomers with 1–4 repeat units for PBDTTPD
+and PBDTTPD-HT. The overall trends of the oligomer spec-
+tra in the whole range became similar only after 3 and 2 re-
+peat units for PBDTTPD and PBDTTPD-HT, respectively. As
+expected, with the increased number of repeat units, the
+ﬁrst absorption peak of the oligomers was red-shifted
+and the corresponding intensity was consistently in-
+creased. Interestingly, the intensity at the absorption peaks
+for the oligomers of PBDTTPD-HT was at least twice larger
+than those of PBDTTPD with the same number of repeat
+units. This was similar to the experimental result as shown
+inFig. 1 , indicating that the additional spacers deﬁnitely
+improved the absorption ability of the polymer.Table 1
+Optical and electrochemical properties of the polymers.
+Polymers UV–vis absorption spectra HOMO
+(eV)LUMO
+(eV)Eec
+g
+(eV)Eopt
+g
+(eV)aSolution Film
+kmax
+(nm)Absorption coefﬁcient
+(104L mol/C01cm/C01)kmax
+(nm)Absorption coefﬁcient
+(104cm/C01)
+PBDTTPD 548/602 3.5 557/612 4.7 /C05.54 /C03.52 2.02 1.85
+PBDTTPD-
+HT522/590 5.4 540/611 5.6 /C05.30 /C03.59 1.71 1.86
+aThe optical bandgap was obtained from the equation Eopt
+g= 1240/ kedge, where kedgeis the onset value of absorption spectrum in long wavelength
+direction.
+Fig. 2. Frontier molecular orbitals of the tetramers for PBDTTPD (a) HOMO, (b) LUMO and PBDTTPD-HT (c) HOMO, and (d) LUMO calculated in the gas
+phase.K. Lu et al. / Organic Electronics 14 (2013) 2652–2661 2657
+3.4. Hole mobility
+The organic ﬁeld-effect transistors (OFETs) with a con-
+ventional bottom-contact and bottom-gate conﬁguration
+were fabricated using the polymers as the active layer
+[45]. The OFET devices showed a similar typical p-type
+transporting characteristic measured under ambient con-
+ditions ( Fig. S4 ). The PBDTTPD-HT based OFETs exhibited
+a slightly lower hole mobility of 1.0 /C210/C03cm2V/C01s/C01
+than that of PBDTTPD (6.1 /C210/C03cm2V/C01s/C01), and the
+on/off ratio was about 105. Both relatively high hole mobil-
+ities guaranteed efﬁcient charge transport in PSCs, whichwould be helpful to increase current density ( J
+sc) and ﬁll
+factors (FF) of the devices.
+3.5. Photovoltaic properties
+PSCs were fabricated with a conventional sandwich
+structure, where the active layer was composed of poly-
+mers as the donor and PC 61BM or PC 71BM as the acceptorwith a general structure of ITO/PEDOT:PSS/polymer:-
+PCBM/Ca/Al, where PEDOT:PSS was used to facilitate the
+hole extraction. PBDTPD-HT with hexyl-thiophene spacers
+was investigated detailed by comparing with PBDTTPD
+without spacers.
+The PBDTTPD-HT devices were carefully optimized by
+changing solvents (from ODCB, CB to CF), altering the dif-
+ferent acceptors (PC 61BM or PC 71BM), changing the ratios
+of the polymer:PCBM, adding different ratios (v/v) of addi-tive (e.g. DIO, DIH or CN). A part of photovoltaic parameters
+of PBDTTPD-HT devices were concluded in Table 2 (other
+PSCs data with different additives was concluded in
+Table S1 ). It was found that PCE values higher than 5.5%
+could be easily achieved for many conditions, indicating
+that the chemical structure change in this 2D BDT-RT and
+TPD system was effective. The PBDTTPD devices were also
+optimized by changing fabricating conditions and detailed
+data could be found in the previous work [26].
+After optimization, the corresponding best Voc,Jsc, ﬁll
+factor (FF) and PCE values of the devices were summarized
+inTable 3 .Fig. 4 showed the best current density–voltage
+(J–V) curves and the external quantum efﬁciency (EQE) of
+PSCs based on PBDTTPD and PBDTTPD-HT. The best devices
+for PBDTTPD and PBDTTPD-HT demonstrated the Vocof
+0.99 and 0.92 V, the Jscof 8.70 and 10.94 mA cm/C02, and
+the FF of 0.45 and 0.60, with the ﬁlm thickness ca.
+95 nm. The resulting PCEs thus reached 3.87% and 6.08%,
+respectively. The high Vocagreed well with the deep-lying
+HOMO energy levels for both polymers. Although the Voc
+based on PBDTTPD-HT was slightly reduced due to a slight
+higher HOMO level, the Jscand FF values of the devices in-
+creased obviously, which should be ascribed to the
+enhancement of absorption ability assisted by the alkyl-
+thiophene spacers and the enlargement of conjugated area.
+On the other hand, solar cell devices need small series
+resistance ( Rs) and large shunt resistance ( Rsh) to obtain
+high Jsc[33]. In a physical point of view, the Rscan be asso-
+Fig. 3. TDDFT-simulated optical absorption spectra of the oligomers with 1–4 repeat units for (a) PBDTTPD and (b) PBDTTPD-HT in the gas phase.
+Table 2
+Photovoltaic parameters of PSCs based on PBDTTPD-HT and PC 71BM blend
+ﬁlms fabricated in different conditions.
+Solvent Concentration
+(mg mL/C01)D/A
+ratio
+(w/w)Voc
+(V)Jsc
+(mA cm/C02)FF
+(%)PCE
+(%)
+CB 10 1:1 0.94 5.81 45.8 2.50
+ODCB 8 1:1 0.96 6.24 54.9 3.29CF 10 1:1 0.91 9.29 63.9 5.40CF + 0.5%DIO 10 1:1 0.89 8.82 49.8 3.91CF + 0.75%DIO 10 1:1 0.91 9.20 57.9 4.85CF + 1%DIO 10 1:0.8 0.93 7.11 64.1 4.24CF + 1%DIO 10 1:1 0.92 10.94 60.4 6.08CF + 1%DIO 10 1:1.2 0.90 11.17 58.8 5.91
+CF + 1.5%DIO 10 1:1 0.92 9.66 62.3 5.54
+CF + 2%DIO 10 1:1 0.92 9.55 58.6 5.15CF + 3%DIO 10 1:1 0.92 10.26 58.8 5.56
+Table 3
+Best photovoltaic parameters of PSCs based on polymer:PC 71BM blend ﬁlms.
+Polymers D/A ratio (w/w) Voc(V) Jsc(mA cm/C02) FF (%) PCE (%) Rs(Xcm2) Rsh(Xcm2) Ref.
+PBDTTPD 1:2 0.99 8.70 45.3 3.87 24.6 554.6 [26]
+PBDTTPD-HT 1:1 0.92 10.94 60.4 6.08 18.7 907.5 This work2658 K. Lu et al. / Organic Electronics 14 (2013) 2652–2661
+ciated with the conductivity of the materials, thus the charge
+carrier mobility in the D/A blends. Rshinterprets the charge
+recombination close to dissociation charge sites (interface
+of D/A and electrodes). It could be noted that the Rsof de-
+vices were 24.6 and 18.7 Xcm2, while the Rshof devices
+were 554.6 and 907.5 Xcm2for PBDTTPD and PBDTTPD-
+HT, respectively. This was con sidered as another important
+reason for the enhancement of the resultant PCE values.
+The accuracy of the photovoltaic measurements could
+be further conﬁrmed by the EQE measurement. EQE curves
+of the polymers before and after adding the hexyl-thio-
+phene spacers were shown in Fig. 4 b. The devices showed
+similar PCE spectrum over the wavelength range 300–
+710 nm with EQE values of 30–69%. In comparison with
+the polymer without spacers, EQE increased obviously in
+300–550 nm area, which was consistent with the increased
+absorption coefﬁcient in this range. The Jscwas calculated
+by integrating the EQE curves with an AM 1.5G reference
+spectrum, which were 8.27 and 9.70 mA cm/C02, respec-
+tively. The result was well ﬁtted with that of J–Vmeasure-
+ments. Importantly, polymer with hexyl-thiophene spacers
+in this 2D system exhibited much better photovoltaic per-
+formance than those of other BDT-TPD polymers [33,36] ,
+indicating that the spacers as demonstrated, could be seen
+as a feasible method to enhance the photovoltaic proper-
+ties in this type of polymers.
+3.6. Crystallinity and morphology
+The crystallinity and morphology of the active layer in a
+BHJ solar cell incorporating a polymer/fullerene thin ﬁlm
+plays a critical role affecting the device performance [46–
+50]. To understand why hexyl-thiophene spacers in poly-
+mer backbone had such a great inﬂuence on the device per-
+formance, the X-ray diffraction (XRD) patterns of the bulk
+samples were recorded (see Fig. 5 ). The peaks at
+2h= 4.55 /C176for PBDTTPD and 4.39 /C176for PBDTTPD-HT were
+referenced as (100) reﬂections, from which the interchain
+d-spacings was calculated as 19.42 and 20.13 Å, respec-
+tively. It was clear that the peak intensity of PBDTTPD-HT
+was much stronger than that of PBDTTPD, indicating that
+PBDTTPD-HT had better crystallinity than PBDTTPD in so-
+lid state. The comparison between the XRD patterns of
+the two ﬁlms clearly revealed a better crystalline ﬁlm ofPBDTTPD-HT, which may be ascribed to the better self-assembly ability of the hexyl-chains in the backbone. The
+peaks around 20–25 /C176for both polymers could be assigned
+to the face-to-face distance of the aromatic groups in the
+polymer chains arranged in the parallel direction [15].
+The face-to-face distance of PBDTTPD-HT was a little bit
+larger than that of PBDTTPD due to the polymer chain dis-
+torted with a twist angle, which also decreased the hole
+mobility of PBDTTPD-HT.
+Atomic force microscopy (AFM) was used to further
+characterize the surface morphology and phase separation
+of the active layers. Phase separation in the active layer
+provides not only interfaces for charge separation of
+photo-generated excitons but also percolation pathways
+for charge carrier transport to the respective electrodes,
+affecting the device’s performance [7,34,51–53] .Fig. 6
+showed the height and phase images of the blend ﬁlms,
+which revealed a homogeneous surface and no signiﬁcant
+phase segregation, with a root mean square (rms) rough-
+ness of 0.657 nm and 1.150 nm for PBDTTPD and
+PBDTTPD-HT respectively. The smaller scale ﬁbrillar crys-
+talline domains were found with widths of ca. 25–35 nm
+in the PBDTTPD blend ﬁlm. While PBDTTPD-HT formed
+more bicontinuously buddle-like structure with widths ap-
+proach to ca. 40 nm. Though the rms and aggregation of
+PBDTTPD-HT blend ﬁlm were a bit larger than those of
+PBDTTPD, the two ﬁlms actually exhibited moderatelysmooth morphology and well-deﬁned nanostructure net-
+Fig. 4. (a) Best J–Vcurve for polymer:PC 71BM (PBDTTPD:PC 71BM 1:2; PBDTTPD-HT:PC 71BM 1:1) solar cell device under an illumination of AM 1.5G,
+100 mW cm/C02. (b) EQE of the polymer:PC 71BM (PBDTTPD:PC 71BM 1:2; PBDTTPD-HT:PC 71BM 1:1) solar cell.
+Fig. 5. XRD patterns of polymers spin coated 10 mg mL/C01polymer
+solutions in dry dichlorobenzene on the quartz substrate ( /C2490 nm).K. Lu et al. / Organic Electronics 14 (2013) 2652–2661 2659
+works. These kind of morphology would lead to a high
+interfacial area for charge separation, while maintaining
+charge transport networks, and thereby lead to high efﬁ-
+ciency of the PSCs [7].
+In contrast, Leclerc et al. found that donut-shape do-
+mains observed in AFM measurements for BDT-TPD poly-mer with alkyl-thiophene spacers, indicating poor charge
+transport properties due to a poor percolation in the poly-
+mer/PCBM blends [33]. However, for 2D BDT-RT-TPD sys-
+tem in this work, the ﬁlm maintained favorable phase
+separation and morphology after adding extended spacers,
+which was not forming adverse fact acting on the device
+performance. The additional thiophene unit in side chains
+probably well relieved the steric hindrance between the
+BDT-RT donor and the TPD acceptor unit and provided bet-
+ter solubility, which was beneﬁcial for better ﬁlm mor-
+phology compared with BDT-TPD polymers.
+4. Conclusion
+In summary, by incorporating hexyl-thiophene spacers
+into 2D BDT-RT-TPD system, the Jscand FF and the overall
+PCE values of the polymer were further enhanced. Both
+experimental results and theoretical calculations showed
+that the hexyl-thiophene spacers in polymer could en-
+hance the polymer absorption coefﬁcient in solution and
+ﬁlm. The BHJ PSCs based on polymer with hexyl-thiophenespacers showed better performance (up to 6.08%) than thatof polymer without spacers, which was distinct from BDT-
+TPD polymer containing alkyl-thiophene spacers with de-
+creased efﬁciencies reported previously. Although DFT
+and hole mobility studies showed a little distortion of
+polymer main chain by introducing the hexyl-thiophene
+spacers, the improvement of solubility and absorptioncoefﬁcient was considered as the key factor that lead to
+better PSC efﬁciencies. The comparison between polymer
+in our work and the previous literatures may provide an
+additional beneﬁcial guide for molecular structure design,
+especially for popular BDT-based D–A type polymers. This
+effective and facile design strategy could be widely used in
+other existing and new conjugated systems to subtly opti-
+mize their structures for high performance PSCs.
+Acknowledgements
+We acknowledge the ﬁnancial support of the National
+Natural Science Foundation of China (Nos. 21125420,
+21004015, 91027031), the Ministry of Science and Tech-
+nology of China (Nos. 2009CB930400, 2010DFB63530,
+2011CB932300), and the Chinese Academy of Sciences.
+Appendix A. Supplementary material
+Supplementary data associated with this article can be
+found, in the online version, at http://dx.doi.org/10.1016/
+j.orgel.2013.07.006 .
+Fig. 6. Tapping mode AFM topography (a) and phase image (b) of PBDTTPD:PC 71BM (1:2) blend ﬁlm; topography (c) and phase image (d) of PBDTTPD-
+HT:PC 71BM (1:1) blend ﬁlm prepared by spin coating 10 mg mL/C01polymer:PC 71BM solutions in dry dichlorobenzene on the ITO substrates. The dimension
+of the images is 2 /C22lm2.2660 K. Lu et al. / Organic Electronics 14 (2013) 2652–2661
+References
+[1]Y. Li, Acc. Chem. Res. 45 (2012) 723–733 .
+[2]G. Li, R. Zhu, Y. Yang, Nat. Photo. 6 (2012) 153–161 .
+[3]S.H. Park, A. Roy, S. Beaupre, S. Cho, N. Coates, J.S. Moon, D. Moses, M.
+Leclerc, K. Lee, A.J. Heeger, Nat. Photo. 3 (2009) 297–303 .
+[4]C.E. Small, S. Chen, J. Subbiah, C.M. Amb, S.W. Tsang, T.H. Lai, J.R.
+Reynolds, F. So, Nat. Photo. 6 (2012) 115–120 .
+[5]H.X. Zhou, L.Q. Yang, A.C. Stuart, S.C. Price, S.B. Liu, W. You, Angew.
+Chem. Int. Ed. 50 (2011) 2995–2998 .
+[6]T.Y. Chu, J.P. Lu, S. Beaupre, Y.G. Zhang, J.R. Pouliot, S. Wakim, J.Y.
+Zhou, M. Leclerc, Z. Li, J.F. Ding, Y. Tao, J. Am. Chem. Soc. 133 (2011)
+4250–4253 .
+[7]M.S. Su, C.Y. Kuo, M.C. Yuan, U.S. Jeng, C.J. Su, K.H. Wei, Adv. Mater.
+23 (2011) 3315–3319 .
+[8]Y. Zhang, S.K. Hau, H.L. Yip, Y. Sun, O. Acton, A.K.Y. Jen, Chem. Mater.
+22 (2010) 2696–2698 .
+[9]Y. Zhang, J.Y. Zou, H.L. Yip, K.S. Chen, J.A. Davies, Y. Sun, A.K.Y. Jen,
+Macromolecules 44 (2011) 4752–4758 .
+[10] M.J. Zhang, X. Guo, Y.F. Li, Macromolecules 44 (2011) 8798–8804 .
+[11] Y. Huang, X. Guo, F. Liu, L.J. Huo, Y.N. Chen, T.P. Russell, C.C. Han, Y.F.
+Li, J.H. Hou, Adv. Mater. 24 (2012) 3383–3389 .
+[12] E.J. Zhou, J.Z. Cong, K. Hashimoto, K. Tajima, Energy Environ. Sci. 5
+(2012) 9756–9759 .
+[13] N.S. Baek, S.K. Hau, H.L. Yip, O. Acton, K.S. Chen, A.K.Y. Jen, Chem.
+Mater. 20 (2008) 5734–5736 .
+[14] X.C. Wang, Y.P. Sun, S. Chen, X. Guo, M.J. Zhang, X.Y. Li, Y.F. Li, H.Q.
+Wang, Macromolecules 45 (2012) 1208–1216 .
+[15] X. Guo, M.J. Zhang, L.J. Huo, F. Xu, Y. Wu, J.H. Hou, J. Mater. Chem. 22
+(2012) 21024–21031 .
+[16] L.J. Huo, Y. Huang, B.H. Fan, X. Guo, Y. Jing, M.J. Zhang, Y.F. Li, J.H.
+Hou, Chem. Commun. 48 (2012) 3318–3320 .
+[17] H.X. Zhou, L.Q. Yang, S.C. Price, K.J. Knight, W. You, Angew. Chem. Int.
+Ed. 49 (2010) 7992–7995 .
+[18] Z. Li, J.F. Ding, N.H. Song, J.P. Lu, Y. Tao, J. Am. Chem. Soc. 132 (2010)
+13160–13161 .
+[19] E. Ahmed, S. Subramaniyan, F.S. Kim, H. Xin, S.A. Jenekhe,
+Macromolecules 44 (2011) 7207–7219 .
+[20] H. Xin, S. Subramaniyan, T.W. Kwon, S. Shoaee, J.R. Durrant, S.A.
+Jenekhe, Chem. Mater. 24 (2012) 1995–2001 .
+[21] M. Wang, X.W. Hu, P. Liu, W. Li, X. Gong, F. Huang, Y. Cao, J. Am.
+Chem. Soc. 133 (2011) 9638–9641 .
+[22] J. Min, Z.G. Zhang, S.Y. Zhang, M.J. Zhang, J. Zhang, Y.F. Li,
+Macromolecules 44 (2011) 7632–7638 .
+[23] Q. Peng, X.J. Liu, D. Su, G.W. Fu, J. Xu, L.M. Dai, Adv. Mater. 23 (2011)
+4554–4558 .
+[24] E.J. Zhou, J.Z. Cong, S. Yamakawa, Q.S. Wei, M. Nakamura, K. Tajima,
+C.H. Yang, K. Hashimoto, Macromolecules 43 (2010) 2873–2879 .
+[25] Y. Huang, F. Liu, X. Guo, W. Zhang, Y. Gu, J.P. Zhang, C.C. Han, T.P.
+Russell, J.H. Hou, Adv. Energy Mater. (2013), http://dx.doi.org/
+10.1002/aenm.201300031 .
+[26] K. Lu, J. Fang, Z. Yu, H. Yan, X. Zhu, Y. Zhang, C. He, Z. Wei, Org.
+Electron. 13 (2012) 3234–3243 .
+[27] Y.P. Zou, A. Najari, P. Berrouard, S. Beaupre, B.R. Aich, Y. Tao, M.
+Leclerc, J. Am. Chem. Soc. 132 (2010) 5330–5331 .
+[28] C.M. Amb, S. Chen, K.R. Graham, J. Subbiah, C.E. Small, F. So, J.R.
+Reynolds, J. Am. Chem. Soc. 133 (2011) 10062–10065 .
+[29] G.B. Zhang, Y.Y. Fu, Q. Zhang, Z.Y. Xie, Chem. Commun. 46 (2010)
+4997–4999 .
+[30] C. Piliego, T.W. Holcombe, J.D. Douglas, C.H. Woo, P.M. Beaujuge,
+J.M.J. Frechet, J. Am. Chem. Soc. 132 (2010) 7595–7597 .[31] M.C. Yuan, M.Y. Chiu, S.P. Liu, C.M. Chen, K.H. Wei, Macromolecules
+43 (2010) 6936–6938 .
+[32] E.T. Hoke, K. Vandewal, J.A. Bartelt, W.R. mateker, J.D. Douglas, R.
+Noriega, K.R. Graham, J.M.J. Frechet, A. Salleo, M.D. McGehee, Adv.
+Energy Mater. 3 (2013) 220–230 .
+[33] A. Najari, S. Beaupre, P. Berrouard, Y.P. Zou, J.R. Pouliot, C. Lepage-
+Perusse, M. Leclerc, Adv. Funct. Mater. 21 (2011) 718–728 .
+[34] T.Y. Chu, J.P. Lu, S. Beaupre, Y.G. Zhang, J.R. Pouliot, J.Y. Zhou, A.
+Najari, M. Leclerc, Y. Tao, Adv. Funct. Mater. 22 (2012) 2345–2351 .
+[35] J. Yuan, Z. Zhai, H. Dong, J. Li, Z. Jiang, Y. Li, W.L. Ma, Adv. Funct.
+Mater. 23 (2013) 885–892 .
+[36] G.B. Zhang, Y.Y. Fu, Z.Y. Xie, Q. Zhang, Polymer 52 (2011) 415–421 .
+[37] R. Mondal, S. Ko, J.E. Norton, N. Miyaki, H.A. Becerril, E. Verploegen,
+M.F. Toney, J.L. Bredas, M.D. McGehee, Z.N. Bao, J. Mater. Chem. 19
+(2009) 7195–7197 .
+[38] J. Bras, S. Guillerez, B. Pepin-Donat, Chem. Mater. 12 (2000) 2372–
+2384 .
+[39] L.J. Huo, S.Q. Zhang, X. Guo, F. Xu, Y.F. Li, J.H. Hou, Angew. Chem. Int.
+Ed. 50 (2011) 9697–9702 .
+[40] K. Lu, C.A. Di, H.X. Xi, Y.Q. Liu, G. Yu, W.F. Qiu, H.J. Zhang, X. Gao, Y.
+Liu, T. Qi, C.Y. Du, D.B. Zhu, J. Mater. Chem. 18 (2008) 3426–3432 .
+[41] L. Pandey, C. Doiron, J.S. Sears, J.L. Bredas, Phys. Chem. Chem. Phys.
+14 (2012) 14243–14248 .
+[42] M.J. Frisch, G.W. Trucks, H.B. Schlegel, G.E. Scuseria, M.A. Robb, J.R.
+Cheeseman, G. Scalmani, V. Barone, B. Mennucci, G.A. Petersson, H.
+Nakatsuji, M. Caricato, X. Li, H.P. Hratchian, A.F. Izmaylov, J. Bloino,
+G. Zheng, J.L. Sonnenberg, M. Hada, M. Ehara, K. Toyota, R. Fukuda, J.
+Hasegawa, M. Ishida, T. Nakajima, Y. Honda, O. Kitao, H. Nakai, T.
+Vreven, J.A. Montgomery, J.E. Peralta, F. Ogliaro, M. Bearpark, J.J.Heyd, E. Brothers, K.N. Kudin, V.N. Staroverov, R. Kobayashi, J.
+Normand, K. Raghavachari, A. Rendell, J.C. Burant, S.S. Iyengar, J.
+Tomasi, M. Cossi, N. Rega, J.M. Millam, M. Klene, J.E. Knox, J.B. Cross,
+V. Bakken, C. Adamo, J. Jaramillo, R. Gomperts, R.E. Stratmann, O.
+Yazyev, A.J. Austin, R. Cammi, C. Pomelli, J.W. Ochterski, R.L. Martin,K. Morokuma, V.G. Zakrzewski, G.A. Voth, P. Salvador, J.J.
+Dannenberg, S. Dapprich, A.D. Daniels, O. Farkas, J.B. Foresman, J.V.
+Ortiz, J. Cioslowski, D.J. Fox, GAUSSIAN-09 Revision C.01,
+Wallingford CT, 2010.
+[43] W. Kuhn, Helv. Chim. Acta 31 (1948) 1780–1799 .
+[44] S.W. Ko, R. Mondal, C. Risko, J.K. Lee, S.H. Hong, M.D. McGehee, J.L.
+Bredas, Z.A. Bao, Macromolecules 43 (2010) 6685–6698 .
+[45] C.A. Di, K. Lu, L. Zhang, Y.Q. Liu, Y.L. Guo, X.N. Sun, Y.G. Wen, G. Yu,
+D.B. Zhu, Adv. Mater. 22 (2010) 1273–1277 .
+[46] J. Peet, J.Y. Kim, N.E. Coates, W.L. Ma, D. Moses, A.J. Heeger, G.C.
+Bazan, Nat. Mater. 6 (2007) 497–500 .
+[47] C.J. Takacs, Y.M. Sun, G.C. Welch, L.A. Perez, X.F. Liu, W. Wen, G.C.
+Bazan, A.J. Heeger, J. Am. Chem. Soc. 134 (2012) 16597–16606 .
+[48] G. Yu, J. Gao, J.C. Hummelen, F. Wudl, A.J. Heeger, Science 270 (1995)
+1789–1791 .
+[49] F. He, W. Wang, W. Chen, T. Xu, S.B. Darling, J. Strzalka, Y. Liu, L.P. Yu,
+J. Am. Chem. Soc. 133 (2011) 3284–3287 .
+[50] K. Lu, J. Fang, X. Zhu, H. Yan, d. Li, C.A. Di, Y. Yang, Z. Wei, New J.
+Chem. (2013). doi: 10.1039C1032NJ41039G .
+[51] Y. Zhang, J.Y. Zou, H.L. Yip, Y. Sun, J.A. Davies, K.S. Chen, O. Acton,
+A.K.Y. Jen, J. Mater. Chem. 21 (2011) 3895–3902 .
+[52] Y.Y. Liang, D.Q. Feng, Y. Wu, S.T. Tsai, G. Li, C. Ray, L.P. Yu, J. Am.
+Chem. Soc. 131 (2009) 7792–7799 .
+[53] H. Xin, X.G. Guo, G.Q. Ren, M.D. Watson, S.A. Jenekhe, Adv. Energy
+Mater. 2 (2012) 575–582 .K. Lu et al. / Organic Electronics 14 (2013) 2652–2661 2661

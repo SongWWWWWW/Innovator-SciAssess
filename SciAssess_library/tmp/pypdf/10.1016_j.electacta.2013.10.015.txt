@@ -1,0 +1,1013 @@
+Electrochimica  Acta  114 (2013) 95–  104
+Contents  lists  available  at  ScienceDirect
+Electrochimica  Acta
+jo  u  r  n  al  hom  ep  age:  www.elsevier.com/locate/electacta
+Comparative study on  transport  properties  for  LiFAP  and  LiPF 6in
+alkyl-carbonates
+ as electrolytes through  conductivity,  viscosity  and
+NMR
+ self-diffusion  measurements
+Patrice  Poriona,  Yvon  Rodrigue  Dougassab,  Cécile  Tessierc,  Loubna  El  Ouatanic,
+Johan Jacquemind,  Mérièm  Anoutib,∗
+aCentre  de  Recherche  sur  la  Matière  Divisée,  CNRS-Université  d’Orléans,  FRE3520,  1b  rue  de  la  Férollerie,  45071  Orléans  Cedex  02,  France
+bUniversité  Franc ¸  ois  Rabelais,  Laboratoire  PCMB  (EA  4244),  équipe  (CIME),  Parc  de  Grandmont,  37200  Tours,  France
+cDirection  de  la  Recherche  –  SAFT,  SAFT,  33000  Bordeaux,  France
+dCenTACat,  The  School  of  Chemistry  and  Chemical  Engineering,  Queen’s  University  of  Belfast,  Stranmillis  Road,  Belfast  BT9  5AG,  United  Kingdom
+a r t  i  c  l  e  i  n  f  o
+Article history:
+Received
+ 18  August  2013
+Received
+ in  revised  form
+27
+ September  2013
+Accepted
+ 1  October  2013
+Available online 19 October 2013
+Keywords:Lithium hexaﬂuorophosphate
+Lithiumtris(pentaﬂuoroethane)-triﬂuorophosphatePulsed-gradient spin-echo  NMR
+Self-diffusion
+ coefﬁcients
+Stokes–Einsteina b  s  t  r  a  c  t
+We present in this  work  a  comparative  study  on  density  and  transport  properties,  such  as  the  conductivity
+(/ESC), viscosity  (/DC1)  and  self-diffusion  coefﬁcients  (D),  for  electrolytes  based  on  the  lithium  hexaﬂuorophos-
+phate, LiPF 6;  or  on  the  lithium  tris(pentaﬂuoroethane)-triﬂuorophosphate,  LiFAP  dissolved  in  a  binary
+mixture of  ethylene  carbonate  (EC)  and  dimethylcarbonate  (DMC)  (50:50  wt%).  For  each  electrolyte,  the
+temperature dependence  on  transport  properties  over  a  temperature  range  from  10  to  80◦C  and  20
+to 70◦C  for  viscosity  and  conductivity,  respectively,  exhibits  a  non-Arrhenius  behavior.  However,  this
+dependence is  correctly  correlated  by  using  the  Vogel-Tamman-Fulcher  (VTF)  type  ﬁtting  equation.  In
+each case,  the  best-ﬁt  parameters,  such  as  the  pseudo  activation  energy  and  ideal  glass  transition  tem-
+perature were  then  extracted.  The  self-diffusion  coefﬁcients  (D)  of  the  Li+cation  and  PF6−or  FAP−anions
+species, in  each  studied  electrolyte,  were  then  independently  determined  by  observing3Li,19F  and31P
+nuclei with  the  pulsed-gradient  spin-echo  (PGSE)  NMR  technique  over  the  same  temperature  range  from
+20 to  80◦C.  Results  show  that  even  if  the  diffusion  of  the  lithium  cation  is  quite  similar  in  both  electrolytes,
+the anions  diffusion  differs  notably.  In  the  case  of  the  LiPF 6-based  electrolyte,  for  example  at  T  ≈  75◦C
+(high temperature),  the  self-diffusion  coefﬁcients  of  Li+cations  in  solution  (D  (Li+)  ≈  5  ×  10−10m2s−1)  is
+1.6 times  smaller  than  that  of  PF6−anions  (D  (PF 6−)  =  8.5  ×  10−10m2s−1),  whereas  in  the  case  of  the  LiFAP-
+based electrolyte,  FAP−anions  diffuse  at  same  rate  as  the  Li+cations  (D  (FAP−)  =  5  ×  10−10m2s−1).  Based  on
+these experimental  results,  the  transport  mobility  of  ions  were  then  investigated  through  Stokes–Einstein
+and Nernst–Einstein  equations  to  determine  the  transport  number  of  lithium  tLi+,  effective  radius  of  sol-
+vated Li+and  of  PF6−and  FAP−anions,  and  the  degree  of  dissociation  of  these  lithium  salts  in  the  selected
+EC/DMC (50:50  wt%)  mixture  over  a  the  temperature  range  from  20  to  80◦C.  This  study  demonstrates
+the conﬂicting  nature  of  the  requirements  and  the  advantage  of  the  well-balanced  properties  as  ionic
+mobility and  dissociation  constant  of  the  selected  electrolytes.
+© 2013 Elsevier Ltd. All rights reserved.
+1.  Introduction
+Electrolytes  used  in  commercial  lithium-ion  batteries  are
+mainly  formulated  by  the  dissolution  of  the  lithium  hexaﬂuo-
+rophosphate,  LiPF 6in  cyclic  carbonates  like  ethylene  carbonate
+(EC)  or  propylene  carbonate  (PC)  and  linear  carbonates  such  as
+dimethyl  carbonate  (DMC),  ethyl  methyl  carbonate  (EMC)  and
+diethyl  carbonate  (DEC),  which  are,  to  date,  the  most  sustainable
+electrolytes,  dealing  with  their  cost  and  properties,  for  lithium-ion
+∗Corresponding author.  Tel.:  +33  247366951;  fax:  +33  247367360.
+E-mail address:  meriem.anouti@univ-tours.fr  (M.  Anouti).battery  applications,  LiBs  [1].  However,  it  is  well  described  into
+the  literature  that  LiPF 6is  thermally  unstable  and  decomposes  in
+LiF  and  PF5,  as  well  as,  that  PF5can  be  hydrolyzed  in  presence
+of  residual  water  to  form  HF  and  PF3O  [2–4] .  Furthermore,  the
+battery  lifetime  is  often  linked  to  the  quantity  of  these  decom-
+position  products,  as  they  are  highly  reactive  to  both  negative
+and  positive  electrodes  in  LiBs  [5,6] .  Despite  these  technolog-
+ical  issues,  LiPF 6is  still  used  as  the  reference  salt  in  LiBs  till
+more  than  a  decade  because  of  its  unique  properties  in  Li-ion
+devices  providing  a  good  ionic  conductivity  of  the  electrolyte,  as
+well as,  based-on  its  ability  to  passivate  an  aluminum  current
+collector,  and  to  participate  to  the  passivation  layer  on  the  neg-
+ative  electrode  [7–9] .  Therefore,  the  selection  of  another  safer
+0013-4686/$ –  see  front  matter ©   2013 Elsevier Ltd. All rights reserved.
+http://dx.doi.org/10.1016/j.electacta.2013.10.015
+96 P.  Porion  et  al.  /  Electrochimica  Acta  114 (2013) 95 – 104
+lithium  salt  to  be  dissolved  in  alkyl-carbonates  operating  over  a
+wide  temperature  range  has  received  increasing  attentions  [10,11] .
+Among  this  and  according  to  the  structure  similarity  between
+the  hexaﬂuorophosphate,  LiPF 6and  tris(pentaﬂuoroethane)-
+triﬂuorophosphate,  LiPF 3(CF2CF3)3(denoted  herein  LiFAP)  anions,
+electrolytes-based  on  the  LiFAP,  which  are  now  commercially  avail-
+able  from  many  suppliers  as  the  Merck  company  [12],  are  currently
+investigated  by  several  groups  [13,14] ,  because  the  substitution
+of  three  ﬂuorine  atoms  by  three  (CF2CF3)  groups  seems  to
+improve  both  the  hydrolytic  and  thermal  stabilities  of  this  lithium
+salt  series.  Additionally,  several  works  demonstrated  that  LiFAP-
+based  electrolytes  containing  common  alkyl-carbonates  such  as
+EC,  DMC  or  DEC  have  better  LiBs  properties  than  those  reported
+for  LiPF 6,  lithium  bis[(triﬂuoromethyl)sulfonyl]imide,  LiTFSI  or
+lithium  bis[(pentaﬂuoroethyl)sulfonyl]imide,  LiBeti  solutions  [8].
+For  examples,  both  LiBs  anodes  and  cathodes  perform  better  in
+LiFAP  solutions  as  higher  capacity  and  lower  capacity  fading  upon
+cycling  than those using  other  lithium  salt-based  electrolytes  are
+described  in  the  literature  [8,13–15] .  Furthermore,  it  was  also
+observed that both  electrodes  are  stabilized  faster  upon  repeated
+lithiation–delithiation  cycling  in  LiFAP  than  in  LiPF 6solutions  [8].
+Gnanaraj et al.  [8]  suggest  that  the  absence  of  HF  and  the  rela-
+tively  higher  stability  and  lower  reactivity  of  the  FAP−anion  in
+comparison with the  PF6−prevent  detrimental  solution-electrode
+interactions  and  allow  the  development  of  surface  ﬁlms  originat-
+ing  from  solvent  reactions  that  well  protect  the  electrode’s  active
+mass.  Furthermore,  even  if  the  conductivity  of  LiFAP-based  elec-
+trolytes  is  generally  30%  lower  than  that  of  LiPF 6ones,  better  LiBs
+performances  are  reported  [8,13–15] .  Therefore,  it  is  necessary  to
+compare  the  transport  properties  of  both  lithium  salts  dissolved
+in  a  common  alkyl-carbonate-based  lithium  electrolytes  solvent  or
+mixture  to  understand  the  key  parameters  which  explain  observed
+differences  on  their  cycleability,  properties  and  LiBs  performances.
+In  the  present  study,  we  ﬁrst  compared  the  physical  properties:
+density,  ionic  conductivity  and  viscosity  of  two  lithium  ion  bat-
+teries  based  electrolytes  containing  1  mol  L−1of  lithium  salt,  LiPF 6
+or  LiFAP,  dissolved  in  the  alkyl-carbonates  EC/DMC  (50:50  wt%)
+mixture  as  a  function  of  temperature  from  20  to  80◦C.  Secondly,
+pulsed-gradient  spin-echo  NMR  technique  has  been  applied  to
+measure the  self-diffusion  coefﬁcients  of  lithium,  ﬂuorine,  and
+phosphorus  nuclei  in  order  to  detect  the  differences  on  the  ions
+mobility  between  the  two  selected  electrolytes.  Finally,  by  using
+the  Stokes–Einstein  and  Nernst–Einstein  equations,  the  temper-
+ature  dependence  on  the  self-diffusion  coefﬁcients  and  on  the
+viscosity  has  been  investigated  to  determine  the  effective  radius  of
+lithium  cations,  PF6−and  FAP−anions  in  each  electrolyte,  as  well
+as  the  degree  of  dissociation  of  each  salt  in  the  selected  EC/DMC
+(50:50  wt%)  mixture.
+2.  Experimental
+2.1.  Materials  and  mixtures  preparations
+Highly  pure  (GC  grade,  molecular  purity  >  99.99%)  ethylene
+carbonate  (EC),  and  dimethylcarbonate  (DMC),  purchased  from
+Aldrich,  were  used  as  received.  The  alkyl-carbonate  mixture  stud-
+ied  into  this  work  has  been  prepared  by  mass  with  an  accuracy  of
+±1  ×  10−4g  using  a  Sartorius  1602  MP  balance  under  a  dry  atmo-
+sphere  in  a  glove  box  at  25◦C  and  is  denoted  in  mass  fraction  as
+follow:  EC/DMC  (50:50  wt%).
+The  highly  pure  (99.99%)  lithium  hexaﬂuorophosphate  (LiPF 6)
+purchased  from  Sigma–Aldrich  was  kept  and  used  under  a  dry
+atmosphere  in  a  glove  box.  The  electrolyte  based  on  1  mol  L−1of
+LiPF 6salt  dissolved  in  EC/DMC  (50:50  wt%)  was  prepared  by  mass
+using  a  Sartorius  1602  MP  balance  under  a  dry  atmosphere  in  aglove  box,  and  kept  inside  the  glove  box  before  further  analyses.
+Firstly,  the  mixture  of  EC/DMC  (50:50  wt%)  was  prepared  by  mass
+and  its  density  measured  as  a  function  of  temperature.  Secondly,
+a  precise  quantity  of  EC/DMC  mixture  has  been  placed  in  a  precise
+volume  vessel  at  constant  temperature  (e.g.  25◦C)  and  an  appropri-
+ate  quantity  (in  mass)  of  LiPF 6was  dissolved  in  it  to  reach  a  LiPF 6salt
+composition  of  1  mol  L−1of  solution.  Finally,  the  density  of  this  elec-
+trolyte  was  measured  as  a  function  of  temperature.  The  electrolyte
+containing  the  1  mol  L−1of  LiFAP  salt  in  EC/DMC  (50:50  wt%)  was
+purchased,  as  is,  from  Merck  within  a  molecular  purity  higher  than
+99.99%.  This  commercial  electrolyte  was  kept  and  used  as  received
+from  the  manufacturer  under  a  dry  atmosphere  in  a  glove  box.  Addi-
+tionally,  prior  to  any  measurement,  electrolytes  were  analyzed  for
+water  content  using  coulometric  Karl-Fischer  (Coulometer  831  –
+Metrohm)  titration.  The  water  content  of  selected  electrolytes  is
+lower  than  (20  ±  1)  ppm.
+2.2.  Experimental and theoretical  methods
+The optimized 3D  structure  of  each  investigated  ion  and  solvent
+was  carried  out  by  using  DFT  calculations  within  Gaussian  software
+(Gaussian version 03-D1,  DFT-B3LYP-DGTZVP)  [16],  to  generate
+then  each  COSMO  ﬁle  (Turbomole  version  5.7,  BP-DFT-Ahlrichs-
+TZVP) [17] by  using  the  same  methodology  as  already  presented
+previously  by  our  group  [18–20]  Additionally,  COSMO  volume  and
+sigma  proﬁle  of  investigated  species  were  obtained  by  using  the
+COSMOthermX  software  (version  2.1,  release  01.08)  [21].  Brieﬂy,
+as  the  COSMO-RS  theory  (from  Conductor-like  Screening  Model
+for  Real  Solvents)  uses  the  concept  of  an  ideally  screened  molecule
+energy  and  charge  distribution  on  surface  of  molecule,  the  molecule
+being  embedded  in  a  virtual  conductor  with  an  inﬁnite  permit-
+tivity  =  ∞  [21].  For  COSMO-RS  calculations,  knowledge  of  COSMO
+parameters  describing  the  3D  chemical  structure  of  the  molecules
+is  required.  The  interaction  energy  is  then  expressed  by  local  sur-
+face  descriptors  calculated  from  quantum  chemical  methods.  The
+principal  descriptor  and  a  key  parameter  for  molecular  interactions
+in  COSMO-RS  methodology  is  the  screening  charge  density  /ESC  at  the
+surface  of  each  molecule  (e.g.  the  sigma  proﬁle  of  each  molecule)”,
+based  on  which  afﬁnity  between  species  can  be  highlighted  and
+depicted [18–21] .
+Conductivity  measurements  were  performed  by  using  a  Crison
+(GLP  31)  digital  multi-frequencies  conductometer  between  1000
+and  5000  Hz.  The  temperature  control  (from  10◦C  to  80◦C)  was
+carried  out  within  an  accuracy  of  0.2◦C  by  means  of  a  JULABO  ther-
+mostated  bath.  Prior  any  measurement,  the  conductometer  was
+ﬁrst  calibrated  with  a  standard  solution  of  known  conductivity  such
+as  0.1  and  0.01  mol  L−1KCl  aqueous  solutions,  as  well  as,  using  a
+1  mol  L−1of  LiPF 6salt  dissolved  in  EC/PC/3DMC  (20:20:60  wt%)  as
+the  electrolyte  standard  (/ESC  =  12  mS  cm−1at  25◦C)  [7,22] .  From  this
+study  the  repeatability  and  the  uncertainty  of  conductivity  mea-
+surements  did  not  exceed  ±0.5%  and  ±1%,  respectively.
+Density  and  viscosity  measurements  were  conducted  from  20
+to  70◦C  using  an  Anton  Parr  digital  vibrating  tube  densitometer
+(model  60/602,  Anton  Parr,  France)  and  an  Anton  Parr  rolling-ball
+viscometer  (model  Lovis  2000M/ME,  Anton  Parr,  France),  respec-
+tively.  In  both  cases,  the  temperature  in  the  cell  was  regulated
+within  ±0.02◦C.  Dynamic  viscosity  values  reported  herein  were
+calculated  by  taking  into  account  the  effect  of  the  sample  den-
+sity  and  the  buoyancy  of  the  ball  in  each  sample  as  a  function  of
+temperature.  Additionally,  as  specify  by  the  constructor,  density
+data  is  required  to  calculate  a  dynamic  and  kinematic  viscosity
+by  using  the  Lovis  M/ME  micro-viscosimeter.  For  that  we  decided
+to  perform  simultaneously  density  and  viscosity  measurements
+using  the  sample,  as  both  instruments  are  connected  with  hoses
+and simultaneously  ﬁlled  with  the  same  sample.  Furthermore,  the
+thermo-balance  technology  was  used  to  obtain  precise  viscosity
+P.  Porion  et  al.  /  Electrochimica  Acta  114 (2013) 95 – 104 97
+measurements  over  the  whole  temperature  range  using  air/water
+adjustments.  The  densitometer  was  ﬁrstly  calibrated  at  all  temper-
+atures  with  degassed  water  and  dehumidiﬁed  air  at  atmospheric
+pressure  as  recommended  by  the  constructor.  Eleven  readings
+were  taken  for  each  density  measurement  reported  therein.  While,
+ultra-pure  water  was  used  to  calibrate  the  viscometer.  The  uncer-
+tainty  of  the  density  and  viscosity  measurements  were  better  than
+5  ×  10−5g  cm−3,  and  1%,  respectively.
+Pulse-Gradient  Spin-Echo  NMR  (PGSE-NMR)  experiments  were
+performed  on  a  Bruker  DSX100  NMR  spectrometer  with  a  2.35  T
+superconducting  magnet,  equipped  with  a  10  mm  microimaging
+probe  (Micro5  Bruker)  without  a  lock  system.  The  Larmor  reso-
+nance  frequencies  are  39.91  MHz,  94.20  MHz,  and  40.53  MHz  for
+7Li,19F  and31P  nuclei,  respectively.  In  order  to  determine  the  acti-
+vation  energy  for  the  diffusion  process  of  each  species,  the  NMR
+runs  were  carried  out  over  a  temperature  range  from  20◦C  to  80◦C
+within  an  accuracy  of  ±1◦C  and  a  step  /Delta1T  =  5◦C.  In  this  study,
+to  achieve better experimental  measurements  for  these  diffusion
+experiments,  the  inner  diameter  of  the  NMR  tube  was  6  mm  and  the
+liquid height was  10  mm.  The  samples  were  prepared  and  placed
+in  sealed  tubes  in  a  glove  box.  For  RMN  measurements,  samples
+were thermally equilibrated  at  each  temperature  during  30  min
+before  any  acquisition.  Indeed,  such  experimental  conditions  allow
+obtaining a good  homogeneity  of  the  set  point  temperature  across
+the  whole  samples.  Finally,  all  the  chemical  shift  references  were
+set  to  a  particular  arbitrary  value  for  convenience.
+3.  Results  and  discussion
+3.1.  Structure  and  sigma  proﬁle  of  selected  solvents  and  anions
+The  structure,  name,  abbreviation,  minimum  and  maximum
+intramolecular  distances,  sigma  proﬁle  and  COSMO  volume  evalu-
+ated  by  using  the  COSMOthermX  interface  of  studied  solvents  and
+anions  in  lithium  salt  LiX  are  presented  in  Table  1  and  in  Fig.  S1  of
+the  supporting  information.  As  reported  in  Table  1  and  in  Fig.  S1,  for
+all  the  selected  species,  FAP−anion  has  a  larger  volume  than  those
+calculated  for  either  the  PF6−anion,  or  selected  solvents.  In  the  case
+of the  selected  solvents,  as  expected  from  their  3D  structure  DMC
+has  a  larger  volume  (108.34 ˚A3)  than  that  of  the  EC  (94.17 ˚A3).  A
+volume  ratio  close  to  1.15  is  calculated  between  DMC  and  EC  vol-
+umes.  From  this  investigation  it  appears  that  volume  increases  in
+the  following  order:  Li+/lessmuch  EC  <  PF6−<  DMC  <  FAP−.
+According  to  the  surface  charge  distributions,  minimum  and
+maximum  intramolecular  distances,  as  well  as  to  the  sigma  proﬁles
+calculated  for  all  studied  anions  (Table  1  and  Fig.  S1),  it  appears
+that  the  charge  in  the  symmetrical  PF6−anion  is  much  localized
+resulting  in  strong  Li+-anion  Coulombic  interactions  and  ion-pair
+formation  in  solution.  Contrarily,  the  charge  in  the  FAP−anion  is
+strongly  affected  by  the  substitution  of  three  ﬂuorine  atoms  by
+three  (CF2CF3)  groups,  which  increases  the  steric  effect  of  the
+anion  and  the  van  der  Waals  forces,  resulting  in  relatively  weaker
+Li+-anion  Coulombic  interactions  than  those  with  the  PF6−anion,
+which  reduce  the  likelihood  of  ion  association  in  solution,  than  that
+observed  with  the  PF6−.  These  differences  between  these  anions
+can  explain  differences  on  LiBs  performances  of  electrolytes  based
+on  these  salts  described  above.  Additionally,  oxygen  atoms  on
+alkyl-carbonates  solvents  (shown  by  the  yellow-orange  color  in  the
+mapped  surface  charge  distributions  in  Table  1)  participate  to  the
+solvation  of  lithium  cations  in  solution.  Better  solvation  of  lithium
+cations  with  these  solvents  can  be  expected  from  a  salt  having
+weak  cation–anion  interaction  in  solution  like  LiFAP.  However,  the
+increase  of  the  van  der  Waals  force  resulting  to  the  substitution  of
+three ﬂuorine  atoms  by  three  (CF2CF3)  groups  from  PF6−to  FAP−
+anions,  can  induce  in  fact  an  increase  of  the  viscosity  and  a  decrease
+Fig.  1.  Density  measurements,  /SUB,  of  the  selected  electrolytes  containing  1  mol  L−1of
+LiX
+ salt  (X  =  /squaresolid,  PF6−or  /H17033,  FAP−)  in  EC/DMC  (50:50  wt%)  as  a  function  of  the  temper-
+ature
+ from 20 to 70◦C  at  0.1  MPa.  The  lines  represent  linear-type  ﬁttings  with  the
+parameters  indicated  in  Eq.  (1)  within  a  standard  deviation  lower  than  10−5g  cm−3
+in both  cases.
+of the conductivity of the  electrolyte,  especially  at  low  temperature
+due to  the  increase  of  the  steric  effect  of  the  anion.  Both  positive  and
+negative effects have in  fact  an  impact  on  the  salts  solvation  proper-
+ties in  molecular  solvents,  which  can  affect  the  transport  properties,
+as well as the  electrochemical  performances  of  the  electrolytes.
+3.2. Volumetric  and  transport  properties  of  selected  electrolytes
+3.2.1.  Density
+The density  of  selected  electrolytes  was  measured  as  a  function
+of  the  temperature  from  20  to  70◦C  and  results  are  presented  in
+Fig. 1  with  data  reported  in  Table  S1  of  the  supporting  information.
+From  which  and  as  expected,  it  can  be  seen  that  the  density  for  both
+electrolytes  decreases  linearly  with  the  temperature  (see  Eq.  (1)).
+Additionally,  it  appears  that  the  electrolyte  containing  1  mol  L−1of
+LiFAP  salt  dissolved  in  EC/DMC  (50:50  wt%)  is  denser  over  the  whole
+temperature  range  studied  than  the  LiPF 6one.  For  example,  the
+density  values  are  close  to  1.402  and  1.308  g  cm−3at  20◦C  and  1.340
+and  1.251  g  cm−3at  70◦C,  for  LiFAP  and  LiPF 6based  electrolytes,
+respectively.
+/SUBLiPF6=  1.33150  −  1.1519  ×  10−3(T/◦C)
+/SUBLiFAP=  1.42708  −  1.2499  ×  10−3(T/◦C)(1)
+where  /SUBLiPF6and  /SUBLiFAP are  the  density  of  the  electrolyte  based
+on EC/DMC  (50:50  wt%)  mixture  containing  1  mol  L−1of  LiPF 6and
+LiFAP  at  the  temperature  T  from  20  to  70◦C,  respectively.
+The density changes  on  an  electrolyte  series  can  be  affected  by
+two  main  parameters.
+The  ﬁrst  one  can  be  linked  to  the  molecular  weight  of  each
+ion  and  selected  solvent  in  solution,  which  affects  the  volumetric
+properties  of  electrolytes.  Molar  volumes,  Vm,  as  a  function  of  the
+temperature  were  calculated  from  density  data  reported  in  Table
+S1  of  the  supporting  information  and  the  molecular  weight  of  each
+electrolyte,  determined  by  the  knowledge  of  the  composition  (mass
+and  number  of  moles)  of  each  species  in  solution  (e.g.  93.57  g  mol−1
+and 120.34  g  mol−1for  the  selected  electrolyte  containing  the  LiPF 6
+and LiFAP  salt,  respectively).  As  expected,  the  molar  volume  of
+electrolytes  based  on  1  mol  L−1of  LiX  salt  in  EC/DMC  (50:50  wt%)
+increases  with  the  temperature  and  is  higher  for  the  LiFAP-based
+electrolyte than  for  LiPF 6solution.  For  example,  the  molar  vol-
+umes  are  close  to  71.5  and  85.8  cm3mol−1at  20◦C  and  74.8  and
+98 P.  Porion  et  al.  /  Electrochimica  Acta  114 (2013) 95 – 104
+Table 1
+Structure,
+ name,  abbreviation,  minimum  and  maximum  intramolecular  distances  (Min/max),  sigma  proﬁle  and  COSMO  volume  evaluated  by  using  the  COSMOthermX
+interface
+ of  studied  anions  (X−)  in  lithium  salt  LiX  and  solvents.
+Solvent/ion  Structure  Min/max  (nm)  COSMO  volume  (Å3)
+0.41/0.87  108.34
+0.49/0.67  94.17
+0.25/0.25 [23]  103.71
+0.25/0.  38  [23]  321.37
+89.8  cm3mol−1at  70◦C,  for  LiPF 6and  LiFAP  based  electrolytes,
+respectively.
+The  second  parameter  than  can  affect  the  electrolyte  density
+is related  to  interactions  in  solution  (e.g.  ion–ion,  ion–solvent,
+solvent–solvent  interactions),  as  these  interactions  can  reﬂect  how
+atoms,  ions  or  molecules  are  packed  together  in  a  solution.  Here,
+according  to  Table  1  and  Fig.  S1  of  the  supporting  information,
+the main differences  between  the  two  electrolytes  are  the  size
+(COSMO  volumes  are  close  to  321 ˚A3and  104 ˚A3for  FAP−and  PF6−
+anions,  respectively),  the  charge  distribution  on  the  surface,  and
+especially  the  molecular  weight  of  the  anions.  Based  on  which,
+the  substitution  of  three  ﬂuorine  atoms  by  three  (CF2CF3)  groups
+from  PF6−to  FAP−anions  induces  an  increase  of  the  molecular
+weight  of  the  anion  and  a  steric  effect.  Furthermore,  this  substi-
+tution  affects  also  the  charge  distribution  (sigma  proﬁle  see  Fig.
+S1  of  the  supporting  information),  as  well  as  the  interaction  in
+solutions. Nevertheless,  according  to  the  limited  salt  composition
+in  the  EC/DMC  (50:50  wt%)  mixture  (1  mol  L−1of  LiX  salt)  it  may
+be assumed  that  no  major  reorganization  of  the  solution  can  beexpected by substituting LiPF 6by  LiFAP.  In  other  words,  we  assume
+herein  that the  molecular  weight  and  steric  effect  of  the  anion  are
+the  predominant  factor  explaining  the  observed  density  increases
+by  substituting  LiPF 6by  LiFAP  in  selected  electrolytes.
+3.2.2. Viscosity
+The viscosity  data  of  the  selected  electrolytes  containing
+1  mol  L−1of  LiX  salt  (X  =  PF6−or  FAP−)  in  EC/DMC  (50:50  wt%)  as
+a  function  of  the  temperature  from  20  to  70◦C  are  shown  in  Fig.  2
+and tabulated  at  two  selected  temperatures  in  Table  2.  It  can  be
+observed  that  despite  the  fact  that  LiPF 6-based  electrolytes  is  more
+conductive  than  LiFAP  in  EC/DMC  (50:50  wt%)  (see  Table  2),  the
+viscosity  of  the  two  electrolytes  is  similar,  for  example,  the  vis-
+cosity  values  are  close  to  4.21  and  4.30  mPa  s  at  25◦C  and  1.89
+and  1.84  mPa  s  at  70◦C,  for  LiFAP  and  LiPF 6based  electrolytes,
+respectively.  This  experimental  observation  reinforce  the  assump-
+tion  that  the  substitution  of  three  ﬂuorine  atoms  by  three  (CF2CF3)
+groups from  PF6−to  FAP−anions  induces  an  increase  of  the  van
+der  Waals  force,  but  decreases  also  Coulombic  interaction  with
+P.  Porion  et  al.  /  Electrochimica  Acta  114 (2013) 95 – 104 99
+Fig. 2.  Viscosity  measurements,  /DC1,  of  electrolytes  based  on  1  mol  L−1of  LiX  salt
+(X
+ =  /squaresolid,  PF6−or  /H17033,  FAP−)  in  EC/DMC  (50:50  wt%)  as  a  function  of  the  temperature
+from
+ 20  to  70◦C  at  0.1  MPa.  The  insert  ﬁgure  represents  the  VTF  type  ﬁtting  of  the
+LiFAP-based
+ electrolyte  experimental  data  with  parameters  reported  in  Table  3.
+the Li+cations  in  the  solution  (see  Table  1  and  Fig.  S1  of  the  sup-
+porting  information).  In  fact,  both  effects  seem  to  act  oppositely
+on  the  cohesive  energy  of  the  solution,  and  have  a  huge  impact
+on  the  electrolytes  viscosity.  As  expected,  and  shown  in  Fig.  2,
+the viscosity  of  both  electrolytes  decreases  as  the  temperature
+increases  from  4.7  to  1.8  mPa  s  when  temperature  decreases  from
+20  to  70◦C  as  reported  in  Table  S1  in  the  supporting  informa-
+tion  and  shown  in  Fig.  2.  This  effect  is  due  to  the  higher  mobility
+of  ions  when  the  solvent  organization  is  reduced  (by  increasing
+the  global  entropy  of  the  solution).  Although  all  type  of  interac-
+tions:  ion–ion,  ion–solvent  and  solvent–solvent  contribute  to  the
+viscosity,  it  is  generally  admitted  that  the  viscosity  is  dominated
+by  intermolecular  bonding  between  solvent,  here  alkyl-carbonate
+molecules  together,  and  between  solvent  molecules  and  Li+cations
+more  solvated  than  anions,  All  of  these  interactions  can  be  affected
+by  a  temperature  increase.  For  example,  an  increasing  of  the  tem-
+perature  reduces  then  the  micro-domains  created  by  the  strong
+solvation  of  lithium  cation,  which  leds  more  mobility  of  species  in
+solution  [24].
+Because,  each  variation  of  viscosity  values  as  a  function  of
+temperature  exhibits  a  non-Arrhenius  behavior,  i.e.  a  distinct
+downward  curvature  at  in  the  Arrhenius  plot  behavior  (ln(/DC1)  versus
+1/T),  Vogel-Tamman-Fulcher  (VTF)  equation  (Eq.  (2))  was  used  to
+represent  the  temperature  dependence  on  the  viscosity  of  investi-
+gated  electrolytes.
+/DC1  =  /DC10exp/bracketleftBigB/DC1
+T  −  T0/bracketrightBig
+(2)
+where B/DC1,  /DC10and  T0are  ﬁtting  parameters.  B/DC1and  T0constants
+usually  referred to as  pseudo  activation  energy  (B/DC1·  R;  with  R  is  the
+molar  gas constant)  and  ideal  glass  transition  temperature,  respec-
+tively.
+Table  2
+Density,
+ ionic  conductivity  and  viscosity  of  selected  electrolytes  containing  1  mol  L−1
+of LiX  salt  (X  =  PF6−or  FAP−)  in  EC/DMC  (50:50  wt%)  at  selected  temperatures.
+Electrolyte  EC/DMC
+(50:50
+ wt%)/SUB (g  cm3)  /ESC  (mS  cm−1)  /DC1  (mPa  s)
+25◦C  70◦C  25◦C  70◦C  25◦C  70◦C
+1 mol  L−1LiPF 6 1.3027  1.2508  11.66  22.44  4.212  1.888
+1
+ mol  L−1LiFAP  1.3959  1.3396  8.12  17.54  4.301  1.840Table  3
+VTF
+ equation  parameters  for  the  conductivity  and  the  viscosity  (T0,  /ESC0,  /DC10,  B,  and  B/prime)
+of
+ selected  electrolytes  based  on  1  mol  L−1of  LiX  salt  (X  =  PF6−or  FAP−)  in  EC/DMC
+(50:50
+ wt%)  at  0.1  MPa.
+Conductivity  T0(K)  /ESC0(mS  cm−1)  B/ESC·  R  (kJ  mol−1)  R2  a
+1 mol L−1LiPF 6in
+EC/DMC (50:50  wt%)176.9 127.9  2.419  0.9999
+1 mol  L−1LiFAP  in
+EC/DMC
+ (50:50  wt%)151.2 209.6  3.966  0.9999
+Viscosity T0(K)  /DC10(mS  cm−1)  B/DC1·  R  (kJ  mol−1)  R2a
+1  mol  L−1LiPF 6in
+EC/DMC
+ (50:50  wt%)169.9 0.1969  3.259  0.9996
+1 mol  L−1LiFAP in
+EC/DMC (50:50  wt%)153.5 0.1205 4.300 0.9999
+aCorrelation  coefﬁcient.
+Experimental viscosity data of each electrolyte  as  a  function  of
+temperature
+ from  20  to  70◦C  are  then  ﬁtted  by  using  Eq.  (2)  as
+show in insert in Fig. 2  in  the  case  of  the  LiFAP-based  electrolytes,
+for
+ example.  Fitting  parameters  determined  during  this  study  are
+presented herein in Table 3.
+3.2.3.
+ Conductivity
+Conductivity data of the selected electrolytes  containing
+1
+ mol  L−1of  LiX  salt  (X  =  PF6−or  FAP−)  in  EC/DMC  (50:50  wt%)  as
+a function of the temperature  from  10  to  80◦C  are  shown  in  Fig.  3
+and  tabulated  at  two  selected  temperatures  in  Table  2.  As  shown
+in Fig. 3,  conductivity  data  were  measured  during  a  heating  and  a
+cooling  loads  (see  Table  S2  in  the  supporting  information).
+As expected, the  conductivity  of  these  electrolytes  increases
+with  the  temperature  from  10.48  and  7.26  mS  cm−1at  20◦C  and
+reaches  24.6  and  19.8  mS  cm−1at  80◦C  for  selected  electrolytes
+based  on  the  LiPF 6and  LiFAP  salt,  respectively.  At  20◦C,  the  con-
+ductivity  of  the  1  mol  L−1LiPF 6in  EC/DMC  (50:50  wt%)  electrolyte
+is  close  to  that  reported  by  Aravindan  et  al.  [23]  (e.g.  10.5  mS  cm−1),
+showing  that  in  controlled  atmosphere,  the  decomposition  of  the
+PF6−anion  is  prevented  and  not  observed  for  temperature  up  to
+80◦C,  as  showed  by  the  absence  of  hysteresis  in  the  variation  of
+the  conductivity  as  function  of  the  temperature  (see  Fig.  3).  Fur-
+thermore,  the increase  of  the  van  der  Waals  forces  and  of  the  steric
+effect  of  the  structure  caused  by  the  substitution  of  three  ﬂuorine
+atoms  by  three  (CF2CF3)  groups  from  PF6−to  FAP−anions  affects
+more  strongly  the  conductivity  of  the  electrolyte  than  its  viscosity
+Fig.  3.  Inﬂuence  of  temperature  on  the  conductivity  of  electrolytes  based  on
+1
+ mol  L−1of  LiX  salt  (X  =  /squaresolid,  PF6−or  /H17033,  FAP−)  in  EC/DMC  (50:50  wt%)  at  0.1  MPa.  Filled
+and
+ open  symbols  correspond  to  the  conductivity  data  obtained  during  heating  and
+cooling
+ loads,  respectively.  The  solid  line  serves  as  a  guide  to  the  eye.
+100 P.  Porion  et  al.  /  Electrochimica  Acta  114 (2013) 95 – 104
+Fig. 4. Arrhenius (a) and VTF  (b)  plots  describing  the  temperature  dependences  on  the  ionic  conductivity  of  electrolytes  based  on  1  mol  L−1of  LiX  salt  (X  =  /squaresolid,  PF6−or  /H17033,  FAP−)
+in  EC/DMC  (50:50  wt%)  at  0.1  MPa.  The  solid  lines  represent  the  Arrhenius  or  VTF  ﬁtting.
+as discussed  above  (see  Table  2  and  Figs.  2  and  3).  For  example,
+at  25◦C  the  LiPF 6-based  electrolyte  (11.62  mS  cm−1)  is  1.43  times
+more  conductive  than  LiFAP  one  (8.12  mS  cm−1).
+As  shown  in  Fig.  4a,  both  systems  present  a  non-Arrhenius  (Eq.
+(3))  behavior,  therefore  the  Vogel-Tamman-Fulcher  (VTF)  equation
+(Eq.  (4))  was  used  to  represent  the  temperature  dependence  on  the
+conductivity  of  investigated  electrolytes,  as  shown  in  Fig.  4b.
+/ESC  =  /ESC0exp/bracketleftBig−Ea
+RT/bracketrightBig
+(3)
+/ESC =  /ESC0exp/bracketleftBig−B/ESC
+T  −  T0/bracketrightBig
+(4)
+where  /ESC0(mS  cm−1),  B/ESC(K),  and  T0(K)  are  ﬁtting  parameters.  The
+product B/ESC·  R  (where  R  is  the  molar  gas  constant)  has  the  dimension
+of  the  activation  energy  (kJ  mol−1).
+Fig.  4b  represents  the  VTF  plot.  According  to  Eq.  (4),  ﬁtting
+parameters  can  be  determined  for  the  studied  electrolytes  and  are
+presented  herein  in  Table  3.
+As  shown  in  Table  3,  for  each  selected  electrolyte,  it  appears
+that  the  T0VTF  parameter,  which  can  be  assimilated  as  the  glass
+transition  temperature  of  the  electrolyte,  seems  to  be  constant
+whatever  the  transport  properties  VTF-type  ﬁttings.  A  higher  T0
+value  is  obtained  in  the  case  of  the  LiPF 6-based  electrolyte  than
+for  the  LiFAP  one.  This  is  consistent  with  the  fact  that  the  glass
+transition  decreases  with  increasing  asymmetry  of  molecules  in
+solution  [25].  Interestingly,  as  presented  also  in  Table  3,  the  pseudo-
+activation  energy,  e.g.  the  product  Bi·  R;  (with  i  =  /ESC  or  /DC1,  for  the  ionic
+conductivity  and  viscosity,  respectively)  are  both  higher  in  the  case
+of  the  LiFAP-based  electrolyte.  For  example,  it  appears  that  the
+pseudo-activation  energy  for  the  ionic  conductivity  is  1.63  times
+higher  for  LiFAP-based  system  than  for  the  LiPF 6one.  This  indicates
+a  larger  increase  in  conductivity  and  a  larger  decrease  in  viscosity
+when  temperature  increases  for  the  LiFAP-based  electrolytes.  This
+experimental  observation  can  be  linked  to  the  fact  that  LiFAP-based
+electrolytes  containing  common  alkyl-carbonates  such  as  EC,  DMC
+or  DEC  have  better  LiBs  properties  than  those  reported  for  LiPF 6at
+high  temperature  [9].
+3.2.4.  Ionicity
+Classical Walden rule  diagram  was  used  to  determine  the
+ionicity  of  studied  electrolytes.  From  that  the  ionic  mobilities
+were  represented  through  the  equivalent  conductivity,  /ETX  =  /ESC/Csalt
+(S  cm2mol−1),  as  function  of  ﬂuidity  (Poise−1),  /RS  =  1//DC1,  of  the
+medium,  which  is  related  to  the  ions  association  in  solution  [26,27] .
+Fig. 5  shows  the  variation  of  log(/ETX)  versus  log(1/ /DC1)  at  varioustemperatures from  20  to  70◦C  for  selected  EC/DMC  (50:50  wt%)
+solution  containing  the  1  mol  L−1of  LiX  salt  (X  =  PF6−or  FAP−).
+According  to  the  Walden  rule,  the  ideal  line  represents  fully  disso-
+ciated  ionic  solutions  having  ions  of  equal  mobility  such  as  aqueous
+KCl  solutions  at  high  dilution  [26–28] .  Fig.  5  shows,  that  both  stud-
+ied  electrolytes  can  be  classiﬁed  as  “good  ionic  liquid”  according
+to  the  Walden  classiﬁcation.  Furthermore,  according  to  this  clas-
+siﬁcation,  electrolyte  based  on  LiFF 6salt  is  more  “ionic ”  than  that
+based  on  the  LiFAP.  As  the  ionicity  represents  the  balance  between
+conductivity  and  ﬂuidity,  this  observation  is  quite  logical  since  both
+electrolytes  have  a  same  viscosity,  but  the  electrolyte-based  on  the
+LiFAP  has  a  lower  conductivity  than  LiPF 6.  In  other  words,  the  bet-
+ter  LiBs  performances  reported  in  the  literature  [9]  of  LiFAP  than
+LiPF 6electrolytes,  cannot  be  explained  by  using  the  Walden  classi-
+ﬁcation, but  could  be  associated  to  a  difference  on  the  self-diffusion
+coefﬁcients  of  ions  and  on  their  transport  numbers  in  solution,  as
+described  below.
+3.3.  Pulsed-gradient  spin-echo  NMR  (PGSE-NMR)
+3.3.1.  Self-diffusion  coefﬁcient  measurements
+The PGSE-NMR  method  [29–31]  is  used  to  measure  the  self-
+diffusion  of  a  variety  of  ionic  species  [32].  For  each  electrolyte  in
+the  present  study,  the  temperature  dependence  on  the  cationic
+Fig. 5.  Walden  plot  showing  the  classiﬁcation  of  investigated  electrolytes  based  on
+1
+ mol  L−1of  LiX  salt  (X  =  /squaresolid,  PF6−or  /H17033,  FAP−)  in  EC/DMC  (50:50  wt%)  over  a  temper-
+ature
+ range  from  20  to  70◦C  at  0.1  MPa.  The  line  corresponds  to  the  Walden  Plot
+ideal
+ line  corresponding  to  aqueous  KCl  solution  [26].
+P.  Porion  et  al.  /  Electrochimica  Acta  114 (2013) 95 – 104 101
+Fig.  6.  (a)  Schematic  view  of  the  double  stimulated  spin-echo  (DSTE)  experiment  with  bipolar  gradient  pulses  used  in  this  study  to  suppress  effects  of  convection.  /SOH  is  the
+effective
+ diffusion  time,  /FS  is  gradient  recovery  delay  and  TLEDis  the  longitudinal  eddy-current  delay  (see  text  for  values),  g  is  the  intensity  of  the  pulse  gradient  and  ı  its
+length.
+ (b)  The  selected  coherence  transfer  pathways  selected  by  an  adequate  phase  cycling  (see  Ref.  [33]  for  more  detail  about  this  sequence).
+self-diffusion  coefﬁcients  are  evaluated  by  lithium  (7Li)  NMR,  while
+the  anionic  ones  are  extracted  both  from  ﬂuorine  (19F),  and  phos-
+phorus  (31P)  NMR  experiments.  At  high  temperature,  it  is  well
+known  that  the  convection  currents  induced  in  non-viscous  sam-
+ples  by  the  temperature  gradients  along  the  Oz-axis  affects  strongly
+the  self-diffusion  measurements  [33,34] .  To  avoid  such  artifacts,
+we  have  used  a  speciﬁc  NMR  sequence,  originally  proposed  by
+Jerschow  and  Muller  [33],  based  on  a  Double-Stimulated  Echo
+experiment,  DSTE,  with  bipolar  gradient  pulses  as  schematized  in
+Fig.  6.  In  this  pulse  sequence,  a  delay  TLEDis  also  added  just  before
+the acquisition  of  the  FID  to  reduce  the  distortion  of  the  spectra  due
+to  the  eddy-currents.
+By  using  the  PGSE-NMR  method,  self-diffusion  coefﬁcients  were
+calculated  by  measuring  the  decrease  of  the  NMR  echo  signal  inten-
+sity  through  increasing  magnetic  ﬁeld  gradients  (g).  Self-diffusion
+coefﬁcients,  D,  were  then  obtained  by  a  simple  linear  least-square
+ﬁtting  of  the  echo  attenuation  E(q,  /SOH)  according  to  Eq.  (5):
+E(g,  /SOH)  =I(g,  /SOH)
+I(0, /SOH)= exp/bracketleftbigg
+−/CR2g2ı2D/parenleftbigg
+/SOH  +4ı
+3+3/FS
+2/parenrightbigg/bracketrightbigg
+(5)
+where I(g,  /SOH)  and  I(0,  /SOH)  are  the  echo  intensities,  respectively,  mea-
+sured  with  and  without  the  ﬁeld  gradient  g  (varying  between  0  and
+gmax),  ı  is  its  duration,  /CR  is  the  gyromagnetic  ratio  of  the  nuclei,
+/SOH  is  the  diffusion  time  (ﬁxed  to  20  ms),  /FS  is  the  gradient  recovery
+delay  (ﬁxed  to  300  /H9262s)  and  D  is  the  self-diffusion  coefﬁcient.  For
+all  PGSE-NMR  runs,  the  magnetic  ﬁeld  gradient  duration  (ı)  was
+set to  4  ms,  the  longitudinal  eddy-current  delay  (TLED)  was  2  ms
+and  the  maximum  value  of  the  magnetic  ﬁeld  gradient  (gmax)  was
+ranged  from  0.7  to  1.8  T  m−1depending  on  the  gyromagnetic  ratio
+of  the  NMR  nuclei  and  the  set  point  temperature  of  the  measure-
+ments.  The  self-diffusion  coefﬁcient  D  was  then  extracted  from
+a  series  of  measurements  involving  different  g  values.  As  such
+experiments  are  very  time-consuming;  only  8  gradient  values  are
+usually  taken  for  this  study.  The  recovery  delay  was  varied  between
+10  s  and  30  s  in  the  relation  with  the  longitudinal  relaxation  time
+T1value  measured  by  the  inversion  recovery  (180◦-tau-90◦-Acq)
+pulse  sequence.  In  addition,  the  90◦pulse  length  was  calibrated  for
+each  sample  and  varied  from  11.4  /H9262s  to  15.25  /H9262s.  For  both  stud-
+ied  electrolytes,  the  self-diffusion  temperature  dependences  of  the
+different  ion  species  are  summarized  in  Tables  4  and  5.
+Hayamizu  et  al.  [35]  have  evaluated  the  cationic  transport
+number  tLi+calculated  from  the  self-diffusion  coefﬁcient  as
+tLi+=  DLi/(DLi+  DAnion )  in  alkyl-carbonates.  Their  results  show  that
+cyclic  carbonates  like  EC  or  PC  have  cation  transport  numbers
+around  0.40  because  the  solvated  lithium  ion  diffuses  slower  than
+each  isolated  anion.  In  acyclic  esters  or  alkyl-carbonates  like  EC
+and  DMC,  the  cation  transport  number  is  larger  (tLi+∼  0.52).  Hence,
+lithium  ions  diffuse  almost  at  the  same  speed  as  the  anion  in  these
+media.  Herein,  calculated  tLi+=  0.38  ±  0.01  and  tLi+=  0.48  ±  0.01  for
+LiPF 6and  LiFAP  electrolytes,  respectively.  It  is  notable  that  trans-
+port  number  of  lithium  in  LiPF 6-based  electrolyte  is  close  to  that
+reported in  the  case  of  Li+transport  number  tLi+in  EC  or  PC,  which
+can  be  linked  also  to  the  fact  that  each  solvated  lithium  ion  diffusesTable  4
+Temperature
+ dependences  of  the  self-diffusion  coefﬁcients  D  of  the  different  ions
+in
+ the  1  mol  L−1LiPF 6in  EC/DMC  (50:50  wt%)  system  as  a  function  of  the  nucleus
+observed
+ by  PGSE-NMR  experiments.
+1  mol  L−1LiPF 6in  EC/DMC  (50:50  wt%)
+7Li  PGSE-NMR19F  PGSE-NMR31P  PGSE-NMR
+T  (◦C)  D  (m2s−1)  T  (◦C)  D  (m2s−1)  T  (◦C)  D  (m2s−1)
+79.98  5.539  ×  10−1080.36  8.950  ×  10−1080.36  7.765  ×  10−10
+74.95  5.199  ×  10−1075.07  8.326  ×  10−1075.07  7.645  ×  10−10
+69.94  4.940  ×  10−1070.29  7.857  ×  10−1070.29  6.865  ×  10−10
+64.95 4.595 × 10−1064.95 7.240 ×  10−1064.95  6.877  ×  10−10
+60.00  4.260  ×  10−1060.22  6.822  ×  10−1060.22  6.903  ×  10−10
+54.98 4.007 ×  10−1054.87  6.262  ×  10−1054.87  6.076  ×  10−10
+50.00  3.764  ×  10−1050.21  5.857  ×  10−1050.21  5.913  ×  10−10
+44.97  3.430  ×  10−1045.47  5.453  ×  10−1045.47  5.068  ×  10−10
+39.99 3.165 × 10−1040.09 4.988 × 10−1040.09 4.806 ×  10−10
+34.98  2.912  ×  10−1035.36  4.620  ×  10−1035.36  4.611  ×  10−10
+30.03  2.657  ×  10−1030.03  4.200  ×  10−1030.03  4.096  ×  10−10
+27.03  2.522  ×  10−1025.33  3.767  ×  10−1025.33  3.754  ×  10−10
+24.97  2.431  ×  10−1020.00  3.548  ×  10−1020.60  3.584  ×  10−10
+20.00  2.201  ×  10−10
+16.02  2.155  ×  10−10
+slower  than  the  isolated  anion  [36].  While,  in  the  case  of  LiFAP,
+the  cation  transport  number  is  larger,  hence,  lithium  ions  diffuse
+almost  at  the  same  speed  than  the  anion  in  these  media.  By  com-
+parison  tLi+calculated  for  LiTFSI  is  close  to  0.40  and  0.52  in  EC  and
+DMC,  respectively  [35].
+During  discharge  the  LiB,  the  Li+ions  migrate  and  diffuse
+through  the  electrolyte  to  the  cathode  where  they  recombine  with
+the  electrons,  whereas  anions  migrate  in  the  opposite  direction
+toward  the  anode.  However,  only  the  part  of  the  current  that  is
+Table 5
+Temperature
+ dependences  of  the  self-diffusion  coefﬁcients  D  of  the  different  ions  in
+1
+ mol  L−1LiFAP  in  EC/DMC  (50:50  wt%)  system  as  a  function  of  the  nucleus  observed
+by
+ PGSE-NMR  experiments.
+1  mol  L−1LiFAP  in  EC/DMC  (50:50  wt%)
+7Li  PGSE-NMR19F  PGSE-NMR31P  PGSE-NMR
+T  (◦C)  D  (m2s−1)  T  (◦C)  D  (m2s−1)  T  (◦C)  D  (m2s−1)
+85.04  5.703  ×  10−1080.36  5.633  ×  10−1080.36  5.102  ×  10−10
+79.98  5.286  ×  10−1075.07  5.138  ×  10−1075.07  4.658  ×  10−10
+74.95  4.906  ×  10−1070.29  4.914  ×  10−1070.29  4.634  ×  10−10
+69.94  4.191  ×  10−1064.95  4.513  ×  10−1064.95  3.897  ×  10−10
+64.95  4.276  ×  10−1060.22  4.180  ×  10−1060.22  3.931  ×  10−10
+60.00  3.770  ×  10−1054.87  3.771  ×  10−1054.87  3.415  ×  10−10
+54.98  3.595  ×  10−1050.21  3.493  ×  10−1050.21  3.247  ×  10−10
+50.00  3.079  ×  10−1045.47  3.156  ×  10−1045.47  3.137  ×  10−10
+44.97  2.953  ×  10−1040.09  2.882  ×  10−1040.09  2.537  ×  10−10
+39.99  2.482  ×  10−1035.36  2.544  ×  10−1035.36  2.495  ×  10−10
+34.98  2.414  ×  10−1030.03  2.321  ×  10−1030.03  2.155  ×  10−10
+30.03  1.967  ×  10−1025.33  1.995  ×  10−1025.33  2.089  ×  10−10
+24.97  1.960  ×  10−1021.20  1.860  ×  10−1020.60  1.876  ×  10−10
+20.00 1.586  ×  10−1020.60  1.960  ×  10−10
+17.02 1.605  ×  10−10
+15.02 1.567  ×  10−10
+102 P.  Porion  et  al.  /  Electrochimica  Acta  114 (2013) 95 – 104
+10-1010-9
+2.7 2.8 2.9 3.0 3.1 3.2 3.3 3.4 3.5  Li+7Li NMR self-diffusion
+  PF6-1 9F NMR self-diffusion
+  PF6-3 1P NMR self-diffusionSelf-diffusion coefficient  D   (m2/s)
+1000 / T   (K-1)LiPF6 1M / (EC/DMC )
+(a)
+10-1010-9
+2.7 2.8 2.9 3.0 3.1 3.2 3.3 3.4 3. 5Li+7Li NMR self-diffusion
+FAP-1 9F NMR self-diffusion
+FAP-3 1P NMR self-diffusionSelf-diffusion coefficient  D   (m2/s)
+1000 / T   (K-1)LiFAP 1M / (EC/DMC )
+(b)
+Fig.  7.  Temperature  dependences  on7Li,19F  and31P  nuclei  PGSE-NMR  self-diffusion  coefﬁcients  in  selected  electrolytes  based  on  1  mol  L−1of  LiX  salt  (a,  X  =  PF6−;  b,  X  =  FAP−)
+in
+ EC/DMC  (50:50  wt%).  The  solid  lines  represent  the  best  ﬁts  using  the  Arrhenius  law  with  parameters  reported  in  Table  6.
+carried by the Li+cations  perform  useful  work  (i.e.  the  electrons
+associated with  those  Li+ions  in  the  outer  circuit).  The  proportion
+of the current that  is  carried  by  a  particular  ion  is  relied  to  the
+transport  number  for  that  ion.  As  transport  number  for  Li+in  a  typ-
+ical  Li-ion cell  using  a  LiPF 6electrolyte  salt  is  between  0.35  and  0.40
+(here  0.38).  This  means  that  only  40%  of  the  total  current  within  the
+battery  is  from  the  lithium  ions  and  the  other  60%  from  the  PF6−
+anions.  These  considerations  applied  to  transport  properties  may
+lead to a  simplistic  approach,  the  lower  the  transport  number  Li+,
+the  greater  the  adverse  concentration  gradient  that  occurs,  caus-
+ing  concentration  polarization  in  the  same  way  as  a  concentration
+cell  which  then  absorbs  part  of  the  battery’s  energy  and  reduces
+its  performances.  However,  Dalinov  and  Notten  show  by  modeling
+that  in  the  very  early  stages  of  current  application  when  no  concen-
+tration  proﬁle  has  been  developed  yet,  the  transport  of  Li+ions  are
+solely  carried  by  the  migration  process  [37,38] .  Subsequently,  sig-
+niﬁcant  concentration  proﬁles  develop  in  time,  contributing  to  the
+diffusion.  Consequently,  for  fully  dissociated  salts,  the  diffusion  and
+migration  contribution  to  the  total  over-potential  were  exactly  bal-
+anced.  Their  results  show  clearly  that  the  contribution  of  migration
+increases strongly  when  the  degree  of  salt  dissociation  declines.
+These  results  clearly  show  that  migration  is  of  major  importance  in
+poorly  dissociated  electrolytes,  the  transference  number  of  Li-ions
+only  determines  the  instantaneous  voltage  drop.
+3.3.2. Effect  of  temperature  on  self-diffusion  coefﬁcient
+Firstly, according  to  Fig.  7,  it  clearly  appears  that  the  self-
+diffusion coefﬁcients of  lithium  cations  Li+are  quite  similar  within
+the  precision  of  the  PGSE-NMR  method  (i.e.  few  per  cent)  for
+both electrolytes  at  higher  temperature.  On  the  contrary,  the
+anions  self-diffusion  behaviors  are  notably  different:  for  LiPF 6-
+based  electrolyte,  across  the  entire  temperature  range  studied,  the
+self-diffusion  coefﬁcients  of  PF6−anions  are  always  1.6  greater  than
+that  of  Li+cations  (Fig.  7a);  whereas  for  LiFAP  based  electrolyte,  all
+ions  species  diffuse  at  the  same  rate  as  shown  in  Fig.  7b.Secondly, the inﬂuence of  the  temperature  on  the  self-diffusion
+coefﬁcients  was  then  quantiﬁed  by  Arrhenius  plots  and  the  exper-
+imental data was  ﬁtted  according  to:
+D(T)  =  D0exp/parenleftBig
+−Ea
+RT/parenrightBig
+(6)
+where  D0(m2s−1)  is  a  pre-exponential  factor,  Ea(kJ  mol−1)  is  the
+activation  energy  for  the  diffusion  process  and  R  is  the  molar  gas
+constant.  Best-ﬁt  values  are  reported  in  Table  6.
+According  to  Table  6,  it  appears  that  the  activation  energy  Eafor
+all  ionic  species  involved  in  the  LiFAP  electrolyte  are  30%  higher
+than  those  in  the  LiPF 6solution.  This  can  be  explained  by  the
+high  molar  mass  of  the  FAP−anion  due  to  CF2CF3groups,  which
+impacts  the  energy  of  activation  of  both  Fluorine  and  Phosphorus
+nucleus,  and  indirectly  as  a  result  of  anion–cation  interactions  of
+those  Li+.  Finally,  we  may  link  also  this  difference  on  these  activa-
+tion  energies  by  a  difference  on  the  resistance  to  viscous  ﬂow  due
+to  an  increase  of  the  van  der  Waals  forces  associated  to  the  substi-
+tution of  F  by  CF2CF3groups  by  substitution  PF6−anion  by  FAP−
+in  solution.
+3.3.3.  The  effective  ionic  radius
+According to  the  Stokes–Einstein  principle,  the  self-diffusion
+coefﬁcient  of  a  spherical  particle  in  solution  of  viscosity  /DC1  can  be
+represented  as:
+Di=kT
+6/EM/DC1ri,eff(7)
+where  Diis  the  self-diffusion  coefﬁcient,  k  is  the  Boltzmann  con-
+stant,  T  is  the  absolute  temperature,  /DC1  is  the  viscosity  of  the
+solution,  and  ri,effis  the  hydrodynamic  radius  of  molecule  species,
+i.  The  effective  radius  of  each  investigated  species  was  then
+evaluated  herein  (see  Fig.  8)  using  the  self-diffusion  coefﬁcient
+and  viscosity  measurements  (Figs.  2  and  7).  Herein,  the  calcu-
+lated  reffof  Li+in  both  electrolytes,  rLi,eff+=  (0.34  ±  0.02)  nm,  is
+Table  6
+Arrhenius
+ equation  parameters  (D0and  Ea)  for  the  self-diffusion  coefﬁcients  of  the  different  ions  in  selected  electrolytes  based  on  1  mol  L−1of  LiX  salt  (X  =  PF6−or  FAP−)  in
+EC/DMC
+ (50:50  wt%)  as  a  function  of  the  nucleus  observed  by  PGSE-NMR  experiments.  Where,  R2is  the  correlation  coefﬁcient  resulting  from  the  ﬁt  procedure.
+Sample  Ion,  NMR  nucleus  D0(m2s−1)  Ea(kJ  mol−1)  R2
+1 mol L−1LiPF 6in
+EC/DMC (50:50  wt%)Li+,7Li  NMR  4.662  ×  10−812.991  0.9989
+PF6−,19F  NMR  8.535  ×  10−813.390  0.9996
+PF6−,31P  NMR  3.890  ×  10−811.394  0.9727
+1 mol  L−1LiFAP  in
+EC/DMC
+ (50:50  wt%)Li+,7Li  NMR  1.353  ×  10−716.285  0.9928
+FAP−,19F  NMR  1.236  ×  10−715.809  0.9975
+FAP−,31P  NMR  7.430  ×  10−814.621  0.9871
+P.  Porion  et  al.  /  Electrochimica  Acta  114 (2013) 95 – 104 103
+Fig.  8.  Self-diffusion  coefﬁcients  of:  Li+cation  in  investigated  electrolytes  based
+on
+ 1  mol  L−1of  LiX  salt  (X  =  /trianglesolid,  PF6−or  /triangle,  FAP−)  in  EC/DMC  (50:50  wt%);  and  anion
+species:
+ /squaresolid,  PF6−;  /H17033,  FAP−,  where  ﬁlled  and  open  symbols  correspond  to  the  self-
+diffusion
+ coefﬁcients  obtained  using,  respectively19F  and31P  nuclei  PGSE-NMR  data,
+as
+ a function of (T//DC1)  ratio  according  to  Stokes–Einstein  principle  used  to  estimate
+the effective  radius  of  ions  in  solutions.  The  solid  lines  represent  the  best  ﬁts  using
+Eq.
+ (7).
+almost  four  times  larger  than  the  radius  of  naked  Li+(0.073  nm)
+[39].  Knowing  that  the  one-half  intramolecular  average  dis-
+tances  of  the  EC  and  DMC  molecules  are  close  to  0.290  and
+0.320  nm,  respectively  (see  Table  1),  it  is  then  possible  to  cal-
+culate  the  radius,  rcal., iof  a  Li+cation  solvated  by  a  ring  of
+EC  molecules  (rcal.,EC =  0.073  nm  +  0.290  nm  =  0.363  nm)  and  DMC
+molecules  (rcal.,DMC =  0.073  nm  +  0.320  nm  =  0.393  nm).  According
+to  the  mole  fraction  of  EC  and  DMC  in  the  solution,  it  is  then  possi-
+ble  to  calculate  an  average  of  radius  rcal.sol of  a  Li+cation  solvated
+in  EC/DMC  (50:50  wt%)  solution,  which  is  close  to  0.378  nm.  This
+rcal.,sol value  is  close  (e.g.  /Delta1r/reff<  10%)  to  that  calculated  using  the
+Stokes–Einstein  principle,  e.g.  rLi,eff+=  0.34  ±  0.02  nm  using  Eq.  (7).
+If  consider  that  each  Li+cation  is  preferentially  solvated  by  EC
+than  by  DMC  molecules,  even  under  high  concentration  of  DMC
+in  the  electrolyte,  as  reported  by  Xu  et  al.  [40],  the  retained  value
+is  rcal.,sol =  0.363  nm.  Interestingly,  the  rLi,eff+radius  for  both  elec-
+trolytes  is  close  to  the  radius  of  Li(EC) 4+species  calculated  by
+Matsuda  et  al.  as  close  to  0.370  nm  [41].  On  the  other  hand,  by  using
+the  same  methodology,  the  reffof  PF6−anion  is  estimated  as  close
+to  0.23  ±  0.03  nm,  which  is  quite  similar  to  the  radius  of  the  naked
+PF6−anion  (e.g.  0.265  nm,  see  Table  1),  as  well  as  that  reported  in  the
+literature  (0.255  nm)  [23],  for  example.  In  the  case  of  FAP−anion,
+the  reffwas  estimated  as  0.34  ±  0.02  nm.  This  value  is  in  range  of
+maximum  (e.g.  P-CF 2-CF 3)  and  minimum  (e.g.  P-F)  dimensions  of
+the  naked  FAP−anion  (0.38  nm,  see  Table  1),  in  agreement  with
+value  reported  in  the  literature  (0.377  nm)  [23].
+3.3.4.
+ Dissociation  degree  of  LiX  salt  (X  =  FAP  and  PF 6)
+From the  Nernst–Einstein  equation  (Eq.  (7)),  the  speciﬁc  con-
+ductivity  /ETXNMRcan  be  evaluated  using  the  diffusion  rates  of  cations
+and  anions.
+/ETXNMR=NAe2(D+−  D−)
+kT(8)
+where  /ETXNMR,  speciﬁc  conductivity  (S  m−1mol);  NA,  Avogadro  num-
+ber; e, elementary  charge;  D+,  cation  self-diffusion  coefﬁcient
+(m2s−1);  D−,  anion  self-diffusion  coefﬁcient  (m2s−1);  k,  Boltzmann
+constant;  T,  absolute  temperature  (K);  /ETXcond//ETXNMR,  dissociation
+degree.
+The  self-diffusion  coefﬁcients  obtained  by  PGSE-NMR  pointed  at
+a translational  motion  (self-diffusion)  of  the  NMR-sensitive  nuclei.
+Fig.  9.  Molar  conductivity  ratios  (/ETXcond//ETXNMR)  for  electrolytes  based  on  1  mol  L−1of
+LiX
+ salt  (X  =  /squaresolid,  PF6−or  /H17033,  FAP−)  in  EC/DMC  (50:50  wt%)  as  a  function  of  temperature
+at
+ 0.1 MPa.
+Thus,  the  /ETXNMR values  were  derived  from  the  assumption  that  all
+of the diffusing  species  detected  during  the  PGSE-NMR  measure-
+ment  contributed  to  the  molar  conductivity.  On  the  other  hand,  the
+/ETXcondvalues  (i.e.  the  direct  current:  d.c.,  conductivity)  were  based
+on  the  migration  of  the  charged  species  under  an  electric  ﬁeld.
+Hence,  the  Nernst–Einstein  equation  holds  only  if  species  involved
+in  diffusion  were  also  responsible  for  conduction.  In  the  presence
+of  neutral  ion  pairs,  the  /ETXNMR values  were  expected  to  differ  from
+those  determined  from  conductivity  (/ETXcond).
+The  strong  ion–ion  interactions  occurring  in  electrolyte  should
+affect  the  D  and  /ETX  values  by  separate  mechanisms.  The  calculated
+ionic  dissociation  degree  can  then  be  evaluated  using  the  measured
+results  of  molar  conductivity  as  ratios  (/ETXcond//ETXNMR)  for  selected
+electrolytes.  Fig.  9  summarizes  the  dissociation  degree  of  LiPF 6and
+LiFAP  in  the  selected  EC/DMC  (50:50  wt%)  mixture.  Fig.  9  shows,
+that  the  ionic  dissociation  degree  of  the  LiFAP  salt  this  mixture,
+which  is  close  to  0.52,  is  higher  than  that  calculated  in  the  case
+of LiPF 6salt  (e.g.  0.47).  This  higher  ionic  dissociation  degree  of  the
+LiFAP  than  of  LiPF 6in  the  selected  EC/DMC  (50:50  wt%)  mixture,
+can  be  then  explained  by  the  higher  delocalization  of  the  negative
+charge  in  FAP−anion  (see  Table  1)  and  steric  hindrance,  resulting  in
+relatively weaker  Li+-anion  Coulombic  interactions  which  reduce
+the  likelihood  of  ion  association  in  solution,  than  that  observed
+with  the  PF6−.  However,  Fig.  9  shows  also  that  the  dissociation
+of  LiFAP  in  the  solution  is  less  affected  by  a  temperature  varia-
+tion  than  the  LiPF 6,  as  its  ionic  dissociation  increases  strongly  with
+temperature.
+4.  Conclusions
+Herein, we have  investigated  the  volumetric  and  transport  prop-
+erties,  such  as  the  conductivity  (/ESC),  viscosity  (/DC1)  and  self-diffusion
+coefﬁcients  (D),  of  two  electrolytes  based  on  1  mol  L−1of  LiPF 6or
+LiFAP  salt  dissolved  in  a  binary  mixture  of  EC/DMC  (50:50  wt%),
+as  a  function  of  temperature  from  20  to  70◦C  at  0.1  MPa.  Firstly,
+we  showed  that  the  viscosity  of  the  two  electrolytes  is  basically
+the  same,  while  the  density  and  the  conductivity  data  of  the  elec-
+trolyte  based  on  the  LiPF 6are  lower  and  higher  that  those  reported
+for  the  LiFAP  solution,  respectively.  These  properties  differences
+can  be  associated  by  the  increase  of  the  van  der  Waals  forces
+and  of  the  steric  effect  of  the  structure  caused  by  the  substi-
+tution  of  three  ﬂuorine  atoms  by  three  (CF2CF3)  groups  from
+PF6−to  FAP−anions.  Secondly,  we  demonstrated  by  using  the
+PGSE-NMR, that  the  self-diffusion  of  the  lithium  cation  is  quite
+similar  in  both  electrolytes  and  close  to  that  of  FAP−anions,  but
+104 P.  Porion  et  al.  /  Electrochimica  Acta  114 (2013) 95 – 104
+1.6  times  smaller  than  that  of  PF6−anions.  Additionally,  the  trans-
+port  number  of  lithium  tLi+,  effective  radius  of  solvated  Li+and
+of  PF6−and  FAP−anions,  and  the  degree  of  dissociation  of  these
+lithium  salts  in  EC/DMC  (50:50  wt%)  solution  were  then  inves-
+tigated  through  Stokes–Einstein  and  Nernst–Einstein  equations,
+respectively.  Based  on  which,  we  have  demonstrated  that  the  cal-
+culated  effective  radius  of  solvated  Li+is  higher  than  the  radius  of
+naked  Li+,  demonstrating  again  that  the  Li+is  solvated  by  a  ring  of
+solvent  molecules  in  solution.  While  both  anions  have  a  calculated
+effective  radius  close  to  those  reported  in  the  case  of  the  naked
+anions.  Furthermore,  by  using  the  Nernst–Einstein  equation,  we
+observed  a  higher  ionic  dissociation  degree  of  the  LiFAP  than  of
+LiPF 6in  the  selected  EC/DMC  (50:50  wt%)  mixture,  which  can  be
+then  explained  by  the  higher  delocalization  of  the  negative  charge
+in  FAP−anion  and  steric  hindrance,  resulting  in  relatively  weaker
+Li+-anion  Coulombic  interactions  which  reduce  the  likelihood  of  ion
+association  in  solution,  than  that  observed  with  the  PF6−.  In  other
+words,  we showed herein  that  the  differences  between  LiFAP  than
+LiPF 6electrolytes,  cannot  be  explained  by  using  solely  the  viscosity
+and conductivity measurements  or  the  Walden  classiﬁcation,  but
+could  be  associated  to  a  difference  on  the  self-diffusion  coefﬁcients
+of ions, on  their  transport  numbers,  and  on  the  salt  dissociation
+in  solution.  We  can  therefore  conclude  that  the  transport  numbers
+and the dissociation  degree  of  ions  in  solutions  clearly  demonstrate
+the  conﬂicting  nature  of  the  requirements  and  the  advantage  of  the
+well-balanced  transport  properties  (/ESC,  /DC1,  D)  of  electrolyte  based
+on  lithium  salt  to  enhance  its  performance  as  electrolyte  for  LiB
+applications.
+Acknowledgments
+Thanks to  SAFT  and  Région  Centre ,  France  for  their  ﬁnancial
+support through the  Y.R.D.  PhD  thesis.  The  DSX100  Bruker  spec-
+trometer  used  for  the  PGSE-NMR  study  was  purchased  thanks  to
+the  funding  allocated  by  the  Région  Centre ,  France.
+Appendix  A.  Supplementary  data
+Supplementary  data  associated  with  this  article  can  be  found,
+in  the  online  version,  at  http://dx.doi.org/10.1016/j.electacta.
+2013.10.015 .
+References
+[1]  J.M.  Tarascon,  M.  Armand,  Issues  and  challenges  facing  rechargeable  lithium
+batteries,  Nature  414  (2001)  359–367.
+[2] Z.  Chen,  W.Q.  Lu,  J.  Liu,  K.  Amine,  LiPF 6/LiBOB  blend  salt  electrolyte  for  high-
+power lithium-ion  batteries,  Electrochim.  Acta  51  (2006)  3322–3326.
+[3] D.  Aurbach,  Y.  Talyosef,  B.  Markovsky,  E.  Markevich,  E.  Zinigrad,  L.  Asraf,  S.J.
+Gnanaraj,  H.-J.  Kim,  Design  of  electrolyte  solutions  for  Li  and  Li-ion  batteries:
+a  review,  Electrochim.  Acta  50  (2004)  247–254.
+[4] H. Wang,  M.  Yoshio,  A.K.  Thapa,  H.  Nakamura,  From  symmetric  AC/AC  to  asym-
+metric  AC/graphite,  a  progress  in  electrochemical  capacitors,  J.  Power  Sources
+169  (2007)  375–380.
+[5]  S.A.  Freunberger,  Y.  Chen,  Z.  Peng,  J.M.  Grifﬁn,  L.J.  Hardwick,  F.  Bardé,  P.  Novak,
+P.G.  Bruce,  Reactions  in  the  rechargeable  lithium–O 2battery  with  alkyl  carbon-
+ate  electrolytes,  J.  Am.  Chem.  Soc.  133  (2011)  8040–8047.
+[6]  S.A.  Freunberger,  Y.  Chen,  N.E.  Drewett,  L.J.  Hardwick,  F.  Bardé,  P.G.  Bruce,  The
+lithium–oxygen  battery  with  ether-based  electrolytes,  Angew.  Chem.  50  (2011)
+8609–8613.
+[7] M. Dahbi,  F.  Ghamouss,  F.  Tran-Van,  D.  Lemordant,  M.  Anouti,  Comparative
+study  of  EC/DMC  LiTFSI  and  LiPF 6electrolytes  for  electrochemical  storage,  J.
+Power  Sources  196  (2011)  9743–9750.
+[8]  J.S.  Gnanaraj,  M.D.  Levi,  Y.  Gofer,  D.  Aurbach,  M.  Schmidt,  LiPF 3N(CF 2CF3)3:
+a  salt  for  rechargeable  lithium  ion  batteries,  J.  Electrochem.  Soc.  150  (2003)
+A445–A454.
+[9] D.  Aurbach,  B.  Markovsky,  A.  Schechter,  Y.  Ein-Eli,  H.  Cohen,  A  comparative
+study of  synthetic  graphite  and  Li  electrodes  in  electrolyte  solutions  based
+on ethylene  carbonate,  dimethyl  carbonate  mixtures,  J.  Electrochem.  Soc.  143
+(1996) 3809–3820.[10]  C.  Jung,  Electrochemical  absorption  effect  of  BF4  anion  salt  on  SEI  layer  forma-
+tion,  Solid State  Ionics  179  (2008)  1717–1720.
+[11]  M.C.  Smart,  B.V.  Ratnakumar,  L.D.  Whicanack,  K.A.  Smith,  S.  Santee,  F.J.  Puglia,
+R.  Gitzendanner,  Performance  demonstration  of  MCMB-LiNiCoO 2cells  contain-
+ing  electrolytes  designed  for  wide  operating  temperature  range,  ECS  Trans.  25
+(2010)  273–282.
+[12]  Patent  WO  00/21969,  Merck  KGaA,  Patent  WO  98/15562,  Merck  KGaA.
+[13] M.  Ue,  T.  Fujii,  Z.-B.  Zhou,  M.  Takeda,  S.  Kinoshita,  Electrochemical  properties
+of  Li[C nF2n+1BF3]  as  electrolyte  salts  for  lithium-ion  cells,  Solid  State  Ionics  177
+(2006)  323–331.
+[14]  K.  Zaghib,  P.  Charest,  A.  Guerﬁ,  J.  Shim,  M.  Perrier,  K.  Striebel,  Safe  Li-
+ion polymer  batteries  for HEV applications,  J.  Power  Sources  134  (2004)
+124–129.
+[15] S. Sylla,  J.Y.  Sanchez, M. Armand,  Electrochemical  study  and  crosslinked  POE-
+based polymer  electrolytes,  Electrochim.  Acta  37  (1992)  1699–1701.
+[16]  R.  Dennington, T. Keith, J. Millam,  GaussView,  Version  3.0,  Semichem  Inc.,
+Shawnee
+ Mission,  KS,  2000–2003.
+[17] R. Ahlrichs,  TURBOMOLE  User’s Manual, Version 5.7, COSMOlogic  GmbH  &  Co.
+KG,
+ Leverkusen,  Germany,  2004.
+[18]  N.  Ab  Manan,  C.  Hardacre,  J.  Jacquemin,  D.W.  Rooney,  T.G.A.  Youngs,  Evaluation
+of gas  solubility  prediction  in  ionic  liquids  using  COSMOthermX,  J.  Chem.  Eng.
+Data  54  (2009)  2005–2022.
+[19] M. Anouti, Y.R. Dougassa, C. Tessier,  L.  El  Ouatani,  J.  Jacquemin,  Low  pressure
+carbon
+ dioxide  solubility  in  pure  electrolyte  solvents  for  lithium-ion  batteries
+as  a  function  of  temperature.  Measurement  and  prediction,  J.  Chem.  Thermo-
+dyn.  50  (2012)  71–79.
+[20] Y.R. Dougassa, C. Tessier, L. El Ouatani,  M.  Anouti,  J.  Jacquemin,  Low  pressure
+carbon dioxide  solubility  in  lithium-ion  batteries  based  electrolytes  as  a  func-
+tion  of  temperature.  Measurement  and  prediction,  J.  Chem.  Thermodyn.  61
+(2013)  32–44.
+[21]  F.  Eckert,  A.  Klamt,  COSMOtherm  User’s  Manual:  Version  C2.1,  Release  01.08,
+COSMOlogic  GmbH  &  Co.  KG,  Leverkusen,  Germany,  2008.
+[22] K.  Xu,  Nonaqueous  liquid  electrolytes  for  lithium-based  rechargeable  batteries,
+Chem.  Rev.  104  (2004)  4303–4417.
+[23]  V.  Aravindan,  J.  Gnanaraj,  S.  Madhavi,  H.-K.  Liu,  Lithium-ion  conducting  elec-
+trolyte salts for lithium  batteries,  Chem.  Eur.  J.  17  (2011)  14326–14346.
+[24]  K.  Hayamizu,  Y.  Aihara,  Ion  and  solvent  diffusion  and  ion  conduction  of  PC-DEC
+and  PC-DME  binary  solvent  electrolytes  of  LiN(SO 2CF3)2,  Electrochim.  Acta  49
+(2004)  3397–3402.
+[25] D. Rooney,  J.  Jacquemin,  R.  Gardas,  Thermophysical  properties  of  ionic  liquids,
+Top. Curr.  Chem.  290  (2009)  185–212.
+[26]  C.A.  Angell,  Y.  Ansari,  Z.  Zhao,  Ionic  liquids:  past,  present,  and  future,  Faraday
+Discuss.  154  (2012)  9–27.
+[27] C. Schreiner, S.  Zugmann,  R.  Hartl,  H.J.  Gores,  Fractional  Walden  rule  for
+ionic  liquids: examples  from  recent  measurements  and  a  critique  of  the
+so-called  ideal  KCl  line  for  the  Walden  plot,  J.  Chem.  Eng.  Data  55  (2009)
+1784–1788.
+[28] M. Anouti, M.  Caillon-Caravanier,  Y.  Dridi,  H.  Galiano,  D.  Lemordant,  Synthesis
+and  characterization of  new  pyrrolidinium  based  protic  ionic  liquids.  Good  and
+superionic  liquids,  J.  Phys.  Chem.  B  112  (2008)  13335–13343.
+[29]  E.O.  Stejskal,  J.E.  Tanner,  Spin  diffusion  measurements:  spin  echoes  in  the  pres-
+ence of a  time-dependent  ﬁeld  gradient,  J.  Chem.  Phys.  42  (1965)  288–292.
+[30] J.E.  Tanner,  Use  of  the  stimulated  echo  in  NMR  diffusion  studies,  J.  Chem.  Phys.
+52  (1970)  2523–2526.
+[31]  P.T.  Callaghan,  Principles  of  Nuclear  Magnetic  Resonance  Microscopy,
+Clarendon  Press,  Oxford,  1991.
+[32] V.P.  Ananikov,  Characterization  of  molecular  systems  and  monitoring  of  chem-
+ical  reactions  in  ionic  liquids  by  nuclear  magnetic  resonance  spectroscopy,
+Chem. Rev.  111  (2011)  418–454.
+[33] A. Jerschow,  N.  Müller,  Suppression  of  convection  artifacts  in  stimulated-echo
+diffusion  experiments.  Double-stimulated-echo  experiments,  J.  Magn.  Reson.
+125 (1997)  372–375.
+[34] C.S.  Johnson  Jr.,  Diffusion  ordered  nuclear  magnetic  resonance  spectroscopy:
+principles and  applications,  Prog.  Nucl.  Magn.  Reson.  Spectrosc.  34  (1999)
+203–256.
+[35]  K.  Hayamizu,  Y.  Aihara,  S.  Arai,  C.G.  Martinez,  Pulse-gradient  spin-echo1H,
+7Li,  and19F  NMR  diffusion  and  ionic  conductivity  measurements  of  14  organic
+electrolytes containing LiN(SO 2CF3)2,  J.  Phys.  Chem.  B  103  (1999)  519–524.
+[36] L. Yang,  A.  Xiao,  B.L.  Lucht,  Investigation  of  solvation  in  lithium  ion  battery
+electrolytes  by  NMR  spectroscopy,  J.  Mol.  Liq.  154  (2010)  131–133.
+[37]  J.  Zhou,  D.  Danilov,  P.H.L.  Notten,  A  novel  method  for  the  in  situ  determination
+of concentration gradients  in  the  electrolyte  of  Li-ion  batteries,  Chem.  Eur.  J.  12
+(2006) 7125–7132.
+[38] D. Danilov,  P.H.L.  Notten,  Mathematical  modelling  of  ionic  transport  in  the
+electrolyte of  Li-ion  batteries,  Electrochim.  Acta  53  (2008)  5569–5578.
+[39] M. Ue,  Mobility  and  ionic  association  of  lithium  and  quaternary  ammonium
+salts in  propylene  carbonate  and  butyrolactone,  J.  Electrochem.  Soc.  141  (1994)
+3336–3342.
+[40]  K.  Xu,  A.  von  Cresce,  Li+-solvation  structure  directs  interphasial  processes  on
+graphitic  anodes,  J.  Electrochem.  Soc.  41  (2012)  187–193.
+[41] Y.  Matsuda,  H.  Nakashima,  M.  Morita,  Y.  Takasu,  Behavior  of  some  ions  in  mixed
+organic electrolytes  of  high  energy  density  batteries,  J.  Electrochem.  Soc.  128
+(1981) 2552–2556.

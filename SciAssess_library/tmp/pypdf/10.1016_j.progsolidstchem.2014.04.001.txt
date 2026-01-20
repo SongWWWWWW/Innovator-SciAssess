@@ -1,0 +1,1696 @@
+Electrolytes for lithium and lithium ion batteries: From synthesis of
+novel lithium borates and ionic liquids to development of novelmeasurement methods
+M. Amerellera, T. Schedlbauera, D. Moosbauerb, C. Schreinera, C. Stocka,F .W u d yb,
+S. Zugmannb, H. Hammerb, A. Maurerb, R.M. Gschwindd, H.-D. Wiemhöferc, M. Winterb,
+H.J. Goresa,b,*
+aInstitute of Physical Chemistry, University of Münster (Westfälische Wilhelms-Universität (WWU) Münster), MEET Battery Research Center,
+Corrensstraße 46, 48149 Münster, Germany
+bInstitute of Physical and Theoretical Chemistry, University of Regensburg, Universitätsstraße 31, 93040 Regensburg, Germany
+cInstitute of Inorganic and Analytical Chemistry, University of Münster (Westfälische Wilhelms-Universität (WWU) Münster), Corrensstraße 28-30 ,
+48149 Münster, Germany
+dInstitute of Organic Chemistry, University of Regensburg, Universitätsstraße 31, 93040 Regensburg, Germany
+Keywords:
+Lithium borates
+Lithium ion cells
+Fast impedance scanning electrochemicalquartz microbalanceLithium ion transference numbersAluminium corrosionLithium anodesabstract
+This review covers various aspects of electrolyte investigations. The ﬁrst section reports on synthesis and
+characterization of lithium salts and ionic liquids, including some unpublished recent work. The nextpart is devoted to transference number measurements of lithium ions. It contains recently published
+work and new results on this rarely investigated but important topic. Studies of anodic aluminum
+dissolution with our novel fast impedance scanning electrochemical quartz microbalance (FIS-EQCM)follow next. After a short introduction to the method, some recently published results are reviewed along
+with some yet unpublished material. We have also shown that the solubility of solids and gases in liquids
+can be measured with this equipment, including the solubility of lithium salts in ionic liquids. First re-sults of FIS-EQCM studies show that electroplating and corrosion of lithium and subsequent dissolution
+of the SEI can be studied as well. The last parts of this manuscript are dedicated to the investigation of
+miscellaneous topics that are of interest for studies of electrolytes for LIBs.
+/C2112014 Elsevier Ltd. All rights reserved.
+Contents
+1. Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ................................................. 0 0
+2. Synthesis of novel lithium borates and ionic liquids . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .................................... 0 0
+3. Physical properties of some DFOB based ionic liquids . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .................................... 0 0
+4. Transference number measurements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ............................................ 0 0
+4.1. Potentiostatic polarization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ....................... 0 0
+4.2. Galvanostatic polarization . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ....................... 0 0
+4.3. Electromotive force method . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ....................... 0 0
+4.4. Pulsed field gradient nuclear magnetic resonance (pfg-NMR) measurements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ....................... 0 0
+4.5. Results . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ....................... 0 0
+5. FIS-EQCM-measurements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ................................................. 0 0
+5.1. Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ....................... 0 0
+5.2. Studies of anodic aluminum dissolution with the FIS-QCM . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ....................... 0 0
+*Corresponding author. Institute of Physical Chemistry, University of Münster
+(Westfälische Wilhelms-Universität (WWU) Münster), MEET Battery ResearchCenter, Corrensstraße 46, 48149 Münster, Germany.
+E-mail address: w.heitzer_h.j.gores@t-online.de (H.J. Gores).
+Contents lists available at ScienceDirect
+Progress in Solid State Chemistry
+journal homepage: www.elsevier.com/locate/pssc
+http://dx.doi.org/10.1016/j.progsolidstchem.2014.04.001
+0079-6786/ /C2112014 Elsevier Ltd. All rights reserved.Progress in Solid State Chemistry xxx (2014) 1 e18
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+5.3. Solubility measurements with the FIS-QCM . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ....................................... 0 0
+6. Investigations of lithium anodes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ..................... 0 0
+6.1. LiDFOB and LiPF 6ea comparison . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ....................................... 0 0
+6.2. SEI investigations in LiBOB and LiBF 4based electrolyte blends . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ........................... 0 0
+6.3. Corrosion studies of electroplated lithium metal by the electrochemical FIS-EQCM . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ...................... 0 0
+7. Miscellaneous . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ..................... 0 0
+8. Conclusion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ..................... 0 0
+Acknowledgments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .................................................. 0 0
+References . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .................................................. 0 0
+1. Introduction
+Better batteries with reduced cost and increased performance and
+lifetime are urgently needed for electric vehicles and stationary en-
+ergy storage systems. Lithium ion batteries (LIBs) for automotive and
+stationary application are the frontrunner for both applications
+regarding performance and commercial success; however, im-
+provements are still necessary [1e6]. Numerous possible improve-
+ments have been proposed [7e11]. Currently, even several types of
+batteries are considered for grid applications including sodium e
+sulfur batteries, redox- ﬂow batteries, and lithium ion batteries [12].
+The electrolyte is the key for the performance of a lithium ion
+cell[13]. Current LIB electrolytes contain solvents, typically a blend
+of organic carbonates, and at least one lithium salt, typically LiPF 6,
+and several additives [14e17]. Ionic liquids (ILs) or blends of ILs and
+solvents might be used as well [18].
+In the electrolyte, charge transport takes place by ions via
+migration and diffusion. The conductivity of the electrolyte de-
+termines the cell resistance and hence maximum power capability
+and generation of Joule ’s heat. To understand the charge transport
+in electrolytes, the charge fraction transported by cations and an-
+ions should be known. A measure for this ratio is the transference
+number. A high lithium ion transference number signi ﬁcantly re-
+duces the detrimental effects of concentration polarization in LIBs.
+Electrolytes are decomposed at the electrodes to form passiv-
+ating lithium ion conducting ﬁlms, e.g. the well-known but still
+poorly understood solid electrolyte interphase (SEI) [19,20] on
+graphite and lithium anodes or the decomposition products on
+high voltage cathodes. Aluminum current collectors are protected
+from anodic dissolution at high potentials by electrolyte decom-
+position products as well. To sum up, the electrolyte plays a crucial
+role for the performance of a LIB cell.
+2. Synthesis of novel lithium borates and ionic liquids
+The commonly used lithium salt for lithium ion cells, LiPF 6,o f f e r s
+well-balanced properties in terms of ionic mobility, dissociation, and
+conductivity [13,21] . However this salt has also several drawbacks,
+e.g. low thermal stabilityand high sensitivity towards hydrolysis even
+with traces of moisture, forming HF [13]. Fluoride forms highly
+insoluble lithium ﬂuoride (LiF) and HF prevents the use of cheap and
+environmentally benign cathode materials. LiBF 4surpasses LiPF 6in
+terms of thermal and hydrolytic stability and its BF/C0
+4anion shows the
+highest ion mobility in various non-aqueous systems among com-
+mon anions of useful lithium salts. However, this salt suffers from
+poor ion dissociation and resulting low ionic conductivity [13,21] .T h e
+two anions PF/C0
+6and BF/C04are both based on the Lewis acids PF 5and BF 3
+which may also initiate polymerization of solvents at elevated tem-
+peratures. Therefore, the search for new thermally more stable salts
+which shouldn ’t produce HF has been initiated and many new che-
+latoborates and some chelatophosphates have been synthesized and
+characterized at the University of Regensburg in the past [22e31].Table 1 shows some bis-chelatoborates which have been syn-
+thesized and studied. We investigated various effects including
+increasing ﬂuorination of the anion, the stability and yield of salts
+with 5- to 7-membered rings attached to boron, and various acids
+as starting materials for bis-chelatoborates [13].
+Numerous papers [32e38]related to the synthesis and behavior
+of lithium chelatoborates have been published since our ﬁrst paper
+in 1995. The most important development was the synthesis of
+lithium bis(oxalato)borate (LiBOB) [39e41], a salt that has been
+patented by Chemetall, Frankfurt. Due to the fact that no electrolyte
+salt performs as well-balanced as LiPF 6does up to now, some
+modi ﬁcations of the salts ’anions were done as well in order to
+improve the salts ’properties in particular [42e51].
+We and others [13] also tried to synthesize and investigate
+borate anions based on monodentate ligands instead of bidentate
+ligand despite their lower thermal stability [22]. During our
+research we synthesized and investigated many novel lithium salts
+[13] based on weakly coordinating anions (WCAs) [39,52,53] , some
+are shown in Table 1 . Due to their weakly coordinating anions, the
+lithium salts ’solubility in aprotic dipolar solvents was increased up
+to more than 1 mol kg/C01solvent. This is a consequence of the large
+anionic radius and the charge delocalization over the whole anion
+[13]. Despite of their large radii, WCAs lead to increased conduc-
+tivities due to reduced ion pair formation. Furthermore, the charge
+delocalization has a favorable effect on electrochemical stability,
+leading to higher oxidation potentials [13,24] . This follows e.g. from
+semi-empirical quantum-mechanical calculations which showed
+that the highest occupied molecule orbital (HOMO) energies and
+the oxidation potentials are correlated linearly [13,54,55] . However,
+with successive ﬂuorination of the anion ’s ligand, increasing hy-
+drolysis rate constants are observed, indicating an increasing ability
+of the more electron-withdrawing ﬂuorinated ligands to leave
+boron [56].
+Further electrolyte performance improvements were achieved
+by reducing the symmetry of the anion. Salts based on polyatomic
+anions of reduced symmetry are known to show higher solubility in
+many solvents than salts based on symmetrical ions [57]. The most
+prominent example is the di ﬂuoro(oxalato)borate (DFOB) anion.
+Various syntheses procedures for DFOB salts succeeded and are
+reported in literature [41,58 e61]. In one of the early reports, a
+successful DFOB preparation was achieved in a two-step process
+[60]. Starting with mixing LiBF 4and two equivalents lithium
+1,1,1,3,3,3-hexa ﬂuoroisopropanolate (LiOCH(CF 3)2), the precipita-
+tion of lithium ﬂuoride leads to BF 2½OCHðCF3Þ2/C138/C0
+2. Subsequent
+addition of oxalic acid results in the formation of the desired DFOB
+anion and hexa ﬂuoroisopropanol. However, 13% of BF/C0
+4remained
+unconverted in the product and some unexpected signals in1H
+NMR spectra indicated a low purity [58]. The following synthesis
+route via tetrachlorosilane (SiCl 4)[61] generated the product
+without any signals of impurities in1H and13C NMR spectra and the
+content of remaining BF/C0
+4was also quite low [58]. However, an
+unfavorable disadvantage of the SiCl 4route is the presence ofM. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 2
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+Table 1
+Previously synthesized borate and phosphate anions with two equal bisdentate ligands.
+Increasing ﬂuorination [22e24,26]
+5- to 7- rings [25,27]
+Acids as ligands [25,28 e31]M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 3
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+chloride impurities, which can barely be separated from the reac-
+tion mixture, especially when ILs are synthesized which cannot be
+recrystallized. Thus, another synthesis procedure [41] based on the
+reaction of BF 3etherate (BF 3$OEt 2) and lithiumoxalate (Li 2C2O4)
+avoids the contamination with chloride. Impurities and undesired
+side products can be removed by puri ﬁcation via extraction and
+recrystallization using dimethylcarbonate (DMC) as a solvent [41].
+Finally, a signi ﬁcantly less complex puri ﬁcation approach is needed
+for LiDFOB prepared by the reaction of LiBF 4with bis(trimethylsilyl)
+oxalate (Ox(SiMe 3)2), a method which was developed for high
+purity IL synthesis [59]. By using pure reactants, a smart and simple
+synthesis was found to avoid contamination by any disturbing
+impurities. The content of remaining BF/C0
+4and the side product
+BOB/C0is quite low (ca. 0.5% each), which does not affect the per-
+formance of LIB electrolytes. This procedure has also been used to
+synthesize several mixed substituted lithium salts with various
+borate based anions including mono and bidentate ligands shown
+inTable 2 .A comparative study of the hydrolysis of different borate anions
+showed an increasing rate constant in the sequence from LiBF 4over
+LiDFOB to LiBOB, re ﬂecting an easier splitting of B eO compared to
+BeF bonds. The hydrolysis of LiDFOB seems to be hindered by the
+ﬂuoride ligands due to its more hydrophobic character compared to
+LiBOB [56]. For the hydrolysis of LiDFOB in aqueous solution, we
+found by time-dependent19F NMR measurements that no free
+ﬂuoride or HF is produced. Hydrolysis of the DFOB anion in water
+gives mainly tetra ﬂuoroborate in equilibrium with H 3BO3and other
+mixed ﬂuoro-hydroxy-borate species [62,63] , see Fig. 1 .
+Furthermore, LiDFOB ful ﬁlls some crucial properties for appli-
+cation in lithium ion cells such as good solubility in carbonates,
+sufﬁcient high conductivity (see Fig. 2 ), high thermal stability, no
+anodic aluminum dissolution, and good SEI forming ability ongraphite [13,41,62] .Table 2
+Anions of mixed substituted ﬂuoroborates [59].
+Structure Anion acronym Average product distribution
+[DFOB]/C098e99% [DFOB]/C0, 0.5e1% [BOB]/C0, 0.5e1% [BF 4]/C0
+[DFMB]/C085e90% [DFMB]/C0,5e7% [BMB]/C0,5e7% [BF 4]/C0
+[BF 2(Ac) 2]/C017% [BF(Ac) 3]/C0, 46% [BF 2(Ac) 2]/C0, 32% [BF 3Ac]/C0, 5% [BF 4]/C0
+[BF 2(TFA) 2]/C015% [BF(TFA) 3]/C0, 57% [BF 2(TFA) 2]/C0, 27% [BF 3TFA]/C0, 1% [BF 4]/C0
+Fig. 1. Stack of all11B NMR spectra obtained during hydrolysis at room temperature
+over 24 h. The spectrum in the back is the starting point; the one in front is the end.The z-axis is not scaled. Figure from Ref. [62] with permission of Elsevier.
+Fig. 2. Temperature and concentration dependent conductivity of LiDFOB in EC/DEC
+(3:7, by mass), measured data ( ﬁlled squares) and calculated ﬁts (dashed lines), in 10 K
+temperature steps from 323 to 253 K, top to bottom, Figure from Ref. [62] with
+permission of Elsevier.M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 4
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+The reduction of symmetry is also known to cause a melting
+point drop of otherwise similar substances [63e66]. A correlation
+between low melting point and low symmetry is often observed for
+ionic liquids (ILs). The asymmetry is mostly introduced by bulky
+organic cations, but the anion can have the same effect [58,66] . For
+example, the highly symmetric tetraethylammonium tetra-
+ﬂuoroborate shows a signi ﬁcant melting point drop of around
+350 K when its anion BF/C0
+4is replaced by DFOB [58]. Since ILs could
+also be used as battery electrolytes instead of solvent-based sys-
+tems [13,67 e71], we also synthesized ILs with some anions with
+mixed ligands. Table 3 shows some ILs that were checked as po-
+tential electrolytes for electrochemical double layer capacitors.
+The previously mentioned synthesis route [59] has been espe-
+cially useful for the synthesis of ionic liquids because they cannot
+be easily puri ﬁed after synthesis, therefore pure reactants and clean
+reaction processes are a key factor for the preparation of ionic
+liquids with high purity [13,74] .3. Physical properties of some DFOB based ionic liquids
+High precision temperature-dependent viscosity and conduc-
+tivity data have been collected for several DFOB based ionic liquids,
+as shown in Table 4 .
+The correlation of conductivity and viscosity according to the
+Walden rule [75,76] was checked for several DFOB based ionic
+liquids. The Walden rule states:
+L0
+m,h¼C¼constant (1)
+L0
+mis the limiting molar conductivity and hthe pure solvent ’s
+viscosity. The fractional Walden rule [77e80]allows for deviations
+from this ideal case by introducing an exponent aand replacing L0
+m
+byLm.Lmis obtained by measuring the speci ﬁc conductivity kof an
+IL and its density rwhich is used to calculate the molar volume, Vm.
+Lm,ha¼C0¼constant (2)
+Lm¼k,Vm¼k,M
+r(3)
+logðLmÞ¼ logðC0Þþalog/C16
+h/C01/C17
+(4)
+The logarithm of this equation is a linear relationship with the
+exponent aas the slope and log( C0) as the graph ’s intercept. For
+examples with some ILs and a discussion of the so-called ideal KCl
+line for the Walden plot, see Ref. [76].
+The temperature dependency of the viscosity is usually not
+adequately described by the Arrhenius equation, but typically very
+well by the empirically found Vogel eFulcher eTammann (VFT)
+equation [81e84]:
+h¼h0,exp/C18B
+T/C0T0/C19
+(5)
+h0is the limiting viscosity at T/N,B¼D/C2T0aﬁtting parameter,
+and T0the ideal glass transition temperature. Dis a parameter that
+describes the “strength ”of a liquid according to Angell ’s fragility
+concept [75,78] . The fragility mgives information about the tem-
+perature dependency of the liquid ’s viscosity and is de ﬁned as the
+limiting slope in the plot of log( h) vs. Tg/Tat the glass transition
+temperature Tg:
+m¼0
+@dðlogðhÞÞ
+d/C16Tg
+T/C171
+AatT¼Tg (6)
+Higher fragility means a stronger change in viscosity near to the
+glass transition temperature. Further rearrangement and the
+assumption that the viscosity spans about 16 orders of magnitude
+between T/Nand Tgleads to the following relation of fragility and
+strength parameter D[75,85 e88]
+mz16þ590
+D(7)
+Vilgis [88] developed a useful interpretation of the strength
+parameter Dbased on the average coordination number z0of
+molecules in the liquid state and its variability Dz:
+D¼1
+4,/C16z0
+Dz/C172
+(8)
+Strong liquids with small mand large Dshow a small average
+coordination number of neighbored molecules in the liquid state.Table 3
+ILs and new electrolytes.
+Structure Reference
+[72]
+[30,73]
+[31]
+[30]
+[31]
+[30]
+[30]M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 5
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+Network forming glasses such as SiO 2or B 2O3are typical strong
+liquids with strong direct intermolecular interactions, having
+average values of z0around 3 e5[75]. They show a high resistance
+against structural change upon heating. Vice versa, weak liquids
+with high fragility have weaker, non-directional intermolecular
+interactions with a much higher variability Dzin their average
+number of neighbors. They show high ﬂuctuations in their non-
+organized dense packing and are much more susceptible for
+structural changes upon heating, i.e. they show high fragility. The
+lower limit of Dminz3.2 has been theoretically estimated from
+assumed values of z0z14 and Dzz4 corresponding with a
+maximum fragility of mz200 [85,88] .
+The strength parameter Dwas determined from corresponding
+VFT-ﬁts and shows small values between 3.2 and 5.4 for all inves-
+tigated RTILs. Hence, the DFOB ILs are very fragile. A decrease in
+fragility is observable by comparison with a more viscous DFOB-based IL.
+If the Walden rule holds true, the VFT equation can also be used
+for the temperature dependency of the speci ﬁc conductivity
+k:
+k¼k0,exp/C20/C0B0
+T/C0T0
+0/C21
+(9)where k0is the speci ﬁc conductivity at in ﬁnite temperature. As
+ioneion interaction is temperature dependent as well, temperature
+dependence of conductivity is affected by the resulting change of
+concentration of free ions with temperature [13]. The Walden rule
+implies that ion eion association is absent or very weak. However, it
+should be stated that this approximation is only very rarely
+fulﬁlled.
+The new DFOB-based compounds shown in Table 4 can be
+classi ﬁed as ionic liquids due to their quite low melting points,
+some even as room temperature ionic liquids (RTILs) according to
+differential scanning calorimetry measurements at 10 K min/C01.
+[TEA]þ, [Pyr 13]þand [Pyr 14]þbased DFOB ILs could be crystallized
+upon cooling while those of [EMIM]þand [BMIM]þshow a strong
+supercooling tendency. When heated again, the imidazolium ILs
+form a metastable solid phase ﬁrst that is converted into another
+more stable modi ﬁcation through an exothermic solid esolid phase
+transition before reaching their melting points. [TEA][DFOB] and
+[Pyr 13][DFOB] show this exothermic phase transition already dur-
+ing the cooling down process. [Pyr 1.2O1][DFOB] is the only RTIL that
+shows just a glass transition and no melting point.
+The combination of low symmetry 1,3-dialkylimidazolium cat-
+ions with the DFOB anion reduces the melting point only margin-
+ally compared to the corresponding BF/C0
+4salts. However, for
+pyrrolidinium-based salts the melting point decreases notably,
+especially for those with the cation [Pyr 14]þ[89]. All materials were
+colorless and despite their hydrophilic character, their water con-
+tent could be kept below 160 ppm and the halide impurities below
+50 ppm. All synthesized DFOB ILs exhibit high thermal stabilities
+with decomposition temperatures qdechigher than 250/C14C (TGA).
+The decomposition takes place in a two-step process for the tet-
+raethylammonium, pyrrolidinium, and imidazolium ILs. All
+measured densities are within the typical range of 1.2 g cm/C03to
+1.5 g cm/C03for many ILs [67].
+The conductivity of these pyrrolidinium based ILs is slightly
+higher than the average values of other pyrrolidinium based ILs,
+where conductivities in the range 1 mS cm/C01to 2 mS cm/C01were
+reported [68]. Despite of almost identically viscosities, [Pyr 1.2O1]
+[DFOB] reaches a higher conductivity value than [Pyr 14][DFOB] due
+to its ether-functionality in the side chain which reduces the ion e
+ion interaction [13]. Imidazolium based ILs are known for the
+highest conductivities among many ILs [67]. Among all these DFOB-
+based ILs, [EMIM][DFOB] has the highest conductivity due to its
+lowest viscosity.
+4. Transference number measurements
+Generally the characterization of a new electrolyte comprises
+the determination of bulk properties such as viscosity, conductivityTable 4
+Properties of DFOB based ionic liquids this work and Refs. [59,75,76] . Densities, conductivities, and viscosities are given for 25/C14C if not stated anything else.
+Acronym [EMIM]þ[BMIM]þ[TEA]þ[Pyr 13]þ[Pyr 14]þ[Pyr 1.2O1]þ
+Status RTIL RTIL IL IL RTIL RTIL
+u(H2O) 156 ,10/C06159,10/C06122,10/C0629,10/C0637,10/C0690,10/C06
+qdec//C14C 297 292 319 286 285 281
+qfus(qg)//C14C 21.2 ( /C065*) 5.8 ( /C066) 32.6 44.8 /C02.7 ( /C074.8)
+r/kg dm/C031.337 1.259 1.179ae 1.205 1.280
+k/mS cm/C016.6 2.9 e 9.4a2.4 2.7
+h/mPa s 61.9 97.9 ee 120.2 118.7
+D 3.26 /C60.02 3.94 /C60.01 4.25 /C60.01 e 5.34 /C60.13
+aMeasured at 40/C14C;u(H2O) is the mass fraction of water traces, qdecthe decomposition temperature, qfusmelting temperature, qgglass transition temperature, rdensity, k
+speci ﬁc conductivity, hviscosity, and DAngell ’s strength parameter.
+Table 5
+Lithium ion transference numbers of some lithium salts measured at 25/C14C.
+Salt Solvent c/mol kg/C01Method tþ Ref.
+LiBF 4 PC 0.68 PP 0.35 /C60.0062 *
+LiBF 4 PC 0.68 GP 0.29 /C60.038 *
+LiBF 4 PC 0.68 EMK 0.31 /C60.0013 *
+LiBF 4 EC/DEC (3/7) 0.10 PP 0.42 /C60.0076 *
+LiPF 6 EC/PC/DMC (2/1/4) 0.68 PP 0.39 /C60.024 [100]
+LiPF 6 EC/PC/DMC (2/1/4) 0.68 GP 0.38 /C60.025 [100,112]
+LiPF 6 EC/DEC (3/7) 0.68 PP 0.34 /C60.0053 [100]
+LiPF 6 EC/DEC (3/7) 1.0 GP 0.24 /C60.087 [100]
+LiPF 6 EC/DEC (3/7) 1.0 EMK 0.28 /C60.0030 [100]
+LiDFOB EC/DEC (3/7) 0.10 PP 0.38 /C60.0060 [100]
+LiDFOB EC/DEC (3/7) 0.10 GP 0.38 /C60.048 [100]
+LiDFOB EC/DEC (3/7) 0.68 GP 0.34 /C60.019 [101]
+LiDFOB EC/DEC (3/7) 1.0 GP 0.33 /C60.050 [100]
+LiDFOB EC/DEC (3/7) 1.0 EMK 0.35 /C60.0041 [100]
+LiDFOB EC/DEC (3/7) 0.051 NMR 0.441 /C60.0074 [100]
+LiDFOB EC/DEC (3/7) 0.102 NMR 0.442 /C60.0074 *
+LiDFOB EC/DEC (3/7) 0.304 NMR 0.443 /C60.0074 *
+LiDFOB EC/DEC (3/7) 0.491 NMR 0.448 /C60.0074 [100]
+LiDFOB EC/DEC (3/7) 0.701 NMR 0.451 /C60.0074 [100]
+LiDFOB EC/DEC (3/7) 0.831 NMR 0.456 /C60.0074 [100]
+LiDFOB EC/DEC (3/7) 0.928 NMR 0.460 /C60.0074 [100]
+*This work, unpublished data.M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 6
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+and mobility of electrolyte solutions, thermal and electrochemical
+stability and sometimes investigation of intrinsic processes such as
+ioneion and ion esolvent interactions [13,90 e93].
+A full characterization of a battery electrolyte including
+modeling of cell properties [13,94] requires the knowledge of the
+transference numbers of ions, as well. Concentration gradients of
+the salt built up during current ﬂow can result in precipitation of
+the dissolved salt at the anode and depletion at the cathode at high
+(discharge) currents. This may cause serious cell failure. A high
+lithium ion transference number signi ﬁcantly reduce the effects of
+concentration polarization [95]. The importance of lithium ion
+transference numbers for lithium ion battery electrolytes resulted
+in efforts to develop rapid and reliable measurement methods [96e
+99].
+Transference numbers for various electrolytes have been
+measured at various very pure electrolytes based on LiPF 6, LiBF 4,
+and LiDFOB dissolved in organic carbonates [100,101] . Values and
+ﬁgures for LiBF 4in propylene carbonate (PC) are published with this
+paper, see Table 5 . Various methods were used to compare their
+advantages and disadvantages and to gain a deeper insight in the
+concentration dependence of transference numbers. We used: thepotentiostatic polarization method [102] , the galvanostatic polari-
+zation method [103] , measurements of electromotive force [104]
+and measurement of diffusion coef ﬁcients via pfg-NMR [105,106] .
+Cell types and measurement techniques are described in detail in
+Refs. [62,100,101] .
+4.1. Potentiostatic polarization
+If a small constant potential is applied at two non-blocking
+electrodes with an electrolyte in between, the initial current de-
+creases until a steady state is reached. The current can be assigned
+to the cation current alone if no redox-reaction occurs from the
+anions. Taking varying electrode resistances into account the
+transference number can be calculated as [107]
+tþ¼IssðDV/C0I0R0Þ
+I0ðDV/C0IssRssÞ(10)
+where Issis the steady-state current, I0the initial current, DVthe
+applied potential, Rethe electrolyte resistance, and Rssand R0the
+electrode resistances after and before the polarization, respectively.
+The correction terms (IR-type) take the formation of an SEI into
+account.
+4.2. Galvanostatic polarization
+This method, introduced by Newman et al. [103] , combines
+three different measurements, including measurement of cell po-
+tential after galvanostatic polarization, diffusion coef ﬁcient, and
+concentration dependence of the cell potential measurements. The
+transference number is given by Ref. [108]
+tþ¼1/C0mFFcNﬃﬃﬃﬃﬃﬃﬃpDp
+4/C16
+dF
+dlnc/C17 (11)
+where mFis the slope of a plot of the cell potential at the time of
+current interruption obtained from DFvs.jt1=2
+iﬁts, where jis the
+current density and tithe polarization time, cNthe bulk concen-
+tration of the salt, Fthe Faraday constant, Dthe salt diffusion co-
+efﬁcient, and d F/dln cthe concentration dependence of the
+potential F.
+Diffusion coef ﬁcients Dare measured by the restricted diffusion
+method [109] . The diffusion coef ﬁcient is evaluated from the slopeof a plot of ln( F) vs. time that becomes linear for long times t>>L2/
+D. The corresponding slope mDof the linear relation is calculated as
+mD¼/C0p2D
+L2(12)
+where Lis the electrode distance.
+4.3. Electromotive force method
+The potential of a concentration cell with transference with
+molalities m2>m1in two connected half cells with the same redox
+reaction is given by Ref. [110]
+Etrans ¼/C02RT
+Ft/C0ln/C18m2g2
+m1g1/C19
+(13)
+where gis the mean activity coef ﬁcient, Rthe ideal gas constant, T
+the thermodynamic temperature, Fthe Faraday constant and t/C0the
+transference number of the anion.Fig. 3. Potential DFplotted vs. it1=2
+ifor 0.68 mol kg/C01LiBF 4in PC.
+Fig. 4. Chronoamperogram of 0.1 mol kg/C01LiBF 4in EC:DEC (3:7) with an applied
+voltage of 10 mV. I0indicates the initial current, Issthe steady state current; in the
+Nyquist plot (inset) the ﬁlled squares show the impedance spectrum before the po-
+larization experiment, the open squares after polarization.M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 7
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+If the activity coef ﬁcient is not available the potential of a cell
+without transference, i.e. with a salt bridge between the two half
+cells has to be determined [111] :
+E¼/C02RT
+Fln/C18m2g2
+m1g1/C19
+(14)
+The transference number of the anion can then be calculated by
+Ref.[104]
+t¼dEtrans
+dE(15)
+4.4. Pulsed ﬁeld gradient nuclear magnetic resonance (pfg-NMR)
+measurements
+Transference numbers can also be determined via self diffusion
+coefﬁcients of the cation Dþand the anion D/C0,b y :
+tþ¼Dþ
+DþþD/C0(16)
+In this form the calculation is only valid for very dilute solutions.
+However, electrolytes for lithium ion batteries contain high salt
+concentrations and are affected by ion association. Diffusion co-
+efﬁcients measured by NMR include the movement of free ions as
+well as that of ion pairs if the salt is not fully dissociated:
+DNMR
+þ ¼aDþþð1/C0aÞDpair (17)
+DNMR
+/C0 ¼aD/C0þð1/C0aÞDpair (18)
+Diffusion coef ﬁcients were determined by the pulsed ﬁeld
+gradient nuclear magnetic resonance (pfg-NMR) method with the
+BPLED pulse sequence (longitudinal eddy current delay with bi-
+polar gradient pulses stimulated echo) [105,106] .
+4.5. Results
+First, potentiostatic (PP) and galvanostatic polarization (GP)
+methods were veri ﬁed by comparison with literature data. The GP
+method matches the best with literature as demonstrated with a
+mixture of 0.68 mol kg/C01LiPF 6in EC:PC:DMC (2:1:4) and ameasured transference number of 0.38 /C60.025 (literature value:
+0.38 [112] ).
+Fig. 3 shows the plot of DFvs.it1=2
+ifor a 0.68 mol kg/C01LiBF 4in
+PC electrolyte for transference number calculation.
+The diffusion coef ﬁcient was determined as
+(2.02 $10/C010/C69.80$10/C013)m2s/C01and the concentration depen-
+dence of the potential as 0.0271 /C66.25$10/C04V with a resulting
+transference number of 0.29 /C60.038. Further transference number
+values can be found in Table 5 .
+Errors for the galvanostatic polarization method are higher than
+for other methods because it combines three different measure-
+ments. Therefore, the method is also quite time consuming. On the
+other side it is suitable for concentrated solutions and does not
+assume ideality of the solution in theory and thus this method
+should deliver more reliable values.
+As an example for the potentiostatic polarization method, the
+chronoamperogram and the impedance measurements for elec-
+trode resistance determination for a 0.1 mol kg/C01LiBF 4in EC:DEC
+(3:7) electrolyte is shown in Fig. 4 .
+Electrode resistances were determined from equivalent circuit
+ﬁtting in the form Re(R1CPE 1)(R2CPE 2), with R1þR2equal to R0or
+Rss, respectively. With the resulting resistances the transference
+number was calculated as 0.42 /C60.0076.
+This method is simple and fast but it was developed for binary
+and ideal solid electrolytes. From experimental data it can be seen
+that transference numbers measured by PP are slightly higher than
+measured with other methods.
+An example for the determination of transference numbers by
+emf measurements is shown in Fig. 5 for 0.6 mol kg/C01LiBF 4in PC.
+The cationic transference number is 0.31 /C60.0013.
+The deviation of the linear ﬁt at higher concentration differ-
+ences in the cell is already discussed in detail in the literature
+[111,113] . For the analysis, only the linear part was taken into ac-
+count. This method is usable for concentrated solutions but as-
+sumes a constant transference number over the whole
+concentration range. Obviously, the behavior is not linear and the
+deviation increases with increasing concentration.
+Transference numbers calculated from diffusion coef ﬁcients
+that are determined by NMR measurements have in general higher
+values than transference numbers determined by an electro-
+chemical method, see Table 4 . NMR spectroscopy measures all
+species in the solution with contributions from free ions and ion
+pairs as well. As shown in Refs. [100,101] , an electrolyte of LiDFOB in
+EC:DEC (3:7) contains a high amount of associated species, even atFig. 5. Plot of the emf with liquid junction vs. emf without liquid junction for LiBF 4in
+PC. Values were measured at the same concentration.
+Fig. 6. Typical bode plot for a Maxtek 1-inch quartz crystal. Impedance Zand phase
+shift 4are shown in air (A) and water (B).M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 8
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+low concentrations. In addition, the concentration dependence of
+transference numbers is contradicting to the results of electro-
+chemical measurements. Transference numbers obtained from
+NMR measurements increase with increasing concentration while
+tþvalues obtained i.e. from electrochemical methods are
+decreasing.
+The advantage of NMR measurements is that multicomponent
+and concentrated systems can be measured but the obtained values
+cannot be directly compared to values from electrochemical
+methods.
+Ion association plays an important role in concentrated solu-
+tions. As was shown in Refs. [100,114] from NMR measurements the
+radius of a solvated DFOB/C0anion in EC:DEC (3:7) increases with
+increasing salt concentration in the solution while the ionic radius
+of the Liþcation shows nearly no concentration dependence. With
+increasing concentration the solvent molecules in the solvent shell
+are replaced by anions, while the size of the cation including its
+solvation shell does not change. As a consequence the diffusion
+coefﬁcient of the anion decreases much stronger than the diffusion
+coefﬁcient of the cation and the calculated transference number
+increases with increasing concentration. Electrochemical methodsshow contradicting results, as shown in Refs. [100,115] . Addition-
+ally, it was shown [101] that the potential in concentrated solutions
+changes stronger with small concentration changes than in diluted
+systems causing concentration polarization.
+5. FIS-EQCM-measurements
+5.1. Introduction
+The current collectors aluminum (cathode) and copper (anode)
+are important parts of LIBs. If an electrolyte is corrosive for a current
+collector, it cannot be used in LIBs. A novel type of an electro-
+chemical quartz crystal microbalance was used to get information
+on corrosion of aluminum in various typical LIB-electrolytes.
+The fast impedance-scanning electrochemical quartz crystal
+microbalance (FIS-EQCM) is an advanced derivative of the well-
+known hybrid of standard QCM and electrochemical instrumenta-
+tion. The functional principle of the QCM is assumed to be known to
+the reader [116,117] .
+Standard principles such as the Sauerbrey equation [118] ,
+equation (19), allows conclusions to be made about changes of layer
+thicknesses and deposited or withdrawn mass eassuming rigidly
+deposited layers. Change of resonance frequency
+Dfcorrelates
+directly with the change of mass Dm.Sfis a constant re ﬂecting the
+mass sensitivity.Df¼/C0 SfDm (19)
+More advanced models such as developed by Kanazawa et al.
+[119] allow further interpretations of visco-dynamic parameters
+and more. Standard QCMs usually employ some kind of electronic
+oscillator circuits [120] which use a quartz crystal as frequency
+determining element. A frequency measuring device [121] will
+determine the frequency of the oscillation. These electronic oscil-
+lator circuits depend mostly on the electronic phase shift behavior
+of the quartz crystal. Fig. 6 shows that loading a quartz crystal with
+some water greatly reduces the dynamics of the phase shift
+behavior of the quartz crystal by comparing against an air-loaded
+behavior. Depending on the circuit used, the phase margin can
+become so small that the electronic oscillator will cease to work.
+Manual compensation techniques [122] can be found in numerous
+commercial oscillator-based QCM circuits. A variable capacitor in-
+troduces extra phase shift. The user must set this capacitor
+manually before starting a measurement. If the loading of a quartz
+crystal changes during an electrochemical deposition process there
+is a good possibility that a conventional oscillator circuit will stop to
+work during an ongoing experiment.
+Fig. 7. Waveform generator ’s (A) sinusoidal output is ﬁltered (B) and ampli ﬁed (C). It is
+applied to the capacitive voltage divider (D, Q), AC-coupled (E), and buffered (F). AfterRMS conversion (G), the signal is converted using an AD converter (H). The instrumentis controlled by a combination of microprocessor and programmable logic device (I). Itreceives commands from and transmits results to a computer (K) through USBconnection.
+Fig. 8. EQCM-measurement on Al equartz crystal with 1 M LiPF 6in EC:DEC (3:7). Top:
+CV with calculated mpe-values. Bottom: Change of series resonance frequency fs. Five
+subsequent cycles are shown with v¼5m Vs/C01.
+Fig. 9. EQCM-measurement on Al equartz crystal with 1 M LiTFA in EC:DEC (3:7). Top:
+CV with calculated mpe-values. Bottom: Change of series resonance frequency fs. Five
+subsequent cycles are shown with v¼5m Vs/C01.M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 9
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+Another approach to determine loading parameters of a quartz
+crystal is to use an electric impedance scanner or a network
+analyzer [123] such as the Solartron 1260. As no active oscillator
+circuits are involved, this passive method will always deliver a
+result. However, commercially available impedance scanners are
+very slow. The Solartron 1260 takes ten to twenty seconds [124] to
+take an entire and coarse spectrum. This is too slow for a lot of
+electrochemical applications.
+Our approach [124e126] was to use a fast impedance-scanning
+technique to overcome speed limitations of general impedance
+scanning and reliability issues of most oscillator circuits.
+Compared to general impedance scanning, the electrical
+equivalent circuit diagram of a quartz crystal [127] is well known
+and understood. The parameters change but not their amount or
+composition. Therefore, one can simplify the detection equipment
+quite a bit allowing for much higher speeds [124] . The major dif-
+ference is not to measure voltage and current signal as function of
+time in order to calculate the complex impedance value. Instead,
+we built a capacitive voltage divider as shown in Fig. 7 and
+measured the frequency-dependent amplitude response across the
+voltage divider. As the equivalent circuits of the instrument and thecrystal are well known, the amplitude information can be derived
+mathematically to calculate indirectly the impedance as well as
+parallel and series resonance frequencies [124] .
+5.2. Studies of anodic aluminum dissolution with the FIS-QCM
+The following sections discuss EQCM-measurements with two
+different aluminum electrodes. Commercially available aluminum
+plated quartzes are compared to modi ﬁed quartz crystals. For this,
+an aluminum foil is attached onto the quartz surface to get com-
+parable results with industrially used materials. The electro-
+chemical stability and anodic aluminum dissolution are
+investigated using various lithium salts dissolved in organic car-
+bonate solvents. Well-known lithium salts such as LiPF
+6and
+lithium tri ﬂuoroacetate (LiTFA) [128e130] are used to test both
+electrodes. Additionally, the modi ﬁed foil equartzes are used to
+investigate three different borate salts (LiBF 4, LiDFOB, and LiBOB).
+We tried also to get information on reaction species by using the
+FIS-EQCM and calculate mpe-values (equivalent weight change per
+mole of electrons) [104] . These results are not yet published.
+Fig. 8 shows the result of an EQCM-measurement using 1 M
+LiPF 6in EC/DEC (3:7) with an aluminum quartz crystal. The cyclicvoltammogram (top) shows ﬁve cycles. The initial cycle shows
+increasing currents at about 3.8 V vs. Li/Liþdue to electrolyte
+decomposition. The decomposition products build a passivation
+layer on the aluminum surface. Simultaneously, the series reso-
+nance frequency fs(bottom) starts to decrease indicating that mass
+is increasing on the quartz surface. Consecutive cycles show only
+minor frequency changes per cycle and lower currents due to
+passivation effects. However, the shape of the CVs does not match
+the typical behavior of LiPF 6on aluminum [131] . The calculated
+mpe-values for the ﬁrst cycle in Fig. 8 are too small and cannot be
+related to literature-known species which build a passivation layer.
+Fig. 9 shows an EQCM-experiment on an aluminum quartz
+crystal using 1 M LiTFA in EC:DEC (3:7). This salt is known to be
+highly corrosive to aluminum [128,132] . The measured current
+densities are much higher compared to the measurements with
+LiPF 6. Current increases at about 4.5 V during the ﬁrst cycle. The
+electrolyte starts to decompose [132,133] . At this point, fsis slightly
+decreasing, indicating an increase in mass. During the ﬁrst re-scan,
+both current and fsare strongly increasing. The aluminum surface
+of the quartz crystal starts to dissolve [134] . Finally, current and
+series resonance frequency drop at about 4.3 V vs. Li/Liþ. The
+aluminum as well as the underlying chrome layer are completely
+dissolved and the electrical contact is lost. Hence further scans do
+not show any current and frequency changes. The calculated mpe-
+values do not re ﬂect appropriate values for chemical reaction
+products.
+Both EQCM-measurements on aluminum quartz crystals differ
+highly from literature-known data. Obviously, the results cannot
+directly be compared with materials that are used in battery in-
+dustry. LiPF 6is forming a passivating layer on the quartz surface but
+several unknown reactions occur. In case of LiTFA, the aluminum
+and underlying chrome layer dissolve completely. The electrical
+contact gets lost and measurements cannot be continued. Further,
+calculated mpe-values are too low for both salts and cannot be
+explained by data from literature. To sum up, commercially avail-able aluminum quartz crystals cannot be used for reliable mea-
+surements to investigate the electrochemical behavior of
+aluminum with lithium-salts.
+To get comparable results with industrially used materials,
+pieces of aluminum foil were attached to a quartz crystal surface.
+This material is also used in commercially available LIBs. Choosing
+the right adhesive is critical in order to avoid high damping as the
+measurement signal gets smaller. The adhesive material which
+holds the aluminum foil on the quartz has to be sparsely dispensed
+Fig. 10. EQCM-measurement on Al foil equartz with 1 M LiPF 6in EC:DEC (3:7). Top: CV
+with calculated mpe-values. Bottom: Change of series resonance frequency fs. Five
+subsequent cycles are shown with v¼5m Vs/C01.
+Fig. 11. EQCM-measurement on Al foil equartz with 1 M LiTFA in EC:DEC (3:7). Top: CV
+with calculated mpe-values. Bottom: Change of series resonance frequency fs. Five
+subsequent cycles are shown with v¼5m Vs/C01.M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 10
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+at the center of the quartz. Further, the material has to be rigid and
+chemically inert to avoid parasitic oscillations and chemical re-
+actions. Following Bucur et al. [135] , we glued Al foils onto the
+quartz using Crystalbond 509 adhesive from Gatan Inc. This type of
+Al-sensor was then used for our corrosion studies [13,62,136 e138] .
+The additional foil on the quartz surface leads to an increase of the
+electrode surface and total thickness of the quartz crystal. Ac-
+cording to Sauerbrey ’s equation [118] , an increase of the quartz
+thickness leads to a decrease of the series resonance frequency.Measurements with foil equartzes show that fsis decreasing by
+about 0.44 MHz e5.54 MHz. Both factors determine also the cali-
+bration factor which was reduced from 246 Hz mg/C01[124] to about
+86.9 Hz mg/C01. This value was used for mpe-calculations. Figs. 10 and
+11show results of some EQCM-measurements with aluminum
+foilequartzes [136] .
+As shown in Fig. 10 , the LiPF 6electrolyte begins to decompose at
+about 3.50 V vs. Li/Liþ[131,139] which is 0.3 V lower compared to
+aluminum quartzes (see Fig. 8 ). With increasing potential, current
+isﬂattening and passivation is starting. The series resonance fre-
+quency fsis starting to decrease at this potential. Consecutive cycles
+show much lower currents close to zero and electrolyte decom-
+position begins at higher potentials around 5 V fsis decreasing in
+the following cycles even if the current signal is nearly zero. The
+passivation layer continues to grow on the aluminum surface.
+The calculated mpe-values are also much higher compared to
+the measurement in Fig. 8 . Initially, mpe-values are about
+37 g mol/C01. Surface analysis showed that LiOCH 3and carbonates
+like Li 2CO3[140] from solvent decomposition can be found within
+the passivation layer. At higher potentials, mpe-values of
+130 g mol/C01and more are reached. This indicates heavier species
+like Al(PF 6)3due to salt decomposition [133,141] . The mpe-values
+decrease afterwards. Species with lower masses like Al(OH) 3or
+AlF3[129,131,142,143] are possible reaction products.
+Fig. 11 shows the results of the EQCM-measurement of LiTFA on
+an aluminum foil equartz. The results differ completely from those
+shown in Fig. 9 . Electrolyte decomposition starts at 4.5 V vs. Li/Liþ.
+During the re-scan, current increases strongly and the aluminum
+foil is dissolving [130,131,133] . In the following cycles, current in-
+creases further at about 3.3 V. This so-called corrosion potential Epit
+indicates when pit corrosion starts again [140] . The series reso-
+nance frequency is mainly increasing during the re-scan until the
+potential reaches 2.9 V. Below this potential corrosion of aluminum
+stops completely.
+Calculated mpe-values are positive at the beginning with
+increasing potential. Adsorption processes take place on the
+aluminum surface [130,131,141,144] . At higher potentials and dur-
+ing the re-scan, the mpe-values are negative. The mass is
+decreasing. The desorption-rate is increasing and leads to the
+characteristic pit-corrosion [145] . Net loss of the whole process is
+about /C09 g mol/C01which can be correlated to Al3þ-ions.
+Fig. 12 shows EQCM-measurements on aluminum foil equartzes
+with three different borate salts: LiBF 4, LiDFOB, and LiBOB. All three
+salts passivate the aluminum surface similar to LiPF 6(see Fig. 10 ).
+Fig. 12. EQCM-measurements on Al foil equartzes with 1 M (A) LiBF 4, (B) LiDFOB, (C)
+LiBOB in EC:DEC (3:7). Top: CV with calculated mpe-values. Bottom: Change of seriesresonance frequency f
+s. Five subsequent cycles are shown with v¼5m Vs/C01.
+Fig. 13. Solubility measurement of potassium chloride in water at 25/C14C.M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 11
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+The electrochemical stability is increasing from 3.87 V (LiBF 4)t o
+3.95 V (LiDFOB) and 4.12 V (LiBOB). After electrolyte decomposi-
+tion, passivation of the aluminum surface is beginning and the
+series resonance frequency is decreasing.
+The calculated mpe-values for the ﬁrst cycles increase from
+LiBF 4to LiDFOB and LiBOB. In contrast to LiPF 6, LiBF 4shows no high
+mpe-values. Hence species like Al(BF 4)3cannot be responsible for
+the formation of the passive layer. Mainly low-mass species like
+AlF3[146,147] as well as Li 2CO3or LiOCH 3[134] are formed due to
+solvent decomposition. LiDFOB and LiBOB exhibit higher values
+than LiBF 4. Because of the oxalate groups of both salts, boron oxide
+(B2O3)[148] and lithium oxalates (Li 2C2O4) are formed, too. Espe-
+cially B eO-compounds contribute to a stable passivation layer
+[40,149,150] .
+To sum up, the FIS-EQCM is a useful tool for studies of the
+aluminum current collector. Suf ﬁce it to say here again that the
+method is very sensitive showing shifts of resonance frequency that
+are in the range up to 100 Hz for protective electrolytes and up to
+20,000 Hz for highly corrosive electrolytes. Studies for the other
+current collector copper are proceeding.
+5.3. Solubility measurements with the FIS-QCM
+The solubility of any compound in another compound is a
+parameter which is of great interest [151] regarding chemical
+processes like synthesis and puri ﬁcation processes [59], in biology
+[152,153] , or in medicine [154] . These values can be achieved and
+modeled from many theories, e.g. from theoretical chemistry
+[155,156] , calculations, or classical thermodynamics [157] . Never-
+theless, most of the experimental approaches to get valid solubility
+data make use of complex, fragile experimental procedures, which
+are sensitive to disturbances and errors [158] . In this section we
+review two recently developed methods based on the FIS-QCM.
+Solubility data of solids in liquids as well as gas solubility data in
+hyper-branched polymers [124] or adsorbents boiling at high
+temperatures can be obtained. Results from measurements of gas
+solubility data with a FIS-QCM are presented here for the ﬁrst time.
+Solubility of solids in liquids can be observed by measuring the
+resonance frequencies of a quartz resonator in contact to a liquid
+medium. Starting with a pure liquid solvent, the resonance fre-quency of a crystal eand especially the series resonance frequency
+eis changing with addition of a solvable compound to the liquid
+phase. By increasing the concentration of the added compound, the
+resonance frequency of the quartz resonator is changing due to
+changes in density and viscosity
+h. It is known from literature that
+density and especially the viscosity of liquid solutions are changing
+with the concentration of the dissolved species. This ﬁeld was
+covered by the work of Jones and Dole, Falkenhagen and Kaminsky,
+and others [159e163] . The change in resonance frequency Dfs
+depending on the viscosity hLand the density rLof the surrounding
+ﬂuid medium can be described by an equation which was published
+by Kanazawa et al. [119] , see equation (20):
+Df¼/C0 f2=3
+0ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+rLhL
+prQhQs
+(20)
+The parameters rQandmQdescribe density and shear modulus
+of the quartz. If the saturation concentration is reached in thesolution, further addition of a solid like potassium chloride does not
+affect the physical and rheological properties of the liquid any
+more. As a consequence, the resonance frequency of the does not
+change by adding further substance to the saturated solution [164] .
+The discontinuity in the behavior of resonance frequency with
+increasing salt concentration separates the collected data points
+into two groups. The ﬁrst is related to the non-saturated solution
+which can be ﬁtted with a polynomial function of second degree.
+The second part is the observed data for the saturated solution
+which can be described using a linear function. The saturation point
+is estimated by calculating the intersection point [164] , see Fig. 13 .
+Fig. 13 shows the molal concentration of potassium chloride
+mKClplotted versus the relative change of the resonance frequency
+f/f0. The solubility of potassium chloride at 25.000 /C60.020/C14Ci n
+water is estimated to be 4.8367 /C60.0028 mol kg/C01, in good
+agreement with the value observed by Kolker et al. [165] ,
+4.83 mol kg/C01at 25/C14C.
+For less viscous systems such as aqueous solutions of salts or
+salts in blends of organic solvents such as carbonates, the method
+based on the FIS-QCM device leads to very accurate values for
+solubility. Table 6 shows results of measurements with battery
+electrolytes [166] . Solubility data are given in molality m
+ðmol kg/C01
+solvent Þfor two non-aqueous systems obtained by the FIS-
+QCM method mS(QCM). The results are compared to solubility data
+obtained from conductivity measurements mS(conductivity).
+In contrast, common techniques for estimation of solubility data
+are based on subjective observation by eye [167,168] , if the satu-
+ration point is reached, or are based on ex situ analysis [169,170] .I n
+comparison to these methods, the measurement procedure pre-
+sented herein has many advantages including high resolution and
+sensitivity for changes in rheological properties caused by changes
+in concentration. This method is truly in-situ as no external analysismethods are required. The high data collection speed of the FIS-
+QCM enables to follow fast solution processes of easily soluble
+solids as well. A more detailed description of the entire procedure
+can be found elsewhere [164] .
+Table 6
+Solubility data for two battery electrolytes.
+Salt Solvent Q//C14C mSðQCM Þ=mol kg/C01
+solvent mSðconductivity Þ=mol kg/C01
+solvent
+LiDFOB EC/DEC (3:7) 25/C14C 1.850 /C60.026 1.835 /C60.027
+LiBF 4 EC:DEC (3:7) 25/C14C 2.8802 /C60.0032 2.80 /C60.28
+Fig. 14. Coulombic ef ﬁciencies of lithium deposition/dissolution experiments on
+copper substrate in 1 M LiPF 6in EC:DEC (3:7, by wt.) and 1 M LiDFOB in EC:DEC (3:7, by
+wt.). Figure from Ref. [170] with permission of Elsevier.M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 12
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+Measuring gas solubility of ionic liquids is another application
+which makes use of the FIS-QCM. This method is not yet known in
+literature.
+Liquids including ILs will behave like a rigid mass if a very thin
+ﬁlm is applied to the quartz crystal surface [171e173]. In this case
+Sauerbrey ’s equation [118] is valid to monitor added mass when gas
+is dissolved in the liquid with varying gas pressure.
+The authors investigated a system which was built from several
+layers of molecules. They identi ﬁed three different regions by
+investigation of friction forces and viscosity in comparison to liquid
+bulk viscosity. The ﬁrst region is in range of one to three molecular
+units and shows viscosities of solid compounds. If the thickness is
+increased up to ten molecular units, the fraction of liquids viscosity
+increases in the so-called transition section. In the region of
+thickness larger than ten layers of molecules, only liquid properties
+are obtainable.
+\The FIS-QCM method was used to answer the question if gas
+solubility of liquids can be measured reliably in a range of 10
+layers up to the decay length dof the shear wave [119] . Therefore,
+thin ﬁlms of ionic liquids with different thicknesses dlwere
+applied to the surface of quartz resonators by transferring a
+diluted solution of the ionic liquid in acetone onto the surface
+and evaporating the solvent [174] . The prepared liquid ﬁlms were
+in contact with pure carbon dioxide gas. The pressure was
+increased stepwise. With an increase in pressure, the amount of
+dissolved CO 2increased as well. In order to get valid information
+about the solution, the resonator was calibrated to take changes
+in pressure into account. The uncoated resonator was brought to
+an autoclave where the pressure of argon gas was increased
+stepwise. The change in resonance frequency with increasing
+pressure was calculated by ﬁtting a linear function to the
+measured data yielding a pressure sensitivity of
+Sp¼/C013.2 /C61.1 Hz bar/C01. In our measurements, a range for dl/
+dfrom 0.2 to 0.45 was identi ﬁed. In this range, the Henry coef-
+ﬁcient kHfor CO 2seems to be independent from dl/dand gas
+solubility measu rement is working reliably. Further, it is possible
+to measure gas solubilities in any liquid if density and viscosity
+are known. The mean value for kHfor the observed plateau re-
+sults in a Henry coef ﬁcient of 36.7 /C62.1 bar/C01for carbon dioxide
+in 1-ethyl-3-methylimidazolium bis(tri ﬂuoromethyl)sulfonyl
+imide at 25/C14C. This value is in good agreement with literature.
+Cadena et al. reported a value of 39.6 /C61.4 bar/C01[175] . For de-
+tails, see Ref. [166] .
+Comparing the procedure presented herein to common
+methods that are described in the book edited by Letcher [151] ,w e
+can observe several advantages. This method allows a strong
+reduction of the total measurement time from hours or days to
+minutes for one pressure plateau. In addition, the amount of ionic
+liquid can be decreased by about six orders of magnitude from
+several grams of to a few micrograms. As a consequence, costs of
+experiments can be lowered signi ﬁcantly. Further, this new method
+makes use of relative low pressure. To sum up: this new method
+gains in safety and decreases costs for equipment and resources.6. Investigations of lithium anodes
+Currently, the most promising battery systems regarding high
+theoretical speci ﬁc energy and high power are lithium ion batteries.
+However, rechargeable batteries using a lithium metal anode are
+still a promising alternative to rechargeable lithium ion batteries
+with graphite as anode material [176,177] . The theoretical speci ﬁc
+capacity of lithium is ten times larger (3860 mAh g/C01) than the
+theoretical speci ﬁc capacity of lithiated graphite (372 mAh g/C01)
+[13,21,178] . Furthermore, there are less or even no requirements for
+a current collector at the anode and no complicated slurry prepa-ration [13]. Unfortunately, the lithium metal technology suffers
+from low lithium cycling ef ﬁciency and a dendritic morphology of
+deposited lithium, resulting in tremendous safety problems
+[19,179,180] . When we started our investigations, nearly no recent
+papers on that topic were available. The situation has changed
+within a few years, suggesting that Li anodes are still alive, see
+Refs. [181e184]. By experiments that are discussed in this section,
+we tried to answer the question: “Can new salts such as LiDFOB
+revitalize lithium anodes for rechargeable batteries? ”Another
+question of interest was: “Is the novel equipment FIS-QCM a useful
+tool to study corrosion of lithium metal in various electrolytes? ”
+6.1. LiDFOB and LiPF
+6ea comparison
+The LiDFOB-based electrolyte (1 M LiDFOB in EC:DEC (3:7, by
+mass)) showed superior cycling behavior with CoulombicTable 7
+Overview of a selection of lithium plating/stripping experiments in various electrolyte systems.
+Electrolyte Metal substrate Current density/(mA cm/C02) Cut-off potential/Li disV vs. Li/LiþCycles Coulombic ef ﬁciency % Lit.
+1 M LiDFOB in EC:DEC (3:7, by wt.) Cu 0.1 1.5 500 w90e97 [185]
+PVdF-HFP/LiClO 4/EC/PC Ni 0.5 1.0 10 w80e90 [189]
+PEO/LiClO 4/PC Ni 0.5 1.0 10 w70e80 [189]
+PP13TFSI/0.4 M LiTFSI Ni 0.5 1.0 100 w60e70 [186]
+PP13TFSI/0.3 M LiTFSI Ni 0.05 0.2 156 (N eff) 94.2 ( Eav) [187]
+0.5 M Li(Tf) 2N/P 14(Tf) 2N Pt 1.0 e 375 w95e99 [188]
+0.5 LiFSI/C 3mpyrFSI Li 0.1 /C60.03 5000 e [183]
+Fig. 15. Coulombic ef ﬁciencies of lithium deposition/dissolution experiments on
+copper substrate with increasing dissolution current densities from 0.1 mA cm/C02to
+1m Ac m/C02(D-rate test) for 1 M LiDFOB in EC:DEC (3:7, by wt.), 1 M LiBOB þLiBF 4(1:3,
+by mole) in EC:DEC (3:7, by wt.), 1 M LiBOB þLiBF 4(1:2, by mole) in EC:DEC (3:7, by
+wt.), 1 M LiBOB þLiBF 4(1:1, by mole) in EC:DEC (3:7, by wt.), 0.5 M LiBOB in EC:DEC
+(3:7, by wt.), and 1 M LiBF 4in EC:DEC (3:7, by wt.). Figure from Ref. [191] with
+permission of Elsevier.M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 13
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+efﬁciencies >95% (see Fig. 14 ) compared to the LiPF 6-based elec-
+trolyte (1 M LiPF 6in EC:DEC (3:7, by mass)) for at least 500 cycles
+with almost no fading.
+Furthermore, we were able to show that the LiDFOB-based
+electrolyte creates a less resistive SEI than the LiPF 6-based elec-
+trolyte on lithium metal (AC impedance spectroscopy [185] ,). The
+built SEI in LiDFOB-based electrolytes consists of numerous boron
+oxalate compounds (Raman spectroscopy [185] ), in accordance
+with literature [41].
+The general discussion of electrolytes for the next generation
+secondary lithium metal based batteries is dominated by electro-
+lyte systems consisting of ionic liquids [67,68,183,186 e188], poly-
+mer electrolytes, and hybrid systems based on these electrolytes
+[189,190] .Table 7 [183,186 e189] gives a selection of currently
+published results related to lithium plating/stripping experiments
+on a metal substrate in lithium half cells in these electrolyte sys-
+tems. (Experiments were performed with LiDFOB, poly(vinylidene
+ﬂuoride) ehexaﬂuoropropylene (PVdF eHFP), LiClO 4, polyethylene
+oxide (PEO), N-methyl-N-propyl piperidinium (PP13), bis(tri-
+ﬂuormethanesulfonyl)imide (TFSI), N-methyl N-butyl pyrrolidi-
+nium bis(tri ﬂuormethanesulfonyl)amide (P 14(Tf) 2N), lithium
+bis(tri ﬂuormethanesulfonyl)amide (Li(Tf) 2N), lithium bis(-
+ﬂuorosulfonyl)imide (LiFSI), N-propyl-N-methyl pyrrolidinium
+bis(ﬂuorosulfonyl)imide (C 3mpyrFSI)) [186e190] . The effectivecycle number ( Neff), and averaged cycling ef ﬁciency ( Eav) are given
+for PP13TFSI/0.3 M LiTFSI [187] .
+However, as every research group uses its own electrochemical
+setup, comparison between performances of the electrolyte sys-
+tems has to be drawn very carefully. Nevertheless, our liquid
+LiDFOB-based electrolyte shows one of the best results regarding
+lithium plating/stripping experiments in this overview.
+6.2. SEI investigations in LiBOB and LiBF 4based electrolyte blends
+To gain a better understanding of the characteristics of the su-
+perior SEI which is built in LiDFOB-based electrolytes, we per-
+formed a comparative study of LiBOB and LiBF 4electrolyte blends
+and the single salt electrolytes LiBOB, LiBF 4, and LiDFOB in EC:DEC
+(3:7, by wt.) [191] . All of the tested blend electrolytes showed better
+cycling behavior than the pure LiBOB and LiDFOB electrolytes in the
+dissolution rate (D-rate) test (see Fig. 15 ).
+Furthermore, cycling performance of the blend electrolytes was
+improved with increasing LiBF 4content. It was found through AC
+impedance spectroscopy [191] and X-ray photoelectron spectros-
+copy (XPS) [191] that with increasing LiBF 4content the character-
+istics and the composition of the SEI of the blend electrolytes
+became more and more similar with the SEI of the LiDFOB-based
+electrolyte. Therefore, LiBOB/LiBF 4blend electrolytes could be
+also a promising liquid electrolyte system for secondary lithium
+metal based electrolytes as they show similar characteristics to the
+LiDFOB-based electrolyte.
+6.3. Corrosion studies of electroplated lithium metal by the
+electrochemical FIS-EQCM
+The corrosion behavior of deposited lithium on a metal sub-
+strate showed a completely different corrosion mechanism for the
+LiDFOB-based electrolyte (see Fig. 16 ) than for the LiPF 6-based
+electrolyte (see Fig. 17 ).
+Furthermore, the potential of the bare copper foil was ﬁrst
+reached after 86 h with the LiPF 6-based electrolyte and only after
+272 h with the LiDFOB-based electrolyte. The results of the novel
+corrosion experiment with the electrochemical fast impedance
+scanning quartz crystal microbalance (FIS-EQCM) are able to
+conﬁrm that the LiDFOB-based electrolyte not only creates a
+thinner SEI than the LiPF 6-based electrolyte. It can be also shown
+that the SEI growth during the corrosion process of deposited
+lithium is not as fast as with the LiPF 6-based electrolyte [192] . The
+observed mass decrease of the quartz sensor of the LiDFOB-based
+electrolyte is not smooth but contains a series of abrupt mass
+ﬂuctuations in contrast to that of the LiPF 6-based electrolyte (see
+Figs. 16 and 17 ). After each slow decrease of mass, a rather fast
+increase of mass is observed several times (see Fig. 16 ). The slow
+mass decrease can be attributed to a consolidation process of the
+SEI or to the partial dissolution of the SEI leaving ﬁnally lithium
+metal unprotected. Hence a fast ﬁlm formation sets in which leads
+to the observed fast mass increases.
+7. Miscellaneous
+In this section, some further related topics are brie ﬂy mentioned
+which have been addressed over the last years but which are a bit
+out of the main focus for this manuscript. During our studies we
+also discussed reference electrodes suitable for electrolytes for
+lithium ion cells. Generally, for such studies lithium pseudo-
+reference electrodes are used. However, a better and real refer-
+ence electrode of second kind should have a constant lithium ion
+concentration in the direct vicinity of the electrode and a potential
+most preferably within the electrochemical stability region of the
+Fig. 16. Time dependence of potential and attributed mass change during the OCP
+measurement after lithium was deposited on copper in 1 M LiDFOB in EC:DEC (3:7, by
+wt.). Figure from Ref. [192] .
+Fig. 17. Time dependence of potential and attributed mass change during the OCP
+measurement after lithium was deposited on copper in 1 M LiPF 6in EC:DEC (3:7, by
+wt.). Figure from Ref. [192] .M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 14
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+electrolyte to reduce corrosion effects. Finally, our choice was a
+Li2Sn5/Sn/lithium salt solution that is known to have the highest
+electrode potential at the lowest lithium content. The appertaining
+reversible redox-reaction at constant potential is:
+Li2Sn5#2L iþþ2e/C0þ5 Sn (21)
+It was prepared by plating lithium onto tin metal at 680 mV vs.
+Li/Liþduring 20 h. The process was studied chronoamperometri-
+cally. A constant potential of about 742 mV was observed in 1 M
+LiPF 6in PC which increased to about 745 mV over 8 days. In LiBOB
+solutions with the same solvent, the potential reached a maximum
+value of 742.5 e743.0 mV vs. Li/Liþand maintained a constant value
+of 741.0 e741.5 mV for 14 days. This value can be considered as the
+potential of this reference electrode. It is in accordance with a value
+reported by Winter et al. [193] .
+Another brie ﬂy addressed topic is related to semi-empirical
+quantum-mechanical calculations which can be useful to esti-
+mate the electrochemical stability of possible new lithium salts.
+Here, we extended these calculations that were already started in
+the 1990s. For a short summary see Ref. [13]. Estimations of ion eion
+interactions and ion solvent interactions are running.
+Further, we also worked on oxidation protection of copper foils
+used as current collectors for the LIB anodes. These foils are pro-
+tected from oxidation by adsorbed agents. The FIS-EQCM can be
+used to study thermodynamics and kinetics of adsorption. For
+studies on a protecting monomer (benzotriazole) and a polymer
+(poly(vinylimidazole)), see Refs. [194,195] .
+Finally, it is well known that the liquid range of electrolytes,
+especially towards the low temperature limit, determines the us-
+ability of LIBs under such conditions. Therefore, we measured
+phase diagrams of different electrolytes to determine their solidi-
+ﬁcations temperatures and melting points. For the determination of
+phase diagrams, a multichannel conductivity meter combined with
+a multichannel thermometer was developed [196e199] . Using a
+small and stable thermistor with very high accuracy in the sub-mKrange, small uncertainties were obtained over a large temperature
+range [199] . This makes the instrument also useful for determina-
+tion of other physicochemical properties such as heat capacities
+[125] . For studies of battery related materials including solutions
+and ionic liquids, see Refs. [197,200] .
+8. Conclusion
+Twelve years ago, Tarascon and Armand stated in the journal
+“Nature ”[201] :“Although the role of the electrolyte is often
+considered trivial, its choice is actually crucial .”. We agree with
+this view and hope that we have contributed to their progress with
+new measurement methods and new materials.
+Acknowledgments
+The authors gratefully acknowledge the ﬁnancial support of this
+work by the Deutsche Forschungsgemeinschaft as part of the
+research initiative PAK 177 “Funktionsmaterialien und Materi-
+alanalytik zu Lithium-Hochleistungsbatterien ”(grant numbers
+GO 1001-7-1, GO 1001-7-2, WI 2929/1-1, and WI 2929/5-1).
+References
+[1]Winter M, Brodd RJ. What are batteries, fuel cells, and supercapacitors?
+Chem Rev 2004;104:4245 e69.
+[2]Armand M, Tarascon JM. Building better batteries. Nature 2008;451:652 e7.
+[3]Choi NS, Chen ZH, Freunberger SA, Ji XL, Sun YK, Amine K, et al. Challenges
+facing lithium batteries and electrical double-layer capacitors. Angew ChemInt Ed 2012;51:9994 e10024 .[4]Goodenough JB, Kim Y. Challenges for rechargeable Li batteries. Chem Mater
+2010;22:587 e603.
+[5]Etacheri V, Marom R, Elazari R, Salitra G, Aurbach D. Challenges in the
+development of advanced Li-ion batteries: a review. Energy Environ Sci
+2011;4:3243 e62.
+[6]Lu LG, Han XB, Li JQ, Hua JF, Ouyang MG. A review on the key issues for
+lithium-ion battery management in electric vehicles. J Power Sources
+2013;226:272 e88.
+[7]Wagner R, Preschitschek N, Passerini S, Leker J, Winter M. Current research
+trends and prospects among the various materials and designs used in
+lithium-based batteries. J Appl Electrochem 2013;43:481 e96.
+[8]Bruce PG, Freunberger SA, Hardwick LJ, Tarascon JM. Li-O-2 and Li-S batteries
+with high energy storage. Nat Mater 2012;11:19 e29.
+[9]Palomares V, Serras P, Villaluenga I, Hueso KB, Carretero-Gonzalez J, Rojo T.
+Na-ion batteries, recent advances and present challenges to become low cost
+energy storage systems. Energy Environ Sci 2012;5:5884 e901.
+[10] Zhang SS. Liquid electrolyte lithium/sulfur battery: fundamental chemistry,
+problems, and solutions. J Power Sources 2013;231:153 e62.
+[11] Zhang SS. New insight into liquid electrolyte of rechargeable lithium/sulfur
+battery. Electrochim Acta 2013;97:226 e30.
+[12] Dunn B, Kamath H, Tarascon JM. Electrical energy storage for the grid: a
+battery of choices. Science 2011;334:928 e35.
+[13] Gores HJ, Barthel J, Zugmann S, Moosbauer D, Amereller M, Hartl R, et al.
+Liquid nonaqueous electrolytes. In: Daniel C, Besenhard J, editors. Handbook
+of battery materials. Weinheim, New York: Wiley VCH; 2011. pp. 525 e625.
+[14] Yoshio M, Brodd RJ, Kozawa A. Lithium-ion batteries: science and technol-
+ogies. New York: Springer Science þBusiness Media; 2009 .
+[15] Huggins RA. Advanced batteries: material science aspects. New York:
+Springer Science þBusiness Media; 2009 .
+[16] Nazri GA, Pistoia G. Lithium batteries: science and technology. New York:
+Springer Science þBusiness Media; 2003 .
+[17]
+Daniel C, Besenhard J. Handbook of battery materials. 2nd ed. Weinheim,
+New York: Wiley-VCH; 2011 .
+[18] Armand M, Endres F, MacFarlane DR, Ohno H, Scrosati B. Ionic-liquid ma-
+terials for the electrochemical challenges of the future. Nat Mater 2009;8:621e9.
+[19] Winter M. The solid electrolyte interphase ethe most important and the
+least understood solid electrolyte in rechargeable Li batteries. Z Phys Chem
+2009;223:1395 e406.
+[20] Balbuena PB, Wang Y. Lithium-ion batteries: solid-electrolyte interphase.
+London: Imperial College Press; 2004 .
+[21] Xu K. Nonaqueous liquid electrolytes for lithium-based rechargeable batte-
+ries. Chem Rev 2004;104:4303 e417.
+[22] Barthel J, Wühr M, Büstrich R, Gores HJ. New class of electrochemically and
+thermally stable lithium-salts for lithium battery electrolytes: 1. Synthesis
+and properties of lithium bis[1,2-benzenediolato(2-)-O,O ’]borate.
+J Electrochem Soc 1995;142:2527 e31.
+[23] Barthel J, Büstrich R, Carl E, Gores HJ. A new class of electrochemically and
+thermally stable lithium salts for lithium battery electrolytes: 2. Conductivity
+of lithium organoborates in dimethoxyethane and propylene carbonate.
+J Electrochem Soc 1996;143:3565 e71.
+[24] Barthel J, Büstrich R, Carl E, Gores HJ. A new class of electrochemically and
+thermally stable lithium salts for lithium battery electrolytes: 3. Synthesis
+and properties of some lithium organoborates. J Electrochem Soc 1996;143:3572 e5.
+[25] Barthel J, Büstrich R, Gores HJ, Schmidt M, Wühr M. A new class of elec-
+trochemically and thermally stable lithium salts for lithium battery elec-
+trolytes: 4. Investigations of the electrochemical oxidation of lithium
+organoborates. J Electrochem Soc 1997;144:3866 e70.
+[26] Eberwein M, Schmid A, Schmidt M, Zabel M, Burgemeister T, Barthel J, et al.
+Synthesis and electrochemical properties of some lithium chelatophos-
+phates. J Electrochem Soc 2003;150:A994 e9.
+[27] Barthel J, Schmid A, Gores HJ. A new class of electrochemically and thermally
+stable lithium salts for lithium battery electrolytes: V. Synthesis and prop-
+erties of lithium bis[2,3-pyridinediolato(2-)-O, O ’]borate. J Electrochem Soc
+2000;147:21 e4.
+[28] Barthel J, Schmidt M, Gores HJ. Lithium bis[5- ﬂuoro-2-olato-1-
+benzenesulfonato (2-)-O, O ’]borate(1-), a new anodically and cathodically sta-
+ble salt for electrolytes of lithium-ion cells. J Electrochem Soc 1998;145:L17 e20.
+[29] Bruglachner H, Jordan S, Schmidt M, Geissler W, Schwake A, Barthel J, et al.
+New electrolytes for electrochemical double layer capacitors: 1. Synthesisand electrochemical properties of 1-ethyl-3-methylimidazolium bis[1,2-
+oxalato(2-)-O,O ’]borate. J New Mater Electr Syst 2006;9:209 e20.
+[30] Jordan S. Synthese und Charakterisierung neuer Elektrolyte für Doppel-
+schichtkondensatoren. Regensburg: Dissertation; 2003
+.
+[31] Bruglachner H. Neue Elektrolyte für Doppelschichtkondensatoren. Regens-
+burg: Dissertation; 2004 .
+[32] Xu W, Angell CA. A fusible orthoborate lithium salt with high conductivity in
+solutions. Electrochem Solid State 2000;3:366 e8.
+[33] Handa M, Fukuda S, Sasaki Y, Usami K. Use of a chelate complex with boron
+as a lithium salt for lithium battery electrolytes. J Electrochem Soc 1997;144:
+L235 e7.
+[34] Sasaki Y, Handa M, Kurashima K, Tonuma T, Usami K. Application of lithium
+organoborate with salicylic ligand to lithium battery electrolyte.
+J Electrochem Soc 2001;148:A999 e1003 .M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 15
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+[35] Xu W, Shusterman AJ, Videa M, Velikov V, Marzke R, Angell CA. Structures of
+orthoborate anions and physical properties of their lithium salt nonaqueous
+solutions. J Electrochem Soc 2003;150:E74 e80.
+[36] Sasaki Y, Handa M, Sekiya S, Kurashima K, Usami K. Application to lithium
+battery electrolyte of lithium chelate compound with boron. J Power Sources
+2001;97:561 e5.
+[37] Xue ZM, Wu KN, Liu B, Chen CH. New lithium salts with croconato-
+complexes of boron for lithium battery electrolytes. J Power Sources
+2007;171:944 e7.
+[38] Xue ZM, Sun BB, Zhou W, Chen CH. A new lithium salt with dihydrox-
+ybenzene and lithium tetra ﬂuoroborate for lithium battery electrolytes.
+J Power Sources 2011;196:8710 e3.
+[39] Xu W, Angell CA. LiBOB and its derivatives eweakly coordinating anions,
+and the exceptional conductivity of their nonaqueous solutions. Electrochem
+Solid St 2001;4:E1 e4.
+[40] Xu K, Zhang SS, Jow TR, Xu W, Angell CA. LiBOB as salt for lithium-ion bat-
+teries ea possible solution for high temperature operation. Electrochem
+Solid State 2002;5:A26 e9.
+[41] Zhang SS. An unique lithium salt for the improved electrolyte of Li-ion
+battery. Electrochem Commun 2006;8:1423 e8.
+[42] Schmidt M, Heider U, Kuehner A, Oesten R, Jungnitz M, Ignat ’ev N, et al.
+Lithium ﬂuoroalkylphosphates: a new class of conducting salts for electro-
+lytes for high energy lithium-ion batteries. J Power Sources 2001;97:557 e60.
+[43] Aurbach D, Gnanaraj JS, Geissler W, Schmidt M. Vinylene carbonate and Li
+salicylatoborate as additives in LiPF 3(CF2CF3)3solutions for rechargeable Li-
+ion batteries. J Electrochem Soc 2004;151:A23 e30.
+[44] Gnanaraj JS, Levi MD, Gofer Y, Aurbach D, Schmidt M. LiPF 3(CF2CF3)3: a salt
+for rechargeable lithium ion batteries. J Electrochem Soc 2003;150:A445 e54.
+[45] Gnanaraj JS, Zinigrad E, Asraf L, Gottlieb HE, Sprecher M, Schmidt M, et al.
+A detailed investigation of the thermal reactions of LiPF 6solution in organic
+carbonates using ARC and DSC. J Electrochem Soc 2003;150:A1533 e7.
+[46] Gnanaraj JS, Zinigrad E, Asraf L, Sprecher M, Gottlieb HE, Geissler W, et al. On
+the use of LiPF 3(CF2CF3)3(LiFAP) solutions for Li-ion batteries. Electro-
+chemical and thermal studies. Electrochem Commun 2003;5:946 e51.
+[47] Gnanaraj JS, Zinigrad E, Levi MD, Aurbach D, Schmidt M. A comparison
+among LiPF 6, LiPF 3(CF2CF3)3(LiFAP), and LiN(SO 2CF2CF3)2(LiBETI) solutions:
+electrochemical and thermal studies. J Power Sources 2003;119:799 e804.
+[48] Xu MQ, Xiao A, Li WS, Lucht BL. Investigation of lithium tetra-
+ﬂuorooxalatophosphate as a lithium-ion battery electrolyte. Electrochem
+Solid State 2009;12:A155 e8.
+[49] Xiao A, Yang L, Lucht BL. Thermal reactions of LiPF 6with added LiBOB e
+electrolyte stabilization and generation of LiF 4OP. Electrochem Solid State
+2007;10:A241 e4.
+[50] Xu MQ, Xiao A, Li WS, Lucht BL. Investigation of lithium tetra-
+ﬂuorooxalatophosphate [LiPF 4(C2O4)] as a lithium-ion battery electrolyte for
+elevated temperature performance. J Electrochem Soc 2010;157:A115 e20.
+[51] MacFarlane DR, Forsyth M, Izgorodina EI, Abbott AP, Annat G, Fraser K. On
+the concept of ionicity in ionic liquids. Phys Chem Chem Phys 2009;11:
+4962 e7.
+[52] Krossing I, Raabe I. Noncoordinating anions efact or ﬁction? A survey of
+likely candidates. Angew Chem Int Ed 2004;43:2066 e90.
+[53] Krossing I, Reisinger A. Chemistry with weakly-coordinating ﬂuorinated
+alkoxyaluminate anions: gas phase cations in condensed phases? Coord
+Chem Rev 2006;250:2721 e44.
+[54] Yilmaz H, Yurtsever E, Toppare L. Correlation of anodic peak potentials with
+the semi-empirical orbital and homo energies of various vinyl compounds.
+J Electroanal Chem 1989;261:105 e12.
+[55] Gores HJ, Barthel JMG. Nonaqueous electrolyte-solutions enew materials for
+devices and processes based on recent applied-research. Pure Appl Chem1995;67:919 e30.
+[56] Amereller M, Multerer M, Schreiner C, Lodermeyer J, Schmid A, Barthel J,
+et al. Investigation of the hydrolysis of lithium bis[1,2-oxalato(2-)-O,O ’]
+borate (LiBOB) in water and acetonitrile by conductivity and NMR mea-
+surements in comparison to some other borates. J Chem Eng Data 2009;54:
+468e71.
+[57] Herzig T, Schreiner C, Bruglachner H, Jordan S, Sclunidt M, Gores HJ. Tem-
+perature and concentration dependence of conductivities of some new
+semichelatoborates in acetonitrile and comparison with other borates.
+J Chem Eng Data 2008;53:434 e8.
+[58] Herzig T, Schreiner C, Gerhard D, Wasserscheid P, Gores HJ. Characterisation
+and properties of new ionic liquids with the di ﬂuoromono[1,2-oxalato(2-
+)-O,O ’]borate anion. J Fluor Chem 2007;128:612 e8.
+[59] Schreiner C, Amereller M, Gores HJ. Chloride-free method to synthesise new
+ionic liquids with mixed borate anions. Chem Eur J 2009;15:2270 e2.
+[60] Tsujioka S, Takase H, Takahashi M, Sugimoto M, Koide M. European Patent
+A2 1195834; 2002.
+[61] Tsujioka S, Takase H, Takahashi M, Isono Y. European Patent A2 1308449;
+2003.
+[62] Zugmann S, Moosbauer D, Amereller M, Schreiner C, Wudy F, Schmitz R,
+et al. Electrochemical characterization of electrolytes for lithium-ion batte-
+ries based on lithium di ﬂuoromono(oxalato)borate. J Power Sources
+2011;196:1417 e24.
+[63] Schreiner C. Synthese und Charakterisierung neuer Ionischer Flüssigkeiten
+auf der Basis gemischter Fluoroborat-Anionen. Regensburg: Dissertation,
+2009 .[64] Zhou ZB, Matsumoto H, Tatsumi K. Cyclic quaternary ammonium ionic liq-
+uids with per ﬂuoroalkyltri ﬂuoroborates: synthesis, characterization, and
+properties. Chem Eur J 2006;12:2196 e212.
+[65] Ding MS, Xu K, Jow TR. Conductivity and viscosity of PC-DEC and PC-EC
+solutions of LiBOB. J Electrochem Soc 2005;152:A132 e40.
+[66] Xu K, Ding MS, Jow TR. Quaternary onium salts as nonaqueous electrolytes
+for electrochemical capacitors. J Electrochem Soc 2001;148:A267 e74.
+[67] Galinski M, Lewandowski A, Stepniak I. Ionic liquids as electrolytes. Elec-
+trochim Acta 2006;51:5567 e80.
+[68] Lewandowski A, Swiderska-Mocek A. Ionic liquids as electrolytes for Li-ion
+batteries ean overview of electrochemical studies. J Power Sources
+2009;194:601 e9.
+[69] Appetecchi GB, Montanino M, Balducci A, Lux SF, Winter M, Passerini S.
+Lithium insertion in graphite from ternary ionic liquid-lithium salt electro-
+lytes: I. Electrochemical characterization of the electrolytes. J Power Sources
+2009;192:599 e605.
+[70] Lux SF, Schmuck M, Appetecchi GB, Passerini S, Winter M, Balducci A.
+Lithium insertion in graphite from ternary ionic liquid-lithium salt electro-lytes: II. Evaluation of speci ﬁc capacity and cycling ef ﬁciency and stability at
+room temperature. J Power Sources 2009;192:606 e11.
+[71] Li J, Jeong S, Klöpsch R, Winter M, Passerini S. Improved electrochemical
+performance of LiMO
+2(M¼Mn, Ni, Co)-Li 2MnO 3cathode materials in ionic
+liquid-based electrolyte. J Power Sources 2013;239:490 e5.
+[72] Schwake A, Jordan S, Gores HJ, Schmidt M, Geissler W, Bruglachner H. New
+perﬂuorocarboxylates, conductive per ﬂuorocarboxylates with organic cation
+and electrolytes, e.g. for electrochemical double layer capacitor, are prepared
+from per ﬂuorocarboxylic ester and tertiary amine or heterocyclic phosphine.
+German Patent DE10354327 A1; 2005.
+[73] Moosbauer D, Jordan S, Wudy F, Zhang SS, Schmidt M, Gores HJ. Determi-
+nation of electrochemical windows of novel electrolytes for double layercapacitors by stepwise cyclic voltammetry experiments. Acta Chim Slov
+2009;56:218 e24.
+[74] Wasserscheid P, Welton T. Ionic liquids in synthesis. 2nd ed. Weinheim:
+Wiley VCH; 2007 .
+[75] Schreiner C, Zugmann S, Hartl R, Gores HJ. Temperature dependence of
+viscosity and speci ﬁc conductivity of ﬂuoroborate-based ionic liquids in light
+or the fractional Walden rule and Angell ’s fragility concept. J Chem Eng Data
+2010;55:4372 e7.
+[76] Schreiner C, Zugmann S, Hartl R, Gores HJ. Fractional Walden rule for ionic
+liquids: examples from recent measurements and a critique of the so-called
+ideal KCl line for the Walden plot. J Chem Eng Data 2010;55:1784 e8.
+[77] Robinson RA, Stokes RH. Electrolyte solutions. London: Butterworths; 1968 .
+[78] Xu W, Cooper EI, Angell CA. Ionic liquids: ion mobilities, glass temperatures,
+and fragilities. J Phys Chem B 2003;107:6170 e8.
+[79] Pugsley FA, Wetmore FEW. Molten salts eviscosity of silver nitrate. Can J
+Chem 1954;32:839 e41.
+[80] Frenkel J. Kinetic theory of liquids. Oxford: The Clarendon Press; 1946 .
+[81] Vogel H. Das Temperatur-Abhängigkeitsgesetz der Viskosität von Flüssig-
+keiten. Phys Zeit 1921;22:645 e6.
+[82] Fulcher GS. Analysis of recent measurements of the viscosity of glasses e
+reprint. J Am Ceram Soc 1992;75:1043 e59.
+[83] Tammann G, Hesse W. Die Abhängigkeit der Viskosität von der Temperatur
+bei unterkühlten Flüssigkeiten. Z Anorg Allg Chem 1926;156:245 e57.
+[84] Scherer GW. Editorial Comments on a paper by Gordon S. Fulcher. J Am
+Ceram Soc 1992;75:1060 e2.
+[85] Bohmer R, Ngai KL, Angell CA, Plazek DJ. Nonexponential relaxations in
+strong and fragile glass formers. J Chem Phys 1993;99:4201 e9.
+[86] Angell CA. Formation of glasses from liquids and biopolymers. Science
+1995;267:1924 e35.
+[87] Hodge IM. Strong and fragile liquids ea brief critique. J Non-Cryst Solids
+1996;202:164 e72.
+[88] Vilgis TA. Strong and fragile glasses ea powerful classi ﬁcation and its con-
+sequences. Phys Rev B 1993;47:2882 e5.
+[89] Forsyth S, Golding J, MacFarlane DR, Forsyth M. N-Methyl-N-alkylpyrrolidi-
+nium tetra ﬂuoroborate salts: ionic solvents and solid electrolytes. Electro-
+chim Acta 2001;46:1753 e7.
+[90] Gores HJ, Schweiger HG, Multerer M. Optimizing the conductivity of elec-
+trolytes for lithium ion-cells. In: Zhang SS, editor. Advanced materials and
+methods for lithium ion batteries. Trivandrum: Signpost; 2007. pp. 257 e78.
+[91] Nyman A, Behm M, Lindbergh G. Electrochemical characterisation and
+modelling of the mass transport phenomena in LiPF 6-EC-EMC electrolyte.
+Electrochim Acta 2008;53:6356 e65.
+[92] Petrowsky M, Frech R. Concentration dependence of ionic transport in dilute
+organic electrolyte solutions. J Phys Chem B 2008;112:8285 e90.
+[93] Newman J, Tomas-Alyea KE. Electrochemical systems. 3rd ed. Hoboken, New
+Jersey: John Wiley & Sons; 2004 .
+[94] Thomas KE, Darling RM, Newman J. Mathematical modeling of lithium bat-
+teries. In: Van Schalkwijk WA, Scrosati B, editors. Advances in lithium-ion
+batteries. New York: Kluwer Academic/Plenum Publishers; 2002. pp. 345 e
+92.
+[95] Scrosati B. Power sources for portable electronics and hybrid cars: lithium
+batteries and fuel cells. Chem Rec 2005;5:286 e97.
+[96] Ciosek M, Marcinek M, Zukowska G, Wieczorek W. Lithium transference
+number measurements and complex abilities in anion trapping
+triphenyloborane-poly(ethylene oxide) dimethyl ether-lithiumM. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 16
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+triﬂuoromethanesulfonate composite electrolyte. Electrochim Acta 2009;54:
+4487 e93.
+[97] Ghosh A, Wang CS, Ko ﬁnas P. Block copolymer solid battery electrolyte with
+high Li-ion transference number. J Electrochem Soc 2010;157:A846 e9.
+[98] Niedzicki L, Kasprzyk M, Kuziak K, Zukowska GZ, Armand M, Bukowska M,
+et al. Modern generation of polymer electrolytes based on lithium conduc-tive imidazole salts. J Power Sources 2009;192:612 e7.
+[99] Söderman O, Price WS, Schönhoff M, Topgaard D. NMR diffusometry applied
+to liquids. J Mol Liq 2010;156:38 e44.
+[100] Zugmann S, Fleischmann M, Amereller M, Gschwind RM, Wiemhofer HD,
+Gores HJ. Measurement of transference numbers for lithium ion electrolytes
+via four different methods, a comparative study. Electrochim Acta 2011;56:
+3926 e33.
+[101] Zugmann S, Fleischmann M, Amereller M, Gschwind RM, Winter M, Gores HJ.
+Salt diffusion coef ﬁcients, concentration dependence of cell potentials, and
+transference numbers of lithium di ﬂuoromono(oxalato)borate-based solu-
+tions. J Chem Eng Data 2011;56:4786 e9.
+[102] Bruce PG, Vincent CA. Steady-state current ﬂow in solid binary electrolyte
+cells. J Electroanal Chem 1987;225:1 e17.
+[103] Ma YP, Doyle M, Fuller TF, Doeff MM, Dejonghe LC, Newman J. The mea-
+surement of a complete set of transport-properties for a concentrated solid
+polymer electrolyte solution. J Electrochem Soc 1995;142:1859 e68.
+[104] Spiro M. Transference numbers. In: Weissberger A, Rossiter B, editors.
+Physical methods of chemistry: electrochemical methods. New York: Wiley-
+Interscience; 1971. pp. 205 e95.
+[105] Price WS. NMR diffusometry. In: Webb GA, editor. Modern magnetic reso-
+nance. Dordrecht: Springer; 2006. pp. 105 e11.
+[106] Johnson C, Dees D. Reference electrodes for solid polymer electrolytes. Proc
+Electrochem Soc 1994;94:225 e36.
+[107] Evans J, Vincent CA, Bruce PG. Electrochemical measurement of transference
+numbers in polymer electrolytes. Polymer 1987;28:2324 e8.
+[108] Hafezi H, Newman J. Veri ﬁcation and analysis of transference number
+measurements by the galvanostatic polarization method. J Electrochem Soc
+2000;147:3036 e42.
+[109] Thompson SD, Newman J. Differential diffusion-coef ﬁcients of sodium pol-
+ysul
+ﬁde melts. J Electrochem Soc 1989;136:3362 e9.
+[110] MacInnes DA, Beattie J. The free energy of dilution and the transference
+numbers of lithium chloride solutions. J Am Chem Soc 1920;42:1117 e28.
+[111] Basili A, Mussini PR, Mussini T, Rondinini S, Sala B, Vertova A. Transference
+numbers of alkali chlorides and characterization of salt bridges for use in
+methanol plus water mixed solvents. J Chem Eng Data 1999;44:1002 e8.
+[112] Valoen LO, Reimers JN. Transport properties of LiPF 6-based Li-ion battery
+electrolytes. J Electrochem Soc 2005;152:A882 e91.
+[113] Phang S, Stokes RH. Density, viscosity, conductance, and transference
+number of concentrated aqueous magnesium-chloride at 25/C14C. J Solut Chem
+1980;9:497 e505.
+[114] Cazzanelli E, Croce F, Appetecchi GB, Benevelli F, Mustarelli P. Liþsolvation in
+ethylene carbonate-propylene carbonate concentrated solutions: a
+comprehensive model. J Chem Phys 1997;107:5740 e7.
+[115] Zhao JS, Wang L, He XM, Wan CR, Jiang CY. Determination of lithium-ion
+transference numbers in LiPF 6-PC solutions based on electrochemical po-
+larization and NMR measurements. J Electrochem Soc 2008;155:A292 e6.
+[116] Deakin MR, Buttry DA. Electrochemical applications of the quartz crystal
+microbalance. Anal Chem 1989;61:A1147 e54.
+[117] Buttry DA, Ward MD. Measurement of interfacial processes at electrode
+surfaces with the electrochemical quartz crystal microbalance. Chem Rev
+1992;92:1355 e79.
+[118] Sauerbrey G. Verwendung von Schwingquarzen zur Wägung dünner
+Schichten und zur Mikrowägung. Z Phys 1959;155:206 e22.
+[119] Kanazawa KK, Gordon JG. Frequency of a quartz microbalance in contact
+with liquid. Anal Chem 1985;57:1770 e1.
+[120] Eichelbaum F, Borngräber R, Lucklum R, Hauptmann P, Rösler S. Oscillators
+for quartz-crystal-microbalance-sensors in liquids. Tech Mess 1998;65:434 e
+44.
+[121] Martin SJ, Spates JJ, Wessendorf KO, Schneider TW, Huber RJ. Resonator
+oscillator response to liquid loading. Anal Chem 1997;69:2050 e4.
+[122] Arnau A, Sogorb T, Jimenez Y. Circuit for continuous motional series resonant
+frequency and motional resistance monitoring of quartz crystal resonators
+by parallel capacitance compensation. Rev Sci Instrum 2002;73:2724 e37.
+[123] Kipling AL, Thompson M. Network analysis method applied to liquid-phase
+acoustic-wave sensors. Anal Chem 1990;62:1514 e9.
+[124] Wudy F, Multerer M, Stock C, Schmeer G, Gores HJ. Rapid impedance scan-
+ning QCM for electrochemical applications based on miniaturized hardware
+and high-performance curve ﬁtting. Electrochim Acta 2008;53:6568 e74.
+[125] Wudy F. Beiträge zur Entwicklung neuer physikalisch-chemischer Messin-
+strumente. Regensburg: Dissertation; 2009 .
+[126] Wudy F, Stock C, Gores HJ. Basics: measurement methods: electrochemical:
+quartz microbalance. In: Garche J, Dyer CK, Moseley P, Ogumi Z, Rand D,
+Scrosati B, editors. Encyclopedia of electrochemical power sources.
+Amsterdam: Elsevier; 2009. pp. 660 e72.
+[127] Van Dyke KS. The piezo-electric resonator and its equivalent network. Proc
+IRE 1928;16:742 e64.
+[128] Zhang SS, Jow TR. Aluminum corrosion in electrolyte of Li-ion battery.
+J Power Sources 2002;109:458 e64.[129] Morita M, Shibata T, Yoshimoto N, Ishikawa M. Anodic behavior of aluminum
+in organic solutions with different electrolytic salts for lithium ion batteries.
+Electrochim Acta 2002;47:2787 e93.
+[130] Nakajima T, Mori M, Gupta V, Ohzawa Y, Iwata H. Effect of ﬂuoride additives
+on the corrosion of aluminum for lithium ion batteries. Solid State Sci
+2002;4:1385 e94.
+[131] Zhang XY, Devine TM. Factors that in ﬂuence formation of AlF 3passive ﬁlm
+on aluminum in Li-ion battery electrolytes with LiPF 6. J Electrochem Soc
+2006;153:B375 e83.
+[132] Kamamura K, Umegaki T, Shiraishi S, Ohashi M, Takehara Z. Electrochemical
+behavior of Al current collector of rechargeable lithium batteries in pro-
+pylene carbonate with LiCF 3SO3, Li(CF 3SO2)2N, or Li(C 4F9SO2)(CF 3SO2)N.
+J Electrochem Soc 2002;149:A185 e94.
+[133] Choe HS, Carroll BG, Pasquariello DM, Abraham KM. Characterization of
+some polyacrylonitrile-based electrolytes. Chem Mater 1997;9:369 e79.
+[134] Song HK, Sung JH, Jung YH, Lee KH, Dao LH, Kim MH, et al. Electrochemical
+porosimetry. J Electrochem Soc 2004;151:E102 e9.
+[135] Bucur RV, Carlsson JO, Mecea VM. Quartz-crystal mass sensors with glued
+foil electrodes. Sens Actuat B Chem 1996;37:91 e5.
+[136] Moosbauer D. Electrochemical characterization of electrolytes and elec-
+trodes for lithium-ion-batteries: development of a new measurement
+method for electrochemical investigations on electrodes with the EQCM.
+Regensburg: Dissertation; 2010 .
+[137] Lex-Balducci A, Schmitz R, Schmitz RW, Amereller M, Moosbauer D, Gores
+HJ, et al. Lithium borates for lithium-ion battery electrolytes. In: ECS
+Transactions, 216th ECS Meeting Vienna, Austria 2009 vol. 25. pp. 13 e7.
+[138] Moosbauer D, Zugmann S, Amereller M, Gores HJ. Effect of ionic liquids as
+additives on lithium electrolytes: conductivity, electrochemical stability, and
+aluminum corrosion. J Chem Eng Data 2010;55:1794 e8.
+[139] Zhang XY, Devine TM. Identity of passive ﬁlm formed on aluminum in Li-ion
+battery electrolytes with LiPF 6. J Electrochem Soc 2006;153:B344 e51.
+[140] Krause L, Lamanna W, Summer ﬁeld J, Engle M, Korba G, Loch R, et al.
+Corrosion of aluminum at high voltages in non-aqueous electrolytes con-
+taining per ﬂuoroalkylsulfonyl imides; new lithium salts for lithium-ion cells.
+J Power Sources 1997;68:320 e5.
+[141] Yang H, Kwon K, Devine TM, Evans JW. Aluminum corrosion in lithium
+batteries ean investigation using the electrochemical quartz crystal mi-
+crobalance. J Electrochem Soc 2000;147:4399 e407.
+[142] Iwakura C, Fukumoto Y, Inoue H, Ohashi S, Kobayashi S, Tada H, et al.
+Electrochemical characterization of various metal foils as a current collector
+of positive electrode for rechargeable lithium batteries. J Power Sources
+1997;68:301 e3.
+[143] Kanamura K, Okagawa T, Takehara Z. Electrochemical oxidation of propylene
+carbonate (containing various salts) on aluminium electrodes. J Power
+Sources 1995;57:119 e23.
+[144] Peter L, Arai J, Akahoshi H. Impedance of a reaction involving two adsorbed
+intermediates: aluminum dissolution in non-aqueous lithium imide solu-tions. J Electroanal Chem 2000;482:125 e38.
+[145] Szklarska-Smialowska Z. Fitting corrosion of aluminum. Corros Sci 1999;41:
+1743 e67.
+[146] Whitehead AH, Schreiber M. Current collectors for positive electrodes of
+lithium-based batteries. J Electrochem Soc 2005;152:A2105 e13.
+[147] Wang XM, Yasukawa E, Mori S. Inhibition of anodic corrosion of aluminum
+cathode current collector on recharging in lithium imide electrolytes. Elec-trochim Acta 2000;45:2677 e84.
+[148] Markovsky B, Amalraj F, Gottlieb HE, Gofer Y, Martha SK, Aurbach D. On the
+electrochemical behavior of aluminum electrodes in nonaqueous electrolyte
+solutions of lithium salts. J Electrochem Soc 2010;157:A423 e9.
+[149] Braithwaite JW, Gonzales A, Nagasubramanian G, Lucero SJ, Peebles DE,
+Ohlhausen JA, et al. Corrosion of lithium-ion battery current collectors.
+J Electrochem Soc 1999;146:448 e56.
+[150] Zhang SS, Xu K, Jow TR. Study of LiBF
+4as an electrolyte salt for a Li-ion
+battery. J Electrochem Soc 2002;149:A586 e90.
+[151] Letcher TM. Development and applications in solubility. Cambridge: The
+Royal Society of Chemistry; 2007 .
+[152] Shalmashi A, Eliassi A. Solubility of L-( þ)-ascorbic acid in water, ethanol,
+methanol, propan-2-ol, acetone, acetonitrile, ethyl acetate, and tetrahydro-
+furan from (293 to 323) K. J Chem Eng Data 2008;53:1332 e4.
+[153] Shalmashi A, Eliassi A. Solubility of salicylic acid in water, ethanol, carbon
+tetrachloride, ethyl acetate, and xylene. J Chem Eng Data 2008;53:199 e200.
+[154] Lipinski CA, Lombardo F, Dominy BW, Feeney PJ. Experimental and
+computational approaches to estimate solubility and permeability in drug
+discovery and development settings. Adv Drug Deliv Rev 1997;23:3 e25.
+[155] Klamt A, Eckert F, Hornig M, Beck ME, Burger T. Prediction of aqueous sol-
+ubility of drugs and pesticides with COSMO-RS. J Comput Chem 2002;23:
+275e81.
+[156] Jaapar SZS, Morad NA, Iwai Y. Prediction of solubilities for ginger bioactive
+compounds in hot water by the COSMO-RS method. J Phys Conf Ser; 2013:
+423e32.
+[157] Wedler G. Lehrbuch der physikalischen Chemie. Weinheim: John Wiley &
+Sons; 1997 .
+[158] Patel A, Vaghasiya A, Gajera R, Baluja S. Solubility of 5-amino salicylic acid in
+different solvents at various temperatures. J Chem Eng Data 2010;55:1453 e
+5.M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 17
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001
+[159] Stokes RH, Mills R. Viscosity of electrolytes and related properties. Oxford:
+Pergamon Press; 1965 .
+[160] Krumgalz BS. Ionic-B coef ﬁcients of aqueous-solutions containing tetraal-
+kylammonium ions. J Phys Chem 1979;83:763 e5.
+[161] Kaminsky J. Dewey concept of an experience. Philos Phenomenol Res
+1957;17:316 e30.
+[162] Kaminsky M. Ion-solvent interaction and the viscosity of strong-electrolyte
+solutions. Discuss Faraday Soc; 1957:171 e9.
+[163] Kaminsky M. Untersuchungen Über die Wechselwirkung Ion-Lösungsmittel,
+insbesondere auf Grund von Viskositätsmessungen. Z Naturforsch A
+1957;12:424 e33.
+[164] Stock C, Moosbauer D, Zugmann S, Simbeck T, Amereller M, Gores HJ. A novel
+method for in situ measurement of solubility via impedance scanning quartzcrystal microbalance studies. Chem Commun 2011;47:6984 e6.
+[165] Kolker A, Depablo JJ. Thermodynamic modeling of concentrated multicom-
+ponent aqueous-electrolyte and nonelectrolyte solutions. Chem Eng Sci
+1995;50:1953 e9.
+[166] Stock C. Development of new methods for fast impedance scanning quartz
+microbalance measurements including optimization of electronics and pro-
+gramming. Münster: Dissertation; 2012 .
+[167] Pinho SP, Macedo EA. Experimental measurement and modelling of KBr
+solubility in water, methanol, ethanol, and its binary mixed solvents at
+different temperatures. J Chem Thermodyn 2002;34:337 e60.
+[168] Pinho SP, Macedo EA. Solubility of NaCl, NaBr, and KCI in water, methanol,
+ethanol, and their mixed solvents. J Chem Eng Data 2005;50:29 e32.
+[169] Granberg RA, Rasmuson AC. Solubility of paracetamol in pure solvents.
+J Chem Eng Data 1999;44:1391 e5.
+[170] Granberg RA, Rasmuson AC. Solubility of paracetamol in binary and ternary
+mixtures of water plus acetone plus toluene. J Chem Eng Data 2000;45:478 e83.
+[171] Thompson PA, Robbins MO. Shear- ﬂow near solids eepitaxial order and
+ﬂow boundary-conditions. Phys Rev A 1990;41:6830 e7.
+[172] Vanalsten J, Granick S. Molecular tribometry of ultrathin liquid- ﬁlms. Phys
+Rev Lett 1988;61:2570 e3.
+[173] Hu HW, Carson GA, Granick S. Relaxation-time of con ﬁned liquids under
+shear. Phys Rev Lett 1991;66:2758 e61.
+[174] Baltus RE, Culbertson BH, Dai S, Luo HM, DePaoli DW. Low-pressure solu-
+bility of carbon dioxide in room-temperature ionic liquids measured with a
+quartz crystal microbalance. J Phys Chem B 2004;108:721 e7.
+[175] Cadena C, Anthony JL, Shah JK, Morrow TI, Brennecke JF, Maginn EJ. Why is
+CO2so soluble in imidazolium-based ionic liquids? J Am Chem Soc 2004;126:
+5300 e8.
+[176] Sano H, Sakaebe H, Matsumoto H. Effect of organic additives on electro-
+chemical properties of Li anode in room temperature ionic liquid.
+J Electrochem Soc 2011;158:A316 e21.
+[177] Mogi R, Inaba M, Jeong SK, Iriyama Y, Abe T, Ogumi Z. Effects of some organic
+additives on lithium deposition in propylene carbonate. J Electrochem Soc
+2002;149:A1578 e83.
+[178] Ota H, Shima K, Ue M, Yamaki J. Effect of vinylene carbonate as additive to
+electrolyte for lithium metal anode. Electrochim Acta 2004;49:565 e72.
+[179] Aurbach D, Zinigrad E, Cohen Y, Teller H. A short review of failure mecha-
+nisms of lithium metal and lithiated graphite anodes in liquid electrolyte
+solutions. Solid State Ionics 2002;148:405 e16.
+[180] Besenhard JO, Winter M. Insertion reactions in advanced electrochemical
+energy storage. Pure Appl Chem 1998;70:603 e8.
+[181] Basile A, Bhatt AI, O ’Mullane AP. A combined scanning electron micrograph
+and electrochemical study of the effect of chemical interaction on the
+cyclability of lithium electrodes in an ionic liquid electrolyte. Aust J Chem
+2012;65:1534 e41.[182] Mayers MZ, Kaminski JW, Miller TF. Suppression of dendrite formation via
+pulse charging in rechargeable lithium metal batteries. J Phys Chem C
+2012;116:26214 e21.
+[183] Basile A, Hollenkamp AF, Bhatt AI, O ’Mullane AP. Extensive charge-discharge
+cycling of lithium metal electrodes achieved using ionic liquid electrolytes.
+Electrochem Commun 2013;27:69 e72.
+[184] Bhatt AI, Kao P, Best AS, Hollenkamp AF. Understanding the morphological
+changes of lithium surfaces during cycling in electrolyte solutions of lithium
+salts in an ionic liquid. J Electrochem Soc 2013;160:A1171 e80.
+[185] Schedlbauer T, Krüger S, Schmitz R, Schmitz RW, Schreiner C, Gores HJ, et al.
+Lithium di ﬂuoro(oxalato)borate: a promising salt for lithium metal based
+secondary batteries? Electrochim Acta 2013;92:102 e7.
+[186] Xu JQ, Yang J, NuLi Y, Wang JL, Zhang ZS. Additive-containing ionic liquid
+electrolytes for secondary lithium battery. J Power Sources 2006;160:621 e6.
+[187] Sakaebe H, Matsumoto H, Tatsumi K. Application of room temperature ionic
+liquids to Li batteries. Electrochim Acta 2007;53:1048 e54.
+[188] Howlett PC, MacFarlane DR, Hollenkamp AF. High lithium metal cycling ef-
+ﬁciency in a room-temperature ionic liquid. Electrochem Solid State 2004;7:
+A97e101.
+[189] Osaka T, Kitahara M, Uchida Y, Momma T, Nishimura K. Improved
+morphology of plated lithium in poly(vinylidene ﬂuoride) based electrolyte.
+J Power Sources 1999;81:734 e8.
+[190] Osaka T, Momma T. Lithium metal/polymer battery. J Power Sources
+2001;97:765 e7.
+[191] Schedlbauer T, Rodehorst UC, Schreiner C, Gores HJ, Winter M. Blends of
+lithium bis(oxalato)borate and lithium tetra ﬂuoroborate: useful substitutes
+for lithium di ﬂuoro(oxalato)borate in electrolytes for lithium metal based
+secondary batteries? Electrochim Acta 2013;107:26 e32.
+[192] Schedlbauer T, Hoffmann B, Krüger S, Gores HJ, Winter M. Results from a
+novel method for corrosion studies of electroplated lithium metal based onmeasurements with an impedance scanning electrochemical quartz crystal
+microbalance. Energies 2013;6:3481 e505.
+[193] Winter M, Besenhard JO. Electrochemical lithiation of tin and tin-based in-
+termetallics and composites. Electrochim Acta 1999;45:31 e50.
+[194] Simbeck T, Hammer MM, Thomaier S, Stock C, Riedl E, Gores HJ. Kinetics of
+adsorption of poly(vinylimidazole) (PVI) onto copper surfaces investigated
+by quartz crystal microbalance studies. J Solid State Electr 2012;16:3467 e72.
+[195] Simbeck T, Thomaier S, Stock C, Riedl E, Gores HJ. Measurement of adsorp-
+tion kinetics of benzotriazole on copper surfaces via impedance scanning
+quartz crystal microbalance studies. Electrochem Commun 2011;13:803 e5.
+[196] Schweiger HG, Multerer M, Gores HJ. Fast multichannel precision ther-
+mometer. IEEE Trans Instrum Meas 2007;56:2002 e9.
+[197] Schweiger HG, Wachter P, Simbeck T, Wudy F, Zugmann S, Gores HJ.
+Multichannel conductivity measurement equipment for ef ﬁcient thermal
+and conductive characterization of nonaqueous electrolytes and ionic liquids
+for lithium ion batteries. J Chem Eng Data 2010;55:1789 e93.
+[198] Wachter P, Schweiger HG, Wudy F, Gores HJ. Ef ﬁcient determination of
+crystallisation and melting points at low cooling and heating rates with
+novel computer controlled equipment. J Chem Thermodyn 2008;40:1542 e7.
+[199] Wudy FE, Moosbauer DJ, Multerer M, Schmeer G, Schweiger HG, Stock C,
+et al. Fast micro-Kelvin resolution thermometer based on NTC thermistors.
+J Chem Eng Data 2011;56:4823 e8.
+[200] Wachter P, Schreiner C, Schweiger FG, Gores HJ. Determination of phase
+transition points of ionic liquids by combination of thermal analysis andconductivity measurements at very low heating and cooling rates. J Chem
+Thermodyn 2010;42:900 e3.
+[201] Tarascon JM, Armand M. Issues and challenges facing rechargeable lithium
+batteries. Nature 2001;414:359 e67.M. Amereller et al. / Progress in Solid State Chemistry xxx (2014) 1 e18 18
+Please cite this article in press as: Amereller M, et al., Electrolytes for lithium and lithium ion batteries: From synthesis of novel lithium borates
+and ionic liquids to development of novel measurement methods, Progress in Solid State Chemistry (2014), http://dx.doi.org/10.1016/
+j.progsolidstchem.2014.04.001

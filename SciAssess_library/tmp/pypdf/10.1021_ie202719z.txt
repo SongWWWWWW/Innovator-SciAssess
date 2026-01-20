@@ -1,0 +1,581 @@
+An Overview of Mutual Solubility of Ionic Liquids and Water
+Predicted by COSMO-RS
+Teng Zhou,†Long Chen,†Yinmei Ye,†Lifang Chen,†Zhiwen Qi,†,*Hannsjo ̈rg Freund,‡
+and Kai Sundmacher‡,§
+†State Key Laboratory of Chemical Engineering, East China University of Science and Technology, 130 Meilong Road, Shanghai
+200237, China
+‡Max Planck Institute for Dynamics of Complex Technical Systems, Sandtorstrasse 1, 39106 Magdeburg, Germany
+§Process Systems Engineering, Otto-von-Guericke-University Magdeburg, Universita ̈tsplatz 2, 39106 Magdeburg, Germany
+*SSupporting Information
+ABSTRACT: To properly screen and use ionic liquids (ILs) as environmental-friendly solvents in chemical reactors and
+separation processes, the knowledge of their solubilities with water is essential. In the present work, mutual solubilities of 1500ILs (50 cations, 30 anions) with water at 298.15 K were predicted by using the conductor-like screening model for real solvents(COSMO-RS) as a thermodynamic model. On the basis of the COSMO-RS calculations, the in ﬂuence of the types of anion and
+cation, side chain modi ﬁcations and substituent groups on the mutual solubility with water was extensively analyzed. The data
+obtained can be used for the prescreening of ILs as solvent candidates. Moreover, to understand the intrinsic solubility behaviorin detail, di ﬀerent types of molecular interactions between ILs and water in solution were compared on the basis of the
+determination of multiple water −IL interaction energies from COSMO-RS computation. The results con ﬁrm that hydrogen
+bonding interactions between anions and water molecules have the dominant in ﬂuence on the solubility. Finally, for the purpose
+of fast solubility estimation and solvent selection, COSMO-RS derived molecular descriptors which indicate the strength ofanionic HB acceptors were calculated for typical anions and anion families.
+1. INTRODUCTION
+Ionic liquids (ILs) are molten salts that exist as liquids at or
+near room temperature. The ionic nature of these liquids results
+in many unique and attractive physical and chemical properties.The characteristics and app lications of ILs have been
+elaborately summarized in a number of excellent reviews.
+1−4
+With regard to potential applications in chemical processes,
+there is considerable interest in replacing conventional volatileorganic solvents by ILs in liquid −liquid extraction processes.
+5−9
+In particular, it has been found that ILs have a high capacity for
+separating organics,10−13metal ions,14or biofuels15from
+aqueous phases. Additionally, ILs are promising solventcandidates for intensifying chemical reactions that take place
+in the aqueous phase and/or use water as a reactant.
+16−18Even
+a small amount of water in ILs can dramatically change theirphysicochemical characteristics in mixtures.
+19−24Furthermore,
+the solubility of ILs in water is an essential property that has to
+be determined for evaluating their impact on the environment,
+health, and safety. The critical aspect here is that ILs can betoxic because they can accumulate in organisms due to theirhydrophobicity.
+25−28
+In conclusion, the knowledge of the mixing behavior between
+ILs and water is of great practical relevance for their potential
+use in future chemical processes. But up to now, experimentalphase equilibrium data and mutual solubilities of ILs with water
+are reported only for a very few ion combinations.
+29−39It is
+expected that, due to the very high number of possible cation −
+anion combinations, even on the long-term it will not bepossible to generate a complete experimental data basis for allbinary IL/water mixtures. For this reason, one has to make use
+of reliable theoretical models for predicting the solubility andphase behavior of IL-systems such as the conductor-likescreening model for real solvents (COSMO-RS). This modelis based on the quantum chemical description of individualmolecules. It only requires universal parameters and element-speciﬁc parameters. For this reason, COSMO-RS is a widely
+accepted tool for predicting the thermodynamic properties of
+ILs. For example, COSMO-RS was applied for the prediction of
+liquid−liquid equilibria and for solvent prescreening.
+9−11,40,41
+More recently, the solubility characteristics of biological
+macromolecules and polymers in ILs have also been modeledby COSMO-RS.
+42,43
+In the present work, the solubility for IL/water binary
+systems predicted by COSMO-RS is presented. The e ﬀects of
+the type of anion, the type of cation, and structural variations ofthe cation were studied systematically by means of extensive
+computational screening within the IL molecular structure
+space.
+2. THEORETICAL BASIS OF COSMO-RS
+COSMO-RS is a novel and fast methodology for predictingthermo-physical and chemical properties of ﬂuids and liquid
+mixtures based on unimolecular quantum chemical calculations.
+Received: November 23, 2011
+Revised: March 8, 2012
+Accepted: April 16, 2012
+Published: April 16, 2012Article
+pubs.acs.org/IECR
+© 2012 American Chemical Society 6256 dx.doi.org/10.1021/ie202719z |Ind. Eng. Chem. Res. 2012, 51, 6256 −6264
+Since the full description of the theory has been given
+elsewhere,44only the major features for understanding the
+analysis and discussion in the present work are highlighted
+here. There are two major steps in the COSMO-RS prediction
+procedure. In the ﬁrst step, the continuum solvation model
+COSMO is applied in order to simulate a virtual conductorenvironment for the molecule of interest. A screening charge
+density σ
+ion the nearby conductor is ultimately induced and
+obtained through the standard quantum chemical computation
+(usually DFT method). The 3D distribution of the screening
+charge density on the surface of each molecule xis converted
+into a surface composition function, namely the σ-proﬁle,
+Px(σ). In the second step, the statistical thermodynamics
+treatment of the molecular interactions is performed in the
+COSMOtherm program.45The interaction energies of the
+surface pairs are de ﬁned in terms of the screening charge
+densities σandσ′of the respective surface segments. Finally,
+the chemical potential of a surface segment, the so-called σ-
+potential, is calculated by
+∫ μσσ μ σ
+σσ σσ σ=− ′ ′
+−′ − ′ ′⎡
+⎣⎢
+⎤
+⎦⎥{
+}RT
+apa
+RT
+EE( ) l n () e x p [()
+(, ) (, ) ] ds
+effseff
+S
+misfit HB(1)
+where aeﬀrepresents the e ﬀective contact area and ps(σ) stands
+for the surface screening charge distribution of the whole
+system. The chemical potential of a compound is available from
+the integration of the σ-potential over the surface of the
+molecule. The capability of COSMO-RS to calculate the
+chemical potential of an arbitrary solute xin any pure or mixed
+solvent Sat variable temperature enables the prediction of
+thermodynamic properties such as the solubility.
+Figure 1 shows σ-proﬁles and COSMO-cavities of four
+representative compounds: water, acetone, chloroform, and
+hexane. Water has a very broad σ-proﬁle with two pronounced
+peaks around −0.016 e/Å2and +0.018 e/Å2resulting from thetwo polar hydrogen and lone-pairs of oxygen atom,
+respectively. The carbonyl oxygen of acetone results in itspeak at +0.013 e/Å
+2and the polar hydrogen of chloroform
+leads to the peak at −0.014 e/Å2. As for hexane, its distribution
+of charge densities is narrowed in the middle region due to thenonpolar character. Qualitatively, when the screening chargedensity goes beyond ±0.008 e/Å
+2, the molecule is polar enough
+to form a hydrogen-bond. The higher the charge density is, thestronger the HB acceptor (+) or HB donor ( −) will be. Based
+on the de ﬁnition of σ-proﬁle, there are two important σ-
+moments related to hydrogen bonds, namely HB_acc3 andHB_don3, representing the capability of a hydrogen bondacceptor and a hydrogen bond donor, respectively.
+46Because of
+the ionic characters of ILs, anions are strong HB acceptors butweak donors, and cations can act as strong HB donors but as
+weak acceptors.
+3. COMPUTATIONAL METHOD
+The solubility predictions were performed using the software
+package COSMOtherm (COSMOlogic GmbH & Co KG,Leverkusen, Germany).45The COSMO input ﬁles for water
+and most ILs were taken from the COSMO database. Theinput ﬁles of ILs not stored in this database were obtained from
+quantum chemical calculations performed on the DensityFunctional Theory (DFT) level using the program packageGaussian 3.0, utilizing the functional of BP (B88-VWN-P86)and basis set of TZVP.
+47To ensure an e ﬃcient computation,
+the eﬀect of di ﬀerent conformations was studied beforehand. In
+our calculation, all the stable conformations were consideredand weighted according to the Boltzmann distribution function,which is di ﬀerent from the usual treatment only considering the
+lowest-energy conformation.
+In COSMO-RS, the solubility is calculated from the
+diﬀerences between the chemical potentials of the solute in
+the solvent μ
+j(S)and in pure solute μj(P)(eq 2), where μj(S)is the
+inﬁnite dilution chemical potential of the solute jin the solvent
+S. The solubility thus computed is a zeroth order approx-imation.
+μμ=− − Δ xG
+RTlog ( ) [ max(0, ) ]
+/( ln(10))j jj 10SOL (P) (S)
+fus
+(2)
+To improve the accuracy of prediction, the solubility can be
+reﬁned iteratively, as expressed in eq 3
+μμ=− − Δ+xx G
+RTlog ( ) [ ( ) max(0, ) ]
+/( ln(10))jn
+jj jn
+10SOL( 1) (P) (S) SOL( )
+fus
+(3)
+In this work, all the solubility data were obtained using the
+iterative algorithm. But for better comparability of the e ﬀects of
+diﬀerent molecular interactions on solubilities, a noniterative
+mode was utilized. It should also be pointed out that, in theCOSMO-RS calculation, ILs are treated as electro-neutralmixtures of separated cations and anions with the molar ratioreﬂecting the stoichiometry of the IL. The mole fraction used in
+the calculations di ﬀers from the mole fraction normally de ﬁned
+in experiments, where the IL is treated as one compound.Therefore, COSMO-RS derived properties that depend on themole fraction de ﬁnition, such as solubilities, activity coe ﬃcients,
+and Henry constants, have to be converted to ensure the samereference standard as used for the experimental value. In this
+Figure 1. σ-Proﬁles and COSMO-cavities of representative com-
+pounds.46The blue color indicates a negative surface screening charge
+resulting from positive partial charges within the molecule. The redcolor indicates a positive surface charge and green symbolizes almost
+neutral charges.Industrial & Engineering Chemistry Research Article
+dx.doi.org/10.1021/ie202719z |Ind. Eng. Chem. Res. 2012, 51, 6256 −6264 6257
+work, the transition calculations were ultimately performed for
+all the predicted solubility data.
+4. RESULTS AND DISCUSSION
+4.1. Validation of COSMO-RS Predictions. It is quite
+diﬃcult to measure ILs solubilities in water and there are
+usually large di ﬀerences between the results of di ﬀerent
+researchers.29−31Nevertheless, the published experimentally
+determined water-in-IL solubilities were used to validate ourCOSMO-RS predictions. The cation set covers typical cationiccategories, like imidazolium, pyridinium, pyrrolidinium, andphosphonium. The anions include [PF
+6]‑, [BF 4]‑, [Tf 3C]‑,
+[C(CN) 3]‑, and [Tf 2N]‑(see Supporting Information, Table
+S1). As can be seen from the parity plot in Figure 2, water
+solubilities predicted by COSMO-RS are in good agreement
+w i t ht h ee x p e r i m e n t a lr e s u l t sd e s p i t es o m er e a s o n a b l edeviations. Besides, this advanced predictive model has alsobeen evaluated and validated in literatures, with the conclusionthat COSMO-RS can yield reliable qualitative and satisfactoryquantitative predictions for water/IL systems.
+31,33,34,48Never-
+theless, COSMO-RS is a suitable tool for qualitatively rankingILs with regard to their solubility in water.
+4.2. Mutual Solubilities. Mutual solubilities between 1500
+ILs (50 cations and 30 anions) and water at 298.15 K werepredicted by COSMO-RS (see Figure 3). The set of cationsused for these calculations covers the most representative types,such as imidazolium, pyridinium, pyrrolidinium, piperidinium,sulfonium, ammonium, and phosphonium. The anions
+examined include the widely used ones (e.g., [BF
+4]−, [PF6]−,
+[Tf2N]−) and other typical categories, such as halogen,
+-phosphate, -sulfate, and -sulfonate (see Supporting Informa-tion, Table S1). As a general trend found in the simulatedresults, water-in-IL solubilities (Figure 3A) and IL-in-watersolubilities (Figure 3B) show a similar dependency on IL
+molecular structure, that is, on the cation −anion combination.
+But one should note that the absolute solubility values are quitediﬀerent. While the water-in-IL solubility varies from X
+w=
+10−1.8up to 1, the IL-in-water solubility X ILranges from 10−12
+to almost completely miscible. It is worth mentioning that the
+main objective of this study is not only to predict the spectrumof solubility values, but also to understand the e ﬀect of ILmolecular structure variations on mutual solubilities with the
+aid of COSMO-RS σ-proﬁle theory.
+4.2.1. In ﬂuence of Anion Identity. As can be seen from
+Figure 3, mutual solubilities between water and ILs with thesame anion vary in a relatively limited range. For instance, the
+mole fraction of water dissolved in [PF
+6]−-based ILs is found to
+be on the order of 10−1(Figure 3A) and the corresponding IL-
+in-water solubilities are mainly around 10−2.5(Figure 3B). For
+[Tf 2N]−, the logarithmic mole fraction of water solubility and
+IL solubility generally falls into the region of [ −0.5,−0.8] and
+[−3.0,−5.0], respectively. Interestingly, when combined with
+suitable cations, some very hydrophilic anions (e.g., acetate,methylsulfate, dihydrogenphosphate) are completely misciblewith water according to COSMO-RS predictions. However,
+mutual solubilities between water and ILs with the same cation
+usually vary signi ﬁcantly, generally from completely miscible to
+almost insoluble with the alteration of anions. On the basis ofthese trends it can be concluded that the mutual solubilities ofILs with water are mainly dependent on the nature of theanion, expect for some special cations like guanidinium anddiethanolammonium which lead to almost complete miscibilityof the corresponding ILs with water, according to our
+COSMO-RS calculations.
+Mean values of mutual solubilities of typical anion families
+were evaluated based on more extensive COSMO-RScalculations considering 62 anions. As can be seen fromTable 1, the anions were classi ﬁed into three families according
+to their mutual solubilities. Group 1 comprises decanoate,acetate, halogen, alkyl-phosphinate/phosphate/sulfonate, and-sulfate, which usually have a large miscibility with water (some
+are theoretically completely miscible according to COSMO-
+RS). Group 2 has intermediate solubility of ILs with water. Itincludes ﬂuoroalkyl-phosphinate, ﬂuoroalkyl-sulfonate, and
+polar borates. It is worth mentioning that the phosphinate-,phosphate-, and sulfonate-based ILs are miscible with waterwhen combined with an alkyl group. However, solubilitiesdecrease sharply when the alkyl hydrogen is replaced byﬂuorine due to a more decentralized charge density. Group 3
+contains the most hydrophobic anions, namely the less polar
+borates, PF
+6, AsF6, SbF6,(ﬂuoroalkylsulfonyl)-amide, -imide,
+-methane, -methide, and ﬂuoroalkyl-phosphate. Correspond-
+ingly, the IL-water solubilities of this group are much smaller,some ILs can even be regarded as completely immiscible withwater. Figure 4 shows σ-proﬁles and COSMO-cavities of four
+representative anions ([Tf
+2N]−, [MeS]−, [TfS]−, [FEP]−) from
+diﬀerent anion groups (see Supporting Information, Table S1).
+Their HB accepting properties can be ranked as [MeS]−>
+[TfS]−> [Tf2N]−> [FEP]−which is consistent with their
+solubility trend and suggests that HB interactions betweenwater and the anions play an important role on the solubilitybehavior. Related quantitative studies, from the molecularinteraction point of view, will be presented in section 4.3.
+As indicated by the presented COSMO-RS data, mutual
+solubilities between water and ILs are dominated by anions.Therefore, the mixing behavior of ILs and water can be
+manipulated simply by changing the anion. On the basis of this
+idea, Table 1 directly provides data for the fast preselection ofILs. However, as a matter of fact, the cation structure such asthe alkyl chain length, side chain number, and substituentgroups has a non-negligible in ﬂuence on the thermodynamic
+properties of ILs. In fact, these cationic factors of in ﬂuence can
+be utilized for ﬁne-tuning of the solubility properties. This is
+discussed in the subsequent sections.
+Figure 2. Comparison of COSMO-RS predictions with experimental
+data31−36of water solubilities in 19 di ﬀerent ILs at 298.15 K.Industrial & Engineering Chemistry Research Article
+dx.doi.org/10.1021/ie202719z |Ind. Eng. Chem. Res. 2012, 51, 6256 −6264 6258
+4.2.2. In ﬂuence of Cation Family. The most widely used
+cations, such as imidazolium, pyridinium, pyrrolidinium, and
+piperidinium, contain aromatic or aliphatic rings. Therefore,
+our studies were based on the analysis of mutual solubilities ofcations with the same alkyl substituent group, that is,[C
+4mim]+,[ C4mpy]+,[ C4mpyr]+,a n d[ C4mpip]+(see
+Supporting Information, Table S1). To avoid cases of complete
+miscibility and to keep a relatively wide range of solubilities,
+four hydrophobic anions ([FMC], [Tf 2N], [FEN], [Tf 3C])
+were chosen to elucidate the e ﬀect of cation families. From
+Figure 3. Predicted mutual solubilities of water with 1500 ILs at 298.15 K. (A) water in ILs; (B) ILs in water.Industrial & Engineering Chemistry Research Article
+dx.doi.org/10.1021/ie202719z |Ind. Eng. Chem. Res. 2012, 51, 6256 −6264 6259
+Figure 5A, water-in-IL solubilities follow the cation ranking
+[C4mim]+>[ C 4mpy]+>[ C 4mpyr]+>[ C 4mpip]+for all anions
+studied. According to the COSMO-RS approach, a broaderdistribution of the screening charge density usually indicates ahigher electronic acidity (i.e., stronger cationic HB donorcapability, see Figure 6) when interacting with water, whichﬁnally results in a higher water solubility. On the other hand,
+IL-in-water solubilities can be generally ordered as [C
+4mim]+>
+[C4mpyr]+>[ C4mpy]+>[ C4mpip]+(Figure 5B). The
+corresponding COSMO volumes are 199.86 Å3, 215.62 Å3,
+217.09 Å3, and 232.28 Å3, respectively. It seems that the
+solubilities of ILs in water are more dependent on the size thanon the HB acidity of the cations.32,38The di ﬀerent trends of
+water-in-IL solubilities and IL-in-water solubilities are believed
+to originate from the di ﬀerent thermodynamic solution
+behaviors between IL-rich phase and water-rich phase.32
+4.2.3. E ﬀect of Cation Side Alkyl Chain and Length.
+Among all IL cations, imidazolium ions are well-known to havetunable properties such as miscibility, melting point andviscosity. Thus property tuning can be achieved by structuralmodiﬁcations, especially on the 1- and 3- positions of theimidazolium ring. Figure 7 shows predicted mutual solubilities
+between water and imidazolium-based ILs, for di ﬀerent side
+chain length and number. In this study, four representativeanions were employed to check for possible cation −anion
+interferences during the cation structural variations. As can beseen from Figure 7A, the in ﬂuence of the cation side chain
+variations on ILs solubilities follows the same trend for allTable 1. Mutual IL/Water Solubilities at 298.15 K Predictedwith COSMO-RS
+IL typealog10(xw) log 10(xIL)
+group 1 decanoate, acetate 0 0
+alkyl-phosphinate 0 −0.030
+alkyl-phosphate 0 0alkyl-sulfonate 0 −0.026
+Cl, Br, I −0.001 −0.066
+-sulfate −0.003 −0.171
+group 2 ﬂuoroalkyl-phosphinate −0.034 −0.710
+ﬂuoroalkyl-sulfonate −0.063 −1.000
+-borate
+1−0.068 −1.786
+group 3 -borate2−0.449 −2.935
+PF6, AsF6, SbF6 −0.592 −2.653
+(ﬂuoroalkylsulfonyl) -amide, -imide,
+-methane, -methide−0.641 −3.789
+ﬂuoroalkyl-phosphate −0.969 −5.030
+aNotes: “-borate1”represents polar borates such as bismalonatoborate
+(C6H4BO8), bissalicylatoborate (C14H8BO6), and bisbiphenyldiolato-
+borate (C24H16BO4); “-borate2”represents less polar borates without
+the very polar hydrogen atom, such as bisoxalatoborate (C4BO8) and
+tetracyanoborate (C4BN4).
+Figure 4. σ-Proﬁles and COSMO-cavities of four representative
+anions.
+Figure 5. Predicted mutual solubilities of water with ILs based on
+cations with the same alkyl substituent at 298.15 K. (A) water in ILs;
+(B) ILs in water.
+Figure 6. σ-Proﬁles of four typical cations with the same alkyl
+substituent.Industrial & Engineering Chemistry Research Article
+dx.doi.org/10.1021/ie202719z |Ind. Eng. Chem. Res. 2012, 51, 6256 −6264 6260
+anions examined. The IL solubility decreases signi ﬁcantly as the
+length or number of the alkyl chain increases, which has alsobeen demonstrated by experimental measurements.31,33ILs
+with a larger molecular size obviously have a lower chargedensity and polarity, which contributes to a lower IL solubility.According to COSMO-RS, a larger nonpolar surface of the ILmolecule should cause more dissimilarity or mismatching wheninteracting with water, thus leading to a more consumption ofmisﬁt energy and ﬁnally to a lower IL solubility.
+As illustrated in Figure 7B, a similar trend of the water-in-IL
+solubility can be observed except for the cation [C
+4C1mim]+.
+Thisﬁnding can be interpreted with the help of the σ-proﬁles
+depicted in Figure 8. Because of the introduction of the methylsubstituent, [C
+4C1mim]+has a much smaller HB donor
+capability. When the acidic hydrogen in the C2 position ofthe imidazolium ring is replaced by an alkyl group, the
+interaction between IL and water is dramatically reduced, thus
+resulting in much lower water solubility.
+A direct comparison of COSMO-RS predictions with
+experimental solubility data for [Tf
+2N]-based ILs is given in
+Figure 7A and Figure 7B. It is clear that COSMO-RS can yieldreliable qualitative and acceptable quantitative predictions forboth water-in-IL solubilities and IL-in-water solubilities.4.2.4. E ﬀect of the Substituent Group. In Table 2 predicted
+mutual solubilities between water and ILs consisting of the
+anion [Tf
+2N]‑and cations with typical substituent groups are
+given. From these data it can be concluded that the mutualsolubilities signi ﬁcantly increase when a hydroxyl group is
+added at the end of the alkyl chain. The introduction of amethoxy group increases the electronic capacity of the IL tointeract with water. But a methyl inclusion can also contributeto a larger nonpolar surface which leads to a larger dissimilarityof IL and water molecules. This is the reason why[C
+1OC 2mim][Tf 2N] shows a similar mutual solubility with
+water like [C 2mim][Tf 2N]. It is also interesting that cationic
+sulfo groups lead to a much higher hydrophilicity than hydroxylgroups, as can be concluded from the solubilities predicted forthe ILs [HSO
+3C3py][Tf 2N] and [HOC 3py][Tf 2N]. Finally,
+adding a phenyl group at the end of the alkyl chain orintroducing a dimethylamino group in para-position of thecationic aromatic ring was found to decrease the solubilities.
+4.3. Solvation Characteristics: Multiple Molecular
+Interactions. As a well-founded solvation model, COSMO-
+RS is able to yield important information on molecular solute −
+solvent interactions. On the basis of this model, threeinteraction parameters can be derived, namely the mis ﬁt
+energy, the HB energy, and the vdW energy which quantify the
+electrostatic interactions, the hydrogen bonding interactions,
+and the van der Waals interactions, respectively. Thereby onecan attribute macroscopic thermodynamic properties to themost important molecular interaction forces through thedetermination and comparison of di ﬀerent types of interaction
+energies based on COSMO-RS computation. Considering thehigh complexity of solute −solvent interactions in water-rich
+Figure 7. Mutual solubilities of water with ILs incorporating
+imidazolium cations and four typical anions at 298.15 K: (A) ILs inwater; (B) water in ILs. COSMO-RS predictions (solid line),
+experimental data (dashed line).
+Figure 8. σ-Proﬁles and COSMO-cavities of three imidazolium-based
+cations: [C4mim]+,[ C4C1mim]+,[ C6mim]+.
+Table 2. Mutual IL/Water Solubilities for Di ﬀerent
+Substituent Groups at 298.15 K Predicted with COSMO-RS
+ionic liquids xw xIL
+[HOC 2mim][Tf 2N] 0.6637 1.43 ×10−2
+[C2mim][Tf 2N] 0.3275 2.18 ×10−3
+[C1OC 2mim][Tf 2N] 0.3134 1.30 ×10−3
+[HSO 3C3py][Tf 2N] 0.7833 8.62 ×10−3
+[HOC 3py][Tf 2N] 0.6173 7.76 ×10−3
+[C2C1mim][Tf 2N] 0.2473 1.28 ×10−3
+[C2C1phmim][Tf 2N] 0.1980 2.36 ×10−4
+[C4py][Tf 2N] 0.2687 8.52 ×10−4
+[C4-4-mpy][Tf 2N] 0.2268 4.56 ×10−4
+[C4DMApy][Tf 2N] 0.1751 1.91 ×10−4Industrial & Engineering Chemistry Research Article
+dx.doi.org/10.1021/ie202719z |Ind. Eng. Chem. Res. 2012, 51, 6256 −6264 6261
+phases, and because of similar tendencies of mutual solubilities
+in water/IL mixtures, only the case of water dissolving in theIL-rich phase was investigated in this work.
+Since water solubilities were found to depend mainly on the
+anion type, the above-mentioned water −IL interaction energies
+were determined based on 30 di ﬀerent anions, using the same
+cation, namely the imidazolium [C
+8mim]+(Figure 9). It can be
+observed that among the three interaction energies, vdW and
+misﬁt energies are around −1.1 and 0.5 kcal/mol, respectively.
+Both of them show very small variations when changing theanion type. On the contrary, the HB energy varies substantiallyfrom−0.8 to−8.5 kcal/mol for all the ILs. Therefore, it can be
+concluded that the HB interactions between water and anionsare the determinant for water solubility in ILs. In general, thestronger HB interactions between the anion and watermolecule are, the higher HB energies are gained, andconsequently the higher water solubility values are attained.
+As mentioned before, the so-called σ-moments which are
+very important molecular descriptors can be determined fromCOSMO-RS computation. In our cases, the most usefuldescriptors are the σ-moment HB_acc3 which quanti ﬁes theHB acceptor strength (basicity), and the σ-moment HB_don3
+which indicates the HB donor strength (acidity). While watercan act as a donor and also as an acceptor for hydrogenbonding, anions are strong HB acceptors but weak donors. InTable 3, the HB_acc3 values of representative anions and anion
+families are listed. As a general rule, the HB interactions
+between water and ILs become stronger when incorporating ananion with higher HB_acc3 value. Apart from a few exceptionswhich may arise from the inconsistent e ﬀects of molecular sizes,
+shapes, and general polarities, the HB_acc3 values can beregarded as adequate descriptors for IL/water solubilities(compare with Table 1).
+5. CONCLUSIONS
+Mutual solubilities of 1500 di ﬀerent ILs and water were
+predicted and systematically analyzed based on extensive
+COSMO-RS calculations, which are very helpful for fast
+prescreening and for guiding the molecular structure designof ILs. On the basis of the obtained simulation data, importantmolecular structure parameters that dominate the macroscopicsolubility behavior of IL/water mixtures were identi ﬁed and the
+strong in ﬂuence of the anion type on solubilities was analyzed.
+With regard to cations, short and monobranched alkyl groups
+are recommended for increasing the miscibility of ILs with
+water. A higher electronic acidity of the cation is preferable forachieving higher water solubility.
+COSMO-RS is also very useful in describing the solute −
+solvent molecular interactions in terms of the σ-moments. The
+most important moment of this type is the descriptor HB_acc3which clearly indicates that IL/water solubilities are primarily
+governed by the HB acceptor strength of the anions.
+■ASSOCIATED CONTENT
+*SSupporting Information
+Details on cations and anions studied in this work are given in
+Table S1. This material is available free of charge via theInternet at http://pubs.acs.org.
+■AUTHOR INFORMATION
+Corresponding Author
+*E-mail: zwqi@ecust.edu.cn. Fax: +86 21-64253528.
+Notes
+The authors declare no competing ﬁnancial interest.
+Figure 9. Predicted molecular interaction energies of water with ILs
+based on the cation of [C8mim]+and 30 anions at 298.15 K.
+Table 3. COSMO Descriptor HB_acc3 for Typical Anions or Anion Families
+anion HB_acc3 anion HB_acc3
+alkyl-phosphinate 37.43 −43.59 dicyanamide 15.666
+acetate 38.928 thiocyanate 12.291decanoate 38.072 ﬂuoroalkyl-phosphinate 11.80 −12.56
+Cl 36.63 -borate
+110.95−12.59
+alkyl-phosphate 34.45 −35.88 ﬂuoroalkyl-sulfonate 7.16 −10.68
+alkyl-sulfonate 25.65 −30.08 tricyanomethane 7.593
+Br 29.64 ClO 4 3.885
+salicylate 21.686 -borate22.49−3.45
+triﬂuoroacetate 20.208 ( ﬂuoroalkylsulfonyl) -amide, -imide, -methane, -methide 0.91 −3.36
+NO 3 19.041 ﬂuoroalkyl-phosphate 0.01 −0.08
+I 18.84 PF 6, AsF 6, SbF 6 0
+-sulfate 18.34 −20.46 I 3 0Industrial & Engineering Chemistry Research Article
+dx.doi.org/10.1021/ie202719z |Ind. Eng. Chem. Res. 2012, 51, 6256 −6264 6262
+■ACKNOWLEDGMENTS
+The authors gratefully acknowledge the ﬁnancial support of this
+research work by the Max Planck Partner Group program ofthe Max Planck Society in Germany, the National NaturalScience Foundation of China (NSFC 21076074, 21006029),the Shanghai Pujiang Talents Program (10PJ1402400), theProgram of Introducing Talents of Discipline to Universities(111 Project: B08021), and the Fundamental Research Funds
+for Central Universities of China.
+■REFERENCES
+(1) Welton, T. Room-temperature ionic liquids. Solvents for
+synthesis and catalysis. Chem. Rev. 1999 ,99, 2071−2083.
+(2) Pa ̂rvulescu, V. I.; Hardacre, C. Catalysis in ionic liquids. Chem.
+Rev.2007 ,107, 2615−2665.
+(3) Brennecke, J. F.; Maginn, E. J. Ionic liquids: Innovative ﬂuids for
+chemical processing. AIChE J. 2001 ,47, 2384−2389.
+(4) Xue, H.; Verma, R.; Shreeve, J. M. Review of ionic liquids with
+ﬂuorine-containing anions. J. Fluorine Chem. 2006 ,127, 159−176.
+(5) Meindersma, G. W.; Podt, A. J. G.; de Haan, A. B. Selection of
+ionic liquids for the extraction of aromatic hydrocarbons from
+aromatic/aliphatic mixtures. Fuel Process. Technol. 2005 ,87,5 9−70.
+(6) Doman ́ska, U.; Pobudkowska, A.; Kro ́likowski, M. Separation of
+aromatic hydrocarbons from alkanes using ammonium ionic liquidC
+2NTf2atT= 298.15 K. Fluid Phase Equilib. 2007 ,259, 173−179.
+(7) Arce, A.; Rodríguez, O.; Soto, A. tert-Amyl ethyl ether separation
+from its mixtures with ethanol using the 1-butyl-3-methylimidazolium
+triﬂuoromethanesulfonate ionic liquid: Liquid −liquid equilibrium. Ind.
+Eng. Chem. Res. 2004 ,43, 8323−8327.
+(8) Pereiro, A. B.; Rodríguez, A. Separation of ethanol −heptane
+azeotropic mixtures by solvent extraction with an ionic liquid. Ind. Eng.
+Chem. Res. 2009 ,48, 1579−1585.
+(9) Anantharaj, R.; Banerjee, T. COSMO-RS-based screening of ionic
+liquids as green solvents in denitri ﬁcation studies. Ind. Eng. Chem. Res.
+2010 ,49, 8705−8725.
+(10) Mohanty, S.; Banerjee, T.; Mohanty, K. Quantum chemical-
+based screening of ionic liquids for the extraction of phenol fromaqueous solution. Ind. Eng. Chem. Res. 2010 ,49, 2916−2925.
+(11) Burgho ﬀ, B.; Goetheer, E. L. V.; de Haan, A. B. COSMO-RS-
+based extractant screening for phenol extraction as model system. Ind.
+Eng. Chem. Res. 2008 ,47, 4263−4269.
+(12) Oliveira, F. S.; Arau ́jo, J. M. M.; Ferreira, R.; Rebelo, L. P. N;
+Marrucho, I. M. Extraction of
+L-lactic, L-malic, and succinic acids using
+phosphonium-based ionic liquids. Sep. Purif. Technol. 2011 ,
+DOI: 10.1016/j.seppur.2011.10.002.
+(13) Huddleston, J. G.; Willauer, H. D.; Swatloski, R. P.; Visser, A. E.;
+Rogers, R. D. Room temperature ionic liquids as novel media for cleanliquid−liquid extraction. Chem. Commun. 1998 , 1765−1766.
+(14) Visser, A. E.; Swatloski, R. P.; Reichert, W. M.; Mayton, R.;
+Sheﬀ, S.; Wierzbicki, A.; Davis, J. H.; Rogers, R. D. Task-speci ﬁc ionic
+liquids for the extraction of metal ions from aqueous solutions. Chem.
+Commun. 2001 , 135−136.
+(15) Fadeev, A. G.; Meagher, M. M. Opportunities for ionic liquids in
+recovery of biofuels. Chem. Commun. 2001 , 295−296.
+(16) Guo, Z.; Xu, X. B. Lipase-catalyzed glycerolysis of fats and oils in
+ionic liquids: A further study on the reaction system. Green Chem.
+2006 ,8,5 4−62.
+(17) Doherty, S.; Goodrich, P.; Hardacre, C.; Pa ̂rvulescu, V.; Paun, C.
+Eﬃcient heterogeneous asymmetric catalysis of the mukaiyama aldol
+reaction by silica- and ionic liquid-supported lewis acid copper(II)
+complexes of bis(oxazolines). Adv. Synth. Catal. 2008 ,350, 295−302.
+(18) Anderson, K.; Goodrich, P.; Hardacre, C.; Rooney, D. W.
+Heterogeneously catalysed selective hydrogenation reactions in ionic
+liquids. Green Chem. 2003 ,5, 448−453.
+(19) O ’Mahony, A. M.; Silvester, D. S.; Aldous, L.; Hardacre, C.;
+Compton, R. G. E ﬀect of water on the electrochemical window andpotential limits of room-temperature ionic liquids. J. Chem. Eng. Data
+2008 ,53, 2884−2891.
+(20) Hardacre, C.; Holbrey, J. D.; Nieuwenhuyzen, M.; Youngs, T. G.
+A. Structure and solvation in ionic liquids. Acc. Chem. Res. 2007 ,40,
+1146−1155.
+(21) Seddon, K. R.; Stark, A.; Torres, M. J. In ﬂuence of chloride,
+water, and organic solvents on the physical properties of ionic liquids.
+Pure Appl. Chem. 2000 ,72
+, 2275−2287.
+(22) Pereiro, A. B.; Deive, F. J.; Rodríguez, A.; Ruivo, D.; Lopes, J. N.
+C.; Esperanc ̧a, J. M. S. S.; Rebelo, L. P. N. New insight into phase
+equilibria involving imidazolium bistri ﬂamide ionic liquids and their
+mixtures with alcohols and water. J. Phys. Chem. B 2010 ,114, 8978−
+8985.
+(23) Najdanovic-Visak, V.; Esperanc ̧a, J. M. S. S.; Rebelo, L. P. N; da
+Ponte, M. N.; Guedes, H. J. R.; Seddon, K. R.; de Sousa, H. C.;
+Szydlowski, J. Pressure, isotope, and water co-solvent e ﬀects in liquid −
+liquid equilibria of (ionic liquid + alcohol) systems. J. Phys. Chem. B
+2003 ,107, 12797 −12807.
+(24) Najdanovic-Visak, V.; Esperanc ̧a, J. M. S. S.; Rebelo, L. P. N; da
+Ponte, M. N.; Guedes, H. J. R.; Seddon, K. R.; Szydlowski, J. Phase
+behaviour of room temperature ionic liquid solutions: An unusually
+large co-solvent e ﬀect in (water plus ethanol). Phys. Chem. Chem. Phys.
+2002 ,4, 1701−1703.
+(25) Salminen, J.; Papaiconomou, N.; Kumar, R. A.; Lee, J. M.; Kerr,
+J.; Newman, J.; Prausnitz, J. M. Physicochemical properties and
+toxicities of hydrophobic piperidinium and pyrrolidinium ionic liquids.
+Fluid Phase Equilib. 2007 ,261, 421−426.
+(26) Petkovic, M.; Seddon, K. R.; Rebelo, L. P. N; Pereira, C. S. Ionic
+liquids: A pathway to environmental acceptability. Chem. Soc. Rev.
+2011 ,40, 1383−1403.
+(27) Ranke, J.; Mu ̈ller, A.; Bottin-Weber, U.; Stock, F.; Stolte, S.;
+Arning, J.; Stormann, R.; Jastor ﬀ, B. Lipophilicity parameters for ionic
+liquid cations and their correlation to in vitro cytotoxicity. Ecotoxicol.
+Environ. Saf. 2007 ,67, 430−438.
+(28) Torrecilla, J. S.; Palomar, J.; Lemus, J.; Rodríguez, F. A
+quantum-chemical-based guide to analyze/quantify the cytotoxicity of
+ionic liquids. Green Chem. 2010 ,12, 123−134.
+(29) Toh, S. L. I.; McFarlane, J.; Tsouris, C.; DePaoli, D. W.; Luo,
+H.; Dai, S. Room-temperature ionic liquids in liquid −liquid extraction:
+Eﬀects of solubility in aqueous solutions on surface properties. Solvent
+Extr. Ion Exch. 2006 ,24,3 3−56.
+(30) Papaiconomou, N.; Yakelis, N.; Salminen, J.; Bergman, R.;
+Prausnitz, J. M. Synthesis and properties of seven ionic liquidscontaining 1-methyl-3-octylimidazolium or 1-butyl-4-methylpyridi-
+nium cations. J. Chem. Eng. Data 2006 ,51, 1389−1393.
+(31) Freire, M. G.; Carvalho, P. J.; Gardas, R. L.; Marrucho, I. M.;
+Santos, L. M. N. B. F.; Coutinho, J. A. P. Mutual solubilities of water
+and the [C
+nmim][Tf2N] hydrophobic ionic liquids. J. Phys. Chem. B
+2008 ,112, 1604−1610.
+(32) Freire, M. G.; Neves, C. M. S. S.; Shimizu, K.; Bernardes, C. E.
+S.; Marrucho, I. M.; Coutinho, J. A. P.; Lopes, J. N. C.; Rebelo, L. P. N.
+Mutual solubility of water and structural/positional isomers of n-alkylpyridinium-based ionic liquids. J. Phys. Chem. B 2010 ,114,
+15925−15934.
+(33) Freire, M. G.; Neves, C. M. S. S.; Carvalho, P. J.; Gardas, R. L.;
+Fernandes, A. M.; Marrucho, I. M.; Santos, L. M. N. B. F.; Coutinho, J.
+A. P. Mutual solubilities of water and hydrophobic ionic liquids. J. Phys.
+Chem. B 2007 ,111, 13082 −13089.
+(34) Freire, M. G.; Carvalho, P. J.; Gardas, R. L.; Santos, L. M. N. B.
+F.; Marrucho, I. M.; Coutinho, J. A. P. Solubility of water in
+tetradecyltrihexylphosphonium-based ionic liquids. J. Chem. Eng. Data
+2008 ,53, 2378−2382.
+(35) Rebelo, L. P. N; Najdanovic-Visak, V.; Visak, Z. P.; da Ponte, M.
+N.; Szydlowski, J.; Cerdeirina, C. A.; Troncoso, J.; Romani, L.;
+Esperanc ̧a, J. M. S. S.; Guedes, H. J. R.; de Sousa, H. C. A detailed
+thermodynamic analysis of [C
+4mim][BF4] + water as a case study to
+model ionic liquid aqueous solutions. Green Chem. 2004 ,6, 369−381.
+(36) Chapeaux, A.; Simoni, L. D.; Stadtherr, M. A.; Brennecke, J. F.
+Liquid phase behavior of ionic liquids with water and 1-octanol andIndustrial & Engineering Chemistry Research Article
+dx.doi.org/10.1021/ie202719z |Ind. Eng. Chem. Res. 2012, 51, 6256 −6264 6263
+modeling of 1-octanol/water partition coe ﬃcients. J. Chem. Eng. Data
+2007 ,52, 2462−2467.
+(37) Neves, C. M. S. S.; Batista, M. L. S.; Cla ́udio, A. F. M.; Santos, L.
+M. N. B. F.; Marrucho, I. M.; Freire, M. G.; Coutinho, J. A. P.
+Thermophysical properties and water saturation of [PF6]-based ionic
+liquids. J. Chem. Eng. Data 2010 ,55, 5065−5073.
+(38) Freire, M. G.; Neves, C. M. S. S.; Ventura, S. P. M; Pratas, M. J.;
+Marrucho, I. M.; Oliveira, J.; Coutinho, J. A. P.; Fernandes, A. M.
+Solubility of non-aromatic ionic liquids in water and correlation using a
+QSPR approach. Fluid Phase Equilib. 2010 ,294, 234−240.
+(39) Anthony, J. L.; Maginn, E. J.; Brennecke, J. F. Solution
+thermodynamics of imidazolium-based ionic liquids and water. J. Phys.
+Chem. B 2001 ,105, 10942 −10949.
+(40) Freire, M. G.; Santos, L. M. N. B. F.; Marrucho, I. M.; Coutinho,
+J. A. P. Evaluation of COSMO-RS for the prediction of LLE and VLE
+of alcohols + ionic liquids. Fluid Phase Equilib. 2007 ,255, 167−178.
+(41) Ferreira, A. R.; Freire, M. G.; Ribeiro, J. C.; Lopes, F. M.;
+Crespo, J. G.; Coutinho, J. A. P. An overview of the liquid −liquid
+equilibria of (ionic liquid + hydrocarbon) binary systems and their
+modeling by the Conductor-like Screening Model for Real Solvents.
+Ind. Eng. Chem. Res. 2011 ,50, 5279−5294.
+(42) Lapkin, A. A.; Peters, M.; Greiner, L.; Chemat, S.; Leonhard, K.;
+Liauw, M. A.; Leitner, W. Screening of new solvents for artemisininextraction process using ab initio methodology. Green Chem. 2010 ,12,
+241−251.
+(43) Kahlen, J.; Masuch, K.; Leonhard, K. Modelling cellulose
+solubilities in ionic liquids using COSMO-RS. Green Chem. 2010 ,12,
+2172−2181.
+(44) Klamt, A.; Eckert, F. COSMO-RS: A novel and e ﬃcient method
+for the a priori prediction of thermophysical data of liquids. Fluid Phase
+Equilib. 2000 ,172,4 3−72.
+(45) Eckert, F.; Klamt, A. COSMOtherm , version C2.1; COSMOlogic
+GmbH & Co. KG: Leverkusen, Germany, 2009.
+(46) Eckert, F.; Klamt, A. COSMOtherm User ’s Manual , version C2.1;
+COSMOlogic GmbH & Co. KG: Leverkusen, Germany, 2009.
+(47) Frisch, M. J.; Trucks, G. W.; Schlegel, H. B.; Scuseria, G. E.;
+Robb, M. A.; Cheeseman, J. R.; Montgomery, J. A., Jr.; Vreven, T.;
+Kudin, K. N.; Burant, J. C.; Millam, J. M.; Iyengar, S. S.; Tomasi, J.;
+Barone, V.; Mennucci, B.; Cossi, M.; Scalmani, G.; Rega, N.;
+Petersson, G. A.; Nakatsuji, H.; Hada, M.; Ehara, M.; Toyota, K.;
+Fukuda, R.; Hasegawa, J.; Ishida, M.; Nakajima, T.; Honda, Y.; Kitao,
+O.; Nakai, H.; Klene, M.; Li, X.; Knox, J. E.; Hratchian, H. P.; Cross, J.
+B.; Adamo, C.; Jaramillo, J.; Gomperts, R.; Stratmann, R. E.; Yazyev,
+O.; Austin, A. J.; Cammi, R.; Pomelli, C.; Ochterski, J. W.; Ayala, P. Y.;
+M o r o k u m a ,K . ;V o t h ,G .A . ;S a l v a d o r ,P . ;D a n n e n b e r g ,J .J . ;
+Zakrzewski, V. G.; Dapprich, S.; Daniels, A. D.; Strain, M. C.;Farkas, O.; Malick, D. K.; Rabuck, A. D.; Raghavachari, K.; Foresman,
+J. B.; Ortiz, J. V.; Cui, Q.; Baboul, A. G.; Cli ﬀord, S.; Cioslowski, J.;
+Stefanov, B. B.; Liu, G.; Liashenko, A.; Piskorz, P.; Komaromi, I.;
+Martin, R. L.; Fox, D. J.; Keith, T.; Al-Laham, M. A.; Peng, C. Y.;
+Nanayakkara, A.; Challacombe, M.; Gill, P. M. W.; Johnson, B.; Chen,W.; Wong, M. W.; Gonzalez, C.; Pople, J. A. ; Gaussian 03 , revision
+C.02; Gaussian, Inc.: Wallingford, CT, 2004.
+(48) Freire, M. G.; Ventura, S. P. M; Santos, L. M. N. B. F.;
+Marrucho, I. M.; Coutinho, J. A. P. Evaluation of COSMO-RS for the
+prediction of LLE and VLE of water and ionic liquids binary systems.
+Fluid Phase Equilib. 2008 ,268,7 4−84.Industrial & Engineering Chemistry Research Article
+dx.doi.org/10.1021/ie202719z |Ind. Eng. Chem. Res. 2012, 51, 6256 −6264 6264

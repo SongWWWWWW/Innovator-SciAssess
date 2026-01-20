@@ -1,0 +1,852 @@
+Two new D–A conjugated polymers P(PTQD-Th) and P(PTQD-2Th) with
+same 9-(2-octyldodecyl)-8 H-pyrrolo[3,4- b]bisthieno[2,3- f:30,20-h]
+quinoxaline-8,10(9 H)-dione acceptor and different donor units for BHJ
+polymer solar cells application
+M.L. Keshtova,⇑, S.A. Kuklina, F.C. Chenb, A.R. Khokhlova, A.S. Peregudova, S.A. Siddiquic, G.D. Sharmac,⇑
+aA.N. Nesmeyanov Institute of Organoelement Compounds, Russian Academy of Sciences, Vavilova str., 28, Moscow 119991, Russia
+bDepartment of Photonics, National Chiao Tung University, 1001 University Road, Hsinchu, Taipei 30010, Taiwan
+cR&D Center for Engineering and Science, JEC Group of Colleges, Jaipur Engineering College, Kukas, Jaipur 303101, India
+article info
+Article history:
+Received 1 April 2015Received in revised form 15 May 2015Accepted 16 May 2015Available online 23 May 2015
+Keywords:Strong acceptor–weak donor D–AcopolymerBulk heterojunctionPolymer solar cells
+Solvent additive
+Power conversion efﬁciencyabstract
+We report the synthesis, characterization and photovoltaic properties of bulk heterojunction polymer
+solar cells of new donor–acceptor conjugated copolymers P(PTQD-Th) andP(PTQD-2Th) that incorporate
+same strong 9-(2-octyldodecyl)-8 H-pyrrolo[3,4- b]bisthieno[2,3- f:30,20-h]quinoxaline-8,10(9 H)-dione as
+strong acceptor and different weak thiophene (Th) and bi-thiophene (2Th) as donors, respectively.
+Both the copolymers showed suitable unoccupied lowest molecular orbital (LUMO) energy levels, com-
+patible with the LUMO of PC 71BM for efﬁcient electron transfer from copolymer to PC 71BM in the blended
+copolymer: PC 71BM thin ﬁlms. Moreover the deeper highest occupied molecular orbital (HOMO) energy
+levels of both copolymers ensures the high open circuit voltage ( Voc) of the BHJ polymer solar cells. The
+optimized P(PTQD-Th) :PC 71BM and P(PTQD-2Th) :PC 71BM with weight ratio of 1:2 processed with chlo-
+roform solvent showed PCE of 3.65% and 3.96%, respectively. The higher value of Jscfor the device pro-
+cessed with P(PTQD-2Th) :PC 71BM as compared to that for P(PTQD-Th) :PC 71BM, attributed to narrower
+optical bandgap and broader absorption proﬁle for P(PTQD-2Th) as compared to P(PTQD-Th) . The PCE
+values of polymer solar cells were further improved (5.54% and 5.67% for P(PTQD-Th) :PC 71BM and
+P(PTQD-2Th) :PC 71BM, respectively) when small amounts of solvent additive, i.e. 1,8-diiodoctane (DIO)
+were used for the processing of active layers. The improved PCE has been attributed to both the enhanced
+values of short circuit current ( Jsc) and ﬁll factor (FF) due to the better nanomorphology and charge trans-
+port, induced by the high boiling point of solvent additive.
+/C2112015 Elsevier B.V. All rights reserved.
+1. Introduction
+Organic solar cells based on bulk heterojunction (BHJ) active
+layer have drawn considerable attention during last few years as
+a promising technology for generation of electrical energy from
+photon energy. These devices offer several advantages such as their
+lightweight, solution possessing, ﬂexible and low cost of manufac-
+turing on large scale area through roll to roll printing [1].I n
+solution-processed BHJ organic solar cell, the active layer consists
+of an intimate blend of an electron donating organic semiconduc-
+tor (generally either conjugated polymer or small molecule) and
+an electron accepting material (usually a fullerene derivative) is
+employed to absorb the photon energy [2]. Most often low band-
+gap copolymers are used as the donor material.The power conversion efﬁciency (PCE) of solution-processed
+organic BHJ solar cells has signiﬁcantly increased over 10% in last
+few years, due to the design of novel electron donor conjugated
+polymers (or related small molecules), the introduction of suitable
+interfacial charge transport layers and the use of new device archi-
+tectures [3,4] , indicating the bright future for organic photovoltaic
+devices in commercial applications [5]. At present, the majority of
+synthetic efforts and structural-property studies in the ﬁeld have
+been devoted to develop the new low bandgap donor–acceptor
+(D–A) copolymers, which could be easily tuned to feature the
+broad absorption spectra, high charge carrier mobilities and suit-
+able highest occupied molecular orbital (HOMO) and lowest unoc-
+cupied molecular orbital (LUMO) energy levels by selecting
+different donor and acceptor units. Low bandgap D–A copolymers
+have been successfully designed and employed as electron donor
+along with fullerene derivatives as electron acceptor for BHJ
+http://dx.doi.org/10.1016/j.orgel.2015.05.023
+1566-1199/ /C2112015 Elsevier B.V. All rights reserved.⇑Corresponding authors.Organic Electronics 24 (2015) 137–146
+Contents lists available at ScienceDirect
+Organic Electronics
+journal homepage: www.else vier.com/locate/orgel
+
+polymer solar cells in achieving both high short circuit current ( Jsc)
+and high open circuit voltage ( Voc) simultaneously, leading to
+enhanced PCE [6].
+The optical and electronic properties of photoactive materials
+used as active layers in polymer solar cells are one of the most
+determining factors for the high PCE [7]. An ideal donor polymer
+should fulﬁll some fundamental requirements such as: (i) broad
+absorption proﬁle with high absorption coefﬁcient, (ii) high charge
+carrier mobility, (iii) optimal energetic alignment of HOMO and
+LUMO energy levels with the those of an acceptor material to
+achieve large Voc, environmental stability and efﬁcient exciton dis-
+sociation, (iv) appropriate ﬁlm forming with nanoscale structuring
+capabilities when blended with acceptor counterpart.
+Above all requirements can be fulﬁlled by designing D–A
+copolymers with alternative electron rich and electron deﬁcientconjugated moieties in the backbone. Simultaneously one can tune
+the HOMO levels and the band gaps of the so synthesized D–A
+polymers by making the proper choice of electron-donor and
+electron-acceptor segments. As a rule, commonly used copolymers
+contain ‘‘weak’’ donor moiety which is responsible for low lying
+HOMO level, whereas ‘‘strong’’ acceptor moiety is responsible for
+narrowing of the band gap due to interchain charge transfer.
+Quinoxaline derivatives with two electron withdrawing imine
+nitrogen atoms have been widely used as an acceptor units for
+the synthesis of D–A copolymers and their PCE values have reached
+more than 8% [8]. Moreover, the solubility and electronic proper-
+ties of quinoxaline derivatives can be tuned by the variation of
+suitable substituents [9]. In addition to above, D–A copolymers
+with planar quinoxaline acceptor units exhibit much better photo-
+voltaic response than the corresponding less planar quinoxaline
+acceptor units [10].
+By applying the concept of weak donor/strong acceptor, we
+report synthesis of a new fused-ring building block
+9-(2-octyldodecyl)-8 H-pyrrolo[3,4- b]bisthieno[2,3- f:30,20-h]quino-
+xaline-8,10(9 H)-dione (PTQD) electron acceptor monomer and its
+application to design and synthesis of two conjugated D–A poly-
+mers denoted as P(PTQD-Th) and P(PTQD-2Th) with different
+weak electron donor moieties, i.e. thiophene (Th) and
+bi-thiophene (2Th). In these copolymers, weak donor units help
+to lower the HOMO energy levels and strong PTQD acceptor units
+narrow the bandgaps. P(PTQD-Th) andP(PTQD-2Th) exhibit band-
+gap values of 1.84 and 1.70 eV, respectively and deeper HOMO
+energy levels of 5.36 eV and 5.24 eV, respectively. The overall
+PCE values of the polymer solar cells with optimized
+P(PTQD-Th) :PC 71BM (1:2) and P(PTQD-2Th) :PC 71BM (1:2) active
+layers processed with chloroform solvent are 3.65% and 3.96%,
+respectively. The deeper HOMO energy levels of both copolymers
+result in the high Vocfor BHJ polymer solar cells, using these
+copolymers as donors and PC 71BM as acceptor. Moreover, the
+enhanced value of Vocfor device based on P(PTQD-Th) attributed
+to its more deeper HOMO energy level. However, the Jscvalue is
+higher for P(PTQD-2Th) , attributed to the broader absorption pro-
+ﬁle and narrower optical bandgap, leads to generate more excitons
+after absorption of light. The device PCE values have been further
+improved up to 5.54% and 5.67% for P(PTQD-Th) :PC 71BM and
+P(PTQD-2Th) :PC 71BM active layers, respectively, processed with
+addition of small amounts (3v%) of 1,8-diiodoctane (DIO) in the
+host CF solvent.
+2. Experimental details
+2.1. Instruments and characterization methods
+1H and13C NMR spectra of the starting compounds and copoly-
+mers were recorded on the ‘‘Bruker Avance-400’’ spectrometer
+with a working frequency of 400.13 and 100.62 MHz, respectively.IR spectra were recorded on the ‘‘Perkin–Elmer 1720-X’’ FT-IR
+spectrometer, TGA and DSC analyses were performed on ‘‘Perkin–
+Elmer TGA-7’’ and ‘‘Perkin–Elmer DSC 7’’ devices with heating rate
+of 20 /C176C/min. Average molecular weights and polydispersity analy-
+ses were performed on a gel permeation chromatography (GPC)
+setup [Waters Co.; eluent: tetrahydrofuran (THF)] consisting of a
+M-600 pump, two U-Styragel Linear columns, M-484 spectropho-
+tometric detector, with Maxima data acquisition and processing
+system. The absorption spectra in the range 190–1100 nm were
+recorded on the ‘‘Varian Cary 50’’ spectrophotometer. The source
+of the exciting light was a L8253 xenon lamp, which is part of
+the block radiator with ‘‘Hamamatsu LC-4’’ optical ﬁber output
+radiation. Cyclic voltammetry measurements were performed on
+a AUTOLAB Type III potentiostat–galvanostat equipped with stan-
+dard three-electrode scheme in an 0.1 mol/L acetonitrile solutionof tetrabutylammonium hexaﬂuorophosphate ( nBu
+4NPF 6)a ta
+potential scan rate of 50 mV/s. Films of investigated polymers were
+deposited on a glass surface coated with ITO and then dried and
+used as working electrode. Ag/Ag+and platinum were used as ref-
+erence and counter electrodes, respectively.
+2.2. Synthesis of copolymers P(PTQD-Th) andP(PTQD-2Th)
+The synthesis of monomer PTQD and intermediate compounds
+and their characterization are given in Supporting information .
+2.2.1. Synthesis of polymer P(PTQD-Th)
+A mixture of 2,5-dibromo-9-(2-octyldodecyl)-8 H-
+pyrrolo[3,4- b]bisthieno[2,3- f:30,20-h]quinoxaline-8,10(9 H)-dione
+PTQD (0.3748 g, 0.5 mmol) and an equal quantity of
+2,5-bis-trimetylstannythiophene (0.16688 g, 0.5 mmol) was dis-
+solved in 20 ml of degassed toluene. After purged with argon for
+20 min, 0.032 g (0.028 mmol) Pd(Ph 3P)4were added and the
+mixture was purged with argon for another 20 min. The reaction
+mixture was vigorously stirred at 110 /C176C for 48 h under argon.
+When the reaction mixture was cooled to room temperature, the
+polymer was precipitated by slow drop-wise addition into metha-
+nol (500 ml), collected by ﬁltration and washed with methanol.
+Then the solid was subjected to Soxhlet extraction with methanol,
+hexane, and chloroform. Polymer was recovered as a solid from the
+chloroform fraction by precipitation from methanol, ﬁltered, and
+dried under vacuum to obtain as black solid (2.856 g, 85%).
+Mn= 19400, PDI = 1.92;1H NMR (400 MHz, CDCI 3,dppm) (1H
+NMR spectra of P(PTQD-Th) is shown in Supporting information,
+Fig. S10 ): 8.50–7.33 (m, 4H), 4.48 (m, 6H), 2.72–0.14 (m, 39H).
+Anal. calcd (%) for C 38H45N3O2S3: C, 67.92; H, 6.75; N, 6.25; S,
+14.32. Found: C, 67. 81; H, 6.70; N, 6.19; S, 14.00.
+Copolymer P(PTQD-2Th) synthesized similarly, obtained as
+black solid. Yield is 0.302 g (80%). Mn= 18500, PDI = 2.10;1H
+NMR (400 MHz, CDCl 3,dppm): 8.55–7.39 (m, 6H), 4.51 (m, 2H),
+2.8–0.12 (m, 39H). Anal. calcd (%) for C 38H45N3O2S3: C, 66.89; H,
+6.28; N, 5.57; S, 17.00. Found: C, 66.71; H, 6.20; N, 5.51; S, 16.82.
+2.3. Device fabrication and characterization
+The photovoltaic devices using copolymers as donors and
+PC71BM as acceptor were fabricated on the indium tin oxide
+(ITO) coated glass substrate as follow: the ITO coated glass sub-
+strates were cleaned continuously in ultrasonic baths containing
+acetone, detergent, de-ionized water and isopropanol. Then the
+cleaned ITO glass substrates were dried by high purity nitrogen
+gas and then treated by UV-ozone for 10 min. The solution of
+PEDOT:PSS (Clevios P VP Al 4083) was spin coated onto the cleaned
+ITO glass substrates at 2500 rpm for 30 s and subsequently dried at
+100/C176C for 20 min in air. A solution containing of a mixture of
+P(PTQD-Th) orP(PTQD-2Th) :PC 71BM (1:1, 1:1.5, 1:2 and 1:2.5138 M.L. Keshtov et al. / Organic Electronics 24 (2015) 137–146
+weight ratios) in chloroform (CF) was then spin cast on the top of
+PEDOT:PSS layer. The concentration of blend was kept 20 mg/ml.
+For the devices made with DIO, P(PTQD-Th) or
+P(PTQD-2Th) :PC 71BM (1:2) blends were dissolved in DIO (1, 2, 3,
+and 4 v%)/CF. For this purpose a small amount of DIO (1, 2, 3 and
+4% by volume) is added to the CF solution. The thickness of the
+active layer was in the range of 85–90 nm and controlled by the
+spinning speed during the ﬁlm deposition and ﬁlm was dried at
+room temperature for 30 min. Finally, an aluminum (Al) metal
+top electrode was deposited in vacuum on the active layer at a
+pressure of less than 10/C05torr. The active area of the device was
+ca. 20 mm2. The current density–voltage ( J–V) characteristics were
+measured on a computer-controlled Keithley 236 source meter
+unit. A xenon lamp coupled with AM 1.5 optical ﬁlter was used
+as the light source, and the optical power at the sample was
+100 mW/cm2. The incident photon to current conversion efﬁciency
+(IPCE) values of the devices were measured using a monochroma-
+tor and xenon lamp as light source and resulting photocurrent was
+measured with source meter under short circuit conditions.
+3. Results and discussion
+3.1. Synthesis and characterization
+In order to obtain new D–A polymers we preliminary synthe-
+sized 2,5-dibromo-9-(2-octyldodecyl)-8 H-pyrrolo[3,4- b]bisthieno
+[2,3- f:30,20-h]quinoxaline-8,10(9 H)-dione ( PTQD ) monomer and
+the synthetic route is shown in Scheme 1 . In order to make it, 5,
+6-dichloropyrazine-2,3-dicarboxylic acid anhydride ( 1) was intro-
+duced into imidization reaction with octyldodecylamine
+hydrochloride in the presence of acetic anhydride, and so obtained
+5,6-dichloropyrazine-2,3-dicarboxylic acid N-(2-octyldodecyl)
+amide ( 3) interacted with two molar excess of
+2-(tributylstannyl)thiophene under the Stille reaction conditions
+with the formation of intermediate compound 6-(2-octyldodecyl)-2,3-di(thiophen-2-yl)-5 H-pyrrolo[3,4- b]pyrazine-5,7(6 H)-dione
+(4) with the yield of 73%. The treatment of the latter with
+N-bromosuccinimide (NBS) and following cyclization of intermedi-
+ate compound 6-(2-octyldodecyl)-2,3-bis(5-bromothiophen-2-y
+l)-5H-pyrrolo[3,4- b]pyrazine-5,7(6 H)-dione ( 5) by UV-light in the
+presence of iodine leads to the target monomer PTQD with the
+yield as high as 65%.
+Monomer PTQD was thoroughly puriﬁed by column chro-
+matography using toluene as eluent and then re-crystallized in
+order to provide necessary purity for polymerization.
+Composition and the structure of intermediate compounds as well
+as of the target monomer PTQD were conﬁrmed by elemental anal-
+ysis data,13C and1H NMR spectroscopy ( Supporting information
+Fig. S9 ). In particular in the1H NMR spectrum of monomer PTQD
+in the weak ﬁeld area at 7.71 ppm one singlet is visible, related
+to the protons of thiophene fragments ( Fig. S1 ). In the strong ﬁeld
+area at 3.83 and 0.88 ppm one doublet and one triplet are present,
+related to CH 2group which is directly connected to the nitrogenatom of imide group and CH 3groups correspondingly. In the range
+of 2.2–1.2 ppm one observes the multiplets, related to the retain-ing atoms of hydrogen of alkyl group. The ratio of integral intensi-
+ties of aromatic part to aliphatic fully corresponds to the proposed
+structure of PTQD .I n
+13C NMR spectrum of PTQD in weak ﬁeld area
+exhibit seven peaks which are related to seven aromatic carbon
+atoms, and in strong ﬁeld area at 14.12 ppm and 43.10 ppm corre-
+spondingly the signals appear, typical for terminal CH 3and CH 2
+groups, which are directly connected to nitrogen atom correspond-ingly, and in the range of 37.18–22.68 ppm one ﬁnds the signals,
+related to the rest of aliphatic of carbon atoms, which is in accor-
+dance with the proposed structure ( Supporting information
+Fig. S9b ). The obtained monomer PTQD was used for the synthesis
+ofP(PTQD-Th) andP(PTQD-2Th) copolymers according to the syn-
+thetic route shown in Scheme 2 . Synthesis of copolymers was
+Fig. 1. Normalized optical absorption spectra of (a) P(PTQD-Th) and (b) P(PTQD-
+2Th) in CF solution and thin ﬁlm.
+Scheme 1. Synthesis of monomer PTQD . Last reaction condition is under UV-light, I 2.M.L. Keshtov et al. / Organic Electronics 24 (2015) 137–146 139
+carried out in the boiling toluene during 48 h under the Stille reac-
+tion conditions. The process was carried out in the homogeneous
+conditions and allowed to obtain polymers as a deep violet pow-
+ders with the yield in the range of 71–85% and relatively high
+molecular weights, which are well soluble in common organic sol-
+vents such as chloroform, tetrahydrofuran, chlorobenzene.
+Mean average molecular weight and the polydispersity values
+of copolymers, determined by GPC method and are compiled in
+Table 1 . The structures of polymers were conﬁrmed by IR,
+Raman,1H and13C NMR spectroscopy. In particular, the IR spectra
+of polymers showed the absorbance peaks in the range 1660–
+1680 cm/C01typical for the CO valence vibrations of imide cycle.
+The proton spectrum of P(PTQD-Th) copolymer exhibits the sig-
+nals of all protons, related to the polymer backbone ( Supporting
+information Fig. S10 ). The ratio of integral intensities of protons
+of aromatic and aliphatic parts of all copolymers well corresponds
+to the proposed structures.
+Thermal stability is one of the key requirements for the practi-
+cal application of organic electronic materials. The thermal stabil-
+ities of the P(PTQD-Th) and P(PTQD-2Th) copolymers were
+examined by thermogravimetric analysis (TGA) in N 2at a heatingrate of 10 /C176C/min. Both the copolymers have shown high thermal
+stability, with decomposition temperatures ( T5%corresponding to
+a 5% weight loss) at 340 /C176C and 350 /C176C for P(PTQD-Th) and
+P(PTQD-2Th) , respectively. The good thermal stability of the
+resulting copolymers retards the deformation of the polymer mor-
+phology and the degradation of the active layer at elevated temper-
+ature which are desirable for polymer in PSCs.
+3.2. Optical and electrochemical properties
+Fig. 1 (a and b) shows the normalized optical absorption spectra
+ofP(PTQD-Th) andP(PTQD-2Th) copolymers in dilute chloroform
+(CF) solution and thin ﬁlm deposited on quartz glass. The optical
+parameters, including the absorption peak wavelength ( kmax), opti-
+cal bandgap ðEopt
+gÞare summarized in Table 2 . Both solution and
+thin ﬁlm spectra showed two absorption bands. The absorption
+band in shorter wavelength region originated from the localized
+p–p⁄transition, whereas relatively broad absorption band in
+longer wavelength region was attributed to the intramolecular
+charge transfer (ICT) between the strong electron accepting and
+electron donating units [11]. In solution spectra, the ICT peak of
+P(PTQD-2Th) is red shifted compared to P(PTQD-Th) . This could
+be due to the stronger ICT absorption caused by the more electron
+rich thiophene. Similar to the solution spectra, the thin ﬁlm
+absorption spectra of the copolymers are identical in shape but
+similar redshift of absorption maximum of P(PTQD-2Th) corre-
+sponding to ICT band was observed, indicating that aggregation
+of polymer main chains and p–pintermolecular interactions
+occurred in the solid state [12]. However, the larger redshift in kmax
+from solution to ﬁlm for P(PTQD-2Th) can be explained that two
+conjugated thiophene groups in P(PTQD-2Th) are more favorable
+Scheme 2. Synthetic route of P(PTQD-Th) andP(PTQD-2Th) copolymers.
+Table 2
+Optical and electrochemical Properties of copolymers P(PTQD-Th) andP(PTQD-2Th) .
+Copolymer kabs
+max
+(nm), solvkabs
+max
+(nm), ﬁlmEox
+onset
+(V)HOMO
+(eV)Ered
+onset
+(V)LUMO
+(eV)Eele
+g
+(eV)Eopt
+g
+(eV)
+P(PTQD-Th) 295, 434 456 1.25 /C05.73 /C00.72 /C03.76 1.97 1.84
+P(PTQD-2Th) 296, 452 472 1.06 /C05.54 /C00.68 /C03.80 1.74 1.70Table 1
+Molecular weights and thermal properties of copolymers P(PTQD-Th) andP(PTQD-
+2Th) .
+Copolymer Yield
+(%)Mna
+(kg mol/C01)Mw
+(kg mol/C01)PDI Tdb
+(/C176C)
+P(PTQD-Th) 85 19400 37300 1.92 340
+P(PTQD-2Th) 80 18500 38900 2.10 350
+aDetermined by GPC in THF on polystyrene standards.
+bDecomposition temperature, determined by TGA in nitrogen based on 5%
+weight loss.140 M.L. Keshtov et al. / Organic Electronics 24 (2015) 137–146
+for the p–pintermolecular interactions between the polymer
+chains. In addition, both the copolymers displayed vibronic fea-
+tures at the low energy absorption bands in thin ﬁlms, implying
+the presence of ordered p–pstacks, and thus ordered structures
+favor the charge mobility. The Eopt
+gvalues of P(PTQD-Th) and
+P(PTQD-2Th) were calculated from the konset of the absorption
+spectra in thin ﬁlms, according to the equation Eopt
+g¼1240 =konset
+and the values are of 1.84 eV and 1.70 eV, respectively ( Table 2 ).
+It is observed that P(PTQD-2Th) showed narrower optical bandgap
+as compared to P(PTQD-Th) . This phenomenon could be attributed
+to the less steric effect, more aggregated conformation and more
+electron rich capability of two thiophene units, in contrast to one
+thiophene unit in P(PTQD-Th) . These results demonstrate that
+P(PTQD-2Th) has a better ability of light harvesting; therefore, it
+could achieve a higher Jscthan P(PTQD-Th) , when employed as
+donor material to fabricate the BHJ polymer solar cells.
+Electrochemical cyclic voltammetry (CV) was employed to
+determine the HOMO and LUMO energy levels of the polymers
+(as shown in Fig. 2 ), which were estimated from the points where
+the current signal of oxidation and reduction potentials starts to
+deviate from the baseline. The onset potentials for oxidation and
+reduction were summarized in Table 2 . The HOMO and LUMO
+energy levels of the copolymers were calculated from the onset
+oxidation and onset reduction potentials according to following
+expressions:
+EHOMO ¼/C0eðEoxd
+onsetþ4:48ÞeV
+ELUMO¼/C0eðEred
+onsetþ4:48ÞeVThe HOMO and LUMO energy levels of P(PTQD-Th) and
+P(PTQD-2Th) are summarized in Table 2 . It can be seen from
+Table 2 that the LUMO levels of P(PTQD-Th) and P(PTQD-2Th)
+do not varies much with the incorporation of different donor units,
+since the LUMO level is controlled by the acceptor unit used in the
+D–A copolymer. The LUMO energy levels of both P(PTQD-Th) and
+P(PTQD-2Th) are higher than that of PC 71BM ( /C04.1 eV), ensuring
+energetically favorable electron transfer from copolymers to
+PC71BM. The HOMO energy levels of P(PTQD-Th) and
+P(PTQD-2Th) are estimated to be /C05.73 eV and /C05.54 eV, respec-
+tively. Both the copolymers possess rather low lying HOMO energy
+levels, and are expected to achieve high Vocin polymer solar cells
+with these copolymers as donor material because the Vocis usually
+proportional to the difference between the HOMO level of donor
+and LUMO level of acceptor. The electrochemical bandgaps calcu-
+lated from the CV measurements, are 1.97 and 1.73 eV, for
+P(PTQD-Th) andP(PTQD-2Th) , respectively. These values are dif-
+ferent from those obtained by optical absorption measurements,
+which was mainly due to the energy barriers of the charge transfer
+at the electrodes during the CV measurements [13]. The energy dif-
+ference between the LUMO energy level between P(PTQD-Th)
+(/C03.76 eV) and P(PTQD-2Th) (/C03.80 eV) and PC 71BM ( /C04.1 eV) is
+about 0.34 eV and 0.30 eV, ensures the photoinduced charge trans-
+fer between the donor and acceptor in the BHJ active layer.
+3.3. Photovoltaic properties
+To investigate the effect of donor unit in the copolymers on the
+photovoltaic properties of copolymers as donor material, the
+Fig. 2. Cyclic voltammetry curves of P(PTQD-Th) and P(PTQD-2Th) ﬁlms on
+platinum electrode in 0.1 mol/L Bu 4NClO 4in CH 3CN solution at scan rate 50 mV/s.
+Fig. 3. Normalized absorption spectra of (a) P(PTQD-Th) :PC 71BM and (b) P(PTQD-
+2Th) :PC 71BM thin ﬁlms cast from CF and DIO/CF solvents.M.L. Keshtov et al. / Organic Electronics 24 (2015) 137–146 141
+devices were fabricated with ITO/PEDOT:PSS/ P(PTQD-Th) or
+P(PTQD-2Th) :PC 71BM/Al structure. The copolymer and PC 71BM in
+different weight ratios were dissolved in CF to make D–A blend
+solution for spin coating. Different weight ratios of copolymer
+and PC 71BM and thickness of the active layers were carefully opti-
+mized, since the tuning of the D/A ratio in the blend is pivotal to
+reach the best compromise between the light harvesting, charge
+carrier transport as well as ideal morphology in the BHJ active
+layer, thus minimizing the loss mechanisms [14]. For both copoly-
+mers, the optimal weight ratio is 1:2. Upon increasing and decreas-
+ing the donor content in the active blended layers, a signiﬁcant
+decreasing in Jsc,Vocor FF was observed, resulting lower PCE.
+The normalized absorption spectra of the thin ﬁlms of copoly-
+mers blended with PC 71BM in the weight ratio of 1:2 (cast from
+CF solvent) are shown in Fig. 3 a and b. It can be seen that the
+absorption spectra of the blended thin ﬁlms showed two distinct
+bands: absorption maximum around 384 nm corresponds to the
+absorption of PC 71BM, whereas the absorption in the longer wave-
+length region is related with the copolymer. This observation indi-
+cates that both PC 71BM and copolymer contribute to the exciton
+generation and thereby to the photocurrent. In order to optimize
+the morphologies of the active layers and thus to improve their
+PCE, 4% (v/v) of 1,8-diiodooctane (DIO) was used as additive [15].
+Figs. 4a and 5a (black color) show the current–voltage ( J–V) char-
+acteristics of the PSCs based on the active layers processed with
+CF only as a solvent, under illumination of AM 1.5G,
+100 mW/cm2, and IPCE spectra of the corresponding devices,
+respectively. The photovoltaic parameters corresponding to J-Vcharacteristics in Figs. 4 a and 5a are summarized in Table 3 .A s
+shown in Table 3 ,P(PTQD-Th) :PC 71BM and P(PTQD-2Th) :PC 71BM
+exhibited overall PCE of 3.65% and 3.96%, respectively. The polymer
+solar cell prepared by the optimal condition (processed with CFonly), the device with P(PTQD-Th) showed a V
+ocof 0.96 V which
+is 0.14 V higher than that of P(PTQD-2Th) . The higher value of
+Vocof the device based on P(PTQD-Th) can be ascribed to the dee-
+per HOMO energy level of P(PTQD-Th) than that for P(PTQD-2Th) .
+However, the Jscfor the P(PTQD-2Th) :PC 71BM based device
+(9.04 mA/cm2) is higher than that for P(PTQD-Th) :PC 71BM based
+device (7.92 mA/cm2), mainly attributed to the broader absorption
+proﬁle and lower optical bandgap of P(PTQD-2Th) as compared to
+P(PTQD-Th) . The broader absorption of P(PTQD-2Th) :PC 71BM
+active layer leads to the generation of more excitons after the
+absorption of light and leads to higher photocurrent as compared
+to that for P(PTQD-Th) :PC 71BM layer.
+The incident photon to current conversion efﬁciency (IPCE) val-
+ues were calculated from the expression
+IPCEðkÞ¼1240 Jsc=kPin
+where Jscis the photocurrent measured under short circuit condi-
+tions, kis the wavelength of the incident monochromatic light,
+and Pinis the incident photon ﬂux. As shown in Figs. 4b and 5b,
+the IPCE spectra of the devices closely resemble with the absorption
+spectrum of respective active layer, which suggests that both the
+copolymers and PC 71BM contributes to the photocurrent
+Fig. 4. (a)J–Vcharacteristics under illumination and (b) IPCE spectra of BHJ
+polymer solar cells based on P(PTQD-Th) :PC 71BM cast from CF and DIO/CF solvents.
+ Fig. 5. (a)J–Vcharacteristics under illumination and (b) IPCE spectra of BHJ
+polymer solar cells based on P(PTQD-2Th) :PC 71BM cast from CF and DIO/CF
+solvents.142 M.L. Keshtov et al. / Organic Electronics 24 (2015) 137–146
+generation. The higher value of IPCEs in the measured wavelength
+range for the solar cell fabricated with P(PTQD-2Th) :PC 71BM as
+compared to that for P(PTQD-Th) :PC 71BM, is consistent with the
+larger values of Jscfor former device.
+Since, in the BHJ organic solar cell with an active layer consists
+of donor (hole transporting component) and PCBM (electron trans-
+port material), therefore the balance charge transport between theelectron and hole through the different percolative pathways is
+necessary to avoid the formation of space charge near thecollecting electrodes. The hole mobilities of P(PTQD-Th) and
+P(PTQD-2Th) in the optimized BHJ active ﬁlms extracted from
+the space charge limited current (SCLC) J–V characteristics
+obtained in dark for hole only devices. Fig. 6 shows the dark cur-
+rent characteristics of (ITO/PEDOT:PSS/ P(PTQD-Th) or
+P(PTQD-2Th) :PC 71BM (1:2)/Au devices as a function of bias voltage
+corrected for the built-in voltage determined from the difference in
+the work functions of the Au and PEDOT:PSS/ITO electrodes. In the
+presence of carrier traps in active layers, a trap ﬁlled limited (TFL)
+region exists between the Ohmic and trap free SCLC regions. The
+SCLC behavior is characterized by Mott-Gurney Law and expressed
+as
+J¼ð9=8ÞelðV2=L3Þ
+where eis the static dielectric constant of the medium, lis the
+charge carrier mobility, Vis applied voltage corrected with
+built-in potential arises from the work functions of anode and cath-
+ode electrodes, and Lis the thickness of the active layer. The hole
+mobilities for P(PTQD-Th) andP(PTQD-2Th) in the BHJ active lay-
+ers evaluated using above expression ( e=3eo) were 9.16 /C210/C06
+and 1.45 /C210/C05cm2/Vs, respectively. Similarly, we have also esti-
+mated the electron mobilities in above BHJ active layers using
+ITO/Al/ P(PTQD-Th) orP(PTQD-2Th) :PC 71BM (1:2)/Al, using above
+SCLC model and found that the electron mobilities for both the
+copolymers in BHJ active layers are almost same, i.e.
+2.46 /C210/C04cm2/Vs. It can be seen from these observations that
+the electron to hole mobility ratios for the devices based on
+P(PTQD-Th) :PC 71BM and P(PTQD-2Th) :PC 71BM are 27 and 17,
+respectively. Therefore, the higher Jscand FF for the device based
+on P(PTQD-2Th) :PC 71BM active layer as compared to
+P(PTQD-Th) :PC 71BM, attributed to the more balanced charge
+transport.
+The overall PCEs of the BHJ polymer solar cells based on these
+copolymer blends with PC 71BM are poor as compared to recently
+reported D–A polymers. Taking into the account that Vocvalues
+for these devices presented herein appear to be high (which are
+attributed to the deeper HOMO level of these copolymer donors)
+their poor overall PCE can be attributed to the low Jscand FF values.
+These are related to the light harvesting efﬁciency of the BHJ active
+layers, ﬁlm morphology, unbalanced charge transport, and their
+collection at appropriate electrodes. In most of the BHJ organic
+solar cells, the Jscvalue is determined by both electron and hole
+transport rates. Generally, the electron mobility is much higher
+than the hole mobility, resulting in formation of the space charge
+accumulation near the anode and increased recombination losses
+of charges, due to the unbalanced charge transport. Moreover,
+the nanoscale morphology of the active layer can also diminish
+Fig. 7. TEM images of P(PTQD-2Th) :PC 71BM ﬁlms cast from (a) CF and (b) DIO/CF solvents. Scale bar is 100 nm.
+Fig. 6. Current–voltage ( J–V) characteristics in dark for hole-only using P(PTQD-
+Th):PC 71BM and (b) P(PTQD-2Th) :PC 71BM thin ﬁlms cast from CF and DIO/CF
+solvents.Table 3
+Photovoltaic parameters of polymer solar cells based on P(PTQD-Th) orP(PTQD-
+2Th) :PC 71BM under illumination of AM1.5G 100 mW/cm2.
+Polymer:PC 71BM (1:2) DIO Jsc(mA/cm2)Voc(V) FF PCE max
+(PCE ave)a(%)
+P(PTQD-Th) w/o 7.92 0.96 0.48 3.65 (3.55)a
+w 10.76 0.92 0.56 5.54 (5.48)a
+P(PTQD-2Th) w/o 9.04 0.84 0.52 3.95 (3.86)a
+w 11.82 0.80 0.60 5.67 (5.58)a
+aAverage PCE for 10 devices.M.L. Keshtov et al. / Organic Electronics 24 (2015) 137–146 143
+the solar cell performance, if the domain sizes and surface rough-
+ness are beyond the length scale of exciton diffusion length, pro-
+hibited the exciton dissociation and charge transport.
+It has been reported for polymer based BHJ solar cells that the
+morphology of the active layer can be signiﬁcantly improved by
+appropriate treatments techniques which include thermal
+annealing, vapor solvent annealing, and solvent additives [16] to
+inﬂuence the domain sizes. Among all treatments, the choice of
+solvent and solvent additive plays an important role and greatly
+inﬂuences the overall PCE of the organic solar cell [17].I na n
+effort to improve the performance of the BHJ solar cells
+based on the P(PTQD-Th) :PC 71BM and P(PTQD-2Th) :PC 71BM
+active layers, we have used the solvent additives method and
+prepared the BHJ polymer solar cells with P(PTQD-Th) :PC 71BM and
+P(PTQD-2Th) :PC 71BM active layers from 3% v/v mixture of DIO
+and CF. The J/C0Vcharacteristics of resulting devices are shown in
+Figs. 4a and 5a (red color) and corresponding photovoltaic param-
+eters are listed in Table 3 . The overall PCEs of the devices were
+improved up to 5.54% and 5.67% for P(PTQD-Th) :PC 71BM and
+P(PTQD-2Th) :PC 71BM active layers, respectively. The enhanced
+performance of the latter devices is attributed to improved Jsc
+(10.76 mA/cm2and 11.82 mA/cm2forP(PTQD-Th) :PC 71BM and
+P(PTQD-2Th) :PC 71BM, respectively) and FF (0.58 and 0.60 for
+P(PTQD-Th) :PC 71BM and P(PTQD-2Th) :PC 71BM, respectively) val-
+ues. The improved Jscvalues are ascribed to the enhanced IPCE
+response of the devices (Figs. 4b and 5b, red color). As shown in
+Figs. 4b and 5b, the devices processed from the DIO/CF solvent
+exhibit stronger and broader IPCE responses, as compared to CF
+only processed devices.
+As can be seen from the absorption spectra ( Fig. 3 a and b) the
+active layers processed with DIO/CF exhibit high absorption coefﬁ-
+cients as compared to those for the active layers spin cast from CF,
+indicating that the light harvesting ability of the active layers has
+been enhanced. Since the light harvesting efﬁciency strongly inﬂu-
+ences the exciton generation, and the photocurrent, the improved
+values of Jscmay be attributed to the enhanced light harvesting
+efﬁciencies of the active layers, processed from DIO/CF solvent.
+Moreover, the high values of FF for P(PTQD-2Th) based devices
+may be partly attributed to the low value of series resistance ( Rs),
+as obtained from the slope of the J–Vcharacteristics in forward
+bias, under illumination around open circuit voltage, and high val-
+ues of the shunt resistance ( Rsh), derived from the slope of same J–V
+characteristics in third quadrant.
+Solvent additives also play an important role in morphology
+control in polymer solar cells [18]. Transmission electron micro-
+scopy (TEM) method was used to investigate the effect of the use
+of DIO on the phase separated morphologies of the
+polymer:PC 71BM blends. The TEM images are shown in Fig. 7 for
+P(PTQD-2Th) :PC 71BM spin cast from CF and DIO/CF. Similar TEM
+images have been observed for the P(PTQD-Th) :PC 71BM ﬁlms. As
+shown in Fig. 7 a, the P(PTQD-2Th) :PC 71BM thin ﬁlm processed
+with CF only showed serve phase separation, i.e. big size for light
+and dark domains, corresponding to the aggregation of polymer
+and PC 71BM respectively, can be observed, however, after the addi-
+tion of DIO, these big size aggregations of polymer and PC 71BM are
+reduced ( Fig. 7 b). These results demonstrate that better nanoscale
+phase separation and interpenetrating network were formed with
+the addition of DIO, resulting in signiﬁcant improvements in values
+ofJscand FF of the devices.
+To further investigate the mechanism responsible for the
+enhancement in the photovoltaic performance of the devices with
+solvent additives, we compared the maximum exciton generation
+rate ( Gmax) and exciton dissociation probabilities of the devices
+prepared with and without solvent additive for
+P(PTQD-2Th) :PC 71BM active layers, using the analytical approach
+reported by Mihailetchi and Chen [19].Fig. 8 shows the effect ofsolvent additive on the photocurrent density ( Jph). The value of
+Jphis determined as Jph=JL/C0JD, where JLand JDare the current
+densities under illumination and in the dark. The plot of Jphwith
+respect to the effective voltage Veff=Vo/C0Vapp, where Vois the
+compensation voltage at which Jphis zero and Vappis the applied
+voltage, and is shown in Fig. 8 . It can be seen from Fig. 8 that in
+both the devices, Jphreaches to saturation at higher voltage, sug-
+gesting that all photogenerated excitons in the active layer are dis-
+sociated into free charge carriers and all the carriers are collected
+by at the electrodes [20]. The saturation photocurrent density
+(Jsat) correlates with the value of Gmax, given by Jsat=qGmaxL, where
+qis the electronic charge and Lis the thickness of active layer.
+From Fig. 8 , we observed that the value of Jsatfor the device based
+on solvent additive processed active layer was higher than that for
+the device based on without solvent additive processing and calcu-
+lated values of Gmaxhave same trend. Since the value of Gmaxis
+governed by the absorption of light, the enhanced value suggests
+that the solvent additive increases the degree of light harvesting
+in the device which is consistent with the absorption spectra of
+active layer processed with DIO/CF ( Fig. 5 ). The higher value of
+Jsatfor the device processed with solvent additive as compared to
+that of without additive may be attributed to the effective charge
+carrier transport and their collection, as conﬁrmed from the TEMand differences in the hole mobilities. We have estimated the
+values of G
+maxand found that its values for the devices processed
+with and without solvent additive were 9.45 /C21027and
+7.68 /C21027m/C03s/C01, respectively. The increased value of Gmax
+may be attributed to the increased light harvesting ability of the
+active layer, since the value of Gmaxis governed by the absorption
+of light and it is consistent with the enhanced absorption.
+The ratio Jph/Jsatis the product of exciton dissociation efﬁciency
+and charge collection efﬁciency [21]. Under the short circuit condi-
+tions, ( V= 0 V), the ratio of Jph/Jsatis about 0.89 for the device pro-
+cessed with additive while it is only 0.84 for the device based on
+active layer processed without additive, indicating that the solvent
+additive induces the morphology of the active layer with better
+domain sizes in nanoscale range that facilitated the excitons to dis-
+sociate into free charge carriers [22]. In general, a lower value of
+Jph/Jsatsuggests either reduced exciton dissociation efﬁciency or
+charge collection efﬁciency and in the device based on the active
+layer processed without solvent additive; the bimolecular recom-
+bination is dominant and leads to lower FF of polymer solar cells.
+Fig. 8. Photocurrent density ( Jph) vs effective voltage ( Veff) characteristics of devices
+based on P(PTQD-2Th) :PC 71BM blends processed with CF and DIO/DF.144 M.L. Keshtov et al. / Organic Electronics 24 (2015) 137–146
+4. Conclusions
+Two new donor–acceptor conjugated copolymers P(PTQD-Th)
+and P(PTQD-2Th) that incorporate same 9-(2-octyldodecyl)-
+8H-pyrrolo[3,4- b]bisthieno[2,3- f:30,20-h]quinoxaline-8,10(9 H)-dio-
+ne as strong acceptor and thiophene (Th) and bi-thiophene (2Th) as
+different weak donors, respectively, were synthesized by Stille
+cross-coupling reaction and characterized by gel permeation chro-
+matography (GPC),1H NMR, UV–Vis absorption, thermal analysis
+and electrochemical cyclic voltammetry (CV) tests. HOMO energy
+levels of P(PTQD-Th) and P(PTQD-2Th) are /C05.36 eV and
+/C05.24 eV, respectively, implying that they can be inﬂuenced by
+modulation of the ICT strengths resulting from the presence of
+electron donors with various electron-donor abilities. The LUMO
+levels are about /C03.64 eV and /C03.62 eV for P(PTQD-Th) and
+P(PTQD-2Th) , respectively, and they are greater than that of
+PC71BM (ca. /C04.0 eV) thus we would expect efﬁcient charge trans-
+fer/dissociation to occur in corresponding devices. The optimized
+photovoltaic devices were fabricated with an active layers of
+P(PTQD-Th) :PC 71BM and P(PTQD-2Th) :PC 71BM blends cast from
+CF, they showed overall PCEs of 3.65% and 3.95%, respectively.
+The PCEs of the photovoltaic devices based on
+P(PTQD-Th) :PC 71BM and P(PTQD-2Th) :PC 71BM active layers pro-
+cessed from the DIO/CF solvent increased up to 5.26% and 5.67%,
+respectively. These improvements resulted from the combination
+of enhanced light absorption induced by the solvent additive. The
+observed enhancement in FF attributed to the more controlled
+favorable nanomorphology for exciton dissociation and charge
+transport within the active layer.
+Acknowledgements
+M.L.K. and S.A.K. and thankful to Russian Science Foundation
+(grant number 14-13-01444) for ﬁnancial assistance.
+Appendix A. Supplementary data
+Supplementary data associated with this article can be found, in
+t h eo n l i n ev e r s i o n ,a t http://dx.doi.org/10.1016/j.orgel.2015.05.023 .
+References
+[1](a) J.M. Szarko, J. Guo, Y. Liang, B. Lee, B.S. Rolczynski, J. Strzalka, T. Xu, S. Loser,
+T.J. Marks, L. Yu, L.X. Chen, When function follows form: effect of donor
+copolymer side chains on ﬁlm morphology and BHJ solar cell performance,
+Adv. Mater. 22 (2010) 5468–5472 ;
+(b) G. Yu, J. Gao, J.C. Hummelen, F. Wudl, A.J. Heeger, Polymer photovoltaicsolar cells: enhanced efﬁciencies via a network of internal donor-acceptorheterojunctions, Science 270 (1995) 1789–1791
+;
+(c) J. Chen, Y. Cao, Development of novel conjugated donor polymers for highefﬁciency bulk heterojunction photovoltaic devices, Acc. Chem. Res. 42 (2009)
+1709–1718
+;
+(d) G. Dennler, M.C. Scharber, C.J. Brabec, Polymer – fullerene bulkheterojunction solar cells, Adv. Mater. 21 (2009) 1323–1338
+.
+[2]A.J. Heeger, Bulk heterojunction solar cells: understanding the mechanism of
+operation, Adv. Mater. 26 (2014) 10–28 .
+[3](a) Z. He, C. Zhong, S. Su, M. Xu, H. Wu, Y. Cao, Enhanced power conversion
+efﬁciency in polymer solar cells using an inverted device structure, Nat.
+Photonics 6 (2012) 591–595 ;
+(b) C. Cabanetos, A. El Labban, J.A. Bartelt, J.D. Douglas, W.M. Mateker, J.M.
+Fréchet, M.D. McGehee, P.M. Beaujuge, Linear side chains in benzo[1,2-b:4,5-
+b0]dithiophene-Thieno[3,4-c]pyrrole-4,6-dione polymers direct self assembly
+and solar cell performance, J. Am. Chem. Soc. 135 (2013) 4656–4659 ;
+(c) J. You, L. Dou, K. Yoshimura, T. Kato, K. Ohya, K. Moriarty, K. Emery, C.C.Chen, J. Gao, G. Li, Y. Yang, in: A polymer tandem solar cells with 10.6% power
+conversion efﬁciency, Nat. Commun. 4 (2013) 1446
+;
+(d) M. Zhang, X. Guo, S. Zhang, J. Hou, Synergistic effect of ﬂuoination on
+molecular energy level modulation in highly efﬁcient photovoltaic polymers,
+Adv. Mater. 26 (2014) 1118–1123 ;
+(e) L. Ye, S. Zhang, W. Zhao, H. Yao, J. Hou, Highly efﬁcient 2D-conjugatedbenzodithiophene based photovoltaic polymer with linear alkylthio side chain,
+Chem. Mater. 26 (2014) 3603–3605
+;(f) K. Zhang, C. Zhong, S. Liu, C. Mu, Z. Li, H. Yan, F. Huang, Y. Cao, Highlyefﬁcient inverted polymer solar cells based on a cross-linkable water-/alcohol-
+soluble conjugated polymer interlayer, ACS Appl. Mater. Interfaces 6 (2014)
+10429–10435
+;
+(g) Y. Liu, J. Zhao, Z. Li, C. Mu, W. Ma, H. Hu, K. Jiang, H. Lin, H. Ade, H. Yan,
+Aggregation and morphology control enables multiple cases of high efﬁciencypolymer solar cells, Nat. Commun. (2014), http://dx.doi.org/10.1038/
+ncomms6293 .
+[4](a) Z. He, C. Zhong, X. Huang, W.Y. Wong, H. Wu, L. Chen, S. Su, Y. Cao,
+Simultaneous enhancement of open circuit voltage, short circuit density and
+ﬁll factor in polymer solar cells, Adv. Mater. 23 (2011) 4636–4643 ;
+(b) J. Kesters, T. Ghoos, H. Penxten, J. Drijkoningen, T. Vangerven, D.M. Lyons,
+B. Verreet, T. Aernouts, L. Lutsen, D. Vanderzande, J. Manca, W. Maes,
+Imidazollium-substituted polythiophenes as efﬁcient electron transport
+materials improving photovoltaic performance, Adv. Energy Mater. 3 (2013)
+1180–1185 ;
+(c) W. Zhang, Y. Wu, Q. Bao, F. Gao, J. Fang, Morphological control for highlyefﬁcient inverted polymer solar cells via the backbone design of cathodeinterlayer materials, Adv. Energy Mater. 4 (2014) 1400359
+;
+(d) H. Zhou, Y. Zhang, C.K. Mai, S.D. Collins, T.Q. Nguyen, G.C. Bazan, A.J.Heeger, Conductive conjugated polyelectrolyte as hole transporting layer for
+organic bulk heterojunction solar cells, Adv. Mater. 26 (2014) 780–785
+.
+[5](a) F.C. Krebs, N. Espinosa, M. Hösel, R.R. Søndergaard, M. Jørgensen, Rise to
+power-OPV based solar park, Adv. Mater. 26 (2014) 29–39 ;
+(b) N. Espinosa, M. Hosel, M. Jørgensen, F.C. Krebs, Large scale deployment ofpolymer solar cells on land, on sea and in the air, Energy Environ. Sci. 7 (2014)
+855–866
+.
+[6](a) S.H. Park, A. Roy, S. Beaupre, S. Cho, N. Coates, J.S. Moon, D. Moses, M.
+Leclerc, K. Lee, A.J. Heeger, Bulk heterojunction solar cells with internal
+quantum efﬁciency approaching 100%, Nat. Photonics 3 (2009) 297–302 ;
+(b) N. Wang, Z. Chen, W. Wei, Z.H. Jiang, Fluorinated benzothiadiazole-basedconjugated polymers for high performance polymer solar cells, without any
+processing additives or post treatments, J. Am. Chem. Soc. 135 (2013) 17060–
+17068
+;
+(c) H.L. Zhong, Z. Li, F. Deledalle, E.C. Fregoso, M. Shahid, Z.P. Fei, C.B. Nielsen,
+N.Y. Gross, S. Rossbauer, T.D. Anthopoulos, J.R. Durrant, M. Heeney, Fused
+dithienogemolodithiophene low bandgap polymers for high performance
+organic solar cells without processing additives, J. Am. Chem. Soc. 135
+(2013) 2040–2043 .
+[7](a) Y. Liang, L. Yu, A new class of semiconducting polymers for bulk
+heterojunction solar cells with exceptionally high performance, Acc. Chem.
+Res. 43 (2010) 1227–1236 ;
+(b) A. Facchetti, Conjugated polymers for organic electronics and photovoltaiccell applications, Chem. Mater. 23 (2011) 733–758
+.
+[8](a) J.H. Kim, C.E. Song, H.U. Kim, A.C. Grimsdale, S.J. Moon, W.S. Shin, S.K. Choi,
+D.H. Hwang, High open circuit voltage solution-processed tandem organic
+photovoltaic cells employing a bottom cell using a medium band gapsemiconducting polymer, Chem. Mater. 25 (2013) 2722–2732
+;
+(b) E. Wang, L. Hou, Z. Wang, S. Hellström, F. Zhang, O. Inganäs, M.R.Andersson, An easily synthesized blue polymer for high performance polymer
+solar cells, Adv. Mater. 22 (2010) 5240–5244
+;
+(c) X. Guo, M. Zhang, J. Tan, S. Zhang, L. Huo, W. Hu, Y. Li, J. Hou, Inﬂuence of D/
+A ratio on photovoltaic performance of a highly efﬁcient polymer solar cell
+system, Adv. Mater. 24 (2012) 6536–6541 ;
+(d) H.C. Chen, Y.H. Chen, C.C. Liu, Y.C. Chien, S.W. Chou, P.T. Chou, Prominentshort circuit currents of ﬂuorinated quinoxaline -based copolymers solar
+cells with a power conversion efﬁciency of 8%, Chem. Mater. 24 (2012) 4766–
+4772
+.
+[9](a) L.J. Lindgren, F. Zhang, M. Andersson, S. Barrau, S. Hellström, W. Mammo, E.
+Perzon, O. Inganäs, M.R. Andersson, Synthesis, characterization, and devices of
+a series of alternating copolymers for solar cells, Chem. Mater. 21 (2009) 3491–
+3502 ;
+(b) H.C. Chen, Y.H. Chen, C.H. Liu, Y.H. Hsu, Y.C. Chien, W.T. Chuang, C.Y. Cheng,C.L. Liu, S.W. Chou, S.H. Tung, P.T. Chou, Fluorinated thienyl-quinoxaline basedD–A type copolymer toward efﬁcient polymer solar cells: synthesis,
+characterization, and photovoltaic properties, Polym. Chem. 4 (2013) 3411–
+3418
+;
+(d) A. Iyer, J. Bjorgaard, T. Anderson, M.E. Köse, Quinoxaline-basedsemiconducting polymers: effect of ﬂuorination on the photophysical,
+thermal, and charge transport properties, Macromolecules 45 (2012) 6380–
+6389
+.
+[10] (a) T. Hu, L. Han, M. Xiao, X. Bao, T. Wang, M. Sun, R. Yang, Enhancement of
+photovoltaic performance by increasing conjugation of the acceptor unit in
+benzothiophene and quinoxaline polymers, J. Mater. Chem. C 2 (2014) 8047–
+8053 ;
+(b) Y. Zhang, J. Zou, H.L. Yip, K.S. Chen, D.F. Zeigler, Y. Sun, A.K.Y. Jen,
+Indacenodithiophene and quinoxaline-based conjugated polymers for highly
+efﬁcient polymer solar cells, Chem. Mater. 23 (2011) 2289–2291 ;
+(c) Y. Lee, Y.M. Nam, W.H. Jo, Enhnaced device performance of polymer solarcells by planarization of quinoxaline derivative in a low bandgap polymer, J.
+Mater. Chem. 21 (2011) 8583–8590
+;
+(d) H.J. Song, T.H. Lee, M.H. Han, J.Y. Lee, D.K. Moon, Synthesis of donor-
+acceptor polymers through control of the chemical structure: improvement
+of PCE by planar structure of polymer backbone, Polymer 54 (2013) 1072–
+1079 .M.L. Keshtov et al. / Organic Electronics 24 (2015) 137–146 145
+[11] E. Zhou, J. Cong, K. Tajima, K. Hashimoto, Synthesis and photovoltaic
+properties of donor-acceptor copolymers based on 5,8-dithien-2-yl-2,3-
+diphenylquinoxaline, Chem. Mater. 22 (2010) 4890–4895 .
+[12] L. Huo, L. Ye, Y. Wu, Z. Li, X. Guo, M. Zhang, S. Zhang, J. Hou, Conjugated and
+non-conjugated substitution effect on photovoltaic properties on
+benzodifuran-based photovoltaic polymers, Macromolecules 45 (2012)6923–6929
+.
+[13] S.C. Price, A.C. Stuart, L. Yang, H. Zhou, W. You, Fluorine substituted conjugated
+polymer of medium bandgap yields 7% efﬁciency in polymer-fullerene solar
+cells, J. Am. Chem. Soc. 133 (2011) 4625–4631 .
+[14] (a) A. Moliton, J.M. Nunzi, Polym. Int. 55 (2005) 583–600 ;
+(b)B. Kippelen, J.L. Brédas, Organic photovoltaics, Energy Environ. Sci. 2 (2009)
+251–261 .
+[15] (a) C. Piliego, T.W. Holcombe, J.D. Douglas, C.H. Woo, P.M. Beaujuge, J.M.
+Frechet, Synthetic control of structural order in N-alkylthieno[3,4-c]pyrrole-
+4,6-dione based polymers in efﬁcient solar cells, J. Am. Chem. Soc. 132 (2010)
+7595–7597 ;
+(b) Y.P. Zou, A. Najari, P. Berrouard, S. Beaupre, B.R. Aich, Y. Tao, M. Leclerc, A
+thieno[3,4-c]pyrrole-4,6-dione based copolymer for efﬁcient solar cells, J. Am.
+Chem. Soc. 132 (2010) 5330–5331 ;
+(c) C.M. Amb, S. Chen, K.R. Graham, J. Subbiah, C.E. Small, F. So, J.R. Reynolds,Dithienogermole as a fused electron donor in bulk heterojunction solar cells, J.
+Am. Chem. Soc. 133 (2011) 10062–10065
+;
+(d) T.Y. Chu, J.P. Lu, S. Beaupre, Y.G. Zhang, J.R. Pouliot, S. Wakim, J.Y. Zhou, M.
+Leclerc, Z. Li, J.F. Ding, Y. Tao, Bulk heterojunction solar cells using thieno[3,4-
+c]pyrrole-4,6-dione and dithieno[3,2-b:20,30-d]silole copolymer with a power
+conversion efﬁciency of 7.3%, J. Am. Chem. Soc. 133 (2011) 4250–4253 ;
+(e) J. Jo, A. Pron, P. Berrouard, W.L. Leong, J.D. Yuen, J.S. Moon, M. Leclerc, A.J.
+Heeger, A new terthiophene–thienopyrrolodione copolymer based bulk
+heterojunction solar cell with high open circuit voltage, Adv. Energy Mater.
+2 (2012) 1397–1403 ;
+(e) N.J. Zhou, X.G. Guo, R.P. Ortiz, S.Q. Li, S.M. Zhang, R.P.H. Chang, A. Facchetti,T.J. Marks, Bithiophene imide and benzodithiazole copolymers for efﬁcient
+inverted polymer solar cells, Adv. Mater. 24 (2012) 2242–2248
+.
+[16] (a) C.J. Brabec, M. Heeney, I. McCulloch, J. Nelson, Inﬂuence of blend micro-
+structures on bulk heterojunction organic photovoltaic performance, Chem.
+Soc. Rev. 40 (2011) 1185–1199 ;
+(b) F. Padinger, R.S. Rittberger, N.S. Sariciftci, Effects of postproductiontreatment on plastic solar cells, Adv. Funct. Mater. 13 (2003) 85–88
+;
+(c) A.J. Moule, K. Meerholz, Controlling morphology in polymer –fullerene
+mixtures, Adv. Mater. 20 (2008) 240–245 ;(d) F. Machui, P. Maisch, S. Langner, J. Krantz, T. Ameri, C.J. Brabec,Classiﬁcation of additive for organic photovoltaic devices, Chem. Phys.
+Chem. 16 (2015) 1275–1280
+.
+[17] (a) J. Rogers, K. Schmidt, M. Toney, E. Kramer, G.C. Bazan, Structural order in
+bulk heterojunction ﬁlms prepared with solvent additives, Adv. Mater. 23
+(2011) 2284–2288 ;
+(b) S. Kwon, J.K. Park, G. Kim, J. Kong, G.C. Bazan, K. Lee, Synergistic effect of
+processing additives and optical spacers in bulk heterojunction solar cells, Adv.
+Energy Mater. 2 (2012) 1420–1424 ;
+(c) Y. Kim, G. Kim, J. Lee, K. Lee, Morphology controlled bulk heterojunctionlayers of fully electro-spray coated organic solar cells, Sol. Energy Mater. Sol.Cells 105 (2012) 272–279
+;
+(d) Y. Gu, C. Wang, T.P. Russell, Multi-length scale morphologies in PCPDTBT/PCBM bulk heterojunction solar cells, Adv. Energy Mater. 2 (2012) 683–690
+;
+(e) X. Guo, C. Cui, M. Zhang, L. Huo, Y. Huang, J. Hou, Y. Li, High efﬁciencypolymer solar cells based on poly (3-hexylthiophene)/indene C70 bis-adduct
+with solvent additive, Energy Environ. Sci. 5 (2012) 7943–7949
+.
+[18] H.C. Liao, C.C. Ho, C.Y. Chang, M.H. Jao, S.B. Darling, W.F. Su, Additives for
+morphology control in high-efﬁciency organic solar cells, Mater. Today 16
+(2013) 326–336 .
+[19] (a) F.-C. Chen, J.-L. Wu, C.-L. Lee, Y. Hong, C.-H. Kuo, M.H. Huang, Plasomic
+enhanced polymer photovoltaic devices incorporating solution processable
+metal nanoparticles, Appl. Phys. Lett. 95 (2009) 013305 ;
+(b) V. Mihailetchi, L. Koster, J. Hummelen, P. Blom, Photocurrent generation in
+polymer-fullerene bulk heterojunctions, Phys. Rev. Lett. 93 (2004) 216601 ;
+(c) V.D. Mihailetchi, H. Xie, B. de Boer, L.A. Koster, P.W. Blom, Charge transportand photocurrent generation in poly(3-hexylthiophene):methanofullerene
+bulk heterojunction solar cells, Adv. Funct. Mater. 16 (2006) 699–708
+.
+[20] (a) J. Peet, J. Kim, N.E. Coates, W.L. Ma, D. Moses, A.J. Heeger, G.C. Bazan,
+Efﬁciency enhancement in low bandgap polymer solar cells by processing with
+alkane dithiols, Nat. Mater. 6 (2007) 497–500 ;
+(b) Z. He, C. Zhong, X. Huang, W.Y. Wong, H. Wu, L. Chen, S. Su, Y. Cao,Simultaneous enhancement of open circuit voltage, short circuit current
+density and ﬁll factor in polymer solar cells, Adv. Mater. 23 (2011) 4636–4643
+.
+[21] V. Shrotriya, Y. Yao, G. Li, Y. Yang, Effect of self-organization in
+polymer/fullerene bulk heterojunctions on solar cells, Appl. Phys. Lett. 89
+(2006) 063505 .
+[22] J.-L. Wu, F.-C. Chen, Y.-S. Hsiao, F.-C. Chien, P. Chen, C.-H. Kuo, M.H. Huang, C.-
+S. Hsu, Surface plasmonic effects of metallic nanoparticles on the performance
+of polymer bulk heterojunction solar cells, ACS Nano 5 (2011) 959–967 .146 M.L. Keshtov et al. / Organic Electronics 24 (2015) 137–146

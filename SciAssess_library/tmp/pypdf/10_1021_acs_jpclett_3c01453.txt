@@ -1,0 +1,1256 @@
+TheRelationshipbetweenIonicConductivityandSolvation
+StructuresofLocalizedHigh-Concentration FluorinatedElectrolytes
+forLithium-IonBatteries
+MdJamilHossain,QishengWu,EdelmyJ.MarinBernardez, CalvinD.Quilty,AmyC.Marschilok,
+EstherS.Takeuchi, DavidC.Bock,KennethJ.Takeuchi, andYueQi*
+CiteThis:J.Phys.Chem.Lett.2023,14,7718−7731
+ ReadOnline
+ACCESS
+ Metrics &More
+ Article Recommendations +sıSupporting Information
+ABSTRACT: Localized high-concentration electrolytes (LHCEs) combine adiluentwitha
+high-concentration electrolyte, offering promising properties. Theions,solvent, anddiluent
+interact toformcomplex heterogeneous liquidstructures, wherehighsaltconcentration
+clusters areembedded inthediluent. Optimizing LHCEs fordesiredelectrolyte properties
+likehighionicconductivity, lowviscosity, andeffective solidelectrolyte interphase (SEI)
+formation abilitywithinthevastchemical andcompositional designspacerequires deeper
+understanding andtheoretical guidance. Weinvestigated thestructures andconductivities of
+LHCEs basedonafluorinated solventwithtwodifferent diluents atvaryingconcentrations.
+2,2,3,3-Tetrafluoropropyl trifluoroacetate (TFPTFA) entersthesolvation clusterduetoits
+stronger Li-ioninteractions, whereas 1,1,2,2-tetrafluoroethyl 2,2,2-trifluoroethyl ether
+(TFETFE) entersonlyatextremely highdiluentconcentrations. Theionicconductivity
+increases withdecreasing diluent concentrations, withaslopechange duringcluster
+percolation. Overall, TFETFE demonstrates highereffectiveness thanTFPTFA, forming
+higherlocalsaltconcentration clusters andresulting inhigherionicconductivity.
+Lithium-ion batteries (LIBs)areincreasingly required to
+operate underabroadrangeofoperational conditions,
+pushing thelimitsofthecurrent stateoftheart.Extreme
+conditions ofhighoperating voltage,1widetemperature
+range,2fastcharge,3andintense abuse4present problems
+withstability andsafety,primarily duetothelimitations of
+traditional Li-ioncarbonate-based electrolytes. Thus,thereisa
+criticalneedtodevelop novelelectrolytes withenhanced
+functionality underthisdiverse setofenvironments and
+operating parameters. Anidealelectrolyte foroperation under
+anarrayofextreme regimes should havethefollowing
+characteristics: (a)sufficient (de)solvation energytonotonly
+dissolve lithium saltbutalsodesolvate Li+atelectrode
+interfaces, (b)chemical inertness toward battery materials,
+(c)lowviscosity tofavorionmobility, (d)awide
+electrochemical window, and(e)alowmelting point,high
+boilingpoint,andnonflammability.2
+Recently, newelectrolyte systems calledlocalized high-
+concentration electrolytes (LHCEs)5−7haveshownpotential
+toachievehighperformance acrossmultiple extreme regimes.
+Thedevelopment ofLHCEs wasmotivated byhigh-
+concentration electrolytes (HCEs), theunique solution
+structure whichwasattributed totheformation ofmorestable
+solidelectrolyte interfaces (SEIs), especially onLi-metal
+electrodes.8−10Inaconventional low-concentration electrolyte
+(LCE),theSEIisprimarily derivedfromdecomposition ofthe
+freesolventandsolvent-separated ionpairs(SSIPs). However,foraconcentrated electrolyte, duetothescarcity ofsolvent
+molecules, contactionpairs(CIPs,withtheanioncoordinat-
+ingtoasingleLi+cation)andcation−ion aggregates (AGGs,
+withtheanioncoordinating totwoormoreLi+cations)
+dominate, andthedecomposed saltanionsbecome amajor
+component oftheSEI.8Thisnewclassofelectrolytes hasthe
+advantages ofhighoxidation resistance, highcarrierdensity,
+andhighCoulombic efficiency. Buttheyalsohavedisadvan-
+tages,suchaslowconductivity, highviscosity, andhighcost.
+Therefore, alow-viscosity diluent(anon-ion-solvating solvent)
+wasintroduced toreducetheoverallsaltconcentration but
+retainorimprove thehighlyconcentrated salt−solvent clusters
+aspresent intheHCE.Anidealdiluentismiscible withthe
+primary solventbutdoesnot,onitsown,dissolve theLi+salt
+inanyappreciable amount. Thissolubility conflict resultsin
+theformation ofdomains oflocalhighsaltconcentration
+whichmimicthedesirable behavior oftheparentHCE.11
+Theseelectrolytes areknown asLHCEs,11,12pseudo-
+concentrated electrolytes (PCEs),13orcounter-solvent electro-
+Received: May26,2023
+Accepted: August9,2023
+Published: August22,2023
+Letter pubs.acs.org/JPCL
+©2023American Chemical Society
+7718https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−7731
+Downloaded via SHANGHAI JIAO TONG UNIV on May 27, 2025 at 07:17:43 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+lytes.14Thesesystems havedemonstrated manyofthe
+beneficial aspects ofHCEswhilesimultaneously addressing
+thedisadvantages ofhighsaltconcentrations inone-solvent
+systems. Various experimental studies havereported the
+influence ofdiluents onthesolvation structures15−18andthe
+ionicconductivity19,20ofHCEsandLHCEs. Previous
+simulations suchasabinitioandclassical molecular dynamics
+(MD)simulations havereported thecompositions, sizes,
+shapes,andthedynamical natureofsalt−solvent clusters in
+HCEs21andLHCEs.22−24
+LHCEs basedonfluorinated solvents anddiluents can
+further stabilize theelectrode−electrolyte interface. Recent
+studieshaveshownthatthepresence offluorine intheSEI,in
+theformofeithersimple inorganic fluorides (LiF)or
+organofluoro moieties, brought positive impacts suchasan
+expanded electrochemical stability window andhighionic
+transport.25Fluorinated solvents canshifttheoxidation
+stability toahighervoltagecompared totheirnonfluorinated
+counterparts26−28whilemaintaining highconductivity andlow
+viscosity atlowtemperature. Theelectron-withdrawing
+fluorine groupsreducetheHOMO energyofthesolvents,
+resulting ingreater resistance tooxidation, whilethelow
+polarizability resultsinareduced melting point.27Fluorinated
+electrolytes enableahighLiplatingCoulombic efficiency and
+suppress dendrites toagreater extent.29Xuetal.30
+experimentally showed thatanLHCEbasedonfluorinated
+diluent 1,2-difluorobenzene (DFB), whichhasarelatively
+betterfluorine-donating capability, enhanced theionic
+conductivity whilethelocalsolvation structure wasretained.
+Fluorinated estershavelowerLi+binding energies thanof
+typicalconventional carbonate solvents,8andLHCE-derived
+interfaces provide highionconductivity,5,6enabling rapid
+kinetics fordesolvation andtransport acrosstheSEI.
+Combining thelowdesolvation energy andlowmelting
+pointofthefluorinated esters,highvoltagestability andlow
+flammability arisingfromfluorinated solvents/diluents, and
+robust/thermally stableanion-derived interphases willenable
+improved performance acrossanarrayofextreme operating
+conditions.
+Duetothecomplex andcompeting interactions ofcations
+(Li+),anions(inthesalt),solvents, anddiluents, thechemical
+andcompositional designofLHCEbecomes anextremely
+challenging task.Inthisworkwefocused onidentifying the
+selection rulesforthediluentfordesigning LHCEs. Although
+thedielectric constants ordonornumbers areoftendiscussed,
+theyfocusmoreonsingle-component properties butlesson
+interactions. Forexample, dimethoxyethane (DME) and
+tris(2,2,2-trifluoroethyl)orthoformate (TFEO) havesimilar
+dielectric constants, butDMEisasolventwhileTFEOisa
+diluent.26Asmentioned above,idealdiluentmolecules must
+offerlittleornosolubility tothesaltsothattheyhaveminimal
+participation inthesolvation clusters, andtheymustbereadily
+miscible withthesolvating solventintheHCEsothatthey
+dissolve andremovesomesolventmolecules fromtheclusters,
+effectively increasing thesaltconcentration inthesolvation
+clusters. However, whichmolecular interactions willgiverise
+totherequired solubility needstobeclarified. Furthermore, it
+iswellknownthatweaklysolvating solvents tendtoincrease
+thesaltanionfraction intheLi-ioninnersolvation shell,18,31,32
+butwillthediluent change thesolvation shellstructure?
+Whether thediluentwillmaintain orimprove thelocalhigh
+saltconcentration clusters isanother keyquestion, asthe
+unique solvation structures willfacilitate theformation ofpreferred SEIcomponents.33Itwassuggested thatsalt−solvent
+clusters withanincreased saltanionfraction andminimal
+diluent participation weremoredesirable.14,31,32,34−36This
+featureshoulddependonthechemistry andtheconcentration
+ofthediluent. Forexample, addingdiluenttoformaLHCE
+breaksthethree-dimensional salt−solvent network intoisland-
+likeclusters, asshowninabinitiostudiesbyBeltranetal.22,23
+However, theclustersizewasreported tobelargerthan12.5
+nmbyexperimental study,16andaround5nmorlarger37by
+classical MD.Inbothcases,theclustersizeisbeyond the
+typicallengthscaleofabinitiosimulations. Furthermore, the
+diluent should havelowviscosity toimprove theionic
+conductivity oftheelectrolyte. Improved ionicconductivity
+isextremely important forfastcharging.38,39Whiletherecould
+bemanyotherfactorstoconsider whiledesigning LHCEs, we
+willfirstprovidethefundamental understanding ofnewdiluent
+molecular designforoptimized solvation clusters andionic
+conductivities viaacombination ofdensityfunctional theory
+(DFT)andclassical MDsimulations.
+Tofacilitate adirectcomparison withexperiments, we
+computed theionconductivity. Beltranetal.23andWuetal.35
+usedclassical MDandAngarita-Gomez etal.24usedabinitio
+MDtoreporttheinfluence ofdiluents inimproving transport
+properties suchasLi-iondiffusion inLHCE; however, ionic
+conductivity hasnotbeencalculated. Inconventional LCEsor
+strongelectrolytes, whereionsandcounterions arefully
+separated bythesolvents, theionicconductivity canbe
+calculated usingthetypicalNernst−Einstein equation, whichis
+basedontheself-diffusion ofions.Othertheories suchasthe
+Debye−Hu ̈ckel−Onsager theoryarealsolimitedtolowionic
+concentrations.40Ionmotions inaggregates, whicharetypical
+inweakelectrolytes suchasHCEsandLHCEs, arestrongly
+coordinated; thus,theionicconductivity theories forLCEsare
+inadequate.39Somestudiesonionicliquidsreported theuseof
+theGreen−Kubo relation41,42tocalculate thetotalionic
+conductivity sinceionicliquidshavestrongly associated ions.
+TheyfoundthattheGreen−Kubo relation, sinceitaccounts
+forioncorrelation, reproduces experimentally obtained ionic
+conductivity betterthantheNernst−Einstein relation. There-
+fore,wewillcompare thesetwomethods intermsoftheir
+accuracy inpredicting theionicconductivity fromclassical MD
+simulations ofLHCEs, bybenchmarking themwithexperi-
+ments.
+Inthiswork,wesimulated LHCEs consisting ofdifferent
+diluents tounderstand theirproperties inretaining or
+improving thestructures ofhigh-concentration salt−solvent
+clusters andimproving ionicconductivity. OurLHCEs were
+basedonlithium bis(fluorosulfonyl)imide (LiFSI) saltand
+fluorinated estermethyl 3,3,3-trifluoropropionate (MTFP)
+solvent(Figure 1a).MTFPwaschosenasthesolventsinceit
+hasrecently demonstrated low-temperature (<−20 °C)
+performance duetoitshighionicconductivity atlow
+temperatures, aswellashighanodicstability andimproved
+stability againstoxidation.27,28Fluorine-rich SEIformation has
+beenreported foranall-fluorinated esterelectrolyte basedon
+MTFP.28LiFSIsaltischosenduetoitssolubility influorinated
+solvents. LiFSIisthermally stableandfavorstheformation of
+CIPsandAGGswhilereducing SSIPs,whereas conventional
+LiPF6,commonly usedincarbonate electrolytes, ischemically
+unstable athightemperatures.43−46Moreover, LiFSIhasthe
+capability offorming thin,fluorine-rich andionically
+conductive CEIandSEIinterfaces47,48andfacilitating fast
+charging.49Twodifferent diluents, namely, thefluorinatedTheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317719
+
+ester2,2,3,3-tetrafluoropropyl trifluoroacetate (TFPTFA)
+(Figure 1b)andthefluorinated ether1,1,2,2-tetrafluoroethyl
+2,2,2-trifluoroethyl ether(TFETFE) (Figure 1c),havebeen
+studiedinacomparative fashioninordertounderstand their
+effectiveness asadiluent. Duetotheincreased number of
+electronegative fluorine atomsinthesediluents, thecoordinat-
+ingstrength ofthesolvating oxygen atomsisweakened
+compared tothatintheMTFPsolvent.Theyareanticipated to
+prevent disruption ofthesolvation structure oftheHCE,
+preserving itsbeneficial properties whilereducing viscosity and
+improving wettability. Theyarealsoanticipated tohavehigh
+temperature stability (bpof93°CforTFPTFA and57°Cfor
+TFETFE). Theester-based andether-based diluents were
+compared duetotheirdifferent binding energies withLi+ions,
+amongotherdifferent physical properties.
+UsingDFTandMDsimulations, wemodeled and
+characterized thetransport properties andsolvation structures
+ofLHCEs, spanning abroadcomposition spaceof
+solvent:diluent ratiostooptimize transport properties andto
+understand theirrelationship withthesolvation structures and
+saltconcentrations. Thetrendsofthetotalionicconductivities
+oftheLHCEs withvarious compositional spacescalculated
+fromtheMDsimulations agreequitewellwithexperimental
+results.Ourfindings serveasdesignguidelines forpractical
+applications ofLHCEs.■METHODS
+MDSimulationsSetup. Classical MDsimulations were
+conducted usingtheForcitemoduleinMaterial Studio2020.50
+TheCOMPASS III51forcefieldandtheassociated optimized
+atomtypesandchargeswereused,withtheexception thatthe
+Li+andFSI−charges werescaledby0.7following similar
+previous studies33,52,53toproperly account forthebalance
+between cation−anion andcation−solvent interactions. Some
+Figure1.Structures of(a)MTFP,(b)TFPTFA, and(c)TFETFE.
+Colorscheme: C,gray;O,red;F,green;andH,white.
+Figure2.Ternary phasediagram oftheLiFSIsalt,MTFPsolvent,andTFPTFA diluent.Theopencirclescorrespond tothesimulated binary(b,d,
+e)andternary(c,f)electrolyte systems. Thearrowspointtothecorresponding electrolyte structures. Thegreenstickmodelsrepresent theMTFP
+solvent, thecolored stickmodelsrepresent theTFPTFA diluent, andthecoloredstickandballmodelsrepresent thecationandanionofthesalt
+molecules.TheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317720
+
+representative atomtypesandcharges areshowninthe
+Supporting Information, FigureS1.TheEwaldsummation54
+wasusedtocompute thelong-range electrostatic interactions,
+andthevanderWaalsinteraction wastruncated at18.5Å.As
+showninTableS1,thecalculated andexperimental densities of
+somerepresentative compounds showdecent agreement,
+whichvalidates theforcefieldusedinourstudy.Forallof
+ourMDsimulations, apre-equilibrium runwasconducted for
+0.5nsundertheconstant number, pressure, andtemperature
+(NPT)ensemble atatemperature of25°C,followed byan
+equilibrium simulation for2.0nsatthecorresponding
+temperature undertheNPTensemble. TheNose ́algorithm55
+andBerendsen algorithm56wereusedtocontrol the
+temperature andpressure, respectively.
+WecreatedHCEstructures (Figures 2band3b)aswellas
+LHCEstructures atdifferent concentrations withTFPTFA
+(Figures 2c,f)andTFETFE (Figure 3c,f)diluent and
+performed MDsimulations forcomparison. Usingthe
+Amorphous module inMaterials Studio, webuilttheHCE
+structure byrandomly packing Li+,FSI−,andMTFPintothe
+simulation boxata1:1:3.2 molarratio,whichformed a
+uniform solution andgaveusaconcentration of2.37M.The
+simulation cellconsisted ofatotalof80Li+,80FSI−,and256
+MTFPmolecules. ForLHCEstructures, theinitialconfig-
+urationplaysanimportant roleinthetotalenergyofthefinal
+configuration afterMDsimulations. Inaddition tocompletely
+mixingthesalt,solvent, anddiluentmolecules tocreatethe
+initialLHCEstructures, wealsoplacedsalt−solvent clustersof
+different sizesinanetwork ofdiluents andcompared the
+average totalenergyofthe2nsequilibration runoftheMD
+simulations foreachinitialconfiguration, asnotedbyrecent
+simulations.77Thesalt−solvent clusters intheinitial
+configuration wereplacedinthediluentnetwork inaway
+suchthatthesaltwasnotincontact withthediluentmolecules. Basedonthiscomparison withvaryingsizesofthe
+salt−solvent clusterintheinitialconfiguration, asshownin
+Figures S2−S11, theclustersizewith5LiFSI−16MTFP gave
+themostenergetically favorable finalconfiguration afterMD
+simulations forbothchoices ofdiluents. Atotalof80LiFSI,
+256MTFP,andeither128,256,or512diluentmolecules were
+packedinthesimulation box,depending onwhichmolarratio
+wasconsidered. Solvation structures aredynamic innature,
+andtheytypically form,dissolve, andevolvethroughout the
+saltconcentration ranges.24,46Thus,thetime-averaged
+numbers andsizesofthesalt−solvent clusters areobtained
+fromlongMDsimulations.
+MD-BasedIonicConductivityCalculations. Theionic
+conductivity ofelectrolytes depends ontheionconcentration
+aswellasthemobility oftheions,whichfurtherdepends on
+ionassociation, thesizeandshapeofionclusters,
+intermolecular interactions ofsolvents, ions,andionclusters,
+viscosity ofsolvents, composition ofsolvents, andtemper-
+ature.16,57−61Acommon approach tocompute theionic
+conductivity isbasedonthelong-time self-diffusion coefficient
+ofionsinasimulation, whichcanbecalculated fromtheslope
+ofthemean-square displacement following theEinstein
+relation,
+=
+D
+ t rt
+1
+ 6 lim
+d
+ d ()
+ t 2
+(1)
+Then,theNernst−Einstein equation relatesthediffusion
+coefficient totheconductivity ofamobilespeciesasfollows:
+=
+Dnq
+kT2
+ B
+(2)
+wherenisthenumber densityofions,qistheelectron charge,
+kBistheBoltzmann constant, andTisthetemperature.
+Assuming thatthediffusion ofindividual speciescontributes
+Figure3.Ternary phasediagram oftheLiFSIsalt,MTFPsolvent,andTFETFE diluent.Theopencirclescorrespond tothesimulated binary(b,d,
+e)andternary(c,f)electrolyte systems. Thearrowspointtothecorresponding electrolyte structures. Thegreenstickmodelsrepresent theMTFP
+solvent, thecoloredstickmodelsrepresent theTFETFE diluent, andthecolored stickandballmodelsrepresent thecationandanionofthesalt
+molecules.TheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317721
+
+completely tothetotalionicconductivity ofthesystem, the
+Nernst−Einstein equation canberewritten asfollows:41
+= +
++
++
+n
+kTqD qD ( )
+pair
+ B 2 2
+(3)
+wherenpairisthenumber densityofionpairs.
+However, theNernst−Einstein equation ismainlyapplicable
+todilutecasesandstrongelectrolytes (cations andanions
+completely dissociate insolution). InLCE,theionpairsare
+separated bysolvents, andthus,thediffusion ofindividual ions
+contributes entirelytothetotalionicconductivity. InHCEsor
+LHCEs, theionsmoveasCIPsorAGGs.Thus,theconcerted
+migration ofionsmustbeaccounted forincomputing ionic
+conductivity forweakelectrolytes (cations andanionsdonot
+completely dissociate insolution).
+Inthisstudy,wehavecalculated ionicconductivity usingthe
+following Green−Kubo relation thataccounts forcorrelation
+between ions:41,60
+=
+[
+]·[
+]
+kTV t
+qqrt r rt r
+1
+6
+lim
+d
+d
+() (0) () (0
+)
+t
+i jij
+i i j j
+B
+(4)
+whereVisthevolume,qiisthechargeofspeciesi,andri(t)is
+theposition vectorofioniattimet.Ionicconductivity is
+computed byobtaining theslopeofthelinearregimeofthe
+bracketed termofeq4.60Thecorrelation termsineq4that
+account forioncorrelation arenotincluded intheNernst−
+Einstein relation. Wehavealsocalculated thetotalionic
+conductivity usingtheNernst−Einstein equation tocompare
+withtheGreen−Kubo calculated conductivities andunder-
+standthediscrepancies between thetwomethods.
+MD-BasedAnalysesofSolvationClusters. The
+coordination number analyses wereobtained fromtheintegral
+oftheradialpairdistribution functions (RDFs) forLi+-Oand
+Li+-Fpairsfromsalt,solvent, anddiluentobtained fromMD
+simulations. Intheanalyses, aLi+cationisconsidered tobe
+coordinated withanFSI−anionoraMTFP, TFPTFA, or
+TFETFE molecule iftheLi+cationlieswithin2.8ÅofanO,
+N,orFatomfromFSI−,MTFP,TFPTFA, orTFETFE. The
+2.8Åcutoffdistance isclosetothefirstminimum afterthe
+peak(firstsolvation shell)oftheRDFplots(seeFiguresS12−
+S14).Anymolecule whoseatomslieoutside theLi+-ion
+coordination cutoffdistance isconsidered afreemolecule. Ata
+giventime,aLi+ionmightbecoordinated totwoOatoms
+fromthesameFSI−anion.So,thecoordination number itself
+wouldnotrevealhowmanyFSI−anionsarecoordinated tothe
+Li+cation.Thus,wefurtherutilized ourin-house scriptto
+countthenumber ofcoordinated FSI−anions.Tocalculate the
+fraction ofthevolume occupied bythesolvation clusters, a
+separate scriptwasusedtoremovefreemolecules fromagiven
+frameoftheMDtrajectory. Thevolumes oftheremaining
+solvation clusters andvoidscreated afterremoving thefree
+molecules werecalculated usingtheConnolly surface62toolin
+Materials Studio.
+DFTCalculations. DFTwasusedtocalculate Li+-ion
+binding energies withvarying numbers ofligandmolecules
+(FSI−,MTFP, TFPTFA, andTFETFE). DFTenergy
+minimization forallcomplexes wasconducted usingthe
+Gaussian 09code.63Thedoublehybridfunctional M06-2X64
+andthebasisset6-31+G** alongwiththeD3dispersion
+correction65wereused.Thebinding energies ofallcomplexeswerecalculated relative totheenergyofLi+andtheligand
+clusteratinfiniteseparation. Inaddition, forsolvation energy
+calculation, theimplicit SMDmodel66wasusedtoaccount for
+thesolvation environment. Solvation energyistheenergy
+associated withdissolving anisolated solutemolecule inthe
+gasphaseinasolvent toformthesolution. Thedielectric
+constants weresettoε=7.2forourether-andester-based
+electrolytes.67
+ExperimentalDetails. Electrolyte formulations consisting
+oflithium bis(fluorosulfonyl)imide (LiFSI, Gotion), methyl
+3,3,3-trifluoropropionate (MTFP, Synquest Laboratories)
+solvent, andeither2,2,3,3-tetrafluoropropyl trifluoroacetate
+(TFPTFA, Synquest Laboratories) or2,2,2-trifluoroethyl
+1,1,2,2-tetrafluoroethyl ether(TFETFE, Synquest Laborato-
+ries)diluentwereprepared withLiFSI:MTFP:diluent molar
+ratiosof1:3.2:x(x=0,1.6,3.2,6.4).Theionicconductivity of
+theformulations wasmeasured usingelectrochemical
+impedance spectroscopy (EIS)utilizing aspecially designed
+fixture,asdescribed inprevious reports.68−70Measurements
+werecollected underatemperature rangeof20−50 °Cin5°C
+intervals. ABioLogic VSPpotentiostat wasusedtocollectthe
+EISdata,withanamplitude of5mVandafrequency rangeof
+500kHzto100mHz.Theohmicresistance Ioftheelectrolyte
+wasdetermined fromtheintercept withtheZ′axisathigh
+frequency inaNyquist plotandwasusedtocalculate thetotal
+ionicconductivity (σ)usingthedistance between the
+electrodes (l)andcontact area(S)oftheelectrolyte, as
+shownineq5.
+=
+l
+ RS
+(5)
+Thesolvation structures inaLHCEdepend ontheratios
+amongsalt,solvent, anddiluent; therefore, itisconvenient to
+useaternaryphasediagram toshowtheconcentration andthe
+corresponding structures oftheelectrolyte system. Figure2
+corresponds totheternaryphasediagram associated withthe
+TFPTFA diluent, whereas Figure3corresponds tothatwith
+theTFETFE diluent.Eachcorneroftheternaryphasediagram
+corresponds toasinglephase,eithertheLiFSIsalt,theMTFP
+solvent, ortheTFPTFA/TFETFE diluents. Eachedgeofthe
+diagram corresponds toabinaryphase�for example, theleft
+edgecorresponds toabinaryphaseofLiFSIsaltandMTFP
+solvent. OurHCEsystem(LiFSI−3.2MTFP) liesonthisedge,
+asshowninFigures 2band3b,anditisclosetothe
+experimentally determined solubility limitoftheLiFSIsaltin
+theMTFPsolvent, whichisschematically shownasapointon
+theleftedgenearthepointcorresponding totheHCE
+(LiFSI−3.2MTFP). WenotethatthisHCEwithMTFP
+solvent hasalowersaltconcentration thantheHCEwith
+DMEsolvent,whichcanachieveaLiFSI-1.2DME ratio.Maybe
+itshouldbeconsidered asamedium-concentration electrolyte,
+MCE,insteadofHCE.
+Thebottom edgecorresponds tothebinaryphaseof
+solvents anddiluents, whicharecompletely miscible witheach
+other.Weperformed MDsimulations ofsolvent−diluent
+binarysystems usingmolarratiosof2:1,1:1,and1:2.To
+observe solvent−diluent miscibility, weobtained RDFsforthe
+centersofmassofthesolvent−solvent, solvent−diluent, and
+diluent−diluent pairs.ForbothcasesofTFPTFA and
+TFETFE diluents, noprominent peakswereobserved inthe
+RDFplots(seeFigureS15),indicating complete miscibility of
+solventanddiluentmolecules. Figures 2dand3dshowthe
+binarysolutions ofMTFP−TFPTFA andMTFP−TFETFE,TheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317722
+
+respectively. Therightedgeoftheternary phasediagram
+corresponds tothebinaryphasesofsaltanddiluents, andtheir
+interactions arediscussed inmoredetailbelow.
+Anyregioninsidetheternaryphasediagram corresponds to
+ternarysystems. Thegrayregionabovethelineconnecting the
+salt−solvent solubility limitandthesalt−diluent solubility limit
+corresponds tothesaltprecipitation region.Thelightgreen
+regionunderthislinecorresponds tothestablesolution region
+wheresalt−solvent clustersinthefreesolvent−diluent network
+couldexist.Anypointonthedashedlinecorresponds toa
+constant LiFSI:MTFP molarratioof1:3.2.OurLHCEsystems
+(LiFSI−3.2MTFP−1.6/3.2TFPTFA/TFETFE) showninFig-
+ures2c,2f,3c,and3farefrompointsfromthedashedline.
+Thesalt−solvent molarratiowasfixedwhilethediluentratio
+wasvariedtounderstand theimpactthediluentmolarratiohas
+onretaining orimproving thesaltconcentration inthe
+solvation clusters. Furthermore, toillustrate whatdiluent
+concentration ismoreidealintermsofoptimizing ionic
+conductivity, theconcentration ofsalttosolventwasfixed,and
+thediluentconcentration wasvariedalongthedashedline.
+Thefocusofthisstudyistocompare theimpacts ofthetwo
+different diluents, TFPTFA (Figure1b)andTFETFE (Figure
+1c).Herearesomeoftheirphysical andchemical differences:
+(i)thedensities ofthesinglephaseofTFPTFA andTFETFE
+are1.52and1.47g/mLatroomtemperature, respectively; (ii)
+theirexperimentally measured viscosities at20°Care1.28and
+0.7cP,respectively; (iii)theirmolecular weights are228.06
+and200.05,respectively; (iv)theirboilingpointsare93and57
+°C,respectively; and(v)thestructure ofTFPTFA contains a
+carbonyl oxygen atomwhichhasastrongcoordinating
+strength withaLi+ion,whereas TFETFE onlyhasanether
+oxygenatomwhosecoordinating strength withaLi+ionis
+relatively weaker.
+Inanelectrolyte, thesolvation structure isdetermined bythe
+competition oftheinteractions ofcationswithanions,solvents,
+anddiluentmolecules. Therefore, wehavecalculated theLi+-
+ionbinding energies withvaryingnumbers ofligandmolecules
+(FSI−,MTFP, TFPTFA, andTFETFE) usingDFT,to
+understand theirinteraction andtrendinsolvating Li+ions.
+Thebinding energies arelistedinTable1,andtheassociated
+solvation structures areshowninFigureS16.Asevidentfrom
+Table1,weseethattheorderforLi+-ionbinding energyfora
+singleligandisFSI−≫MTFP ≫TFPTFA >TFETFE. As
+expected, Li+ionismostattracted tothesaltanion,followed
+bythesolvent,thenthediluents. Also,asthenumber ofligands
+increases, thebinding energyincreases, buttheamount of
+increment getsreduced, indicating thatthenumber ofligands
+isapproaching themaximum solvating limit.Beyond the
+solvation limit,anadditional liganddecreases thebinding
+energy.Li+ioncanbinduptofiveMTFPsolventmolecules,
+andtheirbinding energy(4.37eV)doesnotcompare tothebinding energyofaLi+−FSI−pair(6.07eV).Thissuggests
+thatLiFSIinMTFPformsaweakelectrolyte whereionpairs
+areexpected.
+Thebinding energies forthetwodiluents aresmallerthan
+thoseofthesolvent, meaning thatthesaltwillhaveahigher
+solubility inthesolventthanineitherofthetwodiluents. This
+isconsistent withbothchoices ofdiluents. FromDFT
+calculations, wefindthatLi+ioncanbinduptoonlythree
+molecules ofTFPTFA orTFETFE, sincethefourthligand
+decreases thebinding energy. Duetospatially drivensteric
+effects,Li+cannotbindbeyondthreemolecules ofTFPTFA or
+TFETFE diluent, indirectcontrast toMTFP solvent
+molecules. Comparing thetwodiluentmolecules, thebinding
+energyofthreeTFPTFA molecules binding toasingleLi+ion
+is3.46eV,whichisslightlygreaterthanthecorresponding
+binding energyofthreemolecules ofTFETFE, 3.20eV.Thus,
+theLiFSIsaltmayhaveaslightlyhighersolubility inTFPTFA
+thaninTFETFE. Overall, thepossibility ofeachligand’s
+participation inthesolvation shellislikelytodecrease
+following theorderFSI−≫MTFP ≫TFPTFA >TFETFE.
+InourMDsimulations ofaLiFSIsaltandTFPTFA diluent
+binarysystem,weobserved somelevelofsaltsolubility inthe
+TFPTFA diluent. Initially, fourLi+cations andfourFSI−
+anionswereplacedfarfromeachotherinanetwork of200
+TFPTFA molecules. TheLi+ionsremained solvated withthe
+carbonyl oxygen atomofTFPTFA throughout 2.5nsof
+simulation, untiltwoLi+andtwoFSI−approached eachother
+andformedacluster.After10nsofsimulation, allfourLi+and
+fourFSI−formedasinglecluster,indicating poorsolubility of
+LiFSIsaltinthediluent. TheLiFSI−TFPTFA binarysystem
+showninFigure2ecorresponds toapointnearthesolubility
+limitschematically shownontherightedgeoftheternary
+phasediagram inFigure2.TheMDsimulations ofaLiFSIsalt
+andTFETFE diluentbinarysystem,ontheotherhand,show
+almostnosalt−diluent solubility duetotheweaker ether
+oxygenofTFETFE. ThefourLi+cationsandfourFSI−anions
+wereinitially placedfarfromeachotherinanetwork of200
+TFETFE molecules, andthentheyfoundeachotherand
+formedasingleclusterwithinonly0.5nsofMDsimulation
+time.SincetheTFETFE diluentdoesnotshowanyLiFSIsalt
+solubility, thesolubility limitofLiFSIsaltintheTFETFE
+diluent merges atthecorneroftheternary phasediagram
+whichcorresponds tothepureTFETFE diluentphase(Figure
+3e).
+TheLHCEwasconceptualized asnanosized localhighsalt
+concentration solvent clusters dispersed inaneasy-flowing
+diluent. Here,weanalyzed thesolvation structures fortwo
+common LHCEcompositions at25°C.
+Tocapture thesalt−solvent cluster,thetime-averaged Li+-
+ioncoordination numbers aresummarized inTable2.
+Removing thedoublecounted oxygenfromthesameanion,
+wefurthergivethetime-averaged numbers ofanions,solvent,
+anddiluents (andtheirfractions) inthesolvation shellofa
+cation(asshowninTableS2).FortheHCEsystem,wesee
+thatthecoordination number ofLi+totheoxygenatomofthe
+saltanion(FSI−)is2.49,whereas thecoordination number of
+Li+totheoxygenatomofthesolvent(MTFP) is2.06.Adding
+diluent totheHCEtoformaLHCE, thecation−anion
+coordination shouldeitherremainthesameorideallyincrease
+since,attheoptimized temperature, theLi+solvation structure
+oftheLHCEcanhaveahigherconcentration ofsaltanion
+thanthatofitsHCEcounterpart duetosomesolvent
+molecules moving awayfromthesalt−solvent clusters andTable1.DFT-Calculated Li+-IonBindingEnergies(eV)
+withVaryingNumbersofLigands(FSI−,MTFP,TFPTFA,
+andTFETFE)
+Numberofligands
+Ligand 1 2 3 4 5
+AnionFSI−6.07
+SolventMTFP 2.17 3.33 3.98 4.19 4.37
+DiluentTFPTFA 1.81 2.75 3.46 3.32
+DiluentTFETFE 1.67 2.82 3.20 3.08TheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317723
+
+entering thediluent network.77Renetal.17experimentally
+provedthatincreasing diluentincreases freesolvent inthe
+electrolyte.
+FromTable2,weseethattheLi+-O(FSI−)coordination
+decreases slightly fortheLHCE consisting ofLiFSI−
+3.2MTFP−1.6TFPTFA whiletheTFPTFA diluententersthe
+salt−solvent clusters andreplaces someoftheMTFPsolvents
+duetothesolubility ofLi+inTFPTFA. Wealsoseeadecrease
+intheLi+-O(solvent) coordination to1.57andanundesirable
+Li+-O(diluent) coordination of0.49.Increasing theamount of
+TFPTFA diluent toobtainLHCE consisting ofLiFSI−
+3.2MTFP−3.2TFPTFA increases theLi+-O(FSI−)coordina-
+tionto2.59;inaddition, thisdiluent replaces evenmore
+solvents fromthesolvation clusters, andweseeanundesirably
+higherLi+-O(diluent) coordination of0.69.Furtherincreasing
+TFPTFA diluent toformLiFSI−3.2MTFP−6.4TFPTFA
+showsanincreased coordination of1.14forTFPTFA, which
+isevenhigherthantheMTFPsolventcoordination of1.08.
+According toTableS2,thepercentage ofFSI−ionsinthe
+solvation shelldoesnotchangemuchwhenaddingTFPTFA
+diluentmolecules toformLHCEs, although somesolvents are
+replaced withdiluentmolecules. Thisismainlyduetothe
+strongcoordination strength ofthecarbonyl oxygenatomof
+TFPTFA withLi+ions,allowing forthediluenttoenterthe
+solvation clusters.
+TheLHCEs basedontheether-based diluentTFETFE, on
+theotherhand,showevenhigherFSI−coordination while
+maintaining almost zeroLi+-O/Fcoordination fromthe
+diluent. Increasing theamount ofTFETFE diluentincreases
+theFSI−coordination whilemaintaining almostzerodiluentcoordination. TheLi+-Ocoordination number fromthe
+solvent islowerthanthatoftheHCEcounterpart dueto
+solventmixingwiththeTFETFE diluent,andthus,itenhances
+theeffective saltconcentration inthesalt−solvent clustereven
+further.77
+Wefurtherdefined thesestructures basedonanionand
+cationratio:thesolvent-separated ionpairs(SSIPs: FSI−
+coordinating to0Li+),contact ionpairs(CIPs: FSI−
+coordinating to1Li+),aggregates (AGGs: FSI−coordinating
+to2and3Li+),andincreased coordinated aggregates (AGG+:
+FSI−coordinating to4ormoreLi+).Figure4summarizes the
+probability distribution ofhowmanyLi+cations are
+coordinated aroundFSI−anions.FortheHCEsystems, the
+mostprobable coordination number forLi+aroundasingle
+FSI−is2or3(AGG). FortheLHCEsystemconsisting of
+LiFSI−3.2MTFP−1.6TFPTFA, theprobability distribution
+doesnotchangemuch,although thereisaslightincrease in
+theprobability ofacoordination number of3.FortheLHCE
+system consisting ofLiFSI−3.2MTFP−3.2TFPTFA, the
+probability ofacoordination number of3increases even
+further, whilethereisalsoincreased probability ofa
+coordination number of4oreven5(AGG+). TheLHCEs
+basedonTFETFE diluent showahigherprobability of
+coordination numbers of3,4,and5.TheLHCEconsisting of
+LiFSI−3.2MTFP−3.2TFETFE evenshowsacoordination
+number of6Li+ionsaroundasingleFSI−anion.Wethus
+observe thatincreasing thediluentmolarratioincreases the
+saltconcentration gradient inthecenterofthesolvent−salt
+clusters, andthiseffectisprominent fortheTFETFE diluent.Table2.Time-Averaged Li+-IonCoordination NumbersinHCEandLHCEsObtainedfromRDFfromMDSimulations at25
+°C(CutoffUsed:FirstMinimum oftheRDFs)
+Electrolyte Composition Li+−O(FSI−)Li+−O(solvent) Li+−O(diluent) Li+−F(diluent)
+HCE LiFSI−3.2MTFP 2.49 2.06 N/A N/A
+LHCEwithTFPTFA LiFSI−3.2MTFP−1.6TFPTFA 2.43 1.57 0.49 0.02
+LiFSI−3.2MTFP−3.2TFPTFA 2.59 1.36 0.69 0.02
+LiFSI−3.2MTFP−6.4TFPTFA 2.44 1.08 1.14 0.03
+LHCEwithTFETFE LiFSI−3.2MTFP−1.6TFETFE 2.77 1.78 0 0.04
+LiFSI−3.2MTFP−3.2TFETFE 2.79 1.73 0 0.05
+LiFSI−3.2MTFP−6.4TFETFE 2.80 1.63 0 0.11
+Figure4.Probability distribution ofFSI−ioncoordination withanumber ofLi+ionsforstructures of(a)HCE(LiFSI−3.2MTFP), (b)LHCE
+(LiFSI−3.2MTFP−1.6TFPTFA), (c)LHCE(LiFSI−3.2MTFP−3.2TFPTFA), (d)LHCE(LiFSI−3.2MTFP−1.6TFPTFE), and(e)LHCE
+(LiFSI−3.2MTFP−3.2TFETFE).TheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317724
+
+Wealsocalculated diluentproperties suchasself-diffusion
+andviscosity, sincethesehaveaninfluence ontheionic
+conductivity oftheoverallLHCEstructures. Table3reports
+theself-diffusion coefficients ofthetwodiluents alongwiththe
+solventMTFPobtained fromMDsimulations forthesingle-
+component systems. TheTFETFE diluentshowsahigherself-
+diffusion coefficient thantheTFPTFA diluent, whichmakes
+TFETFE amoreidealcandidate forsecuring higherionic
+conductivity inLHCE.Thistrendisalsoconsistent withthe
+experimentally obtained viscosity ofthetwodiluents measured
+at20°C.NotethattheStokes−Einstein relation relatesthe
+product ofdiffusivity (D)andviscosity (η)asaconstant:
+= D
+kT
+ r6 B
+(6)
+Theexperimental ionicconductivity ofthevarious
+formulations ispresented inArrhenius plots(Figure 5).All
+samples followalinearrelationship inwhichconductivity
+increases withtemperature. Comparative results ofthe
+TFETFE andTFPTFA formulations at25°Carepresented
+inFigure6andTableS3.Theionicconductivity decreases as
+theconcentration ofthediluentincreases. Theformulation
+withthehighestconductivity (5.7 ±0.3mS/cm) isLiFSI−
+3.2MTFP withnodiluent(x=0).Notably, addingdiluent
+withaLiFSI:MTFP:diluent molarratioof1:3.2:1.6 resultsina
+0.5−1.5 mS/cm decrease inionicconductivity, withLiFSI−
+3.2MTFP−1.6TFPTFA andLiFSI−3.2MTFP−1.6TFETFE
+exhibiting conductivity valuesof4.1±0.5mS/cm and5.2±
+0.2mS/cm, respectively. Increasing thediluentconcentration
+furtherdecreases theconductivity, withvaluesof1.0±0.2
+mS/cm and1.9 ±0.1mS/cm forLiFSI−3.2MTFP−
+6.4TFPTFA andLiFSI−3.2MTFP−6.4TFETFE, respectively.
+Ateachdiluent concentration, electrolytes diluted with
+TFETFE had ∼1−1.5 mS/cm higherionicconductivity
+relative totheTFPTFA formulations. Forbothchoices ofdiluents, twoslopesareobserved intheirionicconductivity
+plots.Aswemovefromhighconcentration tolow
+concentration, ionicconductivity decreases withalower
+slopefromx=0tox=1.6andthenfurtherdecreases with
+ahigherslopefromx=1.6tox=6.4.
+Theionicconductivity decreases withtheaddition of
+diluent. Experimentally, thefindingthataddition ofdiluentto
+aHCEreduces conductivity hasbeenreported previously for
+variouselectrolyte formulations.6,15,71,72Theseinclude LiFSI
+inDMEsolventwithandwithout different hydrofluoroether
+(HFE)diluents6,71,72andLiFSIinDMEsolventwithTFEO
+diluent.15Additionally, theinverse relationship between
+diluentconcentration andconductivity hasbeenreported for
+LHCEs whichincludeLiFSIinDMEsolventwithHFE73and
+TFEO15diluents, LiFSIindimethyl carbonate (DMC) solvent
+withHFEdiluent,74andLiFSIinfluorinated carbonate
+solvents withHFEdiluent.75
+UsingtheGreen−Kubo relation, wecomputed theionic
+conductivity inourHCEandLHCEsystems fromourMD
+simulations atroomtemperature. InFigure6,thecalculated
+ionicconductivity isplotted alongside theexperimentally
+obtained ionicconductivity. Forourcalculations, wealso
+variedthediluentmolarratiofromx=0tox=6.4inour
+LHCEsystems (LiFSI−3.2MTFP−xdiluent). Wefindthat
+calculated ionicconductivities showsimilarqualitative trends,
+withthetwodistinctslopesasseenintheexperimental results,
+andareofasimilarorderofmagnitude. Figure7andFigure
+S18showthesalt−solvent−diluent clustersandtheiroccupied
+volume fraction corresponding tothesimulated electrolytes
+fromx=0tox=40.FiguresS19−S25 showthedifferent sizes
+andshapesofthesalt−solvent−diluent clusters observed in
+MDsimulations ofHCEandLHCEs. Aswemovetoward
+higherconcentrations, theoccupied volume fraction ofthe
+salt−solvent−diluent clusterincreases from4.2−6.5% (x=40)
+to68%(x=0).Forthelow-concentration case(x=6.4),the
+salt−solvent−diluent clustercontains manyisolated island-like
+clusters inthesizerangeof∼9−55 Åforbothchoices of
+diluents (Figures S22andS25).Forx=3.2,theclusters are
+relatively biggerinsizeandsmallerinnumber (Figures S21
+andS24).Theionicconductivity increases withahigherslope
+uptox=1.6.Forx=1.6,theclustersconnect toformaneven
+largerthree-dimensional clusternetwork whosedimensions
+starttocrosstheperiodic boundary (Figures S20andS23).At
+thispoint,theoccupied volume fraction is39−42% andthe
+mobility oftheselargeionclusters decreases, forwhichweTable3.Self-Diffusion Coefficients andViscosityofSolvent,
+Diluents,andHCE
+DiluentMD-simulated diffusion
+coefficient at25°C(m2/s)Experimental viscosity
+at20°C(cP)
+TFPTFA 1.11 ×10−91.28
+TFETFE 1.59 ×10−90.70
+MTFP 1.55 ×10−90.88
+Figure5.Arrhenius plotsoftheconductivity oftheTFETFE-containing electrolytes (a)andtheTFPTFA-containing electrolytes (b).TheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317725
+
+observe aslopechange between x=1.6andx=0.This
+indicates thatthereisacriticalconcentration ofdiluent,below
+whichthesalt−solvent clustersconnect toeachothertoforma
+three-dimensional network. Therefore, theslopechange is
+associated withthereduced ionicmobility causedbythis
+percolation ofthesalt−solvent clusters.
+ForHCE(x=0),thesinglethree-dimensional salt−solvent
+cluster network isconnected throughout theperiodic
+boundary (FigureS19)andoccupies 68%ofthetotalvolume.
+NotetheHCE(LiFSI−3.2MTFP) hasabout32%volume
+fraction offreesolvent, andthesaltconcentration inHCEisnotthehighest compared tootherHCEs,suchasLiFSIin
+DME.76The1:3.2molarratioofLiFSItoMTFPsuggests that
+aLi+ionsolvation shellwould,onaverage, includeoneFSI−
+anionandthreesolventmolecules. Thus,theionpairsform3D
+connected network-like structures, asseeninFigure7.Onthe
+otherhand,anHCEwithaLiFSI-1.2DME ratiomeansone
+anionand1.2solventmolecules cannotcomplete asolvation
+shell,thus,island-like saltclusters tendtoforminHCEwith
+higher concentrations. Forallcompositions, theionic
+conductivities ofTFETFE-based LHCEs arehigherthan
+thoseofTFPTFA-based LHCEs duetoTFETFE’s lower
+Figure6.Calculated andexperimentally determined conductivity at25°Casafunction ofLiFSIconcentration forelectrolyte formulations with
+LiFSI:MTFP:diluent molarratiosof1:3.2:x(x=0,1.6,3.2,6.4).
+Figure7.Salt−solvent−diluent clustersfromMDsimulations (freemolecules removed) alongwiththefraction ofoccupied volumeoftheclusters
+forLHCEsystems consisting ofTFPTFA andTFETFE diluentat25°C.Thegreenstickmodelsrepresent theMTFPsolvent, thecolored stick
+modelsrepresent theTFPTFA/TFETFE diluent, andthecolored stickandballmodelsrepresent thecationandionofthesaltmolecules.TheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317726
+
+viscosity andminimal participation inthesolvation clusters,
+whichmakestheclustervolumes smaller andtheflowing
+diluent volume largercompared tothecorresponding
+TFPTFA-based LHCEs.
+Wealsosimulated aLHCEcorresponding tox=40and
+foundthatthesaltprecipitates, asshowninFigureS26.Atthis
+composition, thesolvents fromthesalt−solvent clusters move
+awaytoward thediluent network duetosalt−solvent
+miscibility, whichleavessaltmolecules exposed todiluents,
+andtheirinsolubility causes salttoprecipitate. The
+conductivity forthiscomposition couldnotbemeasured, as
+saltprecipitation occurred. Thisisconsistent withour
+simulation results.Theabinitiostudyperformed byBeltran
+etal.alsoprovedthathighlydiluting theelectrolyte makesthe
+solvation clustersoftheparentHCEdisappear.22Furthermore,
+TableS4reports thenumber ofdiluents perLi+inthe
+solvation shellandthevolumefraction occupied bytheionic
+clusters forourHCEandLHCEsystems atatemperature of25°C.Figure8showsthenumber ofdiluentmolecules perLi+
+inthesolvation shellasafunction ofsaltconcentration ata
+temperature of25°C.Atthedilutesaltconcentration (x=40),
+evenTFETFE coordinates withLi-ions(Figure8),asthesalt−
+solventclustercannotbefullyformed. Atthisstage,thediluent
+simplyactsasacosolvent. However, atx=6.4,TFETFE
+quicklydiminishes fromthesolvation shelloftheLi-ion(as
+seenfromFigure8andTablesS4),indicating theformation of
+thesalt−solvent clusters. Thenumber ofTFPTFA diluents in
+thesolvation shellalsochanges non-monotonically fromthe
+verydiluteconditions totheconcentration forsalt−solvent
+(alsoincludes somediluent) clusterformation.
+Tovalidate theappropriateness ofusingtheGreen−Kubo
+relation tocalculate thetotalionicconductivity, whichtakes
+intoaccount theioncorrelations, wehavealsocalculated the
+totalionicconductivity usingtheNernst−Einstein relation and
+plottedtheresultsinacomparative fashioninFigure9.From
+thefigurewecanseediscrepancies between theionic
+Figure8.Plotofnumber ofdiluentmolecules inthesolvation shellvsLi-ionconcentration inLHCEsbasedonTFPTFA andTFETFE diluentata
+temperature of25°C.
+Figure9.Nernst−Einstein andGreen−Kubo calculated totalionicconductivity at25°Casafunction ofLiFSIconcentration forelectrolyte
+formulations withLiFSI:MTFP:diluent molarratiosof1:3.2:x(x=0,1.6,3.2,6.4).TheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317727
+
+conductivities calculated fromtheGreen−Kubo andNernst−
+Einstein relations. Astheamount ofdiluent increases, the
+discrepancies between theresultsfromthetwomethods
+increase. Thelowviscosity ofdiluents allowsforhigher
+mobility oftheionicclusters. Also,astheamount ofdiluent
+increases, theoccupied volume fraction oftheioniccluster
+decreases, whichalsoenhances themobility oftheionclusters.
+FigureS27showstheLi+iondiffusion coefficient asafunction
+oftheLi+concentration intheelectrolytes. Duetothelackof
+ioncorrelation, theNernst−Einstein relation overestimates the
+ionicconductivity sincethecationsandanionsmoveaspairs
+andaggregates. Theioncorrelation oftheGreen−Kubo
+relation, ontheotherhand,penalizes theoverestimation of
+ionicconductivity basedonself-diffusion ofconcerted
+migration ofions.Themobility athigherconcentration (x=
+0to1.6)isfarless(Figure S27);hence,theNernst−Einstein
+relation doesnotoverestimate theionicconductivity asmuch
+asitdoesforlowerconcentration cases(x=1.6to6.4).
+Insummary, wecompared theproperties oftwodiluents,
+theester-based TFPTFA andtheether-based TFETFE, and
+drewthefollowing conclusions: WepredictthatTFETFE isa
+moreeffective diluentandeasiertoflowandthatLHCEsbased
+onTFETFE formhigherlocalconcentrated saltclusters with
+minimal diluent participation andshowhigherioniccon-
+ductivity. Thefluorinated esterdiluent TFPTFA molecule
+contains acarbonyl oxygen thattendstosolvateLi+,even
+thoughitscoordinating strength isweakerthanthatofthe
+carbonyl oxygen ofthesolvent. This,inturn,introduces
+undesirable diluententrytothesalt−solvent cluster,andthus
+TFPTFA behaves likeacosolvent ratherthanadiluent. A
+fluorinated etherdiluentsuchasTFETFE, ontheotherhand,
+doesnotcontain carbonyl functional groups, whichensures
+negligible coordination withLi+.Theionicconductivity
+depends onionicclustervolume, occupied volume fraction
+oftheioniccluster,diffusivity ofthesolvents anddiluents, etc.
+DuetoTFETFE havinglowerviscosity thanTFPTFA andthe
+lowerfraction ofoccupied volumeofclusters, theLHCEbased
+onTFETFE showed higherionconductivity�a property
+highlydesirable forfastcharging ofbatteries. TFETFE’s non-
+solvating characteristics andlowerviscosity makeitan
+excellent diluent. Ourfindings serveasdesignguidelines for
+practical applications ofLHCEs.
+■ASSOCIATEDCONTENT
++sıSupportingInformation
+TheSupporting Information isavailable freeofchargeat
+https://pubs.acs.org/doi/10.1021/acs.jpclett.3c01453.
+Representative atomtypesandatomiccharges (Figure
+S1),energies ofLHCEs withdifferent initialconfig-
+urations (Figures S2−S11), RDFandCNplotsof
+various HCEs, LHCEs, andbinarysolvent−diluent
+systems (Figures S12−S15), binding energies and
+solvation energies (Figures S16andS17),salt−solvent
+(anddiluent) clusters andtheirsizesandshapesin
+various HCEandPHCEsystems (Figures S18−S26),
+plotofLi-iondiffusion coefficient vsLi-ionconcen-
+tration(Figure S27),tablecomparing experimental and
+calculated densities ofrepresentative liquids(TableS1),
+average numbers ofelectrolyte constituent fractions in
+Li-ionsolvation shells(TableS2),experimental ionic
+conductivities ofvarious HCEandLHCE systems
+(TableS3),andaverage numbers ofdiluents intheLi-ionsolvation shellandfraction ofoccupied volume of
+thesalt−solvent (anddiluent) clusters invariousHCE
+andLHCEsystems (TableS4)(PDF)
+■AUTHORINFORMATION
+Corresponding Author
+YueQi−SchoolofEngineering, BrownUniversity, Providence,
+RhodeIsland02912,UnitedStates;
+ orcid.org/0000-
+0001-5331-1193; Email:yueqi@brown.edu
+Authors
+MdJamilHossain −SchoolofEngineering, BrownUniversity,
+Providence, RhodeIsland02912,UnitedStates;
+orcid.org/0000-0002-8737-2821
+Qisheng Wu−SchoolofEngineering, BrownUniversity,
+Providence, RhodeIsland02912,UnitedStates
+EdelmyJ.MarinBernardez −Department ofChemistry and
+InstituteofEnergy,Environment, Sustainability andEquity,
+StonyBrookUniversity, StonyBrook,NewYork11794,
+UnitedStates
+CalvinD.Quilty −Department ofChemistry andInstituteof
+Energy,Environment, Sustainability andEquity,StonyBrook
+University, StonyBrook,NewYork11794,UnitedStates
+AmyC.Marschilok −Department ofChemistry, Instituteof
+Energy,Environment, Sustainability andEquity,and
+Department ofMaterials ScienceandChemical Engineering,
+StonyBrookUniversity, StonyBrook,NewYork11794,
+UnitedStates;Interdisciplinary ScienceDepartment,
+Brookhaven National Laboratory, Upton,NewYork11973,
+UnitedStates
+EstherS.Takeuchi −Department ofChemistry, Instituteof
+Energy,Environment, Sustainability andEquity,and
+Department ofMaterials ScienceandChemical Engineering,
+StonyBrookUniversity, StonyBrook,NewYork11794,
+UnitedStates;Interdisciplinary ScienceDepartment,
+Brookhaven National Laboratory, Upton,NewYork11973,
+UnitedStates;
+ orcid.org/0000-0001-8518-1047
+DavidC.Bock −InstituteofEnergy,Environment,
+Sustainability andEquity,StonyBrookUniversity, Stony
+Brook,NewYork11794,UnitedStates;Interdisciplinary
+ScienceDepartment, Brookhaven National Laboratory,
+Upton,NewYork11973,UnitedStates;
+ orcid.org/0000-
+0002-2387-7791
+Kenneth J.Takeuchi −Department ofChemistry, Instituteof
+Energy,Environment, Sustainability andEquity,and
+Department ofMaterials ScienceandChemical Engineering,
+StonyBrookUniversity, StonyBrook,NewYork11794,
+UnitedStates;Interdisciplinary ScienceDepartment,
+Brookhaven National Laboratory, Upton,NewYork11973,
+UnitedStates;
+ orcid.org/0000-0001-8129-444X
+Complete contactinformation isavailable at:
+https://pubs.acs.org/10.1021/acs.jpclett.3c01453
+Notes
+Theauthors declarenocompeting financial interest.
+■ACKNOWLEDGMENTS
+Thisworkwassupported bytheU.S.Department ofEnergy
+OfficeofEnergyEfficiency andRenewable Energyunderthe
+Vehicle Technologies program, awardDE-EE0009643.
+E.J.M.B. acknowledges thesupport oftheNational Science
+Foundation Graduate Research Fellowship undergrantno.TheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317728
+
+2234683. E.S.T.acknowledges support astheWilliam andJane
+KnappChairinEnergyandtheEnvironment.
+■REFERENCES
+(1)Nitta,N.;Wu,F.;Lee,J.T.;Yushin,G.Li-IonBatteryMaterials:
+Present andFuture.Mater.Today2015,18(5),252−264.
+(2)Lin,X.;Zhou,G.;Liu,J.;Yu,J.;Effat,M.B.;Wu,J.;Ciucci,F.
+Rechargeable Battery Electrolytes Capable ofOperating overWide
+Temperature Windows andDelivering HighSafety.Adv.Energy
+Mater.2020,10(43),No.2001235.
+(3)Tomaszewska, A.;Chu,Z.;Feng,X.;O’kane, S.;Liu,X.;Chen,
+J.;Ji,C.;Endler,E.;Li,R.;Liu,L.;etal.Lithium-Ion BatteryFast
+Charging: AReview.eTransportation 2019,1,No.100011.
+(4)Wu,X.;Song,K.;Zhang,X.;Hu,N.;Li,L.;Li,W.;Zhang,L.;
+Zhang,H.SafetyIssuesinLithium IonBatteries: Materials andCell
+Design.Front.EnergyRes.2019,7,65.
+(5)Zhang,X.;Zou,L.;Xu,Y.;Cao,X.;Engelhard, M.H.;Matthews,
+B.E.;Zhong,L.;Wu,H.;Jia,H.;Ren,X.;etal.Advanced Electrolytes
+forFast-charging High-voltage Lithium-ion Batteries inWide-
+temperature Range.Adv.EnergyMater.2020,10(22),No.2000368.
+(6)Jiang,L.;Yan,C.;Yao,Y.;Cai,W.;Huang, J.;Zhang,Q.
+Inhibiting Solvent Co-intercalation inaGraphite Anode bya
+Localized High-concentration Electrolyte inFast-charging Batteries.
+Angew.Chem.,Int.Ed.2021,60(7),3402−3406.
+(7)Cao,X.;Jia,H.;Xu,W.;Zhang, J.-G.Localized High-
+Concentration Electrolytes forLithium Batteries. J.Electrochem. Soc.
+2021,168(1),010522.
+(8)Zheng, J.;Lochala, J.A.;Kwok,A.;Deng,Z.D.;Xiao,J.
+Research Progress towards Understanding theUnique Interfaces
+between Concentrated Electrolytes andElectrodes forEnergyStorage
+Applications. Adv.Sci.2017,4(8),No.1700032.
+(9)Li,M.;Zhang,Q.;Yang,X.;Zhu,Y.;Cheng,Y.;Shen,S.;Gu,M.
+Deciphering theMechanism ofConcentrated Electrolyte forLithium
+MetalAnodeviaCryogenic Electron Microscopy. J.PowerSources
+2023,557,No.232543.
+(10)Yamada, Y.;Yamada, A.Superconcentrated Electrolytes for
+Lithium Batteries. J.Electrochem. Soc.2015,162(14),A2406.
+(11)Chen,S.;Zheng,J.;Mei,D.;Han,K.S.;Engelhard, M.H.;
+Zhao,W.;Xu,W.;Liu,J.;Zhang,J.High-voltage Lithium-metal
+Batteries Enabled byLocalized High-concentration Electrolytes. Adv.
+Mater.2018,30(21),No.1706102.
+(12)Zheng,J.;Chen,S.;Zhao,W.;Song,J.;Engelhard, M.H.;
+Zhang,J.-G.Extremely StableSodium MetalBatteries Enabled by
+Localized High-Concentration Electrolytes. ACSEnergyLett.2018,3
+(2),315−321.
+(13)Huang,F.;Ma,G.;Wen,Z.;Jin,J.;Xu,S.;Zhang,J.Enhancing
+Metallic Lithium Battery Performance byTuning theElectrolyte
+Solution Structure. J.Mater.Chem.A2018,6(4),1612−1620.
+(14)Piao,N.;Ji,X.;Xu,H.;Fan,X.;Chen,L.;Liu,S.;Garaga, M.
+N.;Greenbaum, S.G.;Wang,L.;Wang,C.;He,X.Countersolvent
+Electrolytes forLithium-metal Batteries. Adv.EnergyMater.2020,10
+(10),No.1903568.
+(15)Cao,X.;Zou,L.;Matthews, B.E.;Zhang,L.;He,X.;Ren,X.;
+Engelhard, M.H.;Burton, S.D.;El-Khoury, P.Z.;Lim,H.-S.;etal.
+Optimization ofFluorinated Orthoformate BasedElectrolytes for
+Practical High-Voltage Lithium MetalBatteries. EnergyStor.Mater.
+2021,34,76−84.
+(16)Qian,K.;Winans, R.E.;Li,T.Insights intotheNanostructure,
+Solvation, andDynamics ofLiquidElectrolytes through Small-Angle
+X-RayScattering. Adv.EnergyMater.2021,11(4),No.2002821.
+(17)Ren,F.;Li,Z.;Chen,J.;Huguet, P.;Peng,Z.;Deabate, S.
+Solvent−Diluent Interaction-Mediated Solvation Structure ofLocal-
+izedHigh-Concentration Electrolytes. ACSAppl.Mater.Interfaces
+2022,14(3),4211−4219.
+(18)Park,E.;Park,J.;Lee,K.;Zhao,Y.;Zhou,T.;Park,G.;Jeong,
+M.-G.;Choi,M.;Yoo,D.-J.;Jung,H.-G.;etal.Exploiting theSteric
+EffectandLowDielectric Constant of1,2-Dimethoxypropane for4.3
+VLithium MetalBatteries. ACSEnergyLett.2023,8(1),179−188.(19)Lutz,D.M.;McCarthy, A.H.;King,S.T.;Singh,G.;
+Stackhouse, C.A.;Wang,L.;Quilty,C.D.;Bernardez, E.M.;Tallman,
+K.R.;Tong,X.;etal.Progress Towards Extended CycleLifeSi-Based
+Anodes: Investigation ofFluorinated LocalHighConcentration
+Electrolytes. J.Electrochem. Soc.2022,169(9),No.090501.
+(20)Song,G.;Yi,Z.;Su,F.;Xie,L.;Wang,Z.;Wei,X.-X.;Xu,G.;
+Chen,C.-M.Boosting theLow-Temperature Performance forLi-Ion
+Batteries inLiPF6-BasedLocalHigh-Concentration Electrolyte. ACS
+EnergyLett.2023,8(3),1336−1343.
+(21)Camacho-Forero, L.E.;Smith,T.W.;Balbuena, P.B.Effectsof
+HighandLowSaltConcentration inElectrolytes atLithium−Metal
+AnodeSurfaces. J.Phys.Chem.C2017,121(1),182−194.
+(22)Beltran, S.P.;Cao,X.;Zhang,J.-G.;Balbuena, P.B.Localized
+HighConcentration Electrolytes forHighVoltage Lithium−Metal
+Batteries: Correlation between theElectrolyte Composition andIts
+Reductive/Oxidative Stability. Chem.Mater.2020,32(14),5973−
+5984.
+(23)Beltran, S.P.;Cao,X.;Zhang,J.-G.;El-Khoury, P.Z.;Balbuena,
+P.B.Influence ofDiluent Concentration inLocalized High
+Concentration Electrolytes: Elucidation ofHidden Diluent-Li+
+Interactions andLi+Transport Mechanism. J.Mater.Chem.A
+2021,9(32),17459−17473.
+(24)Angarita-Gomez, S.;Balbuena, P.B.IonMobility andSolvation
+Complexes atLiquid−Solid Interfaces inDilute,HighConcentration,
+andLocalized HighConcentration Electrolytes. Mater.Adv.2022,3
+(15),6352−6363.
+(25)Wang,C.;Meng,Y.S.;Xu,K.Perspective�Fluorinating
+Interphases. J.Electrochem. Soc.2019,166(3),A5184.
+(26)Cao,X.;Ren,X.;Zou,L.;Engelhard, M.H.;Huang,W.;Wang,
+H.;Matthews, B.E.;Lee,H.;Niu,C.;Arey,B.W.;etal.Monolithic
+Solid−Electrolyte Interphases Formed inFluorinated Orthoformate-
+BasedElectrolytes Minimize LiDepletion andPulverization. Nat.
+Energy2019,4(9),796−805.
+(27)Yang,Y.;Li,P.;Wang,N.;Fang,Z.;Wang,C.;Dong,X.;Xia,Y.
+Fluorinated Carboxylate Ester-Based Electrolyte forLithium Ion
+Batteries Operated atLowTemperature. Chem.Commun.2020,56
+(67),9640−9643.
+(28)Holoubek, J.;Yu,M.;Yu,S.;Li,M.;Wu,Z.;Xia,D.;
+Bhaladhare, P.;Gonzalez, M.S.;Pascal,T.A.;Liu,P.;Chen,Z.An
+All-Fluorinated EsterElectrolyte forStableHigh-Voltage LiMetal
+Batteries Capable ofUltra-Low-Temperature Operation. ACSEnergy
+Lett.2020,5(5),1438−1447.
+(29)Fan,X.;Chen,L.;Borodin, O.;Ji,X.;Chen,J.;Hou,S.;Deng,
+T.;Zheng,J.;Yang,C.;Liou,S.-C.;etal.Non-Flammable Electrolyte
+Enables Li-Metal Batteries withAggressive Cathode Chemistries. Nat.
+Nanotechnol. 2018,13(8),715−722.
+(30)Xu,Z.;Deng,K.;Zhou,S.;Mo,D.High-Performance Lithium
+MetalBatteries Enabled byFluorinated Aromatic Diluent Assisted
+Nonflammable Localized High-Concentration Electrolytes. J.Power
+Sources2023,559,No.232631.
+(31)Chen,Y.;Yu,Z.;Rudnicki, P.;Gong,H.;Huang,Z.;Kim,S.C.;
+Lai,J.-C.;Kong,X.;Qin,J.;Cui,Y.;Bao,Z.StericEffectTunedIon
+Solvation Enabling StableCycling ofHigh-Voltage Lithium Metal
+Battery.J.Am.Chem.Soc.2021,143(44),18703−18713.
+(32)Zhang,J.;Li,Q.;Zeng,Y.;Tang,Z.;Sun,D.;Huang,D.;Tang,
+Y.;Wang,H.Weakly Solvating CyclicEtherElectrolyte forHigh-
+VoltageLithium MetalBatteries. ACSEnergyLett.2023,8(4),1752−
+1761.
+(33)Wu,Q.;McDowell, M.T.;Qi,Y.EffectoftheElectric Double
+Layer(EDL)inMulticomponent Electrolyte Reduction andSolid
+Electrolyte Interphase (SEI)Formation inLithium Batteries. J.Am.
+Chem.Soc.2023,145(4),2473−2484.
+(34)Zhu,C.;Sun,C.;Li,R.;Weng,S.;Fan,L.;Wang,X.;Chen,L.;
+Noked,M.;Fan,X.Anion−Diluent PairingforStableHigh-Energy Li
+MetalBatteries. ACSEnergyLett.2022,7(4),1338−1347.
+(35)Wu,Y.;Wang,A.;Hu,Q.;Liang,H.;Xu,H.;Wang,L.;He,X.
+Significance ofAntisolvents onSolvation Structures Enhancing
+Interfacial Chemistry inLocalized High-Concentration Electrolytes.
+ACSCent.Sci.2022,8(9),1290−1298.TheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317729
+
+(36)Chen,J.;Zhang,H.;Fang,M.;Ke,C.;Liu,S.;Wang,J.Design
+ofLocalized High-Concentration Electrolytes viaDonorNumber.
+ACSEnergyLett.2023,8(4),1723−1734.
+(37)Kamphaus, E.P.;Balbuena, P.B.Localized HighConcentration
+Electrolyte andItsEffectsonPolysulfide Structure inSolution. J.Phys.
+Chem.C2021,125(37),20157−20170.
+(38)Mijailovic, A.S.;Wang,G.;Li,Y.;Yang,J.;Lu,W.;Wu,Q.;
+Sheldon, B.W.Analytical andNumerical Analysis ofLithium Plating
+OnsetinSingleandBilayerGraphite Electrodes duringFastCharging.
+J.Electrochem. Soc.2022,169(6),No.060529.
+(39)Yu,Z.;Balsara,N.P.;Borodin, O.;Gewirth, A.A.;Hahn,N.T.;
+Maginn, E.J.;Persson, K.A.;Srinivasan, V.;Toney,M.F.;Xu,K.;
+etal.Beyond LocalSolvation Structure: Nanometric Aggregates in
+BatteryElectrolytes andTheirEffectonElectrolyte Properties. ACS
+EnergyLett.2022,7(1),461−470.
+(40)Avni,Y.;Adar,R.M.;Andelman, D.;Orland, H.Conductivity
+ofConcentrated Electrolytes. Phys.Rev.Lett.2022,128(9),
+No.098002.
+(41)Liu,H.;Maginn, E.AMolecular Dynamics Investigation ofthe
+Structural andDynamic Properties oftheIonicLiquid1-n-Butyl-3-
+Methylimidazolium Bis(Trifluoromethanesulfonyl) Imide.J.Chem.
+Phys.2011,135(12),No.124507.
+(42)Kowsari, M.H.;Alavi,S.;Ashrafizaadeh, M.;Najafi,B.
+Molecular Dynamics Simulation ofImidazolium-Based IonicLiquids.
+II.Transport Coefficients. J.Chem.Phys.2009,130(1),No.014703.
+(43)Wang,C.;Xing,L.;Vatamanu, J.;Chen,Z.;Lan,G.;Li,W.;Xu,
+K.Overlooked Electrolyte Destabilization byManganese (II)in
+Lithium-Ion Batteries. Nat.Commun.2019,10(1),3423.
+(44)Jia,H.;Billmann, B.;Onishi, H.;Smiatek, J.;Roeser, S.;
+Wiemers-Meyer, S.;Wagner, R.;Winter,M.;Cekic-Laskovic, I.LiPF6
+Stabilizer andTransition-Metal Cation Scavenger: ABifunctional
+Bipyridine-Based LigandforLithium-Ion BatteryApplication. Chem.
+Mater.2019,31(11),4025−4033.
+(45)Campion, C.L.;Li,W.;Lucht,B.L.Thermal Decomposition of
+LiPF6-Based Electrolytes forLithium-Ion Batteries. J.Electrochem. Soc.
+2005,152(12),A2327.
+(46)Zhang, Y.;Bier,I.;Viswanathan, V.Predicting Electrolyte
+Conductivity Directly fromMolecular-Level Interactions. ACSEnergy
+Lett.2022,7,4061−4070.
+(47)Zhang,X.;Jia,H.;Xu,Y.;Zou,L.;Engelhard, M.H.;Matthews,
+B.E.;Wang,C.;Zhang,J.-G.;Xu,W.Unravelling High-Temperature
+Stability ofLithium-Ion BatterywithLithium-Rich OxideCathode in
+Localized High-Concentration Electrolyte. J.PowerSourcesAdv.2020,
+5,No.100024.
+(48)Fan,X.;Ji,X.;Chen,L.;Chen,J.;Deng,T.;Han,F.;Yue,J.;
+Piao,N.;Wang,R.;Zhou,X.;etal.All-Temperature Batteries Enabled
+byFluorinated Electrolytes withNon-Polar Solvents. Nat.Energy
+2019,4(10),882−890.
+(49)Du,Z.;Wood,D.L.,III;Belharouak, I.Enabling FastCharging
+ofHighEnergy Density Li-IonCellswithHighLithium Ion
+Transport Electrolytes. Electrochem. commun.2019,103,109−113.
+(50)Dassault Syste ̀mesBIOVIA. Materials Studio2020;Dassault
+Syste ̀mes,SanDiego,2020.
+(51)Akkermans, R.L.C.;Spenley, N.A.;Robertson, S.H.
+COMPASS III:Automated FittingWorkflows andExtension toIonic
+Liquids.Mol.Simul.2021,47(7),540−551.
+(52)Dong,X.;Lin,Y.;Li,P.;Ma,Y.;Huang,J.;Bin,D.;Wang,Y.;
+Qi,Y.;Xia,Y.High-energy Rechargeable Metallic Lithium Battery
+At−70CEnabled byaCosolvent Electrolyte. Angew.Chem.,Int.Ed.
+2019,58(17),5623−5627.
+(53)Thenuwara, A.C.;Shetty,P.P.;Kondekar, N.;Sandoval, S.E.;
+Cavallaro, K.;May,R.;Yang,C.-T.;Marbella, L.E.;Qi,Y.;McDowell,
+M.T.Efficient Low-Temperature Cycling ofLithium MetalAnodes
+byTailoring theSolid-Electrolyte Interphase. ACSEnergyLett.2020,
+5(7),2411−2420.
+(54)Essmann, U.;Perera,L.;Berkowitz, M.L.;Darden, T.;Lee,H.;
+Pedersen, L.G.ASmooth Particle MeshEwaldMethod. J.Chem.
+Phys.1995,103(19),8577−8593.(55)Nosé,S.AMolecular Dynamics Method forSimulations inthe
+Canonical Ensemble. Mol.Phys.1984,52(2),255−268.
+(56)Berendsen, H.J.C.;Postma, J.P.M.;vanGunsteren, W.F.;
+DiNola, A.;Haak,J.R.Molecular Dynamics withCoupling toan
+External Bath.J.Chem.Phys.1984,81(8),3684−3690.
+(57)Xu,K.Nonaqueous LiquidElectrolytes forLithium-Based
+Rechargeable Batteries. Chem.Rev.2004,104(10),4303−4418.
+(58)Ding,M.S.;Xu,K.;Zhang,S.S.;Amine,K.;Henriksen, G.L.;
+Jow,T.R.Change ofConductivity withSaltContent, Solvent
+Composition, andTemperature forElectrolytes ofLiPF6inEthylene
+Carbonate-Ethyl Methyl Carbonate. J.Electrochem. Soc.2001,148
+(10),A1196.
+(59)Conway, B.E.TheElectrolyte FactorinSupercapacitor Design
+andPerformance: Conductivity, IonPairingandSolvation. Electro-
+chemical Supercapacitors: Scientific Fundamentals andTechnological
+Applications; Springer: Boston, MA,1999;pp335−375.
+(60)Ringsby, A.J.;Fong,K.D.;Self,J.;Bergstrom, H.K.;
+McCloskey, B.D.;Persson, K.A.Transport Phenomena inLow
+Temperature Lithium-Ion Battery Electrolytes. J.Electrochem. Soc.
+2021,168(8),No.080501.
+(61)Wang,P.;Anderko, A.;Young, R.D.Modeling Electrical
+Conductivity inConcentrated andMixed-Solvent Electrolyte
+Solutions. Ind.Eng.Chem.Res.2004,43(25),8083−8092.
+(62)Connolly, M.L.Analytical Molecular Surface Calculation. J.
+Appl.Crystallogr. 1983,16(5),548−558.
+(63)Gaussian 09,Revision D.01;Gaussian, Inc.:Wallingford, CT,
+2016.
+(64)Zhao,Y.;Truhlar, D.G.TheM06SuiteofDensity Functionals
+forMainGroup Thermochemistry, Thermochemical Kinetics,
+Noncovalent Interactions, Excited States,andTransition Elements:
+TwoNewFunctionals andSystematic Testing ofFourM06-Class
+Functionals and12OtherFunctionals. Theor.Chem.Acc.2008,120
+(1),215−241.
+(65)Grimme, S.;Ehrlich, S.;Goerigk, L.EffectoftheDamping
+Function inDispersion Corrected Density Functional Theory. J.
+Comput.Chem.2011,32(7),1456−1465.
+(66)Marenich, A.V.;Cramer, C.J.;Truhlar, D.G.Universal
+Solvation Model BasedonSoluteElectron Density andona
+Continuum ModeloftheSolvent Defined bytheBulkDielectric
+Constant andAtomicSurfaceTensions. J.Phys.Chem.B2009,113
+(18),6378−6396.
+(67)Wohlfarth, C.Selection andArrangement ofStaticDielectric
+Constants ofPureLiquidSubstances andTheirBinaryLiquid
+Mixtures. StaticDielectric Constants ofPureLiquidsandBinaryLiquid
+Mixtures: Supplement toVol.IV/17;Springer, 2015;pp1−2.
+(68)DiLecce,D.;Hassoun, J.Lithium MetalBattery Using
+LiFe0.5Mn0.5PO4Olivine Cathode andPyrrolidinium-Based Ionic
+LiquidElectrolyte. ACSOmega2018,3(8),8583−8588.
+(69)Nilsson, V.;Kotronia, A.;Lacey,M.;Edström, K.;Johansson, P.
+HighlyConcentrated LiTFSI−EC Electrolytes forLithium Metal
+Batteries. ACSAppl.EnergyMater.2020,3(1),200−207.
+(70)Liu,Q.;Dzwiniel, T.L.;Pupek,K.Z.;Zhang,Z.Corrosion/
+Passivation Behavior ofConcentrated IonicLiquidElectrolytes and
+ItsImpactontheLi-IonBattery Performance. J.Electrochem. Soc.
+2019,166(16),A3959.
+(71)Zheng,J.;Ji,G.;Fan,X.;Chen,J.;Li,Q.;Wang,H.;Yang,Y.;
+DeMella, K.C.;Raghavan, S.R.;Wang,C.High-fluorinated
+Electrolytes forLi−SBatteries. Adv.EnergyMater.2019,9(16),
+No.1803774.
+(72)Ren,X.;Zou,L.;Cao,X.;Engelhard, M.H.;Liu,W.;Burton,S.
+D.;Lee,H.;Niu,C.;Matthews, B.E.;Zhu,Z.;etal.Enabling High-
+Voltage Lithium-Metal Batteries underPractical Conditions. Joule
+2019,3(7),1662−1676.
+(73)Cao,X.;Gao,P.;Ren,X.;Zou,L.;Engelhard, M.H.;Matthews,
+B.E.;Hu,J.;Niu,C.;Liu,D.;Arey,B.W.;etal.EffectsofFluorinated
+Solvents onElectrolyte Solvation Structures andElectrode/Electro-
+lyteInterphases forLithium MetalBatteries. Proc.Natl.Acad.Sci.U.S.
+A.2021,118(9),No.e2020357118.TheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317730
+
+(74)Chae,S.;Kwak,W.-J.;Han,K.S.;Li,S.;Engelhard, M.H.;Hu,
+J.;Wang,C.;Li,X.;Zhang,J.-G.Rational DesignofElectrolytes for
+Long-Term Cycling ofSiAnodes overaWideTemperature Range.
+ACSEnergyLett.2021,6(2),387−394.
+(75)Lutz,D.M.;McCarthy, A.H.;King,S.T.;Singh,G.;
+Stackhouse, C.A.;Wang,L.;Quilty,C.D.;Bernardez, E.M.;Tallman,
+K.R.;Tong,X.;etal.Progress Towards Extended CycleLifeSi-Based
+Anodes: Investigation ofFluorinated LocalHighConcentration
+Electrolytes. J.Electrochem. Soc.2022,169(9),No.090501.
+(76)Qian,J.;Henderson, W.A.;Xu,W.;Bhattacharya, P.;
+Engelhard, M.;Borodin, O.;Zhang, J.-G.HighRateandStable
+Cycling ofLithium MetalAnode.Nat.Commun.2015,6(1),6362.
+(77)Efaw,C.M.;Wu,Q.;Gao,N.;Zhang,Y.;Zhou,H.;Gering,K.;
+Hurley, M.F.;Xiong,H.;Hu,E.;Cao,X.;Xu,W.;Zhang,J.-G.;
+Dufek,E.J.;Xiao,J.;Yang,X.-Q.;Liu,J.;Qi,Y.;Li,B.Localized High-
+Concentration Electrolytes GetMoreLocalized Through Micelle-Like
+Structures. arXiv2023,2308.06910.TheJournalofPhysicalChemistryLetters pubs.acs.org/JPCL Letter
+https://doi.org/10.1021/acs.jpclett.3c01453
+J.Phys.Chem.Lett.2023,14,7718−77317731
+

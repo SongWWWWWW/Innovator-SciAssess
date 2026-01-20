@@ -1,0 +1,432 @@
+Contents lists available at ScienceDirect
+Journal of Power Sources
+journal homepage: www.elsevier.com/locate/jpowsour
+A LiPO 2F2/LiFSI dual-salt electrolyte enabled stable cycling of lithium metal
+batteries
+Ning Donga,b, Guanghua Yanga, Hao Luoa, Hewei Xua, Yonggao Xiaa,∗, Zhaoping Liua,∗∗
+aAdvanced Li-ion Battery Engineering Laboratory and Key Laboratory of Graphene Technologies and Applications of Zhejiang Province, Ningbo Institute of Materials
+Technology & Engineering, Chinese Academy of Sciences, Zhejiang, 315201, PR China
+bCollege of Materials Science and Opto-Electronic Technology, University of Chinese Academy of Sciences, Beijing, 100049, PR China
+HIGHLIGHTS
+A dual-salt electrolyte composed of LiPO 2F2and LiFSI is proposed for LMBs.
+The electrolyte shows high ionic conductivity and wide electrochemical windows.
+Improved cyclic stability and high coulombic eﬃciency have been achieved.
+Low voltage polarization and dendrite-free SEI layer have been observed.
+ARTICLE INFO
+Keywords:
+Dual-salt electrolyteLithium metal batteriesCycling stabilityHigh coulombic e ﬃciencyABSTRACT
+Metallic lithium, with super high theoretical speci ﬁc capacity, enjoys great potential as an anode for re-
+chargeable batteries. However, safety issues caused by lithium dendrite growth as well as limited cycling life
+restrict its practical application. Herein we validate that the application of a new dual-salt electrolyte composedof Lithium di ﬂuorophosphate (LiPO
+2F2) and lithium bis( ﬂuorosulfony)imide (LiFSI) in the same proportion
+enables the improved long-term cycling performance along with high coulombic eﬃciency for lithium metalbatteries. With 1 M LiPO
+2F2and 1 M LiFSI in 1,2-dimethoxyethane as the electrolyte, a Li/Cu cell can be cycled
+at 1 mA for more than 300 cycles with a deposited capacity of 1.0 mAh. It also displays that a homogeneous and
+dendrite free solid electrolyte interphase layer is generated on the Cu electrode, which can be ascribed to the
+favorable stability of LiPO 2F2and high ionic conductivity of LiFSI. These results deliver perceptions for the
+advancement of high-performance lithium metal anode.
+1. Introduction
+Lithium-based batteries have been indispensable parts as energy
+supply from portable electronic equipment to hybrid electric vehicles
+for decades. Unfortunately, despite the energy density of currently used
+graphite anodes in lithium ion batteries has been optimized near to the
+theoretical value, it is still unable to satisfy the needs of high energy
+storage systems [ 1–3]. To cope with this challenge, lithium metal has
+been reinvestigated in recent years as a noteworthy anode materialowing to its ultrahigh theoretical speci ﬁc capacity (3860 mAh g
+−1), low
+density (0.59 g cm−3) and the most negative electrochemical potential
+(−3.040 V vs standard hydrogen electrode) [ 4,5]. However, the ex-
+tensive applications of lithium metal anodes have been blocked by twomajor obstacles. One is the undesirable safety threats result from theformation of uncontrolled lithium dendritic during repeated charge/discharge cycles [ 6,7]. Another is the poor cycling performance induced
+by dead-lithium growth and volume variation of lithium metal [ 8,9].
+Over the last four decades, numerous researchers have carefully
+analyzed the failure mechanisms of lithium metal batteries and con-sidered various strategies in view of these issues, such as structured
+anode [ 10,11], electrolyte additive [ 12–14], solid electrolytes [ 15,16],
+artiﬁcial solid-electrolyte interphase (SEI) [ 17,18] and super con-
+centrated electrolyte [ 19,20] etc. Among these approaches, the role of
+the electrolyte is a critical factor for stabilizing the lithium metal sur-face. Aurbach et al. [ 21] once validated that lithium was highly ther-
+modynamic instable with most organic solvents and thus lead to con-tinuous electrolyte decomposition, forming a SEI ﬁlm on the electrode.
+During the repeated Li deposition/extraction processes, the large
+https://doi.org/10.1016/j.jpowsour.2018.08.059
+Received 11 May 2018; Received in revised form 27 July 2018; Accepted 19 August 2018∗Corresponding author.
+∗∗Corresponding author.
+E-mail addresses: xiayg@nimte.ac.cn (Y. Xia), liuzp@nimte.ac.cn (Z. Liu).Journal of Power Sources 400 (2018) 449–456
+Available online 23 August 2018
+0378-7753/ © 2018 Published by Elsevier B.V.
+T
+volume change of lithium metal will induce heterogeneity and cracks
+on the SEI layer, which exposes fresh lithium metal to the electrolyte
+again. The SEI layer becomes thicker as the constant breakage and re-
+paration processes, causing capacity degradation and uncontrollable
+lithium dendrites. In general, the component of the SEI layer are gen-
+erated by the decomposition of the solvent and Li salt of electrolyte. The
+SEI layers formed in electrolytes with solvents like ethylene (EC), 1,2-
+dimethoxyethane (DME), polycarbonate (PC), diethylcarbonate (DEC),
+1–3 dioxolane (DOL), tetrahydrofuran (THF), etc. [ 22–25], and lithium
+salts like lithium hexa ﬂuorophosphate (LiPF 6), Lithium Tetra-
+ﬂuoroborate (LiBF 4), lithium perchlorate (LiClO 4), lithium hexa-
+ﬂuoroarsenate (LiAsF 6), etc. [ 26–29] have been extensively studied and
+tremendous impressive achievements have been made. There has re-
+cently been a demand to ﬁnd out new lithium salts, which can form a
+high-quality SEI layer through the growth of more ‘‘adaptable ’’de-
+composition products for a safer and more e ﬃcient lithium metal bat-
+tery.
+Most recently, our groups [ 30] found that the cyclic stability of li-
+thium-based batteries can be signi ﬁcantly enhanced with Li xPOyFz
+contained in the SEI layer. We utilized the Lithium di ﬂuorophosphate
+(LiPO 2F2) as electrolyte additive to optimize compositions in the SEI
+layer, which improved the cyclability of LIBs with both LiCoO2 and
+graphite electrodes. However, LiPO 2F2is not appropriate for electrolyte
+salt alone due to its low ionic conductivity. In view of that another saltlithium bis( ﬂuorosulfony)imide (LiFSI) shows high ionic conductivity
+and great compatibility with lithium metal [ 19,31], the combination of
+LiPO
+2F2and LiFSI as new electrolyte salts have a promising application
+for improved cyclic performance [ 31–35].
+Herein, we reported a dual-salt electrolyte consisting of LiPO 2F2
+together with LiFSI in 1,2-dimethoxyethane solvent for the applicationof LMBs. We ﬁrstly characterized the electrochemical properties of Li/
+Cu cells in the electrolytes with a single LiPO
+2F2and LiFSI salt re-
+spectively. The cell with the single LiPO 2F2salt demonstrated a favor-
+able cyclic stability but large voltage polarization, while the battery
+with LiFSI salt displayed a poor cycle life but stable voltage pro ﬁle.
+Based on the complementarity of these two electrolyte salts, binary-saltelectrolytes with di ﬀerent concentrations of LiPO
+2F2and LiFSI were
+designed to realize small polarization and long cycle stability. Theoptimized dual-salt electrolyte was constructive for a dendrite-free SEI
+layer, and the coulombic e ﬃciency of cells could attain > 99% for over
+180 cycles at 0.5 mA. The possible function mechanism behind theimpressive performance was explored and discussed.
+2. Experimental section2.1. Materials
+All the basic materials for experiments are in battery-grade purity.
+Lithium bis( ﬂuorosulfonyl)imide (LiFSI) and 1,2-dimethoxymethane
+(DME) were purchased from Qianmin Chemical Reagents Co. Ltd
+(Jiangsu, China). Lithium di ﬂuorophosphate (LiPO
+2F2) was purchased
+from Sigma. The electrolytes were achieved by mixing the neededamount of salts (LiPO
+2F2/LiFSI) with the solvent (DME) in an inert-
+atmosphere glove box (MBRAUN LABmaster, Shanghai, China). Thecontents of oxygen and water were controlled under 1 ppm. The cell
+performance test was investigated using CR-2032 coin cells, which
+contain a Li foil and a Cu foil as counter electrode and cathode, re-
+spectively. The Cu foil needed to be soaked in 1 M HCl for 10 min to
+remove the impurities [ 30], and then be rinsed for three times with
+ethanol and deionized water. Finally, the washed Cu foil was moved tothe glove box after drying in a vacuum.
+2.2. Electrochemical tests
+Linear Sweep Voltammetry (LSV) measurements were operated on
+an Autolab 81730 Electrochemical workstation (The Netherlands) withLi/SS coin cells composed of a lithium metal electrode and a stainless
+steel electrode. The scan rate of LSV was 0.5 mV s
+−1and the voltage
+range was 0– 6.5 V. The electrochemical window was calculated by the
+diﬀerence between the oxidation potential and the reduction potential
+of the electrolytes. Electrochemical impedance spectroscopy (EIS) andcyclic voltammetry (CV) measurements were both performed with Li/
+Cu coin cells at room temperature using Solartron 1470E multi-channel
+battery test system. The impedance spectra were tested with an AC
+amplitude of 10 mV over a frequency range of 100 –0.01 KHz, and the
+impedance data were simulated by the ZSimpWin program. The ionicconductivities of electrolytes were tested by a DDS-11A digital con-
+ductivity meter (LEICHI, Shanghai) at di ﬀerent temperatures. The gal-
+vanostatic charge/discharge examinations were conducted with aLAND-CT2001A battery test instrument (Jinnuo Wuhan Corp., China)
+at 25 °C. During each cycle, 1.0 mAh of lithium metal was ﬁrst de-
+posited onto the Cu substrate at di ﬀerent current, and then the same
+dissolution current was applied until the cut-o ﬀvoltage of 0.5 V vs Li/
+Li
++. The coulombic e ﬃciency was calculated from dividing the amount
+of Li removed from Cu substrate by the amount of Li plated during the
+same cycle.
+2.3. Materials characterization
+SEM images of the Cu substrates were obtained with a Hitachi S-
+4800 ﬁeld emission scanning electron microscopy (FESEM, Japan).
+Fourier transform infrared (FTIR) absorption spectra of the electrolytes
+were recorded with a Thermo- ﬁsher Nicolet iS50 FT-IR spectrometer
+(spectral range of 4000 −400 cm−1, 32 scans, and a resolution of
+4c m−1). The composition of the SEI layers were characterized by X-ray
+photoelectron spectroscopy (XPS, Kratos AXIS Ultra DLD) with Al Karadiation and the curve ﬁtting of the raw data was performed using aTable 1
+Ionic conductivity ( σ) of dual-salt electrolytes and the control groups at dif-
+ferent temperature.
+Concentration σ/mS cm−1
+18 °C 25 °C 35 °C 45 °C
+1 M LiFSI 15.69 16.93 17.78 18.4
+2 M LiFSI 9.27 10.01 12.16 14.130.5 M LiFSI+0.5 M LiPO
+2F2 11.06 12.54 13.72 14.86
+1 M LiFSI+1 M LiPO 2F2 8.73 9.98 10.72 12.19
+1 M LiPO 2F2 0.356 0.383 0.402 0.445
+2 M LiPO 2F2 0.305 0.323 0.333 0.348
+Fig. 1. LSV characterization of Li/SS coin cells in di ﬀerent electrolytes at a scan
+rate of 0.5 mV s−1.N. Dong et al. Journal of Power Sources 400 (2018) 449–456
+450
+peak-ﬁt program. The electrodes were washed three times with DME to
+eliminate remaining electrolytes and dried in the glove box for mea-
+surement.
+3. Results and discussion
+3.1. Electrochemical performance of LiPO 2F2/DME and LiFSI/DME
+electrolytes
+Li/Cu two-electrode coin cells with di ﬀerent concentrated electro-
+lytes of LiPO 2F2/DME from 1 M to 4 M were used to examine the cou-
+lombic e ﬃciency and cyclic stability. Figure S1 shows the coulombic
+eﬃciency-cycle number and voltage-time curves of Li/Cu cells con-
+taining electrolytes with di ﬀerent concentrations of LiPO 2F2/DME, all
+tested at a current of 0.5 mA and a lithium deposition capacity of
+1 mAh. After the activated process, the coulombic e ﬃciency becomes
+stable, approximating 98.5%, much higher than those in conventional
+electrolytes system. The cells with di ﬀerent concentrated electrolytes
+from 1 M to 4 M deliver cyclic stability of 150cylces (620 h), 158 cycles(628 h), 246 cycles (800 h) and 300 cycles (892 h) respectively, which
+shows that the cycling life of the cells with LiPO
+2F2/DME electrolytes
+increase with increasing concentration of the electrolytes. It can be alsoobserved from Figure S2 that the SEI layer formed on the Cu substrates
+is more stable and more uniform with increasing concentration of the
+electrolytes after 150 cycles. However, serious voltage polarization is
+observed from the voltage pro ﬁles (Figure S1e), leading to large in-
+terfacial resistance and capacity degradation. In general, LiPO 2F2in
+electrolyte can bring amelioration to the cyclic stability, but also large
+voltage polarization of the cells.
+The electrochemical properties of LiFSI/DME electrolyte were also
+characterized with the Li/Cu two-electrode coin cells ( Figure S3 ). The
+performance of low concentrated LiFSI/DME degrade very fast for only50cylces (200 h) with 1 M and 100 cycles (400 h) with 2 M at a current
+of 0.5 mA and a constant lithium deposition capacity of 1 mAh. But the
+ionic conductivity of LiFSI outperforms LiPO
+2F2in DME based elec-
+trolyte at di ﬀerent temperatures ( Table 1), which is favorable for the
+decrease of interfacial resistance.
+3.2. Electrochemical performance of the dual-salt electrolyte
+The ionic conductivity of these six electrolytes at di ﬀerent tem-
+peratures from 18 °C to 45 °C are listed in Table 1. It can be observed
+that the ionic conductivity of the electrolytes increase as the tempera-
+ture goes up. In the structure of LiPO 2F2, the Li atom coordinates with
+Fig. 2. Electrochemical characterization of the electrodes for lithium deposition/dissolution at a current of 0.5 mA and a constant lithium deposition capacity of
+1 mAh. The coulombic eﬃciency of the cells cycled in (a) 1 M LiFSI/DME, 1 M LiPO 2F2/DME, (0.5 M LiFSI+0.5 M LiPO 2F2)/DME and (b) 2 M LiFSI/DME, 2 M
+LiPO 2F2/DME, (1 M LiFSI+1 M LiPO 2F2)/DME. (c) voltage pro ﬁles of the cell cycled in (1 M LiFSI+1 M LiPO 2F2)/DME.N. Dong et al. Journal of Power Sources 400 (2018) 449–456
+451
+one of the oxygen atoms in equidistance, causing a stable state in the
+solvents. As a result, the ionic conductivity of LiPO 2F2/DME is much
+lower than the LiFSI/DME electrolyte. In the dual-salt electrolyte, an-other oxygen atom of the LiPO
+2F2may be coordinates with free Li+to
+form Li xPO2F2complexes and decrease the ionic conductivity [ 36]. It
+can be also con ﬁrmed in the FTIR spectra of the six electrolytes of
+Figure S4 that the bands at 1299 cm−1in LiPO 2F2/DME are assigned to
+the vibrational mode of P −O bonds [ 37]. An obvious shift is observed
+in the P-O bond from 1299 to 1307 cm−1of dual-salt electrolyte, which
+results from the coordinations between the oxygen atom and Li+. The
+ionic conductivity of the dual-salt electrolytes decrease as the con-centration increase but can still meet the requirement of lithium metal
+batteries (> 1.0 mS cm
+−1).
+We also compare the electrochemical windows of the electrolytes by
+LSV characterization at a scan rate of 0.5 mV s−1(Fig. 1). It can be
+perceived that single LiPO 2F2salt has a wide electrochemical window
+(∼4.5 V), shows high electrochemical stability. The voltage range of
+the single LiFSI salt is narrower and the electrolytes begin to decomposewhen the voltage reaches 4.0 V, which mainly results from the in-
+stability of LiFSI-DME compounds. The electrochemical window of
+dual-salt electrolyte is similar to that of single LiFSI salt due to the
+LiFSI-DME compounds still largely exist in the electrolyte. The dual-salt
+electrolyte can be applied to lithium metal batteries.
+To evaluate the improved electrochemical performance of theLiPO
+2F2/LiFSI dual-salt electrolyte, galvanostatic charge-discharge
+measurements were conducted with Li/Cu coin cells at di ﬀerent cur-
+rents and lithium deposition capacities. Fig. 2a shows the coulombic
+eﬃciency of the cells cycled in 1 M LiFSI/DME, 1 M LiPO 2F2/DME and
+(0.5 M LiFSI+0.5 M LiPO 2F2)/DME electrolytes at a current of 0.5 mA
+and a constant lithium deposition capacity of 1.0 mAh, respectively. Alarge initial coulombic e ﬃciency of 81.9% is achieved with 1 M LiFSI/
+DME electrolyte, which then decrease rapidly after 50 cycles. In con-trast, the cell exhibits a much lower initial coulombic e ﬃciency of
+80.8% in 1 M LiPO
+2F2/DME electrolyte but superior cycling life of 150
+cycles. On account of LiFSI's high ionic conductivity and LiPO 2F2's good
+cyclic stability, the cell with (0.5 M LiFSI+0.5 M LiPO 2F2)/DME elec-
+trolyte displays a ﬁrst coulombic e ﬃciency of 85.3% and a long cycle
+life of 170 cycles with an average coulombic e ﬃciency of 96.4%.
+Moreover, the cycling properties of the batteries have enhanced with
+the increasing concentration of electrolyte salt. As shown in Fig. 2b, the
+cell in (1 M LiFSI+1 M LiPO 2F2)/DME electrolyte delivers a superior
+cyclic stability of 190 cycles (750 h). Moreover, good high-rate per-
+formance and small voltage polarization can be achieved in the dual-
+salt electrolyte. When cycled at 1 mA and a constant lithium deposition
+capacity of 1.0 mAh, the cell with (1 M LiFSI+1 M LiPO 2F2)/DME
+electrolyte can be stable for over 300 cycles, indicating great high-ratestability. Contrary to the serious polarization of LiPO
+2F2in DME ( Figure
+S2e), the voltage curve of Li/Cu cell with the electrolyte of (1 M LiFSI
+Fig. 3. Nyquist plots of the Li/Cu cells with marked electrolytes during di ﬀerent cycles (a) fresh, (b) 1st cycle, (c) 5th cycle, (d) 10th cycle at 0.5 mA and a constant
+lithium deposition capacity of 1 mAh. (e) Equivalent circuit performed to ﬁt the Nyquist plots in (a –d).N. Dong et al. Journal of Power Sources 400 (2018) 449–456
+452
++1 M LiPO 2F2)/DME is quite stable for over 150 cycles ( Fig. 2c), which
+can provide us with a reasonable evidence that a stable SEI ﬁlm was
+achieved in the interface between the electrolyte and the electrode
+during the charge/discharge processes.
+Correspondingly, EIS measurements were performed to reveal the
+mechanism of superior performance of Li/Cu cells with dual-salt elec-
+trolytes. Fig. 3 shows the Nyquist plots of the Li/Cu cells with di ﬀerent
+concentrations of LiFSI/DME, LiPO 2F2/DME, (LiFSI + LiPO 2F2)/DME
+electrolytes at 0.5 mA and a constant lithium deposition capacity of
+1.0 mAh after 1st, 5th and 10thcycles respectively. The shapes of the
+Nyquist plots are all similar which composed of a small interrupt and asingle semicircle at the high frequency followed by a quasi-straight line.
+In general, the small interrupt refers to the solution resistance (R
+e)o f
+the cell and the high frequency semicircle is assigned to the SEI inter-facial resistance (R
+SEI). The linear region corresponds to the mass
+transfer-controlled Warburg area. The equivalent circuit in Fig. 3ei s
+applied to ﬁt the EIS data for better understanding of the e ﬀect with
+diﬀerent electrolytes. Before cycling, the cells with LiPO 2F2/DME
+electrolytes display the largest solution resistance followed by the dual-
+salt electrolytes and the LiFSI/DME electrolytes, which can ascribed to
+the ionic conductivity of the electrolytes. As the charge-discharge
+process goes along, the R SEIof the cells with dual-salt electrolytes de-
+crease during the process, much smaller than the single-salt electro-lytes. The EIS results can provide us with a reasonable evidence that amore stable SEI ﬁlm was achieved in the interface between the elec-
+trolyte and the electrode of Li/Cu cell with dual-salt electrolyte duringthe cycling processes.
+3.3. Characterization of the SEI layer
+To explore the possible function principle behind the long cy-
+clability of the cell with dual-salt electrolyte, SEM and XPS were con-
+ducted to study the morphology and ingredient of SEI layer on the Cu
+substrate during the lithium deposition/stripping processes. Fig. 4 a–d
+presents the surface morphologies of lithium metal plated on the Cusubstrates with the electrolyte of (0.5 M LiFSI+0.5 M LiPO
+2F2)/DME at
+0.5 mA and a constant lithium deposition capacity of 1.0 mAh after 1st,50th, 100th and 150th cycles respectively. It can be ﬁgured out that the
+Cu foil is covered with a thin layer of white and grained material after
+theﬁrst cycle, guessed to be irreversible lithium deposits and products
+formed in side reactions since the ﬁrst coulombic e ﬃciency is
+85.3% < 100%. After 50 cycles, the layer is thickened as the con-
+tinuous deposition of lithium, which can be ascribed to the low cou-
+lombic e ﬃciency in the early cycles. About 100 cycles later, the layer
+on the Cu substrate becomes denser and the color turns grey, whichindicates that a stable SEI layer is forming. When cycled for 150 cycles,
+a uniform and compact SEI ﬁlm has formed on the Cu substrate visible
+to the naked eye. A smooth surface of SEI ﬁlm without the dendrite
+formation can be further observed from Fig. 4e and f. The dense SEI
+layer can lower the growth of dead lithium and minimize side reaction,which contributes to high coulombic e ﬃciency and long-term cyclic
+stability of lithium metal battery with (0.5 M LiFSI+0.5 M LiPO
+2F2)/
+DME binary-salt electrolyte.
+Fig. 5 illustrates the XPS analysis of the SEI ﬁlm formed on the Cu
+electrode with di ﬀerent electrolytes after cycling. For C 1s spectrum, no
+much di ﬀerence can be observed between these six electrolytes. The
+peaks at 284.8eV, 287.1eV and 290eV can be attributed to C-C bond, C-
+O bond and OCO 2−group, respectively. These groups demonstrate that
+Li2CO3, ROLi and ROCO 2Li species are generated on the Cu substrate,
+produced by the decomposition of solvents in the electrolyte.
+The major di ﬀerence lies in the spectra of F 1s and P 2p. The peaks
+of the F 1s spectrum at 684.8eV and 687.8eV are attributed to LiF andLiPO
+2F2, and the peaks of the P 2p spectrum at 133.2eV and 135.4eV
+are classi ﬁed to LiP xFyand LiPO 2F2. From Figure S5 , it can be observed
+that the intensity of LiPO 2F2peak increase with increasing salt con-
+centration, which demonstrate that the LiPO 2F2in the electrolyte will
+deposited on the Cu substrate during the cycling process [ 38]. It's
+reasonable to assume that LiPO 2F2in the electrolyte is bene ﬁcial for a
+stable SEI layer and thus improve the cyclic stability of the cell ( Figure
+S2). In Fig. 5, the content of LiPO 2F2in SEI ﬁlm component increase on
+the Cu substrate with dual-salt electrolytes. The F 1s spectrum have
+obvious decrease at 684.8eV, in line with the presence of LiF, indicating
+that the decomposition of electrolyte salts is weakened. All these data
+suggest that the SEI is getting thinner and more stable in the cell with
+Fig. 4. Morphology characterization of lithium metal deposited on Cu substrates with the electrolyte of (0.5 M LiFSI+0.5 M LiPO 2F2)/DME. (a –d) photograph of Cu
+substrates during di ﬀerent cycles (a) 1st cycle, (b) 50th cycle, (c) 100th cycle, (d) 150th cycle. (e) SEM image of Cu substrate after 150 cycles at 0.5 mA and a constant
+lithium deposition capacity of 1 mAh. (f) the high magniﬁ cation SEM image of (e).N. Dong et al. Journal of Power Sources 400 (2018) 449–456
+453
+dual-salt electrolyte, which is favorable for cyclic stability. Moreover,
+when the most of LiPO 2F2deposited on the Cu electrode later, LiFSI in
+the electrolyte can maintain the demand of Li ion for the charge/dis-charge processes to reduce the voltage polarization and further enhance
+the cycling life.
+Learned from the results of SEM and XPS, we conclude that both
+LiPO
+2F2and LiFSI in the dual-salt electrolyte are constructive for the
+cyclability of the cells. Fig. 6 depicts the detailed formation process of a
+uniform SEI layer on the Cu substrate during the cycling of a Li/Cu cell
+with (1 M LiFSI+1 M LiPO 2F2)/DME electrolyte at 0.5 mA and alithium deposition capacity of 1.0 mAh. The cycling process was di-vided into four parts. After the ﬁrst cycle, a portion of irreversible li-
+thium and little LiPO
+2F2was deposited on the Cu substrate which leads
+to an inferior ﬁrst coulombic e ﬃciency of 62.8%. In the early cycles,
+the SEI layer was built up gradually and the main reaction was lithiumdeposition, along with partial LiPO
+2F2in the electrolyte laydown on the
+Cu substrate and decomposition of organic solvent. And then the cou-lombic e ﬃciency increased rapidly to 97% and then kept steady with
+∼98% for over 500 h for the stable cycling processes. A stable pro-
+tective layer has formed on the Cu substrate with LiPO
+2F2, which can
+Fig. 5. C 1s, F 1s and P 2p XPS spectra of the SEI layer on the Cu electrode with electrolytes (a) 1 M LiFSI/DME, (b) 2 M LiFSI/DME, (c) 1 M LiPO 2F2/DME, (d) 2 M
+LiPO 2F2/DME, (e) (0.5 M LiFSI+0.5 M LiPO 2F2)/DME and (f) (1 M LiFSI+1 M LiPO 2F2)/DME after cycling at 0.5 mA with a constant lithium deposition capacity of
+1 mAh.N. Dong et al. Journal of Power Sources 400 (2018) 449–456
+454
+alleviate the lithium dendrite growth. The freely mobile Li ion were
+supported by the LiFSI to keep the good ionic conductivity of the
+electrolyte with the decrease of LiPO 2F2. Thus, excellent cycling sta-
+bility and small polarization could be obtained in this process. In thelate cycles, the SEI layer was getting thicker with all the LiPO
+2F2in the
+electrolyte deposited on the Cu foil as a result of the impedance in-creased and the coulombic e ﬃciency of the cell decayed.
+4. Conclusions
+We have demonstrated that long term cycling stability with high
+coulombic e ﬃciency can be achieved with a LiPO
+2F2-LiFSI/DME dual-
+salt electrolyte in Li/Cu cell. The de ﬁciencies in serious voltage polar-
+ization and inferior coulombic e ﬃciency with individual LiPO 2F2or
+LiFSI salt in low concentration can be ameliorated by combining two
+salts. Although the ionic conductivity of the LiPO 2F2/DME is far below
+LiFSI/DME, the ionic conductivity of the dual-salt electrolyte is about10 mS cm
+−1at 25 °C, which is adequate for the practical application of
+electrolyte. During cycling processes, the LiPO 2F2in the electrolyte will
+deposit on the Cu substrate to form a uniform and compact SEI layer,
+which can inhibit the formation of lithium dendrite and increase the
+cycle life. In addition, the voltage pro ﬁle of dual-salt electrolyte is
+highly stable for 150 cycles owing to the high ionic conductivity ofLiFSI, which can supply enough mobile Li ion for the cycling processes
+and reduce the interfacial resistance of the cells. This work validates an
+optimized electrolyte system for safe and high-performance lithium
+metal anode, which provides new strategies for next-generation high
+energy systems.
+Acknowledgements
+This work was supported by the National Key R&D Program of
+China (Grant No. 2016YFB0100100), Strategic Priority Research
+Program of Chinese Academy of Sciences (CAS, Grant No.
+XDA09010101), the National Natural Science Foundation of China
+(Grant No. 21773279) and the National Natural Science Foundation of
+China (Grant No. 21703271).Appendix A. Supplementary data
+Supplementary data related to this article can be found at https://
+doi.org/10.1016/j.jpowsour.2018.08.059 .
+References
+[1]J.M. Tarascon, M. Armand, Nature 414 (2001) 359 –367.
+[2]B. Scrosati, J. Hassoun, Y.-K. Sun, Energy Environ. Sci. 4 (2011) 3287 .
+[3]C. Wan, S. Xu, M.Y. Hu, R. Cao, J. Qian, Z. Qin, J. Liu, K.T. Mueller, J.G. Zhang,
+J.Z. Hu, ACS Appl. Mater. Interfaces 9 (2017) 14741 –14748 .
+[4]W. Xu, J. Wang, F. Ding, X. Chen, E. Nasybulin, Y. Zhang, J.-G. Zhang, EnergyEnviron. Sci. 7 (2014) 513 –537.
+[5]Y. Guo, H. Li, T. Zhai, Adv. Mater. (2017) 29 .
+[6]A. Jana, R.E. García, Nanomater. Energy 41 (2017) 552 –565.
+[7]Y. Takeda, O. Yamamoto, N. Imanishi, Electrochemistry 84 (2016) 210 –218.
+[8]X.B. Cheng, R. Zhang, C.Z. Zhao, Q. Zhang, Chem. Rev. 117 (2017) 10403 –10473 .
+[9]J. Qian, W. Xu, P. Bhattacharya, M. Engelhard, W.A. Henderson, Y. Zhang, J.-
+G. Zhang, Nanomater. Energy 15 (2015) 135 –144.
+[10] G. Zheng, S.W. Lee, Z. Liang, H.W. Lee, K. Yan, H. Yao, H. Wang, W. Li, S. Chu,Y. Cui, Nat. Nanotechnol. 9 (2014) 618 –623.
+[11] J. Zhao, L. Liao, F. Shi, T. Lei, G. Chen, A. Pei, J. Sun, K. Yan, G. Zhou, J. Xie, C. Liu,
+Y. Li, Z. Liang, Z. Bao, Y. Cui, J. Am. Chem. Soc. 139 (2017) 11550 –11558.
+[12] F. Ding, W. Xu, G.L. Gra ﬀ, J. Zhang, M.L. Sushko, X. Chen, Y. Shao, M.H. Engelhard,
+Z. Nie, J. Xiao, X. Liu, P.V. Sushko, J. Liu, J.G. Zhang, J. Am. Chem. Soc. 135 (2013)
+4450 –4456 .
+[13] A.M. Haregewoin, A.S. Wotango, B.-J. Hwang, Energy Environ. Sci. 9 (2016)
+1955 –1988 .
+[14] W. Li, H. Yao, K. Yan, G. Zheng, Z. Liang, Y.M. Chiang, Y. Cui, Nat. Commun. 6(2015) 7436 .
+[15] R. Murugan, V. Thangadurai, W. Weppner, Angew. Chem. Int. Ed. 46 (2007)7778 –7781 .
+[16] N. Kamaya, K. Homma, Y. Yamakawa, M. Hirayama, R. Kanno, M. Yonemura,
+T. Kamiyama, Y. Kato, S. Hama, K. Kawamoto, A. Mitsui, Nat. Mater. 10 (2011)
+682 –686.
+[17] N.W. Li, Y.X. Yin, C.P. Yang, Y.G. Guo, Adv. Mater. 28 (2016) 1853 –1858 .
+[18] Z. Tu, S. Choudhury, M.J. Zachman, S. Wei, K. Zhang, L.F. Kourkoutis, L.A. Archer,
+Nature Energy 3 (2018) 310 –316.
+[19] J. Qian, W.A. Henderson, W. Xu, P. Bhattacharya, M. Engelhard, O. Borodin,
+J.G. Zhang, Nat. Commun. 6 (2015) 6362 .
+[20] L.
+Suo, Y.-S. Hu, H. Li, M. Armand, L. Chen, Nat. Commun. 4 (2013) .
+[21] D. Aurbach, E. Zinigrad, Y. Cohen, H. Teller, Solid State Ionics 148 (2002) 405 –416.
+[22] K. Zhang, G.-H. Lee, M. Park, W. Li, Y.-M. Kang, Advanced Energy Materials 6
+(2016) 1600811 .
+[23] Z. Hu, K. Zhang, Z. Zhu, Z. Tao, J. Chen, J. Mater. Chem. 3 (2015) 12898 –12904 .
+[24] K. Zhang, C. Guo, Q. Zhao, Z. Niu, J. Chen, Advanced Science 2 (2015) .
+[25] D. Aurbach, A. Zaban, Y. Gofer, Y.E. Ely, I. Weissman, O. Chusid, O. Abramson, J.
+Power Sources 54 (1995) 76 –84.
+[26] V. Aravindan, J. Gnanaraj, S. Madhavi, H.K. Liu, Chemistry 17 (2011)
+Fig. 6. The schematic of the forming process of SEI ﬁlm on the Cu substrates in Li/Cu cells with (1 M LiFSI+1 M LiPO2F2)/DME electrolyte, cycled at a current of
+0.5 mA and a constant lithium deposition capacity of 1 mAh.N. Dong et al. Journal of Power Sources 400 (2018) 449–456
+455
+14326 –14346 .
+[27] J.T. Dudley, D.P. Wilkinson, G. Thomas, R. Levae, S. Woo, H. Blom, C. Horvath,
+M.W. Juzkow, B. Denis, P. Juric, P. Aghakian, J.R. Dahn, J. Power Sources 35
+(1991) 59 –82.
+[28] K.M. Abraham, J. Power Sources 14 (1985) 179 –191.
+[29] A. Zaban, D. Aurbach, J. Power Sources 54 (1995) 289 –295.
+[30] G. Yang, J. Shi, C. Shen, S. Wang, L. Xia, H. Hu, H. Luo, Y. Xia, Z. Liu, RSC Adv. 7
+(2017) 26052– 26059.
+[31] J.J. Hu, G.K. Long, S. Liu, G.R. Li, X.P. Gao, Chem. Commun. (Camb) 50 (2014)14647 –14650 .
+[32] X. Bian, S. Ge, Q. Pang, K. Zhu, Y. Wei, B. Zou, F. Du, D. Zhang, G. Chen, J. Alloy.Comp. 736 (2018) 136 –142.[33] F. Li, X. Shangguan, G. Jia, Q. Wang, Y. Gong, B. Bai, W. Fan, J. Solid State
+Electrochem. 20 (2016) 3491 –3498 .
+[34] P. Liu, Q. Ma, Z. Fang, J. Ma, Y.-S. Hu, Z.-B. Zhou, H. Li, X.-J. Huang, L.-Q. Chen,Chin. Phys. B 25 (2016) 078203 .
+[35] R. Miao, J. Yang, X. Feng, H. Jia, J. Wang, Y. Nuli, J. Power Sources 271 (2014)291 –297.
+[36] W. Zhao, G. Zheng, M. Lin, W. Zhao, D. Li, X. Guan, Y. Ji, G.F. Ortiz, Y. Yang, J.
+Power Sources 380 (2018) 149 –157.
+[37] J. Zeng, B. He, K. Lamb, R. De Marco, P.K. Shen, S.P. Jiang, ACS Appl. Mater.Interfaces 5 (2013) 11240 –11248.
+[38] Y. Lu, Z. Tu, L.A. Archer, Nat. Mater. 13 (2014) 961 –969.N. Dong et al.
+Journal of Power Sources 400 (2018) 449–456
+456

@@ -1,0 +1,1006 @@
+Melting properties of amino acids and their
+solubility in water †
+Hoang Tam Do,
+ ‡aYeong Zen Chua,
+ ‡bcAarti Kumar,
+aDaniel Pabsch,
+a
+Moritz Hallermann,aDzmitry Zaitsau,
+cdChristoph Schick
+bce
+and Christoph Held
+ *a
+The state-of-the-art unit operation for separation and puri ﬁcation of amino acids is still crystallization,
+which requires solubility data and melting properties of pure compounds. Since measuring solubility istime-consuming, prediction tools are desired. Further, melting properties are not yet available due todecomposition of amino acids upon slow heating. In this work, melting properties of twenty amino acids(except Met) were measured by Fast Scanning Calorimetry (FSC) with heating rates up to 20 000 K s
+/C01.
+PC-SAFT was used to predict interactions in amino acid + water systems. Additionally, solubility, pH, andPXRD was measured. By combining FSC and PC-SAFT, the solubility of 15 amino acids was successfully
+predicted in a wide temperature range in good agreement with the experimental data. Thus, this work
+provides melting properties of amino acids for the ﬁrst time and highlights the usefulness of such data to
+predict material properties such as aqueous solubility of amino acids.
+Introduction
+Commonly proteins are represented by the set of twenty
+“standard ”a-amino acids (AA). These either exist as a monomer
+or they are bound as building blocks in peptides and proteins.1
+Since their isolation in the 19thcentury the physical and
+chemical properties of AA have been widely investigatedbecause of their crucial importance in nature and by relevancefor industrial processes.
+2,3The applied separation unit of frac-
+tional crystallization is still state-of-the-art.4,5This requires
+basic understanding of the melting temperatures as well as the
+solubility behavior to further develop and optimize the down-
+stream process.6
+However, consistent melting temperatures are still not
+available for the amino acids. Further, aqueous AA solubilitystudies have not been checked for consistency. Such studieswere carried out in the early 20
+thcentury focusing on AA +water.7–12Many of these works were performed in a narrow
+temperature range, without pH measurements and analysis ofthe crystal structure of AA between its pure component and thesolid in saturated solutions.
+Undoubtedly measuring solubility data is expensive. Hence,
+prediction of AA solubility in a wide temperature range based on
+physical properties such as melting properties is highly desired.
+Unfortunately, conventional methods, e.g.Diﬀerential Scanning
+Calorimetry (DSC), are not applicable to determine the meltingproperties of AA due to thermal decomposition upon slowheating rates.
+13Experimental melting properties is available in
+literature only for two AA: glycine, L-alanine14and L-arginine.15
+In the current study we continue this work and present the
+melting properties of twenty proteinogenic AA characterized
+with Fast Scanning Calorimetry (FSC). FSC with scanning rates
+up to 20 000 K s/C01has been established as a reliable device to
+study the melting thermodynamics of thermally labile biomol-ecules, e.g.bio-polymers,
+16,17low molecular mass pharmaceu-
+ticals18and nucleobases.19,20The experimental melting
+properties are applied as an input for the thermodynamicframework PC-SAFT to predict the aqueous AA solubility.Additionally, a solid –liquid equilibrium between solid AA and
+the saturated liquid aqueous phase was applied. Assuming pure
+solid amino-acid phase the solubility x
+L
+iis determined accord-
+ing to Prausnitz21as:
+ln/C0
+xL
+i/C2gL
+i/C1
+¼DhSL
+0i
+RTSL
+0i/C18
+1/C0TSL
+0i
+T/C19
+/C01
+RTðT
+TSL
+0iDcSL
+p0iðTÞdT
+þ1
+RðT
+TSL
+0iDcSL
+p0iðTÞ
+TdT (1)aLaboratory of Thermodynamics, TU Dortmund University, Emil-Figge-Str. 70, 44227
+Dortmund, Germany. E-mail: christoph.held@tu-dortmund.de
+bInstitute of Physics, University of Rostock, Albert-Einstein-Str. 23-24, 18051 Rostock,
+Germany. E-mail: yeong.chua@uni-rostock.de
+cCompetence Centre CALOR, University of Rostock, Albert-Einstein-Str. 25, 18051
+Rostock, Germany
+dInstitute of Chemistry, University of Rostock, Dr-Lorenz-Weg 2, 18051 Rostock,
+Germany
+eChemical Institute A. M. Butlerov, Kazan Federal University, 18 Kremlyovskaya Street,
+Kazan 420008, Russian Federation
+†Electronic supplementary information (ESI) available. See DOI:
+10.1039/d0ra08947h
+‡Shared rst authors.Cite this: RSC Adv. , 2020, 10, 44205
+Received 20th October 2020
+Accepted 25th November 2020
+DOI: 10.1039/d0ra08947hrsc.li/rsc-advances
+This journal is © The Royal Society of Chemistry 2020 RSC Adv. ,2 0 2 0 , 10,4 4 2 0 5 –44215 | 44205RSC Advances
+PAPER
+Open Access Article. Published on 15 December 2020. Downloaded on 5/15/2021 4:19:22 AM. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+View Journal
+ | View Issue
+DcSL
+p0iðTÞ¼/C16
+acL
+p0i/C0acS
+p0i/C17
+Tþ/C16
+bcL
+p0i/C0bcS
+p0i/C17
+(2)
+with gL
+ias the activity coe ﬃcient of AA, Rthe universal gas
+constant, DhSL
+0ithe melting enthalpy at melting temperature,
+TSL
+0ithe melting temperature, and DcSL
+p0i(T) the temperature-
+dependent di ﬀerence between the heat capacities in liquid (L)
+and solid (S) state of a pure AA. In eqn (2), DcSL
+p0i(T) was assumed
+to show a linear temperature dependence with acL
+p0iðacS
+p0iÞand
+bcL
+p0iðbcS
+p0iÞas the slope and the intercept of the heat capacities,
+respectively. The solubility increase (decrease) with decrease(increase) of Dh
+SL
+0i, while increase in TSL
+0iandDcSL
+p0i(T) reduces the
+slope of the solubility –temperature curve to less temperature-
+dependency. The in uence of the solvent is accounted by
+gL
+i, which describes interactions between studied compound
+and solvent in the liquid phase. The crystal structure of the AA
+was measured by Powder X-ray Di ﬀraction (PXRD). Eqn (1) is
+only valid for the neutral form of the molecule, which wasconrmed by pH measurements of the saturated solutions.
+Detail work ow of this work is illustrated in ESI Fig. S1. †The
+abbreviation of AA are in ESI Table S1. †
+Methodology
+Materials and reagents
+Twenty proteinogenic AA investigated in this work are listed in
+ESI Table S1. †All AA were of commercial origin and used
+without additional puri cation. The Millipore-Q grade water for
+the solubility measurements was directly taken in the lab.
+Melting measurements with FSC
+Experimental FSC melting properties measurements were
+carried out by using Flash DSC 1 (Mettler Toledo) with thecalorimetric twin chip sensor UFS1.
+22,23The experimental FSC
+study of the AA was given in the previous works, where detailedexperimental description of FSC method has beenpresented.
+14,24
+All measurements were conducted under inert atmospheres
+of dry nitrogen (dew point lower than 150 K) with a ow rate of 50
+mL min/C01. The sensors were conditioned according to manufac-
+turer's procedure and the temperature was calibrated with rec-ommended calibration metal s (indium, bismuth and tin).
+The experimental FSC procedure consists of three measure-
+ment stages, as presented in the temperature –time pro le in
+ESI Fig. S2. †The starting temperature is set to 303 K to reduce
+the measuring time, as starting temperature below 303 K
+requires a cooler and long system equilibration times.
+For the rst stage (#1 to #4), the temperature range from 303
+K to 473 K and constant scanning rate 2000 K s
+/C01were selected
+to assure the high reproducibility of the heating and coolingcycles. The reproducibility is indirect proof indicating thatsample mass loss due to sublimation and decomposition hasnot occurred, and that volatile impurities or water were absent.
+It is also indicating that the sample was measured in its anhy-
+drous form. The sample mass (without silicon oil) is deter-mined in this stage as m
+0¼Mi[g mol/C01]/C2CS
+p0i[J K/C01]/cS
+p0i[J
+mol/C01K/C01], where CS
+p0i[J K/C01] is the total heat capacity of thesample from the rst FSC stage and cS
+p0i[J mol/C01K/C01] is speci c
+heat capacity obtained DSC measurements (Pyris 1, Perki-
+nElmer, USA).14,16,19,24 –26
+In the second stage, the melting properties were determined
+in heating step #5. To improve the thermal contact between thesample and the sensor, silicon oil can be added to the samplebefore heating step #5. All the samples used in FSC measure-ments were relatively small (less than 100 ng) and for such smallsamples, the surface-to-volume ratio is rather high, what leads
+to increase in mass loss due to sublimation or evaporation at
+higher temperature. This e ﬀect is especially prominent for
+small molecules like AA. Therefore silicon oil not only improvesthe thermal contact but additionally coats the sample surfaceand suppresses the mass loss of the sample due to sublimationor evaporation. The heating rates of step #5 typically rangedfrom 2000 K s
+/C01to 10 000 K s/C01. However for a few extremely
+thermally labile AA, e.g.Ile, Asn, Cys, higher heating rates up to
+20 000 K s/C01were applied together with silicon oil coating to
+further minimize the sublimation or evaporation processes.Unfortunately even with these methods, sublimation or evapo-ration of Met cannot be suppressed enough. The melting andevaporation process were overlapping each other which leads toan unsuccessful determination of melting properties.
+In the heating step #5 the shaded grey area in Fig. 1(a) in the
+temperature range of the melting peak was designated as the
+melting enthalpy, DH
+SL
+0i[J], while the onset of the melting peak
+is a scanning rate dependent melting temperature, TSL
+0i(b). The
+specic melting enthalpy, DhSL
+0i,i sd e ned as a ratio DhSL
+0i¼
+DHSL
+0i/C2M/m0, where Mis the molar mass of AA and m0is the
+mass of the sample.
+Aer heating step #5, the molten samples without silicon oil
+were quenched rapidly to retain the sample in the liquid statebelow the melting temperature without crystallization. During
+the heating and cooling cycles (#8 to #11) in third stage a step
+change in speci c heat capacity corresponding to glass transi-
+tion from amorphous solid of AA to liquid (supercooled) statewas observed. Due to complications in avoiding sublimation orevaporation mass loss of the samples at high temperatures inthe current state of FSC technique, the glass transition can bedetermined only for half of the 20 proteinogenic AA.
+Measurement of solubility
+AA are widely investigated and their aqueous solubility data are
+readily available in literature. Most of the studies are carried out
+by using the gravimetric method. However, in some cases
+a discrepancy between literature data and experimental valuesis observed. In this work an excess amount of solute is added towater till the saturated solution in equilibrium with the solidsolute is formed. The compounds were shaken and equilibratedisothermally (at least 72 h) to ensure the solid –liquid equilib-
+rium is reached. A er this a de ned amount of the saturated
+liquid phase is withdrawn and weighed. The sample solution is
+placed in a drying chamber and a vacuum chamber to ensure
+total evaporation of the water. The remaining solid was weighedagain and thus the solubility determined. Additionally o en pH
+values of the saturated solutions and crystal-structure studies of
+44206 |RSC Adv. ,2 0 2 0 , 10, 44205 –44215 This journal is © The Royal Society of Chemistry 2020RSC Advances Paper
+Open Access Article. Published on 15 December 2020. Downloaded on 5/15/2021 4:19:22 AM. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+solid phase are missing, which are important since the crystal
+structure of the pure compound and the solid compound inequilibrium state is not allowed to change during the solubilitydetermination and solubility model. In order to complete themissing information about crystal structure and pH values, AAsolubility (for all 20 AA) was determined gravimetrically at T¼
+298.15 K in three independent unbu ﬀered aqueous solutions.
+The solutions were mixed for 24 h and le without furthershaking for equilibration for 48 h. Then 200 mL of the saturated
+liquid phase was withdrawn for the solubility determination.
+The pH measurement of the unbu ﬀered saturated solutions in
+solid–liquid equilibrium, as well as, the crystal structure of the
+initial pure AA (from the supplier), and of the solid phaseequilibrated with saturated liquid phase were determined usingpH meter with a standard uncertainty of /C60.01 and Powder X-
+ray Diﬀractometer (PXRD, Mini ex 600, Rigaku, Japan, oper-
+ating temperature (295.15 K) and pressure (1 atm), speed scan
+5
+/C14min/C01from 2/C14to 35/C14in 0.02/C14steps, voltage 40 kV, current 15
+mA, type of radiation Cu K aanode), respectively. All the pH
+values of the saturated solutions are listed Table 3 and thePXRD di ﬀractograms are shown in the ESI Fig. S25 –S34.†
+PC-SAFT
+The successful prediction of AA solubility using eqn (1) requires
+the corresponding activity coe ﬃcient and experimental melting
+properties. The activity coe ﬃcient is the ratio of the fugacity
+coeﬃcient 4
+L
+iat the solubility mole fraction to the fugacity coe ﬃ-
+cient 4L
+0iof the pure-component. In this work the PC-SAFT
+(Perturbed-Chain Statistical Associating Fluid Theory) equationof state is used and the fugacity coe ﬃcient is expressed as follows
+ln4
+i¼mres
+i
+RT/C0lnðZÞ (3)
+where mres
+irepresents the residual chemical potential and Zthe
+compressibility. The calculation of mres
+iandZrequires the residual
+Helmholtz energy areswhich is expressed in this work as
+ares¼ahc+adisp+aassoc(4)
+where ahc,adispand aassocare the Helmholtz energy contribu-
+tions “hard chain ”,“dispersion ”and“association ”, respectively.
+In this work the original PC-SAFT from Gross and Sadowski26is
+used, where all required contributions have already beenimplemented. For mixtures (here water + AA), the conventionalBerthelot –Lorentz combining rules were applied to describe the
+interactions between two components i and j
+s
+ij¼1
+2/C0
+siþsj/C1
+(5)
+uij¼ﬃﬃﬃﬃﬃﬃﬃ ﬃuiujp /C0
+1/C0kij/C1
+(6)
+where kijis the binary interaction parameter to describe devia-
+tions from the geometric mean of the dispersion-energyparameters of two components i and j ( i.e., water and AA).
+The interaction parameter k
+ijwastted to osmotic-coe ﬃcient
+data at T¼298.15 K. For some AA, a linearly temperature-
+dependent binary interaction parameter kij(T) was available in
+the literature, expressed as:
+kij(T)¼kij298.15 K+kijT(T/C0298.15 K) (7)
+In this work kij(T) was tted to solubility data at higher
+temperatures.
+In the current work the AA were considered as associating
+uids, and each one association site was assigned for the amine
+Fig. 1 Melting properties of His. (a) Speci ﬁc heat capacity of His
+determined experimentally with FSC (
+ ) and for glass transition step
+of ultra-fast quenched melted His (without silicon oil) (
+ ) and DSC
+for heat capacity of solid, cS
+p0i(
+). The area under the melting peak
+(
+) indicates DhSL
+0i, while onset temperature corresponds to
+TSL
+0i.DcSL
+p0iis determined at glass transition temperature, DcSL
+p0i(TG
+0i) and
+adjusted to melting temperature, DcSL
+p0i(TSL
+0i). (b) Melting temperature vs.
+heating rate diagram. Red line is the linear extrapolation to zeroheating rate. The uncertainty is the standard deviation of multiplemeasurements. (c) Enthalpy, DH
+SL
+0i, of His with respect to sample mass,
+m0, regardless of the scanning rates b[K s/C01]. The slope of the linear ﬁt
+through zero origin (line) signi ﬁesDhSL
+0i. The applied scanning rates
+were 2000 K s/C01(
+), 4000 K s/C01(
+up-triangles), 6000 K s/C01(
+),
+8000 K s/C01(
+) and 10 000 K s/C01(
+). Solid symbols (without silicon
+oil), empty symbols (with silicon oil). The melting properties of all
+twenty proteinogenic AA are shown in ESI Fig. S3 and S4. †The
+TSL
+0i,DhSL
+0i,DcSL
+p0i(TG
+0i) and DcSL
+p0i(TSL
+0i) for each AA are listed in Table 1. (d)
+His aqueous solubility as temperature vs.weight fraction diagram. The
+red area presents the solubility modeling assuming gL
+i¼1 (eqn (1)) in
+the range of the uncertainties of the melting properties.
+ :TSL
+0His¼
+(619 /C67) K. Symbols represent literature data (
+ : Kustov,32
+:
+Amend9). (e) Activity coe ﬃcients vs.temperature diagram. (
+ : Kus-
+tov32) uncertainties are based on the uncertainties of the melting
+enthalpy. —: PC-SAFT.
+This journal is © The Royal Society of Chemistry 2020 RSC Adv. ,2 0 2 0 , 10, 44205 –44215 | 44207Paper RSC Advances
+Open Access Article. Published on 15 December 2020. Downloaded on 5/15/2021 4:19:22 AM. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+group and for the carboxylic group, respectively. In case of
+specic side chains of the AA, additional association site were
+added depending on a proton donator ( e.g.Glu 1 : 2) or proton
+acceptor (Gln 2 : 1). The PC-SAFT pure-component parametersfor most of the AA are already published
+11and will be utilized in
+this work, except for Glu and Asp with improved parameters,and for Trp with completely new parameters (listed in Table 2).The pure-component parameters were tted to osmotic-
+coeﬃcient data and density data of aqueous solutions at T¼
+298.15 K. For some further AA new experimental data for
+osmotic coe ﬃcients and mixture density was added in this
+work. The diagrams of the tted osmotic coe ﬃcients and
+mixture densities are shown in Fig. S5 –S24 in the ESI. †Water
+was modeled with the 2B association scheme with a tempera-ture-dependent segment diameter as it was used already inour previous work.
+14The PC-SAFT pure-component parameters
+as well as binary interaction parameters between the AA and
+water according eqn (6) used in this work are listed in Table 2.
+Results
+Experimental melting properties
+The melting properties of 19 proteinogenic AA (except Met) were
+characterized experimentally with FSC. The FSC experimentalresults for His as a representation are presented in Fig. 1(a –c),
+while for all other AA in ESI Fig. S3 and S4. †
+Ideally, a direct determination of DcSL
+p0iatTSL
+0iis preferable
+from the melting curve. However, this is not possible for someAA due to the mass loss caused by sublimation or evaporationaer melting. The mass loss of the sample is indicated by
+a baseline drop below c
+S
+p0iaer the melting, even though the
+sample was cooled down rapidly right a er the melting to mini-
+m i z et h em a s sl o s sa th i g ht e m p e r a t u r e .I fc o m p l e t em a s sl o s sa n d
+crystallization are avoided, a glass transition step at TG
+0ifrom
+glassy to supercooled liquid AA is shown as solid green line.
+For low volatile samples such His or Arg (ESI Fig. S3 †), the
+liquid phase immediately a er the melting (solid red line) is in
+accordance with the cL
+p0iabove glass transition. This indicates
+that the linear extrapolation from cL
+p0iof the glass transition to
+TSL
+0iis applicable. For consistency reasons this extrapolation was
+applied for all AA with measured glass transition. For high
+volatile AA (Gly, Ala, Val, Leu, Ile, Pro, Lys, Phe, Cys) without
+measurable glass transition, DcSL
+p0i(T) was estimated as
+explained in the discussion.
+ThecL
+p0iof the glass transition was tted linearly with acL
+p0ias
+slope and bcL
+p0ias intercept, while the cS
+p0idetermined from DSC
+as solid blue line is tted linearly with acS
+p0iand bcS
+p0i. The heat
+capacity of crystal and glass are assumed to be equal, especially
+Table 1 Molar mass ( M), experimental glass and melting properties determined with FSC in this work ( TSL
+0i,TG
+0i,DhSL
+0i,DsSL
+0i,DcSL
+p0i(TG
+0i) and
+DcSL
+p0i(TSL
+0i)) of the pure 19 proteinogenic AA. The uncertainties represents the standard deviations of multiple measurements
+M/g mol/C01TG
+0i/K TSL
+0i/K DhSL
+0i/kJ mol/C01DsSL
+0i/kJ mol/C01DcSL
+p0i(TG
+0i)/J mol/C01K/C01DcSL
+p0i(TSL
+0i)/J mol/C01K/C01
+AA with non-polar substituents
+Glya75.07 — 569/C692 2 /C63 0.038 /C60.005 ——
+Alaa89.10 — 608/C692 3 /C63 0.038 /C60.005 ——
+Val 117.15 — 529/C674 4 /C66 0.083 /C60.011 ——
+Leu 131.18 — 518/C684 3 /C65 0.082 /C60.011 ——
+Ile 131.18 — 595/C674 3 /C66 0.083 /C60.011 ——
+Pro 115.14 — 527/C671 9 /C63 0.036 /C60.005 ——
+AA with polar substituents
+Ser 105.10 337 /C62 519 /C672 8 /C63 0.053 /C60.006 64 /C635 0 /C63
+Thr 119.12 355 /C64 587 /C693 4 /C65 0.058 /C60.035 69 /C616 3 /C69
+AA with acidic substituents
+Asp 133.11 386 /C616 610 /C673 5 /C65 0.057 /C60.006 93 /C644 2 /C64
+Asn 132.12 466 /C611 582 /C673 3 /C64 0.055 /C60.007 80 /C625 2 /C62
+Glu 147.13 330 /C65 566 /C674 6 /C65 0.078 /C60.006 63 /C652 5 /C65
+Gln 146.15 323 /C65 589 /C675 0 /C66 0.076 /C60.010 79 /C628 0 /C62
+AA with basic substituents
+Arg 174.21 362 /C63 558 /C672 8 /C64 0.051 /C60.007 107 /C653 5 /C65
+His 155.16 408 /C69 619 /C675 9 /C66 0.095 /C60.011 120 /C63 113 /C63
+Lys 146.19 — 529/C692 2 /C63 0.042 /C60.004 ——
+AA with aromatic substituents
+Phe 165.20 — 579/C675 8 /C67 0.099 /C60.013 ——
+Tyr 181.20 405 /C63 678 /C674 7 /C66 0.069 /C60.009 65 /C616 3 /C61
+Trp 204.23 433 /C63 620 /C676 0 /C67 0.097 /C60.012 99 /C642 2 /C64
+AA with sulfuric substituents
+Cys 121.16 — 604/C674 5 /C68 0.074 /C60.014 ——
+aAlready published in previous work.14
+44208 |RSC Adv. ,2 0 2 0 , 10, 44205 –44215 This journal is © The Royal Society of Chemistry 2020RSC Advances Paper
+Open Access Article. Published on 15 December 2020. Downloaded on 5/15/2021 4:19:22 AM. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+at temperatures close to TG. This assumption is commonly
+accepted, e.g. indomethacin,27saccharides,28o-terphenyl,29
+selenium,30poly- p-dioxanone.31The heat capacity di ﬀerence
+between crystal and glass of such components does not di ﬀer by
+more than 5 to 10%. This di ﬀerence is also within the uncer-
+tainty of our investigation. Nevertheless, we have to acknowl-edge that there is a di ﬀerence in the heat capacity, which may
+inuence the result of our investigation. Nevertheless, in sum
+the diﬀerence between heat capacity of solid and glass phases
+are worst-case assumed to be <10%. Thus, heat capacity of solid
+was set equal to the glass. This allows indirect determination ofDc
+SL
+p0i(TG
+0i) at glass transition temperature and adjustment to
+melting temperature, DcSL
+p0i(TSL
+0i), which is required in eqn (1).24
+In Fig. 1(b), the melting temperature was determined by
+extrapolating the onset melting temperature at di ﬀerent scan-
+ning rates to zero scanning rate b,DTSL
+0i(b/0), considering the
+thermal lag and possible superheating.33–35The slope of the
+linear t through zero origin in Fig. 1(c) signi es the speci c
+melting enthalpy, DhSL
+0i, where the DHSL
+0idepends linearly on the
+sample mass, regardless of the scanning rates. Samples weremeasured with and without encapsulating in silicon oil. Thegood agreement of melting temperatures and meltingenthalpies between both samples indicates the absence ofchemical interaction between AA and silicon oil.
+The experimental melting properties measured by FSC are
+listed in Table 1.
+Discussion
+First, without any thermodynamic model –the activity coe ﬃ-
+cient gL
+iis assumed to be one (ideal mixture); this results in
+direct relation between the melting properties and the solubilityaccording to eqn (1), where low melting temperature andenthalpy correspond to high solubility. The rule is true for theseries of basic AA (Arg, His, Lys) as well as for aromatic AA (Phe,Tyr, Trp). However, the rule is not valid for the acidic AA (Asp,
+Glu) and their amides (Asn, Gln). The amide AA are better
+soluble in water compared to their acidic pendants despite thefact that the latter have lower melting temperatures andenthalpies. This wrong description of solubility using idealmixture can only lead to the conclusion that g
+L
+ihas to be taken
+into account to describe the interactions in the liquid phase.This can be quanti ed by another example. The solubility of His
+in an ideal mixture was calculated using melting properties in
+the range of their uncertainties. The result is shown as red area
+in Fig. 1(d). The experimental data of His solubility in water arenot within the red area, giving the conclusion that g
+L
+ishould be
+lower than one to match solubility according to eqn (1).
+In Fig. 1(e) the PC-SAFT predicted gL
+Hisof His of the saturated
+solutions are presented. This is compared with values deter-mined by using experimental FSC melting properties andexperimental solubility data solved by eqn (1) to yield g
+L
+i. It can
+be observed that gL
+Hisvalues are far away from being one, and
+that the results of PC-SAFT prediction agrees with the experi-mental values within FSC uncertainty. The activity coe ﬃcients
+change with the temperature till it approaches unity at themelting temperature. The PC-SAFT predicted values of
+g
+sat
+298.15 K for each AA at T¼298.15 K are listed in Table 2.
+PXRD measurements
+The hydration of AA has been widely reported in literature.44–49
+In this work the PXRD measurement lead to further investiga-
+tions in terms of possible polymorphs or formation of hydrates.Unfortunately, some AA were found to form hydrates (Ser,
+12
+Lys,50Asn, Pro), which does not allow the application of eqn (1)
+since the solid crystal in solution as well as for the melting
+properties must be the same. All the PXRD measurements wereperformed for the saturated solutions at T¼298.15 K and are
+shown in ESI Fig. S25 –S34.†
+pH measurements
+The pH measurement in aqueous solution of AA was conducted
+in order to ensure that only one neutral species (>99%) waspresent in the saturated solution. Asp ( z95%), Arg ( z90%), Glu
+(z88%) have less neutral species present in the saturated
+solutions, but this is still su ﬃcient for PC-SAFT modeling,
+unfortunately not for Lys ( z70%), for which Lys was excluded
+from the PC-SAFT modeling. The pH values for all AA solutionsare listed in Table 3.
+Solubility predictions with PC-SAFT
+The solubility of all AA was predicted with PC-SAFT based on the
+experimental melting properties measured with FSC. Prediction
+means that all PC-SAFT pure-component parameters were tt o
+non-solubility properties such as osmotic coe ﬃcients and
+mixture densities at T¼298.15 K in water. The deviations
+between PC-SAFT values and the experimental solubility werequanti ed with the absolute relative deviations (ARD) according
+to eqn (8)
+ARD ¼100
+1
+NPXNP
+k¼1/C12/C12/C12/C12/C18
+1/C0xPC-SAFT
+k
+xexp
+k/C19/C12/C12/C12/C12(8)
+where NP is the number of the available experimental solubility
+points, xPC-SAFT
+k and xexp
+kare the PC-SAFT predicted and the
+experimental solubility, respectively.
+As shown recently12theDhSL
+0ihas the highest in uence on the
+solubility prediction. Unfortunately, DhSL
+0ivalues from FSC have
+rather high uncertainty up to 20%, in comparison to theDc
+SL
+p0i(TSL
+0i) (up to 5%) and TSL
+0i(up to 2%). Therefore, FSC
+experimental results of DcSL
+p0i(TSL
+0i) and TSL
+0iwere utilized as input
+for solubility predictions with PC-SAFT directly, i.e.without
+varying within the experimental uncertainty. In contrast, theDh
+SL
+0iwas adjusted (within the range of uncertainty of the FSC
+results) to experimental solubility data at 298.15 K. As a result,the FSC data for Dh
+SL
+0iin (Table 1) and the PC-SAFT t for
+DhSL
+0i(Table 3) are nearly identical, which proves the general
+suitability of PC-SAFT method for the mixtures considered in
+the present work, where the predicted PC-SAFT solubility is in
+good agreement with experimental solubility Table 2.
+Most of the PC-SAFT parameters were already available in the
+literature.8These are listed in Table 2 together with binary
+This journal is © The Royal Society of Chemistry 2020 RSC Adv. ,2 0 2 0 , 10,4 4 2 0 5 –44215 | 44209Paper RSC Advances
+Open Access Article. Published on 15 December 2020. Downloaded on 5/15/2021 4:19:22 AM. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+interaction parameters between water and AA. The parameter
+kij(T) was applied for AA with a rather low temperature depen-
+dency of solubility. Therefore, the solubility ratio between T¼
+323.15 K and T¼298.15 K should indicate the necessity of
+a temperature-dependent interaction parameter. Ratio lowerthan (greater than) 1.5 increases (decreases) the probability ofusing two such parameters (one parameter).
+AA with non-polar substituents
+From Fig. 2(a) it was observed that the solubility decreases in
+the following order Gly > Ala > Val > Leu for T< 450 K. However
+at higher temperatures, this order is disarranged. This newnding becomes possible only due to the availability of the new
+experimental melting data from FSC in this work. All non-polaraliphatic AA show a high tendency for sublimation/evaporationaer the melting, so no glass transition step could be measured.
+However, even small values for di ﬀerences of heat capacities
+moderately in uence the slope of the solubility line. Therefore,heat capacity di ﬀerences were t to experimental solubility-
+temperature curves.
+The aqueous AA solubility of Ile and Pro are shown in
+Fig. 2(b). Apparently Pro is most soluble in water among thetwenty proteinogenic AA. In this case the PXRD results from thepresent work showed a change in the crystal structure whichwas referenced to the formation of a hydrate. The exact hydra-tion is at least below T
+Hydration #298.15. As the melting prop-
+erties belong to the anhydrous form, eqn (1) cannot be applied.
+AA with polar substituents
+Fig. 2(c) shows that solubility of Ser is higher than of Thr. For
+Thr the melting properties were taken as measured and thesolubility prediction is in good agreement with the literature.For Ser a crystal change was found during the solubilitymeasurement. The crystal change can be referenced to Luk,
+12
+which shows the formation of a hydrate ( THydration < 312.15 K).
+At higher temperatures the anhydrous Ser was formed(conrmed by PXRD), which allows the application of eqn (1).
+Table 2 PC-SAFT pure-component parameters and binary interaction parameters used to evaluate kijaccording to eqn (7). Solubility ratio of one
+AA at two temperatures w323.15 K /w298.15 K , ARD between PC-SAFT and experimental solubility for Ndpdata points, activity coe ﬃcients in saturated
+solutions at T¼298.15 K, and PXRD transitions
+mseg
+i si/˚A ui/kB/K 3AiBi/kB/K kAiBiNkij,298.15 K /
+10/C02kij,TK/
+10/C04w323.15 K /
+w298.15 K ARD/% Ndp/ref. gsat
+298.15 K PXRD trans.
+H2O 1.2047a353.94 2425.67 0.045 —— — — — — — —
+AA with non-polar substituents
+Glyc4.850 2.327 216.960 2598.060 0.039 2 /C05.85c— 1.392 3.84 10/36 0.305 —
+Alac5.465 2.522 287.590 3176.600 0.082 2 /C06.12c2.91c1.292 1.66 10/11 0.235 —
+Valb7.485 2.589 306.410 3183.800 0.039 2 /C07.57b3.85b1.223 2.07 7/37 0.059 —
+Leub8.304 2.700 330.000 3600.000 0.020 2 /C06.39b5.00d1.245 3.63 19/11 0.129 —
+Ileb8.241 2.586 281.884 2207.529 0.001 2 /C08.75b2.70b1.199 4.60 8/38 0.043 —
+Prob6.981 2.548 289.720 5527.750 0.036 2 /C06.99b— 1.192 —— — x
+AA with polar substituents
+Serb7.024 2.284 236.920 2671.930 0.039 3 /C02.57b4.00d1.526 0.76 5/12 0.193 x
+Thrb6.329 2.606 325.370 2519.410 0.039 3 /C02.78b1.25d1.388 0.44 8/39 0.465 —
+AA with acidic substituents
+Aspd5.827 2.522 287.625 2544.234 0.041 3 1.45d— 1.889 8.17 16/40 5.825 —
+Asnb3.000 3.367 280.000 3265.670 0.044 3 0.00b— 2.879 —— — x
+Glud6.831 2.560 227.192 2544.234 0.041 3 /C04.45d— 2.501 4.52 23/41 0.324 —
+Glnd9.289 2.360 273.555 2637.341 0.020 3 /C05.18d— 1.992 3.33 8/42 0.114 —
+AA with basic substituents
+Argb9.908 2.657 349.710 2555.450 0.039 4 /C01.45b— 1.848 10.1 11/37 0.969 —
+Hisd9.088 2.473 281.954 2640.981 0.078 3 /C03.89d0.91d1.517 6.62 11/32 0.205 —
+Lysb11.673 2.378 301.210 3787.310 0.033 3 /C07.07b— 1.358 —— x
+AA with aromatic substituents
+Phed9.310 2.690 391.827 3206.094 0.010 2 /C05.18d— 1.502 14.2 17/7 1.755 —
+Tyrb8.139 2.280 289.370 2500.000 0.040 3 0.0227 — 1.934 18.8 11/36 11.17 —
+Trpd10.577 2.825 260.641 2563.249 0.024 3 /C07.68 1.78d1.493 1.66 11/36 0.021 —
+AA with sulfuric substituents
+Cysb7.739 2.384 322.910 1964.000 0.010 3 /C02.35 — 1.755 —— — x
+Metb16.026 2.150 220.370 1964.000 0.010 3 /C01.43 1.57 1.416 —— — —
+aTemperature-dependent segment diameter s¼2.7927 + 10.11 exp( /C00.01775 T)/C01.417 exp( /C00.01146 T).bPure-component parameters from Held
+et al.10cPure-component parameters from Chua et al.14dPure-component parameters from this work.
+44210 |RSC Adv. ,2 0 2 0 , 10, 44205 –44215 This journal is © The Royal Society of Chemistry 2020RSC Advances Paper
+Open Access Article. Published on 15 December 2020. Downloaded on 5/15/2021 4:19:22 AM. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+This might explain the slight kink in the solubility curve
+observed for Ser in Fig. 2(c). The melting properties can only be
+determined for the anhydrous form. For the PC-SAFT predic-tions melting temperature and di ﬀerence in heat capacity was
+taken from the FSC measurements. The melting enthalpy wasadjusted within FSC uncertainty to the only available experi-mental solubility value at T¼315.15 K. A good agreement
+between PC-SAFT and experimental solubility-temperature datasupports the proposed procedure.
+AA with acidic substituents
+The acid AA (Asp, Glu) are characterized by a carboxyl group in
+the side chain and the amides (Asn, Gln) have a primary amide
+group. These additional polar groups also a ﬀect the pH value of
+the saturated solutions, which corresponds to their isoelectricpoints (pI). In general, these four AA show very low solubility inwater, the amide AA are slightly more soluble than their acidicpendants at their pI (Fig. 2(e)). However, for Asn a hydrate hasformed upon equilibration in water.
+7,9Unfortunately, solubility
+literature data of the anhydrous Asn was not available. Henceeqn (1) could not be applied for temperatures below THydration #
+298.15 and Asn solubility cannot be predicted. For Glu, Gln and
+Asp eqn (1) was applied and the results are in good agreementwith the literature.
+AA with basic substituents
+His, Arg and Lys and increase the pH value in unbu ﬀered
+aqueous solution, resulting in high pI values (Table 3). For Lysthe experimental solubility re-measured in this work was higherthan the only available literature data,
+9see Fig. 2(d). The PXRD
+diﬀractograms might hint Lys-hydrate formation in aqueous
+solutions. Williams et al. ,50observed Lys monohydrate,
+depending on the relative humidity level to which Lys was
+exposed. The anhydrous form can only be attained a er vacuum
+drying. Thus, eqn (1) was not applied to Lys. The surprisinglylow values for the melting properties ( T
+SL
+0,Lys¼529/C69K ,
+DhSL
+0,Lys¼22/C63 K) indicate possible high solubility of Lys.
+For His and Arg no change in crystal structure was detected
+and the conventional approach was applied. The solubilityprediction is in good agreement with the literature data.
+Table 3 Solubility wsat
+298.15 K , pH values of saturated solutions under study (uncertainties represents the standard deviations of multiple
+measurements, isoelectric point (pI) from literature and melting properties used in PC-SAFT: melting temperature TSL
+0i, melting enthalpy DhSL
+0iand
+the slope ( acL
+p0i,acS
+p0i) and interception ( bcL
+p0i,bcS
+p0i) of the heat capacity of liquid and solid, and di ﬀerence in the heat capacity at melting temperature
+DcSL
+p0i(TSL
+0i)
+wsat
+298.15 K /g g/C01pHsat
+298.15 K pI36TSL0i/
+KDhSL
+0i/
+kJ mol/C01acL
+p0i/
+J mol/C01K/C02bcL
+p0i/
+J mol/C01K/C01acS
+p0i/
+J mol/C01K/C02bcS
+p0i/
+J mol/C01K/C01DcSL
+p0i(TSL
+0i)/
+J mol/C01K/C01
+AA with non-polar substituents
+Gly 0.2019 /C60.0020b6.32/C60.04 5.97 569a24.96a0.225 62.681 0.266 21.033 18.59
+Ala 0.1415 /C60.0015b6.33/C60.02 6.00 608a25.99a0.267 64.148 0.324 24.225 5.26
+Val 0.0553 /C60.0006b6.08/C60.07 5.96 529 46.72 0.351 106.488 0.453 32.573 20.00
+Leu 0.0237 /C60.0003b5.68/C60.15 5.98 518 49.09 0.525 71.622 0.577 24.322 10.15
+Ile 0.0329 /C60.0003b6.22/C60.14 6.02 595 47.11 0.459 87.228 0.512 35.624 20.39
+Pro 0.6365 /C60.0154b7.26/C60.07 6.30 — — —————
+AA with polar substituents
+Serc0.2867 /C60.0123bb 6.01 /C60.02 5.68 519 32.98 0.267 121.318 0.346 31.028 49.38
+Thr 0.0894 /C60.0008b5.87/C60.01 5.60 587 36.64 0.379 125.276 0.406 47.019 62.18
+AA with acidic substituents
+Asp 0.0057 /C60.0002b3.05/C60.01 2.77 610 35.73 0.176 213.341 0.397 37.182 41.37
+Asn 0.0267 /C60.0016b5.13/C60.05 5.41 — — —————
+Glu 0.0088 /C60.0003b3.28/C60.04 3.22 566 48.24 0.321 147.115 0.481 32.014 24.33
+Gln 0.0405 /C60.0002b5.01/C60.04 5.65 589 51.96 0.474 129.528 0.500 34.849 79.19
+AA with basic substituents
+Arg 0.1639 /C60.0034b11.45 /C60.02 10.8 558 28.64 0.326 265.689 0.690 27.698 34.83
+His 0.0414 /C60.0003b7.75/C60.05 7.59 619 56.01 0.507 152.902 0.537 21.854 112.80
+Lys 0.5197 /C60.1256b10.66 /C60.10 9.74 — — —————
+AA with aromatic substituents
+Phe 0.0291 /C60.0007b5.99/C60.20 5.48 579 60.66 0.496 280.823 0.635 15.731 184.37
+Tyr 0.0006 /C60.0001b5.77/C60.34 5.66 678 49.77 0.664 93.511 0.681 19.229 62.74
+Trp 0.0138 /C60.0001b5.08/C60.11 5.89 620 65.55 0.351 289.570 0.758 15.771 21.82
+AA with sulfuric substituents
+Cys 0.1419 /C60.0060b5.14/C60.03 5.74 — — —————
+Met 0.0536 /C60.0014b5.91/C60.03 5.07 — — —————
+aPublished in ref. 14.bMeasured in this work.cMelting properties of anhydrous Ser.
+This journal is © The Royal Society of Chemistry 2020 RSC Adv. ,2 0 2 0 , 10,4 4 2 0 5 –44215 | 44211Paper RSC Advances
+Open Access Article. Published on 15 December 2020. Downloaded on 5/15/2021 4:19:22 AM. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+Fig. 2 The temperature-dependent solubilities of AA: triangles represent literature data; empty circles represent the solubility measurements in
+present study; lines represents PC-SAFT predictions. (a) AA with non-polar substituents: Gly
+ : Lundblad,36
+Amend,9
+: PC-SAFT. Ala
+ :
+Daldrup11
+: Amend,9
+: PC-SAFT. Val
+ : Lundblad,36
+Amend,9
+: PC-SAFT. Leu
+ : Daldrup,11
+: Amend,9
+: PC-SAFT. (b) AA with
+non-polar substituents: Ile
+ : Zumstein,38
+: Amend9
+: PC-SAFT. Pro
+ : Lundblad,36
+: Amend.9No PC-SAFT modeling due to a crystal
+change (ESI Fig. S26 †). (c) AA with polar substituents: Thr
+ : Lundblad,36
+: Amend,9
+: Ferreira,43
+: PC-SAFT. Ser
+ : Luk12
+: Amend,9
+: PC-SAFT. (d) AA with basic substituents: His
+ : Kustov,32
+: Amend,9
+: PC-SAFT. Arg
+ : Yalkowsky,37
+: Amend,9
+: PC-SAFT. Lys
+: Amend.9No PC-SAFT modeling due to a crystal change (ESI Fig. S32 †). (e) AA with acidic substituents: Asn
+ : Dalton,7
+: Amend.9No PC-
+SAFT modeling due to the crystal structure change (ESI Fig. S29 †)Asp
+ : Apelblat,40
+: Amend,9
+: PC-SAFT. Gln
+ : Yu,42
+: Amend,9
+:
+Yalkowsky,37
+: PC-SAFT. Glu
+ : Matsuo,41
+: Amend,9
+: Yalkowsky,37
+: PC-SAFT. (f) AA with aromatic substituents: Phe
+ : Dalton,7
+:
+Amend,9
+: PC-SAFT. Tyr
+ : Yalkowsky,37
+: Amend,9
+: Lundblad,36
+: PC-SAFT. Trp
+ : Lundblnd,36
+: Amend,9
+: Dalton,7
+: PC-
+SAFT.
+44212 |RSC Adv. ,2 0 2 0 , 10, 44205 –44215 This journal is © The Royal Society of Chemistry 2020RSC Advances Paper
+Open Access Article. Published on 15 December 2020. Downloaded on 5/15/2021 4:19:22 AM. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+AA with aromatic substituents
+The aqueous solubility of the aromatic AA are very low (Fig. 2(f))
+with order of Phe > Trp > Tyr. The solubility measurements fromthis work are in good agreement with the literature data. Nocrystal structure change is detected in the PXRD in aqueoussolutions, which allows modeling by application of eqn (1).
+Due to high sublimation/evaporation, the glass transition of
+Phe was unattainable, subsequently the heat capacity di ﬀerence
+could not be determined. The heat capacity was estimated to beDc
+SL
+p0i(TSL
+0i)¼184.37 J mol/C01K/C01in order to maintain the FSC
+determined DhSL
+0iwithin its experimental uncertainty. Modeling
+solubility without taking into account of DcSL
+p0iwould predict
+a very low DhSL
+0i, which is inconsistent with FSC data. This shows
+that the heat capacity di ﬀerence is a very important property,
+which is unfortunately o en neglected in thermodynamic
+modeling.
+For Trp and Tyr the experimental melting properties applied
+in PC-SAFT are within the uncertainties of the FSC measure-ment. The predicted solubility of Phe, Trp and Tyr are in goodagreement with the experimental solubility data.
+AA with sulfuric substituents
+The solubility order for sulfuric AA is Cys > Met (ESI Fig. S35 †). A
+crystal structure change for Cys during the measurement wasobserved. Hence, solubility modeling with eqn (1) was notperformed.
+The experimental solubility for Met is consistent with the
+literature data.
+51Unfortunately no melting properties could be
+measured using FSC. Thus solubility modeling is also not
+possible. No crystal change was observed for both Cys and Met.
+Comparison to literature
+The classical way of thermodynamic solubility model for
+components with inaccessible experimental melting propertiesare performed as follows: di ﬀerent g
+Emodels or equations of state
+were used to calculate the activity coe ﬃcients for eqn (1), while
+simultaneously tting the melting properties to experimental
+solubility data. This procedure is sti ll state-of-the art in the litera-
+ture; however, the results of this approach di ﬀer strongly from the
+FSC-determined melting properties. Additionally, o en applied in
+the literature solubility model di ﬀers from the eqn (1) used in this
+work. For example, the modi ed Apelblat equation
+xL
+i¼exp/C20
+AþB
+TþClnðTÞ/C21
+(9)
+which ts the solubility with three independent parameters A,B
+and C. In this case it is not possible to distinguish the proper
+melting properties and therefore the comparison to the FSCmelting properties is not possible. For this reason the “right
+side”of each solubility model can be treated as the solubility
+product K
+SP, which consist of the solubility xL
+iand activity
+coeﬃcient gL
+i.
+xL
+i/C2gL
+i¼KSP¼f(T) (10)KSPdepends only on the absolute temperature T. This allows the
+comparison of di ﬀerent solubility models without accounting
+for the tting to physically meaningful melting properties or
+purely adjustable tting parameters (Fig. 3).
+In Fig. 3 the solubility product of each AA is shown at T¼
+298.15 K and T¼323.15 K. In some literature studies the
+melting properties were calculated by using group contributionmethods without further applying it on solubility modeling.
+37,55
+In this case, we applied eqn (1). However, regardless of how themelting properties/adjustable parameter was achieved, it is clear
+that the literature data di ﬀer to the solubility product determined
+in the current work. The predicted solubility based on the experi-mental melting properties is in good agreement with the experi-mental solubility, therefore the solubility product is more precisein comparison to other models in literature.
+Conclusions
+In this work nineteen proteinogenic AA (except Met) were
+characterized using FSC and the melting properties were
+successfully determined. It was shown that the experimentallydetermined melting properties are indispensable parts ofsolubility predictions using PC-SAFT. The access to the meltingproperties not only allows solubility prediction but also thequanti cation of the activity coe ﬃcients, which will give access
+to future model validation. The combination of FSC and PC-SAFT opens the door to predict solubility of solid compounds
+that decompose before melting.
+Funding
+The authors acknowledge funding from German Research
+Foundation (DFG) with Grants HE 7165/6-1 and CH 1922/1-1.
+Fig. 3 Solubility product of the AA at 298.15 K.
+ : this work using
+eqn (1) (orange).
+ : Held, 2011 (ref. 10) using eqn (1).
+ : Cao
+et al. , 2013 (ref. 52) using Apelblat eqn (9).
+ : Zhang, 2014 (ref. 53)
+using Apelblat eqn (9),
+ : Fan, 2019:54using Apelblat eqn (9),
+ :
+Marrero and Gani, 2001:55using group contribution. For Pro, Asn, Lys
+and Cys the uncertainty at T¼298.15 K based on the FSC measure-
+ments of melting properties is shown since a crystal change was
+detected during the solubility measurements.
+This journal is © The Royal Society of Chemistry 2020 RSC Adv. ,2 0 2 0 , 10, 44205 –44215 | 44213Paper RSC Advances
+Open Access Article. Published on 15 December 2020. Downloaded on 5/15/2021 4:19:22 AM. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+Conﬂicts of interest
+There are no con icts to declare.
+Acknowledgements
+Additionally, the authors acknowledge the laboratory techni-
+cians Susanne Richter and Nicolette Keil (TU Dortmund) fortheir time and support during the experimental procedures.
+The authors gratefully acknowledge the nancial support by the
+German Science Foundation (DFG) with Grants HE 7165/6-1and CH 1922/1-1.
+References
+1 G. C. Barrett and D. T. Elmore, Amino acids and peptides ,
+Cambridge University Press, Cambridge, 1998.
+2 Q. Hou, R. Bourgeas, F. Pucci and M. Rooman, Sci. Rep. ,
+2018, 8(1), 14661.
+3 A. A. Warraich, A. R. Mohammed, Y. Perrie, M. Hussain,
+H. Gibson and A. Rahman, Sci. Rep. , 2020, 10(1), 9021.
+4 L. J. M. Kempkes and W. J. P. van Enckevort, CrystEngComm ,
+2015, 17(6), 1483.
+5 S. P. Pinho and E. A. Macedo, Solubility in Food,
+Pharmaceutical, and Cosmetic Industries , 2007, pp. 305 –322.
+6 R. Carta, J. Chem. Eng. Data , 1999, 44(3), 563.
+7 J. B. Dalton and C. L. A. Schmidt, J. Biol. Chem. , 1933, 549.
+8 J. B. Dalton and C. L. A. Schmidt, J. Biol. Chem. , 1934, 241.
+9 J. P. Amend and H. C. Helgeson, Pure Appl. Chem. , 1997, 69,
+935.
+10 C. Held, L. F. Cameretti and G. Sadowski, Ind. Eng. Chem.
+Res., 2011, 50(1), 131.
+11 J.-B. Grosse Daldrup, C. Held, F. Ruether, G. Schembecker
+and G. Sadowski, Ind. Eng. Chem. Res. , 2010, 49(3), 1395.
+12 C.-w. J. Luk and R. W. Rousseau, Cryst. Growth Des. , 2006,
+6(8), 1808.
+13 M. Wesolowski and T. Konarski, J. Therm. Anal. , 1995, 43(1), 279.
+14 Y. Z. Chua, H. T. Do, C. Schick, D. Zaitsau and C. Held, RSC
+Adv., 2018, 8(12), 6365.
+15 A. Roda, F. Santos, Y. Z. Chua, A. Kumar, H. T. Do, A. Paiva,
+A. R. C. Duarte and C. Held, Phys. Chem. Chem. Phys. , 2020,
+under review.
+16 P. Cebe, X. Hu, D. L. Kaplan, E. Zhuravlev, A. Wurm,
+D. Arbeiter and C. Schick, Sci. Rep. , 2013, 3, 1130.
+17 P. Cebe, D. Thomas, J. Merfeld, B. P. Partlow, D. L. Kaplan,
+R. G. Alamo, A. Wurm, E. Zhuravlev and C. Schick,Polymer , 2017, 126, 240.
+18 Y. Corvis, A. Wurm, C. Schick and P. Espeau, J. Phys. Chem. B ,
+2015, 119(22), 6848.
+19 A. Abdelaziz, D. H. Zaitsau, N. V. Kuratieva, S. P. Verevkin
+and C. Schick, Phys. Chem. Chem. Phys. , 2019, 21(24), 12787.
+20 A. Abdelaziz, D. H. Zaitsau, T. A. Mukhametzyanov,
+B. N. Solomonov, P. Cebe, S. P. Verevkin and C. Schick,Thermochim. Acta , 2017, 657, 47.
+21 J. M. Prausnitz and R. N. Lichtenthaler, Molecular
+thermodynamics of uid-phase equilibria , 1969.22 V. Mathot, M. Pyda, T. Pijpers, G. V. Poel, E. van de Kerkhof,
+S. van Herwaarden, F. van Herwaarden and A. Leenaers,
+Thermochim. Acta , 2011, 522(1–2), 36.
+23 S. van Herwaarden, E. Iervolino, F. van Herwaarden,
+T. Wijﬀels, A. Leenaers and V. Mathot, Thermochim. Acta ,
+2011, 522(1–2), 46.
+24 H. T. Do, Y. Z. Chua, J. Habicht, M. Klinksiek,
+M. Hallermann, D. Zaitsau, C. Schick and C. Held, RSC
+Adv., 2019, 9(56), 32722.
+25 A. Abdelaziz, D. H. Zaitsau, T. A. Mukhametzyanov,
+B. N. Solomonov, P. Cebe, S. P. Verevkin and C. Schick,Thermochim. Acta , 2017, 657, 47.
+26 J. Gross and G. Sadowski, Ind. Eng. Chem. Res. , 2001, 40(4),
+1244.
+27 K. L. Kearns, K. R. Whitaker, M. D. Ediger, H. Huth and
+C. Schick, J. Chem. Phys. , 2010, 133(1), 14702.
+28 S. L. Shamblin, X. Tang, L. Chang, B. C. Hancock and
+M. J. Pikal, J. Phys. Chem. B , 1999, 4113.
+29 S. S. Chang and A. B. Bestul, J. Chem. Phys. , 1972, 56(1), 503.
+30 S. S. Chang and A. B. Bestul, J. Chem. Thermodyn. , 1974, 325.
+31 K. Ishikiriyama, M. Pyda, G. Zhang, T. Forschner,
+J. Grebowicz and B. Wunderlich, J. Macromol. Sci., Part B:
+Phys. , 1998, 37(1), 27.
+32 A. V. Kustov and V. P. Korolev, Thermochim. Acta , 2006,
+447(2), 212.
+33 G. W. H. H ¨ohne, H. K. Cammenga, W. Eysel, E. Gmelin and
+W. Hemminger, Thermochim. Acta , 1990, 160(1), 1.
+34 A. Toda and M. Konishi, Thermochim. Acta , 2014, 589, 262.
+35 A. Toda, M. Hikosaka and K. Yamada, Polymer , 2002, 43(5),
+1667.
+36 R. L. Lundblad and F. M. Macdonald, Handbook of
+biochemistry and molecular biology , CRC Press, Boca Raton,
+FL 33487-2742, 2010.
+37 S. H. Yalkowsky, Y. He and P. Jain, Handbook of Aqueous
+Solubility Data , CRC Press, Boca Raton, FL 33487-2742, 2010.
+38 Z. Ronald C. and R. Ronald W., Ind. Eng. Chem. Res. , 1989,
+28, 1226.
+39 D. Sapoundjiev, H. Lorenz and A. Seidel-Morgenstern, J.
+Chem. Eng. Data , 2006, 51(5), 1562.
+40 A. Apelblat and E. Manzurola, J. Chem. Thermodyn. , 1997, 29,
+1527.
+41 H. Matsuo, Y. Suzuki and S. Sawamura, Fluid Phase Equilib. ,
+2002, 200, 227.
+42 Q. Yu, X. Ma and L. Xu, Thermochim. Acta , 2013, 558,6 .
+43 L. A. Ferreira, E. A. Macedo and S. P. Pinho, Fluid Phase
+Equilib. , 2007, 255(2), 131.
+44 S. Goto and T. Isemura, Annual Meeting of the Chemical
+Society of Japan, Kyoto , 1964, pp. 1697 –1701.
+45 I. S. Pominov, D. R. Sidorova and B. P. Khalepp, UDC , 1971,
+13, 1084.
+46 D. I. Kotova, D. S. Beiline, V. F. Selemenev and
+O. A. Shepeleva, J. Pharm. Chem. , 2001, 35, 221–221.
+47 J. M. Goodfellow, Proc. Natl. Acad. Sci. U. S. A. , 1982, 79, 4977.
+48 T. K. Kim and M. S. Jhon, J. Mol. Liq. , 1994, 59, 179.
+49 M. M. Vorobev, A. A. Baranov, V. M. Belikov and
+Y. I. Khurgin, Russ. Chem. Bull. , 1996, 45, 577.
+44214 |RSC Adv. ,2 0 2 0 , 10,4 4 2 0 5 –44215 This journal is © The Royal Society of Chemistry 2020RSC Advances Paper
+Open Access Article. Published on 15 December 2020. Downloaded on 5/15/2021 4:19:22 AM. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+50 P. A. Williams, C. E. Hughes, J. Martin, E. Courvoisier,
+A. B. M. Buanz, S. Gaisford and K. D. M. Harris, J. Phys.
+Chem. C , 2016, 120(17), 9385.
+51 D. Fuchs, J. Fischer, F. Tumakaka and G. Sadowski, Ind. Eng.
+Chem. Res. , 2006, 45(19), 6578.
+52 Z. Cao, Y. Hu, J. Li, Y. Kai and W. Yang, Fluid Phase Equilib. ,
+2013, 360, 156.53 C. Zhang, B. Liu, X. Wang, H. Wang and H. Zhang, J. Chem.
+Eng. Data , 2014, 59(9), 2732.
+54 Y. Fan, W. Zhu, Y. Hu, W. Yang, Q. Xu, X. Liu and B. Heng, J.
+Chem. Eng. Data , 2019, 64(10), 4398.
+55 J. Marrero and R. Gani, Fluid Phase Equilib. , 2001, 183.
+This journal is © The Royal Society of Chemistry 2020 RSC Adv. ,2 0 2 0 , 10, 44205 –44215 | 44215Paper RSC Advances
+Open Access Article. Published on 15 December 2020. Downloaded on 5/15/2021 4:19:22 AM. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online

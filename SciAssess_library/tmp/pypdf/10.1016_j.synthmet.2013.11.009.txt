@@ -1,0 +1,616 @@
+Synthetic  Metals  187 (2014) 201–  208
+Contents  lists  available  at  ScienceDirect
+Synthetic  Metals
+journal  h  om  epage:  www.elsevier.com/locate/synmet
+A new polymer  from  ﬂuorinated  benzothiadiazole  and  alkoxylphenyl
+substituted
+ benzo[1,2-b:4,5-b/prime]dithiophene:  Synthesis  and
+photovoltaic
+ applications
+Lu  Xiaoa,  Jun  Yuana,  Yingping  Zoua,d,∗,  Bo  Liub,  Jinzhi  Jianga,  Yan  Wanga,  Lihui  Jianga,
+Yong fang Lic,∗∗
+aCollege  of  Chemistry  and  Chemical  Engineering,  Central  South  University,  Changsha  410083,  China
+bState  key  Laboratory  for  Powder  Metallurgy,  Central  South  University,  Changsha  410083,  China
+cBeijing  National  Laboratory  for  Molecular  Sciences,  Institute  of  Chemistry,  Chinese  Academy  of  Sciences,  Beijing  100190,  China
+dKey  Laboratory  of  Resources  Chemistry  of  Nonferrous  Metals  (Central  South  University),  Ministry  of  Education,  Changsha,  Hunan  410083,  China
+a r t  i  c  l  e  i  n  f  o
+Article history:
+Received
+ 3  September  2013
+Received
+ in  revised  form  2  October  2013
+Accepted
+ 10  November  2013
+Available online 8 December 2013
+Keywords:Photovoltaic devices
+Alkoxylphenyl
+ substituted
+benzo[1,2-b:4,5-b/prime]dithiophene
+Fluorinated
+ benzothiadiazolea b  s  t  r  a  c  t
+A new donor–acceptor conjugated  polymer  (PBDTPO-FBT),  which  consists  of  a  ﬂuorinated  benzoth-
+iadiazole (FBT)  electron-acceptor  unit  and  an  electron-donor  segment  of  alkoxylphenyl  substituted
+benzo[1,2-b:4,5-b/prime]dithiophene  (BDTPO),  was  synthesized  according  to  the  Stille  cross-coupling  reac-
+tion. The  resulting  copolymer  was  characterized  by  TGA,  GPC,  UV–vis  absorption  spectroscopy  and  cyclic
+voltammetry measurements.  PBDTPO-FBT  possesses  good  thermal  stability  with  5%  weight  loss  temper-
+ature of  410◦C  and  shows  broad  absorption  at  300–800  nm  with  an  optical  bandgap  of  1.53  eV.  Cyclic
+voltammetry measurement  exhibits  HOMO  and  LUMO  energy  levels  of  −5.43  eV  and  −3.72  eV,  respec-
+tively. The  hole  mobility  of  PBDTPO-FBT:PC 71BM  (1:1,  w/w)  reaches  up  to  3.8  ×  10−3cm2/V/s  by  the
+space-charge-limited current  (SCLC)  method.  By  using  3%  1,8-diiodooctane  (DIO)  as  the  solvent  additive,
+the polymer  solar  cell  with  the  conﬁguration  of  ITO/PEDOT:PSS/PBDTPO-FBT:PC 71BM  (1:1,  w/w)/Ca/Al
+demonstrates a  power  conversion  efﬁciency  of  2.70%  with  Voc=  0.70  V,  Jsc=  7.23  mA/cm2and  FF  =  47.08%,
+under the  illumination  of  AM  1.5  G,  100  mW/cm2.
+Crown Copyright ©  2013 Published by Elsevier B.V. All rights reserved.
+1. Introduction
+Since  the  ﬁrst  bulk-heterojunction  (BHJ)  photovoltaic  cell  was
+emerged  in  1995  [1],  polymer  solar  cells  (PSCs)  based  on  BHJ  model
+which  was  composed  of  a  polymeric  material  (donor,  such  as  P3HT)
+blended  with  a  fullerene  derivative  (acceptor,  such  as  PCBM)  have
+gained  growing  interest  in  academic  and  industrial  laboratories
+[2].  PSCs  possess  some  unique  characteristics  over  the  tradi-
+tional  silicon-based  solar  cells  such  as  low-cost,  easy  processing,
+light-weight,  ﬂexibility,  solution  processability  and  chemically  ﬁne
+tunability  [3].  Although  some  great  success  has  been  achieved  up
+to  now  [4],  there  is  still  a  long  way  for  us  to  meet  the  demand  of
+commercialization  of  PSCs.
+In order  to  obtain  high  PCE,  the  key  point  is  to  design  and  syn-
+thesize  high-efﬁciency conjugated  polymer  donor  and  fullerene
+∗Corresponding  author  at:  College  of  Chemistry  and  Chemical  Engineering,  Cen-
+tral
+ South  University,  Changsha  410083,  China.
+∗∗Corresponding author.
+E-mail addresses:  yingpingzou@csu.edu.cn  (Y.  Zou),  liyf@iccas.ac.cn  (Y.f.  Li).derivative acceptor photovoltaic  materials  [5].  In  recent  years,  D–A
+alternating  copolymerization  is  quite  an  effective  way  for  tail-
+oring  the  properties  of  the  promising  polymer  donors  because
+of  ﬁne  tuning  of  the  bandgap,  absorption  spectra,  solubility  and
+energy  levels  [6].  Benzothiadiazole  (BT)  unit  with  a  strong  electron-
+withdrawing  functional  substituent  (such  as  ﬂuorine  atom)  is  a
+typical  building  block  used  in  low  bandgap  conjugated  polymers
+for  high  efﬁciency  PSCs,  and  many  ﬂuorinated  BT  based  conjugated
+polymers  with  different  electron  donor  units,  such  as  indacen-
+odithiophene  (IDT)  [7],  pyrroloindacenodithiophene  (NIDT)  [8],
+cyclopenta[2,1-b:3,4-b/prime]dithiophene  (CPDT)  [9]  and  benzo[1,2-
+b:4,5-b/prime]dithiophene  (BDT)  [10] ,  were  synthesized  and  showed
+excellent  photovoltaic  properties.  As  well  known,  BDT  has  a  copla-
+nar  geometry  and  a  rigid  structure  which  is  good  for  achieving
+a  high  charge  mobility  [11] .  Many  research  groups  including  our
+group  have  reported  polymers  containing  alkylthienyl  substituted
+benzodithiophene  (BDT)  unit,  and  this  type  of  polymer  exhibits
+broad  absorption,  suitable  energy  levels,  good  solubility  and  a  rel-
+ative  high  PCE  [10c,12] .  Last  year,  Yang  and  his  coworkers  reported
+a  new  2-dimensional  structure  of  benzo[1,2-b:4,5-b/prime]dithiophene
+with two  ﬂanking  alkylphenyl  side  group  (BDTP)  and  got  a  PCE  of
+6.0%  with  a  solvent  additive  modiﬁcation  [13] .  All  of  these  previous
+0379-6779/$ –  see  front  matter.  Crown Copyright ©  2013 Published by Elsevier B.V. All rights reserved.
+http://dx.doi.org/10.1016/j.synthmet.2013.11.009
+202 L.  Xiao  et  al.  /  Synthetic  Metals  187 (2014) 201 – 208
+SS
+OO
+N
+SNF
+SSC12H25
+C12H25n
+PPBBDDTTPPOO--FFBBTT
+Fig. 1.  Chemical  structure  of  PBDTPO-FBT.
+works have  shown  that  2-dimensional  BDT  derivative  is  a  promis-
+ing  electron  donor  building  block.
+Taking  all  of  these  into  account,  we  attached  2-
+ethylhexyloxyphenyl  group  to  the  phenyl  rings  of  BDT  to  afford  a
+more  electron-rich  donor.  In  this  work,  we  synthesized  a  new  D–A
+copolymer  (PBDTPO-FBT)  (see  Fig.  1)  from  alkyloxyphenyl  substi-
+tuted  BDT-derivative  (BDTPO)  and  a  ﬂuorinated  benzothiadiazole
+electron-acceptor  unit  (FBT)  (as  shown  in  Scheme  1).  PBDTPO-FBT
+was  designed  and  synthesized  toward  photovoltaic  applications.
+The  polymer  was  soluble  in  the  common  organic  solvents  and
+exhibited  a  broad  absorption  from  300  nm  to  800  nm  in  the  ﬁlm
+state.  From  their  absorption  spectra,  we  can  see  that  the  absorption
+edge of  the  polymer  ﬁlm  is  located  at  808  nm.  Furthermore,  the
+ﬁlm  of  PBDTPO-FBT  blended  with  PC 71BM  shows  a  hole  mobility
+of  3.8  ×  10−3cm2/V/s  using  SCLC  method.  Polymer  solar  cells
+with  the  conﬁguration  of  ITO/PEDOT:PSS/PBDTPO-FBT:PC 71BM
+(1:1,  w/w)/Ca/Al  and  1,8-diiodooctane  (DIO,  3  vol%)  as  an  additive
+demonstrated  a  promising  power  conversion  efﬁciency  of  2.70%
+with  a  Vocof  0.79  V,  a  Jscof  7.23  mA/cm  and  a  FF  of  47.08%,  under
+the  illumination  of  AM  1.5,  100  mW/cm2.
+2.  Experimental  parts
+2.1.  Materials
+p-Bromophenol  (1),  n-BuLi,  Pd(PPh 3)4,  tetrahydrofuran  (THF)
+and  Sn(CH 3)3Cl  were  purchased  from  Aladdin  and  Alfa  Asia  Chemi-
+cal  Co.,  and  they  were  used  as  received  without  further  puriﬁcation.
+Toluene  was  dried  over  molecular  sieves  and  freshly  distilled  prior
+to  use.  The  other  chemical  reagents  and  solvents  were  obtained
+commercially  as  analytical-grade  quality  and  used  without  further
+puriﬁcation.  Column  chromatography  was  carried  out  on  silica  gel
+(size:  200–300  mesh).2.2.  Measurements
+1H  NMR  spectra  were  recorded  using  a  Bruker  DMX-400
+spectrometer  in  deuterated  chloroform  solution  at  298  K,  unless
+speciﬁed  otherwise.  Chemical  shifts  were  reported  as  ı  values
+(ppm)  relative  to  an  internal  tetramethylsilane  (TMS)  standard.
+Number-average  (Mn)  and  weight-average  (Mw)  molecular  weights
+were  determined  by  gel  permeation  chromatograph  (GPC)  analy-
+sis  using  polystyrene  calibration  as  a  standard  (Waters  515  HPLC
+pump,  a  Waters  2414  differential  refractometer,  and  three  Waters
+Styragel  columns  (HT2,  HT3,  and  HT4))  using  THF  (HPLC  grade)
+as  eluent  at  a  ﬂow  rate  of  1.0  mL/min  at  35◦C.  Thermogravimet-
+ric  analysis  (TGA)  was  performed  on  a  Perkin-Elmer  TGA-7  at
+a  heating  rate  of  20  K/min  under  nitrogen  atmosphere.  UV–vis
+absorption  spectra  were  taken  using  a  Hitachi  U-3010  UV–vis
+spectrophotometer.  For  the  solid  state  measurements,  polymer
+solution  in  chloroform  was  spin-coated  on  quartz  plates.  Optical
+bandgap  was calculated from  the  onset  of  the  absorption  band.
+Cyclic  voltammograms  (CV)  were  recorded  on  a  Zahner  IM6e  Elec-
+trochemical Workstation using  platinum  disk  coated  with  the
+polymer  ﬁlm  on  carbon  electrode  (1.0  cm2)  as  the  working  elec-
+trode, Pt wire  as  the  counter  electrode  and  a  Ag/AgCl  (0.1  M)
+as  the  reference  electrode  in  an  anhydrous  and  argon-saturated
+solution of a  0.1  M  tetrabutylammonium  hexaﬂuorophosphate
+(Bu 4NPF 6)  in  acetonitrile  solution  at  a  scan  rate  of  50  mV/s.  The
+HOMO  energy  level  was  determined  from  the  oxidation  onset
+of  the  CV  spectra;  LUMO  energy  level  was  estimated  from  the
+reduction  onset  of  the  CV  spectra.  Electrochemical  onsets  were
+determined  at  the  position  where  the  current  starts  to  differ  from
+the  baseline.  AFM  images  were  investigated  by  a  SPI  3800N  atomic
+force  microscope  (AFM)  in  contacting  mode  with  a  3  /H9262m  scan-
+ner.
+2.3.  Fabrication  and  characterization  of  PSCs
+The  PSCs  were  fabricated  in  the  conﬁguration  of  the  traditional
+sandwich  structure  with  an  indium  tin  oxide  (ITO)  glass  positive
+electrode  and  a  metal  negative  electrode  (Ca/Al).  Patterned  ITO
+glass with  a  sheet  resistance  of  15–20  /DEL/cm2was  purchased  from
+CSG  HOLDING  Co.  Ltd.  (China).  The  ITO  glass  was  cleaned  by  sequen-
+tial  ultrasonic  treatment  in  detergent,  deionized  water,  acetone
+and  isopropanol,  and  then  treated  in  an  ultraviolet-ozone  cham-
+ber  (Ultraviolet  Ozone  Cleaner,  Jelight  Company,  USA)  for  25  min.
+The  PEDOT:PSS  (poly(3,4-ethylene  dioxythiophene):poly(styrene
+sulfonate))  (Baytron,  PVP  4083,  Germany)  was  ﬁltered  through  a
+0.45  /H9262m  poly(tetraﬂuoroethylene)  (PTFE)  ﬁlter  and  spin  coated  at
+2000  rpm  for  40  s  on  the  ITO  glass.  Subsequently,  the  PEDOT:PSS
+ﬁlm  was  baked  at  150◦C  for  15  min  in  the  air  to  give  a  thin  ﬁlm  with
+a  thickness  of  ∼40  nm.  A  blend  of  the  polymer  and  PCBM  (10  mg/mL
+for  polymer)  was  dissolved  in  o-dichlorobenzene  (ODCB)  overnight,
+and  spin-cast  at  2000  rpm  for  45  s  onto  the  PEDOT:PSS  layer.  The
+thickness  of  the  photoactive  layer  is  in  the  range  of  100–120  nm
+measured  by  Ambios  Technology  XP-2  proﬁlometer.  A  bilayer
+cathode  consisting  of  Ca  (∼20  nm)  capped  with  Al  (∼40  nm)  was
+thermal  evaporated  under  a  shadow  mask  with  a  base  pressure  of
+ca.  10−5Pa.  The  active  area  of  the  PSCs  is  4  mm2.  Device  characteri-
+zation  was  carried  out  under  AM  1.5  G  irradiation  with  the  intensity
+of  100  mW/cm2(Oriel  67005,  500  W)  calibrated  by  a  standard  sil-
+icon  cell.  J–V  curves  were  recorded  with  a  Keithley  236  digital
+source  meter.  A  xenon  lamp  with  AM  1.5  ﬁlter  was  used  as  the
+white  light  source  and  the  optical  power  was  100  mW/cm2.  The  EQE
+measurements  of  PSCs  were  performed  by  Stanford  Systems  model
+SR830  DSP  lock-in  ampliﬁer  coupled  with  WDG3  monochromator
+and 500  W  xenon  lamp.  A  calibrated  silicon  detector  was  used  to
+determine  the  absolute  photosensitivity  at  different  wavelengths.
+L.  Xiao  et  al.  /  Synthetic  Metals  187 (2014) 201 – 208 203
+Scheme 1.  Synthetic  route  for  the  synthesis  of  polymer  PBDTPO-FBT.
+All  of  these  fabrications  and  characterizations  after  cleaning  of  ITO
+substrates  were  conducted  in  a  glove  box.
+2.4. Synthesis
+4,7-Bis(5-bromo-4-dodecylthiophen-2-yl)-5-
+ﬂuorobenzo[c][1,2,5]thiadiazole (M2)  has  been  synthesized
+according  to our group before  [14] .  Benzo[1,2-b:4,5-
+b/prime]dithiophene-4,8-dione  (3)  was  prepared  according  to  the
+previous  reported  literature  [15] .  The  general  synthetic  strategy
+for  the  monomer  and  polymer  is  outlined  in  Scheme  1.  All  of
+the  other  compounds  were  prepared  following  the  synthetic
+procedures  described  herein.
+2.4.1.  1-Bromo-4-(2/prime-ethylhexyloxy)benzene  (2)
+4-Bromophenol (1)  (8.6  g,  50  mmol),  K2CO 3(8.3  g,  60  mmol)
+and  DMF  (200  mL)  were  put  into  a  three-neck  round-bottom
+ﬂask.  Under  the  argon  atmosphere,  1-bromo-2-ethylhexane  (9.5  g,
+50  mmol)  was  added  dropwisely  via  a  syringe.  The  mixture  was
+heated  to  150◦C  overnight  in  the  dark.  And  then  cooled  to  room
+temperature  and  the  reaction  mixture  was  poured  into  200  mL
+water  and  then  extracted  three  times  with  chloroform.  The  organic
+extraction  was  washed  successively  with  saturated  potassium
+hydroxide  and  water  for  twice,  respectively.  The  combined  organic
+phases  were  dried  over  magnesium  sulfate.  After  ﬁltration,  the
+solvents  were  evaporated  in  vacuum  and  the  crude  product  was
+puriﬁed  on  a  silica  gel  column  eluting  with  petroleum  ether.  Brown
+oil  was  obtained  (10.3  g,  73%  yield).
+MS:  m/z  =  284  (M+).1H  NMR  (400  MHz,  CDCl 3,  ppm):  ı:  7.36  (d,
+2H);  6.80  (d,  2H);  3.97  (d,  2H);  1.79  (m,  1H);  154–1.36  (m,  8H);  0.96
+(s,  6H).2.4.2.  4,8-Bis(4-ethylhexyloxy-1-phenyl)-benzo[1,2-b:4,5-b/prime]-
+dithiophene(4)
+Under vigorous  stirring,  1-bromo-4-(2-ethylhexyloxy)benzene
+(7.87  g,  27.6  mmol)  was  added  dropwise  to  magnesium  turnings
+(0.797  g,  33.2  mmol)  in  anhydrous  THF  (35  mL)  which  was  pro-
+tected  by  argon.  During  the  process,  I2(10  mg)  was  added  as
+catalyst  in  the  reaction.  The  solution  was  reﬂuxed  for  5  h  until  the
+magnesium  was  consumed.  The  mixture  was  reﬂuxed  one  more
+hour  and  then  was  cooled  down.  The  solution  was  added  slowly  to
+benzo[1,2-b:4,5-b/prime]dithiophene-4,8-dione  (2.03  g,  9.22  mmol)  dis-
+persed  in  40  mL  THF.  SnCl 2(13.3  g)  was  dissolved  in  10%  aqueous
+HCl  (18.6  mL)  and  then  added  dropwisely.  The  solution  was  stirred
+for  another  1  h  at  50◦C.  After  cooling  to  room  temperature,  the  mix-
+ture  was  poured  into  water  and  extracted  with  dichloromethane,
+the  organic  extraction  was  washed  successively  with  water  and
+sodium  bicarbonate  solution  twice  and  the  combined  organic  phase
+was dried  over  magnesium  sulfate  and  evaporated  to  afford  the
+crude  product.  The  crude  product  was  puriﬁed  on  a  silica  gel  col-
+umn,  eluting  with  pure  hexane.  White  crystals  were  obtained  (1.7  g,
+31%  yield).
+MS:  m/z  =  598  (M+).1H  NMR  (400  Hz,  CDCl 3,  ppm):  ı:  7.63  (d,
+4H),  7.36  (m,  4H),  7.09  (d,  4H),  3.95  (d,  4H),  1.80  (m,  2H),  1.56–1.38
+(br,  16H),  0.97  (m,  12H).
+2.4.3.  2,6-Bis(trimethyltin)-4,8-bis(4-ethylhexyloxy-1-phenyl)-
+benzo[1,2-b:4,5-b/prime]-dithiophene
+(M1)
+A solution  of  compound  4  (0.9  g  1.5  mmol)  in  dry  THF  (30  mL)
+was  deoxygenated  with  argon  for  30  min,  and  then  2.4  M  n-
+butyllithium  solution  in  n-hexane  (1.8  mL,  4.32  mmol)  was  added
+204 L.  Xiao  et  al.  /  Synthetic  Metals  187 (2014) 201 – 208
+Table 1
+Molecular
+ weights  and  thermal  properties  of  PBDTPO-FBT.
+Polymers  Mwa(kDa)  Mna(kDa)  PDIaTd(◦C)b
+PBDTPO-FBT 6.8  3.4  2.0  410
+aMw,  Mn,  and  PDI  of  the  polymer  was  determined  by  GPC  using  polystyrene
+standards
+ in THF.
+bTdis  the  5%  weight-loss  temperatures  of  the  polymer  under  inert  atmosphere.
+dropwise  at  0◦C.  Then  the  solution  was  allowed  to  warm  up  to
+50◦C  for  1  h,  and  1.0  M  trimethyltin  chloride  solution  in  THF  (10  mL,
+10  mmol)  was  added.  Then  the  mixture  was  poured  into  water  and
+extracted with  dichloromethane.  The  organic  phase  was  evapo-
+rated,  and  the  residue  was  recrystallized  from  20  mL  acetone  to
+afford  the  pale  yellow  solid  (0.75  g,  55%).
+MS: m/z =  924  (M+).1H  NMR  (400  MHz,  CDCl 3,  ppm):  ı:  7.65  (d,
+4H),  7.38  (s,  2H),  7.11  (d,  4H),  3.96  (d,  4H),  1.80  (m,  2H),  1.58  (br,
+16H),  0.97  (m,  12H),  0.35  (t,  18H).
+2.4.4. Synthesis  of  PBDTPO-FBT
+2,6-Bis(trimethyltin)-4,8-bis(4-ethylhexyloxy-1-
+phenyl)-benzo-[1,2-b:4,5-b/prime]-dithiophene  (M1)  (182.1  mg,
+0.2 mmol)  and  4,7-bis(5-bromo-4-dodecylthiophen-2-yl)-5-
+ﬂuorobenzo[ c][1,2,5]  thiadiazole  (M2)  (162.6  mg,  0.2  mmol)  were
+dissolved  in  12  mL  of  dry  toluene.  The  solution  was  ﬂushed  with
+argon  for  20  min.  And  then  Pd(PPh 3)4(20  mg,  0.016  mmol)  was
+added  into  the  ﬂask.  The  ﬂask  was  purged  three  times  with
+successive  vacuum  and  argon  ﬁlling  cycles.  And  then  the  oil  bath
+was  heated  to  110◦C  carefully,  and  the  mixture  was  stirred  for
+48  h  at  this  temperature  under  the  argon  atmosphere.  Then  the
+reaction  mixture  was  cooled  to  room  temperature  and  then  poured
+into  100  mL  methanol  very  slowly.  The  resulting  precipitate  was
+ﬁltered  through  a  Soxhlet  thimble,  which  was  then  subjected
+to  Soxhlet  extractions  with  methanol,  hexane  and  chloroform,
+successively.  Finally  the  polymer  was  recovered  as  a  solid  from  the
+chloroform  fraction  by  rotary  evaporation.  The  brown  solid  was
+dried  under  vacuum  at  40◦C  overnight  (127  mg,  yield:  37%).
+3.  Results  and  discussion
+3.1.  Synthesis  and  structural  characterization
+The  general  synthetic  route  of  the  monomer  and  polymer  is
+sketched  in  Scheme  1.  Compound  M2  was  copolymerized  with  the
+ditin  derivative  (M1)  through  Stille  coupling  reactions  to  obtain
+the  target  polymer  PBDTPO-FBT.  The  polymer  was  puriﬁed  by  con-
+tinuous Soxhlet  extractions  with  methanol,  hexane  and  CHCl 3.
+And  then  the  CHCl 3fraction  was  reduced  in  volume,  precipi-
+tated  into  methanol  and  collected  by  ﬁltration,  to  yield  a  tan
+solid.  The  molecular  weight  of  the  polymer  was  determined  by
+gel-permeation  chromatography  (GPC)  using  THF  as  eluent  and
+polystyrene  as  the  standard.  The  number  average  molecular  weight
+(Mn)  of  PBDTPO-FBT  is  3.4  kDa,  with  a  PDI  of  2.0.  The  related  data
+are  summarized  in  Table  1.  Given  the  low  molecular  weight  of
+the  polymer,  it  is  believed  that  the  photovoltaic  performance  of
+this  kind  of  polymers  can  be  further  improved  from  the  mate-
+rial  aspect,  such  as  optimizing  the  polymerization  conditions  to
+increase  the  molecular  weight  and  improving  the  polymer  purity.
+The  polymer  PBDTPO-FBT  was  readily  soluble  by  common  organic
+solvents  such  as  chloroform,  chlorobenzene,  and  dichlorobenzene.
+Thin  ﬁlm  of  the  polymer  was  easily  fabricated  from  the  solution  in
+o-dichlorobenzene  (o-DCB)  by  spin-coating.0 100 200 300 400 5005060708090100 Weight(%)
+Tempera ture (oC)
+Fig.  2.  TGA  curve  of  PBDTPO-FBT  with  a  heating  rate  of  20  K/min.
+3.2. Thermal  stability  of  the  polymer
+The  thermal  stability  of  polymer  is  an  important  parameter  for
+the  device  application.  The  thermal  stability  of  the  copolymer  was
+determined  from  thermogravimetric  analysis  (TGA).  The  TGA  curve
+of  PBDTPO-FBT  was  shown  in  Fig.  2  and  the  related  data  were
+summarized  in  Table  1.  TGA  measurement  displays  that  the  5%
+weight-loss  temperature  (Td)  of  PBDTPO-FBT  was  410◦C  under  an
+inert  atmosphere.  The  thermal  stability  of  the  resulting  copoly-
+mer  is  favorable  for  its  application  in  PSCs  and  other  optoelectronic
+devices.
+3.3.  Optical  properties  of  the  polymer
+The  photophysical  characteristics  of  PBDTPO-FBT  were  investi-
+gated  by  UV–vis  absorption  spectra  in  dilute  CHCl 3solution  and
+in  a  thin  ﬁlm  spin-coated  on  a  quartz  substrate.  Fig.  3  shows  the
+normalized  UV–vis  absorption  spectra  of  the  copolymer  and  the
+related  absorption  data  are  summarized  in  Table  2.  From  Fig.  3,
+we  can  see  that  there  are  three  absorption  bands  in  the  range  of
+300–700  nm  for  the  solution  and  thin  ﬁlm.  The  absorption  max-
+ima  of  the  copolymer  in  solution  locate  at  320  nm,  400  nm  and
+550  nm,  while  those  of  thin  ﬁlm  are  at  330  nm,  430  nm  and  620  nm,
+respectively.  The  peak  in  the  long  wavelength  should  result  from
+an  intramolecular  charge  transfer  (ICT)  between  the  donor  unit  and
+the  acceptor  unit.  The  other  two  bands  could  be  assigned  to  /H9266–/H9266*
+300 40  0 500 60  0 700 80  0 9000.00.20.40.60.81.0Norm alized  Abso rbance (a.u)
+Wavelength  (n m) solutio n
+ film
+Fig.  3.  Absorption  spectra  of  PBDTPO-FBT  in  chloroform  solution  and  in  thin  ﬁlm.
+L.  Xiao  et  al.  /  Synthetic  Metals  187 (2014) 201 – 208 205
+Table 2
+Optical
+ and  electrochemical  properties  of  the  conjugated  copolymer  PBDTPO-FBT.
+Polymer  Absorption  spectra  Cyclic  voltammetry
+SolutionaFilmbp-doping  n-doping
+/NAKmax (nm)  /NAKmax (nm)  /NAKonset (nm)  Eopt
+g(eV)cEox
+on/HOMO  (V)/(eV)dEred
+on/LUMO  (eV)e
+PBDTPO-FBT  550  620  808  1.53  1.08/−5.48  −0.68/−3.72
+aMeasured  in  chloroform  solution.
+bCast  from  chloroform  solution.
+cBandgap  estimated from the onset wavelength  of  the  optical  absorption.
+dHOMO  =  −e(Eox
+on+  4.4)  (eV);  LUMO  =  −e(Ered
+on+  4.4)  (eV)  using  Ag/AgCl  as  the  reference  electrode.
+transition.  Compared  to  the  solution  absorption,  the  absorption  in
+thin ﬁlm gets  broaden  and  red-shifted  about  70  nm,  indicating  that
+a  higher  structural  organization  and  stronger  intermolecular  inter-
+actions  in solid state  [16] .  The  optical  band  gap  calculated  from  the
+ﬁlm  absorption  edge  is  1.53  eV.
+3.4. Electrochemical  properties  of  the  polymer
+Cyclic  voltammetry  (CV)  is  widely  used  to  estimate  the  high-
+est occupied molecular  orbital  (HOMO)  and  the  lowest  unoccupied
+molecular  orbital  (LUMO)  levels  of  the  copolymers  [17] .  Fig.  4
+shows  the  CV  curve  of  PBDTPO-FBT  ﬁlm  on  a  Pt  electrode  with
+0.1  mol/L  Bu 4NPF 6/CH 3CN  as  the  electrolyte  at  room  temperature
+under  argon  with  a  scanning  rate  of  50  mV/s.  From  Fig.  4,  we  can  see
+that  in  a  positive  potential  region,  the  oxidation  is  quasi-reversible;
+the  onset  oxidation  potential  (Eox
+on)  is  1.08  V  vs  Ag/AgCl,  and  the
+onset  reduction  potential  (Ered
+on)  is  −0.68  V  vs  Ag/AgCl.  From  Eox
+on
+and  Ered
+on of  the  copolymer,  the  HOMO  and  LUMO  energy  levels  of
+PBDTPO-FBT  were  calculated  according  to  the  equation  below  [18] .
+HOMO
+ =  −e(Eox
+on+  4.4)  (eV)
+LUMO =  −e(Ered
+on+  4.4)  (eV)
+The HOMO energy  level  of  PBDTPO-FBT  is  −5.48  eV,  which  was
+lower  than  that  of  the  air  oxidation  threshold  (ca.  −5.27  eV  or  0.57  V
+vs  SCE),  indicating  higher  stability  against  oxidation  [19] .  As  well
+known,  the  deeper  HOMO  level  of  PBDTPO-FBT  is  beneﬁcial  for
+-1.0 -0.5 0.0 0.5 1.0 1.5Current (mA)
+Potential  (V  vs Ag/AgCl)
+Fig.  4.  Cyclic  voltammogram  of  PBDTPO-FBT  ﬁlm  on  a  glassy  carbon  electrode  in
+0.1
+ M  Bu 4NPF 6,  CH 3CN  solution.obtaining  higher  Vocwhen  using  PCBM  as  the  acceptor.  Accordingly,
+the LUMO level  is  −3.72  eV  for  PBDTPO-FBT.  The  electrochemical
+bandgap  of  1.76  eV  deducing  from  the  electrochemical  measure-
+ment  is relatively higher  than  the  optical  bandgap  due  probably
+to  the  interface  barrier  for  the  charge  injection  from  electrochem-
+ical measurement [20] .  The  related  CV  data  are  summarized  in
+Table  2.
+3.5.  Hole  mobility
+Hole  mobility  plays  a  direct  effect  on  the  charge  transport  in
+PSCs. Therefore, we measured the hole  mobility  of  PBDTPO-FBT
+with
+ a  typical  device  structure  of  ITO/PEDOT:PSS/polymer:PC 71BM
+(1:1, w/w)/Au via the space-charge-limited current  (SCLC)  model
+which
+ is  based  on  Poole–Frenkel  Law  [21] .  The  typical  result  is
+plotted as ln(Jd3/V2)  vs  (V/d)1/2,  as  shown  in  Fig.  5.  Herein,  J  refers
+to  current  density,  d  stands  for  the  thickness  of  the  device,  and
+V = Vappl−  Vbi,  where  Vappl is  the  applied  potential  and  Vbiis  the
+build-in  potential.  SCLC  current  can  be  determined  by  the  following
+equation:
+JSCLC=9
+8εoεr/SYNo(V − Vbi)2
+d3exp/bracketleftBigg
+0.89/CR/radicalbigg
+V − Vbi
+d/bracketrightBigg
+(1)
+According to Eq. (1)  and Fig. 5,  the  average  hole  mobility
+of
+ PBDTPO-FBT  is  evaluated  to  be  3.8  ×  10−3cm2/V/s  among  the
+four  devices.  The  results  show  that  the  PBDTPO-FBT/PCBM  blend
+0 100 200 300 400 500 600-33.0-32.5-32.0-31.5-31.0-30.5-30.0-29.5-29.0-28.5ln(Jd3/V2)(mA cm/V2)
+(V/d )1/2(V/cm)1/2PBDTPO-FBT :PC71BM=1:1
+Fig. 5.  ln(Jd3/V2)  vs  (V/d)1/2plots  of  the  polymer/PCBM  blend  for  the  hole  mobility
+by
+ SCLC  method.
+206 L.  Xiao  et  al.  /  Synthetic  Metals  187 (2014) 201 – 208
+Table  3
+Photovoltaic
+ performances  of  polymer  solar  cells  based  on  PBDTPO-FBT  blended  with  PC 71BM.
+Conditions  Active  layer  Voc(V)  Jsc(mA/m2)  FF  (%)  PCE  (%)
+In ODCB  drop-coating PBDTPO-FBT:PC 71BM  =  1:1  0.82  5.62  42.48  1.96
+PBDTPO-FBT:PC 71BM  =  1:1.5 0.81  5.80  40.29  1.89
+PBDTPO-FBT:PC 71BM  =  1:2  0.77 5.63  36.64  1.59
+In ODCB  with  DIO  drop-coating 5%  PBDTPO-FBT:PC 71BM  =  1:1  0.81  6.72  45.72  2.49
+3% PBDTPO-FBT:PC 71BM  =  1:1  0.79  7.23  47.08  2.70
+PBDTPO-FBT:PC 71BM  =  1:1.5  0.80  6.48  42.72  2.22
+PBDTPO-FBT:PC 71BM  =  1:2  0.76  6.40  40.13  1.95
+obtained  a  high  mobility,  which  may  be  from  the  larger  planar
+structure and  close  /H9266–/H9266  stacking  of  copolymer.
+3.6.  Photovoltaic  properties
+In  order  to  investigate  the  photovoltaic  properties
+of the copolymer, PSCs with a sandwich structure  of
+ITO/PEDOT:PSS/polymer:PC 71BM/Ca/Al  were  fabricated.  The
+PSC devices were tested under simulated  100  mW/cm2,  AM  1.5  G
+illumination.
+ The  photovoltaic  performance  of  the  polymer  was
+ﬁrstly measured by blending with PC 71BM  in  ODCB  at  different
+weight
+ ratios  (1:1,  1:1.5  and  1:2),  1,8-diiodooctane  (DIO)  was
+added as a processing  additive.  The  photovoltaic  curves  are
+demonstrated in  Fig.  6  and  corresponding  photovoltaic  data
+are listed in Table  3.  The  best  performance  of  PBDTPO-FBT  was
+obtained at  a  weight  ratio  of  1:1,  while  PBDTPO-FBT:PC 71BM  =  1:1,
+the PCE  is  1.96%  with  Voc=  0.82  V,  Jsc=  5.62  mA/cm2and  FF  =  42.48%.
+The  PBDTPO-FBT  based  device  was  further  investigated  by  adding
+DIO.  As  shown  in  Fig.  6(a),  with  3%  DIO  addition,  the  PCE  of  1:1,
+1:1.5  and  1:2  weight  ratios  were  increased  to  2.70%,  2.22%  and
+1.95%,  respectively.  The  improvements  may  originate  from  the
+rise  of  Jscand  FF.  Compared  to  the  similar  backbone  polymer
+[10c] ,  PBDTPO-FBT  has  relatively  lower  PCE  which  originated
+from  lower  FF  and  Jsc.  For  this  kind  of  polymer,  an  appropriate
+structure  is  still  needed  to  obtain  a  higher  Jscand  FF.  And  also
+the  photovoltaic  properties  can  be  further  improved  by  higher
+molecular  weight  by  optimizing  the  polymerization  conditions
+and  different  processing  conditions  such  as  thermal  annealing  and
+different  additive.
+From  Fig.  6(b),  the  complementary  absorbance  of  PC 71BM  and
+polymer  gives  relatively  high  photo-conversion  efﬁciency  over  the
+wavelength  range  of  350–620  nm,  with  monochromatic  EQE  val-
+ues  above  25%.  It  is  worth  noting  that  the  Jscvalue  calculated  from
+the  integration  of  the  EQE  curve  closely  matches  with  the  Jscvalue
+obtained  from  the  J–V  measurements  under  an  AM  1.5  G  reference
+spectrum.  When  adding  3%  DIO,  it  is  obvious  that  the  EQE  has  an
+increase  at  each  weight  ratio,  which  indicates  DIO  additive  has  an
+effect  on  PBDTPO-FBT  based  photovoltaic  devices.
+3.7. Morphology
+Besides  absorption,  thermal  stability,  energy  level  and  mobil-
+ity,  the  nanoscale  morphology  of  the  photoactive  layer  is  also  a
+very  vital  factor  for  device  fabrication,  and  in  some  cases  the  per-
+formance  of  the  device  depends  strongly  on  its  morphological
+characteristics [22] .  Proper  morphology  is  an  important  role  for
+exciton  dissociation  and  charge  transport  [23] .  Here,  we  use  AFM  to
+investigate  the  morphology  of  the  PBDTPO-FBT/PC 71BM(1:1,  w/w)
+blend ﬁlms.  Fig.  7  shows  the  height  and  phase  images  the  optimized
+ratio  (1:1)  and  PBDTPO-FBT:PC 71BM  (1:1)  with  3%  DIO.  From  theheight  images  (Fig.  7A  and  B),  the  surface  RMS  (root  mean-square)
+roughness values  of  the  blend  ﬁlms  for  PBDTPO-FBT:PC 71BM  and
+PBDTPO-FBT:PC 71BM  with  3%  DIO  are  2.61  nm  and  0.85  nm,  respec-
+tively.  From  the  phase  images  (Fig.  7a  and  b),  PBDTPO-FBT:PC 71BM
+(1:1)  with  3%  DIO  blend  showed  clearer  nanoscale  separation  mor-
+phology,  which  may  account  for  higher  PCE  compared  to  the  blend
+with  PBDTPO-FBT:PC 71BM  (1:1)  without  DIO.  As  a  result,  Jscof
+device  with  3%  DIO  was  increased  due  to  the  more  efﬁcient  charge
+generation  and  transport.
+-0.4 -0.2 0.0 0.2 0.4 0.6 0.8 1.0-8-4048PBDTPO-F BT :PC70BM=1:1
+PBDTPO-F BT :PC70BM=1:1.5
+PBDTPO-F BT :PC70BM=1:2
+PBDTPO-F BT :PC70BM= 1: 1+3%  DIO
+PBDTPO-F BT :PC70BM= 1: 1.5+3 %  DIO
+PBDTPO-F BT :PC70BM= 1: 2+3%  DIOCurrent Dens ity(mA/c m2)
+Voltage(V)(a)
+300 400 500 600 70001020304050
+(b)
+PBDTPO-F BT:P C70BM= 1:1
+PBDTPO-F BT:P C70BM= 1:1.5
+ PBDT PO-F BT:P C70BM= 1:2
+PBDTPO-F BT:P C70BM=1:1 +3 % DIO
+PBDTPO-F BT:P C70BM=1:1.5+3% DIO
+PBDTPO-F BT:P C70BM=1:2 +3 % DIOEQE(%)
+Wave leng th(n m)
+Fig.  6.  (a)  J–V  curves  of  the  PSCs  based  on  PBDTPO-FBT:PC 71BM  (1:1,1:1.5  and  1:2,
+w/w)
+ or  with  3%  DIO,  under  illumination  of  AM  1.5,  100  mW/cm2.  (b)  EQE  spectra
+of
+ PSCs  based  on  PBDTPO-FBT:PC 71BM  (1:1,  1:1.5  and  1:2,  w/w)  or  with  3%  DIO.
+L.  Xiao  et  al.  /  Synthetic  Metals  187 (2014) 201 – 208 207
+Fig.  7.  AFM  images  of  PBDTPO-FBT  (1:1,  w/w)  blend  ﬁlms  spin  coated  from  ODCB:  (A  and  a)  PBDTPO-FBT:PC 71BM  height  image  and  phase  image;  (B  and  b)  PBDTPO-FBT:PC 71BM
+with
+ 3%  DIO  height  image  and  phase  image.
+4. Conclusion
+In  summary,  we  have  synthesized  a  new  D–A  conjugated
+polymer  based  on  ﬂuorinated  benzothiadiazole  (FBT)  unit  and  alky-
+loxyphenyl  substituted  benzo[1,2-b:4,5-b/prime]dithiophene  (BDTPO)
+unit.  The  polymer  PBDTPO-FBT  shows  good  absorption  in  the  visi-
+ble  region  and  moderate  hole  mobility.  When  blended  with  PC 71BM
+in  PSCs  processed  without  additive,  the  low  PCE  is  limited  by  a  low
+Jscand  FF.  When  3%  DIO  was  used  as  an  additive,  the  value  of  Jscand
+FF had increased  and  we  obtained  an  increasing  PCE  up  to  2.70%
+from  1.96%,  accountable  to  improved  ﬁlm  morphology  for  exciton
+generation  and  charge  transportation.
+Acknowledgments
+This work  was  supported  by  NSFC  (Nos.  51173206,  512111073)
+and  Central  South  University.
+References
+[1]  G.  Yu,  J.  Gao,  J.C.  Hummelen,  F.  Wudl,  A.J.  Heeger,  Science  270  (1995)  1789.
+[2]  (a)  Y.  Li,  Acc.  Chem.  Res.  45  (2012)  723;
+(b) H.  Zhou,  L.  Yang,  W.  You,  Macromolecules  45  (2012)  607;
+(c)  J.  Peet,  A.J.  Heeger,  G.C.  Bazan,  Acc.  Chem.  Res.  42  (2009)  1700;
+(d) P.W.M.  Blom,  V.D.  Mihailetchi,  L.A.J.  Koster,  D.E.  Markov,  Adv.  Mater.  19
+(2007)  1551;(e) B.C.  Thompson,  J.M.J.  Frechet,  Angew.  Chem.  Int.  Ed.  47  (2008)  58;
+(f)  M.  Helgesen,  R.  Sondergaard,  F.C.  Krebs,  J.  Mater.  Chem.  20  (2010)  36;
+(g)  P.M.  Beaujuge,  J.M.J.  Frechet,  J.  Am.  Chem.  Soc.  133  (2011)  20009.
+[3] (a)  D.  Gendron,  M.  Leclerc,  Energy  Environ.  Sci.  4  (2011)  1225;
+(b)  C.F.  Krebs,  Sol.  Energy  Mater.  Sol.  Cells  93  (2009)  394;
+(c)  A.J.  Heeger,  Chem.  Soc.  Rev.  39  (2010)  2354;
+(d) L. Huo,  J.  Hou,  S.  Zhang,  H.-Y.  Chen,  Y.  Yang,  Angew.  Chem.  Int.  Ed.  49  (8)
+(2010)  1500–1503;
+(e)  X.  Chen,  B.  Liu,  Y.  Zou,  W.  Tang,  Y.  Li,  D.  Xiao,  RSC  Adv.  2  (2012)  7439;
+(g)  C.N.  Hoth,  S.A.  Choulis,  P.  Schilinsky,  C.J.  Brabec,  Adv.  Mater.  19  (2007)  3973.
+[4] (a) Y. Cheng,  C.  Hsieh,  Y.  He,  C.  Hsu,  Y.  Li,  J.  Am.  Chem.  Soc.  132  (2010)  17381;
+(b)
+ T.  Chu,  J.  Lu,  S.  Beaupré,  Y.  Zhang,  J.  Pouliot,  S.  Wakim,  J.  Zhou,  M.  Leclerc,  Z.
+Li,  J.  Ding,  Y.  Tao,  J.  Am.  Chem.  Soc.  133  (2011)  4250;
+(c)  Z.  He,  C.  Zhong,  X.  Huang,  W.  Wong,  H.  Wu,  L.  Chen,  S.  Su,  Y.  Cao,  Adv.  Mater.
+23  (2011)  4636;
+(d) Z.  He,  C.  Zhong,  S.  Su,  M.  Xu,  H.  Wu,  Y.  Cao,  Nat.  Photonics  6  (2012)  591;
+(e)  J.  You,  L.  Dou,  K.  Yoshimura,  T.  Kato,  K.  Ohya,  T.  Moriarty,  K.  Emery,  C.  Chen,
+J.  Gao,  G.  Li,  Y.  Yang,  Nat.  Commun.  4  (2013)  1446.
+[5]  (a)  Y.  Cheng,  S.  Yang,  C.  Hsu,  Chem.  Rev.  109  (2009)  5868;
+(b)  Y.  Li,  Y.  Zou,  Adv.  Mater.  20  (2008)  2952;
+(c)  O.  Inganas,  F.  Zhang,  M.  Andersson,  Acc.  Chem.  Res.  42  (2009)  1731;
+(d)  Y.  He,  Y.  Li,  Phys.  Chem.  Chem.  Phys.  13  (2011)  1970.
+[6] (a)  H.  Saadeh,  L.  Lu,  F.  He,  J.  Bullock,  W.  Wang,  B.  Carsten,  L.  Yu,  ACS  Macro  Lett.
+1 (2012) 361;
+(b)  C.  Cui,  X.  Fan,  M.  Zhang,  J.  Zhang,  J.  Min,  Y.  Li,  Chem.  Commun.  47  (2011)
+11345;(c) Z.  Zhang,  J.  Min,  S.  Zhang,  J.  Zhang,  M.  Zhang,  Y.  Li,  Chem.  Commun.  47  (2011)
+9474;(d) L.  Huo,  J.  Hou,  S.  Zhang,  H.  Chen,  Y.  Yang,  Angew.  Chem.  Int.  Ed.  49  (2010)
+1500.
+[7]  Y.  Zhang,  S.  Chien,  K.  Chen,  H.  Yip,  Y.  Sun,  J.A.  Davies,  F.  Chen,  A.K.  Jen,  Chem.
+Commun. 47  (2011)  11026.
+208 L.  Xiao  et  al.  /  Synthetic  Metals  187 (2014) 201 – 208
+[8]  J.E.  Donaghey,  R.S.  Ashraf,  Y.  Kim,  Z.G.  Huang,  C.B.  Nielsen,  w.  Zhang,  B.
+Schroeder,  C.R.G.  Grenier,  C.T.  Brown,  P.D.  Angelo,  J.  Smith,  S.  Watkins,  K.  Song,
+T.D.  ANthopoulos,  J.R.  Durrant,  C.K.  Williams,  I.  McCulloch,  J.  Mater.  Chem.  21
+(2011) 18744.
+[9]  S.  Albrecht,  S.  Janietz,  W.  Schindler,  J.  Frisch,  J.  Kurpiers,  J.  Kniepert,  S.  Inal,  P.
+Pinge,  K.  Fostiropoulos,  N.  Koch,  D.  Neher,  J.  Am.  Chem.  Soc.  134  (2012)  14932.
+[10]  (a)  S.C.  Price,  A.C.  Stuart,  L.  Yang,  H.  Zhou,  W.  You,  J.  Am.  Chem.  Soc.  133  (2011)
+4625;(b) H.  Zhou,  L.  Yang,  A.C.  Stuart,  S.C.  Price,  S.  Liu,  W.  You,  Angew.  Chem.  Int.  Ed.
+50 (2011)  2995;
+(c)  Q.  Peng,  X.  Liu,  D.  Su,  G.  Fu,  J.  Xu,  L.  Dai,  Adv.  Mater.  23  (2011)  4554.
+[11] E. Ahmed,  F.S.  Kim,  H. Xin, S.A.  Jenekhe,  Macromolecules  42  (2009)  8615.
+[12] (a)  Y.  Huang,  X.  Guo,  F.  Liu,  L.  Huo,  Y.  Chen,  T.P.  Russell,  C.C.  Han,  Y.  Li,  J.  Hou,
+Adv.  Mater.  24 (2012) 3383;
+(b) L.  Dou,  J.  You,  J.  Yang,  C.  Chen,  Y.  He,  S.  Murase,  T.  Moriarty,  K.  Emery,  G.  Li,
+Y. Yang, Nat.  Photonics  6 (2012) 180;
+(c) B.  Liu,  X.  Chen,  Y.  He,  Y.  Li,  X.  Xu,  L.  Xiao,  L.  LI,  Y.  Zou,  J.  Mater.  Chem.  A  1
+(2013)  570.
+[13]  L.  Dou,  J.  Gao,  E.  Richard,  J.  You,  C.  Chen,  K.  Cha,  Y.  He,  G.  Li,  Y.  Yang,  J.  Am.  Chem.
+Soc. 134  (2012)  10071.
+[14]  L.  Xiao,  B.  Liu,  X.  Chen,  Y.  Li,  W.  Tang,  Y.  Zou,  RSC  Adv.  3  (2013)  11869.
+[15]  J.  Hou,  M.  Park,  S.  Zhang,  Y.  Yao,  L.  Chen,  J.  Li,  Y.  Yang,  Macromolecules  41  (2008)
+6012.
+[16] (a)  N.  Blouin,  A.  Michaud,  D.  Gendron,  S.  Wakim,  E.  Blair,  R.  Neagu-Plesu,  M.
+Belletête,  G.  Durocher,  Y.  Tao,  M.  Leclerc,  J.  Am.  Chem.  Soc.  130  (2008)  732;
+(b)  L.  Huo,  Y.  Huang,  B.  Fan,  X.  Guo,  Y.  Jing,  M.  Zhang,  Y.  Li,  J.  Hou,  Chem.  Commun.
+48  (2012)  3318.[17]  (a)  B.C.  Thompson,  Y.G.  Kim,  J.R.  Reynolds,  Macromolecules  38  (2005)  5359;
+(b)  Y.F.  Li,  Y.  Cao,  J.  Gao,  D.L.  Wang,  G.  Yu,  A.  Heeger,  J.  Synth.  Met.  99  (1999)
+243;(c) C.M.  Cordona,  W.  Li,  A.E.  Kaifer,  D.  Stockdale,  G.C.  Bazan,  Adv.  Mater.  23
+(2011)  2367;
+(d)  V.  Tamilavan,  M.  Song,  S.  Jin,  H.J.  Park,  U.C.  Yoon,  M.H.  Hyun,  Synth.  Met.
+162  (2012)  1184.
+[18]  E. Perzon, X.  Wang,  S.  Admassie,  O.  Inganas,  M.R.  Andersson,  Polymer  47  (2006)
+4261.
+[19]  D.M.  de  Leeuw, M.M.J. Simenon,  A.R.  Brown,  R.E.F.  Einhard,  Synth.  Met.  87
+(1997) 53.
+[20] X. Chen,  B.  Liu,  Yi. Zou, L.  Xiao,  X.  Guo,  Y.  He,  Y.  Li,  J.  Mater.  Chem.  22  (2012)
+17724.
+[21]  (a)  G.G. Malliaras, J.R.  Salem,  P.J. Brock, C.  Scott,  Phys.  Rev.  B  58  (1998)  13411;
+(b)
+ H.C.F.  Martens,  H.B.  Brom,  P.W.M.  Blom,  Phys.  Rev.  B  60  (1999)  8489.
+[22] (a) C.V.  Hoven,  X.D. Dang, R.C. Cofﬁn, J.  Peet,  T.Q.  Nguyen,  G.C.  Bazan,  Adv.  Mater.
+22
+ (2010)  E63;
+(b)  J.  Peet, J.Y. Kim,  N.E.  Coates, W.L. Ma, D. Moses,  A.J.  Heeger,  G.C.  Bazan,  Nat.
+Mater.
+ 6  (2007)  497;
+(c) R.  Qin,  W.  Li,  C.  Li,  C.  Du,  C.  Veit,  H.  Schleiermacher,  M.  Andersson,  Z.  Bo,  Z.
+Liu,  O.  Inganäs,  U.  Wuerfel,  F.  Zhang,  J.  Am.  Chem.  Soc.  131  (2009)  14612.
+[23]  (a)  T.  Chu,  J.  Lu,  S.  Beaupr,  Y.  Zhang,  J.  Pouliot,  S.  Wakim,  J.  Zhou,  M.  Leclerc,  Z.
+Li,  J.  Ding,  Y.  Tao,  J.  Am.  Chem.  Soc.  133  (2011)  4250;
+(b) W.  Li,  Y.  Zhou,  B.V.  Andersson,  L.M.  Andersson,  Y.  Thomann,  C.  Veit,  K.  Tving-
+stedt,  R.  Qin,  Z.  Bo,  O.  Inganas,  U.  Würfel,  F.  Zhang,  Org.  Electron.  12  (2011)
+1544.

@@ -1,0 +1,974 @@
+A simple predictive model of quartz solubility in water–salt–CO 2
+systems at temperatures up to 1000 /C176C and pressures
+up to 1000 MPa
+Nikolay N. Akinﬁeva, Larryn W. Diamondb,*
+aInstitute of Geology of Ore Deposits, Petrography, Mineralogy and Geochemistry RAS, Staromonetnyi per. 35, Moscow 119017, Russia
+bRock–Water Interaction Group, Institute of Geological Sciences, University of Bern, Baltzerstrasse 3, Bern CH-3012, Switzerland
+Received 7 July 2008; accepted in revised form 15 December 2008; available online 25 December 2008
+Abstract
+Knowledge of the solubility of quartz over a broad spectrum of aqueous ﬂuid compositions and T–Pconditions is essential
+to our understanding of water–rock interaction in the Earth’s crust. We propose an equation to compute the molality of aque-
+ous silica, mSiO2ðaqÞ, mol/C1 (kg H 2O)/C01, in equilibrium with quartz and water–salt–CO 2ﬂuids, as follows:
+logmSiO2¼AðTÞþBðTÞ/C1log18:0152
+V/C3
+H2Oþ2 log xH2O
+Here A(T) andB(T) are polynomials from Manning’s ( GCA 58(1994), 4831) equation for quartz solubility in pure water,
+andxH2OandV/C3H
+2Ostand for the mole fraction and eﬀective partial molar volume of H 2O in the ﬂuid, respectively. The value
+ofV/C3H
+2Ois computed from the relation Vmix¼xH2OV/C3H
+2OþPxsVs, where Vmixis the molar volume of the ﬂuid mixture (in
+cm3mol/C01), and xsandVsdenote the mole fraction and the intrinsic volume of the solute, s, respectively. Values of Vmix
+may be obtained from experimental data on the ﬂuid mixture or from a reliable equation of state for the mixture. Adoption
+of the Vsvalues VNaCl= 30.8 cm3mol/C01andVCO2= 29.9 cm3mol/C01permits satisfactory prediction of quartz solubility both
+in binary and ternary aqueous systems. In lieu of experimental data Vscan be estimated from pure substance properties: the
+intrinsic volumes of molten salts yield Vsfor the electrolyte components, whereas the excluded volumes of gas species in Red-
+lich–Kwong–Soave-type equations of state yield Vsfor the volatiles.
+The accuracy of our density model is only slightly inferior to the empirical regressions that experimentalists have used to
+interpolate their measurements of quartz solubility. The strength of our model lies in its ability to predict trends in quartzsolubility in ﬂuid mixtures over an extremely wide range of T–P–x
+sconditions relevant to the Earth’s crust, including condi-
+tions hitherto unexplored experimentally. This success is attributable to our model having only one adjustable parameter per
+solute.
+/C2112008 Elsevier Ltd. All rights reserved.
+1. INTRODUCTION
+Quartz is ubiquitous in the Earth’s crust and at elevated
+temperatures its dissolution- and precipitation behaviourlimits the amount of silica that can be transported in hydro-thermal ﬂuids. Knowledge of the solubility of quartz is
+therefore crucial to our understanding of countless geo-
+chemical processes. Owing to this importance, numerousstudies have been carried out on the solubility of quartzin water at elevated temperatures and pressures, starting
+with Kennedy (1950), Morey and Hesselgesser (1951), Khit-
+arov (1956) andKitahara (1960) , among others. These early
+studies have been reviewed and interpreted by Walther and
+Helgeson (1977) . More recent investigations have reﬁned
+0016-7037/$ - see front matter /C2112008 Elsevier Ltd. All rights reserved.
+doi:10.1016/j.gca.2008.12.011*Corresponding author. Fax: +41 31 6314843.
+E-mail address: diamond@geo.unibe.ch (L.W. Diamond).www.elsevier.com/locate/gca
+Available online at www.sciencedirect.com
+Geochimica et Cosmochimica Acta 73 (2009) 1597–1608
+
+the available data and have extended the range of experi-
+mental temperature–pressure conditions up to 1000 /C176C
+and 2000 MPa ( Manning, 1994 ). Thus, the solubility of
+quartz has been found to increase with temperature andpressure, except for a restricted T–Pregion at low pressures
+in the vicinity of the critical point of water, where the solu-
+bility shows retrograde behaviour.
+While the above studies provide a solid basis for the case
+of pure water, to understand fully the behaviour of quartz innatural ﬂuids it is necessary to estimate its solubility in com-plex mixtures containing volatile species, such as CO
+2, and
+other dissolved mineral components, especially the alkaliand alkaline earth halides. The solubility of quartz in NaCl-and NaCl–CO
+2-solutions at hydrothermal conditions has
+been reported by Khitarov (1956), Kitahara (1960), Ander-
+son and Burnham (1967), Novgorodov (1977), Hemley et al.(1980), Fournier et al. (1982), Xie and Walther (1993), New-ton and Manning (2000) , and Shmulovich et al. (2001,
+2006). These studies have revealed that dissolved silica be-haves in a rather intriguing way. Whereas the presence ofCO
+2in the ﬂuid always lowers silica solubility, the presence
+of the salt causes more complex eﬀects. At low temperatures(0–250 /C176C) and at the saturation pressure of water, admix-
+ture of salt produces the salting-out phenomenon, lowering
+silica solubility. However, as temperature approaches the
+critical point of water, salting-out is superseded by a salt-ing-in eﬀect ( Xie and Walther, 1993 ). Similar behaviour
+has been experimentally demonstrated at supercriticalconditions of H
+2O(Newton and Manning, 2000 ). As an
+example ( Fig. 1), at 700 /C176C, lowering the pressure from
+1500 to 435 MPa not only progressively lowers quartz solu-
+bility but it also weakens the salting-out eﬀect (the isobars
+become shallower). When pressure is reduced even further,to below 400 MPa, admixture of moderate amounts of NaCl
+(up to a mole fraction, x
+NaCl, of about 0.1) enhances SiO 2
+solubility in comparison to pure H 2O. Moreover, it can beseen that the 200 MPa isobar of SiO 2solubility vs. salt con-
+centration passes through a maximum: the salting-in eﬀect
+at low xNaClswitches to salting-out at high salt concentra-
+tions. Anderson and Burnham (1967) and Shmulovich
+et al. (2006) found similar solubility enhancement in KCl
+solutions.
+The intent of the present study is to develop a simple
+predictive model that reproduces this unusual behaviour
+of quartz solubility over a wide range of T, Pand ﬂuid com-
+positions. In this context, ‘‘simple ”means that the model
+ideally has only a small number of empirical ﬁtting param-eters. We strive to minimize this number for two reasons.
+First, if a simple model is successful, its parameters aremore likely to carry real physical meaning, and hence they
+may provide more insight into the solubility phenomenon,
+pointing the way to fruitful avenues of research. Second,a model with few parameters normally has more predictivepower outside the region of available experimental data.
+Although several published models (discussed below) de-
+scribe the experimental database for salt- and gas-bearingsolutions, they are all essentially empirical in nature, and
+hence they cannot be expected to extrapolate reliably. On
+the other hand, the predictive advantages of a simple modeloften come at the price of accuracy. It will be seen that, for
+certain ﬂuid P–T–x conditions, this is also the case for the
+model we present here.
+The procedure we follow begins with a model of quartz
+solubility in pure water, the next step being to account for
+the inﬂuence of salts and volatiles on the model parameters.Before presenting our model we review the earlier attemptsin the literature on which our model is based, ﬁrst for pure
+water and then for mixed gas-salt solutions. Our ﬁnal mod-
+el correctly reproduces trends in quartz solubility over awide range of conditions and ﬂuid compositions relevant
+to the Earth’s crust.
+2. MODELS OF QUARTZ SOLUBILITY IN PURE
+WATER
+Two diﬀerent approaches to the thermodynamic descrip-
+tion of aqueous species are currently employed in modernhydrothermal geochemistry: electrostatic models ( Fuoss,
+1958; Ryzhenko, 1981 ) and density models ( Anderson
+et al., 1991 ). Both approaches have been applied with some
+success to the solubility of quartz, as explained below.
+The ﬁrst approach takes account of electrostatic interac-
+tions between aqueous dissolved species and the surround-ing solvent (H
+2O) molecules. Within the framework of the
+well-known HKF model ( Helgeson et al., 1981 ), the solva-
+tion term of the chemical potential of ionic species is de-ﬁned by the Born equation ( Born Von, 1920; Helgeson
+and Kirkham, 1976 ):
+l
+o
+j;solv¼xj1
+e/C01/C18/C19
+; ð1Þ
+where erepresents the static dielectric permittivity of the
+solvent and xjis the absolute Born coeﬃcient of the jth
+aqueous species. For aqueous silica, Walther and Helgeson
+(1977) retrieved a value of xSiO2(aq) = 0.1291 /C2105cal0 0.1 0.2 0.3 0.4 0.5
+xNaCl00.20.40.60.8mSiO2/ mol·kg-11500 MPa
+1000
+MPa
+435 MPa
+200 MPa
+150 kbar700 °C
+Novgorodov, 1977
+Manning, 1994
+Newton & Manning, 2000
+Fig. 1. Experimental data on quartz solubility (expressed as SiO 2
+molality, mSiO2)i nH 2ONaCl solutions versus mole fraction of
+NaCl ( xNaCl) at 700 /C176C and on isobars between 150 and 1500 MPa.
+Points correspond to the experimental data. Lines are drawn to
+illustrate trends.1598 N.N. Akinﬁev, L.W. Diamond / Geochimica et Cosmochimica Acta 73 (2009) 1597–1608
+mol/C01[=0.5402 /C2105J mol/C01] from their regression of
+available experimental data on quartz solubility, based on
+the following equilibrium:
+SiO 2ðquartz Þ$SiO 2ðaqÞ; ð2Þ
+where the properties of aqueous silica, SiO 2(aq), do not de-
+pend on the explicit structure of the dissolved silica. These
+same data were later regressed with the revised HKF equa-
+tion of state (EoS) ( Tanger and Helgeson, 1988 ) to obtain
+the full set of state parameters for SiO 2(aq)(Shock et al.,
+1989). The resulting description indicates that, within the
+framework of the adopted EoS, the data are properly de-scribed within experimental error.
+The second major modelling approach, known as the den-
+sity model, is based on the empirical observations (tracedback to works of Franck (1961) andStyrikovich (1969) ) that
+the standard-state chemical potential of a solute is propor-
+tional to the decadic (base 10) logarithm of the density of
+pure water. Thus, the logarithm of the reaction constant ofinterest may be parameterized by an equation of the form
+logK¼AðTÞþBðTÞ/C1logq
+o
+H2O; ð3Þ
+where A(T) andB(T) are temperature-dependent polyno-
+mials, and log qo
+H2Ostands for the base-10 logarithm of the
+density of pure water in g/C1 cm/C03. Eq. (3)is independent of
+the choice of standard state because any choice made for
+Kis automatically incorporated in the proportionality coef-
+ﬁcients AandB. The physical reason for the correlation be-
+tween log Kand log qo
+H2Ois still unexplained, and so the
+density model remains physically less well-grounded than
+the electrostatic one. Nevertheless, its simplicity and the
+dependence of log Konly on temperature and qo
+H2Omake
+Eq.(3)ideal for thermodynamic calculation of chemical
+potentials of aqueous species at high T–Pconditions. Four-
+nier and Potter (1982) andManning (1994) regressed the
+available quartz solubility data according to the density
+model in terms of the dissolution reaction (2). For the
+remainder of this study we adopt the polynomials of Eq.
+(3)for log K¼logðmo
+SiO2ðaqÞÞgiven by Manning (1994) :
+AðTÞ¼4:2620/C05764 :2
+Tþ1:7513/C2106
+T2
+/C02:2869/C2108
+T3ð3aÞ
+BðTÞ¼2:8454/C01006 :9
+Tþ3:5689/C2105
+T2; ð3bÞ
+where Tis in K. These polynomials are simpler than those
+ofFournier and Potter (1982) and they accurately repro-
+duce the measured quartz solubilities over a much wider
+range in pressure and temperature, from 25 /C176C and
+0.1 MPa to 1000 /C176C and 1000 MPa.
+3. MODELS OF QUARTZ SOLUBILITY IN MIXED
+FLUIDS
+3.1. Electrostatic models for mixed ﬂuids
+The electrostatic approach has been successfully em-
+ployed to describe experimental data on SiO 2solubility inbinary mixtures of H 2O and non-polar gases ( Sommerfeld,
+1967; Novgorodov, 1975; Walther and Orville, 1983 ) in the
+studies of Schott and Dandurand (1987), Xie and Walther
+(1993) , and Akinﬁev and Zotov (1999) . The decrease in sol-
+ubility of the SiO 2solid phases in the presence of non-polar
+CO2in the ﬂuid is accounted for by reducing the dielectric
+permittivity of the mixture, emix, and by assigning a positive
+value to the Born parameter for SiO 2(aq). The predicted and
+experimental solubilities are in fair agreement over a geo-chemically important range of P–T–x
+gasconditions, i.e.
+up to 700 /C176C, 500 MPa and /C240.35 mole fraction of non-po-
+lar gas ( Fig. 10 inAkinﬁev and Zotov, 1999 ), but at more
+extreme conditions agreement is poor (e.g. at 800 /C176C and
+1000 MPa; Table 1). Nevertheless, this approach is attrac-
+tive because it does not require any additional empiricalparameters beyond those for the initial SiO
+2–H2O
+subsystem.
+Based on the above studies we have attempted to expand
+the electrostatic approach to the H 2O–salt systems. The
+guiding idea, suggested by Xie and Walther (1993) , was
+to account for the SiO 2salting-out eﬀect at high pressures
+by the presence of free ions in solution, which lower emix
+of the mixed ﬂuid ( Helgeson et al., 1981 ). On the other
+hand, at low pressures, where ions are mostly associated
+in ion pairs with high dipole moments, the presence of
+the salt should increase emixof the ﬂuid mixture and thereby
+enhance quartz solubility. Details of our computational
+procedure, which are similar to that of Xie and Walther
+(1993) and of Akinﬁev and Zotov (1999) , are not given here
+as this simple model was found to be incapable of explain-
+ing the maximum in SiO 2solubility vs. salt content at low
+pressures.
+3.2. Silica solvation in mixed ﬂuids
+The above obstacles have forced researchers to abandon
+predictive models for the time being in favour of more com-
+plex empirical approaches that aﬀord accurate interpola-
+tion of measured quartz solubilities in mixed aqueousﬂuids. The ﬁrst step in these approaches is to rewrite thequartz dissolution reaction with explicit regard to solvation:
+SiO
+2ðquartz ÞþnH2O$SiO 2/C1ðH2OÞnðaqÞ; ð4Þ
+where nis the solvation number of the aqueous silica com-
+plex. Abbreviating the aqueous silica complex to SiO 2(aq),
+the equilibrium constant for reaction (4)now becomes
+Table 1
+Comparison of experimental and predicted quartz solubilities in
+H2O–CO 2mixtures at 800 /C176C and 1000 MPa.
+xCO2mSiO2(mol/C1kg/C01
+H2O)
+Experimental(Newton and
+Manning, 2000 )‘‘Electrostatic ”
+model ( Akinﬁev
+and Zotov, 1999 )‘‘Density ”model
+(This study)
+0.185 0.594 0.419 0.676
+0.337 0.340 0.206 0.365
+0.499 0.209 0.068 0.152
+0.503 0.163 0.066 0.148
+0.676 0.112 0.013 0.036Computation of quartz solubility in H
+2O–salt–CO 2systems 1599
+logK¼log aSiO2ðaqÞ/C16/C17
+/C0nlogðaH2OÞ: ð5Þ
+Assuming ideal behaviour of the components as a ﬁrst
+approximation we set aSiO2ðaqÞ¼mSiO2ðaqÞand, ignoring the
+mole fraction of H 2O bound in the complex, we assume
+aH2O¼xH2O. Eq. (5)can now be rewritten for silica solubil-
+ity as
+log mSiO2ðaqÞ/C16/C17
+¼logKþnlogðxH2OÞ: ð6Þ
+This relation shows that a decrease in the mole fraction
+of H 2O in the ﬂuid will lower SiO 2solubility, qualitatively
+in accord with the observed salting-out eﬀect at high salt
+contents.
+Writing Eqs. (4)–(6) in this way to take account of the
+existence of SiO 2/C1(H2O)nmolecules in the aqueous environ-
+ment is justiﬁed by several experimental observations. In
+situ Raman spectroscopic measurements on silicic acid atconditions up to 800 /C176C at 425 MPa and up to 600 /C176Ca t
+820 MPa demonstrate a unique frequency of Si–OHstretching that matches the theoretically calculated fre-quency of an Si(OH)
+4molecule ( Zotov and Keppler,
+2002). Thus, the dominant form of dissolved silica up to
+the stated experimental conditions has the molecular stoi-chiometry Si(OH)
+4(i.e. with n= 2). This conclusion is cor-
+roborated by quantum chemical calculations on silicic acid
+in the gaseous and aqueous phases at ambient conditions
+(Rustad and Hay, 1995; Sefcik and Goddard, 2001 ) and
+by experiments on the stoichiometry of gaseous silica at
+high temperatures (1200 /C176C) and low H 2O pressures
+(0.01–0.1 MPa) ( Hasimoto, 1992 ). Above 560 MPa at
+700/C176C the Raman spectra of Zotov and Keppler (2002)
+indicate gradual polymerisation of dissolved silica, leading
+to mixed populations of Si(OH) 4monomers and H 6Si2O7
+dimers, for which ndecreases smoothly with PandT.
+3.3. Setchenow-type ﬁts for mixed ﬂuids
+To describe the salting-in eﬀect in relatively dilute salt
+solutions at low to moderate pressures an empirical ap-proach similar to the Setchenow-type relationship is usuallyemployed to ﬁt the experimental data:
+log
+mSiO2ðaqÞ
+mo
+SiO2ðaqÞ¼bmsalt : ð7Þ
+Here mSiO2ðaqÞandmo
+SiO2ðaqÞstand for silica solubilities in
+salt solution and in pure water, respectively, msaltis the
+molality of the salt and bis the salt-dependent constant
+known as the Setchenow coeﬃcient. Thus, the overall equa-
+tion for quartz solubility at a given T–Ppoint may be writ-
+ten as
+logmSiO2ðaqÞ¼log mo
+SiO2ðaqÞ/C16/C17
+þnlogðxH2OÞþbmsalt : ð8Þ
+Eq.(8)has been successfully exploited to ﬁt experimental
+data on quartz solubility in several studies. Walther and Or-
+ville (1983) treated H 2O–CO 2mixtures and Shmulovich et al.
+(2001, 2006) modelled H 2O–salt–CO 2solutions over a wide
+T–P range. Nevertheless, this approach suﬀers from draw-
+backs. According to the ﬁtting, the number of structurally
+bonded water molecules, n, varies irregularly with TandP,whereas in reality it should vary smoothly. Also, the Setche-
+now coeﬃcient is described by sets of polynomial functions
+that are individually valid over very restricted P–T–x condi-
+tions. So in practice both of these parameters are empirical
+and their form makes it diﬃcult to extrapolate the experi-
+mental trends to conditions outside the realm of the mea-sured data.
+3.4. Density models of mixed ﬂuids
+To enable calculation of quartz solubility in aqueous
+NaCl solutions Fournier (1983) modiﬁed the successful
+density model for quartz solubility in pure water. Fournier
+started from Eq. (6), subsequently supposing x
+H2Oto be
+proportional to the density of free water ,qf, i.e. water not
+tightly bound in hydration shells around the salt ions (e.g.Bockris and Reddy, 1998, p. 69 ). The expression for
+SiO
+2(aq)concentration in the saline solution thus becomes
+logmSiO2ðaqÞ¼log mo
+SiO2ðaqÞ/C16/C17
+þnlogqf
+qo
+H2O !
+;
+where qo
+H2Ois the density of pure H 2O and where
+qf¼qF1/C0hmNaCl
+55:51/C20/C21
+; ð9Þ
+in which qis solution density, Fstands for the weight frac-
+tion of H 2O in the solution, and hdenotes the average
+hydration number of the salt.
+Despite the fact that it describes SiO 2solubility in H 2O–
+NaCl solutions fairly well, the model of Fournier (1983)
+should be viewed as essentially empirical. We point out that
+the assumption that xH2Ois proportional to the density of
+freewater is not yet grounded in a clear physical explana-
+tion. Moreover, the hydration number, h, is presumably a
+complex function of P,TandxNaCl, but in the ﬁnal expres-
+sion (Eq. (9)) for log mSiO2ðaqÞgiven by Fournier (1983) the
+hydration number is set to zero.
+4. NEW DENSITY MODEL FOR MIXED FLUIDS
+Building on the model of Fournier (1983) we now take
+the generalized density approach and adapt it to mixed
+aqueous ﬂuids. In our new formulation we also start fromexpression (3), adopting the polynomials of Manning((3a), (3b) ) for the solubility of quartz in pure water. How-
+ever, in contrast to earlier studies, we assume that aqueoussilica has the stoichiometry of orthosilicic acid, H
+4SiO 4,i n
+solution, so the dissolution reaction is cast in the form of
+Eq.(4)with a constant value of n= 2 at all temperatures
+and pressures. Newton and Manning (2006) recently had
+success in modelling activities in the H 2O–NaCl–SiO 2sys-
+tem at elevated P–T using n=2 .
+The basic premise of our model is that silica solubility is
+mainly controlled by short-range interaction with ambientwater molecules, while the eﬀects of other dissolved aque-
+ous species are negligible. Thus, the value of m
+SiO2ðaqÞshall
+depend on the mean distance between water molecules inthe ﬂuid. Accordingly, in terms of the density model we
+write the master equation as1600 N.N. Akinﬁev, L.W. Diamond / Geochimica et Cosmochimica Acta 73 (2009) 1597–1608
+logmSiO2¼AðTÞþBðTÞ/C1logMH2O
+V/C3
+H2OþnlogxH2O: ð10Þ
+Here MH2O= 18.0152 g mol/C01is the molar mass of H 2O,
+xH2Oas above stands for the mole fraction of H 2O in the
+ﬂuid, A(T) andB(T) are polynomials (3) from Manning
+(1994) , and V/C3H
+2Odenotes a new parameter that we call
+theeﬀective partial molar volume of H 2O in the ﬂuid. We
+propose to calculate the latter from the following equation:
+Vmix¼xH2OV/C3
+H2OþX
+xsVs; ð11Þ
+where Vmixis the known molar volume of the ﬂuid (in
+cm3mol/C01), and xsand Vsdenote the mole fraction and
+intrinsic volume of the solute s, respectively. Fig. 2 illus-
+trates Eq. (11)and distinguishes the eﬀective and intrinsic
+molar volumes, as used here, from the more familiar partial
+and apparent molar volumes.
+For quartz dissolution in pure water, xH2O/C251 and
+V/C3
+H2O/C25VoH
+2O, thus Eq. (11) reverts to the initial form of
+Manning (1994) . For a binary mixture, xs¼1/C0xH2O,s o
+Eq.(10)becomes
+Vmix¼xH2OV/C3
+H2Oþð1/C0xH2OÞVs: ð12Þ
+The intrinsic volume of the solute, Vs, is therefore the only
+empirical parameter of the model, although in the discus-
+sion below we suggest that it may have deﬁnite physicalmeaning, and hence ultimately predictable values.
+Eqs. (10) and (12) were used to ﬁnd the best ﬁt for V
+sfor
+the binary mixtures H 2O–NaCl and H 2O–CO 2using avail-
+able experimental data on quartz solubility. Volumes of the
+mixtures, Vmix, at given T–P–x svalues were calculated
+according to the EoS of Anderko and Pitzer (1993) and
+ofDuan et al. (1995) for H 2O–NaCl and H 2O–CO 2, respec-
+tively. Figs. 3 and 4 indicate that the product xsVsis nearlylinearly dependent on the mole fraction of the solute, xs,
+although experimental data in the H 2O–CO 2binary are
+rather scattered. For the H 2O–NaCl subsystem, experimen-
+tal data with high xNaClwere assigned preferential weight in
+the ﬁtting procedure. It should be noted that the set of
+experimental data used in the ﬁtting spans a wide range
+of temperatures (400–800 /C176C) and pressures (200–
+1000 MPa).
+1820222426283032
+0 0.2 0.4 0.6 0.8 1xNaClH2O–NaCl
+500 °C
+500 MPa
+VH2Opartial
+effectiveEq. (11)   Vmix = xH2O·VH2O + xNaCl·VNaCl intrinsic
+*
+VH2O*VmixVNaClφ
+VH2OapparentφVNaClVNaClintrinsic
+partial
+apparentVm / cm3·mol–1
+Fig. 2. Example of how Eq. (11)is used to obtain the eﬀective molar volume of H 2O(V/C3
+H2O). Thick curve labelled Vmixshows the molar
+volume of H 2O–NaCl mixtures between xNaCl= 0 and xNaCl= 0.24 at 500 /C176C and 500 MPa, calculated with the Anderko and Pitzer (1993)
+EoS. The application of Eq. (11)is illustrated for a speciﬁc solution composition of xNaCl= 0.2 (open dot). Extrapolation of the line that joins
+the intrinsic molar volume of NaCl ( VNaCl intrinsic) with VmixatxNaCl= 0.2 yields the eﬀective partial molar volume of H 2O(V/C3H
+2O)a t
+xNaCl= 0. Geometric deﬁnitions of the corresponding partial and apparent molar volumes (not used in our model) are shown for comparison.
+Note that the thick Vmixcurve closely overlaps the long-dash–short-dash line that joins the apparent molar volumes.0 0.2 0.4 0.6 0.8
+xNaCl0102030xNaCl·VNaCl / cm3·mol-1Newton, Manning, 2000
+Shmulovich et al., 2006
+y= 30.8· xOversat.
+Fig. 3. Product of xNaCl/C1VNaClversus mole fraction of salt, xNaCl,
+generated from quartz solubility data in the binary H 2O–NaCl
+system. Symbols correspond to the experimental data used in the
+ﬁtting procedure, spanning the temperature and pressure regions
+from 400 to 800 /C176C and from 200 to 1000 MPa. Line corresponds
+to the retrieved intrinsic volume of the salt, VNaCl, equal to
+30.8 ± 1.3 (2r )c m3mol/C01. Details are given in the text.Computation of quartz solubility in H 2O–salt–CO 2systems 1601
+5. RESULTS AND DISCUSSION
+The slopes of the ﬁtted lines in Figs. 3 and 4 yield values
+at the 2r conﬁdence level of 30.8 ± 1.3 and
+29.9 ± 3.4 cm3mol/C01for the intrinsic volumes of NaCl
+and CO 2, respectively. These values were subsequently used
+with Eqs. (10) and (12) to calculate quartz solubility in
+H2O–NaCl and H 2O–CO 2ﬂuids. Figs. 5 and 6, plotted with
+linear concentration scales, illustrate the quality of the
+model description by comparison with the available exper-
+imental data. We note that two of the experiments reported
+byShmulovich et al. (2006) for H 2O–NaCl solutions at
+500/C176C (their runs 151 and 161) were inadvertently con-
+ducted under conditions in which halite was stable (basedon the P–T–x locus of the halite solidus according to Chou
+(1987) andKoster van Groos (1991) ). The two data there-
+fore do not represent quartz solubility in the reported bulkﬂuid composition and we have distinguished them accord-ingly (ﬁlled symbols) in Figs. 3 and 5. However, the two val-
+ues do seem to provide reasonable estimates of quartz
+solubility on the halite liquidus (projection of the ﬁlled sym-
+bols in Fig. 5 onto the dotted saturation curve).
+Overall it can be seen that the trends in the measure-
+ments are well reproduced by our model predictions, andthat the accuracy of the model is mostly within the experi-mental uncertainties, except at high pressures (at and above
+900 MPa) and high temperatures. Even at these extreme
+conditions the maximum deviation in absolute terms issmall, less than 0.1 molal. The empirical Setchenow-typeequations of Shmulovich et al. (2006) generally provide a
+more accurate description of their experiments, althoughthe diﬀerence in some of the CO
+2–H2O mixtures is minimal.
+In contrast to our model, which is based on one equationfor all P–T–x sconditions, the equations of Shmulovich
+et al. (2006) require nandbparameters (in Eq. (8)) that
+are speciﬁc to each P–T point and to each binary H 2O–salt
+ﬂuid system.0 0.2 0.4 0.6
+xCO2010203040xCO 2·VCO 2 / cm3·mol-1Novgorodov, 1975
+Walther, Orville, 1983Newton, Manning, 2000Shmulovich et al., 2006
+y= 29.9· x
+Fig. 4. Product of xCO2/C1VCO2versus mole fraction of CO 2(xCO2)
+generated from quartz solubility data in the binary H 2O–CO 2
+system. Symbols correspond to the experimental data used in the
+ﬁtting procedure, spanning temperature from 500 to 800 /C176C and
+pressure from 200 to 1000 MPa. Line corresponds to the retrieved
+intrinsic volume of CO 2,VCO2, equal to 29.9 ± 3.4 (2r )c m3mol/C01.
+Details are given in the text.0.050.100.150.20mSiO2 / mol·kg-1
+0.20.40.60.8mSiO2 / mol·kg-1
+0 0.2 0.4 0.60 0.2 0.4 0.60 0.2 0.4 0.6
+xNaCl0.40.81.21.6mSiO2 / mol·kg-1Shmulovich et al., 2006
+         200 MPa
+         500 MPa
+         900 MPa500 °CH2O-NaCl
+Newton, Manning, 2000         200 MPa
+         435 MPa
+         1000 MPa700 °C
+800 °CShmulovich et al., 2006         200 MPa
+         500 MPa
+         900 MPa
+Newton, Manning, 2000
+         1000 MPaOversat.Halite saturation
+Fig. 5. Quartz solubility in H 2O–NaCl ﬂuids at 500, 700 and
+800/C176C. Symbols indicate experimental data at the speciﬁed
+pressure. Small ﬁlled dots at xNaCl= 0 mark solubility in pure
+water according to Manning (1994) . Two ﬁlled data symbols at
+500/C176C denote experiments inadvertently conducted under condi-
+tions of halite oversaturation (cf. dotted halite saturation curve
+based on Chou (1987) andKoster Van Groos (1991) ). Dashed
+curves are Setchenow-type models of Shmulovich et al. (2006) .
+Continuous curves are predictions of our density model (Eqs. (10)
+and (12) ) with VNaCl= 30.8 cm3mol/C01.1602 N.N. Akinﬁev, L.W. Diamond / Geochimica et Cosmochimica Acta 73 (2009) 1597–1608
+Figs. 5 and 6 show that the presence of CO 2in the ﬂuid
+consistently reduces SiO 2solubility, whereas the presence of
+NaCl may cause either salting-in or salting-out, as men-
+tioned above. Speciﬁcally, quartz solubility is most mark-
+edly enhanced by the presence of NaCl under conditionswhere pure water has low density (200 MPa isobars inFig. 5). This eﬀect can be rationalised in terms of the basic
+premise of our model: the behaviour of aqueous silica isgoverned mainly by its short-range interaction with ambi-ent water molecules. At low water densities, addition of
+the salt causes a noticeable contraction of the ﬂuid volume
+(Anderko and Pitzer, 1993 ), reducing the mean distance be-
+tween interacting molecules, enhancing hydration andthereby increasing SiO
+2solubility. This behaviour is there-
+fore similar to the eﬀect of isothermally increasing pressurein pure water, as shown by the increased solubilities for the435, 500, 900 and 1000 MPa isobars in Fig. 5. In contrast to
+the low density region, addition of NaCl at high water den-sities tends to expand the molar volume of the binary mix-ture ( Anderko and Pitzer, 1993 ; e.g. see trend of V
+mixcurve
+inFig. 2), thereby increasing the average distance between
+water molecules and decreasing SiO 2solubility. The vari-
+able inﬂuence of NaCl on solution volume is attributableto its properties as an electrolyte, i.e. to its variable degree
+of dissociation and hydration as a function of P,Tand con-
+centration. It therefore follows that addition of CO
+2, which
+is essentially a non-electrolyte, always tends to expand theﬂuid volume, consequently diminishing hydration and low-
+ering SiO
+2solubility.
+The empirical parameters of our model—the intrinsic
+volumes of the solutes NaCl and CO 2—can be interpreted
+as having deﬁnite physical meaning. It is notable that theretrieved value of V
+NaCl= 30.8 cm3mol/C01is very close to
+the molar volume of undercooled NaCl melt,30.2 cm
+3mol/C01, given in Morachevsky (1971) . Also the re-
+trieved value of VCO2= 29.9 cm3mol/C01is close to the ex-
+cluded volume of CO 2,bCO2= 29.7 cm3mol/C01, which
+appears in the family of Redlich–Kwong–Soave cubicEoS ( Poling et al., 2001 ). This close similarity in values sug-
+gests that the intrinsic volume we have deﬁned may corre-
+spond to an irreducible volume for the component
+(perhaps equivalent to the sum of volumes of the major spe-cies) in solution. In the case of CO
+2, which dissociates to
+only a small extent, this analogy seems plausible. For NaCl,however, which is known to exhibit a huge range in its de-gree of dissociation, a constant excluded volume for all P–
+T–xconditions is harder to imagine. Again, it may repre-
+sent the sum of volumes of all NaCl species in solution.Whatever the ultimate explanation of the physical signiﬁ-cance of the intrinsic volume, the residual volume of the
+solution (which we have termed the eﬀective partial volume
+of H
+2O,V/C3
+H2O) seems to represent the inﬂuence of H 2O mol-
+ecules that are able to interact with aqueous silica in the
+same way as they do in the H 2O–SiO 2system. From this
+point of view, our V/C3
+H2Ois analogous to the ‘‘free water ”
+originally sought by Fournier (1983) in the density model
+for H 2O–NaCl solutions.
+In view of the close similarity between intrinsic volumes
+and excluded volumes pointed out above, we suggest that,
+in lieu of other experimental data, ﬁrst-order estimates of
+intrinsic volumes of salts may be obtained from volumetric
+data on molten salts. Similarly, the intrinsic volumes ofgases may be estimated from the bparameters used in cubic
+EoS for volatiles.
+To illustrate this approach for a diﬀerent system we have
+calculated quartz solubility in H
+2O–KCl solutions. A valueNewton, Manning, 20000.050.100.150.20mSiO2 / mol·kg-1
+0.20.40.6mSiO2 / mol·kg-1
+0 0.2 0.4 0.60 0.2 0.4 0.60 0.2 0.4 0.6
+xCO20.51.01.5mSiO2 / mol·kg-1600 °C
+700 °C
+800 °CShmulovich et al., 2006Novgorodov, 1975
+ 300 MPa
+ 500 MPaWalther, Orville, 1983
+200 MPa
+   1000 MPaH2O-CO2
+     200 MPa
+     500 MPa
+     900 MPa
+Fig. 6. Quartz solubility in H 2O–CO 2ﬂuids at 600, 700 and 800 /C176C.
+Symbols indicate experimental data at the speciﬁed pressure. Filled
+dots at xCO2= 0 mark solubility in pure water according to
+Manning (1994) . Dashed curves are Setchenow-type models of
+Shmulovich et al. (2006) . Continuous curves are predictions of our
+density model (Eqs. (10) and (12) ) with VCO2= 29.9 cm3mol/C01.Computation of quartz solubility in H 2O–salt–CO 2systems 1603
+ofVKCl= 45.5 cm3mol/C01was assumed according to the
+volume of the molten salt given in Morachevsky (1971) .
+Volumetric properties of the mixture were calculated using
+the extension of the Duan et al. (1995) EoS given by Bakker
+et al. (1996) . The results are only semi-quantitative ( Fig. 7)
+but the qualitative trends of the few experimental data arereproduced by the model.
+Fig. 8 illustrates how our new model predicts the inﬂu-
+ence of diﬀerent solutes on quartz solubility in a ﬂuid ofmoderate density. It is obvious that, at any given T–P–x
+spoint, KCl causes the strongest salting-in eﬀect at low xs.
+This result is corroborated by the experimental data ofAnderson and Burnham (1967) and Shmulovich et al.
+(2006) .
+Our approach may be easily applied to mixed ﬂuid sys-
+tems. For instance, for the ternary H
+2O–NaCl–CO 2system,
+Eq.(11)is written as
+xH2OV/C3
+H2O¼Vmix/C0xNaClVNaCl/C0xCO2VCO2: ð13Þ
+Adopting the previously retrieved values of VNaCl=
+30.8 cm3mol/C01andVCO2= 29.9 cm3mol/C01and using the
+Duan et al. (1995) EoS for Vmixof the ternary system, val-
+ues of mSiO2ðaqÞcan be calculated directly from master Eq.
+(10).Fig. 9 shows that the predicted values of mSiO2ðaqÞare
+in fair concordance with the experimental data at 800 /C176C
+and 500 MPa, although the experimental data are in fact
+highly scattered, precluding detailed comparison. It shouldbe noted that the mole fractions of NaCl and CO
+2in the
+ﬂuid each cover relatively wide ranges from 0 to 0.3.
+The predictive success of the proposed model depends
+strongly on the reliability of the EoS employed for the ﬂuid
+mixtures. It is to be emphasized that the values retrieved in
+this study for the intrinsic volume parameters speciﬁcallydepend on the ﬂuid densities generated by the Anderko
+and Pitzer (1993) andDuan et al. (1995) EoS. Both these
+EoS are strictly applicable only to pressures up to500 MPa. Although their extrapolation to higher pressures
+is generally well behaved, there is a lack of experimental
+data to test the accuracy of the extrapolations. The ten-dency of our model to overestimate SiO
+2solubility at pres-
+sures above 600 MPa may be due to a tendency of the EoS
+to underestimate ﬂuid volumes at extreme pressures. At
+700/C176C and 1500 MPa, for example, the EoS predicts the
+volume of pure water to be 18.46 cm3mol/C01, compared to
+17.15 cm3mol/C01according to the equation for pure water
+byWagner and Pruß (2002) . Similarly, some of the discrep-
+ancies between the experimental data and the model
+description for the H 2O–KCl system ( Fig. 7 ) may be caused
+by the approximate nature of the employed EoS. In addi-
+tion, the reliability of the Anderko and Pitzer (1993) EoS
+for H 2O–NaCl is limited at low temperatures where NaCl
+is predominantly dissociated. Nevertheless, as can be seenfrom Fig. 10 , our model describes quartz solubilities quite
+well at relatively low temperatures (300–500 /C176C) and pres-
+sures (20–50 MPa), where the Anderko and Pitzer (1993)
+EoS is still applicable.
+As the Anderko and Pitzer (1993) EoS cannot be applied
+at temperatures below 320 /C176C, another EoS must be used
+for low temperature predictions. Table 2 shows a compari-
+son between the few experimental data on quartz solubility
+in H
+2O–NaCl solutions at low temperatures and the model
+predictions based on the EoS by Archer (1992) , which is va-
+lid up to 320 /C176C. Although a systematic shift could be ex-
+pected owing to the use of another EoS, the modelcontinues the same trend visible at somewhat higher tem-
+peratures ( Fig. 10 ): the solubilities tend to be slightly under-
+estimated but the correct pressure eﬀects on salting-in and
+salting-out are reproduced.
+While there are numerous studies of alkali-complexing
+of aqueous silica (e.g. Anderson and Burnham, 1967;0 0.1 0.2 0.3 0.4 0.5 0.6
+xs0.040.080.12mSiO2 / mol·kg-1
+KCl
+NaCl
+CO2500 °C   200 MPa
+Fig. 8. Predicted quartz solubilities, mSiO2, versus mole fraction of
+the solute, xs, for H 2O–KCl, H 2O–NaCl, and H 2O–CO 2ﬂuids at
+500/C176C and 200 MPa.0 0.1 0.2 0.3 0.4 0.5 0.6
+xKCl0.20.40.60.81.01.2mSiO2 / mol·kg-1H2O-KCl
+800 °C   500 MPa
+Fig. 7. Quartz solubility in H 2O–KCl ﬂuid at 800 /C176C and 500 MPa.
+Open symbols indicate experimental data of Shmulovich et al.
+(2006) . Filled dot at xCO2= 0 marks solubility in pure water
+according to Manning (1994) . Line corresponds to the model
+predictions (Eqs. (10) and (12) ) with VKCl= 45.5 cm3mol/C01.1604 N.N. Akinﬁev, L.W. Diamond / Geochimica et Cosmochimica Acta 73 (2009) 1597–1608
+Anderson and Burnham, 1983; Walther and Orville, 1983 ),
+we have not invoked such complexing to model quartz sol-
+ubility within the CO 2–H2O–NaCl system in the P–T–x
+range under consideration. This is not to say that such com-plexing is unimportant. Indeed, its future incorporationinto our model may lead to improved accuracy. Neverthe-
+less, we have found that the maxima in solubility that occur
+as a function of aqueous chloride concentration under cer-tain isobaric, isothermal conditions (e.g. Figs. 5, 7 and 8)
+are readily explained by the density of the solvent water un-der those conditions, without recourse to alkali-complexa-tion. This contrasts with the solubility behaviour of
+wollastonite and corundum in chloride solutions ( Newton
+and Manning, 2006 ). These minerals display solubility max-
+ima in NaCl solutions at 800 /C176C and 1000 MPa, which
+Newton and Manning (2006) showed unequivocally to be
+due to complexing.
+We reiterate that the accuracy of our density model is
+only slightly inferior to the empirical regressions that exper-imentalists have used to interpolate their measurements of
+quartz solubility. Presumably the accuracy of master Eq.(10)could be improved by substituting the mole fraction
+of H
+2O,xH2O, by its activity, aH2O.Fig. 11 illustrates this
+for H 2O–NaCl mixtures at 800 /C176C and 1000 MPa. Applica-
+tion to Eq. (10) of the activity model of Aranovich and
+Newton (1996) , which invokes complete dissociation of
+NaCl and ideal mixing of the resulting three components(H
+2O, Na+and Cl/C0), leads to signiﬁcant underestimation
+of the experimental solubilities (dashed curve in Fig. 11).
+In contrast, assuming 50% association of NaCl and idealmixing yields a good ﬁt to the data (thin continuous curveinFig. 11 ). However, exactly the same good ﬁt results if we
+assume complete dissociation and ideal mixing according toAranovich and Newton (1996) , plus a new arbitrary value
+ofn= 1.7. These example calculations demonstrate that
+there is scope for improving the accuracy of our model,but at present it is not clear how to apportion the correc-tions realistically between the ﬂuid volume, the activity ofH
+2O and the number of bonded H 2O molecules, n. Molec-
+ular modelling suggests that the speciation of aqueousNaCl at elevated conditions is a sensitive function of P, T
+and NaCl concentration (e.g. Sherman and Collings,
+2002; Bondarenko et al., 2006 ). It therefore appears overly
+simplistic to assign a ﬁxed degree of association or a ﬁxedvalue of nto a wide range of conditions. Evans (2007) re-
+cently described the eﬀect of chloride solutions on quartz00.20.40.6mSiO2  / mol.kg-1H2O-CO2-NaCl
+800 °C 
+xNaClxCO2
+xH2O= 0.70.3 0.2
+0.1 0.2 0.30.1 0
+0Eq. 8, Shmulovich et al., 2006Shmulovich et al., 2006
+Eq. 9, This study500 MPa
+Fig. 9. Quartz solubility in ternary H 2O–CO 2–NaCl ﬂuids at
+800/C176C and 500 MPa with xH2O= 0.7. The values of xNaCl and
+xCO2vary inversely, their sum being equal to 0.3. Symbols indicate
+experimental data. Dashed curve is Setchenow-type model of
+Shmulovich et al. (2006) . Continuous curve is prediction of our
+density model (Eqs. (10) and (13) ) with VCO2= 29.9 cm3mol/C01and
+VNaCl= 30.8 cm3mol/C01.
+Table 2
+Comparison of quartz solubilities calculated in this study and experimental values in H 2O–NaCl solutions at temperatures below 320 /C176C.
+Archer’s (1992) EoS was used to predict molar volumes of the mixtures for our Eq. (12).
+T(/C176C) P(MPa) mNaCl
+(mol/C1kg/C01
+H2O)mSiO2(mol/C1kg/C01
+H2O)
+experimentalSource ofexperimental datam
+SiO2(mol/C1kg/C01
+H2O)
+calculated
+200 100 0.51 0.00537 Hemley et al. (1980) 0.00459
+200 100 4.40 0.00372 0.00438
+300 100 0.51 0.01479 0.01387
+300 100 4.40 0.01318 0.01381
+250 100 1.56 0.01175 Ganeyev (1975) 0.00827
+250 100 3.205 0.01096 0.00816
+250 100 4.99 0.00871 0.00797
+300 100 1.56 0.01862 0.01399
+300 100 3.205 0.01698 0.01395
+300 100 4.99 0.01514 0.01371
+280 6.3 0.17 0.00960 Kitahara (1960) 0.00886
+300 8.7 0.17 0.01044 0.01027
+320 11.3 0.17 0.01094 0.01156
+280 6.1 1.29 0.01057 0.00934
+300 8.0 1.29 0.01183 0.01114
+320 10.3 1.29 0.01595 0.01317Computation of quartz solubility in H 2O–salt–CO 2systems 1605
+solubility by ﬁtting the degree of association and of alkali–
+silica complexing to an activity model, with nﬁxed at 3.
+However, this multiparametric approach (two ﬁt parame-
+ters for each binary system at each P–Tpoint) leads to pre-
+dictions of similar accuracy to our simple model. Even the
+poorer performance at very high and very low pressures is
+common to both models.
+Further eﬀorts to improve the accuracy of our model
+may have to be tied to additional solubility experiments.The available experimental measurements are often quitescattered, and even beyond this scatter, the experimental
+methods themselves may be subject to systematic uncertain-
+ties. The required degree of modelling accuracy is also anissue for consideration, because the variations in quartz sol-
+ubility as a function of solute concentration at ﬁxed Tand
+Pare simply not that great. Where the solute is NaCl (the
+most common electrolyte in aqueous solutions in theEarth’s crust), quartz solubility varies by signiﬁcantly less
+than an order of magnitude (<1 molal) over most composi-tions prevalent in nature. Solutions containing CO
+2show
+greater variations in silica concentrations, but for these sys-
+tems the experimental measurements are the most scattered.
+Our model should be rigorously tested for a wider range
+of electrolytes on the basis of reliable experimental data onﬂuid densities. Nevertheless, it already seems clear that, be-
+sides reproducing available experimental solubilities withgood accuracy, our model is able to predict trends in quartz
+solubility in ﬂuid mixtures over an extremely wide range of
+T–P–x
+sconditions. This is clearly because the model has
+only one adjustable parameter per solute, and because thatparameter, which we equate with the intrinsic volume,
+seems to have real physical meaning.
+6. COMPUTER CODE
+To facilitate calculation of quartz solubility in CO
+2–
+H2O–NaCl–KCl ﬂuids at T> 320 /C176C, the new model
+(Eqs. (10) and (11) ) has been coded into the EoS of Ander-
+ko and Pitzer (1993) andDuan et al. (1995) . The numerical
+versions of these EoS are as corrected and computationallyexecuted by Bakker (2003) . The resulting programme pack-
+age, named LonerAP, is maintained by Ronald Bakker and0
+xNaCl0.2 0.40.4
+0.60.81.21.6mSiO2 / mol·kg-1
+800 °C, 1000 MPaH O-NaCl2
+Eq. 9 This study
+Eq. 9 + 50% ass. + ideal mix
+or Eq. 9 + 0% ass. + n  = 1.7
+Eq. 9 +    H2O (A&N 1996)Newton & Manning, 2000
+Fig. 11. Performance of simple modiﬁcations of our model in
+predicting quartz solubility in H 2O–NaCl mixtures at 800 /C176C and
+1000 MPa. Filled dot at xNaCl= 0: quartz solubility in pure water
+according to Manning (1994) . Thick continuous curve: our Eq. (10)
+without modiﬁcation. Dashed curve: our Eq. (10)plus the activity
+model of Aranovich and Newton (1996) , which assumes complete
+dissociation of NaCl and ideal mixing. Thin continuous curve: ourEq.(10)plus 50% association of NaCl plus ideal mixing. The same
+thin continuous curve is obtained from Eq. (10) plus the fully
+dissociated activity model of Aranovich and Newton (1996) plus
+the assumption that n= 1.7.30 20 1001234
+mNaCl/ mol·kg-10.0150.0200.025mSiO2 / mol·kg-1Saccocia, Seyfried,1990
+Fournier et al., 1982Xie, Walther, 1993
+350 °C    50 MPaa
+mSiO2 / mol·kg-1
+Pressure / MPa0.0100.0150.020 mNaCl = 0mNaCl = 4
+350 °Cb
+mSiO2 / mol·kg-1
+300 400 500
+Temperature / ºC 0.0100.0200.030
+mNaCl = 0.83mNaCl = 1.8650 MPac50
+Fig. 10. Quartz solubility in H 2O–NaCl ﬂuids in the relatively low
+temperature, low density range as a function of (a) NaCl molality
+at 350 /C176C, 50 MPa, (b) pressure at 350 /C176C and NaCl molalities of 0
+and 4 mol /C1kg/C01
+H2O, and (c) temperature at constant pressure of
+50 MPa for two NaCl molalities of 0.83 and 1.86 mol /C1kg/C01
+H2O.
+Symbols indicate experimental data at the speciﬁed temperature.Lines correspond to the model predictions (Eqs. (10) and (12) )
+using V
+NaCl= 30.8 cm3mol/C01and using the Anderko and Pitzer
+(1993) EoS for the H 2O–NaCl binary. (See above-mentioned
+reference for further information).1606 N.N. Akinﬁev, L.W. Diamond / Geochimica et Cosmochimica Acta 73 (2009) 1597–1608
+may be downloaded free of charge from the following
+website: http://ﬂuids.unileoben.ac.at/Computer.html .
+ACKNOWLEDGMENTS
+This work was supported by Russian Foundation for Basic Re-
+search grant (05-05-66811) and by Swiss National Science Founda-
+tion grant 200020–111834 to L.W. Diamond. The authors are very
+grateful to Kirill Shmulovich for fruitful discussions and for pro-viding us with pre-publication experimental results on quartz solu-bility. We are also indebted to Ronald Bakker for the opportunity
+to use his package Fluids (Bakker, 2003 ) for computation of the
+volumetric properties of mixed ﬂuids. We thank Greg Anderson,
+Craig Manning and an anonymous journal reviewer for their care-ful and insightful reviews of the manuscript.
+REFERENCES
+Akinﬁev N. and Zotov A. (1999) Thermodynamic description of
+equilibria in mixed ﬂuids (H
+2O-non polar gas) over a wide
+range of temperature (25 to 700 /C176C) and pressure (1 to 5000
+bars). Geochim. Cosmochim. Acta 63, 2025–2041.
+Anderko A. and Pitzer K. S. (1993) Equation-of-state representation
+of phase equilibria and volumetric properties of the system NaCl–H
+2O above 573 K. Geochim. Cosmochim. Acta 57, 1680–1687.
+Anderson G. M. and Burnham C. W. (1967) Reaction of quartz
+and corundum with aqueous chloride and hydroxide solutionsat high temperatures and pressures. Am. J. Sci. 265, 12–27.
+Anderson G. M. and Burnham C. W. (1983) Feldspar solubility
+and the transport of aluminum under metamorphic conditions.Am. J. Sci. 283-A , 283–297.
+Anderson G. M., Castet S., Schott J. and Mesmer R. E. (1991) The
+density model for estimation of thermodynamic parameters of
+reactions at high temperature and pressure. Geochim. Cosmo-
+chim. Acta 55, 1769–1779.
+Aranovich L. Y. and Newton R. C. (1996) H
+2O activity in
+concentrated NaCl solutions at high pressures and tempera-tures measured by the brucite-periclase equilibrium. Contrib.
+Mineral. Petrol. 125, 200–212.
+Archer D. G. (1992) Thermodynamic properties of the NaCl +
+H
+2O system II. Thermodynamic properties of NaCl(aq),
+NaCl/C12H 2O(cr), and phase equilibria. J. Phys. Chem. Ref. Data
+21, 793–829.
+Bakker R. J. (2003) Package FLUIDS 1. Computer programs for
+analysis of ﬂuid inclusion data and for modelling bulk ﬂuid
+properties. Chem. Geol. 194, 3–23.
+Bakker R. J., Dubessy J. and Cathelineau M. (1996) Improvements
+in clathrate modeling. I: The H 2O-CO 2system with various
+salts. Geochim. Cosmochim. Acta 60, 1657–1681.
+Bockris J. O. M. and Reddy A. K. N. (1998) Modern Electro-
+chemistry 1: Ionics , Second ed. Plenum, New York, p. 769.
+Bondarenko G. V., Gorbaty Y. E., Okhulkov A. V. and Kalinichev
+A. G. (2006) Structure and hydrogen bonding in liquid andsupercritical aqueous NaCl solutions at a pressure of 1000 barand temperatures up to 500 degrees C: a comprehensive
+experimental and computational study. J. Phys. Chem. A
+110(11), 4042–4052.
+Born Von M. (1920) Volumen und Hydratationswarme der Ionen.
+Zeitschr. Physik 1, 45–48.
+Chou I.-M. (1987) Phase relations in the system NaCl–KCl–H
+2O.
+III: Solubilities of halite in vapor-saturated liquids above
+445/C176C and redetermination of phase equilibrium properties in
+the system NaCl-H 2O to 1000 /C176C and 1500 bars. Geochim.
+Cosmochim. Acta 51, 1965–1975.Duan Z., Mø ller N. and Weare J. H. (1995) Equation of state for
+the NaCl–H 2O–CO 2system: prediction of phase equilibria and
+volumetric properties. Geochim. Cosmochim. Acta 59, 2869–
+2882.
+Evans K. (2007) Quartz solubility in salt-bearing solutions at
+pressures to 1 GPa and temperatures to 900 /C176C.Geoﬂuids 7,
+451–467.
+Fournier R. O. (1983) A method of calculating quartz solubilities in
+aqueous sodium chloride solutions. Geochim. Cosmochim. Acta
+47, 579–586.
+Fournier R. O. and Potter, II, R. W. (1982) An equation
+correlating the solubility of quartz in water from 25 /C176Ct o
+900/C176C at pressures up to 10,000 bars. Geochim. Cosmochim.
+Acta 46, 1969–1973.
+Fournier R. O., Rosenbauer R. J. and Bischoﬀ J. L. (1982) The
+solubility of quartz in aqueous sodium chloride solution at350/C176C and 180 to 500 bars. Geochim. Cosmochim. Acta 46,
+1975–1978.
+Franck E. U. (1961) U ¨berkritisches Wasser als elektrolytisches
+Lo¨sungsmittel. Angew. Chem. 73, 309–322.
+Fuoss R. M. (1958) Ionic association. III. The equilibrium between
+ion pairs and free ions. Am. Chem. Soc. J. 80, 5059–5061.
+Ganeyev I. G. (1975) Solubility and crystallization of silica in
+chloride. Doklady Academii Nauk SSSR 224, 248–250.
+Hasimoto A. (1992) The eﬀect of H
+2O gas on volatilities of planet-
+forming major elements: I. Experimental determination of
+thermodynamic properties of Ca-, Al-, and Si-hydroxide gas
+molecules and its application to solar nebula. Geochim.
+Cosmochim. Acta 56, 511–532.
+Helgeson H. C. and Kirkham D. H. (1976) Theoretical predication
+of the thermodynamic properties of aqueous electrolytes at highpressures and temperatures. III. Equation of state for aqueousspecies at inﬁnite dilution. Am. J. Sci. 276, 97–240.
+Helgeson H. C., Kirkham D. H. and Flowers G. C. (1981)
+Theoretical prediction of the thermodynamic behavior ofaqueous electrolytes at high pressures and temperatures. IV.Calculation of activity coeﬃcients, osmotic coeﬃcients and
+apparent molal and standard and relative molal properties to
+600 C and 5 kb. Am. J. Sci. 281, 1249–1516.
+Hemley J. J., Montoya J. W., Marinenko J. W. and Luce R. W.
+(1980) Equilibria in the system Al
+2O3–SiO 2–H2O and some
+general implications for alteration-NOT/mineralization pro-cesses. Econ. Geol. 75, 210–228.
+Kennedy G. C. (1950) A portion of the system silica-water. Econ.
+Geol. 45, 629–653.
+Khitarov N. I. (1956) The 400 /C176C isotherm for the system H
+2O–
+SiO 2.Am. J. Sci. 260, 501–521.
+Kitahara S. (1960) The solubility of quartz in water at high
+temperatures and high pressures. Rev. Phys. Chem. Jpn. 30,
+109–114.
+Koster van Groos A. F. (1991) Diﬀerential thermal analysis of the
+liquidus relations in the system NaCl–H 2O to 6 kbar. Geochim.
+Cosmochim. Acta 55, 2811–2817.
+Manning C. E. (1994) The solubility of quartz in the lower crust
+and upper mantle. Geochim. Cosmochim. Acta 58, 4831–4839.
+Morachevsky A. G. (1971) Handbook on the melt salts V. 1.
+Electroconductivity, density and viscosity of individual meltsalts. Leningrad. Khimiya Publishers. 168 p (in Russian).
+Morey G. W. and Hesselgesser J. M. (1951) The solubility of quartz
+and some other substances in superheated steam at highpressures. Am. Soc. Mech. Eng. Trans. 73, 864–875.
+Newton R. C. and Manning C. E. (2000) Quartz solubility in H
+2O–
+NaCl and H 2O–CO 2solutions at deep crust-upper mantle
+pressures and temperatures: 2–15 kbar and 500–900 /C176C.Geo-
+chim. Cosmochim. Acta 64, 2993–3005.Computation of quartz solubility in H 2O–salt–CO 2systems 1607
+Newton R. C. and Manning C. E. (2006) Solubilities of corundum,
+wollastonite and quartz in H 2O–NaCl solutions at 800 /C176Ca n d
+10 kbar: Interaction of simple minerals with brines at high pressure
+and temperature. Geochim. Cosmochim. Acta 70, 5571–5582.
+Novgorodov P. G. (1975) Quartz solubility in the H 2O–CO 2
+mixture at 700 /C176C and 3 and 5 kbar pressures. Geokhimiya N 10,
+1484–1489 (in Russian).
+Novgorodov P. G. (1977) On the solubility of quartz in
+H2O+C O 2and H 2O + NaCl at 700 /C176C and 1.5 kb pressure.
+Geochem. Int. 14(4), 191–193.
+Poling B., Prausnitz J. M. and O’Connell J. P. (2001) The
+Properties of Gases and Liquids , ﬁfth ed. McGraw-Hill, New
+York.
+Rustad J. R. and Hay B. P. (1995) A molecular dynamics study of
+solvated orthosilicic acid and orthosilicate anion using param-
+eterized potentials. Geochim. Cosmochim. Acta 59, 1251–1257.
+Ryzhenko B. N. (1981) Thermodynamics of Equilibria in Hydro-
+thermal Solutions . Nauka Publishers, Moscow (in Russian).
+Saccocia P. J. and Seyfried Jr., W. E. (1990) Talc-quartz equilibria
+and the stability of magnesium chloride complexes in NaCl–
+MgCl 2solutions at 300, 350, and 400 /C176C, 500 bars. Geochim.
+Cosmochim. Acta 54, 3283–3294.
+Schott J., Dandurand J. L. (1987) Prediction of the thermodynamic
+behavior of aqueous silica in aqueous complex solutions atvarious temperatures. In Chemical Transport in Metasomatic
+Processes (ed. H. C. Helgeson), pp. 733–754.
+Sefcik J. and Goddard, III, W. A. (2001) Thermochemistry of
+silicic acid deprotonation: comparison of gas-phase andsolvated DFT calculations to experiment. Geochim. Cosmochim.
+Acta 65, 4435–4443.
+Shmulovich K. I., Graham C. M. and Yardley B. W. D. (2001)
+Quartz, albite and diopside solubilities in H
+2O–NaCl and H 2O–
+CO2ﬂuids at 0.5–0.9 GPa. Contrib. Mineral. Petrol. 141, 95–108.
+Shmulovich K. I., Yardley B. W. D. and Graham C. M. (2006) The
+solubility of quartz in crustal ﬂuids: experiments and generalequations for salt solutions and H
+2O–CO 2mixtures at 400–
+800/C176C and 0.1–0.9 GPa. Geoﬂuids 6, 154–167.Sherman D. M. and Collings M. D. (2002) Ion association in
+concentrated NaCl brines from ambient to supercritical condi-tions: results from classical molecular dynamics simulations.Geochem. Trans. 3(11), 102–107.
+Shock E. L., Helgeson H. C. and Sverjensky D. A. (1989)
+Calculation of the thermodynamic and transport properties ofaqueous species at high pressures and temperatures: standard
+partial molal properties of inorganic neutral species. Geochim.
+Cosmochim. Acta 53, 2157–2183.
+Sommerfeld R. A. (1967) Quartz solution reaction: 400–500 /C176C,
+1000 bars. J. Geophys. Res. 72, 4253–4257.
+Styrikovich M. A. (1969) Vapor solutions. Vestn. Akad. Nauk
+SSSR .39(12), 70–77 (in Russian).
+Tanger J. C. and Helgeson H. C. (1988) Calculation of the
+thermodynamic and transport properties of aqueous species athigh pressures and temperatures: revised equations of state for
+standard partial molal properties of ions and electrolytes. Am.
+J. Sci. 288, 19–98.
+Wagner W. and Pruß A. (2002) The IAPWS formulation 1995 for
+the thermodynamic properties of ordinary water substance forgeneral and scientiﬁc use. J. Phys. Chem. Ref. Data 31, 387–535.
+Walther J. V. and Helgeson H. C. (1977) Calculation of the
+thermodynamic properties of aqueous silica and the solubilityof quartz and its polymorphs at high pressures and tempera-tures. Am. J. Sci. 277, 1315–1351.
+Walther J. V. and Orville P. M. (1983) The extraction-quench
+technique for determination of the thermodynamic propertiesof solute complexes: application to quartz solubility in ﬂuidmixtures. Am. Mineral. 68, 731–741.
+Xie Z. X. and Walther J. V. (1993) Quartz solubilities in NaCl
+solutions with and without wollastonite at elevated tempera-tures and pressures. Geochim. Cosmochim. Acta 57, 1947–1955.
+Zotov N. and Keppler H. (2002) Silica speciation in aqueous ﬂuids
+at high pressures and temperatures. Chem. Geol. 184, 71–82.
+Associate editor: Zhenhao Duan1608 N.N. Akinﬁev, L.W. Diamond / Geochimica et Cosmochimica Acta 73 (2009) 1597–1608

@@ -1,0 +1,435 @@
+Electron-De ﬁcient N‑Alkyloyl Derivatives of Thieno[3,4 ‑c]pyrrole-4,6-
+dione Yield E ﬃcient Polymer Solar Cells with Open-Circuit Voltages
+>1V
+Julien Warnan,†Cle ́ment Cabanetos,†Romain Bude,†Abdulrahman El Labban,†Liang Li,‡
+and Pierre M. Beaujuge *,†
+†Physical Sciences and Engineering Division,‡Imaging and Characterization Core Laboratory, King Abdullah University of Science
+and Technology (KAUST), Thuwal 23955-6900, Saudi Arabia
+*SSupporting Information
+ABSTRACT: Poly(benzo[1,2-b:4,5-b ′]dithiophene −thieno-
+[3,4- c]pyrrole-4,6-dione) (PBDTTPD) polymer donors yield
+some of the highest open-circuit voltages ( VOC, ca. 0.9 V) and
+ﬁll factors (FF, ca. 70%) in conventional bulk-heterojunction
+(BHJ) solar cells with PCBM acceptors. Recent work hasshown that the incorporation of ring substituents into the sidechains of the BDT motifs in PBDTTPD can induce subtlevariations in material properties, resulting in an increase of theBHJ device V
+OCto∼1 V. In this contribution, we report on the synthesis of N-alkyloyl-substituted TPD motifs (TPD(CO)) and
+show that the electron-de ﬁcient motifs can further lower both the polymer LUMO and HOMO levels, yielding device VOC>1V
+(up to ca. 1.1 V) in BHJ solar cells with PCBM. Despite the high VOCachieved (i.e., low polymer HOMO), BHJ devices cast
+from TPD(CO)-based polymer donors can reach power conversion e ﬃciencies (PCEs) of up to 6.7%, making these promising
+systems for use in the high-band-gap cell of tandem solar cells.
+■INTRODUCTION
+Relying on donor −acceptor principles, polymers of electron-
+rich benzo[1,2- b:4,5- b′]dithiophene (BDT) and electron-
+deﬁcient thieno[3,4- c]pyrrole-4,6-dione (TPD) motifs ( Eopt∼
+1.9 eV) are some of the most e ﬃcient polymer donors in bulk-
+heterojunction (BHJ) solar cells with fullerene acceptors, suchas phenyl-C61/C71-butyric acid methyl ester (PCBM).
+1With
+power conversion e ﬃciencies (PCEs) > 8% and ﬁll factors (FF)
+of ca. 70% recently reported in conventional BHJ devices,2
+PBDTTPDs are outstanding candidates for use in the high-band-gap cell of tandem solar cells. In PBDTTPD polymers,the BDT donors set a large ionization potential (IP) of ca. 5.3eV (i.e., expected low-lying HOMO), which contributes towardhigh device V
+OCvalues > 0.9 V.3Importantly, in these systems,
+varying the size and branching of the solubilizing side chainsappended to the π-conjugated main chain impacts polymer self-
+assembly in thin- ﬁlm devices, and in turn, BHJ solar cell
+eﬃciency.
+2,4Thus, the determining role of side-chain
+substituents on polymer performance is currently at theforefront of solar cell material optimization studies.
+1,5−8
+In recent studies, we and other groups have examined the
+eﬀect of ring substituents incorporated into the side chains of
+BDT motifs on polymer properties and BHJ e ﬃciency.9−13In
+PBDT(X)TPD polymers for which the heterocyclic substitu-ents are either furan (X = F), thiophene (X = T), orselenophene (X = S), the choice of the side group can inducesubtle changes in material properties and molecular interactionswith PCBM acceptors, a ﬀecting the thin- ﬁlm morphologies ofthe BHJs and yielding distinct PCEs in optimized solar cells.
+13
+However, it is worth noting that polymer donors involving
+BDT(X) motifs all yield relatively high device VOCvalues,
+independent of the choice of the ring substituent.9,10,13 −16For
+example, conventional BHJ solar cells made with PBDT(T)-TPD and PCBM reach a V
+OCof up to ∼1 V, while the devices
+maintain high PCEs within the range of 6 −6.5%.13,17In
+contrast, several other “high- VOC”polymers have been shown
+to yield low device photocurrents and poor solar celleﬃciencies in BHJs with PCBM, and the ability to develop
+eﬃcient high- V
+OCsystems has remained a matter of debate for
+some time.3,18,19In fact, recent work has emphasized the
+detrimental role of ine ﬃcient back hole transfer from the
+fullerene to the polymer donor in BHJ solar cells with VOC
+values over 1 V excitons recombining on the fullerene 
+leading to low internal quantum e ﬃciencies (IQEs), and greatly
+reduced device photocurrents and FFs.3
+In this report, we show that PCBM-based BHJ solar cells
+made from polymers of BDT(T) and N-alkyloyl-substituted
+TPD motifs (TPD(CO)) (Chart 1) can combine high PCEs of
+up to 6.7% and high VOC> 1 V (up to 1.1 V). Despite their
+large IPs and the high VOCachieved in BHJs with PCBM,
+optimized solar cells with PBDT(T)TPD(CO) polymers yieldrelatively high short-circuit currents ( J
+SC) on the order of 10
+Received: January 21, 2014
+Revised: April 2, 2014
+Published: April 3, 2014Article
+pubs.acs.org/cm
+© 2014 American Chemical Society 2829 dx.doi.org/10.1021/cm5002303 |Chem. Mater. 2014, 26, 2829 −2835
+mA cm−2and FFs within the range of 55 −60%. We ﬁnd that
+solution-processing additives, such as 1-chloronaphthalene(CN) used in the casting solutions, play a key role in settingthe adequate BHJ morphology for e ﬃcient solar cells with
+PBDT(T)TPD(CO) polymers.
+■RESULTS AND DISCUSSION
+Design and Synthesis. Electron-de ﬁcient thieno[3,4-
+c]pyrrole-4,6-dione (TPD) motifs are promising alternatives
+to the thieno[3,4- b]thiophene (TT) motifs20−23in polymer
+donors for BHJ solar cells with PCBM acceptors. Compared tothe 5−7 steps required to prepare electron-de ﬁcient TT motifs,
+the synthesis of TPD units can be achieved in only 3 −4
+steps.2,4,24,25However, TPD motifs have not shown the level of
+synthetic modularity achievable with TT analogues thusfar.20−23On the basis of earlier work with TT motifs appended
+with various upper-ring substituents,20the synthesis and
+incorporation of N-alkyloyl-substituted TPD motifs (TPD-
+(CO)) into polymer donors could account for lower-lyingLUMO and HOMO levels, a ﬀording tunable device V
+OCvalues
+in BHJ solar cells with PCBM.
+In recent work,2we showed that, for polymers with branched
+alkyl-substituted BDT motifs, a ﬁne modulation of the number
+of aliphatic carbons in linear N-alkyl-substituted TPD motifs (i)
+induces signi ﬁcant variations in polymer solubility, and (ii) can
+be a contributor to improved material performance. Toexamine this e ﬀect in PBDT(T)TPD(CO), TPD(CO) motifs
+with methyl(C1), propyl(C3), heptyl(C7), undecyl(C11), andtert-decyl(C13) linear chains were prepared sequentially. TheN-alkyloyl derivatives of TPD (TPD(CO)) ( 3)w e r e
+synthesized in two steps starting from the 4,6-dibromothieno-[3,4- c]furan-1,3-dione ( 1) (Scheme 1a). First, the imide
+intermediate 2was prepared by addition of ammonia (NH
+3)
+on the anhydride precursor 1in anhydrous tetrahydrofuran
+(THF), and subsequent condensation in the presence of oxalylchloride (yield: ca. 60%). Next, the imide 2was treated with
+sodium hydride (NaH) and subsequently reacted with thedesired acyl chloride (R
+2COCl). Synthetic details and
+characterization data are provided in the SupportingInformation. Separate, recent work describes an alternative
+route to the preparation of TPD(CO).26Figure 1 depicts the
+molecular conformation of a C3-substituted TPD(CO) motif(3) resolved by single-crystal X-ray di ﬀraction (see details in
+the Supporting Information), indicating that a torsion angle of20.6°exists between the carbonyl of the N-alkyloyl group and
+the molecular plane of TPD (Figure 1c). The thiophene-substituted BDT(T) motif 6was synthesized by addition of
+lithiated 2-(2-ethylhexyl)thiophene on the precursor 4in THF.
+The trimethyltin moieties were installed by deprotonation withn-BuLi at −78°C and subsequent quenching of the lithiated
+intermediate with trimethyltin chloride (SnMe
+3Cl) (Scheme
+1b). Similar protocols have been used in recent studies for thesynthesis of various BDT(X) units.9,11,14,16,27 −31Recent work
+has emphasized the relevance of thiophene-substituted benzo-[1,2- b:4,5- b′]dithiophene (BDT(T )) as a motif in the
+preparation of polymer donors that yield high V
+OC∼1Vi n
+BHJ solar cells with PCBM.9,13The PBDT(T)TPD(CO)
+polymers (Scheme 2) were synthesized by a microwave-assistedapproach (150 °C for 1 h; see details in the Supporting
+Information) in order to control polymer growth and molecularweight (MW), while minimizing reaction times, and wereChart 1. Molecular Structures of PBDTTPD, PBDT(X)TPD(with X = F, T, or S), and the N-Alkyloyl Derivative
+PBDT(X)TPD(CO)
+Scheme 1. Syntheses of the BDT(T) and TPD(CO) Motifs
+Scheme 2. Synthesis of the PBDT(T)TPD(CO)(R 1/R2)
+Derivatives with Branched 2-Ethylhexyl (2EH) Side Chainson the BDT(T) Motifs and Linear Alkyl Side Chains ofVarying Length (C1, C3, C7, C11, C13) on TPD(CO)
+Chemistry of Materials Article
+dx.doi.org/10.1021/cm5002303 |Chem. Mater. 2014, 26, 2829 −2835 2830
+puriﬁed using established methods.2,4A batch of PBDT(T)-
+TPD(2EH/C8) was also polymerized to serve as a modelpolymer in this study (see details in the SupportingInformation). The size exclusion chromatography (SEC)-estimated polymers ’molecular weights and the thermogravi-
+metric analyses (TGA) of the polymers are provided in theSupporting Information (Table S1, and Figure S3).
+Optical Absorption and Ionization Energies. The
+optical absorption spectra of the N-alkyloyl-substituted PBDT-
+(T)TPD(CO)(2EH/C7) analogue and that of its counterpartPBDT(T)TPD(2EH/C8) are shown in Figure 2a, and Figure2b provides the ionization potentials (IP) of the polymers
+measured by photoelectron spectroscopy in air (PESA).
+Comparing the spectral absorption of the two polymers, the
+absorption onsets and maxima in both solutions and thin ﬁlms
+of PBDT(T)TPD(CO) re ﬂect net bathochromic shifts (ca. 60
+nm). With optical gaps ( E
+opt) estimated from the onsets of the
+thin-ﬁlm absorptions, PBDT(T)TPD(CO)(2EH/C7) is found
+to be a lower-optical-gap material: 1.79 vs 1.88 eV for themodel polymer PBDT(T)TPD(2EH/C8). In parallel, from
+Figure 2b, it should be noted that the IP of PBDT(T)TPD-
+(CO)(2EH/C7), 5.41 eV, is slightly larger than that of its
+PBDT(T)TPD(2EH/C8) counterpart, 5.29 eV a result that,
+at aﬁrst level of approximation, can account for a lower-lying
+HOMO. In turn, it can be inferred that the N-alkyloyl
+substitution promotes a lower-lying LUMO in PBDT(T)TPD-(CO)(2EH/C7), which would be the main contributor to a
+reduced HOMO −LUMO gap.
+Device Testing and Characterization. Thin- ﬁlm BHJ
+solar cells with the standard con ﬁguration ITO/PEDOT:PSS/
+PBDT(T)TPD(CO):PC
+71BM/Ca/Al were fabricated and
+tested under AM1.5G solar illumination (100 mW/cm2). The
+cells with optimized PBDT(T)TPD(CO):PC 71BM blend ratios
+(1:1, wt/wt) were cast from chloroform (CF); similar device
+fabrication and optimization procedures were used for all of the
+PBDT(T)TPD(CO) derivatives (see the Supporting Informa-
+tion).
+As shown in Table 1, “as-cast ”BHJ solar cells made from
+blends of the PBDT(T)TPD(CO) analogues and PC 71BM
+achieved moderate to low PCEs, ranging from 3.9% (max.
+4.1%) for the (2EH/C1) derivative, down to only 1.5% (max.
+1.7%) for the (2EH/C13) analogue. Interestingly, as illustrated
+in Figure 3b, the solar cell PCE decreases almost linearly withincreasing side-chain length on the TPD(CO) motifs, mainly
+due to a drastic drop in device short-circuit current ( J
+SC) across
+the device set (see Table 1, 8.7 →4.3 mA/cm2). These devices
+show modest ﬁll factors (FF) within the range of 37 −45%, but
+high VOCvalues > 1 V, in agreement with the large PESA-
+estimated IP of the PBDT(T)TPD(CO) polymer analogues
+(Figure 2b). Thus, the VOCvalues achieved with PBDT(T)-
+TPD(CO)-based devices are found to be greater than that
+obtained with their PBDT(T)TPD counterparts ( VOC∼1V )
+by at least 0.04 eV, and by up to 0.09 eV. The current density −
+Figure 1. (a) Molecular conformation of TPD(CO)(C3) resolved by
+single-crystal X-ray; and (b) in-plane conformation. (c) Schematic
+illustrating the torsion angle of 20.6 °between the N-alkyloyl
+substituent and the plane of the imide.
+Figure 2. (a) Superimposed UV −vis optical absorption spectra
+(solution and ﬁlm) of PBDT(T)TPD(CO)(2EH/C7) and its
+counterpart PBDT(T)TPD(2EH/C8). (b) PESA-estimated ionization
+potentials (IP, circles) and optical band gap ( Eopt, triangles) estimated
+from the onset of the UV −vis absorption spectra ( ﬁlms) for the two
+polymer analogues.
+Table 1. PV Performance of the PBDT(T)TPD(CO) Derivatives in Standard BHJ Devices with PC71BMa,d
+polymer analogues CN, DIO JSC[mA/cm2] VOC[V] FF avg. PCE [%] max. PCE [%]
+TPD(CO); (2EH/C1) 8.7 1.04 0.45 3.9 4.1
+3%b10.3 1.05 0.57 5.9 6.1
+TPD(CO); (2EH/C3) 7.8 1.09 0.45 3.6 3.8
+3%b10.7 1.08 0.57 6.3 6.5
+TPD(CO); (2EH/C7) 6.6 1.05 0.39 2.6 2.7
+3%b10.6 1.05 0.60 6.5 6.7
+TPD(CO); (2EH/C11) 4.6 1.04 0.40 1.8 2.0
+3%b7.7 1.06 0.57 4.4 4.6
+TPD(CO); (2EH/C13) 4.3 1.06 0.37 1.5 1.7
+3%b7.0 1.05 0.56 3.8 4.1
+TPD; (2EH/C8) 3.5 1.00 0.44 1.4 1.5
+3%c11.1 1.00 0.58 6.1 6.5
+aOptimized devices with a polymer:PC 71BM ratio of 1:1 (w/w). All devices were solution-cast from chloroform (CF).bDevices prepared from
+blends containing 3% (v/v) of the processing additive 1-chloronaphthalene (CN).cDevices prepared from blends containing 3% (v/v) of the
+processing additive 1,8-diiodooctane (DIO).dAdditional device statistics, including variances, are provided in the Supporting Information (Figure
+S5).Chemistry of Materials Article
+dx.doi.org/10.1021/cm5002303 |Chem. Mater. 2014, 26, 2829 −2835 2831
+voltage ( J−V) curves of the optimized PBDT(T)TPD(CO)-
+based devices and the external quantum e ﬃciency (EQE)
+spectra of optimized devices of the ﬁve polymer analogues are
+shown in Figure S4a (Supporting Information) and Figure 4a.While comparably broad in the range of 350 −680 nm, the EQE
+response of the (2EH/C1)-based device is shown to be greaterthan that of the device cast with (2EH/C3) by ca. 4%, andgreater than that of the (2EH/C7)-based device by ca. 10%within this range. In parallel, the EQE response of the (2EH/C1)-based device averaged over the range of 350 −680 nm is
+approximately 2 times greater than that of the devices madewith (2EH/C11) and (2EH/C13), suggesting that “as-cast ”
+BHJs of (2EH/C11) and (2EH/C13) may be hindered bymorphological e ﬀects (vide infra) and ine ﬃcient charge
+separation/extraction. Overall, the EQEs of the (2EH/C11)-and (2EH/C13)-based solar cells remain under 25% across thevisible spectrum, in agreement with the comparably low deviceJ
+SCvalues obtained with these polymer analogues (<5 mA/
+cm2). As illustrated in Figure 4c, it is worth noting that the
+EQE response of PBDT(T)TPD(CO) extends beyond that ofits PBDT(T)TPD counterpart by ca. 50 nm an observation
+that is consistent with the distinct onsets of absorption of the
+polymers (Figure 2a). Estimated from the space charge limited
+current (SCLC) model, the hole mobilities of PBDT(T)TPD-(CO)(2EH/C7), 2.0 ×10
+−4cm2V−1s−1(see the Supporting
+Information, Figure S6), are on the same order of magnitude asthose measured in previous work for its PBDT(T)TPD(2EH/C8) counterpart, 4.7 ×10
+−4cm2V−1s−1.13Thus, other
+parameters must come into play to explain the relatively low JSCand FF values in “as-cast ”BHJ solar cells with PBDT(T)TPD-
+(CO) polymers.
+The BHJ morphologies of optimized devices of PBDT(T)-
+TPD(CO)(2EH/C1), PBDT(T) TPD(CO)(2EH/C7), and
+PBDT(T)TPD(CO)(2EH/C13) were examined by bright-
+ﬁeld transmission electron microscopy (TEM) (see details in
+the Supporting Information); analyses are shown in Figure 5a −
+c. While the BHJ thin ﬁlm cast with the (2EH/C1) derivative
+shows a relatively well-mixed BHJ morphology (Figure 5a), thetwo other BHJ thin ﬁlms show a net degree of phase separation
+between polymer and fullerene, yet on di ﬀerent length scales:
+∼50 nm (avg.) in PBDT(T)TPD(CO)(2EH/C7):PC
+71BM,
+Figure 3. Evolution of the ﬁgures of merit ( JSC,VOC, FF, PCE) for
+optimized BHJ solar cells fabricated from the PBD(T)TPD(CO)
+derivatives (2EH/C1), (2EH/C3), (2EH/C7), (2EH/C11), and
+(2EH/C13) under AM1.5G: (a) Devices cast from CF, no CN
+additive; (b) with 3% CN additive (v/v). Additional device statistics,
+including variances, are provided in the Supporting Information
+(Figure S5).
+Figure 4. Superimposed EQE spectra of optimized BHJ devices
+fabricated from the PBDT(T)TPD(CO) derivatives: (a) no CN
+additive; (b) with 3% CN (v/v). (c) Superimposed EQE spectra of
+optimized BHJ devices of PBDT(T)TPD(CO) and its counterpartPBDT(T)TPD (model polymer); no CN/DIO additive (empty
+symbols), and with 3% CN/DIO (v/v) (full symbols).Chemistry of Materials Article
+dx.doi.org/10.1021/cm5002303 |Chem. Mater. 2014, 26, 2829 −2835 2832
+and within range of 100 −150 nm in PBDT(T)TPD(CO)-
+(2EH/C13):PC 71BM blend ﬁlms. In bright- ﬁeld TEM, darker
+areas can be attributed to the PCBM-rich regions, hereinterconnected via a network of polymer-rich boundaries. It isworth noting that (i) none of these thin- ﬁlm morphologies
+compare to the type of ﬁbrillar networks achieved in e ﬃcient
+BHJ devices cast from PBDTTPD(2EH/C8),
+32and (ii) the
+coarsely phase-separated morphology in PBDT(T)TPD(CO)-(2EH/C13):PC
+71BM blend ﬁlms (see higher-magni ﬁcation
+TEM images in the Supporting Information, Figure S7) is likelyto limit the e ﬃciency of exciton di ﬀusion to the donor −
+acceptor domain boundaries, in turn, yielding low devicephotocurrents and poor BHJ solar cell e ﬃciencies. These
+observations are consistent with the respectable PCE ofPBDT(T)TPD(CO)(2EH/C1)-b ased devices (avg. 3.9%;
+max. 4.1%), and with the notably lower PCE of the BHJ
+solar cells made with the (2EH/C13) derivative (avg. 1.5%;
+max. 1.7%).
+Small-molecule additives mixed in the polymer:PCBM blend
+solution, such as 1-chloronaphthalene (CN) and 1,8-diiodooctane (DIO), have previously been shown to helpmitigate the thin- ﬁlm morphology in BHJ solar cells.
+33−36The
+optimized BHJ morphologies can result in remarkable photo-current increases, leading to net improvements in solar cell
+eﬃciency.33−36In light of the relatively coarse phase-separated
+patterns discussed above for “as-cast ”devices, solar cells were
+also fabricated from blend solutions containing optimumconcentrations of CN additive (3%, v/v); the results are
+summarized in Table 1. As illustrated in Figure 3b, all the BHJ
+thinﬁlms cast from blends containing CN achieved higher J
+SC
+and greater FFs, yielding signi ﬁcant improvements in device
+PCE. While “as-cast ”solar cells made with the PBDT(T)TPD-
+(CO) derivatives showed only modest FFs in the range of 37 −
+45% (Figure 3a), the devices cast from CN-containing solutionsreach higher FFs of 56 −60% (i.e., +12 −21%), while
+maintaining their high V
+OC> 1 V. In particular, JSCvalues >
+10 mA/cm2can be measured for the shorter-chain polymers:
+10.3, 10.7, and 10.6 mA/cm2with the (2EH/C1), (2EH/C3),
+and (2EH/C7) analogues, respectively. Combined with FFs ofca. 60%, optimized BHJ devices cast with PBDT(T)TPD-(CO)(2EH/C7) reach 6.7% PCE (avg. 6.5%), which representsa ca. 2.5-fold increase in PCE relative to “as-cast ”BHJ devices.
+The current density −voltage ( J−V) curves of the optimized
+PBDT(T)TPD(CO) devices cast from CN-containing blendsand the external quantum e ﬃciency (EQE) spectra of
+optimized devices of the ﬁve polymer analogues are shown in
+Figure S4b (Supporting Information) and Figure 4b. The EQE
+responses of the (2EH/C1)-, (2EH/C3)-, and (2EH/C7)-based devices are comparable in the range of 350 −680 nm,
+averaging ca. 50% across this range. In contrast, the EQEs ofthe (2EH/C11)- and (2EH/C13)-based solar cells remainwithin the range of 30 −40% across the visible spectrum,
+correlating with lower device J
+SCvalues (<8 mA/cm2). As
+shown in Figure 5d −f, in examining the thin- ﬁlm morphologies
+of the solar cells cast from the (2EH/C1), (2EH/C7), and
+(2EH/C13) analogues in blends with PC71BM and CN (3%), it
+should be noted that the relatively coarse network of polymer-and PCBM-rich domains visible earlier in the (2EH/C1)- and(2EH/C7)-based BHJ thin ﬁlms is no longer apparent. The
+much ﬁner patterns observed for these two derivatives point to
+a more intimately mixed polymer:PC
+71BM blend morphology.
+In parallel, optimized BHJ solar cells of the (2EH/C1) and(2EH/C7) analogues with CN tend to yield higher J
+SCvalues
+(see Table 1, 8.7 →10.3 mA/cm2and 6.6→10.6 mA/cm2,
+respectively). Meanwhile, Figure 5f shows that BHJ thin ﬁlms
+of the (2EH/C13) derivative retain a certain degree of apparentphase separation, which may be at the origin of the lowerphotocurrents and EQE of the solar cells.
+Overall, BHJ solar cells fabricated from PBDT(T)TPD-
+(CO)(2EH/C7) achieved ﬁgures of merit comparable to those
+of the model polymer PBDT(T)TPD(2EH/C8) (Table 1), yetit is worth noting from Figure 4c that the EQE of thePBDT(T)TPD(CO)(2EH/C7)-based device does not matchthat of its PBDT(T)TPD(2EH/C8) counterpart in the short-wavelength region (350 −550 nm). Excitons recombining on
+the fullerene could explain the lower EQE of the device in thisrange dominated by PCBM absorption.
+3Comparing the texture
+of PBDT(T)TPD(CO)(2EH/C7) and PBDT(T)TPD(2EH/
+C8) by grazing incidence X-ray scattering (GIXS) (see theSupporting Information, Figure S8a: neat polymer ﬁlms), the
+two analogues show comparable scattering patterns, with apartial arc at q≈1.72 Å
+−1along the out-of-plane direction ( qxy
+≈0), indicating the presence of “face-on ”-oriented π-aggregates
+(stacking “out-of-plane ”,π−πspacing: ca. 3.65 and 3.68 Å, in
+PBDT(T)TPD(CO)(2EH/C7) and PBDT(T)TPD(2EH/C8), respectively). While “face-on ”polymer orientations have
+Figure 5. Bright- ﬁeld TEM images of the thin- ﬁlm morphologies in
+optimized BHJs of (a) PBDT(T)TPD(CO)(2EH/C1), no CNadditive; (b) the (2EH/C7) analogue, no CN; (c) the (2EH/C13)
+analogue; no CN; (d) PBDT(T)TPD(CO)(2EH/C1), 3% CN (v/v);
+(e) the (2EH/C7) analogue, 3% CN (v/v); and (f) the (2EH/C13)
+analogue; 3% CN (v/v). Dark areas: PCBM-rich domains; clear areas:
+polymer-rich domains.Chemistry of Materials Article
+dx.doi.org/10.1021/cm5002303 |Chem. Mater. 2014, 26, 2829 −2835 2833
+been suggested to promote BHJ solar cell e ﬃciency,4,37−41the
+scattering intensity at q≈1.72 Å−1in the optimized BHJ thin
+ﬁlms of the PBDT(T)TPD(CO) derivatives and PCBM (see
+the Supporting Information, Figure S8b: BHJ thin ﬁlms) is not
+as pronounced as in the neat ﬁlms, suggesting that the presence
+of oriented π-aggregates is not a determining factor in
+PBDT(T)TPD(CO)-based BHJ device performance.■CONCLUSIONS
+In summary, we have shown that electron-de ﬁcient N-alkyloyl-
+substituted TPD motifs (TPD(CO)) can lower both theLUMO and the HOMO levels of the polymer donorPBDT(T)TPD, yielding device V
+OC> 1 V (up to ca. 1.1 V)
+in standard BHJ solar cells with PC 71BM. Despite the high VOC
+achieved (i.e., low polymer HOMO), BHJ solar cells cast with
+PBDT(T)TPD(CO) polymers in blend solutions containingthe small-molecule additive CN (3%) can reach J
+SCvalues > 10
+mA/cm2, FFs on the order of 60%, and PCEs of up to 6.7%.
+The signi ﬁcant improvements in JSC, FFs (up to +21%), and
+overall PCE obtained with optimized devices cast from CN-containing blends appear to result from ﬁner BHJ morpholo-
+gies compared to that of “as-cast ”solar cells. With their
+relatively wide optical band gaps ( E
+opt∼1.8 eV), PBDT(T)-
+TPD(CO) analogues are promising systems for use in the high-band-gap cell of tandem solar cells.
+■ASSOCIATED CONTENT
+*SSupporting Information
+Synthetic details, monomer and polymer characterizations,device fabrication protocols and statistics, SCLC mobility plots,higher-magni ﬁcation TEM images, and GIXS patterns. This
+material is available free of charge via the Internet at http://pubs.acs.org.
+■AUTHOR INFORMATION
+Corresponding Author
+*E-mail: pierre.beaujuge@kaust.edu.sa.
+Notes
+The authors declare no competing ﬁnancial interests.■ACKNOWLEDGMENTS
+The authors acknowledge ﬁnancial support under Baseline
+Research Funding from King Abdullah University of Scienceand Technology (KAUST). The authors thank KAUSTAnalytical Core Laboratories for mass spectrometry, SECmeasurements, and elemental analyses, and Sandra Seywald(MPIP −Mainz, Germany) for additional SEC measurements.
+The authors thank the Advanced Imaging and CharacterizationLaboratories at KAUST for technical support. Portions of thisresearch were carried out at the Stanford SynchrotronRadiation Lightsource user facility, operated by StanfordUniversity on behalf of the U.S. Department of Energy, O ﬃce
+of Basic Energy Sciences.
+■REFERENCES
+(1) Beaujuge, P. M.; Frechet, J. M. J. J. Am. Chem. Soc. 2011 ,133,
+20009−20029.
+(2) Cabanetos, C.; El Labban, A.; Bartelt, J. A.; Douglas, J. D.;
+Mateker, W. R.; Frechet, J. M. J.; McGehee, M. D.; Beaujuge, P. M. J.
+Am. Chem. Soc. 2013 ,135, 4656−4659.
+(3) Hoke, E. T.; Vandewal, K.; Bartelt, J. A.; Mateker, W. R.; Douglas,
+J. D.; Noriega, R.; Graham, K. R.; Fre ́chet, J. M. J.; Salleo, A.;
+McGehee, M. D. Adv. Energy Mater. 2013 ,3, 220−230.(4) Piliego, C.; Holcombe, T. W.; Douglas, J. D.; Woo, C. H.;
+Beaujuge, P. M.; Fre ́chet, J. M. J. J. Am. Chem. Soc. 2010 ,132, 7595−
+7597.
+(5) Zhou, H.; Yang, L.; You, W. Macromolecules 2012 ,45, 607−632.
+(6) Mei, J.; Bao, Z. Chem. Mater. 2014 ,26, 604−615.
+(7) Lei, T.; Wang, J.-Y.; Pei, J. Chem. Mater. 2014 ,26, 594−603.
+(8) Bronstein, H.; Leem, D. S.; Hamilton, R.; Woebkenberg, P.; King,
+S.; Zhang, W. M.; Ashraf, R. S.; Heeney, M.; Anthopoulos, T. D.; de
+Mello, J.; McCulloch, I. Macromolecules 2011 ,44, 6649−6652.
+(9) Huo, L.; Zhang, S.; Guo, X.; Xu, F.; Li, Y.; Hou, J. Angew. Chem.,
+Int. Ed. 2011 ,50, 9697−9702.
+(10) Dou, L.; Gao, J.; Richard, E.; You, J.; Chen, C.-C.; Cha, K. C.;
+He, Y.; Li, G.; Yang, Y. J. Am. Chem. Soc. 2012 ,134, 10071 −10079.
+(11) Zhang, Y.; Gao, L.; He, C.; Sun, Q.; Li, Y. Polym. Chem. 2013 ,4,
+1474−1481.
+(12) Dong, Y.; Hu, X.; Duan, C.; Liu, P.; Liu, S.; Lan, L.; Chen, D.;
+Ying, L.; Su, S.; Gong, X.; Huang, F.; Cao, Y. Adv. Mater. 2013 ,25,
+3683−3688.
+(13) Warnan, J.; Labban, A. E.; Cabanetos, C.; Hoke, E.; Shukla, P.
+K.; Risko, C.; Bre ́das, J.-L.; McGehee, M. D.; Beaujuge, P. M. Chem.
+Mater. 2014 ,26, 2299−2306.
+(14) Huo, L.; Ye, L.; Wu, Y.; Li, Z.; Guo, X.; Zhang, M.; Zhang, S.;
+Hou, J. Macromolecules 2012 ,45, 6923−6929.
+(15) Wang, Y.; Yang, F.; Liu, Y.; Peng, R.; Chen, S.; Ge, Z.
+Macromolecules 2013 ,46, 1368−1375.
+(16) Zhang, M.; Gu, Y.; Guo, X.; Liu, F.; Zhang, S.; Huo, L.; Russell,
+T. P.; Hou, J. Adv. Mater. 2013 ,25, 4944−4949.
+(17) Yuan, J.; Zhai, Z.; Dong, H.; Li, J.; Jiang, Z.; Li, Y.; Ma, W. Adv.
+Funct. Mater. 2013 ,23, 885−892.
+(18) Bijleveld, J. C.; Verstrijden, R. A. M.; Wienk, M. M.; Janssen, R.
+A. J. Appl. Phys. Lett. 2010 ,97, 073304 −073303.
+(19) Najari, A.; Berrouard, P.; Ottone, C.; Boivin, M.; Zou, Y.;
+Gendron, D.; Caron, W.-O.; Legros, P.; Allen, C. N.; Sadki, S.; Leclerc,M.Macromolecules 2012 ,45, 1833−1838.
+(20) Chen, H.-Y.; Hou, J.; Zhang, S.; Liang, Y.; Yang, G.; Yang, Y.;
+Yu, L.; Wu, Y.; Li, G. Nat. Photonics 2009 ,3, 649−653.
+(21) Liang, Y.; Feng, D.; Wu, Y.; Tsai, S.-T.; Li, G.; Ray, C.; Yu, L. J.
+Am. Chem. Soc. 2009 ,131, 7792−7799.
+(22) Hou, J.; Chen, H.-Y.; Zhang, S.; Chen, R. I.; Yang, Y.; Wu, Y.;
+Li, G. J. Am. Chem. Soc. 2009 ,131
+, 15586 −15587.
+(23) Liang, Y.; Yu, L. Acc. Chem. Res. 2010 ,43, 1227−1236.
+(24) Zou, Y.; Najari, A.; Berrouard, P.; Beaupre ́, S.; Re ́da Aich, B.;
+Tao, Y.; Leclerc, M. J. Am. Chem. Soc. 2010 ,132, 5330−5331.
+(25) Guo, X.; Ortiz, R. P.; Zheng, Y.; Kim, M.-G.; Zhang, S.; Hu, Y.;
+Lu, G.; Facchetti, A.; Marks, T. J. J. Am. Chem. Soc. 2011 ,133, 13685 −
+13697.
+(26) Beaupre ́, S.; Najari, A.; Leclerc, M. Synth. Met. 2013 ,182,9−12.
+(27) Wang, M.; Hu, X.; Liu, P.; Li, W.; Gong, X.; Huang, F.; Cao, Y.
+J. Am. Chem. Soc. 2011 ,133, 9638−9641.
+(28) Wang, Y.; Yang, F.; Liu, Y.; Peng, R. X.; Chen, S. J.; Ge, Z. Y.
+Macromolecules 2013 ,46, 1368−1375.
+(29) Wu, Y.; Li, Z.; Ma, W.; Huang, Y.; Huo, L.; Guo, X.; Zhang, M.;
+Ade, H.; Hou, J. Adv. Mater. 2013 ,25, 3449−3455.
+(30) Dou, L.; Chang, W.-H.; Gao, J.; Chen, C.-C.; You, J.; Yang, Y.
+Adv. Mater. 2013 ,25, 825−831.
+(31) Yuan, J.; Zhai, Z.; Li, J.; Lu, J.; Huang, X.; Xu, Z.; Ma, W. J.
+Mater. Chem. A 2013 ,1, 12128 −12136.
+(32) Bartelt, J. A.; Beiley, Z. M.; Hoke, E. T.; Mateker, W. R.;
+Douglas, J. D.; Collins, B. A.; Tumbleston, J. R.; Graham, K. R.;Amassian, A.; Ade, H.; Fre ́chet, J. M. J.; Toney, M. F.; McGehee, M.
+D.Adv. Energy Mater. 2013 ,3, 364−374.
+(33) Peet, J.; Kim, J. Y.; Coates, N. E.; Ma, W. L.; Moses, D.; Heeger,
+A. J.; Bazan, G. C. Nat. Mater. 2007
+,6, 497−500.
+(34) Lee, J. K.; Ma, W. L.; Brabec, C. J.; Yuen, J.; Moon, J. S.; Kim, J.
+Y.; Lee, K.; Bazan, G. C.; Heeger, A. J. J. Am. Chem. Soc. 2008 ,130,
+3619−3623.
+(35) Hoven, C. V.; Dang, X.-D.; Coffin, R. C.; Peet, J.; Nguyen, T.-
+Q.; Bazan, G. C. Adv. Mater. 2010 ,22, E63−E66.Chemistry of Materials Article
+dx.doi.org/10.1021/cm5002303 |Chem. Mater. 2014, 26, 2829 −2835 2834
+(36) Woo, C. H.; Beaujuge, P. M.; Holcombe, T. W.; Lee, O. P.;
+Fre ́chet, J. M. J. J. Am. Chem. Soc. 2010 ,132, 15547 −15549.
+(37) Guo, J.; Liang, Y.; Szarko, J.; Lee, B.; Son, H. J.; Rolczynski, B.
+S.; Yu, L.; Chen, L. X. J. Phys. Chem. B 2010 ,114, 742−748.
+(38) Yiu, A. T.; Beaujuge, P. M.; Lee, O. P.; Woo, C. H.; Toney, M.
+F.; Fre ́chet, J. M. J. J. Am. Chem. Soc. 2011 ,134, 2180−2185.
+(39) Kim, D. H.; Ayzner, A. L.; Appleton, A. L.; Schmidt, K.; Mei, J.;
+Toney, M. F.; Bao, Z. Chem. Mater. 2012 ,25, 431−440.
+(40) Osaka, I.; Kakara, T.; Takemura, N.; Koganezawa, T.; Takimiya,
+K.J. Am. Chem. Soc. 2013 ,135, 8834−8837.
+(41) Guo, X.; Zhou, N.; Lou, S. J.; Smith, J.; Tice, D. B.; Hennek, J.
+W.; Ortiz, R. P.; Navarrete, J. T. L.; Li, S.; Strzalka, J.; Chen, L. X.;
+Chang, R. P. H.; Facchetti, A.; Marks, T. J. Nat. Photonics 2013 ,7,
+825−833.Chemistry of Materials Article
+dx.doi.org/10.1021/cm5002303 |Chem. Mater. 2014, 26, 2829 −2835 2835

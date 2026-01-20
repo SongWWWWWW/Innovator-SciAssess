@@ -1,0 +1,333 @@
+Pulse-Gradient Spin-Echo1H,7Li, and19F NMR Diffusion and Ionic Conductivity
+Measurements of 14 Organic Electrolytes Containing LiN(SO 2CF3)2
+Kikuko Hayamizu,*,†Yuichi Aihara,‡Shigemasa Arai,‡and Cirilo Garcia Martinez†,§
+National Institute of Materials and Chemical Research, 1-1 Higashi, Tsukuba, Ibaraki 305-8565, Japan, and
+Yuasa Corporation, 6-6 Josai-cho, Takatsuki, Osaka 569-0065, Japan
+Recei Ved: June 9, 1998; In Final Form: No Vember 23, 1998
+The self-diffusion coefficients of the lithium ion, the anion, and the solvent in lithium bis(trifluromethane-
+sulfonyl)imide (LiTFSI, LiN(SO 2CF3)2) solvent systems were measured using the pulse-gradient spin-echo
+(PGSE) NMR method. Fourteen different organic solvents that are commonly used as organic solutionelectrolytesinlithiumbatterieswerestudied.Theself-diffusioncoefficientsofthecorrespondingpuresolventswere also measured. Since a good correlation between the self-diffusion coefficients of the pure solvents andthe inverse of the viscosity was obtained, the results are discussed in terms of the Stokes -Einstein equation.
+Comparisonsoftheself-diffusioncoefficientsofthesolvent,thelithiumion,andtheanion(TFSIion)illustratethe solvation behavior for each solvent. The relationship between the ionic conductivity and the sum of thediffusion coefficients of the lithium ion and the anion gives the degree of ion-pair formation and permits theroles of the solvents in the electrolytes to be clearly explained.
+Introduction
+In functional materials, the transportation of a given com-
+ponent within the material is related to the specified functions.Thus,molecularmotionisimportantincharacterizingfunctionalmaterials. The self-diffusion coefficient is a fundamentalparameter and provides the basis for understanding the originof such functions. Actually, many investigations of diffusionphenomena have been reported, but the methods for measuringself-diffusion coefficients have been limited and consequentlydiffusiondatawererarelypresentedordiscussed.Recently,thepulse-gradient spin-echo NMR (PGSE-NMR) method wasshowntoprovideself-diffusioncoefficientswithgoodaccuracyandreliability.
+1-5ThePGSE-NMRmethodisnoninvasive,and
+it is possible to measure independently the self-diffusioncoefficient of each component in the system under study,providing the components contain NMR-sensitive nuclei.
+Organic electrolytes are crucial elements in lithium ion
+batteries; however, the structures of the electrolyte solutionsandthemechanismsoftheionconductionarenotwell-known.
+6
+Studies of organic solution electrolytes have been conductedmainly using electrochemical techniques. To evaluate theorganic solvents as electrolytes, physical parameters such assolubility, solvation, formation of ion pairs, viscosity, andmobility are important factors to consider because they governthe efficiency of the ion transportation. The ionic conductivityis strongly related to the diffusion of cations and anions. IncontrasttoNMRrelaxationtimessuchas T
+1andT2,thePGSE-
+NMRmethodprovidesadirectmeasurementofthetranslationalself-diffusion coefficient. The PGSE-NMR method has a greatadvantage over traditional methods for measuring diffusionbecause it is possible to measure the self-diffusion coefficients
+of all the diffusing species such as the lithium ion, the anion,
+and the solvent by using
+7Li,19F, and1H NMR, respectively.
+Since the NMR time scale is longer compared to that of mostpopularmeasuringtechniquesinelectrochemistry,itisimportantto consider the exchange rate of a species. For example, in thecaseofasolventmoleculeexchangingbetweenthebulksolventand the solvation shell of an ion under equilibrium conditions,if the exchange is slow, and assuming that the solvent hasseparate resonances for the two states, the individual diffusioncoefficients for each state can be measured. In the intermediateexchange regime, the measured diffusion coefficient will be anaverage which depends on the relative populations and theexchange rates. In the fast exchange limit, the measureddiffusioncoefficientwillreflectthepopulation-weightedaveragevalue.
+We have applied the PGSE-NMR technique to the polymer
+gelelectrolytesystemscomposedofcross-linkedpoly(ethyleneoxide) (PEO), ç-butyrolactone, and LiBF
+4and measured the
+self-diffusioncoefficientsofthepolymer,thesolvent,thelithiumion, and the anion. Combining the differential scanning calo-rimetry (DSC) and ionic conductivity data, it was possible tointerpretthegelstructureandthemechanismoftheiondiffusionin the gel electrolytes.
+7To fully understand the polymer gel
+electrolytesystem,wefoundthatself-diffusioncoefficientdatafor various solution electrolytes are necessary. In the presentstudy, we measured the diffusion of the components of thesolution electrolytes composed of lithium bis(trifluromethane-sulfonyl)imide(LiTFSI,LiN(SO
+2CF3)2)and14differentorganic
+solventswhichareimportantinlithiumbatterysystemsbyusingPGSE-NMR. Solvents such as cyclic carbonates (ethylenecarbonate (EC) or propylene carbonate (PC)) and a cyclic esterofç-butyrolactone (GBL) are widely used as the main solvents
+in rechargeable lithium batteries. To improve the conductivity,additional solvents (i.e., cosolvents) such as dimethoxyethane(DME), tetrahydrofuran (THF), diethoxyethane (DEE), and * Corresponding author. Tel and Fax: +81-298-54-4525. E-mail:
+hayamizu@nimc.go.jp.
+†National Institute of Materials and Chemical Research.
+‡Yuasa Corp.
+§Present address: Universidad Autonoma Metropolitana, Division de
+CBI, Area de Quimica, Av. San Pablo 180, Tamaulipas, Azcapotzalco02200, DF, Mexico.519 J. Phys. Chem. B 1999,103,519-524
+10.1021/jp9825664 CCC: $18.00 © 1999 American Chemical Society
+Published on Web 01/05/1999
+Downloaded via UNIV TOWN OF SHENZHEN on December 14, 2022 at 07:47:58 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+others have been used. Polymer electrolytes are also important
+targetmaterialstouseastheelectrolytesinrechargeablelithiumbatteries. Poly(ethylene oxide) (PEO) is one of the mostimportant candidates for practical usage in polymer electro-lytes.
+8,9In this study, we include a family of CH 3O-(CH2-
+CH2O)n-CH3wheren)1, 2, and 3 corresponds to DME,
+diglyme (DG), and triglyme (TG), respectively. To our knowl-edge, except for our previous paper,
+7this is the first time that
+the self-diffusion coefficients have been measured for all thecomponents of the solution electrolytes.
+In addition to those of the 14 electrolytes, the self-diffusion
+coefficientsofthe14puresolventsweremeasured.For12puresolvents for which reliable data of the viscosity can be foundin the literature, it was found that a good correlation existsbetweentheself-diffusioncoefficientandtheviscosityaccordingto the Stokes -Einstein equation
+where Łis the viscosity, Dis the self-diffusion coefficient, and
+r
+Sis the effective hydrodynamic (or Stokes) radius. This
+equation provides a starting point for interpreting diffusionphenomena. From the experimental data, the validity of theequation will be discussed for the pure solvents. Using theStokes -Einsteinequation,thesolvationnumbersoflithiumand
+TFSI in the electrolytes are estimated from the relative valuesof the diffusion coefficients of the solvent and lithium or TFSIwhich were measured independently. In addition to the self-diffusioncoefficients,theionicconductivityofeachsamplewasmeasured. Comparison of the ionic conductivity and the sumofthediffusioncoefficientsoflithiumandTFSIgivesameasureof the degree of dissociation of the ion pairs.
+Experimental Section
+SamplePreparation. Allsamplepreparationwascarriedout
+in a dry air atmosphere. The lithium salt, LiTFSI, was usedafter drying at 60 °C under vacuum better than 0.01 Torr for
+48 h. The lithium battery grade solvents were purchased fromTomiyama Pure Chemical Industries Ltd., Tokyo. The residualwater was less than 20 ppm for all the solvents used in thisstudy.Themolarsolvent-to-saltratiowassetas20:1.Themolarconcentration was calculated using the specific density of eachelectrolyte measured at 30 °C.
+ForNMRmeasurements,eachelectrolyteorpuresolventwas
+placedint oa5mm (o.d.)NMRmicrotube(BMS-005J,Shigemi,
+Tokyo) to a height of 5 mm. The length of the sample wasintentionally made short so that it lay within the region of theconstant magnetic field gradient.
+NMRMeasurements. ThePGSE-NMRmeasurementswere
+made by using a JEOL GSH-200 spectrometer with a 4.7 Twide bore superconducting magnet controlled by a TecMAGGalaxysystemequippedwithJEOLpulsefieldgradientprobesand a current amplifier. The self-diffusion coefficients wereobtained at 30 °C except for those of EC and its electrolyte, for
+which the measurements were made at 40 °C. The gradient
+strength was calibrated as described in our previous paper
+7and
+cross-checkedusingtheknownself-diffusioncoefficientofH 2O
+at 25°C (2.23 10-9m2s-1).10The measurements of the
+diffusion coefficients of the solvent, the anion, and the lithiumion were made by
+1H,19F, and7Li NMR, respectively. The
+simple spin-echo pulse sequence was used for the diffusionmeasurements, and the free diffusion echo signal attenuation,E, is related to the experimental parameters by
+11
+whereSis the spin-echo signal intensity, äis the duration of
+thefieldgradientwithmagnitude g,çisthegyromagneticratio,
+and¢is the interval between the two gradient pulses.
+Typical acquisition parameters were ¢)50-150 (1H), 50
+(7Li), and 50 (19F) ms and g)0.80 (1H), 1.7 -2.5 (7Li), and
+1.0-2.2 (19F) Tm-1. The 90°pulse lengths were 9.5 (1H), 6.5
+(7Li), and 9.0 (19F)ís. In all cases, a spectral width of 1000 Hz
+was digitized into 1K data points. Each spectrum was theaverage of 16 -32 (
+1H and19F) and 300 -500 (7Li) transients
+for more than 12 different ävalues. A recycle delay sufficient
+to allow for full relaxation (i.e., >5T1) was used between each
+transient. All the measured signal attenuations were welldescribed by a straight line as expected for free diffusion (seeeq 2), and the standard deviations of the plots were less than1% (
+1H and19F) and 2% (7Li). The linearity of the plots was
+also consistent with the measured species being in the fast-exchange limit on the time scale of ¢.
+Ionic Conductivity Measurements. The ionic conductivity
+measurements were performed using the ac impedance methodon a Solartron 1286 electrochemical Interface and 1255frequencyresponseanalyzercontrolledbyapersonalcomputer.The measurements were carried out from 100 Hz to 1 MHz at30°C, except those for the EC electrolyte, which were
+performedat40 °C.Aglasscellwithfixedplatinumelectrodes
+was used. The cell constant was determined from measuring a0.1 N KCl ( f)1.0056) standard solution obtained from Kanto
+Chemical Co., Ltd., Tokyo.
+Results
+Thebasicpropertiesofthe14puresolventsusedinthisstudy
+are listed in Table 1; however, no reliable viscosity data ordielectric constants could be found for EP and DEE. In Table2, the self-diffusion coefficients of the pure solvents are listed,as well as the self-diffusion coefficients of the solvent, lithium,and TFSI of the electrolyte solutions. The ionic conductivitiesand the ion-pair formation parameters (degrees of dissociation)are also shown in Table 2. In Figure 1, the self-diffusioncoefficients of the pure solvents are plotted versus the inverseof the viscosity, 1/ Ł. A linear relationship was found for all 12
+solvents.
+It is known that the viscosity of the electrolyte solutions
+increases with the salt concentration.
+12Hence the significant
+decrease of the solvent self-diffusion coefficients in the elec-
+Figure 1. Self-diffusion coefficients at 30 °C versus the inverse of
+theviscosityat25 °Cforthepureliquids,exceptforethylenecarbonate,
+for which data were obtained at 40 °C.
+ln(E))ln(S/Sg)0))-ç2g2Dä2(¢-ä/3) (2)D)kT
+6ðŁrS(1)520J. Phys. Chem. B, Vol. 103, No. 3, 1999 Hayamizu et al.
+
+trolytes compared to the pure liquids in Table 2 is reasonable.
+The self-diffusion coefficients of lithium and TFSI are plottedversustheself-diffusioncoefficientofthecorrespondingsolventin Figure 2. The linear relationship between the diffusion ofthe ions and that of the solvent indicates that the diffusion ofthe ions is mainly governed by the diffusion of the solvent andthat the Stokes -Einstein equation is valid for the present
+solution electrolytes. Thus the relative ratio of the diffusioncoefficients of the solvent and ions is a measure of the Stokesradius. In Figure 3, to clarify the nature of the solvents, theratios of the solvent diffusion coefficient ( D
+solvent) to the thoseof lithium ( DLi) and TFSI ( DTFSI), i.e.,RLi)Dsolvent/DLiand
+RTFSI)Dsolvent/DTFSI, are plotted versus Dsolvent.
+The ionic conductivity is plotted against the sum of the
+diffusion coefficients of lithium and TFSI in Figure 4. At aglance,littlecorrelationisfoundbetweenthediffusionoflithiumand TFSI and the ionic conductivities, including those of allthesolvents.ButwhenTG,DG,andDME,membersofaglymefamily, are connected, this series separates the main solventsTABLE 1: Basic Physical Properties of the 14 Solvents
+name MF MW bp ( °C) Łaaremarks
+EC ethylene carbonate C 3H4O3 88.1 244 1.85b,c89.6b,ccyclic carbonate
+PC propylene carbonate C 4H6O3 102.1 240 2.51d64.4ccyclic carbonate
+BC butylene carbonate C 5H8O3 116.1 3.2e53ecyclic carbonate
+GBL ç-butyrolactone C 4H6O2 86.1 205 1.73d39.1ccyclic ester
+GVL ç-valerolactone C 5H8O2 100.1 208 2.0e34ecyclic ester
+NMP N-methyl-2-pyrrolidinone C 5H9NO 99.1 82h1.67c32c
+TG triglyme C 8H18O4178.2 216 2.01f7.51glinear ether
+DG diglyme C 6H14O3134.2 162 1.00f7.27glinear ether
+DME 1,2-dimethoxyethane C 4H10O2 90.1 85 0.42f6.99glinear ether
+DEE 1,2-diethoxyethane C 6H14O2118.2 124 linear ether
+DOx 1,3-dioxolane C 3H6O2 74.08 78 0.59c7.1ccyclic ether
+THF tetrahydrofuran C 4H8O 72.11 66 0.46c7.4ccyclic ether
+EP ethyl propionate C 5H10O2102.1 99 linear ester
+DMC dimethyl carbonate C 3H6O3 90.1 90 0.59e3.1elinear carbonate
+aŁ(viscosity, cP) and (dielectric constant) are the data at 25 °C.bAt 40°C.cReference 18.dReference 15.eReference 21.fReference 22.
+gReference 23.hAt 10 mmHg.
+TABLE 2: Self-Diffusion Coefficients, Ionic Conductivities and Degrees of Dissociation at 30 ˚C
+diffusion coeff (10-10m2s-1)
+pure solvent
+(1H NMR)solvent
+(1H NMR)N(SO2CF3)2
+(19F NMR)lithium
+(7Li NMR)ionic conductivity
+(10-3S cm)degree of
+dissociation
+ECa8.0 4.3 3.1 2.1 8.3
+PC 5.8 3.5 2.6 1.6 5.2 0.62BC 4.5 2.6 2.0 1.2 3.5 0.64GBL 9.0 5.3 3.8 2.5 8.9 0.64GVL 8.1 5.0 3.4 2.1 6.4 0.65NMP 8.2 5.1 3.7 2.4 2.0 0.18TG 6.1 4.6 3.0 2.6 2.0 0.37DG 13 9.3 5.0 4.5 4.5 0.38DEE 22 15 6.1 6.1 1.8 0.12DME 31.
+5 22 8.8 7.7 8.9 0.31
+DOx 25. 5 17 6.2 6.4 3.1 0.10
+THF 30 13 7.3 5.9 10.6 0.36EP 25 17 7.3 7.5 6.7 0.27DMC 26 16 6.0 5.8 2.7 0.11
+aMeasured at 40 °C.
+Figure 2. Self-diffusion coefficients of the lithium ion and the anion
+(TFSI) versus the self-diffusion coefficient of the solvent. The solidcircles and open squares indicate the self-diffusion coefficients oflithium and TFSI, respectively.
+ Figure 3. Experimental ratios of the Stokes radii of lithium, RLi, and
+theanion, RTFSI,relativetothesolventplottedagainsttheself-diffusion
+coefficient of the solvent. The Rvalues were calculated as the ratios
+of the diffusion coefficient of the solvent to those of the ions; i.e., RLi
+)Dsolvent/DLi(solid circles) and RTFSI)Dsolvent/DTFSI(open squares).
+The dotted lines are guides for the eyes.Organic Electrolytes Containing LiN(SO 2CF3)2 J. Phys. Chem. B, Vol. 103, No. 3, 1999 521
+
+and the cosolvents except for THF. Within the series of the
+cycliccarbonates(BC,PC,andEC)andthecyclicesters(GVLandGBL),agoodcorrelationbetweenthediffusionsoflithiumand TFSI and the ionic conductivities can be observed. Thelinearestersandethers,e.g.,DEE,DMC,andDOx,showsmallionic conductivities, although the diffusions of the solvent,lithium, and TFSI are larger. EP and THF may belong to adifferent solvent category.
+As shown in our previous paper, it is necessary to modify
+the Nernst -Einstein equation by introducing the degree of
+association, Œ, such that
+whereNis the number of the lithium atoms per cm
+3. For
+convenience, we define the degree of dissociation R)1-Œ
+because it is more directly related to the conductivity. ThecalculatedvaluesofthedegreeofdissociationaregiveninTable2 and plotted in Figure 5 versus the diffusion coefficients ofthe solvents.
+Discussion
+PureSolvents. ThevalidityofStokes -Einsteinequation(eq
+1) has been discussed for a long time. Since the experimentalDvalues of the series of compounds are obtained in this paper,
+the validity of eq 1 can be examined. As shown in Figure 1, agood linear correlation between Dand 1/ Łwas found for thecyclic carbonates (EC, PC, and BC), cyclic esters (GVL and
+GBL), cyclic ethers (DOx and THF), linear ethers (DME, DG,andTG),alinearcarbonate(DMC),andNMP.Thisissurprisingin view of the nonuniformity of compounds with respect tomolecular shape and size.
+It has been reported that the factor 6 in eq 1 should be
+replaced by 4 when the boundary conditions over the surfaceof the sphere were changed from “stick” to “slip” in thetheoretical treatment.
+13Following the proposal of Collings and
+Mills,14it is more realistic to rewrite eq 1 as
+wherecis an arbitrary constant chosen to fit the experimental
+results. We stress that it is generally not possible to separate c
+from the calculated rS. The good linear relationship gives the
+value ofcrS)0.96 nm (the scatter of the plot of the data for
+the 12 molecules was about 4%), where T)303 K (30 °C)
+wasassumed,becausethediffusioncoefficientsweremeasuredat 30°C and the literature values of the viscosity are given at
+25°C and the data of EC were obtained at 40 °C. Here it is
+surprising that all of the organic solvents have similar valuesforcr
+S. From MM2 calculations, the van der Waals radii of
+GBL and PC have been given as 0.268 and 0.276 nm,respectively.
+15Taking the van der Waals radius as being equal
+torS, the values of care calculated to be 3.2 and 3.3 for GBL
+andPC,respectively.CollingsandMillsproposedthatthevaluesofcare 3.61 and 3.79 for benzene and carbon tetrachloride,
+respectively.
+14Their measurement of the self-diffusion coef-
+ficientwasmadebythediaphragm-cellmethod,andtheirvaluefor benzene agrees well with our value measured by PGSE-NMR. The plot of benzene fits on the line in Figure 1. Theirvalueforcarbontetrachloridedeviatessignificantlytothelowerside, and the recent value obtained by the
+13C PGSE-NMR
+method (W. S. Price, private communication) also deviates inthe same direction but to a smaller degree. This indicates thatthe value cfor CCl
+4is closer to 4.
+The Stokes -Einstein equation was proposed for solid spheri-
+cal particles diffusing in a uniform medium, and its applicationto neat liquids is not physically justified; nevertheless, it ispossible to relate the diffusion phenomena to the shape of amolecule or to an intermolecular interaction. The relationshipbetween the molecular volumes and Stokes radii for manyorganic solvents has been discussed with regard to the shapesof the molecules;
+16thus the experimental crSvalues are very
+important for describing the transport phenomena in actualsystems. Until recently, reliable values of the self-diffusioncoefficient were limited, and the Stokes radii have beencalculatedfromtheshapesofthemolecules.Actualtranslationaldiffusion in liquids is affected by intermolecular attraction andrepulsion; therefore, cr
+Sprovides information on the molecular
+interactions. Here it is shown that the pure solvents generallyused for the electrolytes in the lithium batteries have similardiffusion properties. This information is extremely importantfor improving the efficiency of ion transport through judiciouschoices of solvent combinations.
+Roles of the Solvents in the Diffusion of Lithium and
+TFSI.The self-diffusion coefficients of the solvent, the anion
+TFSI, and lithium shown in Table 2 indicate that the diffusioncoefficient of the solvent decreases with addition of LiTFSI,although the solvent remains the fastest diffusing species. Theratio of the decrease of the diffusion coefficient of the solventwas largest in THF. From Figure 2, the diffusion coefficientsofTFSIaregenerallylargerthanthoseofthelithiumiondespite
+Figure4. Ionicconductivityversusthesumofthediffusioncoefficients
+of lithium ( DLi) and TFSI ( DTFSI).
+Figure 5. Degree of dissociation versus the self-diffusion coefficient
+of the solvent.
+óD)Ne2
+kT(D++D-)(1-Œ) (3)D)kT
+cðŁrS(4)522J. Phys. Chem. B, Vol. 103, No. 3, 1999 Hayamizu et al.
+
+the smaller size of the lithium ion. Thus the solvation of the
+lithium ion can be assumed. From the Stokes -Einstein relation-
+ship,theratioofthediffusioncoefficientshouldbeproportionalto the reciprocal of the ratio of the radius of the species, whichis shown in Figure 3.
+When the solvents are the cyclic carbonates and esters, R
+TFSI
+is almost 1.3. Using the van der Waals radii of TFSI (0.326
+nm), GBL (0.268 nm), and PC (0.276 nm) calculated by theMM2 method,
+15the ratios of the size of TFSI to those of GBL
+and PC are 1.22 and 1.18, respectively, which agrees with thevalues for R
+TFSIof 1.4 (GBL) and 1.3 (PC) obtained from the
+diffusion coefficients. The value of RTFSIindicates that TFSI is
+not significantly solvated and diffuses similarly to the solvent.TheR
+Livalues of lithium are between 2.1 and 2.3. Since the
+size of the lithium ion is about 30% of that of the solvents, RLi
+must be determined mainly by the size of the solvation sphere.
+It is likely that a lithium ion is surrounded by two solventmolecules in a sandwich type coordination, as proposed byCazzanelli and co-workers.
+17If the sandwich configuration is
+very stable and diffuses together with lithium, RLishould be
+much larger than 2. It is clear that the solvent molecules areexchanging between the coordinated sites and the bulk solvent.
+When the solvents are DEE, DMC, EP, and DOx, R
+TFSIand
+RLiof each electrolyte have values within the range 2.3 -2.8.
+ThisindicatesthestrongformationoftheLiandTFSIionpairs,which are surrounded by the one or more solvent molecules.This model agrees with the small degree of dissociation shownin Figure 5.
+The linear ethers DME, DG, and TG, a family of glymes,
+showsimilarbehavior.DMEhastwooxygenatomsintheetherstructure, and from the large R
+Livalue (2.8), the solvation
+number is larger than 2 or the anion TFSI is paired in thesolvationsphere.Also,the R
+TFSIislarge(2.4)andindicatesthat
+a 1 to 1 interaction of TFSI and solvent DME is possible. Hereitisnecessarytoconsiderthatthesamesolventmoleculeentersthe solvation spheres of lithium and TFSI at the same time. Asdiscussedlater,apartialionpairisformedbetweenlithiumandTFSIinDME,wherethelithiumionissurroundedbytwoDMEmolecules and one DME molecule is shared with TFSI. Sincethe measuring time scale of the PGSE-NMR method is of theorder of ¢(i.e., 10
+-2-10-3s), the relative diffusing sizes of
+the ions with the solvent molecules are always well averaged.The picture of the solvation and the ion pairing in DME is thata lithium ion is coordinated by two DME molecules and formsa pair with TFSI through one solvent molecule. When thecounterion is exchanged, the unit of TFSI and one molecule ofDME is interchanged. Schematically, (DME -Li
++-DME -
+TFSI-) exchanges in the coordination sphere as (DME -Li+)
++(DME -TFSI-).DGandTGhavethreeandfouretheroxygen
+atoms, respectively, in one molecule. Since there is evidencethat the TFSI in DG and TG is solvated as shown in Figure 3,thesolvationschemeofalithiumionissimilartothatofDME.But the stability of the solvation of DG and TG is less thanthat of DME because of the larger sizes of DG and TG.
+Diffusion and Ionic Conductivity. Since the self-diffusion
+coefficients measured by the PGSE-NMR method include allthe species (i.e., isolated, ion-paired, and solvated states), themeasured values are the population-weighted averages of thevariousstates.Ontheotherhand,ionicconductivityresultsfromthe charged ions (i.e., cations and anions). When the solventsare classified as shown in Figure 4, good correlations betweenthe ionic conductivity and the sum of the diffusion coefficientscan be observed. Among the cyclic carbonates and esters, thediffusions and ionic conductivities increase as the sizes of thesolvent molecules decrease although the carbonates and the
+esters belong to different series.
+The structural analogues of the linear ethers, TG, DG, and
+DME, belong to another series as shown in Figure 4. Asdescribed above, the solvation scheme is different from that ofthe cyclic carbonate and the esters. But the trend is much thesame in that as the diffusion of the solvent increases, the ionicconductivityalsoincreases.InDMC,DEE,andDOx,thestableion pair is surrounded by one or more solvents on average, andas a result, the ionic conductivity is very small. When thechemical structures of DEE and DME are considered, the twoterminal methyl groups in DME are replaced by ethyl groupsin DEE, which gives a large difference in ion-pair formationand solvation. NMP is well-known to dissolve organic com-poundswellandisusedinlithiumbatterysystems.
+18Itisclearly
+shown that the lithium ion is solvated by NMP, but the ionicconductivity is very small, even compared to those of solventsof similar diffusion coefficients probably because of the smalldegree of dissociation. THF and EP show slightly larger ionic
+conductivitiescomparedtothoseestimatedfromtheirdiffusionbehaviors.
+Degree of Dissociation. The Nernst -Einstein equation
+connecting the ionic conductivity and the diffusion of the ionswas originally derived for the infinitely dilute state, andphenomenologically we applied our data to eq 3. The relation-ship between the degree of dissociation and the self-diffusioncoefficient of the solvent in Figure 5 provides some veryimportantinformationonthenatureofthesolutionelectrolytes,similar to our previous paper discussing polymer gel electro-lytes.
+7Principally, it must be noted that the degree of dissocia-
+tion varies depending on the concentration of the salt andtemperature.
+The dissociation factors of the cyclic carbonates and esters
+are between 0.6 and 0.7 and the dielectric constants of thesolventarealsolargeasshowninTable1.Asdescribedabove,the lithium ion is solvated with two molecules on average andTFSI is isolated from the solvent, although the ion-pairformation is about 35 -40%. From the self-diffusion data in
+Figure3,theion-pairformationisnotclearlyshown,suggestingthat the lifetime of the ion-pair formation is shorter than ¢(ms
+order) at 30 °C. The second group (i.e., TG, DG, THF, EP, and
+DME) have degrees of ion dissociation around 0.35, and thesolvent dielectric constants are about 7. From the solvationscheme, in addition to the lithium, TFSI has an affinity for thesolvent and the formation of ion pairs can be assumed to occuras solvated ion pairs such as “solvent -Li
++-solvent -TFSI-”
+for TG, EG, THF, and DME. The averaged lifetime of the ionpaircanbeassumedtobelongerthan ¢fortheionpairbecause
+its existence is estimated from the NMR diffusion measure-ments. The third group contains DEE, DMC, and DOx, wherethe degree of dissociation is about 0.1 and the dielectricconstants of DMC and DOx are 3.1 and 7.1, respectively. Thesolvation scheme can be estimated as “solvent -Li
++TFSI-”o r
+“solvent -Li+TFSI--solvent”. The ion pair is very stable and
+can be observed from the diffusion measurements.
+Cation Transport Number. The cation transport number t+
+can be calculated from the diffusion coefficient as19;20t+)
+DLi/(DLi+DTFSI), and the results of all the electrolytes are
+showninFigure6.Thecycliccarbonatesandestershavecationtransport numbers between 0.38 and 0.4 because the solvatedlithium ion diffuses slower than the isolated anion. The cationtransport numbers in the family of glymes are 0.45, even if
+thesolventdiffusioncoefficientsarescattered.Themechanismsof the ion diffusions in the glymes must be very similar. In theOrganic Electrolytes Containing LiN(SO
+2CF3)2 J. Phys. Chem. B, Vol. 103, No. 3, 1999 523
+
+DEE, DMC, EP, and DOx group, although the degree of
+dissociation is small and ion-pair formation is large, the cationtransfer numbers are larger, where lithium diffuses fastertogether with the solvent compared to the anion diffusion.
+Conclusions
+The most commonly used organic main solvents in recharge-
+able lithium electrolytes form a solvation shell around thelithium ion with the average shell containing two solventmolecules while the anion TFSI is not solvated, and short-timeion-pair formation can be shown in these electrolytes. Morestable ion pairs are formed in the cosolvents such as DME ortheglymeswherethelithiumionsaresurroundedbytwosolventmolecules, one of which is shared with TFSI. When exchangeoccurs between different counterions, TFSI diffuses with onesolventmolecule.OthercosolventssuchasDMC,DEE,orDOxform stable ion pairs without the solvents between the ions,and the solvent shells are outside the ion pairs.
+From the relationship between the sum of the self-diffusion
+coefficients of lithium and TFSI and the macroscopic ionicconductivity,thesolventscanbeclassifiedintothreecategories.One is the cyclic carbonates and esters, which have a closecorrelation between the ionic conductivity and the diffusioncoefficients of lithium and TFSI. The degree of dissociation ofthe ion pair is large and about 64%. The next category is TG,DG, and DME, which are the glyme family of CH
+3O-(CH2-
+CH2O)n-CH3.A sndecreases, the ionic conductivity and thediffusioncoefficientsincrease.Themolecularweightmustaffect
+this correlation, and the degree of dissociation is about 37%for all the solvents in this family. The third solvent groupincludes DMC, DEE, EP, and DOx, where due to the stableion-pair formation, the ionic conductivity is small although thesolvent and the ion pair diffuse with reasonable speed corre-sponding to the small viscosity.
+Acknowledgment. C.G.M. acknowledges a ITIT and STA
+fellowship for a 15 month stay at NIMCR. The authors thankDr. W. S. Price for his valuable comments.
+References and Notes
+(1) Packer, K. J. In Encyclopedia of Nuclear Magnetic Resonance ;
+Grant, D. M., Harris, R. K., Eds.; Wiley: New York, 1996; pp 1615 -
+1626.
+(2) Johnson,C.S.,Jr.In EncyclopediaofNuclearMagneticResonance ;
+Grant, D. M., Harris, R. K., Eds.; Wiley: New York, 1996; pp 1626 -
+1644.
+(3) Price, W. S. In Annual Reports on NMR Spectroscopy ; Webb, G.
+A., Ed.; Academic Press: London, 1996; pp 51 -142.
+(4) Price, W. S. Concepts Magn. Reson. 1997,9, 299 -336.
+(5) Price, W. S. Concepts Magn. Reson. 1998,10, 197 -237.
+(6) Naejus,R.;Coudert,R.;Willmann,P.;Lemordant,D. Electrochim.
+Acta1998,43, 275 -284.
+(7) Hayamizu, K.; Aihara, Y.; Arai, S.; Price, W. S. Solid State Ionics
+1998,107,1-12.
+(8)ApplicationsofElectroacti VePolymers ;Scrosati,B.,Ed.;Chapman
+and Hall: London, 1993.
+(9) Baril, D.; Michot, C.; Armand, M. Solid State Ionics 1997,94,
+35-47.
+(10) Mills, R. J. Phys. Chem. 1973,77, 685 -688.
+(11) Stejskal, E. O. J. Chem. Phys. 1965,43, 3597 -3603.
+(12) Southall, J. P.; Hubbard, H. V. St. A.; Johnston, S. F.; Rogers, V.;
+Davies, G. R.; McIntyre, J. E.; Ward, I. M. Solid State Ionics 1996,85,
+51-60.
+(13) Balucani, U.; Vallauri, R.; Gaskell, T. Ber. Bunsen-Ges. Phys.
+Chem.1990,94, 261 -264.
+(14) Collings, A. F.; Mills, R. J. Chem. Soc., Faraday Trans. 1970,66,
+2761 -2766.
+(15) Ue, M. J. Electrochem. Soc. 1994,141, 3336 -3342.
+(16) Edward, J. T. J. Chem. Educ. 1970,47, 261 -270.
+(17) Cazzanelli, E.; Croce, F.; Appetecchi, G. B.; Benevelli, F.;
+Mustarelli, P. J. Chem. Phys. 1997,107, 5740 -5747.
+(18) Blomgren, G. E. In Lithium Batteries ; Gabano, J.-P., Ed.; Aca-
+demic: London, 1983; p 12.
+(19) Gorecki, W.; Andreani, R.; Berthier, C.; Armand, M.; Mali, M.;
+Roos, J.; Brinkmann, D. Solid State Ionics 1986,18/19, 295 -299.
+(20) McLin, M. G.; Angell, C. A. J. Phys. Chem. 1996,100, 1181 -
+1188.
+(21) Ue, M.; Mori, S. Kino Zairyo 1995,15, 48.
+(22) Pal, A.; Singh, Y. P. J. Chem. Eng. Data 1996,41, 1008 -1011.
+(23) Ugelstad, J.; Berge, A.; Listou, H. Acta Chem. Scand. 1965,19,
+208-216.
+Figure 6. DLi/(DLi+DTFSI) versus the diffusion coefficient of the
+solvent.524J. Phys. Chem. B, Vol. 103, No. 3, 1999 Hayamizu et al.
+

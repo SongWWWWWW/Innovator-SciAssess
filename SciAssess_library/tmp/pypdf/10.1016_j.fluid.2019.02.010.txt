@@ -1,0 +1,759 @@
+Thermodynamic properties of hydrophobic deep eutectic solvents and
+solubility of water and HMF in them: Measurements and PC-SAFTmodeling
+Carin H.J.T. Dietza,b, Annika Ervec, Maaike C. Kroond, Martin van Sint Annalandb,
+Fausto Galluccia, Christoph Heldc,*
+aInorganic Membranes and Membrane Reactors, Department of Chemical Engineering and Chemistry, Eindhoven University of Technology, PO Box 513,
+5600 MB Eindhoven, Netherlands
+bChemical Process Intensi ﬁcation, Department of Chemical Engineering and Chemistry, Eindhoven University of Technology, PO Box 513, 5600 MB
+Eindhoven, Netherlands
+cLaboratory of Thermodynamics, Department of Biochemical and Chemical Engineering, TU Dortmund University, Emil-Figge-Str. 70, 44227 Dortmund,
+Germany
+dKhalifa University of Science and Technology, Petroleum Institute, Chemical Engineering Department, P.O. Box 2533, Abu Dhabi, United Arab Emirate s
+article info
+Article history:
+Received 27 November 2018
+Received in revised form
+5 February 2019Accepted 6 February 2019Available online 13 February 2019
+Keywords:
+DESVapor pressureDensity5-HydroxymethylfurfuralGreen solventsabstract
+Recently, hydrophobic deep eutectic solvents (DESs) were proposed as interesting solvents for bio-
+reﬁnery processes, such as the production of 5-hydroxymethylfurfural (HMF) from glucose in an aqueous
+environment. Physicochemical property data of hydrophobic DES þwater/HMF systems are of utmost
+importance for process design. In this work, density and vapor pressure of eight different hydrophobicDESs, as well as water solubility and HMF solubility in these DESs were experimentally determined. The
+solubility was modeled using the pseudo-pure component approach within the framework of Perturbed-
+Chain Statistical Associating Fluid Theory (PC-SAFT). New pure-component parameters for the eighthydrophobic DESs were obtained by ﬁtting to measured density and vapor-pressure data, instead of to
+density data only. Based on these new pure-component parameters for the DESs, the solubilities of water
+and of HMF in the hydrophobic DESs were modeled in good agreement with the experimental data at298 K and atmospheric pressure.
+©2019 Elsevier B.V. All rights reserved.
+1. Introduction
+In the last decade, deep eutectic solvents (DESs) were proposed
+as a new class of sustainable designer solvents [ 1]. DESs are
+composed of two or more (solid) components, which most likely
+interact via hydrogen bonding and/or Van der Waals interactions
+[2,3]. These physical interactions signi ﬁcantly lower the melting
+temperature of the mixture compared to the melting temperature
+of its constituents, and stabilize the con ﬁguration of the liquid at
+room temperature. The ﬁrst DESs reported in literature were
+composed of combinations of amides and choline chloride [ 4,5].
+Because of the strong hydrogen-bond interactions in these mix-
+tures, these DESs also showed strong interaction with water andwere therefore hydrophilic and hygroscopic. As these DESs were
+water-miscible, they were unsuited as extracting agents for the
+liquid-liquid extraction of products from aqueous phases. Instead,
+hydrophobic DESs, which consist of hydrophobic constituents and
+minimize the water-content in the DESs, can be used for this pur-
+pose and they were reported for the ﬁrst time in literature in 2015
+[6].
+Even though hydrophobic DESs are relatively new, already
+several applications have been published, including the separation
+of caffeine and vanillin [ 6,7], metal ions [ 8,9] and pesticides [ 10]
+from an aquatic environment by means of liquid-liquid extraction,
+and the removal of furfural and 5-hydroxymethylfurfural (HMF)
+from water by the use of DES-impregnated membrane technology[11]. Furthermore, hydrophobic DESs were used for the capture of
+CO
+2[12,13] and applied as micro-extracting agents in emulsions
+[14]. Finally, hydrophobic DESs have been used for the extraction of
+components from leaves [ 15,16].*Corresponding author.
+E-mail address: christoph.held@tu-dortmund.de (C. Held).
+Contents lists available at ScienceDirect
+Fluid Phase Equilibria
+journal homepage: www.elsevier.c om/locate/ﬂuid
+https://doi.org/10.1016/j. ﬂuid.2019.02.010
+0378-3812/ ©2019 Elsevier B.V. All rights reserved.Fluid Phase Equilibria 489 (2019) 75 e82
+For all these applications, it is important that the mutual solu-
+bility of hydrophobic DES and water is minimized. Furthermore, it
+is desirable that the constituents of the DES are sustainable (and
+environmentally friendly). Few hydrophobic DESs that ful ﬁll both
+requirements have already been presented in literature [ 17].
+However, it is expected that many more hydrophobic DESs exist,
+which have yet to be discovered. Reason is that there is an almost
+inﬁnite choice in selecting both constituents and their ratio. Ex-
+periments for DES ’design and the selection of the best performing
+DESs for speci ﬁc applications are very time-consuming. Thus, it is
+extremely important to develop robust models that are able to
+predict the solid-liquid phase diagram of DES constituents and the
+thermophysical properties of hydrophobic DESs.
+The thermodynamic model Perturbed-Chain Statistical Associ-
+ating Fluid Theory (PC-SAFT) was found to be able to successfully
+predict several physicochemical properties of hydrophobic DESs
+[12,18]. However, in these works the pure-component parameters
+of the DES constituents were ﬁtted to density data only. Recently,
+vapor-pressure data have become available for several hydrophobic
+DESs [ 18] and these data will be used in this study in order to obtain
+improved pure-component parameters that are ﬁtted to both,
+density data and vapor-pressure data.
+In this work, PC-SAFT will be applied to predict the phase
+behavior of mixtures containing one hydrophobic DES and either
+water or HMF. Eight hydrophobic DESs were considered in this
+work. These mixtures are important in biore ﬁnery processes,
+where DESs can be used as a solvent for the production of HMF
+from sugars in an aqueous environment [ 19e21]. Further, it is
+important to quantify the amount of water that can maximally be
+present in a liquid DES in contact with aqueous phases. Thus, this
+work aims at predicting solubility of water in DES phases that are in
+equilibrium with the aqueous phase, as well as the solubility of
+furfural and HMF in “water-free ”DESs. The predicted solubilities
+willﬁnally be compared to new experimental data that will be
+presented in this work as well; this data includes saturated water
+contents of the DES phase which is in equilibrium with a DES-poor
+water phase, as well as solid solubility data of HMF in the pure
+DESs.
+2. Materials and methods
+2.1. Chemicals
+The chemicals used in this work, including their purity, source
+and melting point, are presented in Table 1 . All chemicals were used
+as obtained from the suppliers.
+2.2. DESs preparation
+Table 2 lists the eight different hydrophobic DESs prepared in
+this work, including their hydrogen bond donors (HBDs), hydrogenbond acceptors (HBAs) and the molar ratio between HBD and HBA.
+Both room-temperature solids (HBD and HBA) were weighed using
+a Mettler Ax205 balance with an accuracy of ±0.2$10/C04g and mixed
+in the desired molar ratio in a round bottom ﬂask, to produce an
+approximate amount of 25 g of each DES. The round bottom ﬂask
+was stirred and heated in an oil bath at 313 K for 2 h to obtain a
+liquid, the DES. An IKA RCT basic magnetic stirrer was used for
+monitoring the stirring speed and temperature. An IKA ETS-D5
+temperature controller with an uncertainty of ±0.1 K was used for
+temperature control. The DES remained liquid after cooling to room
+temperature. To ensure the validity of the measurements, each DES
+was prepared at least in two independent syntheses.
+2.3. Density of DESs
+The density of the hydrophobic DESs was measured with an
+Anton-Paar DMA 4500 M vibrating tube with a density accuracy of
+±50$10/C06gc m/C03and a temperature accuracy of ±0.05 K. The
+discrepancy of the density from several reference oils that were
+measured was not higher than ±0.00001 g cm/C03.
+2.4. Total vapor pressure of the DESs
+2.4.1. Experimental method
+Vapor pressures of the prepared hydrophobic DESs were
+measured using a HS20 head space, a GC-2010-plus gas chro-
+matograph of Shimadzu (with a capillary 100% dimethylpolysilox-
+ane Agilent DB-1MS ultra inert column with a length of 30 m,
+diameter of 0.25 mm and a ﬁlm thickness of 0.25 mm), and a MS
+QP2020 of Shimadzu. The head-space keeps the sample at a certain
+temperature, with an accuracy of ±0.5 K, for a speci ﬁed period of
+time. By means of GC and MS, the constituents were separated and
+detected [ 22,23]. The sample line temperature has an accuracy
+±0.5 K and the transfer line temperature ±0.5 K. The GC-2010-plus
+has an accuracy in temperature ±1% (calibration at 0.01 K). Helium
+was used as carrier gas and the settings of the HS-GC-MS can be
+found in Table S1 in the supporting information. 0.5 g DES was put
+in 20 ml vials and incubated for different times (5-15-30-60-
+120 min) at different temperatures (313-333-353-373 K). After in-
+cubation, 1 mL of the gas-phase was sampled and the concentra-
+tions of the DESs constituents in the gas-phase were analyzed with
+GC-MS. From these concentrations vapor-pressure data were ob-
+tained using the Clausius-Clapeyron equation. Vapor-pressure
+measurements were repeated ﬁve times, and the standard devia-
+tion was found to vary between 3.4 and 20 Pa, depending on the
+DES structure and temperature.
+2.4.2. Vapor-pressure modeling
+The4-4approach was used in this work to model the vapor-
+liquid equilibrium of the DESs under investigation at various tem-
+peratures yielding the total vapor pressure at constant
+Table 1
+Chemicals used, including purity, melting point ( Tm) (both provided by the supplier), provider and CAS number.
+Name Purity Provider CAS number Tm(K)
+Decanoic acid >98 wt% Sigma Aldrich 334-48-5 300 e305
+Dodecanoic acid >98 wt% Sigma Aldrich 143-07-7 316 e318
+Furfural >99 wt% Sigma Aldrich 98-01-1 237
+5-Hydroxymethylfurfural /C2199 wt% Sigma Aldrich 67-47-0 301 e307
+n-Tetraoctylammonium bromide ~98 wt% Sigma Aldrich 14866-33-2 368 e371
+Thymol >99 wt% TCI Chemicals 89-83-8 322 e325
+Menthol >99 wt% Sigma Aldrich 98-78-1 304
+Lidocaine >99 wt% Sigma Aldrich 137-58-6 339 e342
+HYDRANALTM-Chloroform e HONEYWELL Fluka ™ 67-66-3 e
+HYDRANALTM-Composit 2 e HONEYWELL FlukaTM eeC.H.J.T. Dietz et al. / Fluid Phase Equilibria 489 (2019) 75 e82 76
+composition. The DESs were considered as a pseudo-pure system,
+i.e. the pseudo-pure component modeling approach was applied in
+this work. Thus, the approach does not differ from ﬁtting param-
+eters for conventional organic solvents to according experimental
+data, e.g. Ref. [ 26].
+2.5. Water content of the DES phase
+The liquid-liquid equilibrium of systems water þhydrophobic
+DES was not characterized completely in this work. That is, only the
+water solubility in the DES-rich phase (after contacting and equil-
+ibration with water) was measured rather than the complete
+mutual solubilities of water and DES. Two different methods were
+applied in this work, which are presented in the following. The
+water content of the DESs before mixing with water was also
+determined and are reported in supporting information Table S2 .
+2.5.1. Equilibration method
+Around 0.5 g of a DES was placed in a 1.5 ml Eppendorf®tube,
+and about 0.5 g of water was added by means of a disposable 2 ml
+syringe. Each step was accompanied by weighing using the balance
+XS205 DualRange by Mettler Toledo (Wien, Austria). The sample
+was then placed in a Thermomixer C from Eppendorf (Wesseling-
+Berzdorf, Germany) and it was shaken at 298 K and 1100 rpm for
+about 2 h. Subsequently, the sample was centrifuged in the bench
+centrifuge 5418 R from Eppendorf (Wesseling-Berzdorf, Germany)
+at 298 K and 14,000 rpm for 15 min. Finally, the sample was allowed
+to settle for at least 2 h.
+The centrifugation step was not required for the mixtures with
+the DESs deca-men, deca-thy or thy-lid; this was validated by
+analyzing and comparing the LLE data with and without centrifu-
+gation step, which yielded same results within experimental un-
+certainty. However, the centrifugation step was crucially required
+for mixtures containing the DES deca-lid (each molar ratio) or deca-
+n8888Br. In these systems, three apparent phases could be
+observed if too much water was added at once, and local in-
+homogeneity could only be removed by centrifugation.
+2.5.2. Optical method
+The results of the above-described method were additionally
+validated with an optical method. Around 0.5 ml of a DES was
+placed in a 1.5 ml Eppendorf®tube and weighed. Then a drop of
+water was added by means of a disposable syringe. The sample was
+then placed in a Thermomixer C from Eppendorf (Wesseling-
+Berzdorf, Germany). The temperature was set to 298 K and the
+shaking frequency to 1100 rpm. After a settling time of 20 min it
+was visually checked whether the system was phase-separated or
+not. This process was repeated until a second phase was detected,
+and the amount of added water was recorded by differential
+weighing. This method has a very high uncertainty, and it was only
+applied for the purpose of cross-validation.2.5.3. Analysis
+In order to analyze the water content in the DES phase, samples
+were drawn carefully from the DES phase, which was the upper
+phase for all systems, and analyzed by Karl-Fischer-titration. The
+automatic titrator 915 KF Ti-Touch from Metrohm (Herisau,
+Switzerland) was used. The measurement is a volumetric deter-
+mination with a one-component reagent. To avoid esteri ﬁcation of
+the carbonic acid (which is a constituent of all the considered DESs)within the DES by methanol, the chloroform-based reagent
+HYDRANALTM chloroform from Honeywell Fluka ™(Bucharest,
+Romania) was used. The titrant used was HYDRANAL Composite 2
+from Honeywell Fluka ™.I na ﬁrst step, the titer was determined.
+For this, a droplet of pure water was added to chloroform through
+the septum using a disposable syringe. This procedure was
+repeated three times and the titer was averaged. After determining
+the titer, the samples were analyzed and the water content of the
+DES phase was calculated by means of the titer and the differential
+weighing using the balance TE 214 S from the company Sartorius
+(G€ottingen, Germany), which transmitted the mass of the injected
+sample. The analysis of the sample was carried out four times in
+this work, and the values were averaged.
+2.5.4. LLE modeling
+The water content of the hydrophobic DES phase (DES) equili-
+brated with a water-rich phase (aq) that contains low amounts of
+DES phase was modeled using the iso-activity criterion, which can
+be applied for low absolute pressures:
+xðaqÞ
+watergðaqÞ
+water¼xðDESÞ
+watergðDESÞ
+water(1)
+The required activity coef ﬁcients of water gwater in both phases
+were predicted with PC-SAFT in order to ﬁnally obtain the solubility
+of water in the DES phase, expressed as mole fraction of water xwater
+in the DES phase.
+2.6. Solubility of HMF
+2.6.1. Solubility measurements
+The solubilities of furfural and of HMF were measured in three
+selected hydrophobic DESs (in duplo) by the cloud-point method.
+Five grams of every DES were weighed in a vial. The vials wereheated to one of the desired temperatures (303 K). Every 2 h a small
+amount of HMF was added. Only if the small amount was dissolved
+after 2 h, the experiment was continued by adding again a weighed
+amount of HMF. This was repeated until full saturation was ach-
+ieved. The measurements in duplo yielded standard uncertainties
+u(w)¼0.005, u(T) ¼0.2 K.
+2.6.2. Solubility modeling
+Solubility of HMF in the hydrophobic DESs were modeled in this
+work using a simpli ﬁed equilibrium condition according to Praus-
+nitz [ 24] and Gmehling et al. [ 25].Table 2
+DESs prepared in this work including their HBD, HBA, HBD:HBA ratio and abbreviation.
+HBD HBA Molar ratio HBD:HBA Abbreviation
+Decanoic acid n-Tetraoctylammonium bromide 2:1 deca-n8888Br
+Decanoic acid Thymol 1:1 deca-thyDecanoic acid Lidocaine 2:1 deca-lid 2:1Decanoic acid Lidocaine 3:1 deca-lid 3:1Decanoic acid Lidocaine 4:1 deca-lid 4:1Decanoic acid Menthol 1:1 deca-men
+Thymol Lidocaine 2:1 thy-lid
+Dodecanoic acid Lidocaine 2:1 dode-lidC.H.J.T. Dietz et al. / Fluid Phase Equilibria 489 (2019) 75 e82 77
+lnxl
+HMFglHMF¼/C0Dhfus
+HMF
+RT/C18
+1/C0T
+Tm
+HMF/C19
+(2)
+This equation assumes a pure solid HMF phase (no mixed water-
+HMF crystals) and further neglects the temperature dependency of
+the heat capacities. Dhfus
+HMFand Tm
+HMF represent the molar fusion
+enthalpy and the temperature of melting of pure HMF, respectively.
+The in ﬂuence of the medium on the solubility of HMF is described
+by the activity coef ﬁcient ( gl
+HMF), which mimics the molecular self-
+interactions and cross-interactions in the liquid phase. The melting
+properties for HMF were taken from literature [ 31].
+2.7. PC-SAFT
+It can be observed from equations (1) and (2) that activity co-
+efﬁcients are required for predicting the water solubility in a DES
+phase and the HMF solubility in a pure DES, respectively. In this
+work, activity coef ﬁcients were predicted with PC-SAFT [ 26], which
+calculates the residual Helmholtz energy as the sum of the energy
+contributions due to hard-chain repulsion ahc, dispersion adisp, and
+association aassocﬁnally yielding the residual Helmholtz energy
+ares:
+ares¼ahcþadispþaassoc(3)
+Once aresis computed from equation (3)thermodynamic
+properties (e.g., fugacities) can be derived from the volume and
+composition dependency of ares, which is textbook thermody-
+namics (e.g. Refs. [ 26,28]). To describe mixtures, combining and
+mixing rules were applied, namely the conventional Berthelot-
+Lorentz rules including one additional binary parameter kijthat
+corrects the dispersion-energy parameter for the mixture uijfrom
+the geometric mean of the self-dispersion energy parameters ui
+and uj
+uij¼ﬃﬃﬃﬃﬃﬃﬃﬃﬃuiujp/C01/C0kij/C1(4)
+The cross-association energy between two associating sub-
+stances iand jwas characterized using the rules from Wolbach and
+Sandler [ 27].
+εAiBj¼1
+2/C16
+εAiBiþεAjBj/C17
+(5)
+kAiBj¼ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+kAiBikAjBjp ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃsiisjjp
+1
+2/C0siiþsjj/C1!3
+(6)
+with the Boltzmann constant kB, the association-energy parameter
+εAiBi=kB, and the association-volume parameter kAiBi, as well as the
+segment diameter si.
+3. Results
+3.1. Experimental results
+3.1.1. Density data of pure hydrophobic DESs
+The density of the liquid DESs between 293 K and 328 K at
+101 kPa are presented in Fig.1 , and the experimental data is listed in
+Table S3 in the Supporting information.
+As can be observed from Fig. 1 , the liquid density decreases
+linearly with temperature, and the slope of the lines is very similar
+for the different DESs under consideration. The density of the hy-
+drophobic DESs are in the same order of magnitude as other DESs
+[12].3.1.2. Total vapor pressures of pure hydrophobic DESs
+The vapor pressures were measured for the DES deca-n8888Br.
+For all other DESs, the vapor-pressure data was already available
+from literature [ 18]. The results are listed in Table 3 . As expected,
+the volatility of deca-n8888Br is very low, because of the low vapor
+pressure of n8888Br, which also in ﬂuences the vapor pressure of
+deca and the total vapor pressure. The total vapor pressure of deca-
+n8888Br is in the same order of magnitude as the hydrophobic DESs
+[18]. The same holds true for the data of dode-lid.
+3.1.3. Experimental HMF solubility data in hydrophobic DESs
+The solubility of HMF in the liquid DESs at 303 K and 101 kPa are
+presented in Table 4 . Exemplarily, only HMF solubility in three
+different DESs was measured, namely in deca-thy, deca-n8888Br
+and thy-lid, respectively. Considering the data presented in Table 3 ,
+it becomes obvious that the solubility of HMF in all three DESs is
+very high; the solubility varies between 75w% and 85w%. Although
+not shown, miscibility data were also recorded at higher temper-
+atures (323 K and 373 K), and as a result it could be observed that
+the miscibility of HMF/DES mixtures does hardly depend on tem-
+perature within the considered temperature range and in the DESs
+under investigation.
+3.1.4. Experimental water solubility data in hydrophobic DES phase
+Two different methods were applied to measure the liquid-
+liquid equilibrium, an optical method upon stepwise adding wa-
+ter to a homogeneous DES phase, and an equilibration method that
+combines mixing, settling and centrifugation. The latter is the
+preferred method. The results using this method are listed inFig. 1. Densities of deca-lid 2:1, deca:lid 3:1, deca:lid 4:1, dode-lid, deca:men, deca:thy
+and thy:lid as a function of the temperature at p ¼101 kPa. The symbols represent the
+experimental data and the solid lines represent the PC-SAFT results using the pa-rameters from Table 7 .
+Table 3
+Partial pressures of the constituents of the DESs dode-lid and deca-n8888Br andtheir total vapor pressures at different temperatures measured in this work.
+T[K] p
+dodecanoic acid [Pa] plidocaine [Pa] ptot[Pa]
+333 3 0 3
+353 12 1 13373 34 2 36T[K] p
+decanoic acid [Pa] pn8888Br [Pa] ptot[Pa]
+353 11 0 11373 39 0 39
+Standard uncertainties are u(T)¼0.5 K and u(p)¼10%.C.H.J.T. Dietz et al. / Fluid Phase Equilibria 489 (2019) 75 e82 78
+Table 5 , which show that the LLE measurements of DES þwater
+mixtures using three independently synthesized DESs agree well
+with each other (samples P1 eP2eP3 in one line). Further, some
+conclusions can be drawn from these results: In general, the watercontent of DESs is about 2 wt%, except for those of the combination
+of decanoic acid with lidocaine. The combination of deca-lid causes
+much higher water contents in the DES phase than for mixtures
+with other DESs. The fact that especially the DESs containing big
+amounts of lidocaine contain the comparatively highest amounts of
+water is surprising as lidocaine itself is only marginally soluble in
+water.
+The results obtained with the equilibration method were further
+compared to measurements with the optical method. The latter are
+presented in Table 6 . It can be nicely seen that the results obtained
+with both methods are in very good agreement. It should be
+stressed that the optical method only yields reasonable results, if
+clearly two separated liquid phases are observed upon addition of
+water to DES. Note, that for other systems (e.g. water þdeca-lid)
+additional local phases were observed. In these cases, phase equi-
+librium was not reached completely and the equilibration method
+(shaking þsettling þcentrifugation) is required.3.2. Estimated pure-component PC-SAFT parameters for the
+hydrophobic DESs
+Two main modeling approaches have been established for
+characterizing DES in the PC-SAFT framework [ 28]. The ﬁrst is an
+individual-component modeling approach in which both of the DES
+constituents are explicitly accounted for in the modeling. The sec-
+ond approach neglects the fact that DESs are composed of two
+different constituents, and rather one DES is treated as a pseudo-
+pure component. In this work, the second approach was fol-lowed, i.e. the DESs were considered as pseudo-pure components.
+Modeling phase equilibria with PC-SAFT requires estimating the
+ﬁve pure-component parameters m
+seg,i,si, and ui/kB,3AiBi/kBand
+kAiBi. In addition, the number of association sites Nsite(association
+scheme) must be set prior to calculations. The latter was not treated
+as aﬁtting parameter. Rather, for the hydrophobic DESs, a 2B as-
+sociation scheme was applied according to previous works on PC-
+SAFT modeling DESs and DES-based mixtures [ 12e28]. In previ-
+ous works, the pure-component parameters were ﬁtted to liquid
+density data of the DESs. In this work, a new strategy was followed,
+as a previous work provided total vapor pressures of the DESs. The
+pure-component parameters, mseg,i,si, and ui/kB,3AiBi/kBand kAiBiof
+the designated DESs were ﬁtted to liquid density data and vapor-
+pressure data from literature and from this work using the objec-
+tive function OF, which weighs all data points equally.
+OF¼XNP density
+i 
+rmod/C0rexp
+rexp!2
+þXNP vapor pressure
+i 
+pmod/C0pexp
+pexp!2
+(7)
+It should be noted that in previous works on modeling DESs the
+association parameters 3AiBi/kBand kAiBiwere set to constant values
+[12e28]. This was not possible in this work for a fair description of
+vapor-pressure data. Thus, 3AiBi/kBand kAiBiwere also treated as
+adjustable parameters. Further, it should be mentioned that the
+applied pseudo-pure component modeling approach requires a
+new PC-SAFT pure-component parameter set for each new
+composition of one DES, which might be considered as drawback of
+the suggested approach. However, in many cases only DESs at
+certain compositions are used in certain applications, and in this
+case the pseudo-pure component modeling approach combines
+simplicity with speed advantages, especially if the approach will be
+applied in process design tools for multi-component systems.
+Applying the OFand the described modeling strategy within the
+PC-SAFT framework yielded the pure-component parameters listed
+inTable 7 . Although the DESs considered here consist of two
+components at ﬁxed composition, PC-SAFT pseudo-pure compo-
+nent parameters are in reasonable ranges. The parameters for the
+DES deca-n8888Br were available from literature. These parame-
+ters were adjusted solely to density data, and the association pa-
+rameters were set to constant values. In contrast, these parameters
+were adjusted in this work also to vapor-pressure and density data.
+As a result, the association-energy parameters range between
+1500 K and 4000 K, respectively, which is very convenient. The
+association-volume parameters are very low for some DESs. It can
+be observed that for these DESs the association-energy parameters
+are then comparably high, which is meaningful as both parametersTable 4
+Solubility of HMF in three selected DESs at T¼303 K and p¼101 kPa.
+Solubility deca-thy deca-n8888Br thy-lid
+wHMF [%] 80 75 85
+Standard uncertainties are u(w)¼0.005, u(T)¼0.2 K and u(p)¼3 kPa.
+Table 5
+Experimental water weight fraction in different DESs at T¼298 K and p¼101 kPa.
+P1, P2 and P3 denote three independent syntheses of each of the DESs. Data obtainedwith the analytical equilibrium method.
+DES w
+DES
+H2OP1 [wt. %] wDES
+H2OP2 [wt. %] wDES
+H2OP3 [wt. %]
+deca-lid 4:1 6.34 6.27 e
+deca-lid 3:1 7.79 8.70 e
+deca-lid 2:1 14.43 17.70 15.46
+deca-men 1:1 2.16 ee
+deca-thy 1:1 3.42 ee
+deca-n8888Br 2:1 3.62 2.49 2.24thy-lid 2:1 1.72 ee
+Standard uncertainties are u(T)¼0.2 K and u(p)¼3 kPa and u
+deca-lid 4:1 (wDES
+water
+P1)¼0.15 wt %, udeca-lid 4:1 (wDES
+water P2)¼0.13 wt %, udeca-lid 3:1 (wDES
+water P1)¼0.14 wt %,
+udeca-lid 3:1 (wDES
+water P2)¼0.51 wt %, udeca-lid 2:1 (wDES
+water P1)¼0.15 wt %, udeca-
+lid 2:1 (wDES
+water P2)¼0.51 wt %, udeca-lid 2:1 (wDES
+water P3)¼0.32 wt %, udeca-
+men 1:1 (wDES
+water P1)¼0.16 wt %, udeca-thy 1:1 (wDES
+water P1)¼0.10 wt %, udeca-
+n8888Br 2:1 (wDES
+water P1)¼0.05 wt %, udeca-n8888Br 2:1 (wDES
+water P2)¼0.40 wt %, udeca-
+n8888Br 2:1 (wDES
+water P3)¼0.07 wt %, uthy-lid 2:1 (wDES
+water P1)¼0.10 wt %.
+Table 6
+Experimental water weight fractions in the DES phase of different water þDES
+mixtures at T¼298 K and p¼101 kPa. KF optand KF eqmean that all the phases were
+analyzed by Karl-Fischer-titration; however, “opt ”denotes the optical observation of
+the liquid-liquid demixing, while “eq”means the equilibration of the two liquid
+phases by shaking þsettling þcentrifugation.
+DES Method wDES
+H2O[wt. %]
+deca-men 1:1 KF opt 2.17
+KFeq 2.16
+deca-thy 1:1 KF opt 3.43
+KFeq 3.42
+thy-lid 2:1 KF opt 1.57
+KFeq 1.72
+Standard uncertainties are u(T)¼0.2 K and u(p)¼3 kPa and udeca-men 1:1 (wDES
+water
+KFopt)¼0.06 wt %, udeca-men 1:1 (wDES
+water KFeq)¼0.16 wt %, udeca-thy 1:1 (wDES
+water
+KFopt)¼0.10 wt %, udeca-thy 1:1 (wDES
+water KFeq)¼0.10 wt %, uthy-lid 2:1 (wDES
+water
+KFopt)¼0.02 wt %, uthy-lid 2:1 (wDES
+water KFeq)¼0.09 wt %.C.H.J.T. Dietz et al. / Fluid Phase Equilibria 489 (2019) 75 e82 79
+are correlated. For these DESs (deca-thy, deca-lid 4:1, deca-lid 3:1) a
+more balanced ratio between 3AiBi/kBand kAiBiwas used in order to
+avoid very low numbers of kAiBi. However, higher values for kAiBifor
+these DESs caused much higher deviations between PC-SAFT and
+experimental vapor-pressure data. Further, also different associa-
+tion schemes were used in this work in order to avoid low values
+forkAiBi. Moreover, parameter estimation only to vapor-pressure
+data also could not avoid low values for kAiBi. Thus, all these
+different strategies were not successful, i.e. low values for kAiBiwere
+absolutely required for accurately modeling of the vapor pressure
+data, and the 2B association approach yielded the best results. Thus,
+the 2B association approach and allowing also very low values for
+kAiBiwas considered to give the best OFresults, and the parameters
+of this procedure are listed in Table 7 .
+The results of minimizing the OFare shown in Fig. 1 (liquid
+density) and Fig. 2 (total vapor pressures). Both ﬁgures show an
+overall good agreement between experimental data and PC-SAFT.
+InFig. 1 it can be observed that PC-SAFT slightly overestimates
+the experimental density at low temperatures and slightly un-
+derestimates the liquid density at higher temperatures. Neverthe-
+less, this deviation is very small and typical (or better) then other
+works (e.g. Ref. [ 12]).
+The absolute average relative deviation, AARD(%), between
+experimental data and PC-SAFT modeling are listed in Table 8 . The
+AARD(%) were calculated according to:AARD ð%Þ¼1
+nX/C12/C12/C12/C12/C12yexp
+i/C0ycalc
+i
+ycalc
+i/C12/C12/C12/C12/C12,100 (8)
+In equation (8)ydenotes any property determined via experi-
+ments ( exp) and modeling ( calc) for the nnumber of experimental
+data points.
+The AARD values are not higher than 0.237% for the density,
+which means a good agreement between the densities determined
+via experiments and PC-SAFT. For the density of the DESs deca-lid
+and deca-men extremely low AARD values were obtained. For the
+vapor pressures the AARD% is higher; the maximally obtained value
+for AARD is 26.49%, which was observed for deca-lid 4:1. This
+comparably higher deviation is probably caused by the strange
+vapor-pressure behavior, which was discussed in previous work[18].
+3.3. PC-SAFT modeling of water content and the HMF solubility in
+hydrophobic DESs
+Based on the new PC-SAFT parameters for the DESs under
+investigation, LLE of water þDES mixtures and SLE of HMF þDES
+mixtures were predicted. PC-SAFT adequately predicts the water
+content of the DES phase of the binary water þDES mixtures for the
+systems containing deca-men, deca-thy, deca-n8888Br and thy-lid.This is shown in Table 9 and in Fig. 3 , respectively. PC-SAFT pre-
+dictions yield water contents of about 3 wt% for the DES phase of all
+these mixtures. Further, PC-SAFT also correctly predicts that more
+water is present in DES phase of systems with thymol than with
+menthol. Unexpectedly, also the system water þdeca-n8888Br was
+predicted in good agreement with the experimental data, despite
+the fact that the pure-component parameters of this DES were
+adjusted solely to density data; thus, re ﬁtting parameters was
+avoided. This might point to the fact that mainly steric effects are
+responsible for the miscibility gap between water and the hydro-
+phobic DESs, which might be easy to predict with PC-SAFT. InTable 7
+Pure-component PC-SAFT parameters for DESs, water, and HMF. All components were modeled using the 2B association scheme (one donator and one accepto r site).
+Compounds Mw/g$mol/C01mseg,i si/Ӑ ui/kB(K) Nsite 3AiBi/kB(K) kAiBiREF.
+doca-lid 2:1 211.66 3.049 4.813 443.68 2B 1548 0.00063 This work
+deca-lid 4:1 247.17 5.588 4.072 273.16 2B 3952 0.00006 This workdeca-lid 3:1 201.54 6.479 3.591 247.80 2B 2818 0.00703 This workdeca-lid 2:1 192.95 6.802 3.473 249.44 2B 2423 0.01275 This workdeca-men 164.27 4.897 3.721 229.72 2B 2682 0.09560 This workdeca-thy 161.24 3.756 4.071 332.09 2B 3909 0.00004 This work
+deca-n8888Br 297.10 15.482 3.158 317.42 2B 5000 0.10000 [ 22]
+thy-lid 178.26 6.214 3.419 222.82 2B 2409 0.09550 This workwater 18.02 1.205 2.793 353.95 2B 2426 0.04500 [ 29]
+HMF 126.44 2.310 4.038 320.38 2B 3168 0.00100 [ 30]
+Fig. 2. Total vapor pressures of dode-lid, deca-lid 2:1, deca:lid 3:1, deca:lid 4:1, dec-
+a:men, deca:thy and thy:lid, as a function of the temperature. The symbols representthe experimental data from literature [ 18] and from this work (dode-lid), and the solid
+lines represent the PC-SAFT results using the parameters from Table 7 .Table 8
+Absolute average relative deviation, AARD(%), between experimental densities andPC-SAFT modeling pure DESs within the temperature range of 288.15 e323.15 K and
+between experimental vapor pressures and PC-SAFT modeling pure DESs within the
+temperature range of 285.15 e383.15 K.
+Density Vapor pressure
+DES No. of data points AARD (%) No. of data points AARD (%)
+doca-lid 2:1 8 [this work] 0.416 3 4.32deca-lid 4:1 8 [this work] 0.053 5 26.49deca-lid 3:1 8 [this work] 0.012 5 21.83
+deca-lid 2:1 8 [this work] 0.041 5 17.89
+deca-men 8 [this work] 0.047 5 4.95deca-thy 8 [this work] 0.237 5 12.03deca-n8888Br 8
+[22]0.103 ee
+thy-lid 8 [this work] 0.137 5 3.93C.H.J.T. Dietz et al. / Fluid Phase Equilibria 489 (2019) 75 e82 80
+contrast, the unexpected experimental behavior of the systems
+water þdeca-lid cannot be predicted quantitatively correct with
+PC-SAFT. It can be observed from Table 9 that PC-SAFT predicts
+water contents of about 3 wt% for the systems containing the DES
+deca-lid independent of the DESs composition. In contrast, the data
+show that more water will be present in the DES phase for systems
+with higher amounts of lidocaine over decanoic acid. This DES
+(deca-lid) might be seen in general as a very special system as not
+only this LLE data is unexpected, but already the vapor-pressure
+data[18]of the DES showed strange behavior depending on the
+composition. The results on the LLE as illustrated in Fig. 3 might
+point to the fact that strong non-idealities between water and deca-
+lid DESs occur especially at high concentrations of lidocaine. At
+these conditions, PC-SAFT predictions using the pseudo-pure
+component modeling approach are not accurate enough. This can
+be overcome by using binary parameters or by applying the
+individual-constituent approach for modeling the DESs.
+The latter was not within the focus of this work. Thus, kijvalues
+were introduced between the DESs and water to more accurately
+model the water content of the DES phase. These were adjusted to
+the averaged experimental water contents of the DES phases, whichare listed in Table 9 . The resulting k
+ijvalues are listed in Table 10 ;
+the corresponding AARD% values are given as well. Using these kij
+values allows quantitatively modeling the water content in the DES
+phases especially for the systems containing the DES deca-lid,
+which was not possible quantitatively without the adjustable bi-
+nary parameter.Finally, the HMF solubility in DESs was modeled. The results are
+illustrated in Fig. 4 . PC-SAFT underpredicts the solubility of HMF in
+the considered DESs. Thus, kijvalues (see Table 10 ) were introduced
+that allow quantitatively modeling of the HMF þDES mixtures.
+In summary, Table 10 shows that PC-SAFT is a suitable model for
+DES-based mixtures with water or with sugar-derivatives such as
+HMF. Further, the pseudo-pure component modeling approach forthe DESs seems to be suf ﬁciently accurate to model phase behavior
+in good agreement to experimental data when using only one bi-
+nary parameter (or in some cases even without any adjustable bi-
+nary parameter). This is an important ﬁnding for future work on
+systems where sugar, water and a DES are commonly present; data
+on such systems are required for extraction (e.g. sugar from
+aqueous broths) or reaction purposes (e.g. sugar conversions in
+water or in DESs).
+4. Conclusions
+The density and total vapor pressure of eight different hydro-
+phobic DESs were determined. Water solubility and HMF solubility
+in these DESs were measured. It was found that all hydrophobic
+DESs show low water solubility (1.7 w% <w
+water<14.4 w%) and
+high HMF solubility (75 w% <wHMF<85 w%). Therefore, the hy-
+drophobic DESs are interesting solvents for HMF removal from
+water in biore ﬁnery processes. The obtained experimental data
+were validated by means of PC-SAFT modeling. New pure-
+component parameters for the hydrophobic DES (considered asTable 9
+Experimental water weight fractions in the DESs and PC-SAFT predictions atT¼298 K and p¼101 kPa. The experimental data are the averaged values of the
+samples P1, P2, P3 from Table 5 .
+DES w
+DES
+H2O[wt. %] experimental wDES
+H2O[wt. %] PC-SAFT kij¼0
+doca-lid 2:1 e 8.01
+deca-lid 4:1 6.34 ±0.064 2.38
+deca-lid 3:1 8.25 ±0.65 3.44
+deca-lid 2:1 14.95 ±0.72 3.89
+deca-men 2.16 ±0.01 3.49
+deca-thy 3.42 ±0.01 5.92
+deca-n8888Br 2.78 ±0.73 4.25
+thy-lid 1.73 ±0.01 3.93
+Fig. 3. Water weight fraction of the DES-rich phase of binary water þDES mixtures at
+T¼298 K and
+p¼101 kPa. The binary mixtures are water þone of the following DESs: doca-lid (a),
+deca-lid 4:1 (b), deca:lid 3:1 (c), deca:lid 2:1 (d), deca-men (e), deca-thy (f), deca-
+n8888Br (g), and thy-lid (h). Orange: experimental values from this work. Green:PC-SAFT predictions using k
+ij¼0 between DES and water; grey: PC-SAFT modeling
+using the kijvalues from Table 10 .Table 10
+kijvalues between water þDES and between HF þDES adjusted in this work.
+Pair kij ﬁtted to AARD% [%]
+Dode-lid/water ee e
+Deca-lid 4:1/water /C00.0633 LLE ( Table 9 ) 0.03
+Deca-lid 3:1/water /C00.0518 LLE ( Table 9 ) 0.12
+Deca-lid 2:1/water /C00.0645 LLE ( Table 9 ) 0.10
+Deca-men/water 0.0417 LLE ( Table 9 ) 0.01
+Deca-thy/water 0.028 LLE ( Table 9 ) 0.18
+Deca-n8888Br/water 0.0184 LLE ( Table 9 ) 0.06
+Thy-lid/water 0.0655 LLE ( Table 9 ) 0.07
+Deca-thy/HMF /C00.0318 SLE ( Table 4 ) 7.62
+Deca-n8888Br/HMF /C00.0485 SLE ( Table 4 ) 4.08
+Thy-lid/HMF 0.0065 SLE ( Table 4 ) 0.55
+Fig. 4. Solubility of HMF in the DESs deca-thy, deca-n8888Br and thy-lid at T¼303 K
+andp¼101 kPa. Orange: experimental values from this work; green: PC-SAFT predictions
+using k
+ij¼0 between DES and water; grey: PC-SAFT modeling using the kijvalues from
+Table 10 .C.H.J.T. Dietz et al. / Fluid Phase Equilibria 489 (2019) 75 e82 81
+pseudo-pure species) were obtained by ﬁtting to both density and
+vapor-pressure data, instead of density data only. The density ﬁt-
+tings were excellent, and the total vapor pressure ﬁttings were
+reasonably well considering the low absolute vapor pressures. With
+the new PC-SAFT parameters, LLE of binary DES þwater mixtures
+and SLE of binary DES þHMF mixtures were modeled using the
+pseudo-pure component modeling approach for the DESs. This
+modeling approach was found to be adequate for predicting the
+phase behavior of DES þwater and DES þHMF systems, when
+using the binary parameter for the mixture dispersion-energy. This
+is important for the application of hydrophobic DESs in bio-
+reﬁneries, where HMF is often produced in aqueous solutions.
+Acknowledgements
+This work was performed under the framework of Chemelot
+InSciTe-Horizontal project and with contributions from the Euro-
+pean Regional Development Fund (ERDF) within the framework of
+OP-Zuid and with contributions from the province of Brabant and
+Limburg and the Dutch Ministry of economic Affairs. Also, ﬁnancial
+support from Max Buchner foundation is gratefully acknowledged.
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at
+https://doi.org/10.1016/j. ﬂuid.2019.02.010 .
+References
+[1]P.T. Anastas, J.C. Warner, Green Chemistry: Theory and Practice, Oxford uni-
+versity press, 2000 .
+[2]P. Wasserscheid, T. Welton, Ionic Liquids in Synthesis, vol. 1, Wiley Online
+Library, Weinheim, 2008 .
+[3]A.P. Abbott, G. Capper, D.L. Davies, H.L. Munro, R.K. Rasheed, V. Tambyrajah,
+Chem. Commun. 0 (2001) 2010 e2011 .
+[4]E.L. Smith, A.P. Abbott, K.S. Ryder, Chem. Rev. 114 (2014) 11060 e11082 .
+[5]M. Francisco, A. van den Bruinhorst, M.C. Kroon, Angew. Chem. 52 (2013)
+3074 e3085 .
+[6]D.J.G.P. van Osch, L.F. Zubeir, A. van den Bruinhorst, M.A. Rocha, M.C. Kroon,
+Green Chem. 17 (2015) 4518 e4521 .
+[7]B.D. Ribeiro, C. Florindo, L.C. Iff, M.A. Coelho, I.M. Marrucho, ACS Sustain.Chem. Eng. 3 (2015) 2469 e2477 .
+[8]D.J.G.P. van Osch, D. Parmentier, C.H.J.T. Dietz, A. van den Bruinhorst,
+R. Tuinier, M.C. Kroon, Chem. Commun. 52 (2016) 11987 e11990 .
+[9]E. Tereshatov, M.Y. Boltoeva, C. Folden, Green Chem. 18 (2016) 4616 e4622 .
+[10] C. Florindo, L. Branco, I. Marrucho, Fluid Phase Equilib. 448 (2017) 135 e142.
+[11] C.H. Dietz, M.C. Kroon, M. Di Stefano, M. van Sint Annaland, F. Gallucci,
+Faraday Discuss 206 (2017) 77 e92.
+[12] C.H.J.T. Dietz, D.J.G.P. van Osch, M.C. Kroon, G. Sadowski, M. van Sint Annal-
+and, F. Gallucci, L.F. Zubeir, C. Held, Fluid Phase Equilib. 448 (2017) 94 e98.
+[13] M.B. Arain, E. Yilmaz, M. Soylak, J. Mol. Liq. 224 (2016) 538 e543.
+[14] S. Zhu, J. Zhou, H. Jia, H. Zhang, Food Chem. 243 (2018) 351 e356.
+[15] J. Cao, M. Yang, F. Cao, J. Wang, E. Su, ACS Sustain. Chem. Eng. 5 (2017)
+3270 e3278 .
+[16] E.L. de Faria, R.S. do Carmo, A.F.M. Cl /C19audio, C.S. Freire, M.G. Freire,
+A.J. Silvestre, Int. J. Mol. Sci. 18 (2017) 2276 .
+[17] D.J.G.P. van Osch, C.H.J.T. Dietz, J. v. Spronsen, M.C. Kroon, F. Gallucci, M. v. Sint
+Annaland, Remco Tuinier, “A search for hydrophobic deep eutectic solvents
+based on natural components ”submitted to, ACS Sustain. Chem. Eng. 7 (3)
+(2019) 2933 e2942 .
+[18] C.H.J.T. Dietz, J.T. Creemers, M.A. Meuleman, C. Held, G. Sadowski, M. v. Sint
+Annaland, F. Gallucci, M.C. Kroon, “Determination of the Total Vapor Pressure
+of Hydrophobic Deep Eutectic Solvents: Experiments and PC-SAFT Modelling ”
+Submitted to ACS Sustainable Chemistry &Engineering, 2018, https://doi.org/
+10.1021/acssuschemeng.8b05449 .
+[19] B. Coto, R. van Grieken, J.L. Pena, J.J. Espada, Chem. Eng. Sci. 61 (2006)
+8028 e8039 .
+[20] J. Lecomte, A. Finiels, C. Moreau, Ind. Crops Prod. 9 (1999) 235 e241.
+[21] K.J. Zeitsch, The Chemistry and Technology of Furfural and its Many By-
+Products, ﬁrst ed., vol. 13, Sugar Series; Elsevier, The Netherlands, 2000 .
+[22] V. Giannetti, M.B. Mariani, P. Mannino, F. Marini, Volatile fraction analysis by
+HS-SPME/GC-MS and chemometric modeling for traceability of apples culti-
+vated in the Northeast Italy, Food Control 78 (2017) 215e221 .
+[23] M. Yamamoto, H. Narahara, The development of improved hydrogen chloride
+oxidation process, Submitimo Kagaku 1 (2004) .
+[24] J.M. Prausnitz, Molecular Thermodynamics of Fluid-phase Equilibria, Prentice-
+Hall, Englewood Cliffs, N.J., 1969 .
+[25] J.G. Gmehling, T.F. Anderson, J.M. Prausnitz, Ind. Eng. Chem. Fundam. 17
+(1978) 269 e273.
+[26] J. Gross, G. Sadowski, Ind. Eng. Chem. Res. 40 (2001) 1244 e1260 .
+[27] J.P. Wolbach, S.I. Sandler, Ind. Eng. Chem. Res. 37 (1998) 2917 e2928 .
+[28] L.F. Zubeir, C. Held, G. Sadowski, M.C. Kroon, J. Phys. Chem. B 120 (2016)
+2300 e2310 .
+[29] D. Fuchs, J. Fischer, F. Tumakaka, G. Sadowski, Ind. Eng. Chem. Res. 45 (2006)
+6578 e6584 .
+[30] S. Mohammad, C. Held, E. Altuntepe, T. K €ose, G. Sadowski, J. Phys. Chem. B 120
+(2016) 3797 e3808 .
+[31] S.P. Verevkin, V.N. Emel ’yanenko, E.N. Ttepurko, R.V. Ralys, D.H. Zaitsau,
+A. Stark, Ind. Eng. Chem. Res. 48 (2009) 10087 e10093 .C.H.J.T. Dietz et al. / Fluid Phase Equilibria 489 (2019) 75 e82 82

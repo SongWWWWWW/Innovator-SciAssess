@@ -1,0 +1,494 @@
+Novel Concentrated Li[(FSO 2)(n‑C4F9SO2)N]-Based Ether Electrolyte
+for Superior Stability of Metallic Lithium Anode
+Zheng Fang,†Qiang Ma,†,‡Pin Liu,†Jie Ma,†Yong-Sheng Hu, *,†Zhibin Zhou,‡Hong Li,†
+Xuejie Huang,†and Liquan Chen†
+†Key Laboratory for Renewable Energy Beijing Key Laboratory for New Energy Materials and Devices Beijing National Laboratory
+for Condensed Matter Physics Institute of Physics, Chinese Academy of Sciences, Beijing 100190, China
+‡Key Laboratory of Material Chemistry for Energy Conversion and Storage (Ministry of Education), School of Chemistry and
+Chemical Engineering Huazhong University of Science and Technology 1037 Luoyu Road, Wuhan 430074, China
+ABSTRACT: Lithium ( ﬂuorosulfonyl)(n-nona ﬂuorobutanesulfonyl)imide [Li[(FSO 2)(n-C 4F9SO2)N] (LiFNFSI)] is inves-
+tigated as a conducting salt, which can form a relatively stable solid-electrolyte-interphase ﬁlm in concentrated ether electrolyte to
+achieve favorable protection for lithium metal anodes. Li |Cu and Li |Li cells with concentrated LiFNFSI-based electrolyte have
+been demonstrated to display high average Coulombic e ﬃciency ( ≈97%) and excellent cycling stability (over 1,000 h) of metallic
+lithium anodes, compared to concentrated lithium bis(tri ﬂuoromethanesulfonyl)imide [Li[N(SO 2CF3)2] (LiTFSI)]-based
+electrolyte. The morphologies and compositions of the lithium −metal anode surface are also comparatively analyzed by scanning
+electron microscopy and X-ray photoelectron spectroscopy, respectively. Moreover, superior electrochemical performance in theconcentrated LiFNFSI-based electrolyte for Li |LiFePO
+4cells is also presented herein. These results indicate that concentrated
+LiFNFSI-based electrolyte is a promising candidate for metallic lithium rechargeable batteries.
+KEYWORDS: lithium ( ﬂuorosulfonyl)(n-nona ﬂuorobutanesulfonyl)imide, metallic lithium anode, concentrated electrolyte,
+Coulombic e ﬃciency, metallic lithium rechargeable batteries
+1. INTRODUCTION
+Lithium (Li) metal is widely considered as an attractive and
+promising anode material for rechargeable batteries because of
+its extremely high theoretical speci ﬁc capacity (3860 mA h g−1)
+in comparison to graphite as well as the lowest density (0.59 g
+cm−3) and negative electrochemical potential ( −3.04 V versus
+the standard hydrogen electrode) observed over the past
+several decades.1,2Investigations of next-generation energy
+storage battery systems with Li metal as the anode, which
+emerged post-Li-ion batteries, have recently been renewed. For
+instance, lithium −sulfur (Li −S) battery possessing a high
+theoretical capacity of 1672 mA h g−1and a speci ﬁc energy of
+2,600 W h kg−1as well as lithium −air (Li−O2) batteries with
+even higher theoretical values have been studied.3−9Unfortu-
+nately, highly reactive Li metal can easily react with organic
+solvents, which leads to limited Coulombic E ﬃciency (CE) of
+metallic Li and uncontrollable growth of Li dendrites during
+continuous cycling processes. These problems have seriouslyhindered the practical applications of rechargeable Li
+batteries.10,11Thus, the protection of Li metal is a crucial
+factor in solving the aforementioned bottleneck problem as amatter of course.
+Selecting a valid electrolyte system is one of the most critical
+approaches that has been proposed to protect Li metal anodes.
+In general, Li metal is thermodynamically unstable toward
+nearly all organic solvents; however, a dynamically stabilized Li
+electrode surface could be obtained via forming a solid-electrolyte-interphase (SEI) ﬁlm.
+12−14The relatively stable SEI
+ﬁlm plays a crucial role in protecting the Li metal anode, which
+eﬀectively inhibit the further side reactions between the
+Special Issue: New Materials and Approaches for Beyond Li-ion
+Batteries
+Received: March 31, 2016
+Accepted: May 19, 2016
+Published: June 3, 2016Forum Article
+www.acsami.org
+© 2016 American Chemical Society 4282 DOI: 10.1021/acsami.6b03857
+ACS Appl. Mater. Interfaces 2017, 9, 4282 −4289
+Downloaded via TIANJIN UNIV on April 23, 2024 at 07:17:01 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+electrolytes and the Li metal. As a result, the cycling e ﬃciency
+and cycling stability of the Li metal anode can be improved.Carbonate-based electrolytes with Li salts, as appropriateuniversal electrolytes for Li −ion batteries, have been extensively
+applied because of their wide electrochemical stability windowsas well as good compatibility with conventional positive and
+negative electrodes. Nevertheless, the CE of Li metal in
+carbonate electrolytes, such as ethylene carbonate (EC) andpropylene carbonate (PC), is <80% and Li dendrites growth isobserved in the deposition process.
+15Some functional
+additives, such as vinylene carbonate (VC) and ﬂuoroethylene
+carbonate (FEC) have been used to provide interfacialprotection by promoting the formation of SEI ﬁlms on the
+surface of Li metal.16,17Unfortunately, low CE in the ﬁrst cycle
+is a fundamentally di ﬃcult problem to overcome in the above-
+mentioned methods.
+As indicated by Aurbach,18ethers exhibt better compatibility
+with Li metal electrode than carbonates. In particular, the cyclicether solvents, 1,3-dioxolane (DOL), can decompose andregenerate polymer passivated ﬁlms with high elasticity and
+stability on Li anode surfaces to e ﬀectively inhibit Li dendrite
+growth.
+19According to the present research on ether-based
+electrolytes for metallic Li secondary batteries, other thanLiTFSI, lithium bis( ﬂuorosulfonyl)imide [Li[N(SO
+2F)2]
+(LiFSI)] has been the focus of alternative conducting salts inelectrolytes as a result of its advantageous properties overcarbonate-based electrolytes. In particular, among the manyinvestigations, concentrated electrolytes were found to exhibitthe advantage of e ﬀectively stabilizing the surface of Li metal
+during cycling.
+19,20Recently, we found that a new class of
+highly concentrated LiTFSI-DOL/DME electrolyte can play an
+inhibitory e ﬀect on Li dendritic growth with a value of Li+ion
+transference number as high as 0.68, which is much higher thanthat of traditional liquid electrolytes. In addition, the CE ofmetallic Li plating/stripping on copper substrates was veri ﬁed
+to be relatively high.
+21More recently, Zhang et al. reported a
+concentrated electrolyte-based on LiFSI as a conducting salt inthe DME solvent, which can achieve a relatively high averageCE of 98% even at high rates.
+22Note that in cyclic ether
+solvents (e.g., DOL), LiFSI as a single conducting salt or the
+impurities in the LiFSI are prone to induce ring-opening
+polymerization of DOL.23,24In addition, novel dual-salt
+electrolytes based on LiTFSI and LiFSI, as well as lithium(ﬂuorosulfonyl) (tri ﬂuoromethanesulfonyl)imide [Li[(FSO
+2)-
+N(SO 2CF3)] (LiFTFSI)] and LiFSI, have been explored to
+cope with the low CE and Li dendrite growth simulta-neously.24,25These results indicate that concentrated electro-
+lytes play a pivotal role in improving the CE of Li metal andinhibiting Li metal dendritic growth.
+Interestingly, LiFNFSI as a conducting salt dissolved in
+carbonate electrolyte was investigated and found to exhibitgood performance at both room-temperature and high-temperature for Li-ion batteries.
+26,27Herein, inspired by the
+aforementioned work, a novel salt-concentrated ether electro-lyte with LiFNFSI, whose anion (FNFSI
+−,Scheme 1 ) structure
+may combine the advantages of facilitating SEI-formation with
+stability in the ether solvent system, was designed andinvestigated. Thus, this electrolyte may not only exhibitexcellent cycling stability of Li-metal anode, but also preventthe polymerization of DOL
+24as a result of the high
+delocalization of the electrolyte.21,28−30Moreover, the phys-
+icochemical properties and other characterization results of theLiFNFSI-based electrolyte were also reported.2. EXPERIMENTAL SECTION
+2.1. Preparation of Electrolyte Solutions, Electrodes, And
+Cells. All the experiments for the preparation of nonaqueous
+electrolyte solutions, cell assembly and disassembly, and electro-chemical measurements were performed in an argon- ﬁlled glovebox
+(M.Braun Inertgas Systems Co., Ltd., H
+2O and O2< 0.1 ppm).
+Lithium( ﬂuorosulfonyl) (nona ﬂuorobutanesulfonyl)imide (LiFNFSI,
+99.5%, Suzhou Fluolyte Co., Ltd., China) and lithium bis-
+(triﬂuoromethanesulfonyl)imide (LiTFSI, TCI, Japan) were both
+mixed with anhydrous 1,3-dioxolane (DOL)/dimethoxymethane
+(DME) (v/v, 1:1, BASF Co., Ltd.) in a plastic bottle in a ratio of
+mole number to volume for preparing the concentrated LiFNFSI-based and LiTFSI-based electrolytes (i.e., 3 mol LiX per L of solvent,
+where X = FNFSI or TFSI, corresponding to a mole ratio of salt to
+solvent of 1:4, henceforth abbreviated as 3 M LiX). The Li foil used asthe anode (14 mm in diameter and 600 μm in thickness) was obtained
+from China Energy Lithium Co., Ltd. The standard sheet of LiFePO
+4
+cathode (14 mm in diameter and 9.2 mg cm−2, obtained from Suzhou
+Phylion battery, China) was prepared by mixing a slurry of LiFePO4
+powder, polyvinylidene ﬂuoride (PVDF), and conductive super P
+(94:3:3) with Al foil as a current collector and dried at 120 °C for 12 h
+in a high vacuum oven. The coin cells (Li |Cu, Li |Li, andLi |LiFePO4)
+using CR2032 coin cells were assembled in an argon- ﬁlled glovebox
+with pure lithium foil as the counter electrode and Celgard 2400
+polyethylene membrane as a separator.
+2.2. Characterization and Electrochemical Measurements.
+The DSC measurement was performed using a NETZSCH 200F3
+DSC instrument. A trace amount was sampled and hermetically sealedin an aluminum pan in an argon- ﬁlled glovebox. The test temperature
+ranged from −150 to 70 °C at a rate of 10 °C min
+−1under nitrogen
+ﬂow. The ionic conductivities ( σ) of the electrolyte solutions were
+measured by an alternating-current (AC) impedance method in a
+platinum-black electrode conductivity cell. The AC impedance spectra
+were recorded on an Autolab PGSTAT302N impedance analyzer (Eco
+Chemie, Netherlands) and the temperature was accurately controlled
+from 0 to 60 °C using an oil bath. The viscosity ( η) of the electrolyte
+was determined on a programmable viscometer (Brook ﬁeld, DV-iii+)
+at 25 °C in a cylindrical dry chamber, and the temperature was
+accurately controlled from 0 to 60 °C using a Brook ﬁeld TC-502 oil
+bath. For the measurement of Li-ion transference numbers ( tLi+), AC
+impedance and direct-current (DC) polarization techniques for a
+symmetric Li |Li cell were combined at 25 °C and polarized with a
+potential of 10 mV.
+The morphologies of Li metal electrodes were observed by a
+scanning electron microscope (Hitachi S-4800) equipped with a
+vacuum chamber. The cycled cells were disassembled in the glovebox
+to remove the Li metal electrodes which were loaded into a vacuumtransfer box after repeated washing with anhydrous DME and
+thorough drying. Surface analysis of the cycled lithium metal
+electrodes was performed by X-ray photoelectron spectroscopy
+(XPS, ESCALAB 250) with a monochromatized Al K αsource. Rinsed
+metallic Li electrodes were sealed on the XPS sample stage for analysis.
+The Li |Cu cells were also tested on a Land CT2001A battery test
+system (Wuhan LANHE Electronics, China) at 25 °C. First, during
+galvanostatic discharging, 1 mA h cm
+−2metallic Li was deposited onto
+the Cu substrate at the stated current density (0.5 mA cm−2). Then,
+the Li metal was stripped by charging with the same current density
+until the potential reached 1 V (vs Li+/Li). The symmetric Li |Li cells
+were assembled with Li foil for both positive and negative cycling at a
+current density of 0.5 mA cm−2and the plating/stripping coulomb
+quantity of metallic Li for each cycle was 1 mA h cm−2. The Li |Scheme 1. Structures of TFSI−, FNFSI−, and FSI−Anions
+ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.6b03857
+ACS Appl. Mater. Interfaces 2017, 9, 4282 −42894283
+
+LiFePO4cells were left for 4 h prior to the galvanostatic charge/
+discharge tests from 2.75 to 3.8 V at 0.2 C (current density: 34 mAg
+−1, according to the capacity of 170 mA h g−1) also conducted on the
+Land CT2001A battery test system at room temperature.
+3. RESULTS AND DISCUSSION
+3.1. Physicochemical Properties of the Electrolyte.
+Figure 1 a shows the DSC traces of the electrolyte, where only a
+glass-transition temperature at −112.4 °C is observed in the
+testing temperature range, indicating that the electrolyte is a
+glass-forming liquid. The ionic conductivity of the concentrated
+LiFNFSI-based electrolyte as a function of temperature is
+shown in Figure 1 b. The ionic conductivity of electrolyte
+increases with increasing temperature and is 5.36 mS cm−1at
+room temperature, which remains conductive enough for
+application in Li batteries. Figure 1 c reveals the relationship
+between viscosity and temperature. An advantage arising from
+the rather high viscosity at room temperature may suppress thegrowth of Li dendrites to a certain extent and bene ﬁt uniform
+Li plating/stripping processes.22,31Figure 1 d exhibits the
+polarization curve (DC) and EIS of the symmetric Li |Li cell
+using the concentrated LiFNFSI-based electrolyte from which
+the Li-ion transference number (0.66) can be calculated.24
+Physicochemical properties of LiFNFSI and LiTFSI-basedconcentrated electrolytes are summarized in Table 1 .22
+3.2. Characterizations of Metallic Li Anode Stability
+and Reversibility. The CE of Li metal anode is well-known to
+be a critical parameter for evaluating the utilization of metallic
+Li by Li |Cu cells.13,32As presented in Figure 2 a, b, the voltage
+proﬁles of the Li |Cu cells between concentrated LiFNFSI-based
+electrolyte and LiTFSI-based electrolyte are distinct at a current
+density of 0.5 mA cm−2. Much higher and more stable CE of Li
+metal in the concentrated LiFNFSI-based electrolyte comparedto that in the LiTFSI-based electrolyte is demonstrated. The
+cycling performance of metallic Li plating/stripping on a Cuelectrode at a current density of 0.5 mA cm
+−2with two di ﬀerent
+electrolytes is shown in Figure 2 c. The initial CE of the
+concentrated LiFNFSI-based electrolyte is only 80%, whichmay be attributed to the decomposition of the LiFNFSI-basedelectrolyte for initial formation of SEI ﬁlms. Subsequently, the
+CE gradually becomes stable after the 20th cycle, revealingexcellent long-term cycling performance with a high average CE(≈97%) over 180 cycles. In contrast, the average CE of the
+concentrated LiTFSI-based electrolyte is lower (<90%) andunstable, showing inferior cycling performance (<150 cycles).The cycling performances of the Li |Cu cells are consistent with
+the results shown in Figure 2 a, b.
+Additionally, Figure 3 comparatively displays the long-term
+cycling stabilities of the coin-type symmetric Li |Li cells at a
+current density of 0.5 mA cm
+−2, aiming to further investigate
+the stability of the Li metal anode. As shown in Figure 3 a, the
+Li|Li cell with concentrated LiFNFSI-based electrolyte initially
+has a relatively high overpotential (greater than 30 mV);however, that gradually decreases down to 20 mV withincreasing cycle number, ultimately remaining stable for over1,000 h. This behavior convincingly con ﬁrms that this
+concentrated electrolyte can achieve reversible dissolution −
+Figure 1. Physicochemical properties of the electrolyte: (a) DSC trace at the heating scan; (b) Arrhenius plots of the ionic conductivity as a function
+of temperature; (c) viscosity values in di ﬀerent temperature; (d) impedance spectra and time-dependence response of DC polarization measured by
+symmetric Li |Li cell.
+Table 1. Physicochemical Properties of Two Concentrated
+Electrolytes at 25 °C
+samples (25 °C) 3 M LiFNFSI 3 M LiTFSI
+Tg(°C) −112.4 −109.0
+σ(mS cm−1) 5.36 7.41
+η(cP) 10.4 5.56
+tLi+0.66 0.47ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.6b03857
+ACS Appl. Mater. Interfaces 2017, 9, 4282 −42894284
+
+deposition of Li metal and form a stable passivation ﬁlm, which
+would inhibit Li metal dendritic growth.33,34In contrast, the
+cell with concentrated LiTFSI-based electrolyte displaysrelatively inferior cycling stability. The polarization voltagevariations becomes irregular after 400 h ( Figure 2 b), which may
+be attributed to the instability of the SEI ﬁlm. This result is
+consistent with previous reports.
+20,22
+The growth of Li dendrites can be e ﬀectively restricted in
+concentrated LiFNFSI-based electrolyte as further corroboratedin the scanning electron microscopy (SEM) micrographs. Thedistinct variation in the surface integrity of the metallic Lielectrodes after di ﬀerent cycle numbers can be seen in Figure 4 .
+The surface of pristine Li metal without cycling is neat asshown in Figure 4 a. As presented in Figure 4 b, relatively
+uniform deposition is observed from the surface of the Li anodeafter 50 cycles, revealing that a relatively stable SEI ﬁlm isforming. In particular, Li anode has an intensely smooth and
+compact con ﬁguration after 100 cycles; virtually no dendritic or
+spongy Li deposition is observed in Figure 4 c. As shown in
+Figure 4 d, the surface of the Li anode generates partial cracks
+but still remains relatively ﬂat and no Li dendrite growth was
+observed after 150 cycles. Moreover, the cross-section
+morphology is shown in Figure 4 f to gain insight into the
+microstructure of Li anode deposition after 50 cycles. Li
+deposition acquired from this electrolyte exhibits a relatively
+regular and compact particle pile, which plays the role of abuﬀer and o ﬀers a ﬂexible interlayer to inhibit Li dendrite
+growth. On the contrary, Figure 4 g, h illustrate the SEM images
+of Li metal for the Li |Cu cells with concentrated LiTFSI-based
+electrolyte after 50 and 100 cycles, respectively. The
+morphology is very di ﬀerent from that in the concentrated
+LiFNFSI-based electrolyte. The surface is quite rough and
+Figure 2. Electrochemical performance of Li metal plating/stripping on the Cu substrate at a current density of 0.5 mA cm−2; (a) voltage pro ﬁles of
+the Li |Cu cell with the concentrated LiFNFSI-based electrolyte; (b) voltage pro ﬁles of the Li |Cu cell with the concentrated LiTFSI-based electrolyte;
+(c) cycling performance of the Li |Cu cells with two electrolytes.
+Figure 3. Cycling performance of the symmetric Li |Li cells with two electrolytes at a current density of 0.5 mA cm−2: (a) concentrated LiFNFSI-
+based electrolyte; (b) concentrated LiTFSI-based electrolyte.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.6b03857
+ACS Appl. Mater. Interfaces 2017, 9, 4282 −42894285
+
+many cracks are also visible in the cycled Li metal anode. The
+morphology variations could be attributed to the distinctsurfaces and interfacial properties under the impact of salt
+decomposition. The relatively stable SEI ﬁlm from concen-
+trated LiFNFSI-based electrolyte may better accommodate thesurface volume changes in favor of uniform and compact Li
+deposition. Conversely, the SEI ﬁlm formed from the LiTFSI-
+based electrolyte may break down easily, leading to low andunstable cycling e ﬃciency, which is in accordance with the
+above-mentioned results.
+Furthermore, X-ray photoelectron spectroscopy (XPS)
+analysis was used to investigate the chemical compositions ofthe SEI layer formed on the Li-metal anodes cycled in the Li |Cu
+cells with concentrated LiFNFSI-based and LiTFSI-basedelectrolytes. When comparing Figure 5 at o Figure 5 b, an
+additional peak at 291.2 eV appears in the C 1s spectrum
+(Figure 5 a) of the LiFNFSI-based electrolyte, which can be
+assigned to the C in the −CF
+2group. This distinct di ﬀerence
+could originate from the −CF2CF2group in the LiFNFSI
+decomposition products (i.e., Li 2NSO 2C4F9).24,25,35,36How-
+ever, Figure 5 c also reveals an extra peak at 687.6 eV in the F 1s
+spectrum of the LiFNFSI-based electrolyte, corresponding tothe F in the −CF
+2group, which is consistent with the results in
+Figure 5 a. These results indicate that the −C4F9group plays an
+important role in the compositions of the SEI ﬁlms formed on
+the surface of Li metal anodes.36Additionally, comparison of
+the curves in Figure 5 c, d prove that the signal intensities of the
+peak assigned to LiF in the concentrated LiFNFSI-based
+Figure 4. SEM images of the surface morphology of Li plating on Cu substrate in di ﬀerent electrolytes. (a) Fresh Li; (b −d) images of Li metal anode
+surfaces at 50th, 100th, and 150th cycle with concentrated LiFNFSI-based electrolyte; (e) cross-section of fresh Li metal; (f) cross-section of Li
+metal anode surfaces at 50th cycle in the Li |Cu cells with concentrated LiFNFSI-based electrolyte; (g, h) images of Li metal anode surfaces at the
+50th cycle, 100th cycle in the Li |Cu cells with concentrated LiTFSI-based electrolyte. The deposition current density in Li |Cu cells is 0.5 mA cm−2.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.6b03857
+ACS Appl. Mater. Interfaces 2017, 9, 4282 −42894286
+
+electrolyte is much stronger than that in the LiTFSI-based
+electrolyte. This result demonstrates that the FNFSI−anion
+may competitively and easily decompose to produce a SEI ﬁlm
+on the surface of the metallic Li anode.24,25,36,37The XPSanalysis indicates that decomposition of LiFNFSI salt is
+favorable in the formation of a compact and uniform SEI
+ﬁlm, which plays a signi ﬁcant role in improving the stability of
+Li metal anodes.
+Figure 5. X-ray photoelectron spectroscopy (XPS) analysis of metallic Li anodes after 100 cycles. (a, b) XPS spectra of the C 1s regions of Li surface
+in concentrated LiFNFSI-based and LiTFSI-based electrolyte; (c, d) XPS spectra of the F 1s regions of Li surface respectively in concentrated
+LiFNFSI-based and LiTFSI-based electrolyte.
+Figure 6. Electrochemical performance of Li |LiFePO4cells. (a, c) Galvanostatic charge −discharge pro ﬁles of Li |LiFePO4cells in concentrated
+LiFNFSI-based and LiTFSI-based electrolyte at 0.2 C respectively; (b, d) Cycling performance of Li |LiFePO4cells in concentrated LiFNFSI-based
+and LiTFSI-based electrolyte at 0.2 C, respectively.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.6b03857
+ACS Appl. Mater. Interfaces 2017, 9, 4282 −42894287
+
+3.3. Electrochemical Performance and Compatibility
+with LiFePO 4Cathode. In addition to the stability and
+reversibility of the Li anode, the electrochemical performanceand compatibility of rechargeable Li batteries using our salt-concentrated electrolyte are signi ﬁcant characteristics for
+evaluating novel electrolyte systems, e.g., with LiFePO
+4cathode
+material. Figure 6 a, c displays the charge/discharge pro ﬁles of
+Li|LiFePO4cells in the ﬁrst 5 cycles at a rate of 0.2 C, utilizing
+the concentrated LiFNFSI-based and LiTFSI-based electro-lytes, respectively. The consistency of overlapped curve trendsfor the cell with concentrated LiFNFSI-based electrolyte isquite good, which indicates that a prominent electrochemicalreversibility can be obtained. According to Figure 6 b, d, the
+speciﬁc capacities and CEs of the Li |LiFePO
+4cell in two
+diﬀerent electrolytes at a rate of 0.2 Cwith increasing cycle
+number are presented. The speci ﬁc charge capacities are 134.8
+and 143.4 mA h g−1and the speci ﬁc discharge capacities are
+118.0 and 125.1 mA h g−1for the ﬁrst cycle in LiFNFSI and
+LiTFSI-based electrolytes, respectively. The value of CE in theﬁrst cycle is 87.5% and then gradually increases to nearly 100%
+(average CE ≈99.8%) in LiFNFSI-based electrolyte. After 200
+cycles, the discharge capacity retention is 98.5% in LiFNFSI-based electrolyte, which is slightly higher than that in LiTFSI-based electrolyte (97.6%). These results indicate that relativelystable interphases are formed not only between the electrolyteand LiFePO
+4cathode but also between the electrolyte and
+metallic Li anode, indicating outstanding compatibility.38
+4. CONCLUSIONS
+In summary, a novel concentrated LiFNFSI-based electrolyte isproposed that could not only exhibits a high average CE ( ≈
+97%) (Li |Cu cells) but also displays excellent cycling stability of
+the Li metal anode (Li |Li cells) compared to the concentrated
+LiTFSI-based electrolyte. This ﬁnding is attributed to the
+unique SEI ﬁlms formed on the Li-metal anode in the
+concentrated LiFNFSI-based electrolyte. The decomposition ofLiFNFSI salt is assumed to participate in the formation ofstable SEI ﬁlms. Moreover, superior cycling performance in the
+concentrated LiFNFSI-based electrolyte for Li |LiFePO
+4cells
+has been obtained. All of the above results demonstrate that
+LiFNFSI shows great potential for application as a conductingsalt and this novel single-salt-concentrated electrolyte providesa promising alternative for high-energy metallic Li rechargeablebatteries.
+■AUTHOR INFORMATION
+Corresponding Author
+*E-mail: yshu@iphy.ac.cn . Tel./Fax: 0086-10-82649808/0086-
+10-82649046.
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+This work was ﬁnancially supported by the National Natural
+Science Foundation of China (Grants 51222210 and51472268) and the “Strategic Priority Research Program ”of
+the Chinese Academy of Sciences (Grant XDA09010300).
+■REFERENCES
+(1) Xu, W.; Wang, J. L.; Ding, F.; Chen, X. L.; Nasybulin, E.; Zhang,
+Y. H.; Zhang, J. G. Lithium Metal Anodes for Rechargeable Batteries.
+Energy Environ. Sci. 2014 ,7, 513−537.(2) Whittingham, M. S. History, Evolution, and Future Status of
+Energy Storage. Proc. IEEE 2012 ,100, 1518−1534.
+(3) Bruce, P. G.; Freunberger, S. A.; Hardwick, L. J.; Tarascon, J. M.
+Li-O2and Li-S batteries with High Energy Storage. Nat. Mater. 2012 ,
+11,1 9−29.
+(4) Choi, N. S.; Chen, Z. H.; Freunberger, S. A.; Ji, X. L.; Sun, Y. K.;
+Amine, K.; Yushin, G.; Nazar, L. F.; Cho, J.; Bruce, P. G. Challenges
+Facing Lithium Batteries and Electrical Double-Layer Capacitors.
+Angew. Chem., Int. Ed. 2012 ,51, 9994−10024.
+(5) Lu, J.; Lee, Y. J.; Luo, X. Y.; Lau, K. C.; Asadi, M.; Wang, H. H.;
+Brombosz, S.; Wen, J. G.; Zhai, D. Y.; Chen, Z. H.; Miller, D. J.; Jeong,
+Y. S.; Park, J. B.; Fang, Z. Z.; Kumar, B.; Salehi- Khojin, A.; Sun, Y. K.;
+Curtiss, L. A.; Amine, K. A Lithium −oxygen Battery Based on Lithium
+Superoxide. Nature 2016 ,529, 377−382.
+(6) Lu, J.; Li, L.; Park, J. B.; Sun, Y. K.; Wu, F.; Amine, K. Aprotic and
+Aqueous Li −O2Batteries. Chem. Rev. 2014 ,114, 5611−5640.
+(7) Liu, Q. C.; Xu, J. J.; Yuan, S.; Chang, Z. W.; Xu, D.; Yin, Y. B.; Li,
+L.; Zhong, H. X.; Jiang, Y. S.; Yan, J. M.; Zhang, X. B. Artificial
+Protection Film on Lithium Metal Anode toward Long-Cycle-Life
+Lithium-Oxygen Batteries. Adv. Mater. 2015 ,27, 5241−5247.
+(8) Ma, J.; Fang, Z.; Yan, Y.; Yang, Z. Z.; Gu, L.; Hu, Y. S.; Li, H.;
+Wang, Z. X.; Huang, X. J. Novel Large-Scale Synthesis of C/S
+Nanocomposite with Mixed Conducting Networks through Spray
+Drying Approach for Li −S Batteries. Adv. Energy Mater. 2015 ,5,
+1500046.
+(9) Du, W. C.; Yin, Y. X.; Zeng, X. X.; Shi, J. L.; Zhang, S. F.; Wan, L.
+J.; Guo, Y. G. Wet Chemistry Synthesis of Multidimensional
+Nanocarbon −Sulfur Hybrid Materials with Ultrahigh Sulfur Loading
+for Lithium −Sulfur Batteries. ACS Appl. Mater. Interfaces 2016 ,8,
+3584−3590.
+(10) Aurbach, D.; Daroux, M.; Faguy, P.; Yeager, E. Identification of
+Surface Films Formed on Lithium in Propylene Carbonate Solutions. J.
+Electrochem. Soc. 1987 ,134, 1611−1620.
+(11) Chandrashekar, S.; Trease, N. M.; Chang, H. J.; Du, L. S.; Grey,
+C. P.; Jerschow, A. Li-7 MRI of Li Batteries Reveals Location of
+Microstructural Lithium. Nat. Mater. 2012 ,11, 311−315.
+(12) Aurbach, D.; Markovsky, B.; Rodkin, A.; Cojocaru, M.; Levi, E.;
+Kim, H. J. An Analysis of Rechargeable Lithium-ion Batteries after
+Prolonged Cycling. Electrochim. Acta 2002 ,47, 1899−1911.
+(13) Zheng, G. Y.; Lee, S. W.; Liang, Z.; Lee, H. W.; Yan, K.; Yao, H.
+B.; Wang, H. T.; Li, W. Y.; Chu, S.; Cui, Y. Interconnected Hollow
+Carbon Nanospheres for Stable Lithium Metal Anodes. Nat.
+Nanotechnol. 2014 ,9, 618−623.
+(14) Park, M. S.; Ma, S. B.; Lee, D. J.; Im, D.; Doo, S. G.; Yamamoto,
+O. A Highly Reversible Lithium Metal Anode. Sci. Rep. 2014 ,4, 3815−
+3822.
+(15) Ding, F.; Xu, W.; Chen, X. L.; Zhang, J.; Engelhard, M. H.;
+Zhang, Y. H.; Johnson, B. R.; Crum, J. V.; Blake, T. A.; Liu, X. J. Effects
+of Carbonate Solvents and Lithium Salts on Morphology and
+Coulombic Efficiency of Lithium Electrode. J. Electrochem. Soc. 2013 ,
+160, A1894 −A1901.
+(16) Sano, H.; Sakaebe, H.; Matsumoto, H. Observation of
+Electrodeposited Lithium by Optical Microscope in Room Temper-
+ature Ionic Liquid-based Electrolyte. J. Power Sources 2011 ,196,
+6663−6669.
+(17) Song, J. H.; Yeon, J. T.; Jang, J. Y.; Han, J. G.; Lee, S. M.; Choi,
+N. S. Effect of Fluoroethylene Carbonate on Electrochemical
+Performances of Lithium Electrodes and Lithium-sulfur Batteries. J.
+Electrochem. Soc. 2013 ,160, A873−A881.
+(18) Aurbach, D.; Zinigrad, E.; Cohen, Y.; Teller, H. A Short Review
+of Failure Mechanisms of Lithium Metal and Lithiated Graphite
+Anodes in Liquid Electrolyte Solutions. Solid State Ionics 2002 ,148,
+405−416.
+(19) McOwen, D. W.; Seo, D. M.; Borodin, O.; Vatamanu, J.; Boyle,
+P. D.; Henderson, W. A. Concentrated Electrolytes: Decrypting
+Electrolyte Properties and Reassessing Al Corrosion Mechanisms.
+Energy Environ. Sci. 2014 ,7, 416−426.
+(20) Okuoka, S. I.; Ogasawara, Y.; Suga, Y.; Hibino, M.; Kudo, T.;
+Ono, H.; Yonehara, K.; Sumida, Y.; Yamada, Y.; Yamada, A.; Oshima,ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.6b03857
+ACS Appl. Mater. Interfaces 2017, 9, 4282 −42894288
+
+M.; Tochigi, E.; Shibata, N.; Ikuhara, Y.; Mizuno, N. A New Sealed
+Lithium-Peroxide Battery with a Co-doped Li2O Cathode in a
+Superconcentrated Lithium Bis (fluorosulfonyl) amide Electrolyte. Sci.
+Rep. 2014 ,4, 5684−5689.
+(21) Suo, L. M.; Hu, Y. S.; Li, H.; Armand, M.; Chen, L. Q. A New
+Class of Solvent-in-Salt Electrolyte for High-energy Rechargeable
+Metallic Lithium Batteries. Nat. Commun. 2013 ,4, 1481.
+(22) Qian, J. F.; Henderson, W. A.; Xu, W.; Bhattacharya, P.;
+Engelhard, M.; Borodin, O.; Zhang, J. G. High Rate and Stable Cyclingof Lithium Metal Anode. Nat. Commun. 2015 ,6, 6362−6370.
+(23) Yang, L.; Smith, C.; Patrissi, C.; Schumacher, C. R.; Lucht, B. L.
+Surface Reactions and Performance of Non-aqueous Electrolytes with
+Lithium Metal Anodes. J. Power Sources 2008 ,185, 1359−1366.
+(24) Ma, Q.; Fang, Z.; Liu, P.; Ma, J.; Qi, X. G.; Feng, W. F.; Nie, J.;
+Hu, Y. S.; Li, H.; Huang, X. J.; Chen, L. Q.; Zhou, Z. B. Improved
+Cycling Stability of Lithium-Metal Anode with Concentrated Electro-
+lytes Based on Lithium (fluorosulfonyl) (trifluoromethanesulfonyl)-
+imide. ChemElectroChem 2016 ,3, 531−536.
+(25) Miao, R. R.; Yang, J.; Feng, X. J.; Jia, H.; Wang, J. L.; Nuli, Y.
+Novel Dual-salts Electrolyte Solution for Dendrite-free Lithium Metal
+Based Rechargeable Batteries with High Cycle Reversibility. J. Power
+Sources 2014 ,271, 291−297.
+(26) Han, H. B.; Guo, J.; Zhang, D. J.; Feng, S. W.; Feng, W. F.; Nie,
+J.; Zhou, Z. B. Lithium (fluorosulfonyl) (nonafluorobutanesulfonyl)-
+imide (LiFNFSI) as Conducting Salt to Improve the High-temper-
+ature Resilience of Lithium-ion Cells. Electrochem. Commun. 2011 ,13,
+265−268.
+(27) Zhou, S. S.; Han, H. B.; Nie, J.; Armand, M.; Zhou, Z. B.;
+Huang, X. J. Improving the High-temperature Resilience of LiMn
+2O4
+Based Batteries: LiFNFSI an Effective Salt. J. Electrochem. Soc. 2012 ,
+159, A1158 −A1164.
+(28) Gorecki, W.; Jeannin, M.; Belorizky, E.; Roux, C.; Armand, M.
+Physical Properties of Solid Polymer Electrolyte PEO (LITFSI)
+Complexes. J. Phys.: Condens. Matter 1995 ,7, 6823−6832.
+(29) Oradd, G.; Edman, L.; Ferry, A. Diffusion: A Comparison
+between Liquid and Solid Polymer LiTFSI Electrolytes. Solid State
+Ionics 2002 ,152, 131−136.
+(30) Dahbi, M.; Ghamouss, F.; Tran-Van, F.; Lemordant, D.; Anouti,
+M. Comparative Study of EC/DMC LiTFSI and LiPF6Electrolytes for
+Electrochemical Storage. J. Power Sources 2011 ,196, 9743−9750.
+(31) Gonzalez, G.; Marshall, G.; Molina, F. V.; Dengra, S.; Rosso, M.
+Viscosity Effects in Thin-Layer Electrodeposition. J. Electrochem. Soc.
+2001 ,148, C479 −C481.
+(32) Aurbach, D.; Gofer, Y.; Langzam, J. The Correlation between
+Surface Chemistry, Surface Morphology, and Cycling Efficiency of
+Lithium Electrodes in a Few Polar Aprotic Systems. J. Electrochem. Soc.
+1989 ,136, 3198−3205.
+(33) Lee, Y. M.; Choi, N. S.; Park, J. H.; Park, J. K. Electrochemical
+Performance of Lithium/Sulfur Batteries with Protected Li Anodes. J.
+Power Sources 2003 ,119−121, 964−972.
+(34) Aurbach, D.; Zinigrad, E.; Teller, H.; Cohen, Y.; Salitra, G.;
+Yamin, H.; Dan, P.; Elster, E. Attempts to Improve the Behavior of Li
+Electrodes in Rechargeable Lithium Batteries. J. Electrochem. Soc. 2002 ,
+149, A1267 −A1277.
+(35) Li, W. Y.; Yao, H. B.; Yan, K.; Zheng, G. Y.; Liang, Z.; Chiang, Y.
+M.; Cui, Y. The Synergetic Effect of Lithium Polysulfide and Lithium
+Nitrate to Prevent Lithium Dendrite Growth. Nat. Commun. 2015 ,6,
+7436−7443.
+(36) Zheng, L. P.; Zhang, H.; Cheng, P. F.; Ma, Q.; Liu, J. J.; Nie, J.;
+Feng, W. F.; Zhou, Z. B. Li[(FSO 2)(n-C4F9SO2)N] Versus LiPF6for
+Graphite/LiCoO2Lithium-ion Cells at both Room and Elevated
+Temperatures: A Comprehensive Understanding with Chemical,
+Electrochemical and XPS Analysis. Electrochim. Acta 2016 ,196,
+169−188.
+(37) Howlett, P. C.; Brack, N.; Hollenkamp, A. F.; Forsyth, M.;
+MacFarlane, D. R. Characterization of the Lithium Surface in N-
+Methyl-N-alkylpyrrolidinium Bis(trifluoromethanesulfonyl)amide
+Room-Temperature Ionic Liquid Electrolytes. J. Electrochem. Soc.
+2006 ,153, A595 −A606.(38) Harry, K. J.; Hallinan, D. T.; Parkinson, D. Y.; MacDowell, A.
+A.; Balsara, N. P. Detection of Subsurface Structures Underneath
+Dendrites Formed on Cycled Lithium Metal Electrodes. Nat. Mater.
+2014 ,13,6 9−73.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.6b03857
+ACS Appl. Mater. Interfaces 2017, 9, 4282 −42894289
+

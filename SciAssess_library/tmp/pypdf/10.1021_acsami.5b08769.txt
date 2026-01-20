@@ -1,0 +1,509 @@
+4‑Alkyl-3,5-di ﬂuorophenyl-Substituted Benzodithiophene-Based
+Wide Band Gap Polymers for High-E ﬃciency Polymer Solar Cells
+Guangwu Li, Xue Gong, Jicheng Zhang, Yahui Liu, Shiyu Feng, Cuihong Li, *and Zhishan Bo *
+Beijing Key Laboratory of Energy Conversion and Storage Materials, College of Chemistry, Key Laboratory of Theoretical and
+Computational Photochemistry, Ministry of Education, Beijing Normal University, Beijing 100875, China
+*SSupporting Information
+ABSTRACT: Two novel polymers PTFBDT-BZS and
+PTFBDT-BZO with 4-alkyl-3,5-di ﬂuorophenyl substituted
+benzodithiophene as the donor unit, benzothiadiazole orbenzooxadiazole as the acceptor unit, and thiophene as thespacer have been synthesized and used as donor materials forpolymer solar cells (PSCs). These two polymers exhibitedwide optical band gaps of about 1.8 eV. PSCs with the blend of
+PTFBDT-BZS :PC
+71BM (1:2, by weight) as the active layer
+fabricated without using any processing additive and anypostannealing treatment showed power conversion e ﬃciency
+(PCE) of 8.24% with an open circuit voltage ( V
+oc) of 0.89 V, a
+short circuit current ( Jsc) of 12.67 mA/cm2, and a ﬁll factor
+(FF) of 0.73 under AM 1.5G illumination, indicating that PTFBDT-BZS is a very promising donor polymer for PSCs. The blend
+ofPTFBDT-BZO :PC 71BM showed a lower PCE of 5.67% with a Vocof 0.96 V, a Jscof 9.24 mA/cm2, and an FF of 0.64. One
+reason for the lower PCE is probably due to that PTFBDT-BZO has a smaller LUMO o ﬀset with PC 71BM, which cannot
+provide enough driving force for charge separation. And another reason is probably due to that PTFBDT-BZO has a lower hole
+mobility in comparison with PTFBDT-BZS .
+KEYWORDS: wide band gap polymers, ﬂuorinated polymers, polymer solar cells, bulk heterojunction, donor materials
+■INTRODUCTION
+Polymer solar cells (PSCs) have attracted an intensive research
+interest due to their unique characteristics such as lightweight,
+ﬂexible, and roll-to-roll processability.1−10By material
+design,11−13interfacial modi ﬁcation,14−17and device optimiza-
+tion,18,19power conversion e ﬃciency (PCE) of PSCs has been
+dramatically improved to more than 11% in the past two
+decades.20−23Up to now, the bulk heterojunction (BHJ) active
+layer structure formed by blending the donor and the acceptor
+materials has been demonstrated to be the most e ﬃcient device
+structure, which is bene ﬁcial for charge separation, transport,
+and collection. The development of new materials especially
+donor materials has made a great contribution to the
+improvement of PCE for PSCs.11,24,25Developing donor −
+acceptor (D −A) alternating conjugated polymers is a useful
+strategy for prepare high e ﬃciency donor materials, since the
+energy levels can be easily tuned by choosing di ﬀerent electron-
+rich donor or electron-de ﬁcient acceptor unit.26,27Recently,
+wide band gap (WBG) polymers ( Eg> 1.8 eV) have attracted
+more and more attention, because they are crucial materials forthe fabrication of the front cell of tandem solar cells.46,47The
+front cell usually absorbs shorter wavelength sunlight, which
+can compensate the absorption of the rear cell. Generally, solar
+cells based WBG polymers can produce higher open circuit
+voltage ( Voc), but lower short circuit current ( Jsc). Hitherto,
+PCE of the reported WBG polymers, such as poly(3-hexylthiophene) (P3HT),28,29PCDTBT,30,31PBnDT-
+FTAZ,32and HD-PDFC-DTBT6are typical less than 8%. Up
+to now, there are only a few reported wide band gap polymers
+with PCE higher than 8%.33Therefore, the development of
+high e ﬃciency WBG donor materials is highly challenging and
+worth exploring.
+Conjugated polymers with benzodithiophene as the donor
+unit, benzothiadiazole as the acceptor unit and thiophene as the
+spacer have been intensively investigated,34−37and several
+representative high e ﬃciency polymers are shown in Chart 1 .
+For examples, Hou et al. reported that the introduction of alkylthienyl and 4-alkylphenyl substituents as the side chains of
+benzodithiophene unit furnished PCEs of 4.9% and 8.07%.
+36,38
+Later, Yang et al. found that polymers with alkylbenzothienyl
+substituted benzodithiophene as the donor unit and 5,6-diﬂuorobenzothiadiazole as the acceptor unit could a ﬀord a
+PCE of 7.3%.
+39Janssen et al. reported that polymers with
+dialkylthienyl substituted benzodithiophene as the donor unit,5,6-di ﬂuorobenzothiadiazole as the acceptor unit and thiophene
+as the spacer gave a PCE of 7.7%, whereas similar polymer with
+Special Issue: Applied Materials and Interfaces in China
+Received: September 19, 2015
+Accepted: November 30, 2015Forum Article
+www.acsami.org
+© XXXX American Chemical Society A DOI: 10.1021/acsami.5b08769
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX
+furan instead of thiophene as the spacer only gave a PCE of
+4.4%.35Recently, Cho et al. reported that polymers with lateral
+alkoxy substituted benzodithiophene as the donor unit, 5,6-diﬂuorobenzothiadiazole as the acceptor unit and alkyl
+substituted thiophene as the spacer gave a PCE of 8.18%.
+40
+In our previous work, we ﬁrst demonstrated that the use ofﬂuorinated donor unit can markedly lower the HOMO and
+LUMO energy levels of the resulted polymers, decrease the
+π−πstacking distance, and impart a positive e ﬀect to the
+performance of PSCs.4−6
+In this article, 4-alkyl-3,5-di ﬂuorophenyl group was ﬁrst
+introduced as the lateral side chain to benzodithiophene unitChart 1
+Scheme 1. Synthetic Routes of M1, PTFBDT-BZS, and PTFBDT-BZOa
+a(i) LDA, 3-(iodomethyl)heptane, THF, −78°C; (ii) (a) n-BuLi, benzo[1,2-b:4,5-b ′]dithiophene-4,8-dione, THF, −78°C; (b) SnCl2−H2O, HCl;
+(iii) n-BuLi, SnMe3Cl, THF, −78°C; (iv) Pd(PPh3)4, toluene/DMF, re ﬂux.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b08769
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXB
+(FBDT). Two polymers ( PTFBDT-BZS andPTFBDT-BZO )
+containing FBDT as the donor unit, benzothiadiazole orbenzooxadiazole as the acceptor unit, and thiophene as thespacer were synthesized and used as donor materials for PSCs.Interestingly, these two polymers are typical wide band gapdonor materials due to the weak electron donating ability of 4-alkyl-3,5-di ﬂuorophenyl substituted benzodithiophene unit.
+PSCs with the blend of PTFBDT-BZS :PC
+71BM (1:2, by
+weight) as the active layer showed a high PCE of 8.24% with ahigh V
+ocof 0.89 V under AM 1.5G illumination without using
+any processing additive and postannealing treatment, indicatingthatPTFBDT-BZS is a promising donor material for PSCs. To
+the best of our knowledge, a PCE of 8.24% is the highesteﬃciency among PSCs based on polymers comprising
+benzodithiophene and benzothiadiazole units. PSCs with the
+blend of PTFBDT-BZO :PC
+71BM (1:1.5, by weight) as the
+active layer showed a Vocof 0.96 V and a PCE of 5.67%. The
+smaller driving force for charge separation and the lower holemobility are probably responsible for the lower PCE ofPTFBDT-BZO based PSCs.
+35
+■RESULTS AND DISCUSSION
+Material Synthesis and Characterization. The syntheses
+ofM1,PTFBDT-BZS , and PTFBDT-BZO are outlined inScheme 1 and the detailed procedures are provided in the
+Supporting Information . Starting from commercially available
+1-bromo-3,5-di ﬂuorobenzen, the subtraction of the proton in
+the 4-position of benzene ring by lithium dimethylamide(LDA) was followed by the reaction of the formed anion with
+3-(iodomethyl)heptane to a ﬀord compound 1in a yield of 31%.
+The treatment of compound 1with n-BuLi by lithium halogen
+exchange reaction a ﬀorded 3,5-di ﬂuoro-4-alkylphenyllithium
+intermediate, which was quenched by the reaction withbenzo[1,2-b:4,5-b ′]dithiophene-4,8-dione to a ﬀord the inter-
+mediate diol. The treatment of the diol with SnCl
+2in dilute
+hydrochloride acid a ﬀorded compound 2in a total yield of
+65%. Hydrogen subtraction on compound 2with n-BuLi was
+followed by reaction with trimethyltin chloride to give M1in a
+yield of 71%. Copolymers PTFBDT-BZS andPTFBDT-BZO
+were synthesized in yields of 71 −76% via Stille reaction of M1
+with M−SandM−Ousing Pd(PPh 3)4as the catalyst precursor
+in a solvent mixture of toluene and N,N-dimethylformamide(DMF) at 110 °C.PTFBDT-BZS andPTFBDT-BZO can be
+fully soluble in the commonly used organic solvents such aschlorobenzene (CB), o-dichlorobenzene (DCB), 1,2,4-trichlor-
+obenzene (TCB) at elevated temperature. Molecular weightsand molecular weight distributions of copolymers PTFBDT-
+BZS andPTFBDT-BZO were determined by gel permeation
+chromatography (GPC) using CB as an eluent at 80 °C with
+narrowly distributed polystyrenes as calibration standards andthe results are summarized in Table 1 .PTFBDT-BZS showed a
+number-average molecular weight ( M
+n) of 66.8 kg/mol, a
+weight-average molecular weight ( Mw) of 223.6 kg/mol, and a
+polydispersity index (PDI) of 3.35. PTFBDT-BZO showed a
+Mnof 67.0 kg/mol, a Mwof 255.1 kg/mol, and a PDI of 3.81.
+Because the molecular weight of polymers has a signi ﬁcant
+inﬂuence on the morphology of active layer and the
+performance of devices,41−45two polymers with similar
+molecular weight, which can exclude the in ﬂuence of molecular
+weight, were obtained and used for the study of theirphotovoltaic performances (vide infra). Thermal stabilities ofthese two polymers were investigated by thermogravimetricanalysis (TGA) under a nitrogen atmosphere and the resultsare shown in Figure 1 . These two polymers exhibited good
+thermal stability with 5% decomposition temperature up to 332
+°C for PTFBDT-BZS and 311 °C for PTFBDT-BZO .N o
+obvious glass transition was observed for PTFBDT-BZS and
+PTFBDT-BZO via di ﬀerential scanning calorimetry (DSC)
+measurements in the range of 50 to 250 °C. The packing of
+polymer chains in the solid state was investigated usingpowdery X-ray di ﬀraction (XRD) experiment. As shown in
+Figure 2 ,PTFBDT-BZS andPTFBDT-BZO exhibited three
+diﬀraction peaks in the powdery XRD curves. The ﬁrst peaks at
+small angle region, which re ﬂects the distance of polymer
+backbones separated by the ﬂexible side chains, are located at
+2θof 3.81 °forPTFBDT-BZS and 3.82 °forPTFBDT-BZO ,
+corresponding to distances of 23.22 and 23.11 Å, respectively.The second peak at the wide angle region maybe re ﬂects the
+distances between side chains, which are located at 2 θof 18.25 °
+forPTFBDT-BZS and 18.12 °forPTFBDT-BZO , correspond-
+ing to distances of 4.85 and 4.89 Å. The third peak at the wideangle region re ﬂects the π−πstacking distances between
+polymer backbones, which are located at 2 θof 24.15 °for
+PTFBDT-BZS and 23.86 °forPTFBDT-BZO , corresponding
+to distances of 3.69 and 3.73 Å.
+Optical and Electrochemical Properties. Optical proper-
+ties of PTFBDT-BZS andPTFBDT-BZO were investigated byTable 1. Molecular Weights and Thermal Properties of the
+Copolymers
+polymer Mn(kg/mol)aMw(kg/mol)aPDIaTd(°C)b
+PTFBDT-BZS 66.8 223.6 3.35 332
+PTFBDT-BZO 67.0 255.1 3.81 311
+aMn,Mw, and PDI of polymers were determined by GPC using CB as
+an eluent at 80 °C with narrowly distributed polystyrenes as
+calibration standards.bDecomposition temperatures were determined
+by TGA under N2based on 5% weight loss.
+Figure 1. TGA curves of PTFBDT-BZS andPTFBDT-BZO .
+Figure 2. Powdery XRD curves of PTFBDT-BZS and PTFBDT-
+BZO .ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b08769
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXC
+UV−vis absorption spectroscopy and the absorption spectra in
+DCB solutions at room temperature, at 100 °C, and as thin
+ﬁlms are shown in Figure 3 . At room temperature, the
+absorption spectrum of PTFBDT-BZS in DCB solution
+exhibited three absorption peaks located at 430, 583, and 616nm. When the solution was heated to approximately 100 °C,
+the absorption spectrum of PTFBDT-BZS in DCB solution
+was markedly blue-shifted, indicating that PTFBDT-BZS
+polymer chains have a strong aggregation tendency even indilute solution at room temperature. PTFBDT-BZS ﬁlms
+showed a broad absorption with an onset at 684 nm. Theoptical band gap ( E
+g, opt)o fPTFBDT-BZS ﬁlm was therefore
+calculated to be 1.81 eV, according to the equation: Eg,opt=
+1240/ λonset.PTFBDT-BZO exhibited similar properties like
+PTFBDT-BZS , which also showed a strong aggregation
+tendency in solutions and the aggregation can be dissociatedby heating the solution to 100 °C. Its ﬁlm absorption onset and
+E
+g, opt were determined to 680 nm, 1.82 eV, respectively. The
+optical data are also summarized in Table 2 .
+Electrochemical properties of PTFBDT-BZS andPTFBDT-
+BZO were investigated by cyclic voltammetry (CV) using a
+standard three electrodes electrochemical cell. As shown inFigure 4 , the oxidation onsets of PTFBDT-BZS andPTFBDT-
+BZO ﬁlms are 0.79 and 0.91 V, respectively. The HOMO levels
+ofPTFBDT-BZS andPTFBDT-BZO were determined, using
+the equation E
+HOMO = -e( Eox+ 4.71), to be −5.50 and −5.62
+eV, respectively. The LUMO levels of PTFBDT-BZS and
+Figure 3. UV−visible absorption spectra of (a) PTFBDT-BZS and (b) PTFBDT-BZO in DCB solutions at 25 and 100 °C and as ﬁlms.
+Table 2. Optical and Electrochemical Properties of
+PTFBDT-BZS and PTFBDT-BZO
+polymerλmax
+(nm)aλmax(nm)bλedge
+(nm)bEg, opt
+(eV)cHOMO
+(eV)
+PTFBDT-
+BZS414, 542 433, 582,
+628684 1.81 −5.50
+PTFBDT-
+BZO411, 562 421, 584,
+630680 1.82 −5.62
+aIn solution at 100 °C.bAasﬁlms.cCalculated from the absorption
+band edge of polymer ﬁlms, Eg,opt= 1240/ λedge.
+Figure 4. Cyclic voltammograms of copolymers PTFBDT-BZS and
+PTFBDT-BZO inﬁlms on a platinum electrode in 0.1 mol/L
+Bu4NPF6acetonitrile solution at a scan rate of 100 mV/s.
+Figure 5. J−Vcharacteristics of devices based on PTFBDT-
+BZS:PC 71BM and PTFBDT-BZO :PC 71BM under the illumination
+of AM1.5G (100 mW/cm2).
+Table 3. Photovoltaic Performances and SCLC Mobilities of Polymer:PC 71BM Blend Films
+polymer solvents Jsc(mA/cm2) Voc(V) FF PCE max (avg) thickness (nm) SCLC mobilities (cm2/(V s))
+PTFBDT-BZS DCB 12.67 0.89 0.73 8.24% (8.03%) 85 1.3 ×10−4
+DCBa11.99 0.89 0.68 7.26% (7.06%) 80 7.8 ×10−5
+PTFBDT-BZO DCB 9.04 0.95 0.58 4.98% (4.83%) 80 1.6 ×10−5
+DCBa9.24 0.96 0.64 5.67% (5.54%) 90 2.3 ×10−5
+awith 1% DIO, by volume.
+Figure 6. EQE curves of solar cells fabricated under di ﬀerent
+conditions.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b08769
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXD
+PTFBDT-BZO were therefore calculated according to the
+equation ELUMO =EHOMO +Eg,optto be−3.69 and −3.80 eV,
+respectively. The results are also summarized in Table 2 . The
+relatively deep HOMO energy levels for PTFBDT-BZS and
+PTFBDT-BZO would be bene ﬁcial for photovoltaic perform-
+ance to achieve higher Vocwhen the polymers were blend with
+PC71BM as the active layer. The LUMO o ﬀset of 0.31 eV for
+PTFBDT-BZS can provide enough driving force for charge
+separation, whereas the smaller LUMO o ﬀset of about 0.20 eV
+forPTFBDT-BZO might have a negative in ﬂuence the charge
+separation.
+Photovoltaic Properties. To evaluate the photovoltaic
+performance of PTFBDT-BZS and PTFBDT-BZO ,w e
+fabricated a series of polymer solar cells in a device structureof indium tin oxide (ITO)/poly(3,4-
+ethylenedioxythiophene):pol y(styrenesulfonate) (PE-
+DOT:PSS)/active layer/LiF/Al. After careful optimization of
+the weight ratio between polymer and PC
+71BM, the ﬁlm
+morphology of active layer by using additive like 1,8-diiodooctane (DIO) or 1-chloronaphlene (1-CN), and the
+thickness of the active layer, the best device performance was
+achieved. The J−Vcurves of optimized devices under simulated
+solar illumination (AM1.5G, 100 mW cm
+−2) are shown in
+Figure 5 , and the device parameters are summarized in Table 3 .
+The optimal D/A ratios were 1:2 for PTFBDT-BZS and 1:1.5
+forPTFBDT-BZO . For PTFBDT-BZS , devices fabricated
+from DCB solutions gave a PCE of 8.24% with a Vocof 0.89 V,
+aJscof 12.67 mA/cm2, and an FF of 0.73. Such a high PCE of
+8.24% is among the highest e ﬃciency for PSCs fabricated
+without using any additive and postannealing treatments. WhenDIO (1.0%, by volume) was used as the processing additive,
+PCE was slightly deceased to 7.26% with a V
+ocof 0.89 V, a Jscof
+11.99 mA/cm2, and an FF of 0.68. For PTFBDT-BZO , devices
+fabricated from DCB solutions gave a PCE of 4.98% with a Voc
+of 0.95 V, a Jscof 9.04 mA/cm2, and an FF of 0.58. When DIO(1.0%, by volume) was used as the processing additive, the PCE
+was slightly enhanced to 5.67% with a Vocof 0.96 V, a Jscof 9.24
+mA/cm2, and an FF of 0.64. Lower PCE for PTFBDT-BZO -
+based devices might be attributed to the smaller driving force
+for charge separation and the lower hole mobility of PTFBDT-
+BZO (vide infra).35Hole mobilities of blend ﬁlms were
+measured with space charge limited current (SCLC) methodand the results are summarized in Table 3 . The blend ﬁlms of
+PTFBDT-BZS and PC
+71BM fabricated from DCB solutions
+exhibited a hole mobility of 1.3 ×10−4cm2/(V s). When using
+DIO (1%, by volume) as the processing additive, the holemobility deceased to 7.8 ×10
+−5cm2/(V s). In contrast to
+PTFBDT-BZS , the blend ﬁlms of PTFBDT-BZO and PC 71BM
+fabricated from DCB solutions exhibited a lower hole mobilitythan those blend ﬁlms fabricated using DIO (1%, by volume) as
+the processing additive. The SCLC mobility results are quite
+consistent with the measured J
+scand PCEs.
+Figure 6 shows external quantum e ﬃciencies (EQEs) of the
+best devices based PTFBDT-BZS and PTFBDT-BZO
+fabricated under the optimized conditions. For PTFBDT-
+BZS, devices fabricated from DCB solutions exhibited the
+highest photo-current response in the region of 350 −700 nm
+and with an average EQE around 70%, indicating a very
+eﬃcient photo conversion process and balanced charge
+transportation in devices. When using 1% DIO as theprocessing additive, the EQE curve slightly decreased. ForPTFBDT-BZO , devices fabricated from DCB solutions
+exhibited slightly lower EQE values than devices fabricated
+using 1% DIO as the processing additive. The results are quiteconsistent with the J
+scobtained from J−Vmeasurement.
+Theﬁlm morphology of active layers was investigated by
+atomic force microscopy (AFM) in tapping mode. As shown in
+Figure 7 , the morphologies of PTFBDT-BZO: PC71BM and
+PTFBDT-BZS: PC71BM blend ﬁlms were quite similar. To get
+more straightforward clues about the phase separation, the
+Figure 7. AFM images of PTFBDT-BZS :PC 71BM and PTFBDT-BZO: PC71BM blend ﬁlms fabricated under optimized conditions.
+Figure 8. TEM images of PTFBDT-BZS :PC71BM and PTFBDT-BZO: PC71BM blend ﬁlms fabricated under optimized conditions, the scale bar is
+200 nm.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b08769
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXE
+morphology of blend ﬁlms was also studied by transmission
+electron microscope (TEM). As shown in Figure 8 , both
+PTFBDT-BZO: PC71BM and PTFBDT-BZS: PC71BM blend
+ﬁlms exhibited similar TEM images with entangled nano ﬁbrils
+in a diameter of about 20 nm. We were prone to think that themarked di ﬀerence in photovoltaic performance for PTFBDT-
+BZO: PC
+71BM- and PTFBDT-BZS: PC71BM-based PSCs was
+not caused by the morphology of active layer.
+■CONCLUSION
+Two novel polymers PTFBDT-BZS andPTFBDT-BZO with
+benzodithiophene carrying two 4-alkyl-3,5-di ﬂuorophenyl side
+chains as the donor unit, benzothiadiazole or benzooxadiazoleas the acceptor unit, and thiophene as spacer were designed,synthesized, and used as donor materials for PSCs. PSCs withthe blend of PTFBDT-BZS :PC
+71BM (1:2, by weight) as the
+active layer show a high PCE of 8.24% with a Vocof 0.89 V, a Jsc
+of 12.67 mA/cm2, and an FF of 0.73 under AM 1.5G
+illumination. It should be noted that the devices were fabricatedwithout using any processing additive and postannealingtreatments, indicating that PTFBDT-BZS is a promising
+donor material for PSCs. PSCs with the blend of PTFBDT-
+BZO :PC
+71BM (1:1.5, by weight) as the active layer also show a
+high Vocof 0.96 V but a much lower PCE of 5.67%. The much
+lower PCE of PTFBDT-BZO is probably attributed to its low
+hole mobility and smaller driving force when blending withPC
+71BM as the active layer.
+■ASSOCIATED CONTENT
+*SSupporting Information
+The Supporting Information is available free of charge on theACS Publications website at DOI: 10.1021/acsami.5b08769 .
+Synthesis and analysis of the monomers and polymers,
+including
+1H NMR,13C NMR, and EA analysis ( PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+*E-mail: licuihong@bnu.edu.cn .
+*E-mail: zsbo@bnu.edu.cn .
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+We express thanks for the ﬁnancial support ﬁnancial support
+from the NSF of China (91233205), the 973 Programs(2011CB935702), Beijing Natural Science Foundation(2132042), Program for Changjiang Scholars and InnovativeResearch Team in University, and the Fundamental ResearchFunds for the Central Universities are gratefully acknowledged.
+■REFERENCES
+(1) Spanggaard, H.; Krebs, F. C. A Brief History of the Development
+of Organic and Polymeric Photovoltaics. Sol. Energy Mater. Sol. Cells
+2004 ,83, 125−146.
+(2) Thompson, B. C.; Fre ́chet, J. M. J. Polymer-Fullerene Composite
+Solar Cells. Angew. Chem., Int. Ed. 2008 ,47,5 8−77.
+(3) Gu ̈nes, S.; Neugebauer, H.; Sariciftci, N. S. Conjugated Polymer-
+Based Organic Solar Cells. Chem. Rev. 2007 ,107, 1324−1338.
+(4) Du, C.; Li, C. H.; Li, W. W.; Chen, X.; Bo, Z. S.; Veit, C.; Ma, Z.
+F.; Wuerfel, U.; Zhu, H. F.; Hu, W. P.; Zhang, F. L. 9-Alkylidene-9H-
+Fluorene-Containing Polymer for High-Efficiency Polymer Solar Cells.
+Macromolecules 2011 ,44, 7617−7624.(5) Fang, T.; Lu, Z.; Lu, H.; Li, C. H.; Li, G. W.; Kang, C.; Bo, Z. S.
+The Enhanced Photovoltaic Performance of Fluorinated Acenaphtho-
+[1,2-b]quinoxaline Based Low Band Gap Polymer. Polymer 2015 ,71,
+43−50.
+(6) Wei, H. D.; Chao, Y. H.; Kang, C.; Li, C. H.; Lu, H.; Gong, X.;
+Dong, H. L.; Hu, W. P.; Hsu, C. S.; Bo, Z. S. High-Efficiency Large-
+Bandgap Material for Polymer Solar Cells. Macromol. Rapid Commun.
+2015 ,36,8 4−89.
+(7) Keshtov, M. L.; Marochkin, D. V.; Fu, Y. Y.; Xie, Z. Y.; Geng, Y.
+H.; Kochurov, V. S.; Khokhlov, A. R. Thienopyrazine or Dithiadiaza-
+trindene Containing Low Band Gap Conjugated Polymers for Polymer
+Solar Cells. Chin. J. Polym. Sci. 2014 ,32, 844−853.
+(8) Lu, Z.; Li, C. H.; Du, C.; Gong, X.; Bo, Z. S. 6,7-Dialkoxy-2,3-
+Diphenylquinoxaline Based Conjugated Polymers for Solar Cells with
+High Open-Circuit Voltage. Chin. J. Polym. Sci. 2013 ,31, 901−911.
+(9) van Bavel, S. S.; Sourty, E.; de With, G.; Loos, J. Controlling the
+3d Nanoscale Organization of Bulk Heterojunction Polymer Solar
+Cells. Chin. J. Polym. Sci. 2009 ,27,8 5−92.
+(10) Yan, Q. X.; Gu, Z. W.; Li, Q.; Fu, W. F.; Chen, X. Q.; Liu, W.
+Q.; Pan, H. B.; Wang, M.; Chen, H. Z. Water Soluble Amino Grafted
+Silicon Nanoparticles and Their Use in Polymer Solar Cells. Chin. J.
+Polym. Sci. 2014 ,32, 395−401.
+(11) Chen, J.; Cao, Y. Development of Novel Conjugated Donor
+Polymers for High-efficiency Bulk -heterojunction Photovoltaic
+Devices. Acc. Chem. Res. 2009 ,42, 1709−1718.
+(12) Chen, Y.; Wan, X.; Long, G. High Performance Photovoltaic
+Applications Using Solution-Processed Small Molecules. Acc. Chem.
+Res.2013 ,46, 2645−2655.
+(13) Wong, W. Y.; Ho, C. L. Organometallic Photovoltaics: A New
+and Versatile Approach for Harvesting Solar Energy Using Conjugated
+Polymetallaynes. Acc. Chem. Res. 2010 ,43, 1246−1256.
+(14) Cheng, Y. J.; Hsieh, C. H.; He, Y.; Hsu, C. S.; Li, Y.
+Combination of Indene-C60 Bis-Adduct and Cross-Linked Fullerene
+Interlayer Leading to Highly Efficient Inverted Polymer Solar Cells. J.
+Am. Chem. Soc. 2010 ,132, 17381 −17383.
+(15) He, Z.; Zhong, C.; Huang, X.; Wong, W. Y.; Wu, H.; Chen, L.;
+Su, S.; Cao, Y. Simultaneous Enhancement of Open-Circuit Voltage,
+Short-Circuit Current Density, and Fill Factor in Polymer Solar Cells.
+Adv. Mater. 2011 ,23, 4636−4643.
+(16) Nian, L.; Zhang, W.; Zhu, N.; Liu, L.; Xie, Z.; Wu, H.;
+Wu ̈rthner, F.; Ma, Y. Photoconductive Cathode Interlayer for Highly
+Efficient Inverted Polymer Solar Cells. J. Am. Chem. Soc. 2015 ,137,
+6995−6998.
+(17) Liao, S. H.; Jhuo, H. J.; Yeh, P. N.; Cheng, Y. S.; Li, Y. L.; Lee, Y.
+H.; Sharma, S.; Chen, S. A. Single Junction Inverted Polymer Solar
+Cell Reaching Power Conversion Efficiency 10.31% by Employing
+Dual-Doped Zinc Oxide Nano-Film as Cathode Interlayer. Sci. Rep.
+2014 ,4, 6813.
+(18) Li, W.; Furlan, A.; Hendriks, K. H.; Wienk, M. M.; Janssen, R. A.
+J. Efficient Tandem and Triple-Junction Polymer Solar Cells. J. Am.
+Chem. Soc. 2013 ,135, 5529−5532.
+(19) Zhang, J.; Zhang, Y.; Fang, J.; Lu, K.; Wang, Z.; Ma, W.; Wei, Z.
+Conjugated Polymer −Small Molecule Alloy Leads to High Efficient
+Ternary Organic Solar Cells. J. Am. Chem. Soc. 2015 ,137, 8176−8183.
+(20) Chen, C. C.; Chang, W. H.; Yoshimura, K.; Ohya, K.; You, J.;
+Gao, J.; Hong, Z.; Yang, Y. An Efficient Triple-Junction Polymer Solar
+Cell Having a Power Conversion Efficiency Exceeding 11%. Adv.
+Mater. 2014 ,26, 5670−5677.
+(21) He, Z. C.; Xiao, B.; Liu, F.; Wu, H. B.; Yang, Y. L.; Xiao, S.;
+Wang, C.; Russell, T. P.; Cao, Y. Single-junction Polymer Solar Cells
+with High Efficiency and Photovoltage. Nat. Photonics 2015 ,9, 174−
+179.
+(22) Liu, Y.; Zhao, J.; Li, Z.; Mu, C.; Ma, W.; Hu, H.; Jiang, K.; Lin,
+H.; Ade, H.; Yan, H. Aggregation and Morphology Control Enables
+Multiple Cases of High-efficiency Polymer Solar Cells. Nat. Commun.
+2014 ,5, 5293.
+(23) Dou, L.; Liu, Y.; Hong, Z.; Li, G.; Yang, Y. Low-Bandgap Near-
+IR Conjugated Polymers/Molecules for Organic Electronics. Chem.
+Rev.2015 ,DOI: 10.1021/acs.chemrev.5b00165 .ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b08769
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXF
+(24) Guo, X.; Facchetti, A.; Marks, T. J. Imide- and Amide-
+Functionalized Polymer Semiconductors. Chem. Rev. 2014 ,114,
+8943−9021.
+(25) Lu, L.; Zheng, T.; Wu, Q.; Schneider, A. M.; Zhao, D.; Yu, L.
+Recent Advances in Bulk Heterojunction Polymer Solar Cells. Chem.
+Rev.2015 ,DOI: 10.1021/acs.chemrev.5b00098 .
+(26) Cheng, Y. J.; Yang, S. H.; Hsu, C. S. Synthesis of Conjugated
+Polymers for Organic Solar Cell Applications. Chem. Rev. 2009 ,109,
+5868−5923.
+(27) Ye, L.; Zhang, S.; Huo, L.; Zhang, M.; Hou, J. Molecular Design
+toward Highly Efficient Photovoltaic Polymers Based on Two-
+Dimensional Conjugated Benzodithiophene. Acc. Chem. Res. 2014 ,
+47, 1595−1603.
+(28) Ma, W. L.; Yang, C. Y.; Gong, X.; Lee, K.; Heeger, A. J.
+Thermally Stable, Efficient Polymer Solar Cells with Nanoscale
+Control of the Interpenetrating Network Morphology. Adv. Funct.
+Mater. 2005 ,15, 1617−1622.
+(29) He, Y. J.; Chen, H. Y.; Hou, J. H.; Li, Y. F. Indene-C-60
+Bisadduct: A New Acceptor for High-Performance Polymer Solar
+Cells. J. Am. Chem. Soc. 2010 ,132, 1377−1382.
+(30) Blouin, N.; Michaud, A.; Gendron, D.; Wakim, S.; Blair, E.;
+Neagu-Plesu, R.; Belletete, M.; Durocher, G.; Tao, Y.; Leclerc, M.
+Toward A Rational Design of Poly(2,7-carbazole) Derivatives for Solar
+Cells. J. Am. Chem. Soc. 2008 ,130, 732−742.
+(31) Park, S. H.; Roy, A.; Beaupre, S.; Cho, S.; Coates, N.; Moon, J.
+S.; Moses, D.; Leclerc, M.; Lee, K.; Heeger, A. J. Bulk Heterojunction
+Solar Cells With Internal Quantum Efficiency Approaching 100%. Nat.
+Photonics 2009 ,3, 297−302.
+(32) Price, S. C.; Stuart, A. C.; Yang, L. Q.; Zhou, H. X.; You, W.
+Fluorine Substituted Conjugated Polymer of Medium Band Gap
+Yields 7% Efficiency in Polymer-Fullerene Solar Cells. J. Am. Chem.
+Soc.2011 ,133, 4625−4631.
+(33) Huo, L. J.; Liu, T.; Sun, X. B.; Cai, Y. H.; Heeger, A. J.; Sun, Y.
+M. Single-Junction Organic Solar Cells Based on a Novel Wide-Bandgap Polymer with Efficiency of 9.7%. Adv. Mater. 2015 ,27,
+2938−
+2944.
+(34) Li, G. W.; Zhao, B. F.; Kang, C.; Lu, Z.; Li, C. H.; Dong, H. L.;
+Hu, W. P.; Wu, H. B.; Bo, Z. S. Side Chain Influence on the
+Morphology and Photovoltaic Performance of 5-Fluoro-6-alkylox-
+ybenzothiadiazole and Benzodithiophene Based Conjugated Polymers.
+ACS Appl. Mater. Interfaces 2015 ,7, 10710 −10717.
+(35) Duan, C. H.; Furlan, A.; van Franeker, J. J.; Willems, R. E. M.;
+Wienk, M. M.; Janssen, R. A. J. Wide-Bandgap Benzodithiophene-Benzothiadiazole Copolymers for Highly Efficient Multijunction
+Polymer Solar Cells. Adv. Mater. 2015 ,27, 4461−4468.
+(36) Zhang, M. J.; Gu, Y.; Guo, X.; Liu, F.; Zhang, S. Q.; Huo, L. J.;
+Russell, T. P.; Hou, J. H. Efficient Polymer Solar Cells Based on
+Benzothiadiazole and Alkylphenyl Substituted Benzodithiophene with
+a Power Conversion Efficiency over 8%. Adv. Mater. 2013 ,25, 4944−
+4949.
+(37) Chen, Y. H.; Yan, Y.; Du, Z. K.; Bao, X. C.; Liu, Q.; Roy, V. A.
+L . ;S u n ,M .L . ;Y a n g ,R .Q . ;L e e ,C .S .T w o - d i m e n s i o n a lBenzodithiophene and Benzothiadiazole Based Solution-processed
+Small Molecular Organic Field-effect Transistors & Solar cells. J.
+Mater. Chem. C 2014 ,2, 3921−3927.
+(38) Zuo, G. Z.; Li, Z. J.; Zhang, M. J.; Guo, X.; Wu, Y.; Zhang, S. Q.;
+Peng, B.; Wei, W.; Hou, J. H. Influence of the Backbone Conformation
+of Conjugated Polymers on Morphology and Photovoltaic Properties.
+Polym. Chem. 2014 ,5, 1976−1981.
+(39) Wang, J. X.; Xiao, M. J.; Chen, W. C.; Qiu, M.; Du, Z. K.; Zhu,
+W. G.; Wen, S. G.; Wang, N.; Yang, R. Q. Extending pi-ConjugationSystem with Benzene: An Effective Method To Improve the
+Properties of Benzodithiophene-Based Polymer for Highly Efficient
+Organic Solar Cells. Macromolecules 2014 ,47, 7823−7830.
+(40) Lee, J.; Jo, S. B.; Kim, M.; Kim, H. G.; Shin, J.; Kim, H.; Cho, K.
+Donor-Acceptor Alternating Copolymer Nanowires for Highly
+Efficient Organic Solar Cells. Adv. Mater. 2014 ,26, 6706−6714.
+(41) Liu, C.; Wang, K.; Hu, X. W.; Yang, Y. L.; Hsu, C. H.; Zhang,
+W.; Xiao, S.; Gong, X.; Cao, Y. Molecular Weight Effect on theEfficiency of Polymer Solar Cells. ACS Appl. Mater. Interfaces 2013 ,5,
+12163−12167.
+(42) Mori, D.; Benten, H.; Ohkita, H.; Ito, S.; Miyake, K. Polymer/
+Polymer Blend Solar Cells Improved by Using High-Molecular-Weight
+Fluorene-Based Copolymer as Electron Acceptor. ACS Appl. Mater.
+Interfaces 2012 ,4, 3325−3329.
+(43) Li, W. W.; Hendriks, K. H.; Furlan, A.; Roelofs, W. S. C.;
+Meskers, S. C. J.; Wienk, M. M.; Janssen, R. A. J. Effect of the Fibrillar
+Microstructure on the Efficiency of High Molecular Weight
+Diketopyrrolopyrrole-Based Polymer Solar Cells.
+Adv. Mater. 2014 ,
+26, 1565−1570.
+(44) Kang, H.; Uddin, M. A.; Lee, C.; Kim, K. H.; Nguyen, T. L.; Lee,
+W.; Li, Y.; Wang, C.; Woo, H. Y.; Kim, B. J. Determining the Role ofPolymer Molecular Weight for High-Performance All-Polymer Solar
+Cells: Its Effect on Polymer Aggregation and Phase Separation. J. Am.
+Chem. Soc. 2015 ,137, 2359−2365.
+(45) Bruner, C.; Dauskardt, R. Role of Molecular Weight on the
+Mechanical Device Properties of Organic Polymer Solar Cells.Macromolecules 2014 ,47, 1117−1121.
+(46) Dong, Y.; Hu, X.; Duan, C.; Liu, P.; Liu, S.; Lan, L.; Chen, D.;
+Ying, L.; Su, S.; Gong, X.; Huang, F.; Cao, Y. A Series of New
+Medium-Bandgap Conjugated Polymers Based on Naphtho[1,2-c:5,6-
+c]bis(2-octyl-[1,2,3]triazole) for High-Performance Polymer SolarCells. Adv. Mater. 2013 ,25, 3683−3688.
+(47) Lan, L.; Zhang, G.; Dong, Y.; Ying, L.; Huang, F.; Cao, Y. Novel
+medium band gap conjugated polymers based on naphtho[1,2-c:5,6-
+c]bis[1,2,3]triazole for polymer solar cells. Polymer 2015 ,67,4 0−46.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b08769
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXG

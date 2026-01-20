@@ -1,0 +1,446 @@
+Bandgap and Molecular Energy Level Control of Conjugated Polymer
+Photovoltaic Materials Based on Benzo[1,2- b:4,5-b′]dithiophene
+Jianhui Hou,* Mi-Hyae Park, Shaoqing Zhang, Yan Yao, Li-Min Chen, Juo-Hao Li, and
+Yang Yang*
+Department of Materials Science and Engineering & California Nanosystems Institute, Uni Versity of
+California, Los Angeles, Los Angeles, California 90095
+Recei Ved April 13, 2008; Re Vised Manuscript Recei Ved June 13, 2008
+ABSTRACT: Bandgap and molecular energy level control are of great importance in improving photovoltaic
+properties of conjugated polymers. A common approach to tuning these parameters is to modify the structure ofconjugated polymers by copolymerizing with different units. In this paper, research work focuses on the synthesisof benzo[1,2- b:4,5-b′]dithiophene (BDT) with different conjugated units and their photovoltaic performance. Eight
+new BDT-based polymers with commonly used conjugated units, including thiophene, benzo[ c][1,2,5]thiadiazole
+(BT), thieno[3,4- b]pyrazine (TPZ), etc., were synthesized. The bandgaps of the polymers were tuned in the range
+of 1.0 -2.0 eV, and their HOMO and LUMO energy levels could also be tuned effectively. The absorption spectra
+as well as electrochemical and photovoltaic properties of these polymers were investigated systematically. Someunits exhibiting the same effect of bandgap lowering exhibited different effects on molecular energy levels of thepolymers. For example, the TPZ unit can reduce the bandgap by lowering the LUMO energy level and elevatingthe HOMO level of the polymer, but the BT unit can lower the bandgap only by depressing the LUMO level.Since open-circuit voltage ( V
+oc) of the heterojunction polymer solar cell is believed to be inversely proportional
+to the HOMO level of electron donor material, Vocof the devices based on H9, the copolymer of BDT and TPZ,
+was ca. 0.5 V lower than that of the device based on H7, the copolymer of BDT and BT. The effects of sevencommonly used units on bandgap, molecular energy level, and photovoltaic properties of the BDT based polymersare studied and discussed in this paper, which can provide a guideline not only for design of photovoltaic materialsbut also for materials of various other electronic devices. In addition, the PCE of the device based on PCBM andH6, one of the BDT-based polymers, reached 1.6%, and V
+oc,Isc, and FF of the device were 0.75 V, 3.8 mA/cm2,
+and 56%, respectively, which indicates that BDT is a promising common unit for photovoltaic conjugated polymers.Since we have developed the synthetic method of the 4,8-bisalkoxy-BDT monomer, the BDT unit will play animportant role in future research on conjugated polymer design.
+Introduction
+Conjugated polymers have attracted considerable attention
+due to their versatile applications in the ﬁelds of conductingpolymers and conjugated polymer optoelectronic devices. Asoptoelectronic materials, conjugated polymers are broadly usedin polymer light-emitting diodes (PLEDs),
+1polymer ﬁeld effect
+transistors (PFETs),2sensors,3photodetectors,4polymer pho-
+tovoltaic cells (PPVCs) or polymer solar cells (PSCs), etc.5In
+order to get efﬁcient electronic devices, it is necessary to tunetheir properties, such as band gap, molecular energy level,solubility, luminescence, absorbance and so on.
+6
+For conjugated polymers used in PSC devices, bandgap and
+molecular energy levels are of crucial importance for deviceperformance. The mismatch between absorption spectra ofconjugated polymers and the solar irradiance spectrum is oneof the main reasons for low efﬁciency of PSC devices. As shownin Figure 1, the spectrum of photon ﬂux of sunlight exhibits abroadband in the range from 350 to 3000 nm with a peak atabout 680 nm. However, the active layer of PSC devices can
+absorb only a small portion of sunlight. In fact, the absorptionspectrum of poly(3-hexylthiophene) (P3HT), a widely used pho-tovoltaic material, only covers the range of 300 -650 nm.
+7In order
+to improve light harvesting by PSCs, some small-bandgap polymerswere introduced into PSCs.
+8For example, poly[2,6-(4,4-bis(2-
+ethylhexyl)-4 H-cyclopenta[2,1- b;3,4-b′] dithiophene)- alt-4,7-
+(2,1,3-benzothiadiazole)] (PCPDTBT) provides a better overlapwith the solar spectrum than P3HT and was successfully usedin application of PSC.
+9However, the molecular energy levels
+of the materials were not ideal yet, in that a great deal of energyof absorbed photons was lost during the photon -electron
+conversion process, which is another important reason for lowefﬁciency of PSC devices. As shown in Figure 1, the energy ofphotons absorbed by active layer materials is more than 1.5eV, but V
+ocof the devices is only around 0.6 V. For PCPDTBT-
+based solar cells, more than 60% of the energy of absorbedphotons is lost during the photon -electron conversion process;
+for P3HT-based solar cells, this kind of energy loss can get tomore than 75%. As reported, V
+ocof bulk heterojunction polymer
+solar cell varies directly with the gap between the lowest* Corresponding authors. E-mail: jhhou@ucla.edu (J.H.); yangy@ucla.edu
+(Y.Y.).
+Figure 1 .Solar photon ﬂux (the solid line) spectra (AM1.5)14and
+absorption spectra of two typical electron donor materials, poly(3-hexylthiophene) (the line with circles) and poly(2,6-diyl-4,4-bis(2-ethylhexyl)cyclopenta[2,1- b; 3,4- b′]dithiophene)- co-(4,7-diylbenzo-
+[1,2,5]thiadiazole) (the line with triangles).6012 Macromolecules 2008 ,41, 6012 -6018
+10.1021/ma800820r CCC: $40.75 2008 American Chemical Society
+Published on Web 07/23/2008
+Downloaded via KAOHSIUNG MEDICAL UNIV on August 24, 2018 at 17:02:07 (UTC). 
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles. 
+
+unoccupied molecular orbit (LUMO) level of electron acceptor
+material and the highest occupied molecular orbit (HOMO) levelof electron donor material.
+10Therefore, to pursue higher Voc,
+the electron donor material with a deeper HOMO level or
+electron acceptor material with a higher LUMO level shouldbe employed in polymer solar cells.
+HOMO and LUMO energy levels of conjugated polymers
+as well as their bandgaps are tunable by copolymerizing withdifferent units. For example, the bandgap of poly(3-alkylth-iophene) can be lowered from 1.85 to 1.55 eV after substitutingwith alkoxy groups at the 3-position. Correspondingly itsHOMO level is elevated from -4.75 to -4.47 eV as a result
+of which V
+ocof the PSC devices dropped from 0.6 V (for poly(3-
+alkylthiophene-based device) to 0.02 V (for poly(3-alkox-
+ythiophene)-based device).11The polymer of 4,4-dioctyl-
+cyclopenta[2,1- b:3,4-b′]dithiophene exhibited a bandgap of 1.8
+eV and a HOMO level of -5.15 eV,12and after being
+copolymerized with 4,7-diylbenzo[ c][1,2,5]thiadiazole, the band
+gap of the polymer was lowered to 1.4 eV, but its HOMO levelhad little change.
+9b,dOn the other hand, poly[5,7-bis(3-octylth -
+iophen-2-yl)thieno{3,4- b}pyrazine] (PB3OTP), which is a co-
+polymer of dithiophene and thieno[3,4- b]pyrazine (TPZ), has
+similar molecular structure and bandgap as PCPDTBT, but itsHOMO level is much higher than that of PCPDTBT.
+13Hence,
+Vocof the PCPDTBT:PCBM solar cell device was 0.6 V, in
+comparison to 0.2 V for PB3OTP:PCBM solar cell devices.
+These results reveal that it is necessary to investigate effects ofcopolymerized functional units on bandgap and molecularenergy levels of conjugated polymers. In this paper, effects ofseven different but commonly used units on bandgap andmolecular energy levels of conjugated polymers were investi-gated systematically, and these results provide some usefulreference to control bandgap and molecular energy levels ofconjugated polymers. Additionally, a family of conjugatedpolymer photovoltaic materials was designed, synthesized, andcharacterized systematically. Furthermore, the photovoltaicproperties of the new polymers were also investigated byfabricating the PSC devices.
+Design and Synthesis of the Polymers
+BDT attracted some interest as a common unit in conjugated
+polymers,
+15but some of the important properties of this unit
+have not been explored fully. In this paper, we designed and
+synthesized eight conjugated polymers based on BDT as shownin Scheme 1. There are two merits of choosing BDT as commonunit of the polymers. First, BDT has a large planar conjugatedstructure and easily forms π-πstacking, which improves
+mobility. As reported, polymers based on BDT and thiopheneexhibit a hole mobility of 0.25 cm
+2V-1s-1, one of the highest
+values for conjugated polymers.15bSo, it is reasonable to expect
+the BDT-based polymers to have good mobility. Second, since
+bandgap of conjugated polymers is generally very susceptibleto steric hindrance, if we want to investigate the effects onbandgap and molecular energy levels of different units, we must
+consider the steric hindrance between two adjacent units. ForBDT, however, steric hindrance between adjacent units is verysmall, as 4,9-bis-alkoxy-BDT has no substituent on 1, 3, 5, and7 positions. This makes BDT an ideal conjugated unit for newphotovoltaic material design.
+As shown in Scheme 1, 4,8-bis-dodecyloxy-BDT was copo-
+lymerized with seven different units including three kinds ofelectron-rich units and four electron-deﬁcient units. The detailedsynthesis routes are shown in Scheme 2. We further modiﬁedthe method reported by Beimling et al. and improved the yieldof the reactions.
+16N,N-Diethylthiophene-3-carboxamide, com -
+pound 2, was prepared from thiophene-3-carbonyl chloride and
+diethylamine with a yield more than 95%. Then, N,N-dieth-
+ylthiophene-3-carboxamide was reacted with n-butyllithium in
+THF at 0 °C to produce the benzo[1,2- b:4,5-b′]dithiophene-4,8-
+dione, compound 3, with a yield of 75%. Subsequently,
+compound 3was reduced by zinc dust in aqueous sodium
+hydroxide solution. When the reduction reaction was complete,dodecyl bromide was added with a catalytic amount of tetrabu-tylammonium bromide. After being reﬂuxed for 12 h, 4,8-bis(dodecyloxy)benzo[1,2- b:4,5-b′]dithiophene, compound 4,
+was obtained with a yield of 78%, and then it was bromated ascommon method with a yield of 90%, giving 2,6-bis(trimeth-ylstannyl)benzo[1,2- b:4,5-b′]dithiophene, compound 5, with a
+yield of 80%. Then, polycondensation was carried out betweenorganic tin compounds and bromides through the Stille couplingreaction.
+17
+Thermal Stability
+All of these BDT-based polymers exhibited very similar
+thermal stability, and Figure 2 shows the thermogravimetricanalysis (TGA) plots of H6 and H7 as representative samples.The onset decomposition temperatures of the polymers arearound 270 °C without protection of inert gas, due to leaving
+of alkoxy groups. Obviously, the thermal stability of the BDT-based polymers is adequate for their applications in PSCs andother optoelectronic devices.
+Molecular Energy Level Measurements Using the
+Electrochemical Method
+Electrochemical cyclic voltammetry (CV) was performed to
+determine the HOMO and the LUMO energy levels of theconjugated polymers.
+18Figure 3 shows the cyclic voltammo-
+grams of the BDT-based polymer ﬁlms on Pt electrode in 0.1mol/L Bu
+4NPF 6,C H 3CN solution. From the value of onset
+oxidation potential ( /phitwoox) and onset reduction potential ( /phitwored)o f
+the polymers, the HOMO and the LUMO as well as the
+bandgaps ( Egec) were calculated and listed in Table 1.
+Absorption Spectra and Bandgap of the Polymers
+The absorption spectra of the polymers in THF solution and
+in ﬁlms are shown in Figures 4a and 3b. The three electron-Scheme 1 .Structure of BDT-Based Polymers
+Macromolecules, Vol. 41, No. 16, 2008 Conjugated Polymer Photovoltaic Materials 6013
+
+rich units, ethylene, thiophene, and ethylenedioxythiophene
+(EDOT), affect bandgap of BDT polymer slightly. In ﬁlms, thepeak of absorption spectrum of the homopolymer of BDT, H2,is at about 495 nm. In comparison with H2, absorption spectraof H3 and H6 show a red shift by 10 nm, and the absorptionspectrum of the polymer H8 shifts to the red direction by about40 nm because of the strong electron-donating effect of EDOT.However, the four electron-deﬁcient units exhibit a strong effectin lowering the bandgap of the BDT-based polymers. The orderof bandgap-lowering ability of these four units was thieno[3,4-b]pyrazine (TPZ) .benzo[ c][1,2,5]selenadiazole (BSe) >2,3-
+diphenylquinoxaline (DPQ) >benzo[ c][1,2,5]thiadiazole (BT).Although TPZ and BT have the same molecular formula and
+similar structure, TPZ affects the absorption spectrum of theBDT-based polymer much more distinctly than BT. As shownin Figure 4, the absorption spectrum of H7 exhibits a peak at591 nm and an absorption edge at 730 nm corresponding to abandgap of 1.7 eV. In comparison with H7, the absorptionspectrum of H9 shifts toward a longer wavelength by about 240nm. The main reason for the difference between their absorptionScheme 2 .Synthetic Routes of the Polymersa
+aConditions: (i) oxalyl chloride, methylene chloride, ambient temperature, overnight; (ii) diethylamine, methylene chloride, ambient temperatu re,
+30 min; (iii) n-butyllithium, THF, ambient temperature, 30 min; then water, several hours; (iv) Zn, NaOH, H 2O, reﬂux for 1 h; then n-C12H25Br,
+TBAB, reﬂux for 6 h; (v) Br 2, methylene chloride, ambient temperature, 4 -6 h; (vi) n-butyllithium, THF, -78°C, 1 h, argon; then (CH 3)3SnCl,
+ambient temperature, 2 h, argon; (vii) Pd(PPh 3)4, toluene, 110 °C, 16 h, argon; (viii) NBS, DMF, 0 °C, then 2 h, ambient temperature; (ix) bromine,
+48% hydrobromic acid, reﬂux for 6 h; (x) NBS, DMF, -10°C, 30 min; then ambient temperature for 1 h; (xi) Chloroform, p-TSA, reﬂux for 12 h;
+(xii) bromine, Ag 2SO 4, 98% H 2SO 4, ambient temperature for 3 h.
+Figure 2 .TGA plots of H6 and H7 with a heating rate of 10 °C/min
+under in the air.
+Figure 3 .Cyclic voltammograms of the eight BDT-based polymers
+ﬁlms on platinum electrode in 0.1 mol/L Bu 4NPF 6,C H 3CN solution.6014 Hou et al. Macromolecules, Vol. 41, No. 16, 2008
+
+spectra is attributed to the different stabilities of their electron
+quinoid forms. Both TPZ and BT are fused aromatic heterocycliccompounds constituted of a six-member ring and a ﬁve-memberring. However, as shown in Scheme 3, TPZ is linked withadjacent aromatic units at the 5 and 7 positions on the ﬁve-member ring, but BT is linked with adjacent aromatic units atthe 4 and 7 positions on the six-member ring. In the quinoidstructure of TPZ, the six-member ring can form a more stablearomatic electron structure, whereas the electron structure ofthe ﬁve-member ring of BT has no change in its aromatic andquinoid structures. So, the six-member ring of TPZ will stabilizethe quinoid structure better than the ﬁve-member ring of BT,and thus a more stable quinoid structure will be formed inpolymer H9 than in H7. Since the quinoid form has a smallerbandgap than the aromatic form,
+19the bandgap of H9 is lower
+than H7.
+Photovoltaic Properties of the Polymers
+Figure 5 shows the I-Vcurves of the PSC devices with
+champion performances under the illumination of AM1.5, 100mW/cm
+2, and Table 2 lists the photovoltaic properties obtained
+from the I-Vcurves. Polymer H2 exhibited good solubility in
+toluene and chlorobenzene above 80 °C but cannot be dissolved
+in cold solvent. So, a uniform ﬁlm cannot be prepared for solarcell device, and photovoltaic properties of H2 are not presentedin this paper.
+As listed in Table 2, the photovoltaic properties of these
+materials are different from each other. For example, the powerconversion efﬁciency (PCE) of H6-based device is more than
+10 times higher than that of H9. As known, the short circuitcurrent ( I
+sc), ﬁll factor (FF), and power conversion efﬁciency
+(PCE) are very susceptible to molecular structure of the
+polymers. For instance, the number of carbons in the alkyl sidechain of polythiophene can greatly affect the hole mobility ofpoly(3-alkylthiophene)
+20as well as its photovoltaic properties,21
+and under same conditions, the PCE of poly(3-hexylthiophene):PCBM-based device is about 10 times higher than that of poly(3-butylthiophene):PCBM-based device. Since the BDT-basedpolymers have identical side chains but different conjugatedmain chains, PCE, FF, and I
+scof devices based on them are not
+comparable.
+In order to reveal the relationship between HOMO level
+of electron donor material and Vocof the device, the variation
+ofVocof the devices based on BDT polymers as a function of
+HOMO level is shown in Figure 6. It can be seen that, in general,
+Vocof the devices varies inversely with HOMO level of the
+electron donor material. As listed in Table 1, the onset points
+of oxidation and reduction of H2 are 0.44 V ( Eox) and -2.05 V
+(Ered), corresponding to a HOMO level of -5.16 eV and a
+LUMO level of -2.67 eV. Polymer H8 has a similar Ered
+potential as H6, but Eoxof H8 is 0.49 V higher than that of H6,
+which is due to the strong electron-pushing effect of the 3,4-
+ethylenedioxythiophene units. As a result, Vocof H6-based
+device was 0.38 V higher than the H8-based device, which
+indicates that insertion of electron-donating functional groupsfor lowering bandgap is not a feasible method in terms ofphotovoltaic properties of conjugated polymers. The fourelectron-deﬁcient units also exhibited different effects onmolecular energy levels of the BDT-based polymers. E
+gof the
+polymer H9 reached 1.05 eV, which is the smallest among these
+Figure 4 .UV-vis absorption spectra of the polymers: (a) in THF
+solution (the absorption of H2 was measured using chloroform assolvent); (b) in ﬁlms.
+Scheme 3
+.Aromatic and Quinoid Forms of TPZ and BT Units
+Figure 5 .I-Vcurves of the polymer solar cells based on the new
+polymers under the illumination of AM 1.5, 100 mW/cm2.
+Figure 6 .Open-circuit voltage distribution of the devices based on
+BDT polymers; average values are shown as squares.Macromolecules, Vol. 41, No. 16, 2008 Conjugated Polymer Photovoltaic Materials 6015
+
+polymers, and its absorption spectrum matched the spectrum
+of solar irradiation very well. However, Vocof the H9-based
+device is only 0.21 V because the HOMO level of H9 is too
+high. The BT unit has little inﬂuence on the HOMO level ofthe BDT-based polymer, and the HOMO of H7 is similar tothat of H2. The LUMO level of H7 is lower than H2 by about0.52 eV, which indicates that the BT unit can the lower bandgapby depressing the LUMO level only. As a result, V
+ocof H7-
+based devices was 0.68 V, which is much higher than that of
+H9. The BSe unit, the analogue of BT, exhibited more effecton depressing the LUMO level of BDT-based polymer, but italso exhibited a small effect on elevating the HOMO level. TheLUMO level of H11 is higher than H7 by 0.12 eV, and theLUMO level of H11 is lower than H7 by 0.14 eV. So, V
+ocof
+the H11-based device was about 0.12 V lower than that of the
+H7-based device. Additionally, Voc,Isc, and FF of the PSC
+devices are susceptible to morphology of active layer, and some
+methods such as slow growth7aand mixed solvent effect9a
+inﬂuence morphology of active layer distinctly, and hence Isc
+and FF of the devices can be improved greatly. We are working
+on investigating the relationship between morphology of activelayers and performance of the BDT polymer-based devices andwill report in the near future.
+Since the polymer H9 exhibits a broad absorption spectrum
+extending to 1000 nm, we measured the input photon toconverted current efﬁciency (IPCE) curve to investigate theresponse range of the material. As shown in Figure 7, the shapeof the IPCE curve of the device based on H9 is very similar toits absorption spectrum, indicating that all the absorption of thepolymer contributed to the photovoltaic conversion.
+Conclusion
+In this paper, eight BDT-based conjugated polymers (see
+Scheme 1) were designed and synthesized, and seven commonlyused aromatic units were used to tailor the bandgap of thepolymers as well as molecular energy levels. By copolymerizingwith different units, bandgaps and molecular energy levels ofthe polymers can be tuned effectively. The effects of these unitson bandgaps and molecular energy levels were investigatedsystematically by absorption spectroscopy and cyclic voltam-metry methods. The PSC devices based on the polymers were
+fabricated and characterized. We found that the V
+ocof the
+devices varied inversely with the HOMO level of the electron
+donor materials, and some units such as ethylenedioxythiopheneand TPZ cannot be used as bandgap-lowering units in BDTpolymers due to the fact that HOMO levels of the polymerswere elevated too much after being copolymerized with theseunits. However, the BT unit can lower the bandgap by reducingthe LUMO level only, and the BSe unit exhibits similarproperties as BT. So, for optimization of bandgaps andmolecular energy levels of BDT-based polymers, BT and BSeare preferable to TPZ and BPQ. These results provide somegood reference to bandgap and molecular energy level controlof BDT-based polymers and should also be useful for molecularstructure design of other kinds of conjugated polymers servingin various electronic devices.
+Although photovoltaic performance of the devices based on
+the new materials was lower than the device based on classicmaterials such as P3HT, the device based on H6:PCBMexhibited promising photovoltaic properties without any post-treatment. V
+oc,Isc, and FF of the H6-based device were 0.75 V,
+3.8 mA/cm2, and 56%, respectively, corresponding to a PCE
+of 1.6%, which indicates BDT is a promising common unit of
+photovoltaic conjugated polymers. Since we have developed thesynthetic method of the 4,8-bisalkoxy-BDT monomer, the BDTunit will play an important role in future research on molecularstructure design of conjugated polymer.
+Experimental Section
+Materials and Characterization. Tetrahydrofuran (THF) was
+dried over Na/benzophenone and freshly distilled prior to use. 2,5-Bis(tributylstannyl)thiophene,
+22(E)-1,2-bis(tributylstannyl)ethane,23
+thieno[3,4- b]pyrazine,24and 5,8-dibromo-2,3-diphenylquinoxaline25
+were synthesized according to the methods reported in the literature.
+Other chemicals used in this work were commercial products andused as received.
+1H NMR and13C NMR spectra were measured on a Bruker
+DMX-400 spectrometer. TGA measurement was performed on a
+TA Instruments 2050 TGA. Absorption spectra were taken using aVarian Cary 50 ultraviolet -visible spectrometer. The molecular
+weight of polymers was measured by the GPC method, andpolystyrene was used as a standard. The electrochemical cyclicvoltammetry was conducted with Pt disk coated with the polymerﬁlm, Pt wire, and Ag electrode as working electrode, counterelectrode, and reference electrode, respectively, in a 0.1 mol/Ltetrabutylammonium hexaﬂuorophosphate (Bu
+4NPF 6)-acetonitrile
+solution. Since Ag wire is a semireference electrode, a trace amount
+of ferrocene (Fc) was used as a standard material to determine themolecular energy level of the polymers. The thickness of the activelayer of the polymer solar cell device was measured with a Dektakproﬁlometer, and testing of the devices was done in a N
+2-ﬁlled
+glovebox under AM 1.5G irradiation (100 mW cm-2) using a xenon
+lamp solar simulator calibrated with a silicon diode (with KG5
+visible ﬁlter) calibrated with the assistance from the NationalRenewable Energy Laboratory (NREL). The spectral mismatch wascorrected.
+Faberication of PSC Devices. PSC devices with the typical
+structure of ITO/PEDOT-PSS/polymer:PCBM(1:1, w/w) /Ca/Al were
+Figure 7 .IPCE curve of the PSC device based on the polymer H9.
+Table 1 .Optical Properties, Electrochemical Onset Potentials, and Electronic Energy Levels of the Polymers
+λmax(nm) Egopt(eV) Eox(V) HOMO (eV) Ered(V) LUMO (eV) Egec(eV)
+H1 601 1.63 0.06 -4.78 -1.44 -3.28 1.50
+H2 495 2.13 0.44 -5.16 -2.05 -2.67 2.49
+H3 510 2.03 0.35 -5.07 -1.86 -2.86 2.21
+H6 511 2.06 0.33 -5.05 -2.07 -2.69 2.36
+H7 591 1.70 0.38 -5.10 -1.53 -3.19 1.91
+H8 532 1.97 -0.16 -4.56 -2.06 -2.66 1.90
+H9 780 1.05 -0.07 -4.65 -1.26 -3.46 1.19
+H11 641 1.52 0.26 -4.88 -1.39 -3.33 1.556016 Hou et al. Macromolecules, Vol. 41, No. 16, 2008
+
+fabricated under similar conditions as follows: After spin-coating a
+30 nm layer of poly(3,4-ethylenedioxythiophene):poly(styrenesulfonate)onto precleaned indium -tin oxide (ITO)-coated glass substrates, the
+polymer/PCBM blend solution was spin-coated. Typical concentrationof the polymer/PCBM(1:1, w/w) blend solution used in this study forspin-coating active layer was 20 mg/mL, and chlorobenezene was usedas solvent. The thickness of the active layer was ∼100 nm, and no
+further treatment to the blend ﬁlm was performed in this study. Thedevices were completed by evaporating Ca/Al metal electrodes witharea of 10.5 mm
+2deﬁned by masks. For H1-based devices ,a1n mo f
+thin LiF layer was used instead of Ca.
+Synthesis of Materials. Thiophene-3-carbonyl Chloride, 1.
+Thiophene-3-carboxylic acid (38.4 g, 0.3 mol) and 60 mL of methylenechloride were put into a 250 mL ﬂask. The mixture was cooled byice-water bath, and then oxalyl chloride (76.2 g, 0.6 mol) was added
+in one portion. The reactant was stirred overnight at ambient temper-ature, and a clear solution was obtained. After removing the solventand unreacted oxalyl chloride by rotary evaporation, compound 1was
+obtained as colorless solid. It was dissolved into 100 mL of methylenechloride and used for the next step.
+N,N-Diethylthiophene-3-carboxamide, 2.In a 500 mL ﬂask in
+ice-water bath, 62.5 mL of diethylamine (43.8 g, 0.6 mol) and 100
+mL of methylene chloride were mixed, and the solution of thiophene-3-carbonyl chloride was added into the ﬂask slowly. After all of thesolution was added, the ice bath was removed, and the reactant wasstirred at ambient temperature for 30 min. Then, the reactant waswashed by water several times, and the organic layer was dried overanhydrous MgSO
+4. After removing solvent, the crude product was
+puriﬁed by distillation under vacuum, and 49 g of compound 2(0.27
+mol, yield 90%) was obtained as a pale yellow oil. GC-MS: m/z)
+183.1H NMR (CDCl 3, 400 MHz), δ(ppm): 7.48 (S, 1H), 7.32 (d,
+1H), 7.20 (d, 1H), 3.41 (m, 4H), 1.19 (t, 6H).
+4,8-Dihydrobenzo[1,2-b:4,5-b ′]dithiophen-4,8-dione, 3.Com-
+pound 2(0.2 mol, 36.6 g) was put into a well-dried ﬂask with 200
+mL of THF under an inert atmosphere. The solution was cooleddown by an ice -water bath, and 70 mL of n-butyllithium (0.2 mol,
+2.9 mol/L) was added into the ﬂask dropwise within 30 min. Then,the reactant was stirred at ambient temperature for 30 min. Thereactant was poured into 500 g of ice water and stirred for severalhours. The mixture was ﬁltrated, and the yellow precipitate waswashed by 200 mL of water, 50 mL of methanol, and 50 mL ofhexane successively. 34.3 g of compound 3was obtained as a
+yellow powder (0.16 mol, yield 78%). GC-MS: m/z)220. IR
+(KBr): 1640 cm
+-1(CdO).1H NMR (CDCl 3, 400 MHz), δ(ppm):
+7.75 (d, 2 H), 7.95 (d, 2 H).
+4,8-Didodecyloxybenzo[1,2-b;3,4-b]dithiophene, 4.Compound 3
+(4.4 g, 20 mmol), zinc powder (2.86 g, 44 mmol), and 60 mL of waterwere put into a 250 mL ﬂask; then 12 g of NaOH was added into themixture. The mixture was well stirred and heated to reﬂux for 1 h.During the reaction, the color of the mixture changed from yellow tored and then to orange. Then, 1-bromododecane (15 g, 60 mmol) anda catalytic amount of tetrabutylammonium bromide were added intothe ﬂask. After being reﬂuxed for 2 h, the color of the reactant shouldbe yellow or orange; if the color of the reactant was red or deep red,an excess amount of zinc powder (1.3 g, 20 mmol) should be added.Then, the reactant was reﬂuxed for 6 h. The reactant was poured intocold water and extracted by 200 mL of diethyl ether two times. Theether layer was dried over anhydrous MgSO
+4. After removing solvent,
+the crude product was puriﬁed by recrystallization from ethyl alcohol
+two times. 9.26 g of compound 4(16.6 mmol, yield 83) was obtained
+as colorless crystal.1H NMR (CDCl 3, 400 MHz), δ(ppm): 7.66 (d,
+2H), 7.47 (d, 2H), 4.26 (t, 4H), 1.87(quintuple, 4H), 1.53 (m, 4H),
+1.37-1.27 (m, 32H), 0.88 (t, 6H). Elemental analysis: Calculated for
+C34H54O2S2: C, 73.06; H, 9.74. Found: C, 72.89; H, 9.70.
+2,6-Dibromo-4,8-didodecyloxybenzo[1,2-b; 3,4-b]dithiophene,
+5.Compound 4(5.58 g, 10 mmol) was dissolved into 100 mL of
+methylene chloride in a 250 mL ﬂask. Bromine (3.2 g, 20 mmol) wasdissolved into 60 mL of methylene chloride in a funnel and slowlydropped into the ﬂask under an ice -water bath, and then the reactant
+was stirred for 4 -6 h at ambient temperature. When color of bromine
+was diminished, all volatile substances were removed under vacuum.The residue was recrystallized by hexane one time. 6.37 g of compound
+5(8.9 mmol, yield 89%) was obtained as a white solid.
+1H NMR
+(CDCl 3, 400 MHz), δ(ppm): 7.43 (s, 2H), 4.17 (t, 4H), 1.83 (quintuple,
+4H), 1.54 (m, 4H), 1.36 -1.27 (m, 32H), 0.89 (t, 6H). Elemental
+analysis: Calculated for C 34H52Br2O2S2: C, 56.98; H, 7.31. Found: C,
+56.78; H, 7.39.
+2,6-Bis(trimethyltin)-4,8-didodecyloxybenzo[1,2-b;3,4-
+b]dithiophene, 6.Compound 5(4.30 g, 6 mmol) and 100 mL of THF
+were added into a ﬂask under an inert atmosphere. The solution wascooled down to -78°C by a liquid nitrogen -acetone bath, and 4.55
+mL of n-butyllithium (13.2 mmol, 2.9 M in n-hexane) was added
+dropwise. After being stirred at -78°C for 1 h, a great deal of white
+solid precipitate appeared in the ﬂask. Then, 14 mmol of trimethyltinchloride (14 mL ,1Mi n n-hexane) was added in one portion, and the
+reactant turned to clear rapidly. The cooling bath was removed, andthe reactant was stirred at ambient temperature for 2 h. Then, it waspoured into 200 mL of cool water and extracted by ether three times.The organic layer was washed by water two times and then dried byanhydrous MgSO
+4. After removing solvent under vacuum, the residue
+was recrystallized by ethyl alcohol two times. 4.03 g of compound 6
+(4.56 mmol, yield 76%) was obtained as colorless needle crystal.1H
+NMR (CDCl 3, 400 MHz), δ(ppm): 7.63 (s, 2H), 4.17 (t, 4H), 1.86
+(quintuple, 4H), 1.54 (m, 4H), 1.35 -1.27 (m, 32H), 0.87 (t, 6H).13C
+NMR (CDCl 3, 100 MHz), δ(ppm): 143.131, 140.488, 134.046,
+133.009, 129.105, 128.042, 73.618, 31.958, 30.576, 29.736, 29.697,
+29.537, 29.402, 26.157, 22.724, 14.154, -8.298. Elemental analysis:
+Calculated for C 40H70O2S2Sn2: C, 54.31; H, 7.98. Found: C, 54.13;
+H, 7.78.
+2,5-Dibromo-3,4-ethylenedioxythiophene, 7.In a 250 mL ﬂask,
+3,4-ethylenedioxythiophene (1.42 g, 10 mmol) was dissolved into 30mL of DMF, and the ﬂask was cooled down to 0 °Cb ya ni c e -water
+bath. In a funnel, N,N′-bromosuccimide (3.78 g, 21 mmol) was
+dissolved into 30 mL of DMF, and then this solution was droppedinto the ﬂask slowly. When all of the solution was added, the coolbath was removed, and the reactant was stirred fo r2ha t ambient
+temperature to complete the bromination reaction. Then, 100 mL ofcold water was added into the ﬂask slowly, and a great deal ofcompound 7was precipitated as white or pale yellow solid. The
+precipitate was collected by ﬁlter under vacuum and washed by waterseveral times. By GC-Ms, we found that purity of the product wasmore than 98%, which was good enough for polymerization withoutfurther puriﬁcation. The yield of the reaction was close to 100%. GC-MS:m/z)498. IR (KBr, υcm
+-1): 459, 951, 1080, 1357, 1413, 1504,
+2873, 2947.1H NMR (CDCl 3, 400 MHz), δ(ppm): 4.13 (s).13C NMR
+(CDCl 3, 100 MHz), δ(ppm): 139.3, 85.1, 64.6.
+4,7-Dibromo-2,1,3-benzothiadiazole, 8.2,1,3-Benzothiadiazole
+(5.0 g, 36.8 mmol) of was put into a 250 mL two-necked ﬂask with75 mL of 48% hydrobromic acid, and the mixture was heated to reﬂux.Table 2 .Photovoltaic Properties of the Polymer Solar Cells
+Voc(V) Isc(mA/cm2) FF (%) PCE (%)
+H1 0.60 1.54 26 0.23
+H3 0.56 1.16 38 0.25H6 0.75 3.78 56 1.60H7 0.68 2.97 44 0.90H8 0.37 2.46 40 0.36H9 0.22 1.41 35 0.11H11 0.55 1.05 32 0.18
+Table 3
+.Molecular Weight and Elemental Analysis Data of the
+Polymers
+molecular weight data elemental analysis data
+yield (%) Mn PDI C H N
+H1 67 20.2K 2.0 73.98 8.09 3.54
+H2 78 74.01 9.51H3 54 67.1K 2.2 73.84 9.81H6 34 46.7K 1.8 71.22 8.75H7 67 18.5K 1.7 69.78 7.78 3.97H8 46 29.1K 1.9 68.13 8.34H9 51 34.6K 2.2 69.71 7.97 4.01H11 37 16.9K 2.1 65.65 7.56 3.89Macromolecules, Vol. 41, No. 16, 2008 Conjugated Polymer Photovoltaic Materials 6017
+
+A solution containing Br 2(17.6 g, 110 mmol) in 50 mL of hydrobromic
+acid was added dropwise very slowly. After completion of the bromine
+addition, the reaction mixture was ﬂuxed for 6 h, and a great deal ofneedle crystals was precipitated. Then, the mixture was cooled downto room temperature, then ﬁltered, and washed by water several times,and then the solid was recrystallized by chloroform. Compound 8was
+obtained as pale yellow needle crystals (9.7 g, yield 90%). GC-MS:m/z)292.
+1H NMR (CDCl 3, 400 MHz), δ(ppm): 7.74 (s, 2H).13C
+NMR (CDCl 3, 100 MHz), δ(ppm): 154.01, 132.34, 113, 98.
+5,7-Dibromothieno[3,4-b]pyrazine, 9.Thieno[3,4- b]pyrazine (1.36
+g, 10 mmol) was dissolved in 30 mL of DMF, and the solution wascooled down to -10°C. Then, 3.56 g of NBS was added into the
+ﬂask in small portions. The reactant was stirred at -10°C for 30 min,
+and the cool bath was removed. After being stirred at ambienttemperature for 1 h, the reactant was poured into 100 mL of cold waterand extracted by ethyl ether three times. The organic layer was washedby water and then dried by anhydrous MgSO
+4. After removing solvent
+under vacuum, puriﬁcation was carried out via silica gel column
+chromatography, using methylene chloride as the eluent. After remov-ing of solvent, 1.58 g (54 mmol, yield 54%) of compound 9was
+obtained as tan crystals. GC-MS: m/z)292.
+1H NMR (CDCl 3, 400
+MHz), δ(ppm): 7.83 (s, 2H).
+5,8-Dibromo-2,3-diphenylquinoxaline, 10.263,6-Dibromobenzene-
+1,2-diamine (1.32 g, 5 mmol) was dissolved into 100 mL of
+chloroform, and then diphenylethanedione (1.05 g, 5 mmol) andcatalytic p-TSA were added. The solution was stirred under for 12 h.
+Then, saturated aqueous NaHCO
+3(50 mL) was added to quench the
+reaction, and the mixture was extracted with methylene chloride. The
+combined organic layers were dried over anhydrous MgSO 4, ﬁltered,
+and evaporated. The residue was puriﬁed by column chromatography
+on silica gel, using methylene chloride as the eluent. The titlecompound was obtained as pale yellow needle crystals (1.22 g, yield56%). GC-MS: m/z)438.
+1H NMR (CDCl 3, 400 MHz), δ(ppm): δ
+7.92 (s, 2H), 7.67 (d, 4H), 7.42 -7.33 (m, 6H).13C NMR (CDCl 3,
+100 MHz), δ(ppm): δ154.11, 139.32, 137.82, 133.15, 130.31, 129.59,
+128.24, 123.89.
+4,7-Dibromobenzo[c][1,2,5]selenadiazole, 11.In a 100 mL ﬂask,
+benzo[ c][1,2,5]selenadiazole (1.83 g, 10 mmol) and silver sulfate (3.12
+g, 10 mmol) were suspended into 25 mL of concentrated sulfuric acidand stirred for several minutes. Then, bromine (3.52 g, 22 mmol) wasadded into the ﬂask dropwise, and the reactant was stirred at ambienttemperature fo r 3 h and ﬁltered. The ﬂask and the precipitate were
+washed by 20 mL of concentrated sulfuric acid. The ﬁltrate was addedinto 200 mL of ice -water slowly, and the crude product was
+precipitated as yellow solid, collected by ﬁltration, and washed by waterseveral times. After being puriﬁed by recrystallization with ethylacetate, the title compound was obtained as yellow solid (1.47 g, yield43%). GC-MS: m/z)340.
+1H NMR (CDCl 3, 400 MHz), δ(ppm):
+7.64(s, 2H).13C NMR (CDCl 3): 157.2, 132.1, 116.5.
+Synthesis of the Polymers Using Stille Coupling Reaction.
+These six polymers were prepared with the same procedure ascoupling dibromide compounds with bis(tributylstannyl)-substitutedcompounds.
+1.0 mmol of dibromide compound, 1.0 mmol of bis(tributylstannyl)-
+substituted compound, and 50 mL of toluene were put into a two-necked ﬂask with oil bath. The solution was ﬂushed with argon for10 min, and then 20 mg of Pd(PPh
+3)4was added into the ﬂask. The
+solution was ﬂushed again for 20 min. The oil bath was heated to
+110°C carefully, and the reactant was stirred for 16 h at this
+temperature under an argon atmosphere. Then, the reactant was cooledto room temperature, and the polymer was precipitated by addition of100 mL of methanol and ﬁltered through a Soxhlet thimble, whichwas then subjected to Soxhlet extraction with methanol, hexane, andchloroform. The polymer was recovered as a solid sample from thechloroform fraction by rotary evaporation. The solid was dried undervacuum for 1 day to get the ﬁnal product. The yields of thepolymerization reactions were about 40 -60%.
+Acknowledgment. This work was ﬁnancially supported by
+Solarmer Energy Inc., UC Discovery Grant (Grant GCP05-10208).References and Notes
+(1) (a) Burroughes, J. H.; Bradley, D. D. C.; Brown, A. B.; Marks, R. N.;
+Mackay, K.; Friend, R. H.; Burn, P. L.; Holmes, A. B. Nature (London)
+1990 ,347, 539. (b) Hide, F.; Diaz-Garcia, M. A.; Schwartz, B. J.;
+Heeger, A. J. Acc. Chem. Res. 1997 ,30, 430. (c) Friend, R. H.; Gymer,
+R. W.; Holmes, A. B.; Burroughes, J. H.; Marks, R. N.; Taliani, C.;Bradley, D. D. C.; Dos Santos, D. A.; Bre ´das, J. L.; Lo ¨gdlund, M.;
+Salaneck, W. R. Nature (London) 1999 ,397, 121. (d) Gross, M.;
+Mu¨ller, D. C.; Nothofer, H.-G.; Scherf, U.; Neher, D.; Bra ¨uchle, C.;
+Meerholz, K. Nature (London) 2000 ,405, 661. (e) Mu ¨ller, D. C.;
+Falcou, A.; Reckefuss, N.; Rojahn, M.; Wlederhirm, V.; Rudati, P.;Frohne, H.; Nuyken, O.; Becker, H.; Meerhotz, K. Nature (London)
+2003 ,421, 829.
+(2) (a) Sirringhaus, H.; Tessler, N.; Friend, R. H. Science 1998 ,280, 1741.
+(b) Svensson, M.; Zhang, F. L.; Veenstra, S. C.; Verhees, W. J. H.;Hummelen, J. C.; Kroon, J. M.; Ingana ¨s, O.; Andersson, M. R. AdV.
+Mater. 2003 ,15, 988. (c) Coakley, K. M.; McGehee, M. D. Chem.
+Mater. 2004 ,16, 4533.
+(3) Chen, L.; McBranch, D. W.; Wang, H.; Helgeson, R.; Wudl, F.;
+Whitten, D. G. Proc. Natl. Acad. Sci. U.S.A. 1999 ,96, 12287.
+(4) Yu, G.; Wang, J.; McElvain, J.; Heeger, A. J. AdV. Mater. 1998 ,10,
+1431.
+(5) (a) Skotheim, T. A., Elsenbaumer, R. L., Reynolds, J. R., Eds.;
+Handbook of Conducting Polymers , 2nd ed.; Marcel Dekker: New
+York, 1998; Chapters 32 -38. (b) Brabec, C. J.; Dyakonov, V.; Parisi,
+J.; Sariciftci, N. S. Organic Photo Voltaics: Concepts and Realization ;
+Springer-Verlag: Heidelberg, 2003. (c) Skotheim, T. A.; Reynolds, J.Conjugated Polymers: Processing and Applications ; Taylor and
+Francis: Oxford, 2006.
+(6) (a) Roncali, J. Chem. Re V.1997 ,97, 173. (b) Meyers, F.; Heeger,
+A. J.; Bre ´das, J. L. J. Chem. Phys. 1992 ,97, 2750.
+(7) (a) Li, G.; Shrotriya, V.; Huang, J.; Yao, Y.; Moriarty, T.; Emery, K.;
+Yang, Y. Nat. Mater. 2005 ,4, 865. (b) Hou, J.; Tan, Z.; Yan, Y.; He,
+Y.; Yang, C.; Li, Y. J. Am. Chem. Soc. 2006 ,128, 4911.
+(8) Winder, C.; Sariciftci, N. S. J. Mater. Chem. 2004 ,14, 1077.
+(9) (a) Peet, J.; Kim, J. Y.; Coates, N. E.; Ma, W. L.; Moses, D.; Heeger,
+A. J.; Bazan, G. C. Nat. Mater. 2007 ,6, 497. (b) Mu ¨hlbacher, D.;
+Scharber, M.; Morana, M.; Zhu, Z.; Waller, D.; Gaudiana, R.; Brabec,C.AdV. Mater. 2006 ,18, 2884. (c) Soci, C.; Hwang, I.; Moses, D.;
+Zhu, Z.; Waller, D.; Gaudiana, R.; Brabec, C. J.; Heeger, A. J. AdV.
+Funct. Mater. 2007 ,17, 632. (d) Zhu, Z.; Waller, D.; Gaudiana, R.;
+Morana, M.; Mu ¨hlbacher, D.; Scharber, M.; Brabec, C. Macromol-
+ecules 2007 ,40, 1981.
+(10) Scharber, M. C.; Mu ¨hlbacher, D.; Koppe, M.; Denk, P.; Waldauf, C.;
+Heeger, A. J.; Brabec, C. J. AdV. Mater. 2006 ,18, 789.
+(11) Shi, C.; Yao, Y.; Yang, Y.; Pei, Q. J. Am. Chem. Soc. 2006 ,128,
+8980.
+(12) (a) Wu, C.; Lu, M.; Chang, S.; Wei, C. AdV. Funct. Mater. 2007 ,17,
+1063. (b) Coppo, P.; Cupertino, D. C.; Yeates, S. G.; Turner, M. L.Macromolecules 2003 ,36, 2705.
+(13) Campos, L. M.; Tontcheva, A.; Gunes, S.; Sonmez, G.; Neugebauer,
+H.; Sariciftci, N. S.; Wudl, F. Chem. Mater. 2005 ,17, 4031.
+(14) The data of Solar Spectral Irradiance (air mass 1.5) was obtained from
+the Web site http://rredc.nrel.gov/solar/spectra/am1.5/.
+(15) (a) Hiraishi, K.; Yamamoto, T. Synth. Met. 2002 ,130, 139. (b) Pan,
+H.; Li, Y.; Wu, Y.; Liu, P.; Ong, B. S.; Zhu, S.; Xu, G. J. Am. Chem.
+Soc.2007 ,129, 4112.
+(16) Beimling, P.; Kossmehl, G. Chem. Ber. 1986 ,119, 3198.
+(17) (a) Milstein, D.; Stille, J. K. J. Am. Chem. Soc. 1978 ,100, 3636. (b)
+Hou, J.; Huo, L.; He, C.; Yang, C.; Li, Y. Macromolecules 2006 ,39,
+594.
+(18) (a) Li, Y. F.; Cao, Y.; Gao, J.; Wang, D. L.; Yu, G.; Heeger, A. J.
+Synth. Met. 1999 ,99, 243. (b) Sun, Q. J.; Wang, H. Q.; Yang, C. H.;
+Li, Y. F. J. Mater. Chem. 2003 ,13, 800.
+(19) Bredas, J. L. J. Chem. Phys. 1985 ,82, 3808.
+(20) Kaneto, K.; Lim, W. Y.; Takashima, W.; Endo, T.; Rikukawa, M.
+Jpn. J. Appl. Phys. 2000 ,39, L872.
+(21) Nguyen, L. H.; Hoppe, H.; Erb, T.; Gu ¨nes, S.; Gobsch, G.; Sariciftci,
+N. S. AdV. Funct. Mater. 2007 ,17, 1071.
+(22) Hou, J.; Huo, L.; He, C.; Yang, C.; Li, Y. Macromolecules 2006 ,39,
+594.
+(23) Hou, J.; Tan, Z.; He, Y.; Yang, C.; Li, Y. Macromolecules 2006 ,39,
+4657.
+(24) Kenning, D. D.; Mitchell, K. A.; Calhoun, T. R.; Funfar, M. R.; Sattler,
+D. J.; Rasmussen, S. C. J. Org. Chem. 2002 ,67, 9073.
+(25) Yamamoto, T.; Sugiyama, K.; Kushida, T.; Inoue, T.; Kanbara, T.
+J. Am. Chem. Soc. 1996 ,118, 3930.
+(26) Chen, C.-T.; Wei, Y.; Lin, J.-S.; Moturu, M. V. R. K.; Chao, W.-S.;
+Tao, Y.-T.; Chien, C.-H. J. Am. Chem. Soc. 2006 ,128, 10992.
+MA800820R6018 Hou et al. Macromolecules, Vol. 41, No. 16, 2008
+

@@ -1,0 +1,800 @@
+This is an Accepted Manuscript, which has been through the 
+Royal Society of Chemistry peer review process and has been accepted for publication.
+Accepted Manuscripts are published online shortly after 
+acceptance, before technical editing, formatting and proof reading. Using this free service, authors can make their results available to the community, in citable form, before we publish the edited article. We will replace this Accepted Manuscript with the edited and formatted Advance Article as soon as it is available.
+You can find more information about Accepted Manuscripts in the 
+Information for Authors.
+Please note that technical editing may introduce minor changes 
+to the text and/or graphics, which may alter content. The journal’s standard Terms & Conditions and the Ethical guidelines still 
+apply. In no event shall the Royal Society of Chemistry be held responsible for any errors or omissions in this Accepted Manuscript  
+or any consequences arising from the use of any information it contains. Accepted ManuscriptChemicalScience
+www.rsc.org/chemicalscience
+View Article Online
+View Journal
+This article can be cited before page numbers have been issued, to do this please use:  W. Gao, T. Liu, M.
+Hao, K. Wu, C. Zhang, Y. Sun and C. Yang, Chem. Sci., 2016, DOI: 10.1039/C6SC01791F.
+Journal Name   
+ARTICLE  
+This journal is © The Royal Society of Chemistry 20xx  J. Na m e .,  2 01 3, 00, 1-3 | 1  
+Please do not adjust margins  
+Please  do not adjust margins  a. Hubei Collaborative Innovation Center  for Advanced Organic Chemical Materials, 
+Hubei Key Lab on Organic and Polymeric Optoelectronic Materials, Department of 
+Chemistry, Wuhan University, Wuhan 40072, China. E -mail: clyang@whu. edu. cn  
+b. Heeger Beijing Research and Development Center, School of Chemistry and 
+Environment, Beihang University, Beijing 100191, P. R. China. E -mail: 
+sunym@buaa. edu. cn  
+Electronic  Supplementary Info rmation  (ESI) availab le:  TGA plots , D FT calculatio ns, 
+device s truc ture, 1H  N MR  of  polymers and  mean value of key parameters  of PCEs.  
+See DOI:  10.1039/x0xx00000x  
+† The two authors contributed equally to this work.  Received 00th January 20 xx, 
+Accepted 00th January 20 xx 
+DOI: 10.1039/x0xx00000x  
+www.rsc.org/  Dithieno[3,2 -b:2’,3’-d]pyridin -5(4H)-one based D -A type 
+copolymer s with wide bandgap up to 2.05 eV to achieve solar cell  
+efficiency up to 7.33%  
+Wei Gao, †a Tao Liu,†b Minghui Hao,a Kailong Wu,a Chen Zhang,a Yanming Sun*b and Chuluo Yang*a 
+Two new polymers , namely , PDTPO -IDT and PDTPO -IDTT , are  synthesized by copolymeriz ation o f 4-(2-octyldodecyl) -
+dithieno [3,2-b:2’,3’ -d]pyridin -5(4H)-one (DTPO ) with indacenodithiophene  (IDT) or indacenodithieno[ 3,2 -b]thiophene  
+(IDTT ). The rational combination of well -planarity DTPO  unit with the ladder -type  IDT and IDTT  units endows the resulting 
+copolymers with wide optical bandgaps of ca. 2.05 eV, deep HOMO energy levels of ca. -5.32 eV and good hole -
+transporting abilities with the hole mobility of 1.0 × 10-3 cm2 V-1 s-1.  The polymer solar cell (PSC) i n a conventional  structure 
+based on PDTPO -IDT as donor and  [ 6,6] -phenyl -C71-butyric acid methyl ester ( PC 71BM) as acceptor achieve s a high power 
+conversion efficiency (PCE) up to 7.33%, the highest value for  PSC based on polymers with optical bandgap over 2.0 eV to 
+date,  along with a remarkable open -circuit voltage ( Voc) approaching 0.97 V. The performance of PDTPO -IDTT  based PSC  is 
+slightly behind with a moderate PCE of 5.47%  under  the same condition. The relationship between the copolymer 
+structures and optoelectronic pr operties as well as photovoltaics  performances are comprehensively investigated in  
+experiments and theoretical  simu lation . 
+Introduction  
+Organic photovoltaics (OPVs), emerging as an environment  
+benign technology with function of converting solar energy 
+into electricity, have show n attractive prospects owing to their 
+low-cost, lightweight, large -area  and flexible fabrication .1-8 
+Gratifyingly, through in -depth researches on  theories9-11 and  
+novel materials,5 ,12 -16 the power conversion efficienc y (PCE) of 
+bulk heterojunction (BHJ) solar cells based on conjugated 
+polymers as donor s and [6,6] -phenyl -C71/C61-butyric acid 
+methyl ester (PC 71BM or PC 61BM) as acceptor s have reached 
+over 10% for single junction17-22 and 11% for tandem solar 
+cells2 3,2 4. Such  high efficien cy polymer solar cells (PSCs)  usually 
+employ ed photoactive materials with low or medium  
+bandgap s, for the purpose of enlar ging incident light 
+harvesting and originally promoting short circuit current 
+density ( Jsc). Compared to low and medium bandgap materials,  
+wide bandgap materials have lagged behind , and only a few of 
+them have achieved efficienc ies over 7%,2 5,2 6 in particu lar 
+when the bandgap exceeds 2.0 eV. This is because such kinds of polymers suffer from an inherent def ection of narrow  
+absorption band below 650 nm (optical bandgap [ Eg] > 1.9 eV ) 
+in solar spectra, which is not conducive to fully use high 
+luminous flux section of solar spectra and directly limit s the 
+photocurrent at the first step of exciton generation. However, 
+Jsc is only one of the  key factor s determining the efficiency of 
+BHJ solar cells . That means we are able to optimize the other 
+two key factors : open circuit voltage ( Voc) and fill factor (FF) 
+through reasonable material desig n and caref ul device process. 
+Moreover, from a material engineering perspective, Jsc can be 
+fine-tuned by effective exciton separation and enhance ment 
+of charge -carrier  mobili ty through the method of 
+morphological control, device structure optimization as well as 
+interlayer engineering.  In addition, wide bandgap materials are 
+critical to construct high performance tandem solar cells in 
+which they can be acted as photoactive lay er in front cell of 
+tandem solar cell combined with a rear cell using low bandgap 
+material s to implement a full absorption of solar spectra .27,28 
+Ladder -type electron -donor units with linearly fused 
+aromatic or heteroaromatic subunits  have been widely util ized 
+to build low and medium bandgap materials .29-32 This is 
+because  covalently forced planarization can extend effective 
+conjugation length along polymer backbone and promote π -
+electron delocalization between parallel  p-orbital s. Moreover, 
+structure in rigidified coplanar ity may restrain rotational 
+disorder to lower reorganization energy, which benefits the 
+charge  carrier  mobility.  Indacenodithiophene ( IDT) and 
+indacenodithieno[3,2 -b]thiophene ( IDTT ) are popular  ladder -
+type building blocks with five-member ed and seven -
+member ed multifused ring s, respectively. When they are Page 1 of 9 Chemical Science
+Chemical Science Accepted Manuscript 
+Open Access Article. Published on 10 June 2016. Downloaded on 11/06/2016 11:47:43. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+DOI: 10.1039/C6SC01791F
+ARTICLE  Journal Name  
+2 | J. Nam e .,  2012,  00,  1-3 This journal is © The Royal Society of Chemistry 20 xx Please do not adjust margins  
+Please do not adjust margins  copolymerized with common electron -deficient  units , such as 
+4,7-dibromo -2,1,3 -benzothiadiazole ( BT),31,3 3 -35 4,7-dibromo -
+5,6-difluoro -2,1,3 -benzothiadiazole ( 2FBT ),34-36 1,3-dibromo -
+thieno[3,4 -c]pyrrol -4,6-dione ( TPD ),3 5,37 -39 the absorption 
+spectra of the resulting polymers often exhibit a certain extent  
+blue shift s compared  with the polymers based on 4,8-bis(2 -
+ethylhexyloxy)benzo[1,2 -b:4,5-b’]dithiophene ( BDTO ) and 4,8-
+bis(5 -(2-ethylhexyl)thiophen -2-yl)benzo[1,2 -b:4,5-
+b’]dithiophene ( BDTT ) coupled with similar acceptor unit . This  
+means that both IDT and IDTT  are weaker electron donor s 
+than benzodithiophenes (BDTs: BDTO  and BDTT ), which will 
+facilitate wide  bandgap.  
+Recently,  Yu group  and our group reported a novel  structure 
+of two thiophene s flanked  tricyclic  pyrid one, namely, 4-(2-
+octyldodecyl) -dithieno [3,2-b:2’,3’ -d]pyridin -5(4H)-one 
+(DTPO ).40, 41 The copolymers based on DTPO  and BDTs (PDTPO -
+BDTO and PDTPO -BDTT ) show ed bandgap s around  2.0 eV and 
+a relatively deep HOMO energy level  of -5.44 eV  which  led to a 
+high Voc of 0.98 V, and PCEs up to 6.84%  were achieved  in PSCs. 
+Meanwhile, the homopolymer of DTPO  reveal ed a high hole 
+mobility in organic filed -effect transi stor  (OFET) . These results 
+indicated that DTPO  is a good building block for wide bandgap 
+materials.  
+Aiming to explore new wide bandgap materials, herein, we 
+designed and synthesized two new polymers , namely, PDTPO -
+IDT and PDTPO -IDTT  (Scheme  1), by replacing BDTs  with IDT 
+and IDTT  units as electron donors to copolymerize with DTPO  
+unit. We anticipate that the combination of the ladder -type 
+IDT and IDTT  units with DTPO  unit would facilitate the 
+planarization of the copolymers, strengthen intermol ecular π-
+π stacking and improve the charge -carrier transporting 
+properties. The two copolymers show wide bandgaps of ca. 
+2.05 eV. Noticeably, PSCs based on PDTPO -IDT exhibited  high 
+Voc up to 0.98 V and achieved PCEs up to 7.33% . 
+Results and discussion  
+Synt hesis and characterization  
+As shown in Scheme 1, the copolymers of PDTPO -IDT and 
+Scheme 1   Synthesis and chemical structures of PDTPO -IDT 
+and PDTPO -IDTT . PDTPO -IDTT  were prepared by the Stille polycondensation  
+between the monomer  of DTPO -2Br and commercially 
+available monomers  of IDT-2Sn(Me) 3 and IDTT -2Sn(Me) 3. The 
+structure s of two polymers  were characterized by 1H NMR  and 
+elemental analysis  (EA) . The number -average molecular 
+weights ( Mn) and polydispersity indices (PDI) of PDTPO -IDT 
+and PDTPO -IDTT  are 23.9 kDa/1.75  and 30.2 kDa/2.28, 
+respectively, measured by gel permeation chromatography 
+(GPC) with polystyrene as the standard. The two polymers 
+showed good solubility in common solvent s, su ch as 
+chloroform  (CF), tetrahydrofuran (THF), chlorobenzene (CB) 
+and o-dichlorobenzene ( o-DCB).  
+As shown in  Fig. S1, the decomposition temperatures ( Td) 
+with 5%  weight loss are 440oC for PDTPO -IDT and 436oC for 
+PDTPO -IDTT , indicating that t he two polymers are stable 
+enough for application in PSC device s. 
+Optical properties  
+The UV -vis absorptio n spectra of PDTPO -IDT and PDTPO -IDTT  
+in chloroform solution, pure film s and blend film s are shown in 
+Fig. 1, and the corresponding absorption maxima and molar 
+extinction coefficients  are listed in Table 1. As shown , both the 
+spectra profiles  and absorption peaks of the two polymers  are 
+similar in chloroform solution and pure  films, attributed to  the 
+similar structure s between IDT and IDTT . Unlike the absorption  
+spectra  of other  conjugated polymers with extended fused  
+400 500 600 700 8000.00.20.40.60.81.0Normalized absorption (a.u.)
+Wavelength (nm) PDTPO-IDT (sol) 
+ PDTPO-IDT (film )
+ PDTPO- IDT:PC71BM(a)
+400 500 600 700 8000.00.20.40.60.81.0Normalized absorption (a.u.)
+Wavelength (nm) PDTPO-IDTT (sol)
+ PDTPO-IDTT (film )
+ PDTPO-IDTT:PC71BM(b)
+ 
+Fig. 1  Normalized UV -vis absorption spectra in ch loroform  
+solution, pure films and blend films for PDTPO -IDT (a) and 
+PDTPO -IDTT  (b). 
+ Page 2 of 9 Chemical Science
+Chemical Science Accepted Manuscript 
+Open Access Article. Published on 10 June 2016. Downloaded on 11/06/2016 11:47:43. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+DOI: 10.1039/C6SC01791F
+Journal Name   ARTICLE  
+This journal is © The Royal Society of Chemistry 20xx  J. Na m e .,  2 01 3, 00, 1-3 | 3 Please do not adjust margins  
+Please do not adjust margins   
+Table 1  Basic properties of PDTPO -IDT and PDTPO -IDTT  
+Polymer  Mna 
+(kDa)  PDI Tdb  
+(oC) εmaxc
+ 
+(M-1
+ cm-1
+) λmaxc 
+(nm)  λmaxd 
+(nm)  λonsetd 
+(nm)  Egopte 
+(eV)  HOMO 
+(eV) LUMOf  
+(eV) 
+PDTPO -IDT 23.9 1.7 440 8.33×104 528 531 604 2.05 -5.32 -3.27 
+     563 566     
+PDTPO -IDTT  30.2 2.2 436 1.32×105 524 532 607 2.04 -5.31 -3.27 
+     557 569     
+a Measured by GPC  with polystyrene as the standard . b Obtained from TGA with 5% weight loss. c In chloroform solution.  d In pure 
+film drop -cast from chloroform solution.  e Calculated  from Egopt = 1240/λonset. f Obtained from  ELUMO = Egopt + EHOMO . 
+ 
+ring, the absorption peak resulting from localized π -π* 
+transitions at short wavelengths  is absent in both solution and 
+pure film s, which is similar to those polymers with optical 
+bandgap over 2.0 eV.25, 43 -45 The broad absorption bands 
+ranging from 400 to 600 nm are ascribed  to intramolecular 
+charge transfer (ICT).  In addition, strong  vibronic s houlder 
+peaks are observed in both solution and pure film s of the two 
+polymers, demonstrating the existence of strong π -π stacking 
+between polymer chains . The two polymers exhibit  high molar 
+extinction coefficients  of 8.33×104 M-1 cm-1 for PDTPO -IDT 
+and 1.32 ×105 M-1 cm-1 for PDTPO -IDTT  in  chloroform  
+solution.  In order to understand the absorption behavior  of 
+the active layer s, the blend film s of the polymers and PC 71BM 
+were investigated . Complementary absorption spectr a of 
+PC71BM and PDTPO -IDT contr ibute to a 24 nm expansion for 
+absorption band of PDTPO -IDT. In contrast, the spectra of 
+PC71BM and PDTPO -IDTT  blend films  have a negligible effect 
+on the absorption band at long wavelength. The optical 
+bandgap s calculated from the absorption edge of pure  film s 
+spectra are 2.05 eV for PDTPO -IDT and 2.04 eV  for PDTPO -
+IDTT , respectively.  
+Electrochemical properties  
+The cyclic voltammetry (CV) was carried out to estimate the 
+highest occupied molecular orbital (HOMO) and lowest 
+unoccupied molecular orbital (LUMO ) energy level s of the two 
+polymers. As displayed in Fig . 2a, both polymers show  
+reversible  oxidation  process es. T he oxidation onset potentials 
+(Eox) of PDTPO -IDT and PDTPO -IDTT ref erred to Ag/AgCl 
+(Ag/Ag+) were found to be 1.03 V and 1.02 V, respectively,  
+corresponding to the HOMO energy level s of -5.32 eV and -
+5.31 eV.  The LUMO energy levels were calculated from the 
+equation: ELUM O  = (EH OMO  + Egopt) eV. Both copolymers have the 
+same LUMOs of  -3.27  eV, which are higher than those  of 
+PDTPO -BDTO  (-3.37 eV)  and PDTPO -BDTT  (-3.35 eV) we 
+previously reported . 40 This means that the offsets  between 
+the LUMO energy levels  of donor and acceptor  (PC 71BM) tend 
+to become larger , which will provide a greater driving force to 
+accelerate the exciton separation , and decre ase the exciton 
+recombination rate around the interface between donor and 
+acceptor .  
+Fig. 2  (a) The electrochemical cyclic voltammetry 
+measurements of PDTPO -IDT and PDTPO -IDTT  thin film coated 
+on the platinum electrode in acetonitrile solution containing 
+0.1 M n-Bu4NPF 6 at a scan rate of 100 mV s-1. (b) Schematic 
+energy levels diagram of all components used in conventional 
+devices.  
+ 
+Theoretical Calculation  
+To further understand  the effect of copolymer planarization,  
+theoretical calculation was performed by using density 
+functional theory (DFT) at the level of B3LYP/6 -31G*. Taking 
+the asymmetrical characteristic of DTPO  unit into 
+consideration, one and a half repeating units were  employed 
+as simplified model to simulate the whole molecular skeleton. 
+The long alkyl side chains were replaced with methyl groups to  
+Page 3 of 9 Chemical Science
+Chemical Science Accepted Manuscript 
+Open Access Article. Published on 10 June 2016. Downloaded on 11/06/2016 11:47:43. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+DOI: 10.1039/C6SC01791F
+ARTICLE  Journal Name  
+4 | J. Nam e .,  2012,  00,  1-3 This journal is © The Royal Society of Chemistry 20 xx Please do not adjust margins  
+Please do not adjust margins   
+ 
+Fig. 3  Theory calculated model molecules and corresponding torsion angles , and optimized conformations of three units of 
+PDTPO -IDT (a) and  PDTPO -IDTT  (b) at the level of B3LYP/6 -31G*. Gray: carbon (C); b lue: nitrogen (N); red: oxygen (O) and yellow : 
+sulfur (S), hydrogen atoms are removed for clarity.  
+ 
+further simplify the calculation. As illustrated in  Fig. 3, DTPO 
+and IDT/IDTT  units  were found to be oriented in antiparallel 
+equilibrium geometries.  Due to the different chemical 
+environment s of the C79  (C114)  and C1 05 (C85)  in DTPO  unit 
+observed  from 13C NMR  of DTPO (Fig. S5) , there  is a 2.7o 
+difference between the dihedral angle φ (C80 -C79-C15-S19) 
+(1.2o) and φ (C4 -C1-C105 -S107) (3. 9o). The s imilar  situation  
+occur s to DTPO -IDTT -DTPO  with the  difference between the  
+dihedral angles φ (C 112-C111-C4-S11) (11.8o) and φ (C 13-C16-
+C85-S87) (13.2o) being 1.4o. Larger torsion angle of PDTPO -
+IDTT results from larger steric hindrance  of IDTT  duo to the 
+interactions between ipsilateral alkyl chains of door and 
+acceptor. The larger dihedral angles of PDTPO -IDTT  over 
+PDTPO -IDT suggest that a larger change of the planarity from  
+solution to solid state,42 which is consistent with a larger red 
+shift of absorption spectra of PDTPO -IDTT  from solution to 
+solid state.  
+The HOMO and LUMO orbitals of the model compounds are 
+show n in Fig. S2. Both HOMO and LUMO frontier orbitals  of 
+PDTPO -IDT and PDTPO -IDTT  are well -proportioned distributed 
+along the whole conjugated plan e, which would  be favorable 
+to the charge carr ier transport. Unlike low bandgap polymers, 
+such an  orbital distribution reveals a weak intramolecular  
+ Table 2   Photovoltaic properties of  PSCs based on PDTPO -
+IDT:PC 71BM (1:2, w/w) and PDTPO -IDTT :PC 71BM (1:2, w/w) in 
+conventional structure under illumination of AM 1.5 G at 100 
+mW cm-2. 
+Polymer  DIO  
+(v/v) Voc 
+(V) Jsc 
+(mA cm-2) FF 
+(%) PCEa 
+(%) 
+PDTPO -IDT 0% 0.98 9.85 64.9 6.24 (5.97)  
+ 3% 0.97 10.55  71.5 7.33 (7.17)  
+PDTPO -IDTT  0% 0.95 8.48 59.8 4.83 (4.81)  
+ 3% 0.94 9.14 63.9 5.47 (5.40)  
+a The values in parentheses are average efficiencies obtaining 
+from 20 devices.  
+ 
+charge transfer, which well explains the reason why  the 
+maximum absorption s of two polymers are below 600 nm.  
+Photovoltaic Performance  
+The photovoltaic properties of PDTPO -IDT and PDTPO -IDTT  
+were  evaluated  in a conventional device structure : 
+ITO/PEDOT:PSS  (40 nm) /polymer :PC 71BM (85 nm) /Ca(20 nm)  
+/Al (100 nm)  (Fig. S3 ), where ITO  (indium  tin oxide ) was the 
+anode,  PEDOT:PSS  (poly(3,4 -
+ethylenedioxythiophene):poly(styrenesulfonate) ) was used as  
+Page 4 of 9 Chemical Science
+Chemical Science Accepted Manuscript 
+Open Access Article. Published on 10 June 2016. Downloaded on 11/06/2016 11:47:43. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+DOI: 10.1039/C6SC01791F
+Journal Name   ARTICLE  
+This journal is © The Royal Society of Chemistry 20xx  J. Na m e .,  2 01 3, 00, 1-3 | 5 Please do not adjust margins  
+Please do not adjust margins  
+0.0 0.2 0.4 0.6 0.8 1.0-12-9-6-30Current Density (mA/cm2)
+Voltage (V) PDTPO-IDT:PC71BM
+ PDTPO-IDT:PC71BM (3% DIO)
+ PDTPO-IDTT:PC71BM
+ PDTPO-IDTT:PC71BM (3% DIO)
+ (a)
+300 400 500 600 700020406080EQE (%)
+Wavelength (nm) PDTPO-IDT:PC71BM
+ PDTPO-IDT:PC71BM (3% DIO)
+ PDTPO-IDTT :PC71BM
+ PDTPO-IDTT:PC71BM (3% DIO)
+  
+(b) 
+ 
+Fig. 4  (a) J-V characteristics curves of PDTPO -IDT:PC 71BM (1:2,  
+w/w)  and PDTPO -IDTT :PC 71BM (1:2, w/w)  based PSCs without 
+or with 3% (v/v) DIO under the ill umination of AM 1.5 G at 100 
+mW cm-2. (b) Corresponding EQE spectra of PDTPO -
+IDT:PC 71BM and  PDTPO -IDTT :PC 71BM based PSCs  without or 
+with 3% (v/v).  
+ 
+the hole transporting layer (HTL), PC 71BM served as the 
+electron acceptor , and Ca /Al worked together as the cathode. 
+The active layers were fabricated by spin -coated the  blend 
+solution of PDTPO -IDT (or PDTPO -IDTT ) and PC 71BM in o-DCB 
+(10 mg/mL)  with optimal weight ratio of 1:2 in 1600 r ounds  
+per minute (rpm), controlling the film thickness at  ca. 85 nm . 3% 
+(v/v)  1,8-diiodoctane (DIO)  was employed as solution additive 
+to optimize the nanoscale morphology. Characteristic current 
+density -voltage ( J-V) curves of the studied PSCs  as well as 
+corresponding external quantum efficiency (EQE) spectra are 
+shown in Fig. 4. T he key photovoltaic pa rameters are 
+summarized in Table 2. PSCs based on PDTPO -IDT:PC 71BM (1:2, 
+w/w) and PDTPO -IDTT :PC 71BM (1:2, w/w) show ed high Vocs in 
+the range of  0.94 -0.98 V . After adding 3% DIO as additive, the 
+Vocs of two PSCs had a slight decline by 0.01 V. However, the 
+Jscs, FFs and hole mobilities showed simultaneous 
+enhancement for both two PSCs, which are beneficial to 
+achieve higher PCEs. When the donor unit copolymerized with 
+the DTPO changes from IDTT  to IDT, the Voc, Jsc, FF and PCE showed obvious improvement with/without DIO additive. This 
+can be elucidated  from the following aspects: i) the blend film 
+of PDTPO -IDT and PC 71BM exhibited a broader absorption 
+band than that of PDTPO -IDTT , which is helpful  to attain a 
+larger  Jsc; ii) the  blend film of PDTPO -IDT and PC 71BM showed 
+more uniform morphology (Fig. 6c and 6f) and higher hole 
+mobility than PDTPO -IDTT  (Fig. 5), which will be discussed 
+below. Solar cell efficiency of 7.33% was achieved in PSC based 
+on PDTPO -IDT accompanied with a  high Voc of 0.97  V, high FF 
+of 71.5%  and a relatively large Jsc of 10.55 mA  cm-2. To the best 
+of our knowledge,  the PCE value represent s the highest value 
+so far  for the PSCs  based on polymers  with bandgap over 2.0 
+eV (see Table 3) . Additionally, an average PCE of 7.17% for 
+PDTPO -IDT were obtained from 20 devices, indicating the 
+good reproducibility . 
+The external quantum efficiency (EQE) curves of PDTPO -
+IDT:PC 71BM and PDTPO -IDTT :PC 71BM based devices under the 
+optimized conditions are shown in Fig. 4b.  Broad EQE spectra 
+can be observed in the range of 300 to700 nm, which 
+extended dozens of nanometers relative to UV -vis absorption 
+range at long wavelength. PSC based on PDTPO -IDT:PC 71BM 
+(1:2, w/w) exhibited EQE exceeding 60% in range of 370 to 590 
+nm with  the maximum value  over 70% at 530 nm. The 
+measured Jscs of two PSCs were well matched with the 
+corresponding integral value of EQE spectra within an error of 
+4%. 
+0.1 1101102103104Current Density (mA/cm2)
+Applied Voltage (V)PDTPO-IDT
+PDTPO-IDTT
+  
+(a)
+0.1 1101102103104Current Density (mA/cm2)
+Applied Voltatge (V)PDTPO-IDT:PC71BM
+PDTPO-IDT:PC71BM (3% DIO)
+PDTPO-IDTT:PC71BM
+PDTPO-IDTT:PC71BM (3% DIO )(b)
+ 
+Fig. 5  Current -Voltage ( I-V) characteristics of pure films  (a) and 
+blend films  (b) (with or without 3% DIO) of PDTPO -IDT:PC 71BM 
+(1:2, w/w) and PDTPO -IDTT :PC 71BM (1:2, w/w)  in space -
+charge -limited current (SCLC) devices.  
+ Page 5 of 9 Chemical Science
+Chemical Science Accepted Manuscript 
+Open Access Article. Published on 10 June 2016. Downloaded on 11/06/2016 11:47:43. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+DOI: 10.1039/C6SC01791F
+ARTICLE  Journal Name  
+6 | J. Nam e .,  2012,  00,  1-3 This journal is © The Royal Society of Chemistry 20 xx Please do not adjust margins  
+Please do not adjust margins   
+Table 3  Comparison of optical bandgap, photovoltaic  characteristics and energy levels of polymers with bandgap over 2.0 eV  
+Donor  Acceptor  Egopt 
+(eV) PCE 
+(%) Voc 
+ (V) Jsc 
+(mA  cm-2) FF EHOMOa
+ 
+(eV) ELUMO  
+(eV) Ref. 
+PDTPO -IDT PC71BM 2.05 7.33 0.97 10.55  0.71 -5.32 -3.27 This work  
+PDTPO -IDTT  PC71BM 2.04 5.43 0.94 9.14 0.64 -5.31 -3.27 This work  
+PDTPO -BDTOb PC71BM 2.02 6.84 0.93 10.4 0.70 -5.38 -3.37 40 
+PTADTBTO  PC71BM 2.10 4.64 0.85 11.02  0.59 -5.38 -3.28 48 
+PBDTT  PC71BM 2.13 6.12 0.93 11.95  0.55 -5.44 -3.46 47 
+PBDT[2F]T  PC71BM 2.1 7.0 0.9 10.7 0.72 -5.29 NA 26 
+PIDTT -TzTz  PC71BM 2.0 5.9 0.9 10.41  0.59 -5.24 -3.21 45 
+BTT -BTz PC71BM 2.05 5.06 0.81 10.9 0.57 -5.65c -3.60 43 
+HMW -P1 PC71BM 2.0 6.52 0.90 12.72  0.57 -5.41 -3.41 49 
+PBnDT -FTAZ  PC61BM 2.00 7.10 0.79 12.45  0.72 -5.36 -3.05 25 
+PPDT1  PC71BM 2.00 3.28 0.87 8.30 0.45 -5.27 -2.68 41 
+a Obtained from the cyclic voltammetry.  b Achieved with the inverted architecture. c Obtained from ultraviolet photoelectron 
+spectroscopy.  
+ 
+Hole  mobility properties and morpholog ies 
+Hole mobility is an important  factor for  the performance of 
+PSCs. The hole mobilit ies of PDTPO -IDT and PDTPO -IDTT  in 
+both pure film s and blend film s were investigated by 
+employing  hole -only devices with the following structure : 
+ITO/MoO 3/polymer /MoO 3/Al for  the pure film s and 
+ITO/MoO 3/polymer: PC71BM/MoO 3/Al for the blend film s using  
+the space -charge -limited current (SCLC) method . Current -
+voltage ( I-V) characteristics and SCLC fittings of devices are 
+shown in Fig. 5. In the pure film s, PDTPO -IDT and PDTPO -IDTT  
+exhibit the same  hole mobilit ies of 1.0 × 10-3 cm2 V-1 s-1. In the 
+blend film s without DIO, the hole mobilit ies of PDTPO -IDT and 
+PDTPO -IDTT  are 7.6 × 10-4 cm2 V-1 s-1 and 6.0×10-4 cm2 V-1 s-1, 
+respectively. When the 3% DIO was added, the hole mobilit ies 
+are increased to 8.7 × 10-4 cm2 V-1 s-1 and 7.6 × 10-4 cm2 V-1 s-1, 
+respectively. Compared with the pure films, the presence of 
+PC71BM in blend film s had a negative effect on the molecular 
+packin g and the h ole mobility. But the difference of hole 
+mobilit ies between  pure film and blend film are not obvious , 
+indicating that the two polymers have a good miscibility with 
+PC71BM under the aid of solution annealing by molecular 
+reorganization and  repacking, which will contribute to the 
+form ation of  good phase separation s and favorable 
+morpholog ies. This  can also be evident  from the atomic force 
+microscopy (AFM) images shown in Fig . 6. The pure films  of 
+PDTPO -IDT and PDTPO -IDTT  display ed smooth and uniform  
+morphology with root -mean -square (RMS) surface roughness 
+of 0.875 nm and 0.986 nm, respectively. When PC 71BM was 
+blended without 3% DIO additive, it is clearly observed from  
+AFM images (Fig . 6b and 6e) that many small particles 
+aggregated to form  severe  phase separation s, which is not 
+conducive to  charge carriers transport . When 3% DIO was 
+added, the small particles disappeared and the surface 
+morphology returned to more smooth and uniform state with 
+RMS roughness of 0.679 nm and 0.719 nm, respectiv ely, 
+indicating  that DIO addition played an important role in 
+morphology controlling.  PDTPO -IDT and PDTPO -IDTT  possess deeper HOMO energy 
+levels than that of P3HT  (-5.19 eV) by about 0.23 eV. Hence, 
+higher Vocs of PDTPO -IDT and PDTPO -IDTT  based PSCs could 
+be anticipated compared to that of P3HT  based PSC. Because  
+the Voc value and the difference  in energy between the HOMO 
+of electron donor and the LUMO of electron acceptor are 
+positively linear correlation.50,5 1 Interestingly , the HOMO  
+ 
+Fig. 6  AFM morphology images (2 μm × 2 μm). a) PDTPO -IDT 
+pure film, RMS: 0.88 nm. b) PDTPO -IDT:PC 71BM blend film 
+without DIO, RMS: 1.62 nm. c) PDTPO -IDT:PC 71BM blend film 
+with 3% DIO, RMS: 0.68 nm. d) PDTPO -IDTT  pure film, RMS: 
+0.99 nm. e) PDTPO -IDTT :PC 71BM blend film without DIO, RMS: 
+1.87 nm. f) PDTPO -IDTT :PC 71BM blend film with 3% DIO, RMS: 
+0.72 nm.  
+Page 6 of 9 Chemical Science
+Chemical Science Accepted Manuscript 
+Open Access Article. Published on 10 June 2016. Downloaded on 11/06/2016 11:47:43. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+DOI: 10.1039/C6SC01791F
+Journal Name   ARTICLE  
+This journal is © The Royal Society of Chemistry 20xx  J. Na m e .,  2 01 3, 00, 1-3 | 7 Please do not adjust margins  
+Please do not adjust margins  energy level of PDTPO -IDT is higher than that of PDTPO -BDTO  
+(-5.38 eV) by 0.06 eV,40 however, the PDTPO -IDT based PSC 
+achieved a higher Voc (Table 3). This cannot be simply 
+explained by using a bove -mentioned  principle . The more 
+accurate  Voc can be expressed as following equation:46 
+𝑉𝑜𝑐=ELUMO A−EHOMO D
+𝑞−𝑘𝑇
+𝑞×lnNLUMO ANHOMO D
+𝑛𝑝                            (1) 
+Where ELUMO A is the LUMO energy level of acceptor (A) and  
+EHOMO D is the HOMO energy level of donor (D). NLUMO A is the 
+density of states of the LUMO of the acceptor and NHOMO D is the 
+density of states of the HOMO of the donor. 𝑛 is the density of 
+electrons of accep tor and 𝑝 is the density of holes of donor.  𝑞 
+is the elementary charge, 𝑘 is the Boltzmann ’s constant, and T 
+is the absolute temperature. After replacing BDTO  with ladder -
+type IDT, the hole mobility of blend film of PDTPO -IDT is nearly 
+sevenfold higher than that of PDTPO -BDTO (1.25×10-4 cm2 V-1 
+s-1), which means that larger hole and electron concentration 
+gradients would be built up in the blend film, following that 
+the values of 𝑛 and 𝑝 accordingly increase. Meanwhile, a 
+nearly same NLUMO ANHOMO D can be predicted in two PSCs, 
+indicated by approximately equivalent Jsc of two PSCs. A lower 
+loss of Voc can be calculated from the second term of equation 
+1 for PSC with PDTPO -IDT. According to the equation, although 
+the first ter m of equation 1 is somewhat smaller for  Voc of 
+PDTPO -IDT based PSC, it can still yield a higher Voc over 
+PDTPO -BDTO based PSC.  
+Conclusion  
+In summary, we developed two new wide bandgap polymers  
+by the combination of the ladder -type  IDT/IDTT  units with 
+well -planarity  DTPO  unit. Both of the two polymers  show ed 
+wide optical bandgaps exceeding 2.0 eV  and deep HOMO 
+energy levels of ca. -5.32 eV. PSC s based on  PDTPO -IDT with  
+bandgap up to 2.05 eV achieved  a remarkable Voc of 0.97 V  and 
+a high effi ciency of 7.33%.  PDTPO -IDTT  based PSC  showed a 
+moderate PCE of 5.47% . The small  torsion angle, high hole 
+mobility and uniform morphology contribute to  the high 
+performance of the PDTPO -IDT based PSC s. We believe that 
+the wide optical bandgap and excellent device performance 
+will make PDTPO -IDT as a promising candidate for tandem and 
+ternary organic solar cells.  
+Experimental S ection s 
+General information  
+All chemicals were purchased from commercial sour ces and 
+used without further purification unless otherwise stated. The 
+solvents were dried using standard procedures when 
+necessary. 2,8 -Bis(trimethyltin) -indacenodithiophene ( IDT-
+2Sn(Me) 3) and 2,10 -Bis(trimethyltin) -indacenodithieno[3,2 -
+b]thiophenen ( IDTT -2Sn(Me) 3) were purchased from  
+commercial sources with a purity of 98%. Mono mer 2 ,6-
+dibromo -4-(2-octyldodecyl) -dithieno[3,2 -b:2’,3’ -d]pyridine -
+5(4H)-one ( DPTO -2Br) was synthesized according  to the literature methods.40 UV-vis spectra were measured using a 
+Shimadzu UV -2500 recording spectrophotometer. 1H and 13C 
+NMR spectra were collected on a MERCURY -VX300 
+spectrometer operating under 300 MHz using deuterated 
+chloroform referenced to  tetramethylsilane (TMS). Electron 
+ionization mass spectrometr y (EI-MS) w as recorded on a VJ -
+ZAB-3F-mass spectrometer. Elemental analysis  (EA) was 
+carried out on a Vario EL -Ⅲ microanalyzer to identify the 
+content of carbon, hydrogen , nitrogen  and sulfur . Gel 
+permeation chromatography (GPC) wa s measured on a Waters 
+2690 D system using a refractive detector and tetrahydrofuran 
+(THF) as the eluent. Cyclic voltammetry (CV) measurements of 
+polymer films were conducted on a CHI voltammetric analyzer 
+in acetonitrile solution with 0.1M tetrabutylammon ium  
+hexafluorophosphate ( n-Bu4NPF 6) as supporting electrolyte at 
+room temperature  by using a scan rate of 100 m V s-1 and 
+conventional three -electrode configuration consist ing of a 
+platinum working electrode with 2 mm diameter, a platinum  
+wire counter elect rode  and a Ag/AgCl wire ref erence electrode. 
+Thermogravimetric analysis (TGA) was performed on a Perkin 
+Elmer Pyris under a nitrogen atmosphere at a heating rate of 
+10 oC min-1. The temperature of degradation ( Td) was 
+correlated with 5% weight loss. Atomic  force microscopy (AFM) 
+images were obtained by using a NanoMan VS microscope in 
+the tapping -model.  
+Polymer s ynthesis  
+PDTPO -IDT: 2,8-Bis(trimethyltin) -indacenodithiophene  (IDT-
+2Sn(Me) 3) (246.9 mg, 0.2mmol), DTPO -2Br (129.1 mg, 
+0.2mmol) and anhydrous toluene (10  mL) were added to a 
+Schlenk tube. The tube was purged with argon for 30 minutes 
+to remove the oxygen, and then the 
+tetrakis(triphenylphosphine)palladium(0) (11.5 mg, 5 mmol %) 
+was added. After flushing with argon for another 30 minutes, 
+the tub e was sealed and the reaction mixture was stirred at 
+110 oC for 48h. 4 -bromotoluene (0.2  mL) was added to 
+complete the end -capping by stirring  at 110 oC overnight. The 
+mixture was cooled down to room temperature and poured 
+into methanol (150 m L). After pre cipitation in methanol, the 
+precipitate was filtered through a Soxhlet thimble, which was 
+then subjected to Soxhlet extraction with acetone for 12h, 
+hexane for 12h and chloroform for 12h , successively. The 
+chloroform fraction was concentrated by rotary eva poration 
+and precipitated in methanol again. The polymer was collected 
+and dried under vacuum for 24  h as a deep red power with a 
+yield of 71% (197 mg). GPC: Mn = 23.9 kDa, PDI = 1.7. 1H NMR 
+(300 MHz, CDCl 3, δ (ppm) ): 7.71 (br s, 1H), 7.42 (m, 3H), 7.12 -
+7.19 (br, 16H), 5.35 (br s, 2H), 2.57 (br s, 8H), 2.23 (br s, 1H), 
+2.01 (br s, 2H), 1.27 (m, 64H), 0.88 (m, 18H). A nal. calcd (%) for 
+(C93H11 5NOS 4)n: C, 80.29; H, 8.33; N, 1.01; S, 9.22; found: C, 
+80.18; H, 8.27; N, 0.99; S, 9.28.  
+PDTPO -IDTT : PDTPO -IDTT  was synthesized according to the 
+same procedure as PDTPO -IDT, expect using the monomer 
+2,10 -bis(trimethyltin) -indacenodithieno[3,2 -b]thiophene  
+(IDTT -2Sn(Me) 3) (269.3 mg, 0.2mmol) , and a deep red solid 
+was obtained with a yield of 92% (278 mg). GPC:  Mn = 30 .2 kDa, 
+PDI = 2.2.  1H NMR (300 MHz, CDCl 3, δ (ppm)): 7.70 (br s, 1H), Page 7 of 9 Chemical Science
+Chemical Science Accepted Manuscript 
+Open Access Article. Published on 10 June 2016. Downloaded on 11/06/2016 11:47:43. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+DOI: 10.1039/C6SC01791F
+ARTICLE  Journal Name  
+8 | J. Nam e .,  2012,  00,  1-3 This journal is © The Royal Society of Chemistry 20 xx Please do not adjust margins  
+Please do not adjust margins  7.52 (m, 2H), 7.42 (s, 1H), 7.13 -7.19 (br, 16H), 2.57 (br s, 8H), 
+1.29 (m, 64H), 0.86 (m, 18H). Anal calcd (%) for (C 97H11 5NOS 6)n: 
+C, 77.50; H, 7.71; N, 0.93; S, 12.80; found: C, 77.52; H, 7.58; N, 
+0.92; S, 12.96.  
+Fabrication and characterization of solar cells  
+Polymer solar cells (PSCs) with a conventional device structure 
+of ITO/PEDOT:PSS/ polymer :PC 71BM/Ca/Al were  fabricated. 
+The patterned ITO -coated glass was scrubbed by detergent 
+and then cleaned inside an ultrasonic bath by using deionized 
+water, acetone, and isopropyl alcohol sequentially, and dried 
+overnight in an oven bef ore use. Then , PEDOT:PSS (Heraeus 
+Clevios  P VP A 4083) layer was spin -coated onto the ITO with a 
+thickness of 40 nm, and then dried at 150oC under air 
+condition for 10 min. Next , the photoactive layer with a 
+optimal thickness of 85 nm was prepared by spin casting the 
+mixed solution of PDTPO -IDT (or PDTPO -IDTT ) and PC71BM in 
+o-dich lorobenzene (the concentration of PDTPO -IDT or 
+PDTPO -IDTT  is 10 mg /ml for all blend films) with different 
+weight ratio and DIO concentration at 1600 rpm for 40 s on 
+the top of PEDOT:PSS layer . After that, methanol was spi n-
+coated atop the PDTPO -IDT (or PDTPO -IDTT ):PC 71BM blend 
+layer at 2500 rpm for 30 s before the deposition of cathode. 
+Finally, a 20 nm Ca and 100 nm Al layer were subsequently 
+evaporated onto the active layer through a shadow mask at a 
+vacuum pressure of ≈  5×10-5 Pa to form top electrode. The 
+overlapping  proportion between cathode and anode is 4.5 
+mm2. In order to accurately measure the performance of PSCs, 
+an aperture with the area of 3.14 mm2 was used. The current -
+voltage ( J-V) characteristics were conduc ted by using a 
+Keithley 2400 Source Measure Unit. Solar cell performance 
+was carried out under irradiation intensity of 100 mW cm-2 
+measured by a calibrated silicon solar cell and a readout meter 
+(Model 91150V, Newport) from an Air Mass 1.5 Global (AM 1.5 
+G) solar simulator (Class AAA solar simulator, Model 94063A, 
+Oriel). The EQE spectra were measured using a QEX10 Solar 
+Cell IPCE measurement system (PV measurement, Inc). All the 
+fabrication processes were carried out inside a dry glovebox 
+filled with nitr ogen expect for the spin -coating of PEDOT:PSS.  
+Acknowledgements  
+This work was financially supported by the National Natural 
+Science Foundation of China (NSFC) (No. 21572171 and 
+91433201) , National Basic Research Program of China (973 
+Program 2013CB834805),  the Innovative Research Group of 
+Hubei Province (No. 2015CFA014)  and the International 
+Science & Technology Cooperation Program of China ( No. 
+2014DFA52820) . 
+Reference  
+1 G. Yu, J. Cao, J. C.  Hummelen,  F. Wuld  and A. J. Heeger, 
+Science , 1995, 270, 1789.  
+2 S. GÜnes,  H. Neugebauer  and N. S.  Sariciftci,  Chem. Rev. , 
+2007, 107, 1324 -1338 . 3 Y.-J. Cheng , S.-H. Yang  and C.-S. Hsu,  Chem. Rev. , 2009,  109, 
+5868 -5923 . 
+4 M. T.  Dang,  L. Hirsch,  G. Wantz  and J. D.  Wuest,  Chem. Rev. , 
+2013,  113, 3734 -3765 . 
+5 L. Huo,  T. Liu, X.  Sun, Y. Cai, A. J.  Heeger  and Y. Sun,  Adv. 
+Mater. , 2015, 27, 2938 -2944 . 
+6 L. Dou,  Y. Liu, Z. Hong,  G. Li and Y. Yang,  Chem. Rev. , 2015, 
+115, 12633 -12665 . 
+7 A. K.  Mazzio  and C. K.  Luscombe, Chem. Soc. Rev. , 2015, 44, 
+78-90. 
+8 P. Cheng  and X. Zhan,  Chem. Soc. Rev. , 2016,  Advance Article.  
+9 J.-L. Bredas,  J. E.  Norton,  J. Cornil  and V. Coropceanu, Acc. 
+Chem. Res. , 2009, 42, 1691 -1699 . 
+10 D. Veldman,  S. C. J.  Meskers  and R. A. J.  Janssen, Adv. Funct. 
+Mater. , 2009, 19, 1939 -1948 . 
+11 H. Kang,  C.-H. Cho,  H.-H. Cho, T. E.  Kang,  H. J. Kim,  K.-H. Kim,  
+S. C.  Yoon  and B. J. Kim, ACS Appl. Mater. Interfaces , 2012, 4, 
+110-116. 
+12 L. Huo,  T. Liu, B. Fan,  Z. Zhao,  X. Sun,  D. Wei, M. Yu, Y. Liu 
+and Y. Sun, Adv. Mater. , 2015 , 27, 6969 -6975.  
+13 M. Wang,  X. Hu, P. Liu, W. Li, X. Gong,  F. Huang  and Y. Cao, J. 
+Am. Chem. Soc. , 2011, 133, 9638 -9641 . 
+14 H.-Y. Chen, J.  Hou, S.  Zhang,  Y. Liang,  G. Yang,  Y. Yang,  L. Yu, 
+Y. Wu and G. Li, Nat. Photonics , 2009 , 3, 649-653.  
+15 J. Cao,  Q. Liao, X.  Du, J. Chen, Z. Xiao, Q. Zuo and L. Ding, 
+Energy Environ. Sci. , 2013, 6, 3224 -3228.  
+16 E. Wang , Z. Ma, Z. Zhang, K. Vandewal, P. Henriksson, O. 
+Inganäs, F. Z hang and M. R. Andersson,  J. Am. Chem. Soc., 
+2011, 133, 14244 -14247.  
+17 V. Vohra, K. Kawashima, T. Kakara, T. Koganezawa, I. Osaka, 
+K. Takimiya  and H. Murata, Nat. Photonics , 2015,  9, 403 -408.  
+18 Z. He, B.  Xiao, F. Liu, H. Wu, Y. Yang, S. Xiao, C. Wang, T. P. 
+Russell  and Y. Cao,  Nat. Photonics , 2015, 9, 174 -179.  
+19 Y. Liu, J. Zhao, Z. Li, C. Mu, W. Ma, H. Hu, K. Jiang, H. Lin, H. 
+Ade and H. Yan, Nat. Commun. , 2014,  5, 5293.  
+20 J. Zhao, Y . Li, G. Yang, K. Jiang, H. Lin, H. Ade, W. Ma and H. 
+Yan, Nat. Energy , 2015,  1, 15027.  
+21 L. Nain, W. Zhang, N. Zhu,  L. Liu, Z. Xie, H. Wu, F. W ürthner  
+and Y. Ma, J. Am. Chem. Soc. , 2015, 137, 6995 -6998.  
+22 J.-D. Chen, C. Cui, Y. -Q. Li, L. Zhou, Q. -D. Ou , C. Li, Y. Li and J.-
+X. Tang,  Adv. Mater. , 2015, 27, 1035 -1041.  
+23 H. Zhou, Y. Zhang, C. -K. Mai, S. D. Collins, G. C. Bazan, T. -Q. 
+Nguyen  and A. J. Heeger, Adv. Mater. , 2015, 27, 1767 -1773.  
+24 C.-C. Chen, W. -H. Chang, K. Yoshimura, K. Ohya, J. You, J. Gao, 
+Z. Hong and Y. Yang, Adv. Mater. , 2014, 26, 5670 -5677.  
+25 S. C. Price , A. C. Stuart, L. Yang, H. Zhou  and W. You,  J. Am. 
+Chem. Soc. , 2011, 133, 4625 -4631.  
+26 J. Wolf, F.  Cruciani, A. E.  Labban  and P. M.  Beaujuge,  Chem. 
+Mater. , 2015, 27, 4184 -4187.  
+27 K. Li, Z. Li, K. Feng, X. Xu, L. Wang and Q. Peng, J. Am. Chem. 
+Soc., 2013, 135, 13549 -13557.  
+28 C. Duan, A. Furlan, J. J. V. Franeker, R. E. M. Willems, M. M. 
+Wienk and R. A. J. Janssen, Adv. Mater. , 2015, 27, 4461 -4468.  
+29 J.-S. Wu, S. -W. Cheng, Y. -J. Cheng  and C.-S. Hsu,  Chem. Soc. 
+Rev., 2015,  44, 1113 -1154.  
+30 I. Osaka, T. Kakara, N. Takemura, T. Koganezawa  and K. 
+Takimiya, J. Am. Chem. Soc. , 2013, 135, 8834 -8837.  
+31 Y.-C. Chen, C. -Y. Yu, Y. -L. Fan, L. -I. Hung, C. -P. Chen and C. 
+Ting, Chem. Commun. , 2010, 46, 6503 -6505.  
+32 H.-J. Son, L. Lu, Chen, W. Chen, T. Xu, T. Zheng, B. Carsten, J. 
+Strzalka, S. B. Darling, L. X. Chen  and L. Yu, Adv. Mater. , 2013, 
+25, 838 -843.  
+33 Y. Huang, F.  Liu, X.  Guo, W.  Zhang, Y. Gu, J.  Zhang, C. C.  Han, 
+T. P.  Russell  and J. Hou,  Adv. Energy  Mater. , 2013, 3, 930 -937.  
+34 C. Duan, R. E. M.  Willems, J. J. V.  Franeker, B. J.  Bruijnaers, M. 
+M. Wienk  and R. A. J.  Janssen,  J. Mater. Chem. A. , 2016, 4, 
+1855 -1866.  Page 8 of 9 Chemical Science
+Chemical Science Accepted Manuscript 
+Open Access Article. Published on 10 June 2016. Downloaded on 11/06/2016 11:47:43. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+DOI: 10.1039/C6SC01791F
+Journal Name   ARTICLE  
+This journal is © The Royal Society of Chemistry 20xx  J. Na m e .,  2 01 3, 00, 1-3 | 9 Please do not adjust margins  
+Please do not adjust margins  35 H.-H. Chang,  C.-E. Tsai, Y. -Y. Lai, D. -Y. Chiou, S. -L. Hsu, C. -S. 
+Hsu and Y.-J. Cheng, Macromolecules , 2012, 45, 9282 -9291.  
+36 J. J. Intemann, K.  Yao, H. -L. Yip, Y. -X. Xu, Y. -X. Li, P. -W. Liang,  
+F.-Z. Ding, X.  Li and A. K. -L. Jen, Chem. Mater. , 2013, 25, 
+3188 -3195.  
+37 Y. Zou, A.  Najari, P.  Berrouard, S.  Beaupré, B. R. Aï ch, Y.  Tao 
+and M. Leclerc, J. Am. Chem. Soc. , 2010, 132, 5330 -5331.  
+38 C. Pilieo, T. W.  Holcombe, J. D.  Douglas, C. H.  Woo, P. M.  
+Beaujuge  and J. M. J.  Fréchet, J. Am. Chem. Soc. , 2010, 132, 
+7595 -7597.  
+39 L. Zhang, T.  Yang, L.  Shen, Y.  Fang, L.  Dang, N.  Zhou, X.  Guo, Z.  
+Hong, Y.  Yang, H.  Wu, J.  Huang  and Y. Liang,  Adv. Mater. , 
+2015, 27, 6496 -6503.  
+40 M. Hao, G.  Luo, K.  Shi, G.  Xie, K.  Wu, H.  Wu, G.  Yu, Y.  Cao and 
+C. Yang, J. Mater. Chem. A. , 2015, 3, 20516 -20526.  
+41 A. M.  Schneider, L.  Lu, E. F.  Manley, T.  Zheng, V.  Sharapov, T.  
+Xu, T. J. Marks, L. X.  Chen  and L. Yu, Chem. Sci. , 2015, 6, 
+4860 -4866.  
+42 J. Luo, Z. Xie, J. W. Y. Lam, L. Cheng, H. Chen, C. Qiu, H. S. 
+Kwok, X. Zhan, Y. Liu, D. Zhu and B. Z. Tang,  Chem. Commun. , 
+2001, 1740 -1741.  43 Y. Zhao, D.  Yang, H.  Lv, L. Yin and X. Yang, Polym . Chem. , 
+2013, 4, 57-60. 
+44 J. Wolf, F.  Cruciani, A. E.  Labban  and P. M.  Beaujuge, Chem. 
+Mater. , 2015, 27, 4184 -4187.  
+45 Y.-X. Xu, C. -C. Chueh, H.-L. Yip, C. -Y. Chang, P. -W. liang, J. J.  
+Intemann, W. -C. Chen  and A. K. -Y. Jen, Polym. Chem. , 2013, 4, 
+5520 -5523.  
+46 C. Uhrich, D. Wynands, S. Olthof, M. K. Riede, K. Leo,  S. 
+Sonntag, B. Maennig  and M. J. Pfeiffer, Appl. Phys. , 2008, 
+104, 043107.  
+47 T. E. Kang, T. Kim, C. Wang , S. Yoo and B. J. Kim,  Chem. 
+Mater. , 2015, 27, 2653 -2658.  
+48 J. W. Jung, F. Liu, T. P. Russell  and W. H. Jo, Adv. Energy 
+Mater. , 2015, 5, 1500065.  
+49 Q. Liu, C. Li, E. Jin, Z. Lu, Y. Chen, F. Li and Z. Bo, ACS Appl. 
+Mater. Interfaces , 2014, 6, 1601 -1607.  
+50 C. J. Brabec, A. Cravino, D. Meissner, N. S. Sariciftic, T. 
+Fromherz, M. T. Rispens, L. Sanchez  and J. C. Hummelen,  Adv. 
+Funct. Mater. , 2001, 11, 374 -380.  
+51 K.-H. Kim, H. Kang, S. Y. Nam, J. Jung, P. S. Kim, C. -H. Cho, C. 
+Lee, S. C. Yoon  and B. J. Kim,  Chem. Mater. , 2011, 23, 5090 -
+5095.  
+ Page 9 of 9 Chemical Science
+Chemical Science Accepted Manuscript 
+Open Access Article. Published on 10 June 2016. Downloaded on 11/06/2016 11:47:43. 
+ This article is licensed under a 
+Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+DOI: 10.1039/C6SC01791F

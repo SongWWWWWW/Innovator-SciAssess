@@ -1,0 +1,679 @@
+Ladder-Type Oligo- p-phenylene-Containing Copolymers with
+High Open-Circuit Voltages and Ambient Photovoltaic Activity
+Qingdong Zheng, Byung Jun Jung, Jia Sun, and Howard E. Katz*
+Department of Materials Science and Engineering and Department of Chemistry, The Johns
+Hopkins Uni Versity, 102 Maryland Hall, 3400 North Charles Street, Baltimore, Maryland 21218
+Received October 29, 2009; E-mail: hekatz@jhu.edu
+Abstract: Four ladder-type oligo- p-phenylene containing donor -acceptor copolymers were designed,
+synthesized, and characterized. The ladder-type oligo- p-phenylene was used as an electron donor unit in
+these copolymers to provide a deeper highest occupied molecular orbital (HOMO) level for obtaining polymersolar cells with a higher open-circuit voltage, while 4,7-dithien-2-yl-2,1,3-benzothiadiazole or 5,8-dithien-2-yl-2,3-diphenylquinoxaline was chosen as an electron acceptor unit to tune the electronic band gaps ofthe polymers for a better light harvesting ability. These copolymers exhibit ﬁeld-effect mobilities as high as0.011 cm
+2/(V s). Compared to ﬂuorene containing copolymers with the same acceptor unit, these ladder-
+type oligo- p-phenylene containing copolymers have enhanced and bathochromically shifted absorption bands
+and much better solubility in organic solvents. Photovoltaic applications of these polymers as light-harvestingand hole-conducting materials are investigated in conjunction with [6,6]-phenyl-C61-butyric acid methylester (PC
+61BM) or [6,6]-phenyl-C71-butyric acid methyl ester (PC 71BM). Without extensive optimization
+work, a power conversion efﬁciency (PCE) of 3.7% and a high open-circuit voltage of 1.06 V are obtainedunder simulated solar light AM 1.5 G (100 mW/cm
+2) from a solar cell with an active layer containing 20 wt
+% ladder-type tetra- p-phenylene containing copolymer ( P3FTBT6 ) and 80 wt % PC 61BM. Moreover, a high
+PCE of 4.5% was also achieved from a solar cell with an active layer containing 20 wt % P3FTBT6 and 80
+w t%P C 71BM.
+1. Introduction
+In the past decade, there has been increasing interest in
+polymer solar cells due to the growing demand for “green” andsustainable energy. Compared to today’s inorganic solar cells,conjugated polymer-based solar cells are expected to be cheaperbecause they can be fabricated at a much lower cost with theaid of large area solution casting or roll-to-roll manufacturingof ﬂexible modules.
+1-3Since the introduction of the bulk
+heterojunction (BHJ) concept,4regioregular poly(3-hexyl-
+thiophene) (P3HT) has been chosen as the standard electrondonor material in polymer BHJ solar cells. The highest powerconversion efﬁciency reported for the polymer blend of P3HTand [6,6]-phenyl C61 butyric acid methyl ester (PC
+61BM, or
+PCBM) is ∼5%.5–10It is well-known that the power conversion
+efﬁciency and ﬁll factor of a solar cell device are calculatedaccording to the following equations:
+where P
+inis the input power; JscandVocare the short-circuit
+current and open-circuit voltage, respectively; JmaxandVmaxarethe current density and voltage at the maximum power output;
+andFFis the ﬁll factor. In-depth investigation of the solar cell
+devices based on the P3HT:PCBM system reveals that itsefﬁciency is limited by low open-circuit voltage V
+oc(∼0.6 V)
+and the relatively large band gap of P3HT which limits itsharvesting ability (low J
+sc). Therefore, in recent years many low
+band gap polymers have been developed to increase the lightabsorbing ability of solar cell devices,
+11-21because the light
+(1) Coakley, K. M.; McGehee, M. D. Chem. Mater. 2004 ,16, 4533–4542 .
+(2) Chen, L. M.; Hong, Z. R.; Li, G.; Yang, Y. AdV. Mater. 2009 ,21,
+1434–1449 .
+(3) Gunes, S.; Neugebauer, H.; Sariciftci, N. S. Chem. Re V.2006 ,107,
+1324–1338 .
+(4) Sariciftci, N. S.; Smilowitz, L.; Heeger, A. J.; Wudl, F. Science 1992 ,
+258, 1474–1476 .(5) Campoy-Quiles, M.; Ferenczi, T.; Agostinelli, T.; Etchegoin, P. G.;
+Kim, Y.; Anthopoulos, T. D.; Stavrinou, P. N.; Bradley, D. D. C.;Nelson, J. Nat. Mater. 2008 ,7, 158–164.
+(6) Li, G.; Yao, Y.; Yang, H.; Shrotriya, V.; Yang, G.; Yang, Y. AdV.
+Funct. Mater. 2007 ,17, 1636–1644 .
+(7) Li, G.; Shrotriya, V.; Huang, J.; Yao, Y.; Moriarty, T.; Emery, K.;
+Yang, Y. Nat. Mater. 2005 ,4, 864–868 .
+(8) Wang, W.; Wu, H.; Yang, C.; Luo, C.; Zhang, Y.; Chen, J.; Cao, Y.
+Appl. Phys. Lett. 2007 ,90(18), 183512/1–183512/3 .
+(9) Ma, W.; Yang, C.; Gong, X.; Lee, K.; Heeger, A. J. AdV. Funct. Mater.
+2005 ,15, 1617–1622 .
+(10) Woo, C. H.; Thompson, B. C.; Kim, B. J.; Toney, M. F.; Frechet,
+J. M. J. J. Am. Chem. Soc. 2008 ,130, 16324–16329 .
+(11) Hou, J.; Chen, H.-Y.; Zhang, S.; Li, G.; Yang, Y. J. Am. Chem. Soc.
+2008 ,130, 16144–16145 .
+(12) Liang, Y. Y.; Wu, Y.; Feng, D. Q.; Tsai, S. T.; Son, H. J.; Li, G.; Yu,
+L. P. J. Am. Chem. Soc. 2009 ,131, 56–57 .
+(13) Baek, N. S.; Hau, S. K.; Yip, H. L.; Acton, O.; Chen, K. S.; Jen,
+A. K. Y. Chem. Mater. 2008 ,20, 5734–5736 .
+(14) Chen, C.-P.; Chan, S.-H.; Chao, T.-C.; Ting, C.; Ko, B.-T. J. Am.
+Chem. Soc. 2008 ,130, 12828–12833 .
+(15) Lee, J. K.; Ma, W. L.; Brabec, C. J.; Yuen, J.; Moon, J. S.; Kim,
+J. Y.; Lee, K.; Bazan, G. C.; Heeger, A. J. J. Am. Chem. Soc. 2008 ,
+130, 3619–3623 .
+(16) Lee, J.-Y.; Shin, W.-S.; Haw, J.-R.; Moon, D.-K. J. Mater. Chem.
+2009 ,19, 4938–4945 .η)(FF×Jsc×Voc)/Pin (1)
+FF)(Jmax×Vmax)/(Jsc×Voc) (2)Published on Web 01/26/2010
+10.1021/ja909111p 2010 American Chemical Society 5394 9J. AM. CHEM. SOC. 2010 ,132, 5394–5404
+Downloaded via SHANGHAI JIAO TONG UNIV on May 27, 2025 at 08:23:26 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+absorbing ability is directly related to the value of short-circuit
+current Jsc. However, the open-circuit voltages for most of these
+low band gap polymer-based solar cells are in the range0.35-0.80 V.
+11–13,15,18,21It has been reported that there is a
+correlation between Vocand the difference between the highest
+occupied molecular orbital (HOMO) of the donor and the lowestunoccupied molecular orbital (LUMO) of the acceptor used inbulk heterojunction (BHJ) solar cells. Therefore, reduction ofthe band gap of a donor polymer will also reduce the open-circuit voltage, because of a decreased energy differencebetween the HOMO of a polymer and the LUMO of an acceptor(e.g., PC
+61BM).
+To achieve a polymer solar cell device with a high light
+harvesting ability (low band gap) as well as a high open-circuitvoltage, one feasible approach is to design alternating donor -
+acceptor copolymers, where the electron donor unit may providea deeper HOMO level and the electron acceptor unit is used totune the electronic band gap of the polymers. Recently, thiskind of donor -acceptor polymer has been successfully used
+for high performance solar cells by choosing ﬂuorene orcarbazole as the electron donor and benzothiadiazole, quinoxa-line, or thienopyrazine as the electron acceptor.
+22-32
+The structure of ladder-type oligo- p-phenylenes consists of
+several “linearly overlapping” ﬂuorenes, and it would serve asa good electronic donor owing to its extended π-conjugation.
+The extended π-conjugation of ladder-type oligo- p-phenylene
+derivatives may lead to a broader, more intense absorption bandcompared to ﬂuorene derivatives and, thus, result in an enhanced
+solar light harvesting. At the same time, for every repeat unitin the ladder-type oligo- p-phenylene containing polymers, there
+are at least four alkyl chains on the polymer backbone.Solubilizing alkyl chains can be easily introduced into thisunique molecular backbone, which may provide a better solutionprocessability of the target polymers. As a result, indenoﬂuoreneor ladder-type oligo- p-phenylene has been chosen as a building
+block for materials with various applications.
+33-38However,
+to the best of our knowledge, there is no work on the ladder-type oligo- p-phenylene containing copolymers for photovoltaic
+(PV) applications. In this work, we choose ladder-type oligo-p-phenylenes as electron donor building blocks and 4,7-dithien-
+2-yl-2,1,3-benzothiadiazole or 5,8-dithien-2-yl-2,3-diphenylqui-noxaline as an electron acceptor building block to obtaincopolymers with deeper HOMO energy levels, broader spectralabsorption ranges, and improved phase separation propertieswith PCBMs. Among polymers for PV applications, the hexylgroup has a good balance between crystallinity and miscibilityin the bid to achieve optimal morphology. On the other hand,polymers with decyl groups have better solubility compared tothose with hexyl groups,
+39and the decyl group was reported to
+be a good side chain for ﬂuorene-containing polymers to achievehigh power conversion efﬁciency.
+28Therefore, in this work, both
+hexyl and decyl are chosen as side chains for targeted soluble
+copolymers. We report on the synthesis, characterization,photophysical properties, ﬁeld effect transistor behaviors, andphotovoltaic properties of these ladder-type oligo- p-phenylene
+containing copolymers.
+2. Results and Discussion
+2.1. Synthesis and Characterization. The syntheses of the
+four new copolymers are shown in Scheme 1. They wereprepared by a palladium-catalyzed Suzuki coupling reactionbetween 4,7-bis(5-bromo-2-thienyl)-2,1,3-benzothiadiazole ( 3)
+or 5,8-bis-(5-bromothiophen-2-yl)-2,3-diphenylquinoxaline ( 4),
+and three diboronated ladder-type oligo- p-phenylenes ( 1a-b,
+2). For each copolymer, an end-capping reaction was performed
+using bromobenzene and phenyl boronic acid to increase thestability of the polymer. The synthesis of monomers 1a-band
+2is outlined in Scheme 2. As shown in Scheme 2, the
+preparation of comonomers 1a-bstarted from compounds
+5a-b, which were selectively brominated at the 2- and
+8-positions, with copper(II) bromide on an aluminum oxidematrix in carbon tetrachloride affording 2,8-dibromo-6,6 ′,12,12 ′-
+tetraalkyl-6,12-dihydroindeno-[1,2 b]ﬂuorene ( 6a-b). Then com-
+pounds 6a-bwere reacted with 4,4,4 ′,4′,5,5,5 ′,5′-octamethyl-
+2,2′-bi(1,3,2-dioxaborolane) to yield compounds 1a-bwith the(17) Moule, A. J.; Tsami, A.; Bunnagel, T. W.; Forster, M.; Kronenberg,
+N. M.; Scharber, M.; Koppe, M.; Morana, M.; Brabec, C. J.; Meerholz,K.; Scherf, U. Chem. Mater. 2008 ,20, 4045–4050.
+(18) Muhlbacher, D.; Scharber, M.; Morana, M.; Zhu, Z. G.; Waller, D.;
+Gaudiana, R.; Brabec, C. AdV. Mater. 2006 ,18, 2884–2889.
+(19) Zhang, F. L.; Mammo, W.; Andersson, L. M.; Admassie, S.;
+Andersson, M. R.; Inganas, L.; Admassie, S.; Andersson, M. R.;Ingands, O. AdV. Mater. 2006 ,18, 2169–2173.
+(20) Zhang, F. L.; Perzon, E.; Wang, X. J.; Mammo, W.; Andersson, M. R.;
+Inganas, O. AdV. Funct. Mater. 2005 ,15, 745–750.
+(21) Mondal, R.; Miyaki, N.; Becerril, H. A.; Norton, J. E.; Parmer, J.;
+Mayer, A. C.; Tang, M. L.; Bredas, J.-L.; McGehee, M. D.; Bao, Z.Chem. Mater. 2009 ,21, 3618–3628.
+(22) Svensson, M.; Zhang, F. L.; Veenstra, S. C.; Verhees, W. J. H.;
+Hummelen, J. C.; Kroon, J. M.; Inganas, O.; Andersson, M. R. AdV.
+Mater. 2003 ,15, 988–991
+.
+(23) Zhou, Q.; Hou, Q.; Zheng, L.; Deng, X.; Yu, G.; Cao, Y. Appl. Phys.
+Lett. 2004 ,84, 1653–1655 .
+(24) Zhang, F. L.; Jespersen, K. G.; Bjorstrom, C.; Svensson, M.;
+Andersson, M. R.; Sundstrom, V.; Magnusson, K.; Moons, E.; Yartsev,A.; Inganas, O. AdV. Funct. Mater. 2006 ,16, 667–674.
+(25) Gadisa, A.; Zhang, F. L.; Sharma, D.; Svensson, M.; Andersson, M. R.;
+Inganas, O. Thin Solid Films 2007 ,515, 3126–3131 .
+(26) Gedefaw, D.; Zhou, Y.; Hellstroem, S.; Lindgren, L.; Andersson, L. M.;
+Zhang, F.; Mammo, W.; Inganaes, O.; Andersson, M. R. J. Mater.
+Chem. 2009 ,19, 5359–5363 .
+(27) Slooff, L. H.; Veenstra, S. C.; Kroon, J. M.; Moet, D. J. D.; Sweelssen,
+J.; Koetse, M. M. Appl. Phys. Lett. 2007 ,90, 143506/1–143506/3 .
+(28) Veldman, D.; Ipek, O.; Meskers, S. C. J.; Sweelssen, J.; Koetse, M. M.;
+Veenstra, S. C.; Kroon, J. M.; Bavel, S. S. v.; Loos, J.; Janssen, R. A. J.J. Am. Chem. Soc. 2008 ,130, 7721–7735.
+(29) (a) Blouin, N.; Michaud, A.; Gendron, D.; Wakim, S.; Blair, E.; Neagu-
+Plesu, R.; Belletete, M.; Durocher, G.; Tao, Y.; Leclerc, M. J. Am.
+Chem. Soc. 2007 ,130, 732–742. (b) Blouin, N.; Michaud, A.; Leclerc,
+M.AdV. Mater. 2007 ,19, 2295–2300 .
+(30) Wen, S.; Pei, J.; Zhou, Y.; Li, P.; Xue, L.; Li, Y.; Xu, B.; Tian, W.
+Macromolecules 2009 ,42(14), 4977–4984 .
+(31) Park, S. H.; Roy, A.; Beaupre, S.; Cho, S.; Coates, N.; Moon, J. S.;
+Moses, D.; Leclerc, M.; Lee, K.; Heeger, A. J. Nat. Photonics 2009 ,
+3, 297–302 .
+(32) (a) Lindgren, L. J.; Zhang, F.; Andersson, M.; Barrau, S.; Hellstroem,
+S.; Mammo, W.; Perzon, E.; Inganaes, O.; Andersson, M. R. Chem.
+Mater. 2009 ,21, 3491–3502. (b) Kitazawa, D.; Watanabe, N.;
+Yamamoto, S.; Tsukamoto, J. Appl. Phys. Lett. 2009 ,95(5), 053701/
+1-053701/3 .(33) Setayesh, S.; Marsitzky, D.; Mullen, K. Macromolecules 2000 ,33,
+2016–2020 .
+(34) Sonar, P.; Zhang, J.; Grimsdale, A. C.; Mullen, K.; Surin, M.;
+Lazzaroni, R.; Leclere, P.; Tierney, S.; Heeney, M.; McCulloch, I.Macromolecules 2004 ,37, 709–715.
+(35) Zheng, Q.; Gupta, S. K.; He, G. S.; Tan, L.-S.; Prasad, P. N. AdV.
+Funct. Mater. 2008 ,18, 2770–2779 .
+(36) Usta, H.; Risko, C.; Wang, Z.; Huang, H.; Deliomeroglu, M. K.;
+Zhukhovitskiy, A.; Facchetti, A.; Marks, T. J. J. Am. Chem. Soc. 2009 ,
+131, 5586–5608 .
+(37) Zhang, W.; Smith, J.; Hamilton, R.; Heeney, M.; Kirkpatrick, J.; Song,
+K.; Watkins, S. E.; Anthopoulos, T.; McCulloch, I. J. Am. Chem. Soc.
+2009 ,131, 10814–10815 .
+(38) Yen, W.-C.; Pal, B.; Yang, J.-S.; Hung, Y.-C.; Lin, S.-T.; Chao, C.-
+Y.; Su, W.-F. J. Polym. Sci., Part A: Polym. Chem. 2009 ,47, 5044–
+5056.
+(39) Nguyen, L. H.; Hoppe, H.; Erb, T.; Guenes, S.; Gobsch, G.; Sariciftci,
+N. S. AdV. Funct. Mater. 2007 ,17, 1071–1078 .
+J. AM. CHEM. SOC. 9VOL. 132, NO. 15, 2010 5395Ladder-Type Oligo-p-phenylene-Containing Copolymers ARTICLES
+
+aid of Pd(dppf)Cl 2. In the ﬁrst step of the synthesis of
+comonomer 2, compound 8was prepared by a 2-fold Suzuki
+coupling reaction between 2,7-bis(4,4,5,5-tetramethyl-1,3,2-dioxaborolan-2-yl)-9,9-dihexylﬂuorene ( 7) and methyl 2-bro-
+mobenzoate, using (PPh
+3)4Pd(0) as catalyst in a mixture of
+toluene and an aqueous solution of K 2CO 3(2 M). Nucleophilic
+addition to the carboxylic ester ( 8)b yn-hexyllithium gave the
+corresponding tertiary alcohol, and then the resulting tertiaryalcohol was converted to compound 9by a ring-closure reaction
+in the presence of boron triﬂuoride etherate, via an intramo-lecular Friedel -Crafts alkylation. In the third step, compound
+9was selectively brominated at the 2- and 10-positions by
+copper(II) bromide on an aluminum oxide matrix in carbontetrachloride. Finally compound 10was reacted with 4,4,4 ′,4′,
+5,5,5 ′,5′-octamethyl-2,2 ′-bi(1,3,2-dioxaborolane) using catalytic
+amounts of Pd(dppf)Cl
+2and potassium acetate in DMF to
+provide compound 2. The synthesis of the acceptor comonomers,
+4,7-bis(5-bromo-2-thienyl)-2,1,3-benzothiadiazole ( 3) and 5,8-
+bis(5-bromothiophen-2-yl)-2,3-diphenylquinoxaline ( 4), were
+prepared according to a literature procedure.40For comparison
+purposes, we also prepared a ﬂuorene-containing copolymer
+(PFTBT6 ) as shown in Scheme 1. The structures of the
+polymers were determined with NMR spectroscopy. Gelpermeation chromatography (GPC) results showed that thesepolymers have weight-averaged molecular weights of 21 -64
+kg/mol with polydispersity indexes (PDI) of 1.8 -2.7 (Table 1).
+These polymers have very good solubility in many organicsolvents such as THF, toluene, chloroform, chlorobenzene, etc.due to the four or six alkyl chains ﬂanked on both sides of theoligo-phenylenes. For example, the solubility of the indenof-luorene-containing copolymer in chlorobenzene is at leastseveral times higher than its analogous ﬂuorene-containingcopolymer with the same side chains, which will make thesolution processing of solar cell devices easier.
+2.2. Optical Absorption and Photoluminescence. The optical
+absorption and emission spectra of the four polymer solutions(in chlorobenzene) are shown in Figure 1a. For comparison,the absorption spectrum of PFTBT6 is also included in Figure
+1a. The pure polymer ﬁlms and the ﬁlms blended with PC
+61BM
+(or PC 71BM) are shown in Figure 1b -c. Similar to the ﬂuorene-
+containing polymer PFTBT6 , all of the four copolymers
+exhibitedtwoabsorptionpeaks,atypicalfeaturefordonor -acceptor
+copolymers. As shown in Figure 1a, the absorption peaks around400 nm originate from the π-π* transition of indenoﬂuorene
+or ladder-type tetra- p-phenylene units, while the absorption
+(40) (a) Hou, Q.; Xu, Y.; Yang, W.; Yuan, M.; Peng, J.; Cao, Y. J. Mater.
+Chem. 2002 ,12, 2887–2892. (b) Tsami, A.; Bunnagel, T. W.; Farrell,
+T.; Scharber, M.; Choulis, S. A.; Brabec, C. J.; Scherf, U. J. Mater.
+Chem. 2007 ,17, 1353–1355 .Scheme 1. Synthesis of Ladder-Type Oligo- p-phenylene-Containing Copolymers
+5396 J. AM. CHEM. SOC. 9VOL. 132, NO. 15, 2010ARTICLES Zheng et al.
+
+peaks around 540 nm come from the π-π* transition of the
+low band gap acceptor unit. Copolymers PIFTBT10 and
+PIFTBT6 have the same conjugated polymer backbone, but
+with different lengths of the alkyl chains. In Figure 1a, we cansee that their absorption spectra are identical indicating that thealkyl chains will not change the π-conjugated system of
+polymers. Compared to PFTBT6 , both peaks of PIFTBT6
+bathochromically shift around 16 -19 nm due to the extended
+π-conjugated system by replacing the ﬂuorene unit with the
+indenoﬂuorene unit. At the same time, an increased absorptionextinction coefﬁcient was found for PIFTBT6 compared to that
+forPFTBT6 . Furthermore, the copolymer P3FTBT6 shows a
+more red-shifted linear absorption compared to PFTBT6
+especially for the short wavelength peak, where there is a 32nm shift from 383 to 415 nm. Besides the bathochromicallyshifted absorption band, the absorption extinction coefﬁcientforP3FTBT6 at the short wavelength peak is nearly double
+compared to PFTBT6 , which also suggests an improved
+sunlight absorption ability. The difference between PIFTBT10
+andPIFDTQ10 is the acceptor unit. PIFTBT10 shows a red-
+shifted linear absorption compared to PIFDTQ10 because the
+4,7-dithien-2-yl-2,1,3-benzothiadiazole unit in PIFTBT10 is a
+stronger acceptor compared to the 5,8-dithien-2-yl-2,3-diphen-ylquinoxaline unit in PIFDTQ10 . The three copolymers with
+the 4,7-dithien-2-yl-2,1,3-benzothiadiazole repeat unit showalmost the same emission spectrum either in solution phase orin the solid ﬁlm state (Figure S1 in the Supporting Information).PIFDTQ10 exhibits an ∼41 nm hypsochromically shifted
+emission compared to PIFTBT10 in a chlorobenzene solution.
+However, in the solid ﬁlm state PIFDTQ10 shows a 53 nm
+bathochromically shifted emission compared to PIFTBT10 . This
+can be attributed to the two phenyl groups in the 5,8-dithien-2-yl-2,3-diphenylquinoxaline unit stretching out from the planeof the polymer backbone in the solution state, whereas in thesolid state they may be coplanar with the quinoxaline plane.For some polymers such as P3HT, there is a large red shift ofthe absorption peak in going from solution phase to solid phase.However, the other three polymers with the 4,7-dithien-2-yl-2,1,3-benzothiadiazole repeat unit show little difference for theabsorption and emission spectra in solutions and solid state ﬁlms.This may be due to the more rigid polymer backbones in thesethree polymers which prevent their conformal change in thesolid state. For polymers PIFTBT10 andPIFTBT6 , the optical
+band gap was found to be 1.97 eV as determined from the onsetof the absorption spectra for the solid state ﬁlms. The opticalband gaps of PIFDTQ10 andP3FTBT6 were determined toScheme 2. Synthesis of Comonomers 1a-band2
+Table 1. Molecular Weight and Optical Absorption of Polymers in Solution and Solid Statea
+absorption emission
+polymersMn
+(kg/mol)Mw
+(kg/mol)PDI solution ﬁlm solution ﬁlm Egopt(eV)b
+PIFTBT10 26.3 63.5 2.42 402,542 399,543 613 618 1.97
+PIFDTQ10 7.8 21.0 2.65 400,525 395,530 572 671 2.00
+PIFTBT6 22.5 45.9 2.03 402,542 399,541 613 618 1.97
+P3FTBT6 14.2 24.9 1.75 415,538 408,531 613 618 1.96
+aPolymers are dissolved in chlorobenzene for absorption and emission spectra of solution samples.bEstimated from the onset of the absorption
+spectra of thin ﬁlms.
+J. AM. CHEM. SOC. 9VOL. 132, NO. 15, 2010 5397Ladder-Type Oligo-p-phenylene-Containing Copolymers ARTICLES
+
+be 2.00 and 1.96 eV, respectively. Not surprisingly, the optical
+absorption of the P3FTBT6 /PC 61BM blend has an increased
+absorption extinction coefﬁcient at ∼400 nm compared to
+PIFTBT10 orPIFTBT6 blends with PC 61BM at the same blend
+ratio (polymer:PC 61BM)1:3 by weight).
+2.3. Electrochemical Study. For polymers used for solar cells,
+it is important to know the positions of their HOMO and LUMOlevels. Cyclic voltammograms (CV) were performed in a three-electrode cell using platinum electrodes at a scan rate of 50mV s
+-1and a Ag/Ag+(0.1 M of AgNO 3in acetonitrile)
+reference electrode in an anhydrous and nitrogen-saturatedsolution of 0.1 M tetrabutylammonium tetraﬂuoroborate(Bu
+4NBF 4) in acetonitrile. Under these conditions, the onset
+oxidation potential ( E1/2ox) of ferrocene was -0.02 V versus
+Ag/Ag+. The HOMO energy level of polymers was determined
+from the oxidation onset of the second scan from CV data. It isassumed that the redox potential of Fc/Fc
++has an absolute
+energy level of -4.80 eV to vacuum.41The energy of HOMO
+and LUMO levels were calculated according to the followingequations:
+where φ
+oxandφredare the onset oxidation potential and the onset
+reduction potential vs Ag/Ag+respectively. Cyclic voltammo-
+grams of these four polymers ( PIFTBT10 ,PIFDTQ10 ,PIFT-
+BT6,P3FTBT6 ) are shown in Figure 2. Both reversible
+reduction and oxidation behaviors were observed for all fourpolymers, indicating the good structural stability of thesepolymers in the charged state. For PIFTBT10 , the onset
+potentials for oxidation are located around +650 mV versus
+Ag/AgNO
+3, which corresponds to a highest occupied molecular
+orbital of -5.47 eV. The LUMO energy level of PIFTBT10 is
+calculated to be ∼-3.44 eV based on the onset potential for
+reduction at around -1.37 eV. The electrochemical bandgap
+ofPIFTBT10 is determined to be 2.03 eV, which is quite close
+to the band gap (1.97 eV) predicted by solid state opticalabsorption of the polymer ﬁlms. The small difference ( <0.1 eV)
+between electrochemical band gap and optical band gap forPIFTBT10 is similar to some other amorphous polymers,
+30and
+it could be due to the more rigid polymer backbone for
+PIFTBT10 compared to other crystalline polymers (such as
+P3HT) that usually have larger differences between theirelectrochemical band gaps and optical band gaps. Using similarmethods, the HOMO and LUMO levels and electrochemicalband gaps for the other three polymers are calculated and listedin Table 2. The HOMO and LUMO energy levels of the fourpolymers are in good agreement with the optimal levels forobtaining good performance in photovoltaic cells using PC
+61BM
+(LUMO: -3.7 eV) or PC 71BM (LUMO: -3.75 eV) as an
+(41) Pommerehne, J.; Vestweber, H.; Guss, W.; Mahrt, R. F.; Ba ¨ssler, H.;
+Porsch, M.; Daub, J. AdV. Mater. 1995 ,7, 551–554 .
+Figure 1. Optical absorption spectra of the targeted polymers in solutions
+(a), pure polymer ﬁlms (b), and polymer:fullerene blends.
+Figure 2. Cyclic voltammetry (CV) of the ladder-type oligo- p-phenylene
+containing copolymers.
+EHOMO )- (φox+4.82) (eV) (3)
+ELUMO )- (φred+4.82) (eV) (4)
+5398 J. AM. CHEM. SOC. 9VOL. 132, NO. 15, 2010ARTICLES Zheng et al.
+
+acceptor. The deeper lying HOMO levels of these polymers will
+provide a higher open circuit voltage ( Voc) according to the
+theoretical prediction.42
+Figure 3 depicts the electron-state-density distribution of the
+HOMO and LUMO of geometry optimized structures (DFTB3LYP/6-31G) of analogous monomers (a) PIFTBT6 (PIFT-
+BT10 ), (b) P3FTBT6 using the Gaussium 03 program. The
+results indicate that the electron density of LUMO is mainlylocalized on the acceptor unit, while the electron density ofHOMO is distributed over the entire conjugated molecule (boththe acceptor unit and donor unit). Calculated results show thatPIFTBT6 has a HOMO energy level of -5.08 eV, which is
+somewhat low-lying compared to P3FTBT6 (-5.03 eV), which
+has a half-ﬂuorene extended π-conjugation system. These
+calculated changes for LUMO, HOMO levels and band gapsin going from PIFTBT6 (PIFTBT10 )t oP3FTBT6 are also in
+agreement with the experiment results.
+2.4. Field Effect Transistors. Among the requirements for
+polymer solar cells are an efﬁcient photoinduced charge transferfrom the donor molecules (polymers) to acceptors (such asPCBMs) and sufﬁcient transport properties of the polymer blend.It has been demonstrated that PCBMs are good electrontransporting materials with sufﬁcient mobility for high perfor-mance solar cells.
+43To ensure the hole transporting properties
+of the polymers, we fabricated ﬁeld effect transistors (FETs).Top-contact bottom-gate transistors were fabricated underambient conditions by spin-casting chlorobenzene solutions ofthe synthesized polymers on the heavily doped Si(100) substratestreated with hexamethyldisilazane (HMDS) or without anysurface treatment. Figure 4a -d show the typical current -voltage
+characteristics of the polymeric FET devices with a channelwidth and length of approximately 6.5 mm and 270 µm,
+respectively, where I
+d,Vd,Vgrepresent the source -drain current,
+source -drain voltage, and gate voltage, respectively. The
+saturation region mobilities were calculated from the transfercharacteristics of the FETs using the slope derived from thesquare root of the absolute value of the current as a function ofgate voltage between -50 and -30 V. The threshold voltages
+of the polymeric FETs were derived from the onsets of thetransfer curves. Device performance data of the four differentpolymers on two different surface treated substrates are listedin Table 3. From the table, the FETs devices with HMDStreatment gave 4 -23-fold higher mobilities compared to those
+without surface treatment using the same polymer as thesemiconducting material. Among the FET devices with HMDStreatment, the motilities for PIFTBT10 ,PIFDTQ10 ,PIFTBT6 ,andP3FTBT6 are found to be (4.2 (0.2)×10
+-3, (9.5 (0.7)
+×10-4, (1.1 (0.1)×10-2, and (9.7 (0.3)×10-3cm2/(V s),
+in that order. All the devices show clear on/off behavior whichwill minimize leakage currents. The structure difference inPIFTBT10 andPIFTBT6 is the length of side chains. We found
+a decrease of hole mobility with the longer alkyl chains. It isexpected that more bulky side chains may increase the sterichindrance for the intermolecular packing, thus resulting in adecrease in mobility in going from PIFTBT6 toPIFTBT10 .
+Comparing PIFTBT10 with PIFDTQ10 , it is found that the
+mobility of the former is almost 5 times larger than the latter,which may be attributed to the fact that two bulky phenyls inthe 5,8-dithien-2-yl-2,3-diphenylquinoxaline repeat unit ofPIFDTQ10 do not lead to a better π-πpacking compared to
+PIFTBT10 with the 4,7-dithien-2-yl-2,1,3-benzothiadiazole
+repeat unit. For the three polymers with the 4,7-dithien-2-yl-2,1,3-benzothiadiazole repeat unit, PIFTBT6 and P3FTBT6
+show over double the mobility compared to PIFTBT10 . This
+could be due to the π-πpacking difference of the polymer
+backbone as well as the morphological difference induced bythe length of the side chains. We performed atomic forcemicroscopy (AFM) surface measurements of these ﬁlms, andthe topographic images are shown in Figure S2. In general, theAFM images of the four polymers show uniform and ﬂat ﬁlmswith roughnesses in the range 0.6 -1.0 nm. We did not observe
+crystalline domains for these polymer ﬁlms, indicating that allfour polymers are amorphous. The ﬁlms for polymers withlonger side chains ( PIFTBT10 and PIFDTQ10 ) show an
+increased roughness compared to the ﬁlms for those with shortalkyl chains ( PIFTBT6 andP3FTBT6 ).
+2.5. Solar Cells. As shown in the inset of Figure 5a, the BHJ
+solar cells were fabricated with a device structure of ITO/PEDOT:PSS/polymer:fullerene/Cs
+2CO 3/Al. After spin-coating
+a∼40 nm poly(ethylenedioxythiophene polystyrenesulfonate)
+(PEDOT:PSS) layer on the anode (ITO), the active layers witha thickness of 100 -180 nm were spin-coated from a mixed
+solvent (chlorobenzene: o-dichlorobenzene )4:1) solution of
+polymers and fullerenes. Then the cathode, a bilayer of a thin(1.0 nm) Cs
+2CO 3layer covered with 100 nm Al, was thermally
+evaporated.
+Figure 5a -b show the current density -voltage ( J-V) char-
+acteristics of photovoltaic devices based on the four polymerblends under simulated solar light (AM 1.5 G, 100 mW/cm
+2,
+RT, ambient). Representative characteristics of the solar cellsare summarized in Table 4. The cell based on BisDMO-
+PFDTBT /PC
+61BM serves as a standard reference for the solar
+cell performance of the four polymers developed in this work.44
+BisDMO-PFDTBT is a ﬂuorene containing copolymer exactly
+the same as PFTBT6 except the alkyl chains change from
+n-hexyl to 3,7-dimethyloctyl, which affords better solubility.44
+We did not use PFTBT6 due to its extremely low solubility in
+organic solvents. The data in Table 4 show all these polymersshowed better performance than the analogous ﬂuorene contain-ing copolymers ( BisDMO-PFDTBT ) except for PIFTBT6 .
+Compared to PIFTBT6 ,PIFTBT10 which contains longer side
+chains has a higher power conversion efﬁciency of 2.44% withrespect to 0.97% for PIFTBT6 . This can be due to the solubility
+differences found for these two polymers which may lead totheir phase separation conditions, although the hole mobilityofPIFTBT6 is more than double that of PIFTBT10 , indicating
+that the hole mobility of a polymer is not the only parameter
+(42) Scharber, M. C.; Wuhlbacher, D.; Koppe, M.; Denk, P.; Waldauf, C.;
+Heeger, A. J.; Brabec, C. L. AdV. Mater. 2006 ,18, 789–794 .
+(43) Mihailetchi, V. D.; van Duren, J. K. J.; Blom, P. W. M.; Hummelen,
+J. C.; Janssen, R. A. J.; Kroon, J. M.; Rispens, M. T.; Verhees,W. J. H.; Wienk, M. M. AdV. Funct. Mater. 2003 ,13, 43–46.(44) Chen, M.-H.; Hou, J.; Hong, Z.; Yang, G.; Sista, S.; Chen, L.-M.;
+Yang, Y. AdV. Mater. 2009 ,21, 4238–4242 .Table 2. Eletrochemical Properties of Polymersa
+polymersEox
+onset (V)Ered
+onset (V)HOMO
+(eV)LUMO
+(eV)Eg
+(eV)
+PIFTBT10 0.65 -1.38 -5.47 -3.44 2.03
+PIFDTQ10 0.63 -1.46 -5.45 -3.36 2.09
+PIFTBT6 0.67 -1.36 -5.49 -3.46 2.03
+P3FTBT6 0.63 -1.36 -5.45 -3.45 2.00
+aMeasured in a 0.1 M solution of Bu 4NPF 6in CH 3CN with a Pt
+electrode and a Ag/AgNO 3reference electrode. In these conditions, the
+onset oxidation potential ( E1/2ox) of ferrocene was -0.02 V versus Ag/
+Ag+. It is assumed that the redox potential of Fc/Fc+has an absolute
+energy level of -4.80 eV to vacuum.
+J. AM. CHEM. SOC. 9VOL. 132, NO. 15, 2010 5399Ladder-Type Oligo-p-phenylene-Containing Copolymers ARTICLES
+
+for achieving high performance solar cells. At the same time,
+the results suggest that the length of the solubilizing group inthe indenoﬂuorene unit may play an important role in thesolubility and miscibility with fullerene which could lead to adifference in the nanoscale morphology of polymer -fullerene
+blends. It is well recognized that the performance of solar cellsis related to the nanoscale morphology of polymer -fullerene
+blends inﬂuenced by parameters including the solvent, theprocessing temperature, the solution concentration, the relativeratio in composition between polymer and fullerene, the thermalannealing process, the chemical structure of polymer, etc. Sincewe have not yet fully optimized the conditions for the device
+fabrication of all the polymers, the data shown in Table 4 donot represent the best performance for all four polymers. Thecomparison here is merely based on one speciﬁc devicefabrication condition. The different solar cell performancesfound for PIFTBT6 andPIFTBT10 show that the performance
+of this type of copolymer can be further improved by introducingsome possibly better side chains such as branched alkyl chains.
+ForPIFDTQ10 , we chose both PC
+61BM and PC 71BM as
+acceptors in the active layer. PIFDTQ10 shows a high short-
+circuit current ( Jsc) of 7.57 mA/cm2, an open-circuit voltage ( Voc)
+Figure 3. DFT-calculated LUMO and HOMO of the geometry optimized structures of analogous monomers of (a) PIFTBT6 ,PIFTBT10 and (b) P3FTBT6 .
+Figure 4. Id-Vdcurves of FET devices as a function of Vg(left), Id-sat, and Id-sat1/2vsVg(right) based on spin-cast ﬁlms for the polymers (a) PIFTBT10 ,
+(b)PIFDTQ10 , (c) PIFTBT6 , and (d) P3FTBT6 .
+5400 J. AM. CHEM. SOC. 9VOL. 132, NO. 15, 2010ARTICLES Zheng et al.
+
+of 1.00 V, a ﬁll factor of 0.40, and a PCE of 3.04% when it
+was blended with PC 71BM at a ratio of (1:3.5 by weight). In
+comparison, when it is blended with PC 61BM, a moderate Jsc
+of 5.53 mA/cm2,aVocof 1.01 V, and a ﬁll factor of 0.42 are
+achieved with the resulting power conversion efﬁciency of2.32%. The increased efﬁciency for PIFDTQ10 :PC
+71BM can
+be attributed to the increasing optical absorption of the polymerblends, which leads to the increased short-circuit current.
+45
+P3FTBT6 and PIFTBT6 have the same side chains, but
+P3FTBT6 has an increased π-conjugation length (one-half the
+length of a ﬂuorene). P3FTBT6 :PC 61BM blends show a muchhigher power conversion efﬁciency of 2.81% in comparison to
+0.97% for PIFTBT6 :PC 61BM with the same device conﬁgu-
+ration. Surprisingly, the P3FTBT6 :PC 61BM blends show a
+higher Vocof 1.06 V compared to 0.98 V for PIFTBT6 :PC 61BM,
+although the HOMO level of P3FTBT6 is in fact slightly higher
+than that for PIFTBT6 . We also fabricated P3FTBT6 :PC 61BM
+solar cell devices with a higher fullerene blend ratio (1:4), andthe results are shown in Table 4. Although no extensiveoptimization work has been carried out, an outstanding short-circuit current ( J
+sc) of 7.80 mA/cm2and a high open-circuit
+voltage ( Voc) of 1.06 V are reached for the P3FTBT6 blends
+with PC 61BM (1:4). The best results were a power conversion
+efﬁciency of 3.67% and a ﬁll factor of 0.44. Furthermore, whenPC
+71BM was chosen as an electron acceptor material ( P3FTBT6 :
+PC 71BM)1:4) for the solar cells, a short-circuit current ( Jsc)
+of 10.3 mA/cm2and a high open-circuit voltage ( Voc) of 1.04
+V are achieved yielding an outstanding power conversionefﬁciency of 4.5%. As shown in Figure 5, devices fabricatedfrom both blend ratios of P3FTBT6 to PC
+61BM showed a high
+open circuit voltage of 1.06 V. This observation indicated thatV
+ocis correlated not only to the difference between the HOMO
+of the donor and the LUMO of the acceptor but also to themolecular structural attributes of a polymer such as rigidity andplanarity. The open circuit voltage of 1.06 V is higher thananalogous donor -acceptor copolymers using ﬂuorene (0.94 V)
+as the donor as shown in Table 4. It is also higher than otherdonor -acceptor copolymers using carbazoles (0.88 V) as the
+donor unit
+30,31and much higher than the P3HT/PC 61BM system
+(0.60 V) with similar short circuit currents.7We should point
+out that our devices are fabricated and tested in an ambient
+environment without any encapsulation. We realize that the ﬁllfactors of our devices are not high (0.44), and the photocurrentsin reverse bias show a mild ﬁeld dependence due to the ﬁeld-dependent exciton dissociation rate, and thus reduced ﬁll factors.These low ﬁll factors can also be attributed to the unbalancedtransport of charge carriers and the relatively thick activepolymer-fullerene layers ( >100 nm) and high trap densities in
+the devices under ambient environment. An optical spacer or ahole blocker such as titanium oxide (TiO
+x) between the active
+polymer -fullerene layer can be used to increase the ﬁll factors
+of solar cell devices.31Therefore with all these considerations,
+there should be opportunities to further optimize the solar cell
+performance by fabricating and testing devices in the glovebox,excluding oxygen and water to reduce traps, by engineering theactive layer -electrode interface, and by carefully tracing sources
+of parasitic external resistances throughout our device structures.
+(45) Wienk, M. M.; Kroon, J. M.; Verhees, W. J. H.; Knol, J.; Hummelen,
+J. C.; van Hal, P. A.; Janssen, R. A. J. Angew. Chem., Int. Ed. 2003 ,
+42, 3371–3375 .Table 3. Mobilities, On -Off Current Ratios, and Threshold
+Voltages of Polymers Based OFETs Measured in Aira
+polymerssubstrate
+treatmentµ(cm2V-1s-1) Vth(V) on/off
+PIFTBT10 none (1.8 (0.4)×10-47-25 103
+PIFTBT10 HMDS (4.2 (0.2)×10-36-12 103
+PIFDTQ10 none (2.3 (0.2)×10-43-13 103
+PIFDTQ10 HMDS (9.5 (0.7)×10-43-81 03
+PIFTBT6 none (1.1 (0.1)×10-33-10 103
+PIFTBT6 HMDS (1.1 (0.1)×10-25-81 03
+P3FTBT6 none (6.1 (0.5)×10-41-13 103
+P3FTBT6 HMDS (9.7 (0.3)×10-34-71 03
+aThreshold voltage ( Vth). HMDS: hexamethyldisilazane.
+Figure 5. (a) Current density -voltage ( J-V) characteristics of PV devices
+based on PIFTBT10 (orPIFTBT6 ,P3FTBT6 ):PC 61BM polymer blends
+under simulated solar light (AM 1.5 G, 100 mW/cm2, RT, ambient). (b)
+Current density -voltage ( J-V) characteristics of PV devices based on
+PIFDTQ10 (P3FTBT6 ):PC 71BM(PC 61BM) polymer blends under simulated
+solar light (AM 1.5 G, 100 mW/cm2, RT, ambient). Inset is the schematic
+device structure for the polymer/fullerene bulk heterojunction solar cells.Table 4. Summary of Device Parameters of the ITO/PEDOT:PSS/
+Polymer:Fullerene/Cs 2CO 3/Al Devicesa
+polymersblend ratio
+with PC 61BMVoc
+(V)Jsc
+(mA cm-2)ﬁll
+factorsefﬁciencies
+PIFDTQ10 1:3.0 1.01 5.53 0.42 2.32
+PIFDTQ10 1:3.5b1.00 7.57 0.40 3.04
+PIFTBT10 1:3.0 1.00 6.10 0.40 2.44
+PIFTBT6 1:3.0 0.98 3.25 0.31 0.97
+P3FTBT6 1:3.0 1.06 6.73 0.39 2.81
+P3FTBT6 1:4.0 1.06 7.80 0.44 3.67
+P3FTBT6 1:4.0b1.04 10.3 0.42 4.50
+BisDMO -PFDTBT 1:3.0 0.94 4.45 0.42 1.75
+aShort-circuit current density ( Jsc), open-circuit voltage ( Voc).bBlend
+with PC 71BM.
+J. AM. CHEM. SOC. 9VOL. 132, NO. 15, 2010 5401Ladder-Type Oligo-p-phenylene-Containing Copolymers ARTICLES
+
+The external quantum efﬁciencies (EQE) as a function of
+wavelength of the photovoltaic cells based on P3FTBT6 :
+PC 61BM (blue) and P3FTBT6 :PC 71BM (red) are shown in
+Figure 6. As shown in the ﬁgure, the P3FTBT6 :PC 61BM blend
+shows an EQE value of 0.82 at ∼410 nm. This EQE peak is
+very close to the absorption peak (408 nm) of the copolymer,which indicates that the photovoltaic conversion arises from theabsorption of the copolymer. For the device based on P3FTBT6 :
+PC
+71BM, increased EQE values are observed in the range
+450-700 nm, which is due to the increased absorption by
+PC 71BM compared to PC 61BM. The broader proﬁle and higher
+values of EQE found for the P3FTBT6 :PC 71BM are consistent
+with the higher Jscmeasured in solar cells compared to
+P3FTBT6 :PC 61BM.
+The morphological requirement for the active layer in high
+performance PSCs is nanoscale phase separation, which enablesa large interface area for exciton dissociation and, in the meantime, a continuous percolating path for hole and electrontransport to the corresponding electrodes. In this work, AFMwas used to characterize the morphology of the polymer:PCBMsblends. These AFM topography and phase images are shownin Figures 7 and 8. As shown in Figure 7a and b, the AFMmeasurement demonstrates the nanoscale ( >10 nm) phase
+separation for PIFTBT10 :PC
+61BM and PIFDTQ10 :PC 61BM
+blends, which result in ∼100 nm sized clusters for the blended
+ﬁlms. Measurements on polymers:PC 61BM with different blend
+ratios reveal that the dark areas are attributed to PC 61BM
+domains. Phase separation with the formation of PC 61BM-rich
+domains facilitates an improved charge transport and carriercollection efﬁciency, which results in a reduction of recombina-tion losses and an increase in short-circuit current density. FromFigures 7 and 8, one may ﬁnd that the length of side chains hassome impact on the roughness as well as the phase separationsize. In general, longer alkyl chains (decyl) lead to an increasedroughness as well as enlarged domain sizes. For PIFTBT10
+andPIFDTQ10 with the 10-carbon alkyl chains, the roughness
+of the blend ﬁlms with PC
+61BM is in the range 3.5 -4.0 nm,
+whereas, for PIFTBT6 and P3FTBT6 with 6-carbon alkyl
+chains, the roughness is in the range 1.3 -1.5 nm. In Figure 7a,
+PIFTBT10 is homogeneously distributed in the matrix with a
+domain size of ∼20 nm in comparison to a domain size of 10
+nm for PIFTBT6 in Figure 7. As shown in Figure 8a and b,
+two different blend ratios of P3FTBT6 to PC 61BM led todifferent domain sizes of the ﬁlms as well as the shapes of the
+interpenetrated network. These morphology differences are alsoreﬂected by the photovoltaic behavior of the P3FTBT6 :PC
+61BM
+ﬁlms. In Figure 8b, for the P3FTBT6 /PC 61BM blended ﬁlm,
+the bright patterns of P3FTBT6 domains show an interpenetrat-
+ing network which enables a large interface area for excitondissociation as well as a continuous percolated path for holeand electron transport to the corresponding electrodes. This maybe responsible for the improved performance of the device from2.81% (1:3) to 3.67% (1:4). Figure 8c shows the AFMtopography and phase images of P3FTBT6 :PC
+71BM. When the
+electron acceptor material changed from PC 61BM to PC 71BM,
+an increased roughness of ∼2.5 nm is observed compared to
+1.5 nm for P3FTBT6 :PC 61BM, which could be due to the
+increased molecular size of PC 71BM. However, pronounced
+nanoscale phase separation ( >10 nm) is still seen for the
+P3FTBT6 :PC 71BM blend.
+3. Conclusions
+In conclusion, we have successfully synthesized a series of
+donor -acceptor ladder-type oligo- p-phenylene-containing co-
+Figure 6. External quantum efﬁciencies of photovoltaic cells calculated
+from the photocurrents under short-circuit conditions based on P3FTBT6 :
+PC 61BM (blue) and P3FTBT6 :PC 71BM (red).
+Figure 7. AFM topography images of PIFTBT10 :PC 61BM (a), PIFDTQ10 :
+PC 61BM (b), and PIFTBT6 :PC 61BM (c) ﬁlms spin-cast from a mixture of
+chlorobenzene and o-dichlorobenzene (left) and surface phase images of
+the ﬁlms (right).
+5402 J. AM. CHEM. SOC. 9VOL. 132, NO. 15, 2010ARTICLES Zheng et al.
+
+polymers, PIFDTQ10 ,PIFTBT10 ,PIFTBT6 , and P3FTBT6 .
+Incorporation of indenoﬂuorene or ladder-type tetra- p-phenylene,
+an electron donating building block to the polymer backbone,leads to an enhanced and bathochromically shifted absorptionband compared to the ﬂuorene containing analogous copolymers.At the same time, the HOMO energy levels of these polymerswere kept low, which results in a more than 60% increase inoperating voltage compared to P3HT and many low band gappolymers. Without extended optimization, a high power conver-sion efﬁciency of 3.67% and a high V
+ocof 1.06 V were achieved
+from a P3FTBT6 :PC 61BM (1:4) blend under the ambient
+environment, which is superior to that of the analogous ﬂuorenecontaining copolymer ( BisDMO-PFDTBT ) cell (1.75%) under
+the same experimental conditions. A high power conversionefﬁciency of 4.50% and a high open-circuit voltage of 1.04 Vwere also achieved from a polymer solar cell device with anactive layer containing 20 wt % P3FTBT6 and 80 wt %
+PC
+71BM. The absorption range of this type of donor -acceptor
+copolymer can be further bathochromically tuned to better matchthe solar spectrum by using a still stronger acceptor. These
+results show that ladder-type oligo- p-phenylene containingcopolymers are promising candidates for achieving BHJ solar
+cells with high conversion efﬁciencies and high open circuitvoltages.
+4. Experimental Section
+Reagents were purchased from Aldrich Inc. and Lancaster
+Synthesis Ltd. and used without further puriﬁcation unless otherwisestated. 6,6 ′,12,12 ′-Tetradecyl-6,12-dihydroindeno[1,2 b]ﬂuorene, 4,7-
+bis(5-bromo-2-thienyl)-2,1,3-benzothiadiazole, 5,8-bis(5-bro-mothiophen-2-yl)-2,3-diphenylquinoxaline, and 2,8-dibromo-6,6′,12,12 ′-tetradecyl-6,12-dihydroindeno-[1,2 b]ﬂuorene were prepared
+according to the literature procedures.
+33,35,40Column chromatog -
+raphy was conducted with silica gel 60 (400 mesh).1H NMR spectra
+were recorded at either 300 or 400 MHz. Absorption and ﬂuores-cence spectra were acquired using a spectrophotometer (Cary 50UV/vis) and a Jobin-Yvon Fluolog FL-3.11 spectroﬂuorometer,respectively.
+2,8-Dibromo-6,6 ′,12,12 ′-tetradecyl-6,12-dihydroindeno-[1,2 b]ﬂu-
+orene (6b). To a solution of 6,6 ′,12,12 ′-tetradecyl-6,12-dihy-
+droindeno[1,2 b]ﬂuorene ( 5b) (4.0 g; 4.9 mmol) in CCl
+4(100 mL)
+was added copper(II) bromide (5.6 g) on aluminum oxide (11.2g). After the reaction mixture had been reﬂuxed for 24 h, it wasﬁltered, and the organic ﬁltrate was washed with water and driedover magnesium sulfate. Removing the solvent afforded the crudeproduct, which was puriﬁed by column chromatography on silicagel, eluting with petroleum ether. The title compound 6b(4.5 g,
+90%) was collected as a yellow crystalline solid.
+1H NMR (300
+MHz, CDCl 3,δ): 7.58 (d, J)8.4 Hz, 2H), 7.54 (s, 2H), 7.47 -7.44
+(m, 4H), 1.98 (t, J)8.1 Hz, 8H), 1.55 -1.03 (m, 56H), 0.89 -0.83
+(m, 12 H), 0.60 (bs, 8H); HRMS calcd for C 60H92Br2, 970.5566;
+found, 970.5552.
+2,2′-(6,6,12,12-Tetradecyl-6,12-dihydroindeno[1,2 b]ﬂuorene-
+2,8-diyl)bis(4,4,5,5-tetramethyl-1,3,2-dioxaborolane) (1b). 2,8-
+Dibromo-6,6 ′,12,12 ′-tetradecyl-6,12-dihydroindeno-[1,2 b]ﬂuo-
+rene 6b(4.5 g, 4.6 mmol), bis(pinacolato)diboron (4.6 g, 18.1
+mmol), PdCl 2(dppf) (250 mg, 0.3 mmol), and KOAc (3.0 g, 30
+mmol) in degassed DMF (50 mL) were stirred at 65 °C overnight.
+The reaction was quenched by adding water, and the resultingmixture was washed with petroleum ether (100 mL ×3). The
+organic layers were washed with brine, dried over Na
+2SO 4, and
+concentrated in vacuo to a white solid. The solid was puriﬁed bysilica gel chromatography by 20% methylene chloride in hexaneto give the desired compound as a white solid (3.75 g, 78%).
+1H
+NMR(400 MHz, CHCl 3,δ): 7.77 (d, J)8.4 Hz, 2H), 7.74 (d, J)
+5.6 Hz, 2H), 7.63 (s, 2H), 2.10 -1.90 (m, 8H), 1.40 (s, 24 H),
+1.20-1.00 (m, 56H), 0.81 (t, J)7.2 Hz, 12H), 0.56 (bs, 8H).
+HRMS calcd for C 72H116B2O4, 1066.9060; found, 1066.9078.
+2,2′-(6,6,12,12-Tetrahexyl-6,12-dihydroindeno[1,2 b]ﬂuorene-
+2,8-diyl)bis(4,4,5,5-tetramethyl-1,3,2-dioxaborolane) (1a). Com-
+pound 1awas prepared as a white crystalline solid according to
+the same procedure as that for compound 1b. Yield: 58%.1H NMR
+(400 MHz, CHCl 3,δ): 7.79 (d, J)8.4 Hz, 2H), 7.75 (d, J)5.4
+Hz, 4H), 7.63 (s, 2H), 2.07 -1.99 (m, 8H), 1.40 (s, 24 H), 1.08 -1.00
+(m, 24H), 0.71(t, J)6.6 Hz, 12H), 0.61 (bs, 8H). HRMS calcd
+for C 56H84B2O4, 842.6556; found, 842.6559.
+Synthesis of Compound 2. Compound 2was prepared according
+to the same procedure as that for compound 1bfrom compound
+10.35Yield: 48%.1H NMR (400 MHz, CHCl 3,δ): 7.78 (d, J)
+8.4 Hz, 2H), 7.74 (d, J)4.8 Hz, 4H), 7.65 (s, 2H),7.63 (s, 2H),
+2.10-2.03 (m, 12H), 1.41 (s, 24 H), 1.03 (bs, 40H), 0.72 -0.66
+(m, 30H). HRMS calcd for C 75H112B2O4, 1098.8747; found,
+1098.8769.
+Synthesis of PIFDTQ10. 2,2′-(6,6,12,12-Tetradecyl-6,12-
+dihydroindeno[1,2 b]ﬂuorene-2,8-diyl)bis(4,4,5,5-tetramethyl-1,3,2-
+dioxaborolane) (0.56 g, 0.53 mmol), 5,8-bis(5-bromo-2-thienyl)-2,3-diphenylquinoxaline (0.317 g, 0.53 mmol), and 20 mL of K
+2CO 3
+solution (2 M in H 2O) were added into a three-neck ﬂask containing
+50 mL of toluene. The ﬂask was connected to a reﬂux condenser
+Figure 8. AFM topography images of P3FTBT6 :PC 61BM ﬁlms with two
+different blend ratios and P3FTBT6 :PC 71BM ﬁlms spin-cast from a mixture
+of chlorobenzene and o-dichlorobenzene (left) and surface phase images
+of the ﬁlms (right).
+J. AM. CHEM. SOC. 9VOL. 132, NO. 15, 2010 5403Ladder-Type Oligo-p-phenylene-Containing Copolymers ARTICLES
+
+and ﬁlled with nitrogen. After bubbling the toluene solution for 30
+min, 50 mg of Pd(PPh 3)4(ca. 5 mol %) were added. The degassed
+reaction mixture was stirred under nitrogen at 95 °C for 2 days.
+Workup of the reaction mixture and isolation of the polymeroccurred by extraction with chloroform; washing of the combinedorganic extracts wit h 1 M HCl, a sat. aqueous NaHCO
+3solution,
+and water; and drying over MgSO 4. Then this organic extract was
+ﬁltered through a short ﬂorisil column. After partial evaporationof the solvent, the concentrated solution was precipitated intomethanol, and the solid was collected by ﬁltration and extracted ina Soxhlet setup with methanol for 24 h and then with hexane foranother 24 h. The insoluble remainders were redissolved inchloroform and precipitated into methanol. After ﬁltration anddrying in vacuo at 50 °C overnight, 0.30 g of the polymers was
+obtained (45% yield).
+1H NMR (400 MHz, CDCl 3,δ): 8.24 (s, 2H),
+7.96-7.47 (m, 22H), 2.11 (bs, 8H), 1.20 -1.00 (m, 56H), 0.84 -0.77
+(m, 20H). GPC: Mn)7.8 kg/mol, Mw)21 kg/mol, PDI )2.65.
+Synthesis of PIFTBT10. PIFTBT10 was prepared according
+to the same procedure as that for PIFDTQ10 . 71% yield,1H NMR
+(300 MHz, CDCl 3,δ): 8.18 (s, 2H), 7.97 (s, 2H), 7.79 -7.53 (m,
+10H), 2.10 (bs, 8H), 1.21 -1.00 (m, 56H), 0.83 -0.73 (m, 20H).
+GPC Mn)26.3 kg/mol, Mw)63.5 kg/mol, PDI )2.42.
+Synthesis of PIFTBT6. PIFTBT6 was prepared according to
+the same procedure as that for PIFDTQ10 . 31% yield,1H NMR
+(300 MHz, CDCl 3,δ): 8.18 (s, 2H), 7.98 (s, 2H), 7.80 -7.54 (m,
+10H), 2.11 (bs, 8H), 1.17 (bs, 24H), 0.77 -0.68 (m, 20H). GPC Mn
+)22.5 kg/mol, Mw)45.9 kg/mol, PDI )2.03.
+Synthesis of P3FTBT6. P3FTBT6 was prepared according to
+the same procedure as that for PIFDTQ10 ; 43% yield;1H NMR
+(300 MHz, CDCl 3,δ): 8.19 (s, 2H), 7.98 (s, 2H), 7.80 -7.53 (m,
+12H), 2.11 (bs, 12H), 1.10 (bs, 36H), 0.75 -0.70 (m, 30H). GPC
+Mn)14.2 kg/mol, Mw)24.9 kg/mol, PDI )1.75.
+Computational Methods. All of the DFT calculations were
+performed with the Gaussian 03 program package (Gaussian, Inc.).The structures shown in Figure 3 were fully optimized without anysymmetry restrictions at the B3LYP level. A split-valence pluspolarization basis set, 6-31G(d), was used. The DFT/B3LYP/6-31G(d)-optimized structures for the model compounds were usedfor electronic-structure analysis. HOMO and LUMO isosurfacesshown in Figure 3 were plotted using the Gabedit software (http://gabedit.sourceforge.net).
+Field-Effect Transistors. Top contact FETs of copolymers were
+fabricated on hexamethyldisilazane (HMDS)-treated or untreatedSiO
+2/Si substrates. The semiconducting ﬁlms were deposited by
+spin-casting pure polymers ( ∼7 mg/mL in chlorobenzene) at 1500
+rpm on the substrates. Gold top contact source and drain electrodesof∼50 nm thickness were vapor deposited through a shadow mask.
+The channel widths and lengths were ∼6.5 mm and 270 µm,
+respectively. Devices were measured in air using an Agilent 4155Csemiconductor parameter analyzer with the ICS lite software.
+Solar Cell Fabrication. The indium tin oxide (ITO)-covered
+glass substrates were cleaned by ultrasoniﬁcation sequentially indetergent, water, acetone, and isopropyl alcohol for 30 min eachand then dried in an oven at 90 °C overnight. A thin layer ( ∼40
+nm) of poly(3,4-ethylenedioxythiophene)/poly(styrene sulfonic acid)PEDOT/PSS (Baytron P Al 4083) was spin-coated onto the ITOsurface, which was pretreated by oxygen plasma for 5 min. Thesubstrates were baked at 120 °C for 2 h. An active layer (150 -180
+nm) was fabricated in the ambient by spin-casting (800 rpm) a blendof polymer:PC
+61BM/polymer:PC 71BM (purchased from Nano C)
+in a 1:3 (or 1:3.5) w/w ratio on the ITO/PEDOT:PSS substrateswithout further special treatment. For optimization of P3FTBT6 ,
+an active layer of (100 -110 nm) was fabricated in the ambient byspin-casting (1500 rpm) a blend of P3FTBT6 :PC
+61BM or P3FTBT6 :
+PC 71BM in a 1:4 w/w ratio on the ITO/PEDOT:PSS substrates.
+Then the devices were kept at room temperature for 24 h. Then,the cathode, a bilayer of a thin (1.0 nm) Cs
+2CO 3layer covered with
+100 nm Al, was thermally evaporated. The thermal evaporation ofCs
+2CO 3and Al was done under a shadow mask. The active area of
+the devices was ﬁxed at 0.07 cm2. As shown in the inset of Figure
+5, an island-type cathode design was chosen to exclude any excessphotocurrent generated from the parasitic solar cell structure, wherethe conductive PEDOT layer can act as an effective anode.
+46Four
+polymers and PC 61BM (or PC 71BM) were dissolved together in a
+mixture of chorobenzene and o-dichlorobenzene (4:1, v/v) to give
+an overall 20 mg/mL solution. PIFDTQ10 and PC 71BM were
+dissolved together in a mixture of chorobenzene and o-dichlo-
+robenzene (4:1, v/v) to give an overall 28 mg/mL solution.
+Device Characterization. Device characterization in ambient
+environment was performed under AM 1.5G irradiation (100 mW/cm
+2) on an Oriel Xenon solar simulator. The solar cell devices were
+illuminated through their ITO sides. The current density -voltage
+curves were measured in air by an Agilent 4155C semiconductorparameter analyzer with the ICS lite software. Since there are somedeviations in the spectral output of the solar simulator with respectto the standard AM1.5 spectrum, the J
+scvalues for the solar cell
+devices were corrected by introducing a mismatch factor as shownin eq 5:
+where mis the spectral mismatch factor calibrated using an NREL-
+calibrated PV-measurement mono-Si solar cell. For all short circuitcurrents and power conversion efﬁciencies we used a mismatchfactor of 0.87. External quantum efﬁciencies (EQEs) ware calculatedfrom the photocurrents under short-circuit conditions. The solar celldevice was illuminated through its ITO side with a 100 W Xe lamp(PhotoMax) coupled to a 1/4 m monochromator (Oriel Cornerstone).Incident irradiances were measured using an optometer (GraesbyOptronics S370 with a United Detector Technology silicon detector),and photocurrents were measured using an electrometer (Keithley617).
+Atomic Force Microscopy. AFM was performed in tapping
+mode using a Digital Instruments microscope (Molecular ImagingPicoPlus). Films for AFM were prepared on PEDOT:PSS-coatedITO substrates prepared in identical fashion to those prepared fordevice fabrication. The average roughnesses of ﬁlms were calculatedfrom AFM topography images of scanned areas using the Gwyddionanalysis tool (downloadable from http://gwyddion.net).
+Acknowledgment. We thank Prof. Peter Searson for access to
+AFM instrumentation and Prof. Gerald J. Meyer and Mr. JohnRowley (Department of Chemistry, Johns Hopkins University) fortheir help in EQE measurements. We are grateful to the AFOSR(Contract Number FA9550-06-1-0076), DOE Ofﬁce of BasicEnergy Sciences (Contract Number DE-FG01-07ER-46465), andJHU MRSEC for funding.
+Supporting Information Available:
+Emission spectra and
+AFM topography images. This material is available free ofcharge via the Internet at http://pubs.acs.org.
+JA909111P
+(46) Kim, M.-S.; Kang, M.-G.; Guo, L. J.; Kim, J. Appl. Phys. Lett. 2008 ,
+92, 133301/1–133301/3 .Jsc)Jsc(measured) ×m (5)
+5404 J. AM. CHEM. SOC. 9VOL. 132, NO. 15, 2010ARTICLES Zheng et al.
+

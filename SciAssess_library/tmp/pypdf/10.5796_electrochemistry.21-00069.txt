@@ -1,0 +1,738 @@
+Article Electrochemistry ,89(5) , 439 –446 (2021)
+Transport Properties of Electrolyte Solution Comprising LiPF 6, Ethylene Carbonate,
+and Propylene Carbonate
+Satoshi UCHIDA, *,§Hikari SAKAEBE,§and Nobuhiko TAKEICHI
+Research Institute of Electrochemical Energy, Department of Energy and Environment,
+National Institute of Advanced Industrial Science and Technology (AIST), 1-8-31 Midorigaoka, Ikeda, Osaka 563-8577, Japan
+*Corresponding author: satoshi-uchida@aist.go.jp
+ABSTRACT
+In this study, we experimentally measure the viscosity, η, and ionic conductivity, σ, of 1 mol kg−1LiPF 6dissolved in a binary solvent of
+ethylene carbonate (EC) and propylene carbonate (PC) by varying the EC content from 0 to 60 vol%. Replacing EC with PC does not
+signiﬁcantly in ﬂuence on the mechanism of ﬂow and ionic conduction. The state of solvent solvating to Li+is analyzed using Raman spectra
+and13C-NMR; the quantitative analysis suggests that the preference of EC in the Li+solvation shell is almost similar to that of PC. The
+diﬀusion coe ﬃcient, D, of each species, Li+,P F 6−, EC, and PC, is determined by pulse-gradient spin-echo NMR. In the electrolyte system
+dealt in this study, the molar conductivity is dominated by only the Dof the charge carriers. The hydrodynamic Stokes radius of all
+constituent species is expressed in terms of Dandηusing the Stokes –Einstein relation. As for coordinated-Li+, a comparison between the
+Stokes radius and the van der Waals radius or the radius considering the free volume suggests that Li+diﬀuses while dragging not only a
+coordination shell that can be spectroscopically detected but also an outer shell that binds loosely to Li+.
+© The Author(s) 2021. Published by ECSJ. This is an open access article distributed under the terms of the Creative Commons Attribution-NonCommercia l-
+ShareAlike 4.0 License (CC BY-NC-SA, http://creativecommons.org/licenses/by-nc-sa/4.0/ ), which permits non-commercial reuse, distribution, and reproduction
+in any medium by share-alike, provided the original work is properly cited. For permission for commercial reuse, please email to the corresponding au thor. [DOI:
+10.5796/electrochemistry.21-00069 ].
+Keywords : Electrolyte Solution, Transport Properties, Coordination State, Hydrodynamic Radius
+1. Introduction
+Non-aqueous electrolyte solutions, an essential component of the
+lithium ion batteries (LIBs), provide a medium for the migration ofcharge carriers between negative and positive electrodes. Transport
+phenomena in an electrolyte solution, which are one of the dominant
+factors determining the performance of the LIBs, are not onlyacademically interesting but also industrially important. In typical
+LIBs, a binary solvent combines a high dielectric constant solvent
+with one of low viscosity. The former, for example, ethylenecarbonate (EC) and propylene carbonate (PC) dissociate cations andanions, whereas the latter, for example, dimethyl carbonate (DMC)
+and diethyl carbonate (DEC), enhance ionic movement.
+1The role
+of each solvent component has been intensively analyzed. Forexample, the self-di ﬀusion coe ﬃcients of the constituents were
+determined using pulse gradient spin-echo NMR
+2–4and the
+solvation state of Li+, which is assumed to signi ﬁcantly a ﬀect
+solid –electrolyte interface formation,5–11has been intensively
+investigated using various spectroscopic techniques.11–17The
+knowledge and insights gained from these studies have stillcontinued to support improvements of LIB ’s performances. We
+have recognized the signi ﬁcance of analytical studies on the
+electrolyte solutions and have also analyzed in detail and system-
+atically the transport phenomena in electrolyte solutions based onthe binary solvents of EC and DMC.
+18Meanwhile, studies regarding
+lithium secondary batteries that use a lithium metal as a negative
+electrode tend to avoid the use of electrolyte solutions containinglinear carbonates, in which dendritic lithium deposition which
+causes a short circuit, occurs with dissolution /precipitationcycles.
+19–22Furthermore, some candidates of positive electrode
+materials for next-generation lithium batteries developed in recent
+years exhibit poor cycle stability in electrolyte solutions containing
+linear carbonate. In these cases, an electrolyte system with a solventcomposed of only cyclic carbonates is typically applied.
+23,24The
+electrolyte solutions, which comprise lithium salts and solvents with
+a high dielectric constant, have not received signi ﬁcant attention as a
+practical solution previously; that is, not much basic information and
+insights have been accumulated on the electrolytes needed to design
+secondary batteries that take into account ion migration andinterfacial behavior. Hence, a detailed analysis of the transportproperties and solvation state of the abovementioned electrolytes
+should be conducted for the development of future lithium batteries.
+In the present study, we dealt 1 mol kg
+¹1LiPF 6solution with
+binary solvent comprising EC and PC, in which the EC content
+ranged from 0 to 60 %by volume. The density, viscosity, ionic
+conductivity, solvation or coordination states, and self-di ﬀusion
+coeﬃcient were analyzed as a function of the solvent composition,
+from which we discuss the transport properties of the electrolyte
+solutions in terms of the coordination state, ionic dissociation, andstatic and hydrodynamic size of the constituent species.
+2. Experimental
+2.1 Materials and density
+Battery grade LiPF
+6, EC, and PC were purchased from Kishida
+Chemical. Electrolyte solutions were prepared in an argon- ﬁlled
+glove box with a dew point below ¹70 °C to avoid water
+contamination. EC and PC were mixed such that the EC content
+ranged from 0 to 60 vol %, which translates into the molar fraction of
+EC in the solvent 0 ¯xEC¯0.663 where xECis deﬁned as shown in
+Eq. (1). LiPF 6was dissolved in these binary solvents to a molality
+of 1.0 mol kg¹1. The Raman band of EC, which is sensitive to
+solvation, overlays a certain that of PC, as shown in Fig. S1,§ECSJ Active Member
+S. Uchida orcid.org/0000-0002-5232-8548
+H. Sakaebe orcid.org/0000-0002-2520-1621
+N. Takeichi orcid.org/0000-0002-3272-1860ElectrochemistryReceived: June 11, 2021
+Accepted: June 29, 2021
+Published online: July 2, 2021
+The Electrochemical Society of Japan
+https:/ /doi.org/10.5796/electrochemistry.21-00069
+https:/ /doi.org/10.50892/data.electrochemistry.14986623
+439
+rendering it di ﬃcult to analyze the solvation state of EC in the
+solution with the binary solvent using only Raman spectroscopy.
+Therefore, we prepared LiPF 6solutions comprising only an EC
+solvent with a salt concentration of 0.4 –1.0 mol kg¹1of which
+Raman spectra and13C-NMR signals were used to provide a
+calibration line to estimate the solvation number of EC in thesolution with the binary solvent. The density, μ,a tT=298 K of the
+binary solvent (i.e., without solute) and the electrolyte solution were
+measured using the same method as in our previous study.
+18The
+mean of the two measurements was adopted.
+2.2 Viscosity, ionic conductivity, and di ﬀusion coe ﬃcient
+The viscosity, ©, of the solvent and electrolyte solution and the
+speciﬁc conductivity, ·, of the electrolyte solution in the temperature
+range of 288 –328 K were measured using a cone plate-type
+viscosity meter and an electrochemical impedance technique withfour-electrode cell, respectively. Detailed measurement, calibration,and calculation methods can be reviewed in our previous paper.
+18
+Two or three series of measurement and calculation processes wererepeated for each solvent and solution and the mean was used as theﬁnal result.
+The self-di ﬀusion coe ﬃcient, D,a t T=298 K for the solvent
+molecules, lithium ions, and anions was estimated using pulsedgradient spin-echo (PGSE) NMR. In the present study, a sym-
+metrical micro sample tube (Shigemi, BMS-005J) was adopted to
+improve the accuracy of the measurement results. Other measure-ment and analysis conditions were explained in our previous
+paper.
+18Figure S2 shows an example of the spin-echo intensity
+proﬁle, in which good linearity proved a highly accurate measure-
+ment. The mean value of two measurements was adopted.
+2.3 Raman spectrum and13C-NMR
+A laser Raman microscope was used to investigate the mole
+fraction of EC solvating to Li+in the solution with the EC solvent
+only. Detailed measurement methods are described in our previous
+paper.18Some samples with melting points higher than room
+temperature were measured in the liquid phase by maintaining an
+overcooled state. Two measurements were performed for each
+sample, from which the mean value of the peak area fraction wasdetermined.
+13C-NMR spectra related to the carbonyl group of EC in the
+solvent and the electrolyte solution were measured at T=298 K
+using a 400 MHz spectrometer (JEOL, JMTC-400 /54/JJ) with a
+probe unit adjusted to the nuclide of13C (100 MHz) and a coaxial
+sample tube (Shigemi, SPT-404), where deuterated chloroform and
+the sample were sealed into an outer and an inner tube, respectively,to separate them from each other. All NMR spectra were referenced
+to tetramethylsilane. Some samples were measured under over-
+cooled conditions in the same manner as Raman spectroscopy. Themean of the two measurement results was adopted.
+3. Results and Discussion
+In the present study, the solvent composition x
+ECis deﬁned as the
+fraction of EC in the solvent (i.e., LiPF 6is excluded) as
+xEC/C17NEC
+NECþNPCð1Þ
+where NECand NPCare amount of substance of EC and PC,
+respectively. The monotonous increase in the system density, μ, with
+an increase in xECresults in a slight increase in the molarity from
+1.13 mol dm¹3atxEC=0 to 1.20 mol dm¹3atxEC=0.663 for the
+electrolyte solution with the binary solvent as shown in Table S1.
+3.1 Viscosity
+Figure 1shows the viscosity, ©, of the solvent and that of the1.0 mol kg¹1LiPF 6solution at T=298 K. Even when a fraction of
+PC was substituted by EC, the solvent indicated almost the sameviscosity regardless of x
+ECat each measurement temperature (see
+Table S2) despite the slightly di ﬀerent experimental viscosities
+between pure EC and pure PC, ©=1.88 and 1.70 mPa s at T=
+313 K, respectively. We speculated that the slightly higher viscosity
+of pure EC was due to the interaction between the EC molecules
+with higher ﬂatness, which diminished by mixing with PC, resulting
+in each solvent molecule exhibiting the same contribution to theviscosity. Dissolving LiPF
+6to the solvent increased the viscosity by
+4.0–4.3 times and caused the ©of the solution to exhibit a slight
+downward trend as xECincreased; this is discussed together with
+diﬀusion coe ﬃcient in 3.3. The temperature dependence of the
+viscosity and conductivity of liquids follows the empirical Vogel –
+Tammann –Fulcher (VTF) equation rather than the Arrhenius
+equation, which also applies to the solvent and solution dealt in
+the present study. However, a regression analysis using the VTF
+relation with high ﬂexibility showed similar and minute errors from
+multiple parameter sets because of the limited temperature range of
+the present study. This implies a high arbitrariness of the VTF
+optimization for our experimental results, whereas the deviationfrom the Arrhenius relation was not obvious. Therefore, the apparentactivation energy associated with viscosity, E
+a©, over the temperature
+range of 288 –328 K, was calculated by considering ﬂuidity, 1 /©,a s
+a simple thermal activation process based on the Arrhenius relation,i.e.,
+ln1
+©/C18/C19
+¼/C0E©
+a
+RTþC; ð2Þ
+where Ris the gas constant, Tthe absolute temperature, and Ca
+constant. As shown in Fig. S3, the Ea©of the solvent and solution
+were 15.8 «0.5 and 22.2 «0.2 kJ mol¹1, respectively, which were
+almost constant regardless of xEC, i.e., replacing EC to PC did not
+aﬀect the ﬂow mechanism. This result supports our conjecture that
+EC behaves similarly as PC against viscosity, at least in the binarysolvent system.
+3.2 Ionic conductivity
+Figure 2plots the speci ﬁc conductivity, ·, and molar conductiv-
+ity,$(=·/C, where Cis the molarity) at T=298 K, which
+increase monotonically with the increase in x
+EC. The rate of increase
+of·is higher than that of decrease of the ©(see Tables S2 and S3). It
+is casually and often assumed that the high /low conductivity is due
+to the low /high viscosity. Certainly, ·has negative correlation with
+the©, which is never dominant, because both parameters should be024681012
+0 0.2 0.4 0.6 0.8η/ mPa s
+xECSolution
+Solvent
+Figure 1. Viscosity, ©,o fE C +PC binary solvent and 1 mol kg¹1
+LiPF 6solution at T=298 K.Electrochemistry ,89(5) , 439 –446 (2021)
+440
+associated with fundamental phenomena such as inter –ionic
+interactions. The trend of ionic conductivity with respect to xECis
+explained in terms of di ﬀusion coe ﬃcient in 3.3. The apparent
+activation energy associated with conductivity, Ea·, over the
+investigated temperature range was calculated using the Arrhenius
+relation, as follows:
+ln·¼E·
+a
+RTþC: ð3Þ
+Similar to the case of viscosity, Ea·remained almost unchanged
+across the measured xECrange as shown in Fig. S4, i.e., replacing
+EC with PC did not a ﬀect the mechanism of ion conduction.
+Incidentally, even when lithium bis(tri ﬂuoromethanesulfonyl)amide
+was used as a lithium salt, the speci ﬁc conductivity indicated the
+same tendency as the LiPF 6system, although the absolute values
+were di ﬀerent (see Fig. S5).
+3.3 Di ﬀusion coe ﬃcient
+Figure 3plots the di ﬀusion coe ﬃcient, D, of all species listed in
+Table S4 in both the solvent and electrolyte solution determined by
+PGSE-NMR. In the present study, we obtained DPC=5.4©10¹10
+m2s¹1atT=298 K in pure PC, which is reasonable compared with
+DPC=5.8©10¹10m2s¹1atT=303 K reported by Hayamizu
+et al.2Therefore, our Dvalue can be regarded as su ﬃciently
+accurate. In the solvent, DECandDPCwere constant within an error
+range across all xEC, which coincides the almost constant ©shown in
+Fig. 1. As explained in 3.1, pure EC has a higher viscosity than pure
+PC, which may make one assume that EC di ﬀuse slower than PC
+also in the binary solvent. However, the order of Dbecomes
+DEC>D PC: ð4Þ
+which is probably associated with the molecular size. When LiPF 6is
+added, the Dof the solvent is decreased signi ﬁcantly because of the
+solvation of Li+and the rough inverse correlation with the increase
+in viscosity. Because the contributions of EC and PC to solvation
+are the same as mentioned in 3.5.2, the order shown in Eq. (4)is maintained also in the solution. For all species, Dincreases
+marginally as x
+ECincreases, which is presumably caused by the
+slight decrease in ©. Following EC and PC, PF 6¹diﬀuses much
+faster than Li+, i.e., the order of Din the solution is
+DEC>D PC>D PF6>D Li: ð5Þ
+This is maintained throughout the measured xECrange and does not
+coincide with the order of van der Waals radius of the constituents
+calculated in 3.4, as shown in Table 1; furthermore, it re ﬂects the
+Stokes radius discussed in 3.6.The Nernst –Einstein equation relates the di ﬀusion coe ﬃcient of
+charge carriers, D«, to a hypothetical molar conductivity, $NE,a s
+follows:
+/C3NE¼F2
+RTðDþþD/C0Þ; ð6Þ
+where Fis Faraday ’s constant, Rthe gas constant, and Tthe absolute
+temperature. The molar conductivity of an electrolyte solutionwould hypothetically be $
+NEwhen the charge carriers move
+independently without interacting with each other. The real molar
+conductivity, $, listed in Table S3 is less than $NEin general, which
+is usually explained by the negative contribution from the positive
+velocity cross-correlation between cation and anion; this is typically
+known as “ion pairing ”. Therefore, the ratio, $/$NE, can be
+regarded as the apparent dissociation degree of the salt in the
+solution. As shown in Fig. 4, the constant $/$NE=0.68«0.01
+across the measured xECrange, which implies the same dielectrically
+shielding e ﬀect of EC and PC between Li+and PF 6¹, despite theσ
+Λ
+45678
+0 0.2 0.4 0.6 0.8σ/ mS cm−1or  Λ/ S cm2mol−1
+xEC
+Figure 2. Speciﬁc conductivity, ·, and molar conductivity, $,o f
+1 mol kg¹1LiPF 6dissolved in EC +PC binary solvent at T=298 K.3.04.05.06.07.08.0
+0 0.2 0.4 0.6 0.8Dα/ 10−10m2s−1
+xECα(a)
+(b)EC
+PC
+α
+00.51.01.52.0
+0 0.2 0.4 0.6 0.8Dα/ 10−10m2s−1
+xECEC
+PC
+Li+
+PF6
+Figure 3. Self-di ﬀusion coe ﬃcient, DA, determined by PGSE-
+NMR of constituent species of electrolyte solution, A=Li, PF 6, EC,
+and PC at T=298 K. (a) EC +PC binary solvent and (b) 1 mol kg¹1
+LiPF 6solution.
+Table 1. Van der Waals radius, rvdW, A, and volume, VvdW, A,o f
+species comprising electrolyte solutions.
+A rvdW, A/¡ VvdW, A/¡3
+Lia0.76 1.84
+PF6b2.54 68.8
+ECb2.58 71.8
+PCb2.76 87.8
+acalculated from crystallographic data by Ue.26
+bcalculated using Eqs. (9) and (10) presented herein.Electrochemistry ,89(5) , 439 –446 (2021)
+441
+former and latter having di ﬀerent dielectric constants, i.e., ¾r=89.8
+and 61.4 at T=313 K, respectively.25Hayamizu et al. reported
+similar data (but not identical) which show that cyclic carbonates or
+cyclic esters with ¾r>30 can dissociate a lithium salt su ﬃciently.2
+AsxECincreased, $monotonically increased as shown in Fig. 2,
+of which the variation rate almost matches that of the sum total,
+DLi+DPF6; in other words, the ionic conductivity of the solution
+with the binary solvent of EC and PC is dominated by the Dof the
+charge carriers only except for the changes in molarity, 1.13 –
+1.20 mol dm¹3. This result is often obtained for in systems where
+$/$NEbarely changes with the solvent composition, e.g., electro-
+lyte solutions comprising a salt that easily dissociates and high
+dielectric constant solvents. As shown in Table S5 and Fig. S5, the
+·of the LiTFSA system and that of the LiPF 6system exhibit similar
+trends; this implies that the former is also dominated only by the D
+of the ions. However, these results do not imply that the Nernst –
+Einstein relation may hold at concentrations exceeding 1.0mol dm
+¹3, because the relation does not include the concept of
+dissociation degree.
+3.4 Van der Waals radius and packing factor
+The system volume per mole of species that compose the
+electrolyte solution, Vm,sys, is expressed as
+Vm,sys¼MAve
+μ; ð7Þ
+where μis the experimentally measured density (see Table S6) and
+MAveis the average molar mass de ﬁned as
+MAve/C17X
+¡N¡M¡; ð8Þ
+where NAis the molar number, MAthe molar mass of the species and
+A=Li, PF 6, EC, or PC. The van der Waals volume, VvdW, of the
+species composed of multi-atoms (PF 6¹, EC, and PC) was calculated
+using the following equation suggested by Zhao et al.:26
+VvdW;¡¼X
+atomVvdW,atom /C05:92NB/C014:7RA/C03:8RNR;ð9Þ
+where NB,RA, and RNRare the number of bonds that are not
+classiﬁed by the bond order, aromatic ring and nonaromatic ring,
+respectively; VvdW,atom is the atomic volume calculated from the
+mean van der Waals radius of atoms provided by Bondi.27When a
+molecule is assumed to be a sphere, the van der Waals radius, rvdW,
+is calculated as follows:VvdW;¡¼4
+3³/C1rvdW;¡3: ð10Þ
+For Li+, we adopted rvdW,Li=0.76¡, which was calculated from
+crystallographic data by Ue,28from which VvdW,Li=1.84¡3was
+calculated using Eq. (10). Table 1summarizes rvdW, Aand VvdW, A,
+which are discussed together with the Stokes radius in 3.6. Themolar van der Waals volume, V
+m,vdW , of the system was calculated
+as follows:
+Vm,vdW ¼NAX
+¡VvdW;¡N¡; ð11Þ
+where NAis the Avogadro constant, VvdW, Ais calculated using
+Eq. (9) or from Ref. 26, and A=Li, PF 6, EC, or PC. Because Vm,sys
+includes the free volume, the ratio, Vm,vdW/Vm,sys, means the packing
+factor, Fp, which is 0.63 –0.65 in both the solvent and electrolyte
+solution as displayed in Table S7, that is, the addition of ions shouldresult in strong interactions, while not tighten the system when the
+salt concentration is approximately 1.0 mol kg
+¹1.
+3.5 Coordination state of Li©
+3.5.1 Calibration line
+For an electrolyte solution based on a mixed solvent of EC and
+DMC investigated in our previous study, we could calculate the each
+solvation number by only Raman spectroscopy because the signals
+of EC and DMC were distinguished from each other.18However, the
+Raman spectrum of the EC +PC system could not be deconvoluted
+accurately because of the overlap of those signals. In such a case, a
+combination method involving13C-NMR proposed by Seo et al.,14
+where NMR and infrared spectroscopies were adopted for electro-lyte solutions with a single solvent, can be used e ﬀectively. In the
+present study, not only was Raman spectroscopy combined with
+13C-NMR, but the method they proposed is extended slightly to
+obtain the solvation number in the solution with the binary solvent.
+Figure 5shows the Raman spectrum around ¯=900 cm¹1of the
+1.0 mol kg¹1LiPF 6solution with only EC, where the Raman band
+labeled “F”corresponds to the EC molecule free from ions. The salt-
+concentration dependence of this band is shown in Fig. S6(a). When
+EC solvates to Li+, a fraction of the band “F”blue-shifts to the band
+labeled “S.”15Theﬁtting result obtained using the pseudo-Voigt
+function (see Eq. (S2)) segregated the signal into two peaks and
+yielded their areas, which is similar to the solutions with other saltconcentrations, i.e., 0.4, 0.6, and 0.8 mol kg
+¹1. By contrast, the band
+located around ¯=1450 cm¹1, labeled “I,”was insensitive to
+solvation (see Fig. S6(b)), of which the area was similarly obtained00.20.40.60.81.0
+0 0.2 0.4 0.6 0.8Λ/ΛNE
+xEC
+Figure 4. Degree of ionic dissociation, $/$NE.$NEwas
+calculated from di ﬀusion coe ﬃcient, D, of charge carriers based
+on Eq. (6) and $equals ·/C, where Crepresents molarity.
+F
+S
+Exp.
+Fitting
+Error
+870 890 910 930 I(a.u.)
+ν / cm−1
+Figure 5. Raman signal of EC deconvoluted by pseudo-Voigt
+function, which is example of 1 mol kg¹1LiPF 6dissolved in only
+EC. “F”and “S”represent EC free from Li+and solvating to Li+,
+respectively.Electrochemistry ,89(5) , 439 –446 (2021)
+442
+viaﬁtting. When converting the peak area into a mole fraction, the
+activity of Raman intensity (i.e., the change in the Raman scattering
+factor of each vibrational mode caused by the interaction with anion) should be considered. Although the activity is often calculated
+by computational methods,
+29–31we obtained the activity ratio of
+bands “S”and “F”experimentally in the present study. The peak
+area, Ab(b=F, S, or I as the band label), should be proportional to
+the number of EC molecules, Nb, which induced each labeled band;
+therefore, Nbis expressed as
+Nb¼Ab
+ab; ð12Þ
+where abis a constant proportional to the activity of the
+corresponding signal. Because the Raman band labeled “I”is
+insensitive to solvation, the number of total EC molecule, Ntotal, can
+be expressed as follows:
+Ntotal¼NI¼NFþNS: ð13Þ
+Substitution Eq. (12) into Eq. (13) yields
+AS
+AI¼/C0aS
+aF/C1AF
+AIþaS
+aI: ð14Þ
+Figure 6plots AS/AIagainst AF/AIbased on various salt concen-
+trations, where the activity ratio aS/aFis reﬂected the slope. The
+obtained ratio, aS/aF=1.05, is similar to that calculated using
+a computational method by Allen et al.,31thereby proving the
+signiﬁcance of experimentally determining the Raman activity ratio.
+Note that this method can be applied only when a convenient band
+(i.e., a band that is insensitive to solvation does not overlap withbands derived from other components and possesses a certainintensity) exists as an internal standard. The area of the peak
+deriving EC solvating to Li
++, labeled “S,”was converted into the
+mole fraction, fsolv,EC , which is summarized in Table S8 with other
+relevant numerical data.
+The13C-NMR spectra of EC dissolving LiPF 6with the
+concentration range of 0.4 –1.0 mol kg¹1and pure one is shown in
+Fig. 7where the13C resonance for the carbonyl group shifted as the
+LiPF 6concentration increased. Because the solvent solvating to Li+
+exchanges frequently and more rapidly than the time scale of NMR
+spectroscopy,32,33a single peak based on the weighted average of
+the free and solvating solvents is typically observed, that is, the
+diﬀerence between the peak positions of EC containing LiPF 6and
+pure one, ¦ppmEC, which is displayed in Table S9, should be
+proportional to the mole fraction of free or solvating EC. Figure 8
+plots the fsolv,EC vs.¦ppmECwith the various LiPF 6concentrationsand its linear optimization, of which good linearity enabled it to be
+used as a calibration line to estimate the mole fraction of EC
+solvating to Li+in the solution with the binary solvent.
+A calibration line for PC could not be prepared using the same
+procedure as that for EC. Commercially available PC is a racemic
+mixture of ( S)- and ( R)-isomers, each of which exist as multiple
+conformers ( cis+andcis¹), thereby complicating the deconvolution
+of the Raman spectrum. Hence, Allen et al. concluded that the
+average solvation numbers of (PC) n–LiX mixtures cannot be
+accurately determined from a Raman spectroscopic analysis.31
+Therefore, we used for another method to estimate the solvationnumber of PC in the solution with the binary solvent in the present
+study.
+3.5.2 Solvation number
+In the binary solvent system,
+13C-NMR analysis of the solvent
+without solute and the electrolyte solution was conducted (see
+Fig. S7), from which the obtained ¦ppmECdisplayed in Table S10
+was inversely converted into the mole fraction of EC solvating to
+Li+in the solution with binary solvent, fsolv,EC *, using the calibration
+line. The ¦value was used rather than the peak position such that
+the non-negligible peak shift, as shown in Fig. S7(a), caused by the
+interaction between the solvents can be eliminated. Combining
+fsolv,EC *with the solution composition yields the average solvation
+number, ns, of EC. To avoid a conceptual confusion regarding00.51.01.52.02.53.0
+3.5 4.0 4.5 5.0 5.5 6.0 6.5AS/AI
+AF/AI
+Figure 6. Raman peak area ratio, AS/AIvs.AF/AIfor various salt
+concentrations and its linear optimization of LiPF 6dissolved in EC.
+Slope re ﬂects Raman activity ratio, aS/aF, as in Eq. (14).m/mol kg−1
+156 157 158 159 I(a.u.)
+ppm (δ)0.0
+0.4
+0.6
+0.8
+1.0
+Figure 7.13C-NMR spectrum of pure EC and of that containing
+LiPF 6with various salt concentrations, 0.4, 0.6, 0.8 and 1.0
+mol kg¹1.
+y= 0.382 x− 0.05
+R² > 0.999
+00.10.20.30.4
+0.3 0.6 0.9 1.2fsolv,EC
+ΔppmEC
+Figure 8. Mole fraction of EC solvating to Li+,fsolv,EC , vs.
+diﬀerence in13C-NMR peak, ¦ppmEC, of EC containing LiPF 6with
+various concentrations and its linear optimization.Electrochemistry ,89(5) , 439 –446 (2021)
+443
+“solvation number, ”we remark that ns,A(A=EC, PC) in the present
+study is the “average ”solvation number in the sense of the total
+number of each solvent solvating to Li+divided by the total number
+of Li+.I faL i+that is completely released from an anion can be
+detected separately from ion pair, then the solvation number of Li+
+can be determined based on with the respective state. However, the
+instantaneous coordination state including PF 6¹is not mentioned in
+the present study, because we assume that the time required to
+exchange the solvent solvating to Li+is much shorter than the time
+scale of the ion transport in solution. Therefore, we discuss theaverage coordination state of Li
++including PF 6¹. Figure 9(a) shows
+ns,ECas a function of xEC, where a linear optimization through the
+origin yields the following equation:
+ns,EC¼3:78xECðR2>0:999Þ: ð15Þ
+Li+is often assumed to be coordinated by four species including
+both the solvent and anion. Based on this idea, PF 6¹accounts for the
+remaining 0.22 at xEC=1. Incidentally, the Raman signal around
+¯=740 cm¹1attributed to PF 6¹is hardly sensitive to Li+
+coordination and overlaps with the bands of EC and PC as shown
+in Fig. S6(c), from which the coordination state of PF 6¹cannot
+be evaluated. Because the apparent dissociation degree, $/$NE,
+calculated in 3.5, is constant and unrelated to xEC, we can also
+assume that ns,total is 3.78 regardless of xECin the solution with both
+EC and PC. Therefore, ns,PC, also shown in Fig. 9(a), was calculated
+as follows:
+ns,PC¼3:78/C0ns,EC: ð16Þ
+The solution composition and ns,PCyield the mole fraction of
+solvating PC, fsolv,PC *, which is displayed in Table S11 with fsolv,EC *.The slight decrease in these values with increase in xECwas
+insigni ﬁcant, because Nsolvent/NLiincreased slightly (see Table S1).
+Both fsolv,EC *andfsolv,PC *can be interpreted as the contribution of
+solvent molecules to the solvation in the solution; therefore, the ratio
+PEC=PC/C17fsolv,EC*
+fsolv,PC*ð17Þ
+can be termed as the “EC-preference ”, which is synonymous with
+our de ﬁnition in a previous study,18indicating the quantitative EC
+selectivity over PC in the solvation shell of Li+. The constant
+PEC/PC=1.00«0.03 across the measured xECrange was obtained
+as shown in Fig. 9(b). Matsuda et al. reported that the major cluster
+detected by the electrospray-ionization mass spectroscopy (ESI –
+MS) from a LiClO 4solution of EC +PC solvent diluted with
+methanol was [Li(PC) 2]+, whose intensity was approximately twice
+higher than that of [Li(EC) 2]+; furthermore, they concluded that the
+order of preference solvating to Li+was PC >EC.17ESI–MS is an
+analysis method with a direction to remove solvent from solvated
+Li+under a vacuum condition, and their results coincided with a
+study pertaining to desolvation energy.34By contrast, our analysis
+implies that the solvation ability of EC to Li+are quite similar to
+that of PC in the solution.
+3.5.3 Static radius of coordinated-Li©
+The rvdWandVvdWof coordinated-Li+(hereinafter referred to as
+#Li), which are displayed in Table S12(a), were roughly estimated
+using the average coordination number of the solvents (i.e., ns,A) and
+PF6¹, as follows:
+4
+3³/C1rvdW,#Li3¼VvdW,#Li
+¼VvdW,Li þns,ECVvdW,EC þns,PCVvdW,PC
+þ0:22VvdW,PF6 ð18Þ
+where VvdW, Awas calculated as presented in 3.4. Incidentally, the
+rvdW,#Liand the VvdW,#Liwere almost unchanged even when the
+coordination number of PF 6¹was 0.32 based on $/$NEin 3.3, and
+the results are displayed in Table S12(b). The radius taking intoaccount the free volume, r
+0,#Li, which is displayed in Table S13, can
+be estimated as
+r0,#Li¼rvdW,#LiﬃﬃﬃﬃﬃFp3p ; ð19Þ
+where Fpis the packing factor, as calculated in 3.4. Another method
+using the system volume per mole of solvent (see Fig. S8) based onthe measured densities of the solvent and solution can also yield
+r
+0,#Li, which coincides with the value estimated using Eq. (19), the
+details of which are described in Supporting Information S8 .
+3.6 Stokes radius
+We previously showed that the Stokes –Einstein relation, which is
+derived from the Brownian motion of colloidal particles, still holds
+eﬀectively when quantitatively discussing the transport phenomena
+of microspecies such as molecules and ions.18In the present study,
+we estimated the hydrodynamic Stokes radius, rSt,A, of species A
+using the following equation:
+rSt;¡¼kT
+c³©D¡; ð20Þ
+where kis the Boltzmann constant, Tthe absolute temperature, cthe
+shape factor, ©the viscosity of the solution, and DAthe di ﬀusion
+coeﬃcient of A. One should determine ccarefully and logically
+because rStcan assume any value depending on c. Adopting a
+simple notion of the volume of a molecule, Edward producedempirical cfor various neutral molecules. According to Edward ’s
+method, the cof molecules, whose molecular weight is similar to
+that of EC or PC, roughly ranges from 3 to 4.
+35Collings et al.
+proposed c=3.61 and 3.79 for benzene and carbon tetrachloride,00.51.01.52.0
+0 0.2 0.4 0.6 0.8PEC/PC
+xEC(a)
+(b)α
+y= 3.78 x
+R² > 0.999
+01234
+0 0.2 0.4 0.6 0.8ns,α
+xECEC
+PC
+Figure 9. (a) Average solvation number of solvent molecules,
+ns,EC and ns,PC; the former is determined by13C-NMR and
+calibration line in Fig. 8, and the latter is estimated using
+Eq. (16). (b) EC-preference, PEC/PC,d eﬁned in Eq. (17).Electrochemistry ,89(5) , 439 –446 (2021)
+444
+respectively, based on their collision radii.36Hayamizu et al.
+suggested c=3.2 and 3.3 for C-butyrolactone and PC, respectively,
+under the assumption that the rStof a solvent without a solute is
+equal to the van der Waals radius, rvdW,2whereas they often used the
+ratio of rStof the ions to the solvent to eliminate the ambiguity in c.
+In the present study, we dare to adopt a speci ﬁccto quantitatively
+understand the atmosphere dragged by ions. In the electrolyte
+solution, solvents interacted signi ﬁcantly with ions (particularly
+Li+), that is, rSt²rvdWshould be satis ﬁed for EC and PC, which
+was achieved when c¯3.05. Figure 10(a) shows the logically
+minimized rStlisted in Table S14, i.e., when c=3.05 which is
+consistent with previous studies. As xECincreased, rSt,Lidecreased
+because PC in the solvation shell was gradually replaced by EC with
+slight smaller size. The apparent dissociation degree, $/$NE, was
+constant regardless of xEC, that is, a certain amount of PF 6¹always
+coordinated with Li+in the solution with the binary solvent. Hence,
+rSt,PF6 also exhibited a slight downward trend as xECincreased, with
+a decrease in rSt,Li. By contrast, rSt,EC and rSt,PC hardly changes
+regardless of xEC. One may think that EC and PC, of which a
+fraction bounds Li+, should exhibit the same trend as PF 6¹forrSt,
+which appeared to be canceled by the decrease in their contributionto solvation, f
+solv,EC *andfsolv,PC *,a sxECincreased (see Table S10).
+The order in either electrolyte was as follows:
+rSt,Li>r St,PF6 >r St,PC>r St,EC; ð21Þ
+where rSt,Liis signi ﬁcantly larger than the other rSt,Abecause Li+is
+coordinated by multiple species. The value of cdid not a ﬀect the
+discussion up to this point.The meaning of the hydrodynamic radius, rSt,Li, can be under-
+stood by comparison with the static radii, that is, the van der Waals
+radius, rvdW,#Li, obtained using Eq. (18) or the radius taking into
+account the free volume, r0,#Li, estimated by Eq. (19). Assuming that
+Li+diﬀuses with only the countable coordinated species presented
+in 3.5.2, rSt,Lishould be similar to r0,#LiorrvdW,#LiifrSt,Liindicates
+the region including or excluding the free volume, respectively.However, r
+St,Liobviously larger than r0,#LiandrvdW,#Lias shown in
+Fig. 10(b), where the ratios, rSt,Li/rvdW,#Liand rSt,Li/r0,#Li, are
+approximately 1.4 and 1.2, respectively. The former indicates thatalmost all species in the solution have some type of interaction with
+Li
++, whereas the latter suggests that Li+dragged roughly seven
+molecules in the solution, which coincides with the opinion of Bogleet al.
+13who investigated the Li+solvation environment using17O-
+NMR and stated that the Li+primary solvation sheath can
+accommodate typically three to four molecules, whereas two tofour molecules can still maintain a weaker interaction with Li
++by
+being in its secondary solvation sheath. The either results suggest
+that Li+diﬀuses while dragging a region including the outer shell,
+which is much larger than the spectroscopically observed staticcoordination shell. A constant ratio of each radius is maintained
+regardless of x
+EC, namely, ns,PC, which implies that the steric
+hindrance of methyl group of PC does not drag additional moleculesthat belong to the outer shell. The $/$
+NEindicates that
+approximately 30 %of PF 6¹formed ion pairs with Li+, that is,
+the contribution of PF 6¹coordinated to Li+did not much di ﬀerent
+that of EC or PC. Assuming that PF 6¹is hardly solvated, the order
+rvdW,EC or PC >rvdW,PF6 , should re ﬂect in the Stokes radius. Never-
+theless, rSt,PF6 clearly exceeds rSt,EC andrSt,PCas shown in Eq. (21),
+which implies that PF 6¹has a loosely bounded atmosphere, similar
+to the outer shell of Li+.
+4. Conclusions
+We experimentally measured a series of transport properties, i.e.,
+the viscosity, ionic conductivity, and di ﬀusion coe ﬃcient, of
+EC+PC binary solvents with compositions of 0 ¯xEC¯0.663
+and 1 mol kg¹1LiPF 6solutions with the binary solvents. Further-
+more, we performed Raman spectroscopy and13C-NMR to estimate
+the quantity of species coordinated to Li+in the solution. The
+experimental insights obtained in this study are summarized as
+follows.
+The average number of EC and PC solvating to Li+was simply
+proportional to the solvent composition, that is, the preference of EC
+in the Li+solvation shell was similar to that of PC. Replacing EC
+with PC did not a ﬀect the conduction and ﬂow mechanisms; this
+suggests that EC and PC behaved similarly in the electrolyte with
+their binary solvent. The ratio of the hypothetical molar conductiv-
+ity, when the charge carriers were assumed to move independently,and the real one indicated that the apparent ionic dissociation degree
+was constant regardless of x
+EC, which implies that EC and PC
+exhibited the same dielectric shielding e ﬀect despite their di ﬀerent
+dielectric constants. Therefore, the molar conductivity of thesolution with the EC +PC binary solvent was dominated only by
+the di ﬀusion coe ﬃcient of charge carriers and hence increased
+monotonically as x
+ECincreased. A comparison of the hydrodynamic
+Stokes radius of Li+to the static radii of coordinated-Li+suggests
+that Li+diﬀuses while dragging not only a coordination shell that is
+directly detected by spectroscopies but also an outer shell that bindsloosely to Li
++.
+The insights into the detailed transport properties obtained from
+the present study are presumably common among highly dissociativelithium salts, which provides some important perspectives regarding
+the appropriate electrolyte solution design when linear carbonates
+must be avoided because of their poor chemical or electrochemicalcompatibility with electrode materials in future lithium batteries.234567
+0 0.2 0.4 0.6 0.8r/ Å
+xEC(a)
+(b)α
+EC
+PCLi+
+PF6
+234567
+0 0.2 0.4 0.6 0.8rSt,α/ Å
+xEC
+rSt,Li
+r0,#Li
+rvdW,#Li
+Figure 10. (a) Stokes radius, rSt,A, of constituent species, A=Li,
+PF6, EC, and PC in the solution calculated from di ﬀusion
+coeﬃcient, DA, and solution viscosity, ©, based on Eq. (20), where
+shape factor was set as c=3.05. (b) Comparison of rSt,Li to
+van der Waals radius, rvdW,#Li, calculated using Eq. (18) or radius
+taking into account free volume, r0,#Li, estimated using Eq. (19).Electrochemistry ,89(5) , 439 –446 (2021)
+445
+Acknowledgment
+A part of the present study was ﬁnancially supported by the New
+Energy and Industrial Technology Development Organization
+(NEDO) under RISING2 project (JPNP16001), Japan. We thank
+professor M. Kunimoto of WASEDA University for his kind advicein interpretation of the Raman spectra.
+Data Availability Statement
+The data that support the ﬁndings of this study are openly
+available under the terms of the designated Creative Commons
+License in J-STAGE Data at https://doi.org/10.50892/data.electrochemistry.14986623.
+References
+1. K. Xu, Chem. Rev. ,104, 4303 (2004).
+2. K. Hayamizu, Y. Aihara, S. Arai, and C. Garcia-Martinez, J. Phys. Chem. B ,103,
+519 (1999).
+3. K. Hayamizu, Electrochemistry ,71, 1052 (2003).
+4. K. Hayamizu, J. Chem. Eng. Data ,57, 2012 (2012).
+5. S. K. Jeong, M. Inaba, Y. Iriyama, T. Abe, and Z. Ogumi, Electrochim. Acta ,47,
+1975 (2002).
+6. T. Abe, H. Fukuda, Y. Iriyama, and Z. Ogumi, J. Electrochem. Soc. ,151, A1120
+(2004).
+7. K. Xu, Y. F. Lam, S. S. Zhang, T. R. Jow, and T. B. Curtis, J. Phys. Chem. C ,111,
+7411 (2007).
+8. K. Xu, J. Electrochem. Soc. ,154, A162 (2007).
+9. K. Xu, A. v. Cresce, and U. Lee, Langmuir ,26, 11538 (2010).
+10. M. Nie, D. P. Abraham, D. M. Seo, Y. Chen, A. Bose, and B. L. Lucht, J. Phys.
+Chem. C ,117, 25381 (2013).
+11. A. von Cresce and K. Xu, Electrochem. Solid-State Lett. ,14, A154 (2011).
+12. L. Yang, A. Xiao, and B. L. Lucht, J. Mol. Liq. ,154, 131 (2010).13. X. Bogle, R. Vazquez, S. Greenbaum, A. v. Cresce, and K. Xu, J. Phys. Chem.
+Lett.,4, 1664 (2013).
+14. D. M. Seo, S. Reininger, M. Kutcher, K. Redmond, W. B. Euler, and B. L. Lucht,
+J. Phys. Chem. C ,119, 14038 (2015).
+15. M. Morita, Y. Asai, N. Yoshimoto, and M. Ishikawa, J. Chem. Soc., Faraday
+Trans. ,94, 3451 (1998).
+16. C. M. Burba and R. Frech, J. Phys. Chem. B ,109, 15161 (2005).
+17. Y. Matsuda, T. Fukushima, H. Hashimoto, and R. Arakawa, J. Electrochem. Soc. ,
+149, A1045 (2002).
+18. S. Uchida and T. Kiyobayashi, Phys. Chem. Chem. Phys. ,23, 10875 (2021).
+19. F. Ding, W. Xu, X. Chen, J. Zhang, M. H. Engelhard, Y. Zhang, B. R. Johnson,
+J. V. Crum, T. A. Blake, X. Liu, and J.-G. Zhang, J. Electrochem. Soc. ,160,
+A1894 (2013).
+20. Y. Zhang, Y. Zhong, Z. Wu, B. Wang, S. Liang, and H. Wang, Angew. Chem., Int.
+Ed.,59, 7797 (2020).
+21. H. Lee, D. J. Lee, Y.-J. Kim, J.-K. Park, and H.-T. Kim, J. Power Sources ,284,
+103 (2015).
+22. Y. Shimizu and K. Kanamura, J. Electrochem. Soc. ,166, A754 (2019).
+23. H. Senoh, K. Matsui, M. Shikano, T. Okumura, H. Kiuchi, K. Shimoda, K.
+Yamanaka, T. Ohta, T. Fukunaga, H. Sakaebe, and E. Matsubara, ACS Appl.
+Mater. Interfaces ,11, 30959 (2019).
+24. A. Yano, K. Yoshii, T. Takeuchi, and H. Sakaebe, Electrochemistry ,89, 167
+(2021).
+25. R. Payne and I. E. Theodorou, J. Phys. Chem. ,76, 2892 (1972).
+26. Y. H. Zhao, M. H. Abraham, and A. M. Zissimos, J. Org. Chem. ,68, 7368 (2003).
+27. A. Bondi, J. Phys. Chem. ,68, 441 (1964).
+28. M. Ue, J. Electrochem. Soc. ,141, 3336 (1994).
+29. O. Borodin and G. D. Smith, J. Phys. Chem. B ,113, 1763 (2009).
+30. O. Borodin, M. Olguin, P. Ganesh, P. R. C. Kent, J. L. Allen, and W. A.
+Henderson, Phys. Chem. Chem. Phys. ,18, 164 (2016).
+31. J. L. Allen, O. Borodin, D. M. Seo, and W. A. Henderson, J. Power Sources ,267,
+821 (2014).
+32. B. L. Lucht and D. B. Collum, J. Am. Chem. Soc. ,117, 9863 (1995).
+33. B. L. Lucht and D. B. Collum, J. Am. Chem. Soc. ,116, 6009 (1994).
+34. M. Okoshi, Y. Yamada, A. Yamada, and H. Nakai, J. Electrochem. Soc. ,160,
+A2160 (2013).
+35. J. T. Edward, J. Chem. Educ. ,47, 261 (1970).
+36. A. F. Collings and R. Mills, J. Chem. Soc., Faraday Trans. ,66, 2761 (1970).Electrochemistry ,89(5) , 439 –446 (2021)
+446

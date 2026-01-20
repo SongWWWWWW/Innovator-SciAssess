@@ -1,0 +1,887 @@
+Prodrug strategies to overcome poor water solubility☆
+Valentino J. Stella⁎, Kwame W. Nti-Addae
+Department of Pharmaceutical Chemistry, The University of Kansas, Lawrence, Kansas 66047, USA
+Received 6 March 2007; accepted 10 May 2007
+Available online 29 May 2007
+Abstract
+Drug design in recent years has attempted to explore new chemical spaces resulting in more complex, larger molecular weight molecules, often
+with limited water solubility. To deliver molecules with these properties, pharmaceutical scientists have explored many different techniques. An
+older but time-tested strategy is the design of bioreversible, more water-soluble derivatives of the problematic molecule, or prodrugs. This revie w
+explores the use of prodrugs to effect improved oral and parenteral delivery of poorly water-soluble problematic drugs, using both marketed aswell as investigational prodrugs as examples. Prodrug interventions should be considered early in the drug discovery paradigm rather than as a
+technique of last resort. Their importance is supported by the increasing percentage of approved new drug entities that are, in fact, prodrugs.
+© 2007 Elsevier B.V. All rights reserved.
+Keywords: Prodrug; Solubility; Novel strategy; Phosphates; Ionizable and non-ionizable promoeities; Bioreversible; Parenteral; Oral delivery
+Contents
+1. Introduction —why prodrugs? .................................................... 6 7 7
+2. Structure/solubility relationships and solubility manipulation through prodrugs ........................... 6 7 8
+3. Oral drug delivery of poorly water-soluble compounds ....................................... 6 7 9
+3.1. Enhanced water solubility for enhanced oral drug delivery via the addition of polar functionalities ............. 6 7 9
+3.2. Decreased crystal packing and enhanced oral availability, the role of the GI tract contents ................. 6 8 2
+4. Parenteral drug delivery ....................................................... 6 8 6
+4.1. Enhanced water solubility via the addition of polar functionalities . . ............................ 6 8 7
+4.2. Formulation challenges .................................................... 6 8 8
+4.3. Bortezomib (Velcade®), a novel example ........................................... 6 8 9
+5. What have you done for me lately? ................................................. 6 8 9
+6. Why the occasional failures? ..................................................... 6 8 9
+7. Conclusion .............................................................. 6 9 0
+Acknowledgments ............................................................. 6 9 0
+References ................................................................. 6 9 0
+1. Introduction —why prodrugs?
+The use of a prodrug strategy as a chemical/biochemical
+approach to overcome various barriers which can hinder drugdelivery, including solubility, is the subject of two new books
+and some recent reviews [1–4]. The focus of this paper is the
+use of prodrugs to overcome poor water solubility, not only of
+already marketed drugs with solubility limitations, but more
+important, how the prodrug strategy should become an integralpart of the drug design paradigm.
+Why prodrugs now, when the concept has been around for
+many years? One main reason is the recent slump in the numberof drugs approved by worldwide regulatory agencies. This, in
+Advanced Drug Delivery Reviews 59 (2007) 677 –694
+www.elsevier.com/locate/addr
+☆This review is part of the Advanced Drug Delivery Reviews theme issue on
+“Drug solubility: How to measure it, how to improve it ”.
+⁎Corresponding author. Fax: +1 785 864 5736.
+E-mail address: stella@ku.edu (V.J. Stella).
+0169-409X/$ - see front matter © 2007 Elsevier B.V. All rights reserved.
+doi:10.1016/j.addr.2007.05.013
+turn, can be attributed to changes in drug candidate identifica-
+tion methodologies implemented years earlier, the conser-vative nature of the pharmaceutical industry, and ever tougherregulatory and safety standards. Because of new highthroughput receptor based screens/assays (HTS) initiated inthe late 1980s and the use of combinatorial chemistry ap-proaches to drug design, many drug candidates during this erahad pharmacokinetic/pharmacodynamic and physical/chemical
+properties that limited their chance of being developed into
+pharmaceutical products. In a recent series of edited books [5,6]
+these issues were discussed in great detail. During the mid-to late-1990s, the introduction of HTS for pharmaceuticalproperties, such as solubility, stability and metabolic stabilityand cellular permeability led to better identified molecules thatwere more likely to be “developable ”. Data mining exercises
+such as those published by Lipinski and co-workers [7–9]
+supported the need to design drugs with delivery in mind.
+While one can be critical of our drug design colleagues for
+some of the current failures, those currently responsible for new
+drug design strategies have embraced the need for studies thatidentify early, drug candidates with greater chance for successbecause of good physicochemical and ADME properties. Onthe other hand, it can be argued that because we ignored someof this for a period, we did begin to explore chemical space thatwe may not have gone to if we only looked for molecules withdesirable delivery properties.
+Solubility has been identified as a critical parameter and one
+amenable to manipulation via a prodrug strategy [1–4,10–13].
+The previous chapters in this ADDR issue have identifiedstructural elements that contribute to poor water solubilitymainly where it affects the oral delivery of drug molecules, andsome of the formulation approaches that can be used toovercome solubility limitations. These formulation strategiescan often perform very well for low-dose potent molecules and
+for molecules whose solubility is just below that needed for
+delivery. Does that mean that we should not explore moleculeswith more severe solubility limitations as drug candidates? Atsome limit, the answer is yes. That limit may be when the free orunbound drug concentration in plasma is below that whichcould be achieved due to solubility limitations i.e., the highestconcentration of free, unbound drug in plasma must be itssolubility, and more realistically, some fraction of that value.
+However, provided one is not too close to this limitation, onecan manipulate drug solubility for delivery purposes through the
+use of a prodrug strategy.
+The benefits of the prodrug strategy are most often illustrated
+byScheme 1 below. For the purposes of this paper, the barrier to
+drug delivery is solubility.
+2. Structure/solubility relationships and solubility
+manipulation through prodrugs
+In the course of consulting to the pharmaceutical industry
+for over 30 years (V.S.), the proposal of molecules with limited
+water solubility as drug candidates has been observed repeat-edly. Some of these molecules performed poorly, as expected,while others performed better than expected based on theirsolubility characteristics. Over the years, some general trendshave become clear:
+First, and obvious, the larger the dose the bigger is the
+delivery challenge. This applies even to drugs displaying
+moderately low, as opposed to extremely low solubility [14].
+Second, drugs with high melting points and crystallinity thatdisplay poor water and lipid solubility (lipid solubility heremeaning solubility in relatively non-polar organic solvents,not in hot DMSO) have a higher probability of being the“bad actors ”. These are the so-called “brick dust ”molecules.
+Third, drugs with low melting points that display poor water
+solubility but high lipid solubility often perform better,
+orally, than expected. The reason for this is now obvious, thecontent of the gastrointestinal tract is conducive to dissolvingsuch molecules because they have properties not unlikemany fatty food components that are dispersed and dissolvedby the presence of bile acids and lecithin mixed micelles inthe GIT [15–17]. These drug molecules are often referred to
+as“grease ball ”molecules.
+Fourth, solubility is often assumed to be the etiology of
+poor oral performance when in fact, in many cases, poorwater solubility masks poor permeability characteristics e.g.because the drug is an efflux candidate, or lacks oralbioavailability due to presystemic metabolism.
+A way to illustrate points two and three above is to refer
+to the Scheme 2 , a variation of one suggested earlier by
+Hildebrand and Scott [18].
+Scheme 1. An illustration of the prodrug concept.678 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+As illustrated in Scheme 2 , high crystal packing energy
+requires a lot of free energy to free a molecule from its crystal
+(step 1 ) and that has to be compensated for by the release of
+solvation energy in step 3 .Step 2 illustrates that the bigger the
+molecule, the larger the cavity required in the solvent and thus,for a solvent like water, the more hydrogen bonds need to bebroken. For molecules that do not have high crystal packingenergy, such as low melting solids and oils, water solubilitylimitations are usually due to poor interactions with the solvent,
+water.
+3. Oral drug delivery of poorly water-soluble compounds
+How does this discussion relate to prodrug design to effect
+better delivery of poorly water-soluble molecules? First, weneed to make the assumption, often not validated in the earlyphases of a drug discovery effort, that solubility is the major
+culprit affecting poor performance. Next, we believe that it is
+helpful to identify the etiology of the poor solubility. Is themolecule one that displays high crystallinity, a “brick dust ”
+molecule, or is it a low melting or “grease ball ”molecule?
+Obviously, a continuum exists, with most molecules not fittingeither extreme. If the molecule has the characteristics of a“grease ball ”molecule and usual formulation approaches
+do not work, solubility enhancement through the use of apolar promoiety may prove useful, as shown in the followingexamples. If one has a “brick dust ”molecule a polar promoiety
+may work, as might strategies that disrupt the intermolecularinteractions that led to the high crystallinity (see Section 3.2).
+3.1. Enhanced water solubility for enhanced oral drug delivery
+via the addition of polar functionalities
+Conventional wisdom dictates that placing a polar functional
+group in the structure of a molecule with limited aqueoussolubility should enhance solubility. In the case of a prodrug,that functionality would have to be removed/modified, eitherchemically or enzymatically, to regenerate the parent drug.There are surprisingly few examples of commercially approved
+prodrugs that were designed to enhance water solubility for
+improved oral delivery; parenteral delivery examples will beconsidered in Section 4.
+Placing a non-ionizable functionality in the structure may
+meet the solubility enhancing goal if improved solvationcompensates for any increase in intermolecular interactionsoccur in the crystal. An excellent example of a non-ionizablegroup used to effect better oral delivery is the drug sulindac as a
+more water-soluble delivery form of its sulfide metabolite,
+which is an effective NSAID [19]. The sulfoxide group is more
+polar, and therefore has better interaction with the solvent thanthe reduced sulfide. This example is illustrated in Scheme 3 .
+Sulindac is also said to be less locally irritating because it is apoorer inhibitor of prostaglandin synthetase activity [19]. The
+reversible metabolic reduction/oxidation seen with sulindac isan interesting prodrug example whose characteristics are not
+shared by many other examples. Note, however, that the drug
+albendazole ( Scheme 3 ) is also reversibly metabolized to its
+sulfoxide. Here the albendazole sulfoxide is not only the moreactive component but is much more water-soluble [20]. That is,
+the innovators in this case chose the wrong molecule to develop;the active drug had better properties than its precursor. In their
+Scheme 2. An illustration of the three steps needed for drug solubility [18,74] .
+Scheme 3. Oxidation/reduction equilibrium between sulfoxides and sulfides [19,98,99] .679 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+defense, this is an older drug and at the time it was developed
+it was not known that the sulfoxide was the more activecomponent.
+Many prodrugs designed to increase water solubility involve
+the addition of an ionizable promoiety to the parent molecule.Because charged molecules have greater difficulty crossingbiological membranes, one must balance increased watersolubility with the potential for decreased permeability. For
+example, one might argue that a phosphate ester of a drug with
+an alcohol functionality in its structure would produce a poorly,membrane permeable prodrug. However, phosphate esters havebeen shown to be very effective at improving the delivery ofpoorly water-soluble parent drug molecules after oral delivery.The reason for the success of phosphate esters is illustrated inScheme 4 .
+For R –OH, a highly permeable drug, bioavailability after
+oral dosing is limited by slow dissolution. The prodrug,
+R–OPO
+3=is much more soluble, rapidly dissolves in the content of
+the GIT but is cleaved to R –OH by the presence of the enzyme,
+alkaline phosphatase, seen in abundance on the brush bor-der surface of the cells lining the small intestine, the enterocytes.R–OH, being permeable, readily crosses the enterocyte mem-
+branes and enters the systemic circulation. The process can beviewed as a semi-coupled metabolism/transport event. Others
+have noted limitations to this approach: first, the phosphate
+prodrug must be a good substrate for alkaline phosphatase;second, R –OH must be permeable once cleaved; and third,
+too rapid a cleavage of a very insoluble R –OH can result in
+precipitation of R –OH, and thus poor re-dissolution [21].Table 1
+lists some examples of phosphate ester prodrugs of sparinglywater-soluble drugs that have been used to effect better oraldelivery.
+For illustrative purposes, two examples are worthy of further
+discussion. The first is fosamprenavir, a phosphate prodrugof the HIV protease inhibitor, amprenavir. Amprenavir wasoriginally formulated in a 150 mg capsule containing TPGS,PEG 400 and propylene glycol, requiring patients to take8 capsules to achieve a dose of 1600 mg twice a day, clearlyat a competitive disadvantage to other lower dose and moreconveniently administered antiAIDS drugs. Amprenavir has a
+secondary alcohol group in its structure that was syntheticallyphosphorylated to produce fosamprenavir. Although phosphate
+esters had previously been used to effect improved oral deliveryand had been extensively discussed in the literature [21–23], the
+commercial success of fosamprenavir has made an impact.Fosamprenavir is in the form of a calcium salt, chosen becauseof its superior pharmaceutical properties compared to the di-sodium salt, and is approximately 10 times more soluble thanamprenavir. Because of this superior solubility, even more so at
+low pH values where the calcium salt dissociates, fosamprena-
+vir can be formulated as a 700 mg tablet (equivalent to 600 mgof amprenavir) thus reducing the dosing to 2 tablets twice a day.The oral availability of amprenavir from fosamprenavir isessentially equivalent to amprenavir from the original capsules.Many advantages ensue, the first being the more conve-nient dosing to the patients, the second being the competitiveadvantage of the product in the market and the third being
+the longer patent clock provided by the fosamprenavir patent
+[24–27].
+The second example is fosphenytoin, a prodrug of
+phenytoin. Although fosphenytoin is not marketed for oraluse, it results in very good oral delivery of phenytoin, anerratically absorbed, poorly water-soluble drug [21,28,29] .
+Phenytoin is a hydantoin drug with only the two N –H groups
+at the 1- and 3-positions in the hydantoin ring structure readily
+available for derivatization. Phenytoin does not have a ready
+“handle ”on to which a phosphate group can be attached. Varia
+et al. [30–33], recognized that phenytoin reacts with formal-
+dehyde under basic pH conditions to form 3-hydroxymethyl-phenytoin. In the absence of excess formaldehyde, 3-hydroxymethylphenytoin, at physiological pH and temperature,readily releases the formaldehyde with a half-life in the order ofa few seconds. Thus the hydroxyl group on 3-hydroxymethyl-
+phenytoin provides a synthetic “handle ”that can be phosphor-
+ylated to produce fosphenytoin [29,30] . This example
+demonstrates the use of as “spacer ”or“linker ”group in
+prodrug chemistry, whereby a specific function group can beattached not to the molecule itself but via the spacer group.Phenytoin oral availability from fosphenytoin is excellent [34].
+The parenteral use of fosphenytoin will be mentioned in Section4. Some of the examples presented in this paper will provide
+further illustrations of the use of a spacer group.
+Scheme 4. Scheme showing the conversion of a phosphate ester prodrug (R –OPO 3=) to its parent drug (R –OH) by the brush-border enzyme, alkaline phosphatase, and
+the subsequent passive absorption of R –OH[21].680 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+Table 1
+Examples (with references) of phosphate prodrugs showing enhanced oral delivery
+Prodrug Ref Prodrug Ref
+PA2808 (parent: PA2789).[75]
+Miproxifene phosphate (parent: miproxifene)[21]
+Fosamprenavir (parent: amprenavir)[26,76 –79]
+Estramustine phosphate (parent: estramustine)[80,81]
+Clindamycin phosphate (parent: clindamycin)[82,83]
+(Parent: bupuravaquone)[84]
+Stachyflin phosphate (parent: stachyflin)[85]
+ Fosphenytoin (parent: phenytoin)[29,86]
+Etoposide disodium phosphate (parent: etoposide)[87–89]
+Cam 5223 (parent: CAM 4451)[90]681 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+Phosphate groups are not the only way to increase water
+solubility. Table 2 contains examples of water-soluble prodrugs
+designed to effect better oral availability. Most prevalentare prodrugs that employ an amine group capable of being
+protonated to form a more water-soluble salt. Unlike the phos-
+phate group, amine group containing prodrugs are often capableof being absorbed intact from the GIT because the neutral free-base form of the drug is present in sufficient quantities toallow permeation across biomembranes.
+The table illustrates the diversity of pro-groups that
+have been utilized, including some instances where theprodrug requires significant rearrangement to regenerate the
+parent drug.3.2. Decreased crystal packing and enhanced oral availability,
+the role of the GI tract contents
+A strategy not often considered to effect better oral delivery
+of poorly soluble drugs is one that attempts to convert a
+“brick dust ”molecule to a “grease ball ”molecule. The rationale
+for this approach is as follows. The Noyes –Whitney model,
+mathematically defined by Eq. (1) describes the dissolution rate(DR) of a drug under sink conditions,
+DR¼
+D⁎A⁎Cs
+hð1ÞTable 2
+Examples (with references) of non-phosphate prodrugs on poorly water-soluble parent drugs intended for enhanced oral delivery
+Prodrug Ref Prodrug Ref
+(Parent: celecoxib)[91,92]
+(Parent: KNI-727)[93–95]
+(Parent: mefenamic acid)[96]
+(Parent: KNI-272)[94,95]
+CEP 7055 (parent: CEP 5214)[97,98]
+CAM 4562 (parent: CAM 4451)[90]
+N-gly-carbamazapine (parent: carbamazapine)[57]
+Sulindac sulfoxide(Clinoril®)[19,99,100]682 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+where Dis the diffusion coefficient, Ais the surface area
+available to the dissolution media, his the unstirred film thick-
+ness and Cs is the equilibrium solubility in the dissolution
+media. Although this equation has some limitations, it illustratesthat DR should be proportional to solubility, Cs, but solubility inwhat? Although the aqueous solubility should help define theDR in water, the GIT fluids in animal species commonly used inpreclinical work do not consist of just water, and also not ofsimple buffer solutions typically used for solubility determina-tions, e.g. pH 6.4 isotonic aqueous, phosphate buffer. Because
+of the presence of mixed micelles of bile salts and lecithin
+as well as food digestion products, the GIT presents an envi-ronment conducive to dissolving the poorly soluble, lipophiliccompounds which can be solubilized by this complex milieu[14–17,35 –38].
+A systematic study of this concept was presented in a series
+of papers that used phenytoin as a model compound [35–38].
+The N –H at the 3-position of phenytoin is known to hydrogen
+bond with the carbonyl of a second phenytoin molecule.
+Thus, removing or blocking the N –H group at the 3-position
+dramatically changes the properties of the molecule. Themelting points of a series of 3-acyloxymethyl prodrugs ofphenytoin is shown in Table 3 along with their solubility in
+water, cyclohexane and in a bile salt/lecithin mixture used tosimulate the GIT contents (referred to here by the acronymSIBLM, for simulated bile salt, lecithin mixture). Also included
+inTable 3 are the dissolution rates for a few of the derivatives
+in pH 6.4, phosphate buffer and SIBLM. Note the melt-ing behavior of the pentanoyl- (C
+4H8CO-) and octanoyl-
+(C7H15CO-) derivatives, which have melting points lower
+than their higher and lower homologs, and the relationshipbetween melting point and the solubility of the various prodrugsin the hydrocarbon solvent, cyclohexane. Similar behavior wasseen in various triglyceride and fatty acid esters suitable for soft
+gelatin capsule formulations [38].Clearly if one were to only consider water solubility and DR
+in water, phenytoin itself would be the superior candidate.When one considers the DR in the SIBLM however, the choicebecomes less clear, with the DR of the octanoate prodrug
+superior to that of phenytoin in this medium [36,37] . The oral,
+absolute bioavailability of phenytoin from phenytoin, thepentanoate and the octanoate was assessed in fed and fasteddogs. The results are given in Table 4 . The bioavailability of
+phenytoin is enhanced in the fed state, consistent with anincrease in DR in the presence of the enhanced levels of bilesalts and lecithin triggered by food [36,37] . The bioavailability
+of phenytoin from the two prodrugs is superior in both the fed
+and fasted state despite their lower aqueous solubility. In the fed
+state, phenytoin bioavailability from the pentanoate and theoctanoate is close to complete, even though the octanoate hadlimited aqueous solubility and no measurable DR in water.
+The observations made with the phenytoin prodrugs is also
+consistent with the studies of Shaw et al. [39] who showed
+superior oral activity seen with a N-acyl prodrug of a ureaTable 3
+Physical properties of phenytoin and some 3-acyloxymethyl phenytoin prodrugs [37]
+Mp (°C) pH 6.4 buffer
+solubilitya(M×105)Cylcohexane
+solubility ( M×103)SIBLMbsolubility
+(M×104)DR pH 6.8 buffer×10−11
+mol/cm2/sDR SIBLM×10−11
+mol/cm2/s
+Phenytoin 296 8.0 0.16 5.5 10.1 28.7
+R=−CH 3 158–9 3.4 0.19 2.7 5.1 13.5
+R=−C2H5 172–4 1.24 0.24 1.3 1.4 5.9
+R=−C3H7 134–5 0.85 1.08 1.4 1.1 6.0
+R=−C4H9 89–92 4.3 14.7 4.3 1.9 28.4
+R=−C5H11 107–8 0.13 4.5 1.9 0.2 9.8
+R=−C6H13 87–8 0.05 9.9 2.1 0.07 10.0
+R=−C7H15 67.5–8 0.03 150 5.4 0.04 55.9
+R=−C8H17 78.5–80 NDc48 3.4 NDc33.8
+R=−C9H119 56–7N Dc701 6.1 NDc30.7
+aIsotonic pH 6.4 phosphate buffer.
+bSIBLM is described by Stella et al. [37].
+cND, the properties could not be determined because the concentrations were below the limit of quantification.
+Table 4
+Absolute phenytoin bioavailability of oral suspensions, in fasted and fed beagledogs, from phenytoin and the pentanoate ( R=−C
+4H9) and octanoate ( R=−C7H15)
+esters of 3-hydroxymethyl phenytoin, lipid soluble, all low melting point prodrugs
+of phenytoin [35]
+Fasted absolute %
+bioavailability (±%SD)Fed absolute %
+bioavailability (±%SD)
+Phenytoin 21.0 (6.9) 37.8 (9.3)
+R=−C4H9 44.2 (16.2) 84.2 (16.5)
+R=−C7H15 40.7 (19.8) 77.5 (22.1)683 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+Table 5
+Examples (with references) of water-soluble prodrugs for parenteral delivery of poorly water-soluble parent molecules
+Prodrug Ref Prodrug Ref
+20-Phosphoryloxymethyl camptothecin
+(parent: camptothecin)[47,71]
+Aminodarone disodium phosphate (parent: aminodarone)[101]
+Aquavan (parent: propofol)[43,102,103]
+Prednisolone sodium phosphate (parent: prednisolone)[51,104]
+Fosfluconazole (parent: fluconazole (Difluca®))[105,106]
+(Parent: ravuconazole)[107,108]
+(Parent: loxapine)[109,110]
+(Parent: diethylstilbesterol)[111,112]
+(Parent: bisantrene)[113,114]
+Etoposide disodium phosphate (parent: etoposide)[87–89]
+Fosphenytoin (parent: phenytoin)[29,86]
+Fludarabine phosphate (Fludara®) (parent: vidarabine)[115,116]684 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+Prodrug Ref Prodrug Ref
+Comtan® (Entacapone phosphate)
+(parent: entacapone)[21,117]
+(Parent: celecoxib)[91,92]
+(Parent: dapsone)[118,119]
+Parecoxib sodium (parent: valdecoxib)[3,120 –123]
+Metronidazole N,N-dimethylglycinate
+(parent: metronidazole)[124]
+(Parent: allopurinol)[125]
+Aminomethylbenzoate ester
+of acyclovir (parent: acyclovir)[126]
+(Parent: allopurinol)[125]
+Isotaxel (parent: paclitaxel)[127]
+(Parent: 9 –aminocamptothecin)[128,129]
+(continued on next page)Table 5 ( continued )685 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+molecule. The parent molecule had a melting point of N320 °C
+while an N-benzoyl derivative had a significantly lower melting
+point, lower water solubility but superior activity after oral
+dosing to dogs [39].4. Parenteral drug delivery
+Because this paper relates to aqueous solubility issues,
+parenteral formulations of prodrugs intended for prolongedTable 5 ( continued )
+Prodrug Ref Prodrug Ref
+(Parent: rapamycin)[130,131]
+Poly-( L-glutamic acid)-gly-camptothecin
+(parent: 20 (S)-camptothecin)[129,132,133]
+Prednisolone sodium succinate
+(parent: prednisolone)[51,104]
+Irinotecan (parent: camptothecin)[133]
+Oxazepam sodium succinate (parent: oxazapam)[134–136]
+Hydroxydione sodium succinate
+(parent: hydroxydione)[137,138]
+(Parent: hydrocortisone)[139]
+Promedrol® (parent: methylprednisolone)[63,140]686 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+drug release, including pegylated drugs, are not discussed here.
+The reader is directed to more extensive reviews on this subject[40–42]. The examples presented here will focus on water-
+soluble prodrugs intended for rapid drug release after IV, SC orIM administration. Although sparingly water-soluble drugs canbe formulated with suitable excipients for parenteral use, mostformulation techniques present their own challenges withrespect to safety and chemical and physical stability. Also,
+when large increases in solubility are needed, prodrugs often
+present the best chance of success. Some of the best and mostsuccessful marketed prodrugs are those intended for parenteraluse. Table 5 provides a cross-section of marketed and
+investigational parenteral prodrugs.
+4.1. Enhanced water solubility via the addition of polar
+functionalities
+The majority of parenteral prodrugs listed in Table 5 involve
+prodrug modifications whereby a polar, most often an ionizablepromoiety, is utilized to increase water solubility. Many recentexamples have focused on the use of the phosphate group eitherdirectly linked to the parent drug, where possible, or through alinker group such as formaldehyde [29,43 –47]. Unlike some
+other promoieties, many phosphate esters show good chemical
+stability while undergoing rapid and often quantitative cleavage
+in vivo via alkaline phosphatases [22,29 –32,47 –49]. Hemi-
+succinate esters on the other hand, are chemically metastableand weak substrates for esterase cleavage. This has resulted inincomplete conversion to the parent drug [50–55]. Three of the
+earliest parenteral prodrugs are chloramphenicol, prednisoloneand methylprednisolone hemisuccinates [50–55].
+An interesting phosphate prodrug undergoing clinical trials
+is aquavan, a water-soluble, pain free prodrug of the anestheticdrug, propofol (see Table 5 ). Propofol is used in general
+anesthesia and in ICU use for maintaining patients in an inducedcoma. Because of its fast onset and offset rate, and minimalafter-effects, it would be an ideal anesthetic if it did not causesignificant brachial pain and acutely lower blood pressure.Furthermore it is formulated in an o/w emulsion, which canlead to hyperlipidemia when used long-term to maintain ICUpatients in a coma. Stella et al. [56]synthesized and evaluated a
+water-soluble, phosphoryloxymethyl ether prodrug of propofol,
+aquavan, which was subsequently clinically evaluated [43–46].
+It is currently in the final stages of Phase III clinical trials forlight sedation with further trials planned. In clinical studies,aquavan shows no brachial pain as the arm veins only “see”the
+prodrug and not the pain-causing propofol. Additionally, thedrop in blood pressure is less severe. And because the prodrugcan be formulated in a purely aqueous vehicle, hyperlipidemia
+is not a problem.
+Direct phosphorylation of propofol did produce a water-
+soluble form of propofol but studies in animals showed slowerconversion to propofol, presumably because of the steric hin-drance by the ortho -di-isopropyl groups, than the formaldehyde
+linked molecule. The directly phosphorylated molecule alsoshowed an unfavorable EEG behavior in experimental animals[unpublished results].
+Carbamazepine is an antiseizure drug for which there is no
+parenteral form. Recently, Hemenway [57] evaluated two
+water-soluble prodrugs of carbamazepine (see Scheme 5 ). The
+first is the N-glycyl derivative. It was argued that even though
+theN-glycyl derivative is an acyl urea, the glycine-carbamaze-
+pine bond resembles a peptide bond and so may be subject tocleavage by peptidases. N-glycylcarbamazepine was found to
+be a peptidase substrate and to be rapidly and quantitatively
+cleaved to carbamazepine in rats after i.v. administration in rats
+Scheme 5. Two water-soluble prodrugs of carbamazapine [57].687 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+[13,50,57] . On oral dosing, N-glycylcarbamazepine resulted in
+superior oral bioavailability of carbamazepine compared to theparent drug. A limitation seen with the glycine derivative asa parenteral prodrug was its marginal chemical stability, re-
+quiring the drug to be formulated as a freeze-dried product for
+reconstitution.
+A second carbamazepine prodrug that was more chemi-
+cally stable was the N-cysteamine derivative [13,50,57,58]
+(Scheme 5 ). Guarino et al. [59], earlier showed that sulfenamide
+derivatives of ureas and amides are quite chemically stable butreadily revert to the parent urea or amide in the presence ofcysteine, glutathione and other sulfhydryl molecules. After i.v.
+administration to rats, N-cysteamine carbamazepine resulted in
+rapid and quantitative conversion to carbamazepine. The use ofsulfenamides as prodrugs of acidic N –H molecules was recently
+reviewed by Guarino and Stella [60,61] .
+4.2. Formulation challenges
+Parenteral formulations present some unique challenges
+compared to oral formulations. The two most obvious are the
+need for sterility and that the formulation for i.v. use must befree of significant particulates. Sterility can be achieved througheither sterile filtration or terminal heat sterilization. Becauseprodrugs, by design, are intended to be metastable by beingcleaved by a chemical or enzyme mediated pathway to theparent drug, most prodrug solutions cannot be heat sterilized;they are too chemically unstable at room temperature to be
+formulated as ready-to-use solutions, even when in vivo per-
+formance requires enzymatic versus chemical cleavage. As aresult, many parenteral prodrugs are formulated as freeze-driedproducts for reconstitution.
+A second significant challenge, also related to chemical
+stability, is the precipitation limit to the shelf-life of manyprodrug solutions. Since most products must maintain a contentspecification of ±10% of labeled amount, the shelf-life of many
+drugs is usually determined by the time to degrade 10% of the
+drug content. This is not always the case for many water-solubleprodrugs of poorly water-soluble parent drugs. The chemicaldegradation of a prodrug often results in formation of thesparingly soluble parent drug as the primary degradation prod-uct. When the parent drug is formed in excess of its solubility inthe formulation, it can precipitate, taking the product out ofspecification due to the present of particulates/precipitates.
+Consider the following example. Fosphenytoin is formulated asa 50 mg/mL, mole equivalent solution of sodium phenytoin. At
+pH 7.4 in the presence of fosphenytoin, phenytoin has asolubility of about 45 μg/mL in the absence of a phenytoin
+solubility enhancer [62]. Therefore, the shelf-life of fospheny-
+toin at pH 7.4 is dictated by the time for fosphenytoin to degrade
+from 50 mg/mL to 49.955 mg/mL, or the time for only ap-proximately 0.1% of the fosphenytoin to degrade to phenytoin.Even this calculation assumes that the fosphenytoin APIcontains 0% phenytoin as an impurity at time zero. For thisreason fosphenytoin was initially formulated at pH N8.5
+because phenytoin is not the principal degradation product inthis pH range and the products formed are water-soluble.
+However, because of the greater intrinsic instability at pH N8.5
+compared to pH 7.4, the formulation requires refrigeration,limiting its use to areas with ready access to refrigeration.Narisawa and Stella [62] solved this problem by formulating
+fosphenytoin at pH 7.4 –8 at room temperature in the presence
+of 60 mM sulfobutylether- β-cyclodextrin, which is capable of
+selectively solubilizing the formed phenytoin in the presence ofhigh fosphenytoin concentrations. Thus a sophisticated formu-
+lation approach combined with a prodrug was able to provide a
+unique solution to the solubility/stability issues.
+Some water-soluble prodrugs can solubilize their sparingly
+water-soluble degradation products because the prodrugs tendto be amphiphilic and capable of forming micelles [63–65].
+Thus, the shelf-life may be longer than the value that would beexpected by considering just the solubility of the parent drug.Consider the investigational prodrug, 20-phosphoryloxymethyl
+camptothecin ( Scheme 6 )[47]. This prodrug is formulated at pH
+4 for reasons related to the facile E-ring opening at higherpH values [47].Table 6 shows the increase in solubility of
+camptothecin in the presence of increasing concentration of 20-phosphoryloxymethyl camptothecin at pH 4. In this case, the
+Scheme 6. A water-soluble prodrug of camptothecin [71].
+Table 6
+Solubility of camptothecin at 25 °C in 20 mM aqueous citrate buffer, pH 4.0, inthe presence of increasing concentrations of its 20-phosphoryloxymethyl ether
+prodrug (see Scheme 6 for structures) [71]
+20-phosphoryloxymethyl camptothecin concentration,
+mg/mL (camptothecin equivalents)Camptothecin
+solubility, mg/mL
+0 (0) 2 –3
+1.3 (1) 45
+3.3 (2.5) 95
+6.6 (5) 17513.1 (10) 290688 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+prodrug does not appear to form micelles, but rather a complex
+with the camptothecin “sandwiched ”between two molecules of
+the prodrug [unpublished results]. Although the shelf-life of 20-phosphoryloxymethyl camptothecin is still determined by theconversion to and possible precipitation of camptothecin, theshelf-life is much longer than that predicted by assuming nointeraction between the camptothecin and its prodrug.
+4.3. Bortezomib (Velcade®), a novel example
+An example of a recent “surprising ”prodrug is the boronic
+acid, proteasome inhibitor, bortezomib, marketed as Velcade,which is used to treat lymphomas. Although the chemical struc-ture of bortezomib is usually drawn as illustrated in Scheme 7 ,i n
+the solid state as the pure API, it actually exists as the veryinsoluble boroxine, a cyclic boronic acid anhydride. When
+placed in water, the boroxine dissociates to form an equilibrium
+between itself and the monomeric bortezomib resulting in anapparent water solubility of about 0.5 –1 mg/mL, still not suffi-
+cient for formulation purposes. As part of work performedin collaboration with the innovator and the National CancerInstitute, bortezomib was found to be oxidatively unstable [66],
+requiring the development of a freeze-dried formulation. Astable formulation was found by first by dissolving bortezomib
+in warm t-butyl alcohol, then adding water (to 50 –60% water)
+and mannitol (1%, bulking agent), followed by freeze-drying.On reconstitution, bortezomib was found to rapidly dissolve andwas significantly more soluble due to the in situ formation of
+boronic acid esters by reaction with diol groups of mannitolduring the freeze-drying process [67]. The mannitol esters play
+two roles, first the esters themselves may be more soluble, andsecond, in forming the esters during the freeze-drying step, it
+prevents or competes with formation of the less soluble and
+slowly dissolving boroxine. The kinetics of formation anddissociation of the diol esters has (to our knowledge) not beenpublished for bortezomib but studies in our laboratory withother boronic acids have suggested that the half-lives are in theorder of seconds. The FDA allowed the innovator significantleeway in defining bortezomib as the active agent while thefinal formulation contains the diol ester prodrugs. On in vivo
+administration, it was successfully argued that the mannitol
+esters rapidly and quantitatively dissociate [68].5. What have you done for me lately?
+Many still question the use of a prodrug strategy as a
+problem solving technique. Some of these concerns are valid,namely, the additional time and cost when a prodrug approach isneeded to solve a specific formulation or delivery problem. Itcan be argued that if the prodrug strategy became an integralpart of the drug design paradigm, little additional time and
+expense is needed. The prodrug becomes the NCE —that
+happens to have an active metabolite.
+According to Hedge and Schmidt [69], of the 24 NCEs
+approved in 2005, 19 were small molecules, while five werepolypeptides or macromolecules (biotech products). Of the 19small molecules, two were clearly identified as prodrugs(10.5%). There was one pegylated antiviral approved that wasprobably a prodrug (raising the percentage to 15.8%). There
+were two other small molecule antivirals that owed their activity
+to being phosphorylated and are therefore technically prodrugsbut not always valued as such. If one includes all five mol-ecules, 26.3% of all drugs approved in 2005 were prodrugs,with 15.8% clearly by design. Similar evaluations over longertime periods show that a significant number of drugs marketedover the last 15 years were prodrugs [70]. Ettmayer et al. [3]
+confirmed this trend, stating that 6.9% of all marketed drugs in
+Germany are prodrugs.
+As stated earlier, there many successful examples of
+parenteral, water-soluble prodrugs of poorly water-solubledrugs. In fact, other than prodrugs to overcome permeabilitybarriers, they are by far some of the best prodrug examples.Surprisingly, there are few marketed prodrugs designed toimprove the oral delivery of sparingly water-soluble drugs. Thisis, however, an active area of interest and one that is likely to
+lead to many new products in the future.
+6. Why the occasional failures?
+The reticence of some to explore a prodrug solution to
+a problem can usually be traced to previous failures or bymanagement wanting a fast solution that will not delaycompound development. Previous failures can usually be traced
+to a poor choice of drug candidate to begin with, poor choice
+of prodrug strategy, misidentification of the etiology of the
+Scheme 7.689 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+delivery barrier, unrealistic expectations, generation of a new
+problem in solving the initial problem, or misleading results inanimal models with respect to improved availability.
+When a drug displays poor water solubility, it is almost
+always assumed that poor performance after oral dosing wasrelated to the solubility limitation. This is often reinforced whena solution form of the drug in a co-solvent mixture or a SEDDSformulation outperforms a suspension of the drug. However,
+the problem may lie elsewhere. Other barriers, such as poor
+permeability or first pass metabolism may well be at play.Especially in the last five years, there has been growingawareness about the role of efflux pump transporters such as P-
+glycoprotein (Pgp) in curtailing transport of molecules acrossbiomembranes, even for those molecules with apparently ideallog P properties.
+An additional difficulty is getting reliable pharmacokinetic
+parameters for a poorly soluble drug from i.v. studies. How do
+you administer a poorly soluble drug i.v. without the use ofexotic vehicles? Therefore, it becomes difficult and sometimesimpossible to determine, with accuracy, the absolute bioavail-ability of a drug after oral dosing and questionable whether onecan identify the barrier(s) to delivery. For similar reasons,identifying whether a drug is a Pgp substrate (permeabilitystudies that require the drug to be present in reasonable con-
+centrations on the apical side of a cell mono-layer) or is rapidly
+cleared (requiring accurate a nd precise pharmacokinetic
+measurements) can also be a challenge.
+Therefore, when one does not “know”the cause, one often
+“assumes, ”and poor solubility is nearly always assumed to be the
+cause of the poor performance. However, poor permeability andpresystemic metabolism can be hidden by poor water solubility.We studied the parenteral and oral availability of the anticancer
+drug camptothecin from its 20-phosphonooxymethyl prodrug
+[12,47,71] . After i.v. administration, the prodrug quantitatively
+released camptothecin [71]. It was argued that the poor oral
+availability of camptothecin was due to its low water solubility ofabout 3 μg/mL and ensuing slow dissolution rate. The oral
+bioavailability of camptothecin in rats from an oral suspensionwas found to be 2%, while its availability from a complex co-solvent vehicle was 4%, or double that from the suspension. The
+oral availability of camptothecin from its water-soluble phosphate
+prodrug was also only 4%. At the time, we did not realize thatcamptothecin was a very good Pgp substrate. Thus, the poor oralavailability of camptothecin was not only due to poor watersolubility, but also its poor permeability. Presystemic metabolismof camptothecin may also have been contributing to the poor oralavailability in the rat model.
+The second relates to the comment that in solving one
+problem a second can be created. As seen earlier, to increase
+water solubility one often attempts to incorporate a water-solubilizing moiety in the prodrug structure. A favorite ofchemists is an amino group (1° –3°). In forming the prodrug, the
+molecular weight is also increased. The combination of anamine group and increased molecular weight increases thepotential for the prodrug to be a Pgp substrate [72,73] . So, while
+solubility and dissolution may be increased, the new molecule,
+the prodrug, may be less permeable and thus poorly absorbed.The third relates to choice of animal models. One could
+spend a lot of time on this point and one would be not themuch wiser for it. The recently published new book by Testaand Mayer [2]contains many excellent discussions of the
+bioreversible, enzymes based mechanisms for prodrugs anddifferences seen between animal species. Clearly a prodrugstrategy that relies on only a single animal model for initialscreening of prodrugs can lead to both false positives as well as
+negatives, but this is not unique to prodrugs, analog assessment
+suffers from the same limitations. With respect to oral avail-ability assessments, there are several differences among specieswhich may affect drug dissolution and absorption. For example,bile flow is continuous in the rat whereas in all other species,increased bile flow is often triggered by feeding. In the dog, thebile acid and lecithin content of the small intestinal fluids aftermeals is much higher than in many other animal species. With
+respect to enzyme activity, it should be noted that glucuronida-
+tion is poor in dogs. By contrast, esterase activity in rodentsappears to be generally quite high. Understanding the limita-tions of the animal species chosen helps to recognize thepotential dangers associated with interpreting the results interms of human application and refines the choice of prodrugcandidates in a second animal model. Ultimately however, onestill needs to make an educated “guess”. If that “guess”is off,
+and the prodrug strategy does not meet with success in a clinical
+trial, there will be less willingness to invest in prodrug strategiesgoing forward. However, it seems appropriate to mention at thisjuncture that this same reticence is rarely applied to analogdevelopment, i.e., just because one does not synthesize a newblockbuster drug on the first try, one does not conclude that theanalog approach is not a good way to discover a new drug!
+7. Conclusion
+Prodrugs continue to be an exciting area of research. The
+heightened interest of late comes from the fact that more andmore drug candidates present significant delivery challenges,with poor water solubility being an increasingly frequentproblem. The relatively high percentage of recently approveddrugs that are, in fact, prodrugs supports claims for the
+heightened recent interest in prodrugs. We hope this paper
+will encourage creative prodrug research to help solve some ofthe unmet drug delivery challenges, especially those related tolimited solubility.
+Acknowledgments
+We would like to thank the editors for their encouragement.
+Kwame W. Nti-Addae would like to thank the Siegfried
+Lindenbaum Predoctoral Fellowship, The University of KansasCenter for Research and the University of Kansas, Pharmaceu-tical Chemistry Department for their financial support.
+References
+[1] V.J. Stella, R.T. Borchardt, M. Hageman, R. Oliyai, H. Maag, J. Tilley
+(Eds.), Prodrugs: Challenges and rewards, AAPS Press/SPringer, 2007.690 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+[2] B. Testa, J.B. Mayer, Hydrolysis in Drug and Prodrug Metabolism:
+Chemistry, Biochemistry and Enzymology, Wiley-VCH, 2003.
+[3] P. Ettmayer, G.L. Amidon, B. Clement, B. Testa, Lessons learned from
+marketed and investigational prodrugs, J. Med. Chem. 47 (10) (2004)
+2393–2404.
+[4] B. Testa, Prodrug research: futile or fertile, Biochem. Pharmacol. 68 (11)
+(2004) 2097 –2106.
+[5] R.T. Borchardt, E.H. Kerns, M.J. Hageman, D.R. Thakker, J.L. Stevens
+(Eds.), Optimizing the “Drug-Like ”Properties of Leads in Drug
+Discovery, AAPS Press/Springer, 2006.
+[6] R.T. Borchardt, E.H. Kerns, C.A. Lipinski, D.R. Thakker, B. Wang
+(Eds.), Pharmaceutical Profiling in Drug Discovery for Lead Selection,
+AAPS Press/Springer, 2004.
+[7] C.A. Lipinski, F. Lombardo, B.W. Dominy, P.J. Feeney, Experimental and
+computational approaches to estimate solubility and permeability in drug
+discovery and development settings, Adv. Drug Deliv. Rev. 23 (1997) 3 –25.
+[8] C.A. Lipinski, Drug-like properties and the causes of poor solubility and
+poor permeability, J. Pharmacol. Toxicol. Methods 44 (1) (2000) 235 –249.
+[9] K.R. Horspool, C.A. Lipinski, Advancing new drug delivery concepts to
+gain the lead, Drug Deliv. Tech. 3 (7) (2003) 34 –46.
+[10] L. Di, E.H. Kerns, Applications of physicochemical data to support lead
+optimization in drug teams, in: R.T. Borchardt, E.H. Kerns, M. Hageman,
+D.R. Thakker, J.L. Stevens (Eds.), Optimizing the “Drug-Like ”
+Properties of Leads in Drug Discovery, AAPS/Springer, 2006.
+[11] D. Fleisher, R. Bong, B.H. Stewart, Improved oral drug delivery:
+solubility limitations overcome by the use of prodrugs, Adv. Drug Deliv.
+Rev. 19 (2) (1996) 115 –130.
+[12] M.J. Hageman, Solubility, solubilization and dissolution in drug delivery
+during lead optimization, in: R.T. Borchardt, D.I. Edwards, M.J. Hageman,D.R. Thakker, J.L. Stevens (Eds.), Optimizing the “Drug-Like ”Properties
+of Leads in Drug Discovery, AAPS Press/ Springer, 2006.
+[13] V.J. Stella, A case for prodrugs, in: V.J. Stella, R.T. Borchardt, M.J.
+Hageman, R. Oliyai, H. Maag, J. Tilley (Eds.), Prodrugs: Challenges and
+Rewards, AAPS Press/Springer, 2007.
+[14] M.N. Martinez, G.L. Amidon, A mechanistic approach to understanding
+the factors affecting drug absorption: a review of fundamentals, J. Clin.Pharmacol. 42 (6) (2002) 620 –643.
+[15] D. Horter, J.B. Dressman, Influence of physicochemical properties on
+dissolution of drugs in the gastrointestinal tract, Adv. Drug Deliv. Rev. 46(2001) 75 –87.
+[16] E. Nicolaides, M. Symillides, J.B. Dressman, C. Reppas, Biorelevant
+dissolution testing to predict the plasma profile of lipophilic drugs after
+oral administration, Pharm. Res. 18 (3) (2001) 380 –388.
+[17] M. Perez de la Cruz Moreno, M. Oth, S. Deferme, F. Lammert, J. Tack, J.
+Dressman, P. Augustijns, Characterization of fasted-state human
+intestinal fluids collected from duodenum and jejunum, J. Pharm.Pharmacol. 58 (8) (2006) 1079 –1089.
+[18] J.H. Hildebrand, Solutions of nonelectrolytes, Annu. Rev. Phys. Chem. 1
+(1950) 75 –92.
+[ 1 9 ] D . E .D u g g a n ,K . F .H o o k e ,S . S .H w a n g ,K i n e t i c so ft h et i s s u e
+distributions of sulindac and metabolites. Relevance to sites and ratesof bioactivation, Drug Metab. Dispos. 8 (4) (1980) 241 –246.
+[20] L. Dominguez, P. Fagiolino, S. Gordon, E. Manta, Bioavailability
+comparison between albendazole and albendazole sulfoxide in rats andman, Farmaco 50 (10) (1995) 697 –702.
+[21] T. Heimbach, D.M. Oh, L.Y. Li, M. Forsberg, J. Savolainen, J. Leppaenen,
+Y. Matsunaga, G. Flynn, D. Fleisher, Absorption rate limit considerationsfor oral phosphate prodrugs, Pharm. Res. 20 (6) (2003) 848 –856.
+[22] T. Heimbach, D. Fleisher, A. Kaddoumi, Overcoming poor aqueous
+solubility of drugs for oral delivery, in: V. Stella, R.T. Borchardt, M.
+Hageman, R. Oliyai, H. Maag, J. Tilley (Eds.), Prodrugs: Challenges andRewards, AAPS/ Springer, 2007.
+[23] D. Fleisher, B.H. Stewart, G.L. Amidon, Design of prodrugs for
+improved gastrointestinal absorption by intestinal enzyme targeting,
+Methods Enzymol. 112 (1985) 360 –381.
+[24] Y. Sohma, Y. Hayashi, T. Ito, H. Matsumoto, T. Kimura, Y. Kiso,
+Development of water-soluble prodrugs of the HIV-1 protease inhibitor
+KNI-727: importance of the conversion time for higher gastrointestinalabsorption of prodrugs based on spontaneous chemical cleavage, J. Med.
+Chem. 46 (19) (2003) 4124 –4135.
+[25] P. Vierling, J. Greiner, Prodrugs of HIV protease inhibitors, Curr. Pharm.
+Des. 9 (22) (2003) 1755 –1770.
+[26] C. Falcoz, J.M. Jenkins, C. Bye, T.C. Hardman, K.B. Kenney, S.
+Studenberg, H. Fuder, W.T. Prince, Pharmacokinetics of GW433908, aprodrug of amprenavir, in healthy male volunteers, J. Clin. Pharmacol. 42
+(8) (2002) 887 –898.
+[27] J. Brouwers, j. Tack, P. Augustijns, In vitro behavior of a phosphate ester
+prodrug of amprenavir in human intestinal fluids and in the caco-2system: Illustration of intraluminal supersaturation, Int. J. Pharm. 366 (2)
+(2007) 302 –309.
+[28] J.H. Fischer, T.V. Patel, P.A. Fischer, Fosphenytoin: clinical pharmaco-
+kinetics and comparative advantages in the acute treatment of seizures,Clin. Pharmacokinet. 42 (1) (2003) 33 –58.
+[29] V.J. Stella, A case for prodrugs: fosphenytoin, Adv. Drug Deliv. Rev. 19
+(2) (1996) 311 –330.
+[30] S.A. Varia, S. Schuller, K.B. Sloan, V.J. Stella, Phenytoin prodrugs. III:
+water-soluble prodrugs for oral and/or parenteral use, J. Pharm. Sci. 73
+(8) (1984) 1068 –1073.
+[31] S.A. Varia, S. Schuller, V.J. Stella, Phenytoin prodrugs. IV: hydrolysis of
+various 3-(hydroxymethyl)phenytoin esters, J. Pharm. Sci. 73 (8) (1984)
+1074–1080.
+[32] S.A. Varia, V.J. Stella, Phenytoin prodrugs. V: in vivo evaluation of some
+water-soluble phenytoin prodrugs in dogs, J. Pharm. Sci. 73 (8) (1984)1080–1087.
+[33] S.A. Varia, V.J. Stella, Phenytoin prodrugs. VI: in vivo evaluation of a
+phosphate ester prodrug of phenytoin after parenteral administration torats, J. Pharm. Sci. 73 (8) (1984) 1087 –1090.
+[34] A.H. Burstein, D. Cox, B. Mistry, N. Eddington, Phenytoin pharmaco-
+kinetics following oral administration of phenytoin suspension and
+fosphenytoin solution to rats, Epilepsy Res. 34 (1999) 129 –133.
+[35] V.J. Stella, S. Martodihardjo, V.M. Rao, Aqueous solubility and
+dissolution rate does not adequately predict in vivo performance: a
+probe utilizing some n-acyloxymethyl phenytoin prodrugs, J. Pharm. Sci.
+88 (8) (1999) 775 –779.
+[36] V.J. Stella, S. Martodihardjo, K. Terada, V.M. Rao, Some relationships
+between the physical properties of various 3-acyloxymethyl prodrugs of
+phenytoin to structure: potential in vivo performance implications,J. Pharm. Sci. 88 (10) (1999) 1100.
+[37] V.J. Stella, S. Martodihardjo, K. Terada, V.M. Rao, Some relationships
+between the physical properties of various 3-acyloxymethyl prodrugs of
+phenytoin to structure: potential in vivo performance implications,J. Pharm. Sci. 87 (10) (1998) 1235 –1241.
+[38] Y. Yamaoka, R.D. Roberts, V.J. Stella, Low-melting phenytoin prodrugs
+as alternative oral delivery modes for phenytoin: a model for other high-melting sparingly water-soluble drugs, J. Pharm. Sci. 72 (4) (1983)400–405.
+[39] K.J. Shaw, P.W. Erhardt, A.A. Hagedom, C.A. Pease, W.R. Ingebretsen,
+J.R. Wiggins, Cardiotonic agents. 7. Prodrug derivatives of 4-ethyl-1,3-dihydro-5-[4-(2-methyl-1H-imidazol-1-yl)benzoyl]-2H-imidazol-2-one,J. Med. Chem. 35 (7) (1992) 1267 –1272.
+[40] R.B. Greenwald, Y.H. Choe, J. McGuire, C.D. Conover, Effective drug
+delivery by pegylated drug conjugates, Adv. Drug Deliv. Rev. 55 (2)(2003) 217 –250.
+[41] R.B. Greenwald, C.D. Conover, Y.H. Choe, Poly(ethylene glycol)
+conjugated drugs and prodrugs: a comprehensive review, Crit. Rev.Ther. Drug Carr. Syst. 17 (2) (2000) 101 –161.
+[42] R.B. Greenwald, H. Zhao, Poly(ethylene gylcol) prodrugs: altered
+pharmacokinetics and pharmacodynamics, in: J. Stella Valentino, R.T.
+Borchardt, M. Hageman, R. Oliyai, H. Maag, J. Tilley (Eds.), Prodrugs:Challenges and Rewards, AAPS Press/Springer, 2007.
+[43] M. Schywalsky, H. Ihmsen, A. Tzabazis, J. Fechner, E. Burak, J. Vornov,
+H. Schwilden, Pharmacokinetics and pharmacodynamics of the new
+propofol prodrug GPI 15715 in rats, Eur. J. Anaesthesiol. 20 (3) (2003)182–190.
+[44] J. Fechner, H. Ihmsen, D. Hatterscheid, C. Schiessl, J.J. Vornov, E. Burak,
+H. Schwilden, J. Schuettler, Pharmacokinetics and clinical691 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+pharmacodynamics of the new propofol prodrug GPI 15715 in
+volunteers, Anesthesiology 99 (2) (2003) 303 –313.
+[45] E. Gibiansky, M.M.R.F. Struys, L. Gibiansky, A.L.G. Vanluchene, J.
+Vornov, E.P. Mortier, E. Burak, L. Van Bortel, Aquavan injection, a
+water-soluble prodrug of propofol, as a bolus injection: a phase I dose-
+escalation comparison with diprivan (part 1): pharmacokinetics, Anes-thesiology 103 (4) (2005) 718 –729.
+[46] M.M.R.F. Struys, A.L.G. Vanluchene, E. Gibiansky, L. Gibiansky, J.
+Vornov, E.P. Mortier, L. Van Bortel, Aquavan injection, a water-solubleprodrug of propofol, as a bolus injection: a phase I dose-escalationcomparison with diprivan (Part 2): pharmacodynamics and safety,
+Anesthesiology 103 (4) (2005) 730 –743.
+[47] B.A. Hanson, R.L. Schowen, V.J. Stella, A mechanistic and kinetic study
+of the e-ring hydrolysis and lactonization of a novel phosphorylox-ymethyl prodrug of camptothecin, Pharm. Res. 20 (7) (2003) 1031 –1038.
+[48] A.S. Kearney, V.J. Stella, Hydrolysis of pharmaceutically relevant
+phosphate monoester monoanions: correlation to an established struc-ture-reactivity relationship, J. Pharm. Sci. 82 (1) (1993) 69 –72.
+[49] A.S. Kearney, V.J. Stella, The in vitro enzymic labilities of chemi-
+cally distinct phosphomonoester prodrugs, Pharm. Res. 9 (4) (1992)497–503.
+[50] J. Hemenway, V. Stella, Prodrugs and parenteral drug delivery, in: V.
+Stella, R.T. Borchardt, M. Hageman, R. Oliyai, H. Maag, J. Tilley (Eds.),
+Prodrugs: Challenges and Rewards, AAPS Press/ Springer, 2007.
+[51] J.C. Melby, M. St. Cyr, Comparative studies on absorption and metabolic
+disposal of water-soluble corticosteroid esters, Metab. Clin. Exp. 10
+(1961) 75 –82.
+[52] H. Derendorf, H. Moellmann, P. Rohdewald, J. Rehder, E.W. Schmidt,
+Kinetics of methylprednisolone and its hemisuccinate ester, Clin.Pharmacol. Ther. 37 (5) (1985) 502 –507.
+[53] H. Moellmann, P. Rohdewald, J. Barth, C. Moellmann, M. Verho, H.
+Derendorf, Comparative pharmacokinetics of methylprednisolone phos-phate and hemisuccinate in high doses, Pharm. Res. 5 (8) (1988) 509 –513.
+[54] J.T. Burke, W.A. Wargin, R.J. Sherertz, K.L. Sanders, M.R. Blum, F.A.
+Sarubbi, Pharmacokinetics of intravenous chloramphenicol sodiumsuccinate in adult patients with normal renal and hepatic function,J. Pharmacokinet. Biopharm. 10 (6) (1982) 601 –614.
+[55] R.E. Kauffman, M.C. Thirumoorthi, J.A. Buckley, M.K. Aravind, A.S.
+Dajani, Relative bioavailability of intravenous chloramphenicol succinateand oral chloramphenicol palmitate in infants and children, J. Pediatr. 99(6) (1981) 963 –967.
+[56] V.J. Stella, J.J. Zygmunt, I.G. Georg, M.S. Safadi, Water-soluble
+prodrugs of hindered alcohols or phenols, United States patent US19980131385. 2005 Feb 17.
+[57] J.N. Hemenway, Preparation, Physicochemical Properties and Animal
+Studies of New Water-Soluble Prodrugs of Carbamazepine andOxcarbazepine, The University of Kansas, Lawrence (KS), 2006.
+[58] J. Hemenway, K.W. Nti-Addae, V.R. Guarino, J. Stella Valentino,
+Preparation, characterization and in vivo conversion of new water-soluble
+sulfenamide prodrugs of carbamazepine, Bioorg. Med. Chem. Lett.(submitted for publication).
+[59] V.R. Guarino, V. Karunaratne, V.J. Stella, Novel sulfenamide prodrugs of
+N–H bond-containing compounds, United States patent application
+WO2002US32957, 2003 April 24.
+[60] V.R. Guarino, Sulfenamide Prodrugs: A novel Prodrug Approach for
+Amides, Imides and Other NH-acidic Compounds, The University of
+Kansas, Lawrence (KS), 2004.
+[61] V.R. Guarino, V.J. Stella, Prodrugs of amides, imides and other NH acid
+compounds, in: J. Stella Valentino, R.T. Borchardt, M. Hageman, R.
+Oliyai, H. Maag, J. Tilley (Eds.), Prodrugs: Challenges and Rewards —
+Part 2, AAPS Press/Springer, 2007.
+[62] S. Narisawa, V.J. Stella, Increased shelf-life of fosphenytoin: solu-
+bilization of a degradant, phenytoin, through complexation with (SBE)
+7M-b-CD, J. Pharm. Sci. 87 (8) (1998) 926 –930.
+[63] B.D. Anderson, R.A. Conradi, K.E. Knuth, S.L. Nail, Strategies in
+the design of solution-stable, water-soluble prodrugs. II: properties ofmicellar prodrugs of methylprednisolone, J. Pharm. Sci. 74 (4) (1985)
+375–381.[64] B.D. Anderson, R.A. Conradi, C.H. Spilman, A.D. Forbes, Strategies in
+the design of solution-stable, water-soluble prodrugs. III: influence of thepro-moiety on the bioconversion of 21-esters of corticosteroids, J. Pharm.Sci. 74 (4) (1985) 382 –387.
+[65] B.D. Anderson, R.A. Conradi, K. Johnson, Influence of premicellar
+and micellar association on the reactivity of methylprednisolone 21-hemiesters in aqueous solution, J. Pharm. Sci. 72 (4) (1983) 448 –454.
+[66] S. Wu, W. Waugh, V.J. Stella, Degradation pathways of a peptide boronic
+acid derivative, 2-Pyz-(CO)-Phe-Leu-b(OH)2, J. Pharm. Sci. 89 (6)(2000) 758 –765.
+[67] L. Plamondon, L. Grenier, J. Adams, S.L. Gupta. Lyophilized
+formulation of boronic acid compounds, United States patent WO
+2002059131, 2004 Aug 1.
+[68] VelcadeTM (bortezomib), Millennium pharmaceuticals, Inc. US Food
+and Drug Administration package insert, http://www.fda.gov/cder/foi/
+label/2003/021602lbl.pdf .
+[69] S. Hedge, M. SChmidt, To market, to market —2005, in: A. Wood (Ed.),
+Annu. Rep. Med. Chem. Academic Press, 2006.
+[70] V.J. Stella, Prodrugs as therapeutics, Exp. Opin. Ther. Pat. 14 (3) (2004)
+277–280.
+[71] B.A. Hanson, Evaluation of a Phosphoryloxymethyl (POM) Prodrug of
+Camptothecin: Preformulation, Formulation and Pharmacokinetic Stud-
+ies, University of Kansas, Lawrence (KS), 2002.
+[72] T.J. Raub, P-glycoprotein recognition of substrates and circumvention
+through rational drug design, Mol. Pharmacol. 3 (1) (2006) 3 –25.
+[73] T.R. Stouch, O. Gudmundsson, Progress in understanding the structure-
+activity relationships of [drugs interacting with] P-glycoprotein, Adv.
+Drug Deliv. Rev. 54 (3) (2002) 315 –328.
+[74] J.H. Hildebrand, R.L. Scott, Entropy of solution of nonelectrolytes,
+J. Chem. Phys. 20 (1952) 1520 –1521.
+[75] W.R. Baker, S. Cai, M. Dimitroff, L. Fang, K.K. Huh, D.R. Ryckman, X.
+Shang, R.M. Shawar, J.H. Therrien, A prodrug approach toward thedevelopment of water soluble fluoroquinolones and structure-activity
+relationships of quinoline-3-carboxylic acids, J. Med. Chem. 47 (19)
+(2004) 4693 –4709.
+[76] S. Becker, L. Thornton, Fosamprenavir: advancing HIV protease
+inhibitor treatment options, Exp. Opin. Pharmacotherapy 5 (9) (2004)
+1995–2005.
+[77] E.S. Furfine, C.T. Baker, M.R. Hale, D.J. Reynolds, J.A. Salisbury, A.D.
+Searle, S.D. Studenberg, D. Todd, R.D. Tung, A. Spaltenstein, Preclinicalpharmacology and pharmacokinetics of GW433908, a water-soluble
+prodrug of the human immunodeficiency virus protease inhibitor
+amprenavir, Antimicrob. Agents Chemother. 48 (3) (2004) 791 –798.
+[78] A.H. Corbett, A.D.M. Kashuba, Fosamprenavir, Curr. Opin. Invest.
+Drugs 3 (3) (2002) 384 –390.
+[79] M.B. Wire, M.J. Shelton, S. Studenberg, Fosamprenavir: clinical
+pharmacokinetics and drug interactions of the amprenavir prodrug,Clin. Pharmacokinet. 45 (2) (2006) 137 –168.
+[80] C.M. Perry, D. McTavish, Estramustine phosphate sodium. A review of
+its pharmacodynamic and pharmacokinetic properties, and therapeuticefficacy in prostate cancer, Drugs Aging 7 (1) (1995) 49 –74.
+[81] T. Wadsten, N.O. Lindberg, Polymorphism of estramustine, J. Pharm. Sci.
+78 (7) (1989) 563 –566.
+[82] J.E. Gray, R.N. Weaver, J. Moran, E.S. Feenstra, Parenteral toxicity of
+clindamycin 2-phosphate in laboratory animals, Toxicol. Appl. Pharma-
+col. 27 (2) (1974) 308 –321.
+[83] E. Novak, J.G. Wagner, D.J. Lamb, Local and systemic tolerance, absorption
+and excretion of clindamycin hydrochloride after intramuscular administra-tion, Int. Z. Klin. Pharmakol. Ther. Toxikol. 3 (3) (1970) 201 –208.
+[84] A. Maentylae, J. Rautio, T. Nevalainen, P. Keski-Rahkonen, J.
+Vepsaelainen, T. Jaervinen, Design, synthesis and in vitro evaluation ofnovel water-soluble prodrugs of buparvaquone, Eur. J. Pharm. Sci. 23 (2)(2004) 151 –158.
+[85] S. Yagi, J. Ono, J. Yoshimoto, K.-I. Sugita, N. Hattori, T. Fujioka, T.
+Fujiwara, H. Sugimoto, K. Hirano, N. Hashimoto, Development of anti-influenza virus drugs I: improvement of oral absorption and in vivo anti-influenza activity of stachyflin and its derivatives, Pharm. Res. 16 (7)
+(1999) 1041 –1046.692 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+[86] N. Gerber, D.C. Mays, K.H. Donn, A. Laddu, R.M. Guthrie, P. Turlapaty,
+C.Y. Quon, W.K. Rivenburg, Safety, tolerance and pharmacokinetics ofintravenous doses of the phosphate ester of 3-hydroxymethyl-5,5-diphenylhydantoin: a new prodrug of phenytoin, J. Clin. Pharmacol. 28
+(11) (1988) 1023 –1032.
+[87] L. Schacter, Etoposide phosphate: what, why, where, and how? Sem.
+Oncol. Nurs. 23 (6, Suppl. 13) (1996) 1 –7.
+[88] W. Kreis, D.R. Budman, V. Vinciguerra, K. Hock, J. Baer, R. Ingram, L.P.
+Schacter, S.Z. Fields, Pharmacokinetic evaluation of high-dose etoposidephosphate after a 2-hour infusion in patients with solid tumors, CancerChemother. Pharmacol. 38 (4) (1996) 378 –384.
+[89] S.Z. Fields, D.R. Budman, R.R. Young, W. Kreis, R. Ingram, P.
+Schulman, R.C. Cherny, J. Wright, J. Behr, C. Snow, L.P. Schacter, PhaseI study of high-dose etoposide phosphate in man, Bone MarrowTransplant. 18 (5) (1996) 851 –856.
+[90] O.H. Chan, H.L. Schmid, L.A. Stilgenbauer, W. Howson, D.C. Horwell,
+B.H. Stewart, Evaluation of a targeted prodrug strategy to enhance oralabsorption of poorly water-soluble compounds, Pharm. Res. 15 (7)
+(1998) 1012 –1018.
+[91] R.N.V.S. Mamidi, R. Mullangi, J. Kota, R. Bhamidipati, A.A. Khan, K.
+Katneni, S. Datla, S.K. Singh, K.Y. Rao, C.S. Rao, N.R. Srinivas, R.Rajagopalan, Pharmacological and pharmacokinetic evaluation of
+celecoxib prodrugs in rats, Biopharm. Drug Dispos. 23 (7) (2002)
+273–282.
+[92] S.K. Singh, S. Vobbalareddy, S.R. Kalleda, S.R. Casturi, S.R. Datla, R.N.
+V.S. Mamidi, R. Mullangi, R. Ramanujam, K.R. Yeleswarapu, J. Iqbal,
+Identification of 2-hydroxymethyl-4-[5-(4-methoxyphenyl)-3-trifluoro-
+methyl-pyrazol-1-yl]- n-propionylbenzenesulfonamide sodium as a po-
+tential COX-2 inhibitor for oral and parenteral administration, Bioorg.Med. Chem. 14 (24) (2006) 8626 –8634.
+[93] Y. Sohma, Y. Hayashi, M. Skwarczynski, Y. Hamada, M. Sasaki, T.
+Kimura, Y. Kiso, O –N intramolecular acyl migration reaction in the
+development of prodrugs and the synthesis of difficult sequence-
+containing bioactive peptides, Biopolymers 76 (4) (2004) 344 –356.
+[94] Y. Hamada, J. Ohtake, Y. Sohma, T. Kimura, Y. Hayashi, Y. Kiso,
+New water-soluble prodrugs of hiv protease inhibitors based on O –N
+intramolecular acyl migration, Bioorg. Med. Chem. 10 (12) (2002) 4155.
+[95] Y. Hamada, H. Matsumoto, T. Kimura, Y. Hayashi, Y. Kiso, Effect of
+the acyl groups on O –N acyl migration in the water-soluble prodrugs of
+HIV-1 protease inhibitor, Bioorg. Med. Chem. Lett. 13 (16) (2003)2727–2730.
+[96] K. Wiwattanawongsa, V. Tantishaiyakul, L. Lomlim, Y. Rojanasakul, S.
+Pinsuwan, S. Keawnopparat, Experimental and computational studies ofepithelial transport of mefenamic acid ester prodrugs, Pharm. Res. 22 (5)
+(2005) 721 –727.
+[97] B. Ruggeri, J. Singh, D. Gingrich, T. Angeles, M. Albom, H. Chang, C.
+Robinson, K. Hunter, P. Dobrzanski, S. Jones-Bolin, L. Aimone, A.Klein-Szanto, J.-M. Herbert, F. Bono, P. Schaeffer, P. Casellas, B. Bourie,
+R. Pili, J. Isaacs, M. Ator, R. Hudkins, J. Vaught, J. Mallamo, C. Dionne,
+CEP-7055: a novel, orally active pan inhibitor of vascular endothelialgrowth factor receptor tyrosine kinases with potent antiangiogenicactivity and antitumor efficacy in preclinical models, Cancer Res. 63 (18)
+(2003) 5978 –5991.
+[98] D.E. Gingrich, D.R. Reddy, M.A. Iqbal, J. Singh, L.D. Aimone, T.S.
+Angeles, M. Albom, S. Yang, M.A. Ator, S.L. Meyer, C. Robinson, B.A.
+Ruggeri, C.A. Dionne, J.L. Vaught, J.P. Mallamo, R.L. Hudkins, A new
+class of potent vascular endothelial growth factor receptor tyrosine kinaseinhibitors: Structure-activity relationships for a series of 9-alkoxymethyl-12-(3-hydroxypropyl)indeno[2,1-a]pyrrolo[3,4-]carbazole-5-ones and
+the identification of CEP-5214 and its dimethylglycine ester prodrug
+clinical candidate CEP-7055, J. Med. Chem. 46 (25) (2003) 5375 –5388.
+[99] T.T. Shen, C.A. Winter, Chemical and biological studies on indometh-
+acin, sulindac and their analogs, in: N.J. Harper, A.B. Simmonds (Eds.),
+Advances in Drug Research, Academic Press, London, 1977.
+[100] N.M. Davies, M.S. Watson, Clinical pharmacokinetics of sulindac. A
+dynamic old drug, Clin. Pharmacokinet. 32 (6) (1997) 437 –459.
+[101] T. Godfraind, G. Towse, J.M. Van Nueten, Cinnarizine —a selective
+calcium entry blocker, Drugs Today 18 (1) (1982) 27 –42.[102] M.G. Banaszczyk, A.T. Carlo, V. Millan, A. Lindsey, R. Moss, D.J.
+Carlo, S.S. Hendler, Propofol phosphate, a water-soluble propofolprodrug: in vivo evaluation, Aneth. Anal. 95 (5) (2002) 1285 –1292.
+[103] J. Fechner, H. Ihmsen, C. Schiessl, C. Jeleazcov, J.J. Vornov, H.
+Schwilden, J. Schuettler, Sedation with GPI 15715, a water-soluble
+prodrug of propofol, using target-controlled infusion in volunteers,Aneth. Anal. 100 (3) (2005) 701 –706.
+[104] D. Fleisher, K.C. Johnson, B.H. Stewart, G.L. Amidon, Oral absorption
+of 21-corticosteroid esters: a function of aqueous stability and intestinal
+enzyme activity and distribution, J. Pharm. Sci. 75 (10) (1986) 934 –939.
+[105] A. Bentley, M. Butters, S.P. Green, W.J. Learmonth, J.A. MacRae, M.C.
+Morland, G. O'Connor, J. Skuse, The discovery and process development
+of a commercial route to a water soluble prodrug, fosfluconazole, Org.Process Res. Dev. 6 (2) (2002) 109 –112.
+[106] S. Sobue, K. Tan, G. Layton, V. Leclerc, A. Weil, The effects of renal
+impairment on the pharmacokinetics and safety of fosfluconazole and
+fluconazole following a single intravenous bolus injection of fosfluco-nazole, Br. J. Clin. Pharmacol. 57 (6) (2004) 773 –784.
+[107] Y . Ueda, J.D. Matiskella, J. Golik, T.P. Connolly, T.W. Hudyma, S.
+Venkatesh, M. Dali, S.-H. Kang, N. Barbour, R. Tejwani, S. Varia, J. Knipe,M. Zheng, M. Mathew, K. Mosure, J. Clark, L. Lamb, I. Medin, Q. Gao, S.Huang, C.-P. Chen, J.J. Bronson, Phosphonooxymethyl prodrugs of the
+broad spectrum antifungal azole, ravuconazole: synthesis and biological
+properties, Bioorg. Med. Chem. Lett. 13 (21) (2003) 3669 –3672.
+[108] S. Arikan, J.H. Rex, Ravuconazole, Curr. Opin. Investig. Drugs 3 (4)
+(2002) 555 –561.
+[109] J.P. Krise, S. Narisawa, V.J. Stella, A novel prodrug approach for tertiary
+amines. 2. Physicochemical and in vitro enzymatic evaluation of selectedN-phosphonooxymethyl prodrugs, J. Pharm. Sci. 88 (9) (1999) 922 –927.
+[110] J.P. Krise, J. Zygmunt, G.I. Georg, V.J. Stella, Novel prodrug approach for
+tertiary amines: synthesis and preliminary evaluation of N-phosphonoox-
+ymethyl prodrugs, J. Med. Chem. 42 (16) (1999) 3094 –3100.
+[111] C. Mueller, H. Wollmann, Stability of drugs and pharmaceuticals. 26
+studies on the stability of drugs with medium stability, Pharmazie 41 (1)
+(1986) 53.
+[112] F.P. Abramson, H.C. Miller Jr., Bioavailability, distribution and
+pharmacokinetics of die thylstilbestrol produced from stilphostrol,
+J. Urol. 128 (6) (1982) 1336 –1339.
+[113] K.C. Murdock, V.J. Lee, R.V. Citarella, F.E. Durr, G. Nicolau, M.
+Kohlbrenner, N-phosphoryl derivatives of bisantrene. Antitumor pro-
+drugs with enhanced solubility and reduced potential for toxicity, J. Med.
+Chem. 36 (15) (1993) 2098 –2101.
+[114] G. Powis, J.S. Kovach, Disposition of bisantrene in humans and rabbits:
+evidence for intravascular deposition of drug as a cause of phlebitis,
+Cancer Res. 43 (2) (1983) 925 –929.
+[115] R.W. Brockman, F.M. Schabel, J.A. Montgomery, Biologic activity of
+9-b-d-arabinofuranosyl-2-fluoroadenine, a metabolically stable analogof 9-b-d-arabinofuranosyladenine, Biochem. Pharmacol. 26 (22)
+(1977) 2193 –2196.
+[116] W. Plunkett, P. Huang, V. Gandhi, Metabolism and action of fludarabine
+phosphate, Sem. Oncol. Nurs. 17 (5, Suppl. 8) (1990) 3 –17.
+[117] J. Leppanen, J. Huuskonen, J. Savolainen, T. Nevalainen, H. Taipale, J.
+Vepsalainen, J. Gynther, T. Jarvinen, Synthesis of a water-soluble prodrug
+of entacapone, Bioorg. Med. Chem. Lett. 10 (17) (2000) 1967.
+[118] N.L. Pochopin, W.N. Charman, V .J. Stella, Amino acid derivatives of
+dapsone as water-soluble prodrugs, Int. J. Pharm. 121 (2) (1995) 157 –167.
+[119] N.L. Pochopin, W.N. Charman, V.J. Stella, Pharmacokinetics of dapsone
+and amino acid prodrugs of dapsone, Drug Metab. Dispos. 22 (5) (1994)770–775.
+[120] J.J. Talley, S.R. Bertenshaw, D.L. Brown, J.S. Carter, M.J. Graneto, M.S.
+Kellogg, C.M. Koboldt, J. Yuan, Y.Y. Zhang, K. Seibert, N-[[(5-methyl-
+3-phenylisoxazol-4-yl)- phenyl]sulfonyl]propanamide, sodium salt, par-ecoxib sodium: a potent and selective inhibitor of COX-2 for parenteral
+administration, J. Med. Chem. 43 (9) (2000) 1661 –1663.
+[121] P. Prasit, Z. Wang, C. Brideau, C.C. Chan, S. Charleson, W. Cromlish, D.
+Ethier, J.F. Evans, A.W. Ford-Hutchinson, J.Y. Gauthier, R. Gordon, J.Guay, M. Gresser, S. Kargman, B. Kennedy, Y. Leblanc, S. Leger, J.
+Mancini, G.P. O'Neill, M. Ouellet, M.D. Percival, H. Perrier, D.693 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694
+Riendeau, I. Rodger, P. Tagari, M. Therien, P. Vickers, E. Wong, L.J. Xu,
+R.N. Young, R. Zamboni, S. Boyce, N. Rupniak, M. Forrest, D. Visco, D.Patrick, The discovery of rofecoxib, [MK 966, Vioxx (R), 4-(4¢-methylsulfonylphenyl)-3-phenyl-2(5H)-furanone], an orally active
+cyclooxygenase-2 inhibitor, Bioorg. Med. Chem. Lett. 9 (13) (1999)
+1773.
+[122] T.D. Penning, J.J. Talley, S.R. Bertenshaw, J.S. Carter, P.W. Collins, S.
+Docter, M.J. Graneto, L.F. Lee, J.W. Malecha, J.M. Miyashiro, R.S.
+Rogers, D.J. Rogier, S.S. Yu, G.D. Anderson, E.G. Burton, J.N. Cogburn,S.A. Gregory, C.M. Koboldt, W.E. Perkins, K. Seibert, A.W. Veenhuizen,Y.Y. Zhang, P.C. Isakson, Synthesis and biological evaluation of the 1,5-
+diarylpyrazole class of cyclooxygenase-2 inhibitors: identification of 4-
+[5-(4-methylphenyl)-3- (trifluoromethyl)-1H-pyrazol-1-yl]benzenesulfo-namide (SC-58635, celecoxib),, J. Med. Chem. 40 (9) (1997) 1347 –1365.
+[123] L.A. Sorbera, P.A. Leeson, J. Castaner, R.M. Castaner, Valdecoxib and
+parecoxib sodium, Drugs Future 26 (2) (2001) 133 –140.
+[124] H. Bundgaard, C. Larsen, P. Thorbek, Prodrugs as drug delivery systems.
+XXVI. Preparation and enzymic hydrolysis of various water-soluble
+amino acid esters of metronidazole, Int. J. Pharm. 18 (1-2) (1984) 67 –77.
+[125] H. Bundgaard, E. Jensen, E. Falch, S.B. Pedersen, Allopurinol prodrugs.
+V. Water-soluble N-substituted (aminomethyl)benzoyloxymethyl allopu-rinol derivatives for parenteral or rectal delivery, Int. J. Pharm. 64 (1)
+(1990) 75 –87.
+[126] H. Bundgaard, E. Jensen, E. Falch, Water-soluble, solution-stable, and
+biolabile n-substituted (aminomethyl)benzoate ester prodrugs of acyclo-vir, Pharm. Res. 8 (9) (1991) 1087 –1093.
+[127] Y. Hayashi, M. Skwarczynski, Y. Hamada, Y. Sohma, T. Kimura, Y. Kiso,
+A novel approach of water-soluble paclitaxel prodrug with no auxiliaryand no byproduct: design and synthesis of isotaxel, J. Med. Chem. 46 (18)(2003) 3782 –3784.
+[128] Y.L. Leu, S.R. Roffler, J.W. Chern, Design and synthesis of water-soluble
+glucuronide derivatives of camptothecin for cancer prodrug monotherapyand antibody-directed enzyme prodrug therapy (adept), J. Med. Chem. 42
+(18) (1999) 3623 –3628.
+[129] Z.M. Prijovich, Y.L. Leu, S.R. Roffler, Stability of the new prodrug
+9-aminocamptothecin glucuronide (9ACG) in the presence of humanserum albumin, Biochem. Pharmacol. 66 (7) (2003) 1181.
+[130] V.J. Stella, P.E. Kennedy, Water-soluble rapamycin prodrugs, USA,
+Patent. 85-806152: 4650803, 19851206, 1987.
+[131] J.G. Supko, L. Malspeis, Dose-dependent pharmacokinetics of rapamy-
+cin-28- n,n-dimethylglycinate in the mouse, Cancer Chemother. Pharma-
+col. 33 (4) (1994) 325 –330.
+[132] R. Bhatt, P. de Vries, J. Tulinsky, G. Bellamy, B. Baker, J. Singer, P.
+Klein, Synthesis and in vivo antitumor activity of poly(
+L-glutamic acid)
+conjugates of 20(s)-camptothecin, J. Med. Chem. 46 (1) (2003) 190 –193.
+[133] J.G. Slatter, L.J. Schaaf, J.P. Sams, K.L. Feenstra, M.G. Johnson, P.A.
+Bombardt, K.S. Cathcart, M.T. Verburg, L.K. Pearson, L.D. Compton, L.L.Miller, D.S. Baker, C.V . Pesheck, R.S. Lord, Pharmacokinetics, metabo-lism, and excretion of irinotecan (CPT-11) following i.v. Infusion of [14C]
+CPT-11 in cancer patients, Drug Metab. Dispos. 28 (4) (2000) 423 –433.
+[134] E. Mussini, F. Marcucci, R. Fanelli, A. Guaitani, S. Garattini, Analytical
+and pharmacokinetic studies on the optical isomers of oxazepam
+succinate half-ester, Biochem. Pharmacol. 21 (1) (1972) 127 –129.
+[135] M. Salmona, C. Saronio, R. Bianchi, F. Marcucci, E. Mussini, In vitro
+hydrolysis of oxazepam succinate half-ester by a stereospecific soluble
+esterase from different animal species, J. Pharm. Sci. 63 (2) (1974)
+222–225.
+[136] S.S. Walkenstein, R. Wiser, C.H. Gudmundsen, H.B. Kimmel, R.A.
+Corradino, Absorption, metabolism, and excretion of oxazepam and its
+succinate half-ester, J. Pharm. Sci. 53 (10) (1964) 1181 –1186.
+[137] G.D. Laubach, S.Y. P'an, H.W. Rudel, Steroid anesthetic agent, Science
+122 (1955) 78.
+[138] F.J. Murphy, N.P. Quadagni, F. DeBon, Use of steroid anesthesia in
+surgery, JAMA 158 (1955) 1412 –1414.
+[139] E. JEnsen, H. Bundgaard, N-substituted (aminomethyl)benzoate 21-
+esters of corticosteroids as water-soluble, solution-stable and biolabile
+prodrugs, Acta Pharm. Nord. 4 (1) (1992) 35 –42.
+[140] B.D. Anderson, R.A. Conradi, K.E. Knuth, Strategies in the design of
+solution-stable, water-soluble prodrugs. I: a physical-organic approach topro-moiety selection for 21-esters of corticosteroids, J. Pharm. Sci. 74 (4)
+(1985) 365 –374.
+Glossary
+ADDR: advanced drug delivery reviews
+ADME: absorption, distribution, metabolism and elimination
+AIDs: autoimmune deficiency syndrome
+BCS: biopharmaceutics classification system
+DMSO: dimethylsulfoxide
+DR: dissolution rate
+GIT: gastrointestinal tract
+HIV: human immunodeficiency virus
+HTS: high throughput screening
+ICU: intensive care unit
+i.m.: intramuscular
+i.v.: intravenous
+NCE: new chemical entityNCE
+PEG 400: polyethylene glycol 400
+Pgp: P -glycoprotein
+s.c.: subcutaneous
+SEDDS: self-emulsifying drug delivery system
+SIBLM: simulated intestinal bile salt and lecithin mixture
+TPGS: d -α-tocopheryl polyethelene glycol 1000 succinate694 V .J. Stella, K.W. Nti-Addae / Advanced Drug Delivery Reviews 59 (2007) 677 –694

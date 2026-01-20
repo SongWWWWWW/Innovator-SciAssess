@@ -1,0 +1,3176 @@
+Subscriber access provided by CORNELL UNIVERSITY LIBRARY
+The Journal of Organic Chemistry is published by the American Chemical Society.
+1155 Sixteenth Street N.W., Washington, DC 20036
+Published by American Chemical Society. Copyright © American Chemical Society.
+However, no copyright claim is made to original U.S. Government works, or works
+produced by employees of any Commonwealth realm Crown government in the course
+of their duties.Article
+An Explicit Interpretation of the Directing Group Effect
+for the Pd(OAc)2-Catalyzed Aromatic C-H Activations
+Lei Zhang, and De-Cai Fang
+J. Org. Chem. , Just Accepted Manuscript  • DOI: 10.1021/acs.joc.6b00997 • Publication Date (Web): 27 Jul 2016
+Downloaded from http://pubs.acs.org on July 28, 2016
+Just Accepted
+“Just Accepted” manuscripts have been peer-reviewed and accepted for publication. They are posted
+online prior to technical editing, formatting for publication and author proofing. The American Chemical
+Society provides “Just Accepted” as a free service to the research community to expedite the
+dissemination of scientific material as soon as possible after acceptance. “Just Accepted” manuscripts
+appear in full in PDF format accompanied by an HTML abstract. “Just Accepted” manuscripts have been
+fully peer reviewed, but should not be considered the official version of record. They are accessible to all
+readers and citable by the Digital Object Identifier (DOI®). “Just Accepted” is an optional service offered
+to authors. Therefore, the “Just Accepted” Web site may not include all articles that will be published
+in the journal. After a manuscript is technically edited and formatted, it will be removed from the “Just
+Accepted” Web site and published as an ASAP article. Note that technical editing may introduce minor
+changes to the manuscript text and/or graphics which could affect content, and all legal disclaimers
+and ethical guidelines that apply to the journal pertain. ACS cannot be held responsible for errors
+or consequences arising from the use of information contained in these “Just Accepted” manuscripts.
+An Explicit Interpretation of the Directing Group E ffect for the 
+Pd(OAc)2-Catalyzed Aromatic C-H Activations 
+Lei Zhang and DePCai Fang* 
+College of Chemistry, Beijing Normal University, Be ijing 100875, China 
+EPmail: dcfang@bnu.edu.cn  
+ 
+Abstract:  A comprehensive DFT investigation has been perform ed for a series of the 
+Pd(OAc) 2Pcatalyzed CPH activations, updating and extending the understanding of 
+directing group effect. In the beginning, the direc ted and undirected CPH activation 
+mechanisms, based on 10 model reactions, have been discussed comparatively, which 
+disclosed that directing group can exert a thermody namic driving force, not necessarily a 
+kinetic promotion, on the CPH activation process. S ince formation of the open palladation 
+species via  the undirected pathway is thermodynamically unspon taneous (∆G = 4~9 
+kcal/mol), in sharp contrast to that of the cyclopa lladation species via  the directed 
+pathway (∆G < 0). Further calculations revealed tha t the freePenergy barriers of 
+protonPtransfer are in fact not so high on the undi rected pathway (17~24 kcal/mol) while 
+mediation of some OPcenter groups in the directed p athway would increase the 
+freePenergy barriers of protonPtransfer. For pyridi ne NPoxide systems, the undirected 
+Page 1 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+mechanism was estimated to be more plausible than t he 4PmemberPdirected one both 
+thermodynamically and kinetically. In addition, the  uncommon 7Pmembered 
+cyclopalladation has been tentatively explored usin g two current examples, predicting 
+that electronPrich directing groups can help to sta bilize the 7Pmembered palladacycles 
+formed. 
+1. Introduction 
+CPH bond functionalizations via  cyclopalladation in PdPmediated syntheses provided  an 
+alternative, or even a more competitive, strategy t o standard organic methods. 1 They 
+displayed a wide prospect of applications to the fu nctionalizations of arenes and 
+heteroarenes, which were very useful in the product ion of many valuable organic 
+moieties. 2 A general reaction pathway involves in most cases three processes, namely, (a) 
+the regioselective incorporation of the catalyst Pd  atom into a substrate CPH bond known 
+as the CPH activation; (b) a group transfer reactio n with the coupling partner; (c) usually 
+ending up with the reductive elimination or the βPH  elimination to close catalytic cycles 
+and to release couplingPproducts. The importance of  this synthetic methodology has been 
+emphasized in dozens of review papers. 1b, 3  
+An effective way to achieve the regioselective ortho Ppalladation is based on the 
+complexation assisted CPH activation mediated by di recting groups,1a, 4  which refer to a 
+particular class of substrate functionalities beari ng appropriate heteroatoms (e.g., O, N, S 
+and P). The complexation between catalysts and dire cting groups makes an ortho  CPH 
+bond relatively proximal to metal centers and thus facilitates its activation in a 
+regioselective manner, normally resulting in stable  palladacycles. Experimental works 
+confirmed two structural factors of special relevan ce to reaction efficiencies, including Page 2 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+the nature of directing groups and the position of heteroatoms, and the latter 
+unambiguously arose from a strong propensity for fo rmation of the 5Pmembered or 
+6Pmembered palladacycles. 1a  This mechanistic dichotomy toward understanding th e 
+directing group effect was one of the main interest s in our research group, wherein our 
+previous work 5 focused specifically on the relationships between the type of directing 
+groups and the experimental yield for a series of o xidative Heck reactions. 
+In most cases, functionalities with an αPheteroatom  have not been related essentially 
+with the term of cyclopalladation or directed CPH a ctivation, since the supposed 
+4Pmembered palladacycles might have a high degree o f strain preventing their formation. 
+A series of experimental works 6 have proved that the aromatics, like anisole, 
+chlorobenzene and their derivatives, were commonly inefficient toward CPH activations 
+by the use of catalytic Pd(OAc) 2 or PdCl 2. However, they displayed moderatePtoPhigh 
+performance under more demanding reaction condition s, especially using excess aromatic 
+substrates, such as 10 to 100 equivalents, or even the coPsolvents. Mixtures of oP, mP and 
+pPcouplingPproducts have been isolated, 6 implying that the undirected CPH activation 
+pathway should be plausible with the occurrence of some open palladation intermediates. 
+The nonPfunctionalized alkylbenzenes exhibited the similar chemical behavior from the 
+literature reports. 7 Conversely, pyridine NPoxides were observed to be compatible, under 
+general synthetic conditions, with many coupling pa rtners toward CPH functionalizations 
+that occurred solely at the ortho Ppositions, 8 raising the question whether the anionic 
+αPOPcenter was able to direct the 4Pmembered cyclop alladation for the pyridine NPoxide 
+systems. 
+The 5Pmembered and 6Pmembered cyclopalladations wer e so prevalent in the CPH Page 3 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+activation chemistry 1a  that one may feel neither surprised nor excited ab out the 
+crossPcouplings reacting efficiently at the ortho Ppositions of aromatic rings bearing a βP 
+or γPheteroatom. Examples in the literatures covere d lots of organic functionalities, such 
+as ketones, 9aPc esters, 9a, d carboxylic acids, 9e, f  alcohols, 9g, h amides, 9iPk imines, 10aPc 
+pyridines, 10dPf oximes, 10g, h  thioethers and phosphines, 11  among which OPcontaining 
+functionalities were the most frequently used as di recting groups, followed by 
+NPcontaining groups and then the corresponding SP o r PPcontaining groups. The XPray 
+determinations have already characterized some 5Pme mbered and 6Pmembered 
+palladacycles as intermediates, 12  which were isolated from the reactions of Pd(OAc) 2 
+with the corresponding aromatic substrates, contain ing OP, NP or SPcenter groups, in the 
+absence of coupling partners. Some typical aromatic s used in the 5Pmembered and 
+6Pmembered cyclopalladations are given in Scheme 1,  in which the observed reaction 
+positions are indicated with red small cycles. 
+Scheme 1.  Some typical aromatic substrates used in the Pd(OA c) 2Pcatalyzed CPH 
+functionalizations with the observed reaction posit ions being indicated. Page 4 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+Noteworthy is that the reactant amount used can als o be an important determinant of 
+reaction mechanism for a given directing group syst em. For example, both acetylbenzene 
+derivatives and benzoates displayed boundary chemic al behaviors in some 
+Pd(OAc) 2Pcatalyzed CPH functionalizations. The sole ortho  crossPcouplings have 
+commonly been observed under general reaction condi tions, whereas mixtures of oP, mP 
+and pPproducts have been isolated when performing the re actions by the use of excess 
+reactants. 6a, b, 7d 
+Directing groups with a δPheteroatom were theoretic ally probable to constitute some 
+7Pmembered palladacycles with the Pd(OAc) 2 catalyst, and in fact, such 7Pmembered 
+cyclopalladations have still been far away from bei ng accepted in the PdPcatalyzed CPH 
+activation chemistry. 1a  However, a rather limited number of works have ind icated the 
+involvement of 7Pmembered palladacycles to be possi ble, where some specialized 
+δPheteroatom based aromatics resulted in the regios elective ortho  CPH functionalizations. 
+Yu’s group, for example, performed the alkenylation  reaction of hydrocinnamic acids Page 5 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+catalyzed by Pd(OAc) 2,13  indicating that KHCO 3 as a base was crucial to afford the 
+desired products in good yields (see Scheme 2), sin ce neither KBr nor KI (actually salt) 
+could generate any desired products. The same resea rch team also achieved the ortho  
+alkenylation, in a similar manner, using the aromat ics substituted by a C3 alkyl tether 
+terminated by a sulfonamide group. 14  The observed results could be explained on the 
+basis of 7Pmembered cyclopalladation pathway induce d by a carbonyl oxygen. Yang and 
+coPworkers reported, in a recent work, a novel meth od for the PdPcatalyzed CPH bond 
+acylation of 2Pphosphorylbiphenyl to produce some s ubstituted 
+2’PphosphorylbiphenylP2Pacyl compounds, 15  presenting an unprecedented 7Pmembered 
+CPH activation process in virtue of the R 2P=O directing group (see Scheme 2). 
+ 
+ 
+Scheme 2.  Two representative CPC crossPcoupling reactions in  the literatures probably 
+involving the 7Pmembered cyclopalladation process. 
+ 
+To sum up, CPH bond functionalizations through both  5Pmembered and 6Pmembered 
+cyclopalladations have been investigated extensivel y and developed maturely, 1a  while 
+those via  4Pmembered or 7Pmembered cyclopalladations could h ave only been applied to 
+a rather limited scope of aromatics. Considering th e comprehensive exploration of 
+directing group effect by computational method has been rather deficient in the literatures, Page 6 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+we therefore use the density functional theory (DFT ) calculations to explore, from both 
+kinetic and thermodynamic aspects, the relationship s between directing group and 
+chemical reactivity for a series of the Pd(OAc) 2Pcatalyzed CPH activations. Our attention 
+will also be paid to the variation of reaction mech anisms associated with modulation of 
+reaction conditions, such as the ring size of the f ormed palladacylic structures, the 
+amount of substrates, and so on. It is our belief t hat such a comprehensive investigation is 
+crucial and valuable for organic chemists to unders tand deeply the roles played by 
+different directing group systems. 
+2. Results and Discussion 
+2.1  C-H activation mechanisms: directed and undire cted pathways  
+Within the realm of CPH activation chemistry, direc ting groups refer in particular to the 
+functionalities incorporating with either a βP or γ Pheteroatom (see Scheme 1), due to a 
+clear preference for formation of the 5Pmembered or  6Pmembered palladacycles. 1a  While 
+for aromatic substrates bearing an αPheteroatom, li ke anisole and chlorobenzene, the 
+Pd(OAc) 2Pcatalyzed CPH activations are mostly assigned as t hose without directing group 
+participation, 16  since the supposed 4Pmembered palladacycles usuall y have a high degree 
+of stain probably preventing their formation. These  mean that there may exist both the 
+directed and undirected pathways for many Pd(OAc) 2Pcatalyzed CPH activation processes, 
+where the competition may be dictated by a combinat ion of several factors, especially the 
+ring size of the palladacyclic structures formed.  
+In this section, some typical reaction systems visi ted frequently in the literatures are 
+modelled by using DFT calculations to gain the mech anistic insights into CPH activation 
+pathways. Owing to the diversity of the subsequent transformations happening at the Page 7 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+generated CPH activation products, we will select a  series of oxidative Heck couplings 
+and other related CPC bondPforming reactions as tes t benchmarks. Some typical 
+subsequent processes with coupling partners will on ly be given in the supporting 
+information for references. 
+2.1.1 5- and 6-member-directed C-H activation mecha nisms 
+CPH functionalizations directed by a βPheteroatom a llow formation of the 5Pmembered 
+palladacylic species as intermediate products, whic h become quite concerned issues in 
+the current CPH activation chemistry. 1a  Among them, benzamide and its derivatives have 
+been the most extensively studied systems in the ox idative Heck couplings, which 
+furnished exclusively the ortho  alkenylation products in high reaction yields. 9iPk The 
+following calculations take the reaction of benzami de ( 1a ) with Pd(OAc) 2 as a model to 
+acquire the kinetic and thermodynamic properties of  5Pmembered cyclopalladation, as 
+depicted in Figure 1 (in black).  
+The located reaction mechanisms are generally simil ar to those reported in many 
+previous theoretical papers, 17  involving multiple elementary steps with the 
+protonPabstraction being ratePlimiting. In the firs t step, 1a  combines with the Pd(OAc) 2 
+catalyst through its carbonyl oxygen exchanging wit h an OParm on the κ 2Pacetate ligand, 
+forming the initial complex INT5-1a  via  the 5Pcoordinate transition state TS5-1a . 
+Following this, an intramolecular ligand substituti on from INT5-1a  to INT5-2a  affords 
+the reaction precursor via  the transition state TS5-2a , from which an OParm on the other 
+κ2Pacetate ligand is replaced by a benzene ortho  carbon based on the Pd…π interaction. 
+Subsequently, INT5-2a  would undergo the protonPabstraction induced by a cis Pacetate 
+oxygenPatom through a 6Pcenter transition structure  TS5-3a , itself relaxing to the Page 8 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+5Pmembered palladacycle  INT5-3a  as the intermediate product. 
+The freePenergy profiles calculated at the B3LYPPID SCRF/def2TZVP level of theory 
+show that the ratePdetermining freePenergy barrier ( TS5-3a ) is up to 21.7 kcal/mol, 
+readily accessible under mild conditions, and the 5 Pmembered palladacycle INT5-3a  is 
+obviously more stable with respect to the initial r eactants (P6.0 kcal/mol in freePenergy). 
+These results can unambiguously support such a 5Pme mbered cyclopalladation to be 
+favorable both kinetically and thermodynamically, a nd therefore, it is understandable that 
+some structurally related 5Pmembered palladacyclic intermediates have been isolated and 
+characterized in the stoichiometric syntheses by di fferent research groups.12   
+The relative freePenergies obtained from the B3LYPP IDSCRF/DGDZVP method are 
+given in the parentheses, from which one can observ e that the basis set effect on relative 
+freePenergy is not so obvious, and in most cases, t he difference is only ca. 2.0 kcal/mol or 
+less, but it is predicted to be ca. 4.0 kcal/mol more stable for TS5-1a using the DGDZVP 
+basis set. In fact, all the reaction systems simula ted in this paper display the similar basis 
+set effect, in which the relative freePenergies for  the ratePdetermining transition states and 
+the final intermediates are estimated to be rather close between the two basis sets used. 
+Therefore, only the B3LYPPIDSCRF/def2TZVP data will  be discussed except noted 
+elsewhere.  Page 9 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+Figure 1.  5PmemberPdirected CPH activation mechanisms for se lected aromatics ( 1a , 1b , 
+1c  and 1d ) with catalytic Pd(OAc) 2. Geometries were optimized at the 
+B3LYPPIDSCRF/DGDZVP level of theory and then single  point calculations were carried 
+out using the B3LYPPIDSCFR/def2TZVP theoretical mod el in DCE solvent. Relative 
+freePenergies calculated at the B3LYPPIDSCFR/DGDZVP  level of theory were given in 
+the parentheses. 
+ 
+Besides 1a , aromatic ketones (PhCOR) and esters (PhCOOR) were  also very important 
+raw materials in many kinds of the PdPcatalyzed CPH  functionalizations, 9aPf most of which 
+presented regioselective ortho  crossPcouplings in support of the 5PmemberPdirecte d 
+mechanism. Aiming at these systems, we select acety lbenzene ( 1b ) and ethyl benzoate 
+(1c ) as the model reactants to study the CPH activatio n mechanisms catalyzed by Page 10 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+Pd(OAc) 2, and the calculation results are provided in Figur e 1 with different colors. 
+Figure 1 clearly shows that modulation of the Y gro up from NH 2 to CH 3 or to 
+OCH 2CH 3 does not obviously alter the reaction mechanisms b ut does affect the 
+freePenergy profiles, in that the transition states  TS5-3x  become higher in freePenergy 
+(25.0 and 26.4 kcal/mol for TS5-3b  and TS5-3c ) and the cyclopalladation intermediates 
+INT5-3x  coincidentally become less stable (P4.5 and P0.5 k cal/mol for INT5-3b  and 
+INT5-3c ). In other words, the overall transformation becom es monotonously more 
+difficult when changing the NH 2 group to CH 3 then to OCH 2CH 3 both kinetically and 
+thermodynamically, resulting in the order of 1a  > 1b  > 1c for overall reactivity.  
+The coordination ability of different carbonyl oxyg ens should be of essential relevance 
+to the observed chemical activity, as the three INT5-3x  (or TS5-3x ) structures mainly 
+differ in the nature of the PdPO coordination bonds  formed. Since Pd(II)PO coordination 
+bonds have significant electrostatic and covalent c omponents, the combined natural bond 
+orbital (NBO) 18  and molecular orbital (MO) analyses may provide a deeper 
+understanding on the above results. In general, the  larger charge separation between two 
+adjacent atoms is indicative of the stronger inonic  attraction formed. It can be noticed 
+from Figure 2 that the NBO charge obtained with B3L YPPIDSCRF/DGDZVP at the 
+carbonly oxygen of 1b  (P0.601 e) is evidently less negative than those o f 1a  (P0.673 e) 
+and 1c  (P0.660 e), which is in good agreement with the fa ct that both –NH 2 and –OR are 
+good πPelectron donor and the former is more pronou nced in this aspect. These charges 
+display the similar pattern in the transition state s TS5-3x  and intermediates INT5-3x , 
+while the NBO charges at the palladium center seem to be unaffacted by varying 
+substitutents (e.g., +0.763~+0.765 e for TS5-3x  and +0.700~+0.702 e for INT5-3x ). Page 11 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+Therefore, 1b  is predicted to be the least favorable from the NB O charge distributions 
+while both 1a  and 1c  seem to be favorable. 
+On the other hand, these PdPO coordination bonds ma y contain a large percentage of 
+covalent contribution, for which the lone pair orbi tals of carbonyl oxygen should mainly 
+be responsible. In this respect, the highest canoni cal MOs having main character of 
+carbonyl oxygen lone pair are selected for reactant s 1a, 1b and  1c , and the corresponding 
+energy levels are list in Figure 2 for comparison. The lone pair orbital of 1c  is observed to 
+be substantially lowerPlying with respect to those of 1a  and 1b  (i.e., P0.281 a.u. vs  P0.258 
+and P0.259 a.u.), implying that the carbonyl oxygen  of 1c  is less prone to form significant 
+charge transfer interaction with the neighboring pa lladium center, compared to those of 
+1a  and 1b . In summary, both the electrostatic interaction an d the  orbital interaction are 
+responsible for the reactivity of reactants 1a , 1b  and 1c . 
+In fact, the atomsPinPmolecules (AIM) topological a nalyses may be more 
+straightforward for comparing the relative stabilit y of different PdPO coordination bonds. 
+The electron density values at the PdPO bond critic al points are calculated to be 0.079, 
+0.076, and 0.073 a.u. (see Figure 2) for INT5-3a , INT5-3b  and INT5-3c , respectively, 
+being parallel with the observed variation in relat ive freePenergies. 
+ 
+Figure 2. NBO charge distributions at selected atomic centers , energy levels (in a.u.) of 
+lone pair molecular orbitals, and electron density values (in a.u.) at bond critical points Page 12 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+for a series of stationary points, calculated at th e B3LYP/DGDZVP level of theory. 
+Different colors are used for different reactants ( 1a : black, 1b : red, 1c : blue).  
+ 
+Arylketimine ( 1d ) 10b,c  has also been modelled as a reactant in our calcul ations for 
+making a comparison between the OPbased and NPbased  directing groups. The results in 
+Figure 1 (in pink) indicate that all the main stati onary points for 1d  system are stabilized 
+by 5~7 kcal/mol in relative freePenergy with respect  to those for 1a  system, which can be 
+ascribed to the bonding reinforcement of PdPN relat ive to PdPO. Our previous work 5 
+reported that PdPN coordination bond is ca. 8~10 kcal/mol inherently stronger than PdPO 
+for the Pd(OAc) 2 catalyst. In addition, benzylmethylsulfide ( 1e ), a typical SPcenter 
+directing group system, shows the similar reactivit y to 1d  based on our calculations; 
+detailed information will be given in the supportin g information. 
+The corresponding 6Pmembered cyclopalladations, sim ilar to the 5Pmembered 
+counterparts, normally require the participation fr om a γPheteroatom based directing 
+group to afford the 6Pmembered palladacylic species . NPphenylacetamide ( 1f) was one of 
+the most prevalent aromatic substrates in the PdPca talyzed CPH functionalizations, 1c  and 
+the experimental findings exhibited the exclusive ortho  crossPcouplings with good yields.  
+In general, the 6Pmembered CPH activation mechanism s are similar to the 5Pmembered 
+counterparts, since the protonPabstraction transiti on structure is ratePdetermining and the 
+formed palladacycle is stable as well. The results show that the reaction of 1f+Pd(OAc) 2 
+has only the freePenergy barrier of 21.2 kcal/mol f or protonPabstraction transition state 
+and then lowers the freePenergy by 5.0 kcal/mol to yield the 6Pmembered intermediate 
+product, which should be enough to verify the kinet ic and thermodynamic advantages for Page 13 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+such a 6Pmembered pathway. Considering the 6Pmember ed mechanisms have been 
+discussed in a large number of computational works,17  the detailed reaction pathways and 
+freePenergy profiles for 1f, 1g  and 1h  (see Scheme 1) will only be given in the supportin g 
+information for saving space. 
+ 
+2.1.2 Undirected C-H activation mechanisms  
+In the literatures, the oxidative Heck reactions, u sing either anisole or chlorobenzene as 
+one of the reactants, have resulted in mixtures of oP, mP and pPcouplingPproducts, 6 
+suggesting the undirected CPH activation mechanism was operating, but such syntheses 
+had to be performed by using excess aromatics (usua lly 10 to 100 equivalents). It is 
+particularly true that the nonfunctionalized arenes , such as toluene ( 1k ) and other 
+alkylbenzenes, 7 are lack of directing group, and hence only the un directed mechanism 
+can be located (see SI). More interestingly, mixtur es of oP, mP and pPcouplingPproducts 
+have been isolated by using excess 1b  and 1c  as substrates, which served as an indicator 
+of the undirected mechanism without carbonyl group participation. 6a, b, 7d 
+There are a relatively limited number of theoretica l works in the literatures 19  dealing 
+with the intermolecular CPH activation without dire cting group participation, and hence 
+four reactants, such as 1b , 1c , anisole ( 1i) and chlorobenzene ( 1j), are selected in this 
+work as the typical aromatic substrates to model th e undirected CPH activations (see 
+Figure 3). Since the reaction mechanisms for differ ent reactants 1x  (x = b, c, i and j) are 
+structurally similar with one another, 1b is used to describe the optimal reaction channel 
+for the sake of simplicity. Page 14 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+Figure 3.  Undirected CPH activation mechanisms for selected aromatics (1b , 1c , 1i and  1j) 
+with catalytic Pd(OAc) 2. Geometries were optimized at the B3LYPPIDSCRF/DGD ZVP 
+level of theory and then single point calculations were carried out using the 
+B3LYPPIDSCFR/def2TZVP theoretical model in DCE solv ent. Relative freePenergies 
+calculated at the B3LYPPIDSCFR/DGDZVP level of theo ry were given in the parentheses. 
+Relative freePenergies for ortho , meta  and para  CPH activations were provided with the 
+superscripts o, m and p.  
+ 
+In the first elementary step, one of the four OParm s is removed from the palladium 
+center by the attack of the benzene ring of reactan t 1b , affording the initial complex 
+INT-1b via  the ligandPexchange transition state TS-1b . The orientation of the benzene 
+ring in INT-1b  is almost perpendicular to the coordination plane,  indicative of a kind of 
+Pd…π bonding. Despite the coordination ability of c arbonyl oxygen, the absence of any Page 15 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+Pd…G interaction between 1b and Pd(OAc) 2 is observed along the reaction coordinates. 
+Therefore, INT-1b  should serve as the real precursor for the undirec ted 
+protonPabstraction step. 
+It is necessary to point out that the intermolecula r bonding interaction formed in 
+INT-1b  is a η 2Pstyle Pd…π coordination involving three distinct m odes, i.e., C1PC2, 
+C2PC3, or C3PC4, and hence the ortho , meta , or para  CPH bond could be deprotonated, 
+respectively. For simplicity, only the CPH activati on mechanism happening at the ortho  
+position is shown in Figure 3, which needs to climb  up a protonPabstraction 6Pcenter 
+transition state TS-2b . Subsequently, the open palladation species INT-2b  is generated as 
+the final intermediate on the undirected pathway. 
+The freePenergy profiles show that the formation of  reaction precursors INT-1x (x = b, 
+c, i and j) has to increase the freePenergy of 5.1~9 .7 kcal/mol, representing a somewhat 
+disfavored process. From a kinetic perspective, the  CPH activation steps proceed facilely 
+involving low freePenergy barriers (17.2~24.2 kcal/m ol) relative to the initial reactants. 
+Nevertheless, the overall freePenergy changes are e stimated to be 4.0~8.8 kcal/mol, 
+negating the spontaneity for formation of open pall adation intermediates under standard 
+conditions. In addition, the main values of the ent ire freePenergy profiles vary only a little 
+with the nature of group G. In the next section, we  will discuss the difference between the 
+directed and undirected mechanisms. 
+2.2 Contrasting the directed and undirected mechani sms 
+An experimental indicator to make an assignment of reaction mechanism originates from 
+the distributions of couplingPproducts, because the  directed processes normally result in 
+the regioselective ortho  CPH functionalizations, while the undirected proce sses should be Page 16 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+accompanied by the production of mixtures of oP, mP and pPproducts. Besides this, one 
+may be eager to contrast the two mechanisms from bo th kinetic and thermodynamic 
+aspects, in order to reveal the internal relationsh ip between experimental conditions and 
+reaction mechanisms. 
+As demonstrated earlier, aromatics 1b  and 1c  displayed boundary chemical behaviors 
+associated with modulation of reaction conditions. They reacted with the catalytic 
+Pd(OAc) 2 commonly through the 5PmemberPdirected mechanism t o afford solely the 
+ortho  couplingPproducts; 9aPc in contrast, the undirected CPH activation pathway  was 
+suggested to be more competitive by using excess re actants, and consistently, mixtures of 
+oP, mP, and pPproducts have been detected.6a, b, 7d  
+In order to make clear whether a competition would arise between the directed and 
+undirected pathways for 1b  and 1c , the corresponding freePenergy profiles on the two  
+pathways are comparatively plotted in Figure 4. Obv iously, the undirected pathway is a 
+twoPstep process, whereas the directed pathway is c omprised of three elementary steps. 
+More importantly, the transition states TS5-3x  lie higher in freePenergy by ca. 1~6 
+kcal/mol relative to the corresponding TS-2x  structures, indicating the directing group 
+participation seems to increase the freePenergy bar riers of protonPtransfer. The activation 
+freePenergy barrier for ratePcontrolling process sh ould be the freePenergy difference 
+between proton transfer transition state and starti ng materials according to the 
+steadyPstate approximation. 20  One can perform more detailed kinetic analyses, ba sed on 
+the energetic span model 21  developed by Kozuch and Shaik, to consider the con tributions 
+of all the transition states and intermediates to o verall rate, from which the similar 
+conclusion could be reached (see SI). Contrastingly , the thermodynamic parameters Page 17 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+display the reverse trend, because formation of the  5Pmembered palladacycles INT5-3x  is 
+estimated to be thermodynamically allowed with nega tive freePenergy changes, whereas 
+that of the open palladation intermediates INT-2x  is evidently endothermal (∆G = 4~9 
+kcal/mol) and thus unspontaneous. Generally speakin g, mediation of carbonyl directing 
+groups in the CPH activation can stabilize the inte rmediate products yet may destabilize 
+the protonPtransfer transition states.  
+ 
+Figure 4.  CPH activation mechanisms for 1b  and 1c : 5Pmembered pathway directed by 
+weak coordination group (in blue) vs. undirected pathway (in red), along with freePenerg y 
+changes determined at the B3LYPPIDSCFR/def2TZVP lev el of theory in DCE solvent. 
+Molecular geometries of the involved stationary poi nts were given in Figure 1 and 3. 
+ 
+The competition between the two pathways may be dic tated by screening experimental 
+conditions, especially the reactant amount used. Si nce formation of INT-2x  is via  a rapid 
+but endothermic process, the use of an excess amoun t of reactants could facilitate a 
+forward shift in the chemical equilibrium and would  allow the existence of INT-2x  in a 
+low concentration, which actually benefits the foll owing transformations with coupling Page 18 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+partners. Our further calculations prove that the m igratory insertions of  INT-2x  with 
+methyl acrylate, a popular olefinic partner in the Heck couplings, involve moderate 
+activation barriers (9~12 kcal/mol) with lowering th e freePenergy by more than 10.0 
+kcal/mol, contributing to overall exothermic cataly tic cycles; detailed information on the 
+subsequent processes are available in the supportin g information. In this regard, therefore, 
+the undirected CPH activation pathway should be rec ommended on the basis of kinetics. 
+When using an equivalent amount of reactants, forma tion of INT-2x  via  the undirected 
+pathway seems obviously disfavored from thermodynam ics. However, the palladacycles 
+INT5-3x  can be furnished through the 5PmemberPdirected pat hway, which climbs up 
+relatively higher freePenergy barrier and then lead s to overall spontaneous process. Under 
+general reaction conditions, therefore, only the di rected pathway is accessible from 
+thermodynamics. The conclusions in this section are  in good agreement with the 
+experimental observations.9aPc, 6a, b 
+The competition relationship for these two reaction  pathways elucidated in Figure 4 is 
+also valid for some other electronPneutral OPcenter  directing group systems, for examples, 
+1a  and 1f in Scheme 1; details are available in the supporti ng information. 
+Noteworthy is that a different competition parttern  appears for strong directing group 
+systems, particularly for those containing NP and S Pcenter groups, such as 1d  and 1e  in 
+Scheme 1. The freePenergy profiles for the directed  and undirected pathways are carefully 
+plotted in Figure 5, illustrating the 5Pmembered pa thway becomes more advantageous 
+than the undirected pathway both kinetically and th ermodynamically for 1d  and 1e . This 
+is because the PdPN and PdPS coordination bonds are  estimated to be ca. 6~10 kcal/mol 
+stronger than the PdPO, 5 lowering the whole freePenergy profiles for the 5P membered Page 19 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+pathway.  
+ 
+Figure 5.  CPH activation mechanisms for 1d  and 1e : 5Pmembered pathway directed by 
+strong coordination group (in blue) vs. undirected pathway (in red), along with 
+freePenergy changes determined at the B3LYPPIDSCFR/ def2TZVP level of theory in 
+DCE solvent. Molecular geometries of the involved s tationary points were given in 
+Figure 1 and S1. 
+ 
+In brief, a strong directing group can stabilize th e protonPtransfer transition state 
+whereas a moderate OPcenter directing group may inc rease the freePenergy barrier of 
+protonPtransfer, compared to the undirected CPH act ivation pathway. After carefully 
+investigating two representative structures of TS5-3b  and TS-2b  (see Figure 6), it could 
+be found that the geometrical restriction imposed b y the 5Pmembered cyclic framework 
+would hinder the rotation of the benzene ring along  the PdPC4 bond in TS5-3b , and thus 
+substantial steric strain would be present in TS5-3b  upon the protonPabstraction. For 
+example, the PdPO1 bond axis deviates from the coor dination plane by ca. 15 o, and the 
+direction of the C…H incipient bond is unaligned wi th the sp 3Plike orbital at the C4 
+center, in order to satisfy the C…H…O near linear a rrangement. Such nonPideal Page 20 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+structural parameters diminish gradually as the pro tonPtransfer is completed. In contrast, 
+the undirected transition state TS-2b  is more flexible, which allows the benzene ring to  
+adopt a perpendicular orientation for maintaining t he ideal structural parameters. These 
+feathers are consistent with the observation that TS5-3b  lies higher in freePenergy than 
+TS-2b . In fact, such kinds of structural nonPideality ca n also be observed in both TS5-3d  
+and TS5-3e (see Figure 5), but the stronger coordination bonds  of PdPN and PdPS 
+dominate over the steric strain present in the dire cted transition states, leading to that 
+TS5-3d  and TS5-3e  become lower in freePenergy than TS-2d  and TS-2e , respectively. 
+ 
+Figure 6.  Molecular orientations for the directed transition  state ( TS5-3b ) and the 
+undirected transition state ( TS-2b ). 
+ 
+2.3 4-member-directed or undirected mechanism? Page 21 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+Pyridine NPoxide and the derivatives were excellent aromatic substrates for the oxidative 
+Heck couplings, 8 which displayed exceptional chemical reactivity, e specially for the CPC 
+crossPcouplings happening solely at the ortho  positions. The experimental findings of 
+product distributions apparently supported the 4Pme mberPdirected CPH activation 
+pathway to be plausible, but this mechanism has not  been as prevalent as the 
+corresponding 5Pmembered or 6Pmembered one. In our opinion, it is necessary to perform 
+DFT calculations on the CPH palladation of pyridine  NPoxide ( 1m ) using the Pd(OAc) 2 
+catalyst to confirm whether the 4PmemberPdirected p athway is actually preferred or not.  
+The calculation results are presented in Figure 7, from which one can observe that two 
+competing mechanisms, namely, the undirected pathwa y (in red) and the 
+4PmemberPdirected pathway (in blue), are both twoPs tep process. In the former 
+mechanism, the initial intermediate INT-1m  is formed via  the transition state TS-1m , 
+indicative of a typical Pd…π interaction with the p yridine ring. Then the protonPtransfer 
+step occurs via  the open transition state TS-2m , which affords the open palladation 
+species INT-2m with a strong OPH…O hydrogenPbond present only in t he ortho  product. 
+In the latter mechanism, the coordination of 1m  with the catalyst Pd(OAc) 2 is based on 
+the anionic oxygen, leading to the intermediate INT4-1m  as the precursor. Subsequently, 
+the 4PmemberPdirected CPH activation step passes th rough the transition state TS4-2m  to 
+obtain the 4Pmembered palladacycle INT4-2m . Page 22 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+Figure 7.  CPH activation mechanisms for 1m  with catalytic Pd(OAc) 2: 
+4PmemberPdirected pathway (in blue) vs. undirected pathway (in red). Geometries were 
+optimized at the B3LYPPIDSCRF/DGDZVP level of theor y and then single point 
+calculations were carried out using the B3LYPPIDSCF R/def2TZVP theoretical model in 
+DCE solvent. Relative freePenergies calculated at t he B3LYPPIDSCFR/DGDZVP level of 
+theory were given in the parentheses. Relative free Penergies for undirected ortho , meta  
+and para  CPH activations were provided with the superscript s o, m and p.  
+The difference in the first step is that formation of INT4-1m  is favorable (∆G = P5.4 
+kcal/mol), whereas that of INT-1m  is obviously endothermal (∆G = +11.4 kcal/mol), 
+meaning that the former intermediate is more probab le as the precursor arising from the 
+stronger coordination of the anionic oxygen. Theref ore, the catalystPsubstrate recognition 
+should originate from the interaction of Pd… OP, generating the encounter intermediate Page 23 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+INT4-1m via  the transition state TS4-1m .  
+The CPH activation step on the directed pathway, ho wever, seems relatively 
+unfavorable, since the freePenergy barrier for rate Pcontrolling step ( TS4-2m ) is 21.7 
+kcal/mol relative to the starting point, 1.8 kcal/m ol higher than that of TS-2m . In addition, 
+the INT4-2m  species generated is also less stable than the ortho  palladation intermediate 
+INT-2m  (P3.8 vs. P9.0 kcal/mol in freePenergy).  
+It is interesting that a transition state INT-inter , for the interconversion between 
+INT4-1m  and INT-1m , could be located, with the relative freePenergy b eing 18.8 
+kcal/mol. This transition state lies below both TS-2m  and TS4-2m , implying that this 
+ligand isomerization INT4-1m →INT-1m  should be prior to the protonPabstraction from 
+kinetics. So actually, the two reaction channels ar e interlinked by such an interconversion 
+process shown as the pink curve in Figure 7. In thi s manner, the most probable reaction 
+route can be obtained as follows: Pd(OAc) 2+1m →TS4-1m →INT4-1m →TS-inter →
+INT-1m →TS-2m →→ →→INT-2m , as presented with the solid curve.  
+It remains a question why the CPC crossPcouplings c ould happen solely at the ortho  
+positions of 1m  judging from such a mixed reaction mechanism. One can realize from 
+Figure 7 that only the ortho  isomer of INT-2m  is relatively stable with respect to the 
+initial reactants, because a very strong NPO…H…O=C hydrogenPbond is formed between 
+the acetic acid ligand and the anionic oxygen. The distances of NPO…H and H…O=C are 
+calculated to be 1.06 and 1.47 Å, respectively, ind icating that the hydrogen atom lies 
+closer to the anionic oxygen center. However, such kind of hydrogenPbond is absent in 
+both the meta  and para  isomers of INT-2m , due to the longer distance between the two 
+oxygen centers. It can be stated that the ortho  directing effect in 1m  lies after the Page 24 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+protonPabstraction transition state, in which forma tion of the strong hydrogenPbond 
+should be responsible for the observed regioPselect ivity. 
+One can observe from Figure 7 that the 4Pmembered p alladacyclic species ( INT4-2m ) 
+is relatively stable after passing over a higher ac tivation barrier, since the strong 
+coordination of anionic oxygen can compensate the h igh degree of strain developed in the 
+4Pmembered ring to make up an overall stabilization . If the αPoxygen becomes an 
+electronPneutral heteroatom, like that in 1i, such a 4Pmembered mechanism can be surely 
+precluded. For example, our calculations have also tested this mechanism using the 
+model reaction of 1i+Pd(OAc) 2, which needs to overcome a freePenergy barrier of 36.4 
+kcal/mol to form the 4Pmembered intermediate with a n endothermal freePenergy of 11.5 
+kcal/mol. Therefore, the undirected mechanism seems  to be the only candidate for the 
+1i+Pd(OAc) 2 reaction system; detailed information will be give n in the supporting 
+information.  
+ 
+2.4 7-member-directed mechanism 
+Actually, the 7Pmembered cyclopalladation via  CPH activation was quite uncommon and 
+challenging in the PdPcatalyzed syntheses. In the l iteratures, however, a rather limited 
+number of synthetic works have indicated the possib ility of the involvement of 
+7Pmembered cyclopalladation. 13P15   
+The first reaction in Scheme 2 is an oxidative Heck  coupling of 3Pphenyl propionate 
+acids ( 1n ) promoted by KHCO 3 as a base, and under such conditions, 1n  could be 
+deprotonated to form the corresponding potassium pr opionate species ( 1o ). Since this 
+acidPbase neutralization is irreversible and very f ast, 1n  should turn into 1o  completely Page 25 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+prior to reacting with the catalyst, and thus the f unctional group becomes COO PK+ from 
+COOH, as shown in Figure 8(a). 
+Figure 8.  7PmemberPdirected CPH activation mechanisms for 1o  (top) and 1p  (bottom) 
+with catalytic Pd(OAc) 2, optimized at the B3LYPPIDSCFR/DGDZVP level of the ory in 
+DCE solvent. 
+ 
+The freePenergy variation in Figure 9 validates the  accessibility of this transformation 
+(red curve), showing the overall process is clearly  spontaneous (∆G = P7.3 kcal/mol) Page 26 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+without any highPlying transition state. These theo retical results are in good agreement 
+with the experimentally determined chemical reactiv ity. 13  
+ 
+ 
+Figure 9.  Gibbs freePenergy profiles for the 7Pmembered CPH activations with 1n  (green), 
+1o  (red) and 1p  (blue) as substrates, determined at the B3LYPPIDSC FR/def2TZVP level 
+of theory in DCE solvent. Values in the parentheses  were derived from the 
+B3LYPPIDSCFR/DGDZVP calculations, and those underli ned were obtained in 
+acetonitrile solvent. Molecular geometries of the i nvolved stationary points were given in 
+Figure 8.  
+ 
+In order to explain the role of base, the correspon ding process of 1n  with Pd(OAc) 2 has 
+comparatively been plotted in Figure 9 (green curve ), from which one can see that all the 
+main stationary points are dramatically destabilize d in the absence of KHCO 3. After 
+TS7-1n , all the stationary points for the Pd(OAc) 2+1n  system lie 13~16 kcal/mol above 
+the counterparts for the Pd(OAc) 2+1o system, and especially, the relative freePenergy of  
+INT7-3n  is 7.0 kcal/mol above the initial reactants, leadi ng to that only the basePinvolved Page 27 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+system can promote the 7Pmembered cyclopalladation from thermodynamics. 
+The above discussion confirms that the anionic carb oxylate group is more suitable for 
+directing the uncommon 7Pmembered process with comp arison to the neutral carboxyl 
+group, in which the stability of intermediate palla dacylic species is a key problem. In 
+order to rationalize this effect, the molecular geo metries and electron topological graphs 
+for the formed intermediate products INT7-3x (x=n, o, p) are depicted in Figure 10, from 
+which one can notice that such 7Pmembered palladacy cles are obviously puckered, i.e., 
+substantial distortion strain would be imposed on t hese structures. Therefore, it is not 
+difficult to understand that they are destabilized in freePenergy change for electronPneutral 
+directing groups (e.g., neutral OPcenter group in 1n ). However, if it is for electronPrich 
+directing groups (e.g., anionic OPcenter group in 1o ), the stronger coordination bond 
+could overwhelm the distortion strain and stabilize  the intermediate products. This is 
+evidenced by the change of PdPO1 bond length from 2 .16 Å in INT7-3n to 2.10 Å  in  
+INT7-3o , which is parallel with the change of electron den sity at the bond critical point 
+(0.0647 and 0.0794 a.u. for INT7-3n  and INT7-3o , respectively). This stabilizing effect 
+is further reinforced by the electrostatic interact ion originating from some loose K…O 
+contacts present in both the transition states and intermediates. Page 28 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+Figure 10.  3D structures and ORTEP plots of three selected 7P membered palladacycles: 
+INT7-3n  (left), INT7-3o  (middle) and INT7-3p  (right), calculated at the 
+B3LYP/DGDZVP level of theory. Depiction of the “oni on layer” 2PD isodensity surfaces 
+were provided from the Laplacian of electron densit ies ( ∇2ρ) in the selected plane, with 
+the bond lengths (Å), bond paths, electron densitie s (ρ b in a.u.) and bond critical points 
+are shown in black text, solid black line, blue tex t and small black dot, respectively. 
+ 
+The last focus is a currently published Pd(OAc) 2Pcatalyzed CPH acylation of 
+2Pphosphorylbiphenyl ( 1p ), 15  involving a novel R 2P=OPdirected 7Pmembered CPH 
+activation process (see Scheme 2). It has been, of course, selected as a typical example in 
+the exploration of 7Pmembered cyclopalladation with  the proposed reaction mechanism 
+being provided in Figure 8(b). The resonance struct ures (P=O ↔ P +POP) of 1p  indicate 
+that the central oxygen has a partially anionic nat ure, which may be pivotal for stabilizing 
+the final intermediate as shown in Figure 9 (blue c urve). Similarly, the protonPabstraction Page 29 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+transition state TS7-3p  is ratePdetermining, only with a freePenergy barri er of 17.7 
+kcal/mol, according to the steadyPstate approximati on. 20  Importantly, the 7Pmembered 
+cyclopalladation product INT7-3p  is relatively stable by 1.3 kcal/mol in freePenerg y, 
+demonstrating the spontaneity and accessibility for  this process.  
+In fact, acetonitrile was proved as the most effici ent solvent for the 
+Pd(OAc) 2Pcatalyzed CPH acylation of 1p  in a recent paper,15  and therefore, the relative 
+freePenergies calculated in acetonitrile were given  in Figure 9 (the values underlined) 
+with comparison to those obtained in DCE, a common solvent used in the present study. 
+Computationally, the solvent effect on energetic da ta is not evident for the studied CPH 
+activations using the PCM implicit solvation method  (see the Computational Details), for 
+example, the freePenergies of TS7-3p  and INT7-3p  are 0.7 and 1.5 kcal/mol lower in 
+acetonitrile than in DCE, respectively. Further cal culations based on the PCM method 
+demonstrated that only trivial deviation in freePen ergy would be caused by using some 
+other popular solvents, such as toluene, THF and DM F (see SI). In order to make sure 
+that the estimated freePenergy differences do not c ontain any solvation contribution, DCE 
+is selected as the common solvent in all the calcul ations. 
+In summary, an electronPrich directing group can ov erwhelm the energy cost associated 
+with generation of unusual ring through forming a s tronger coordination bond, facilitating 
+a thermodynamically favorable transformation. We ha ve also designed some other 
+βPphenyl carbonyl derivatives, like 4PphenylP2Pbuta none ( 1l, see SI), in 7Pmembered 
+processes, and the obtained results turned out that  formation of 7Pmembered 
+palladacycles is essentially disfavored from thermo dynamics as visited in the 
+1n +Pd(OAc) 2 process, proving the inherent destabilization of 7 Pmembered palladacyclic Page 30 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+species incorporating with an electronPneutral oxyg en. 
+ 
+3. Conclusions 
+A series of the Pd(OAc) 2Pcatalyzed CPH activations have been explored by us ing DFT 
+calculations, with main attention to the directing group and the formed ring size effects 
+occurring in these systems. The following conclusio ns have been reached:  
+(1) Mediation of weak directing groups (e.g., neutr al OPcenter groups) can stabilize the 
+cyclopalladation intermediates but would destabiliz e the protonPtransfer transition states, 
+whereas both the protonPtransfer transition states and the cyclopalladation intermediates 
+can be stabilized with the assistance of stronger d irecting groups (such as NP and SPcenter 
+groups). 
+(2) A shift of reaction pathway from the 5PmemberPd irected to the undirected is predicted 
+in our calculations when an excess amount of 1b  or 1c are used, being parallel with the 
+experimental observations. 
+(3) The regioselective ortho  CPH functionalizations on pyridine NPoxides should be 
+explained based on the undirected CPH activation pa thway, since it was calculated to be 
+more accessible both thermodynamically and kinetica lly compared to the 
+4PmemberPdirected pathway.  
+(4) Employing electronPrich directing groups can he lp to stabilize the cyclopalladation 
+intermediates formed and thus to facilitate the unu sual 7Pmembered CPH activation 
+processes. 
+ 
+ Page 31 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+4. Computational details 
+All minima and saddlePpoint geometries were optimiz ed with the B3LYP method as 
+implemented in Gaussian 09, 22 employing the standard doublePζ valence polarized 
+allPelectron DGDZVP basis set for all the metal and  nonmetal atoms. 23 The default 
+selfPconsistent reaction field (SCRF) polarizable c ontinuum model (PCM) 24 was used 
+with dichloroethane (DCE) as a common solvent, whil e our IDSCRF radii 25 were chosen 
+as the atomic radii to define the molecular cavity,  denoted as B3LYPPIDSCRF in this 
+paper. All the optimized stationary points were sub sequently characterized by frequency 
+analyses, from which the zeroPpoint energies were o btained for calculating the total 
+energies, in addition to ensuring that all the resu ltant structures resided at minima or 
+firstPorder saddle points on the potential energy s urfaces. Intrinsic reaction coordinate 
+(IRC) 26a computations with the HessianPbased predictor −corrector integrator (HPC) 26b, c  
+were also used to trace some suspected reaction pat hs to confirm the optimized transition 
+states as being on the correct reaction coordinates . In addition, solution translational 
+entropy calculations have been carried out using ou r THERMO program, 27 in order to get 
+more accurate relative freePenergies for solution r eaction systems.  
+Single point calculations have been performed using  the def2TZVP basis set for all 
+elements,28 based on the B3LYPPIDSCRF/DGDZVP optimized geometr ies, to further 
+refine the freePenergies obtained. Some selected mo del reaction systems have been 
+rePoptimized and characterized using some dispersio nPcorrected density functionals, such 
+as the B3LYP+D3 29 and M06 30 , in order to validate the density functional used.  For most 
+stationary points in this article, both the B3LYP+D 3 and M06 predicted much lower Page 32 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+relative freePenergies (5~15 kcal/mol) with comparis on to the B3LYP. Using some 
+experimentally determined freePenergy barriers of C PH activation process as test 
+benchmarks, the B3LYP method generated the most sat isfactory kinetic parameters (see 
+Figure S7). Besides, the B3LYP method predicted the  instability of open palladation 
+species, consistent with the literature reports 12  that only cyclopalladation intermediates 
+had been isolated so far under stoichiometric CPH a ctivation conditions, whereas the 
+other two methods suggested the modest stability of  open palladation structures (see 
+Table S4). 
+The electronic structures of selected stationary po ints were analyzed by Bader’s 
+atomsPinPmolecules (AIM) 31 theory, to quantitatively characterize the topolog ical 
+properties of the electron density distributions. A nalyses were performed on the wave 
+functions derived from the B3LYPPIDSCRF/DZVP method  on the optimized geometries. 
+All molecular graphs and 2Pdimensional Laplacian re ported in this work have been 
+performed with the AIM98PC 32 program package, a modified version of the AIMPAC 
+program. 33 
+ 
+Acknowledgements  
+This work was supported by the National Natural Sci ence Fundation of 
+China(21373030). 
+Supporting Information : The optimized geometric parameters for all statio nary points; 
+the vibrational frequencies; the electronic energie s, zeroPpoint energies and total free 
+energies; the complementary mechanistic characteriz ations and computational methods. 
+This material is available free of charge via the I nternet at http://pubs.acs.org . Page 33 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+ 
+ 
+References 
+[1] (a) Chen, X.; Engle, K. M.; Wang, D.PH.; Yu, J. PQ. Angew. Chem., Int. Ed.  2009 , 48 , 
+5094P5115. (b) Aguilar, D.; Cuesta, L.; Nieto, S.; Serrano, E.; Urriolabeitia, E. P. Curr. 
+Org. Chem.  2011 , 15 , 3441P3464. (c) Le Bras, J.; Muzart, J. Chem. Rev.  2011 , 111 , 
+1170P1214. (d) Lyons, T. W.; Sanford, M. S. Chem. Rev.  2010 , 110 , 1147P1169. (e) 
+Gensch T.; Hopkinson M.N.; Glorius F.; WencelPDelor d J. Chem. Soc. Rev.  2016 , 45 , 
+2900P2936. (f) Zhang, F.PL.; Hong K.; Li, T.PJ.; Pa rk, H; Yu, J.PQ. Science  2016 , 351 , 
+252P256. (g) He, G.; Wang, B.; Nack, W. A.; Chen, G . Acc. Chem. Res.  2016 , 49 , 635 −
+645. 
+[2] (a) Cho, S. H.; Ji, Y . K.; Kwak, J; Chang, S. Chem. Soc. Rev.  2011 . 40 , 5068P83. (b) 
+Joanna, W. D.; Thomas, D.; Fan, L.; Frank, G. Chem. Soc. Rev.  2011 , 40 , 4740P4761. (c) 
+Zhang, F.; Spring, D. R.; Chem. Soc. Rev.  2014 , 43 , 6906P6919.  
+[3] (a) Roglans, A.; PlaPQuintana, A.; & MorenoPMan as, M. Chem. Reviews.  2006 , 106 , 
+4622P4643. (b) Denmark, S. E.; Regens, C. S. Acc. Chem. Res.  2009 , 40 , 1486P1499. (c) 
+Ros, A; Fernández, R.; Lassaletta,  Chem. Soc. Rev.  2014 , 43 , 3229P3243. (d) Zhang, M.; 
+Zhang, Y .; Jie, X.; Zhao, H.; Li, G.; Su, W. Org. Chem. Front. 2014 , 1, 843P895. (e) Sun, 
+C. L.; Li, B. J.; Shi, Z. J. Chem. Commun.  2010 , 46 , 677P685. (f) Engle, K. M.; Mei, T. S.; 
+Wasa, M.; Yu, J. Q. Acc. Chem. Res.  2011 , 45 , 788P802. (g) Jazzar, R.; Hitce, J.; Renaudat, 
+A.; Sofack ‐Kreutzer, J.; Baudoin, O. Chem-Eur. J.  2010 , 16 , 2654P2672. 
+[4] (a) Whisler, M. C.; MacNeil, S.; Snieckus, V.; Beak, P. Angew. Chem., Int. Ed.  2004 , Page 34 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+43 , 2206P2225. (b) Chen, Z.; Wang, B.; Zhang, J.; Yu,  W.; Liu, Z.; Zhang, Y . Org. Chem. 
+Front.  2015 , 2, 1107P1295. 
+[5] Zhang, L.; Fang, D. C. Org. Biomol. Chem.  2015 , 13 , 7950P7960. 
+[6] (a) Pan, D.; Yu, M.; Chen, W.; Jiao, N. Chem. Asian J.  2010 , 5, 1090P1093. (b) Pan, 
+D.; Jiao, N. Synlett  2010 , 1577P1588. (c) Rodriguez, A.; Moran, W. J. Eur. J. Org. Chem.  
+2009 , 1313P1316. (d) Obora, Y .; Okabe, Y .; Ishii, Y .  Org. Biomol. Chem.  2010 , 8, 
+4071P4073. (e) Zhou, L.; Lu, W. Organometallics  2012 , 31 , 2124P2127. (f) Chung, L. G. 
+Y .; Juwaini, N. A. B.; Seayad, J. ChemCatChem  2015 , 7, 1270P1274. (g) Ricci P.; Krämer 
+K.; Larrosa I. J. Am. Chem. Soc.  2014 , 136 , 18082P18086. 
+[7] (a) Tani, M.; Sakaguchi, S.; Ishii, Y . J. Org. Chem.  2004 , 69 , 1221P1226. (b) Yokota, 
+T.; Tani, M.; Sakaguchi, S.; Ishii, Y . J. Am. Chem. Soc.  2003 , 125 , 1476P1477. (c) Yamada, 
+T.; Sakaguchi, S.; Ishii, Y . J. Org. Chem.  2005 , 70 , 5471P5474. (d) Zhang, Y .PH.; Shi, 
+B.PF.; Yu, J.PQ. J. Am. Chem. Soc.  2009 , 131 , 5072P5074. (e) Juwaini, N. A. B.; Ng, J. K. 
+P.; Seayad, J. ACS Catalysis  2012 , 2, 1787P1791. (f) Wu, J.; Hoang, K. L. M.; Leow, M. 
+L.; Liu, X.PW. Org. Chem. Front.  2015 , 2, 502P505. 
+[8] (a) Cho, S. H.; Hwang, S. J.; Chang, S. J. Am. Chem. Soc.  2008 , 130 , 9254P9256. (b) 
+Campeau, L.PC.; Schipper, D. J.; Fagnou, K. J. Am. Chem. Soc.  2008 , 130 , 3266P3267. (c) 
+Gong, X.; Song, G.; Zhang, H.; Li, X. Org. Lett.  2011 , 13 , 1766P1769. (d) Xiao, B.; Liu, 
+Z.PJ.; Liu, L.; Fu, Y . J. Am. Chem. Soc.  2013 , 135 , 616P619. (e) Wu, J.; Cui, X.; Chen, L.; 
+Jiang, G.; Wu, Y . J. Am. Chem. Soc.  2009 , 131 , 13888P13889. (f) Sun, W.; Wang, M.; 
+Zhang, Y .; Wang, L. Org. Lett.  2015 , 17 , 426P429. 
+[9] (a) Shan, G.; Yang, X.; Ma, L.; Rao, Y . Angew. Chem., Int. Ed.  2012 , 124 , 
+13247P13251. (b) Choy, P. Y .; Kwong, F. Y . Org. Lett.  2013 , 15 , 270P273. (c) Li, G.; Wan, Page 35 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+Li.; Zhang, G.; Leow, D.; Spangler, J.; Yu, J.PQ. J . Am. Chem. Soc. 2015 , 137 , 
+4391 -4397. (d) Sun, X.; Shan, G.; Sun, Y .; Rao, Y . Angew. Chem., Int. Ed.  2013 , 52 , 
+4440P4444. (e)  Zhu, C.; Zhang, Y .; Kan, J.; Zhao, H.; Su, W. Org. Lett.  2015 , 17 , 
+3418P3421. (f) Shi, B.PF.; Zhang, Y .PH.; Lam, J. K. ; Wang, D.PH.; Yu, J.PQ. J. Am. Chem. 
+Soc. 2010 , 132 , 460P461. (g) Wang, X.; Lu, Y .; Dai, H. X.; Yu, J.  Q. J. Am. Chem. 
+Soc. 2010 , 132 , 12203P12205. (h) Lu, Y .; Leow, D.; Wang, X.; Engl e, K. M.; Yu, J.PQ. 
+Chem. Sci.  2011 , 2, 967P971. (i) Li, D.PD.; Yuan, T.PT.; Wang, G.PW. J. Org. Chem.  2012 , 
+77 , 3341P3347. (j) Wang, G.PW.; Yuan, T.PT. J. Org. Chem.  2010 , 75 , 476. (k) Dai, H.PX.; 
+Yu, J.PQ. J. Am. Chem. Soc.  2012 , 134 , 134P137. 
+[10] (a) Lim, S. G.; Ahn, J. A.; Jun, C. H. Org. Lett.  2009 , 11 , 1317P1320. (b) Tredwell, M. 
+J.; Gulias, M.; Bremeyer, N. G.; Johansson, C. C. C .; Collins, B. S. L.; Gaunt, M. J. 
+Angew. Chem., Int. Ed.  2011 , 50 , 1076P1079. (c) Shao, J.; Chen, W.; Giulianotti, M . A.; 
+Houghten, R. A.; Yu, Y . Org. Lett.  2012 , 14 , 5452P5455. (d) Wang, Z.; Kuninobu, Y .; 
+Kanai, M. J. Am. Chem. Soc.  2015 , 137 , 6140P6143. (e) Xu, C.; Shen, Q. Org. Lett.  2014 , 
+16 , 2046P2049. (f) Hull, K. L.; Sanford, M. S.  J. Am. Chem. Soc.  2007 , 129 , 11904P11905. 
+(g) Li, Z.PY .; Wang, G.PW. Org. Lett.  2015 , 17 , 4866 -4869. (h) Chan, C.PW.; Zhou, Z.; 
+Chan, A. S. C.; Yu, W.PY . Org. Lett.  2010 , 12 , 3926P3929. 
+[11] (a) Xu, B.; Liu, W.; Kuang, C. Eur. J. Org. Chem.  2014 , 2014 , 2576P2583. (b) Wang, 
+B.; Lin, C.; Liu, Y .; Fan, Z.; Liu, Z.; Zhang, Y .  Org. Chem. Front.  2015 , 2, 973P977. (c) 
+Beller, M.; Fischer, H.; Herrmann, W. A.; Öfele, K. ; Brossmer, C. Angew. Chem., Int. Ed. 
+1995 , 34 , 1848P1849.  
+[12] (a) Giri, R.; Yu, J.PQ. J. Am. Chem. Soc.  2008 , 130 , 14082P14083. (b) Giri, R.; Liang, 
+J.; Lei, J.PG.; Li, J.PJ.; Wang, D.PH.; Chen, X.; N aggar, I. C.; Guo, C.; Foxman, B. M.; Yu, Page 36 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+J.PQ. Angew. Chem., Int. Ed. 2005 , 44 , 7420P7424. (c) Yu, M.; Xie, Y .; Xie, C.; Zhang, 
+Y . Org. Lett.  2012 , 14 , 2164P2167. (d) Racowski, J. M.; Ball, N. D.; Sanf ord, M. S. J. Am. 
+Chem. Soc.  2011 , 133 , 18022P18025. (e) Giri, R.; Chen, X.; Yu, J.PQ. Angew. Chem. 2005 , 
+117 , 2150P2153. (f) Granell, J.; Martínez, M. Dalton Trans. 2012 , 41 , 11243P11258. (g) 
+Laga, E.; GarcíaPMontero, A.; et al. Chem. Eur. J.  2013 , 19 , 17398P17412. 
+[13] (a) Wang, D.PH.; Engle, K. M.; Shi, B.PF.; Yu,  J.PQ. Science  2010 , 327 , 315P319. (b) 
+Engle, K. M.; Wang, D.PH.; Yu, J.PQ. Angew. Chem., Int. Ed.  2010 , 49 , 6169P6173. 
+[14] Li, J.PJ.; Mei, T.PS.; Yu, J.PQ. Angew. Chem., Int. Ed.  2008 , 47 , 6452P6455. 
+[15] (a) Ma, Y .PN.; Tian, Q.PP.; Zhang, H.PY .; Zhou , A.PX.; Yang, S.PD.  Org. Chem. Front.  
+2014 , 1, 284P288. (b) Ma, Y .PN.; Zhang, H.PY .; Yang, S.PD.  Org. Lett.  2015 , 17 , 
+2034 -2037. 
+[16] Kuhl, N.; Hopkinson, M. N.; WencelPDelord, J.;  Glorius, F. Angew. Chem., Int. 
+Ed. 2012 , 51 , 10236P10254. 
+[17] (a) Zhang, L.; Fang, D.PC. J. Org. Chem.  2013 , 78 , 2405P2412. (b) Balcells, D.; Clot, 
+E.; Eisenstein, O. Chem. Rev.  2010 , 110 , 749P823. (c) Davies, D. L.; Donald, S. M.; 
+Macgregor, S. A. J. Am. Chem. Soc.  2005 , 127 , 13754P13755. (d) Biswas, B.; Sugimoto, 
+M.; Sakaki, S. Organometallics 2000 , 19 , 3895P3908. (e) Aguilar, D.; Bielsa, R.; Contel, 
+M.; Lledós, A.; Navarro, R.; Soler, T.; Urriolabeit ia, E. P. Organometallics 2008 , 27 , 
+2929P2936. (f) Lian, B.; Zhang, L.; Chass, G. A.; F ang, D. C. J. Org. Chem.  2013 , 78 , 
+8376P8385. (g) Sperger, T.; Sanhueza, I. A.; Kalvet , I.; Schoenebeck, F. Chem. Rev.  2015 , 
+115 , 9532 -9586. 
+[18] (a) Foster, J. P.; Weinhold, F. J. Am. Chem. Soc.  1980 , 102 , 7211P7218. (b) Reed, A. 
+E.; Weinhold, F. J. Chem. Phys.  1983 , 78 , 4066P4073. Page 37 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+[19] Gorelsky, S. I. Coord. Chem. Rev.  2013 , 257 , 153P164. 
+[20] (a) V olk, L.; Richardson, W.; Lau, K. H.; Hall , M.; Lin, S. L. J. Chem. Educ.  1977 , 
+54 , 95P97. (b) Meek, S. J.; Pitman, C. L.; Miller, A.  J. M. J. Chem. Educ.  2016 , 93 , 
+275P286. 
+[21] (a) Kozuch, S.; Shaik, S. J. Am. Chem. Soc.  2006 , 128 , 3355P3365. (b) Kozuch, S.; 
+Shaik, S. J. Phys. Chem. A  2008 , 112 , 6032P6041. 
+[22] Frisch, M. J.; Trucks, G. W.; Schlegel, H. B.;  Scuseria, G. E.; Robb, M. A.; 
+Cheeseman, J. R.; Scalmani, G.; Barone, V .; Mennucc i, B.; Petersson, G. A.; Nakatsuji, 
+H.; Caricato, M.; Li, X.; Hratchian, H. P.; Izmaylo v, A. F.; Bloino, J.; Zheng, G.; 
+Sonnenberg, J. L.; Hada, M.; Ehara, M.; Toyota, K.;  Fukuda, R.; Hasegawa, J.; Ishida, M.; 
+Nakajima, T.; Honda, Y .; Kitao, O.; Nakai, H.; Vrev en, T.; Montgomery, J. A., Jr.; Peralta, 
+J. E.; Ogliaro, F.; Bearpark, M.; Heyd, J. J.; Brot hers, E.; Kudin, K. N.; Staroverov, V . N.; 
+Kobayashi, R.; Normand, J.; Raghavachari, K.; Rende ll, A.; Burant, J. C.; Iyengar, S. S.; 
+Tomasi, J.; Cossi, M.; Rega, N.; Millam, J. M.; Kle ne, M.; Knox, J. E.; Cross, J. B.; 
+Bakken, V .; Adamo, C.; Jaramillo, J.; Gomperts, R.;  Stratmann, R. E.; Yazyev, O.; Austin, 
+A. J.; Cammi, R.; Pomelli, C.; Ochterski, J. W.; Ma rtin, R. L.; Morokuma, K.; 
+Zakrzewski, V . G.; V oth, G. A.; Salvador, P.; Danne nberg, J. J.; Dapprich, S.; Daniels, A. 
+D.; Farkas, O.; Foresman, J. B.; Ortiz, J. V .; Cios lowski, J.; Fox, D. J. Gaussian 09, 
+Revision A.02, Gaussian, Inc., Wallingford, CT, 200 9. 
+[23] (a) Godbout, N.; Salahub, D. R.; Andzelm, J.; Wimmer, E. Can. J. Chem.  1992 , 70 , 
+560 −571. (b) Sosa, C.; Lee, C. J. Phys. Chem.  1992 , 96 , 6630 −6636. 
+[24] Scalmani, G.; Frisch, M. J. J. Chem. Phys.  2010 , 132 , 114110 −114124. 
+[25] (a) Tao, G. Y .; Mu, W. H.; Chass, G. A.; Tang,  T.PH.; Fang, D.PC. Int. J. Quantum Page 38 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+Chem.  2013 , 113 , 975 −984. (b) Fang, D.PC. SCRF-RADII ; Beijing Normal University: 
+Beijing, China, free of charge for academic users. 
+[26] (a) Fukui, K. Acc. Chem. Res.  1981 , 14 , 363 −368. (b) Hratchian, H. P.; Schlegel, H. 
+B. J. Chem. Phys.  2004 , 120 , 9918 −9924. (c) Hratchian, H. P.; Schlegel, H. B. J. Chem. 
+Theor. Comput.  2005 , 1, 61 −69. 
+[27] Fang, D. C. THERMO program , Beijing Normal University, Beijing, China, free o f 
+charge for academic users. 
+[28] (a)  Weigend, F.; Ahlrichs, R. Phys. Chem. Chem. Phys. , 2005, 7, 3297P3305. (b) 
+Weigend, F. Phys. Chem. Chem. Phys. , 2006, 8, 1057P1065. 
+[29] (a) Grimme, S. J. Comput. Chem.  2006 , 27 , 1787P1799. (b) Grimme, S.; Antony, J.; 
+Ehrlich, S.; Krieg, H. J. Chem. Phys.  2010 , 132 , 154104. 
+[30] Zhao, Y .; Truhlar, D. G. J. Chem. Phys.  2006 , 125 , 194101P194118. 
+[31] Bader, R. F. W. in Atoms in Molecules: A Quantum Theory , Oxford University Press, 
+Oxford, UK, 1990 . 
+[32] Fang, D. C.; Tang, T. H. AIM98PC , Beijing Normal University, Beijing, China, 
+1998. 
+[33] AIMPAC , available from Professor Bader’s Laboratory, McMa ster University, 
+Hamilton, Ontario, Canada. Page 39 of 39
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60

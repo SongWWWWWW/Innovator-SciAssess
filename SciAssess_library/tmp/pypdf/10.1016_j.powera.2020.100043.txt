@@ -1,0 +1,1519 @@
+Research progress of ﬂuorine-containing electrolyte additives for lithium
+ion batteries
+Ningbo Xua, Jingwen Shia, Gaopan Liub, Xuerui Yangc, Jianming Zhengb,**,
+Zhongru Zhanga,***, Yong Yanga,c,*
+aState Key Laboratory for Physical Chemistry of Solid Surfaces, Department of Chemistry, College of Chemistry and Chemical Engineering, Xiamen Univ ersity, Xiamen,
+361005, Fujian, China
+bDepartment of Chemical Engineering, College of Chemistry and Chemical Engineering, Xiamen University, Xiamen, 361005, Fujian, China
+cCollege of Energy, Xiamen University, Xiamen, 361102, China
+ARTICLE INFO
+Keywords:Lithium-ion batteriesElectrolyte additive
+Fluorine-containing
+Electrode-electrolyte interfaceABSTRACT
+The construction of Solid Electrolyte Interface (SEI) ﬁlm in Li-ion batteries with functional electrolyte additives is
+able to passivate the active material surface and inhibit the decomposition of the electrolyte continuously. In
+addition, safety issue is also an important factor restricting the large scale application of present lithium-ionbatteries. Therefore, the additives for ﬁlm-forming and safety enhancement are a class of cost-effective compo-
+nents that promote the application and development of batteries. Fluorine is a kind of “bipolar ”element, which
+has strong electronegativity and weak polarity. Fluorine-containing electrolyte additives have excellent kineticreactivity, which can preferentially generate stable SEI ﬁlms and uniform Cathode-Electrolyte Interface (CEI)
+ﬁlms to effectively improve the electrochemical performance of the batteries. Meanwhile, ﬂuorine-containing
+electrolyte additives can also be used as ﬂame-retardants to improve safety performance. In this review, we
+summarize the research status of ﬂuorine-containing additives in recent years and elaborate its reaction mech-
+anisms of improving battery performance. Finally, a personal perspective on the future of the development of
+ﬂuorine-containing additives is presented.
+1. Introduction
+Nowadays, Lithium-Ion Batteries (LIBs) have been widely used in
+portable electronic devices, electric vehicles and large-scale energy
+storage [ 1–5]. However, there are still several challenges existing with
+lithium-ion batteries while pursuing higher energy density and power
+capability. Electrolyte is an important component dictating the cycle
+stability, high-voltage stability, and safety of LIBs [ 6–9]. Although the
+content is generally less than 5%, functional electrolyte additives play a
+critically important role in improving the electrochemical/chemical
+stability of the electrode-electrolyte interface, which is considered one of
+the most cost-effective methods to improve the performance of
+lithium-ion batteries. With the advantages such as small dosage and
+obvious effect, it is easy to achieve a balance between performance and
+cost [ 10–12].During the ﬁrst charge and discharge of lithium-ion battery, the
+organic electrolyte decomposes partially, forming a Solid Electrolyte
+Interphase (SEI) layer on the anode surface or a Cathode Electrolyte
+Interphase (CEI) layer on the cathode surface. These interfacial layers in
+principle are electronically insulated and only allow lithium ion to pass
+through freely, which should not affect the charge and discharge per-
+formance of the battery. What is more important, the interfacial layers
+could prevent the direct contact between the electrode and the electro-
+lyte, effectively passivating the electrode, and inhibit the strong redox
+reaction of the electrolyte at the electrode interface, which depresses the
+irreversible damage of the electrode [ 13]. The relationship between
+interfacial ﬁlm formation, capacity decay, lithium ion diffusion and
+interface reaction kinetics in lithium-ion batteries was studied through
+modeling. The results showed that capacity decay is largely affected by
+interface reaction kinetics as compared to the lithium ion diffusion
+* Corresponding author. State Key Laboratory for Physical Chemistry of Solid Surfaces, Department of Chemistry, College of Chemistry and Chemical E ngineering,
+Xiamen University, Xiamen, 361005, Fujian, China.
+** Corresponding author.
+*** Corresponding author.
+E-mail addresses: zhengjm@xmu.edu.cn (J. Zheng), zrzhang@xmu.edu.cn (Z. Zhang), yyang@xmu.edu.cn (Y. Yang).
+Contents lists available at ScienceDirect
+Journal of Power Sources Advances
+journal homepage: www.journals.elsevier.com/journal-of-power-sources-advances
+https://doi.org/10.1016/j.powera.2020.100043
+Received 17 September 2020; Received in revised form 14 November 2020; Accepted 28 November 2020
+2666-2485/ ©2020 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY license ( http://creativecommons.org/licenses/by/4.0/ ).Journal of Power Sources Advances 7 (2021) 100043
+kinetics [ 14]. In view of this, an effective ﬁlm-forming additive plays a
+key role in the cycle stability of lithium-ion batteries. Safety is another
+concern in the large scale application of lithium-ion batteries. At present,
+most of the electrolytes used in lithium-ion batteries are organic car-
+bonate electrolytes. The ﬂash point of carbonate solvent, especially those
+chain carbonate solvent molecules, is pretty low and can be burnt easily.
+Especially under abuse conditions, such as high temperature operation,
+overcharge, overdischarge and so on, the increase of side reactions of
+electrolyte may lead to battery thermal runaway and even explosion
+[15]. Therefore, improving the safety performance of lithium-ion battery
+is of great signi ﬁcance to protect the personal and property safety of users
+and further expand the application of lithium-ion battery [ 9,16–18].
+Fluorine [ 19] has extremely strong electronegativity and weak po-
+larity. Fluorinated additives typically show relatively lower Lowest Un-
+occupied Molecular Orbital (LUMO) energy and lower Highest Occupied
+Molecular Orbital (HOMO) energy [ 20]. Electrochemical experiments
+such as linear sweep voltammetry and cyclic voltammetry [ 21] can also
+verify whether additives can be oxidized or reduced before electrolyte
+solvents. These characteristics are bene ﬁcial for enhancing the interfacial
+ﬁlm forming capability on the anode side and the stability against
+oxidation of solvent molecules on the cathode side at high voltage [ 22],
+improving the compatibility between electrolyte and active materials
+[23], and prolonging the cycling performance of the LIBs. Some
+ﬂuorine-containing additives can passivate the cathode interface and
+inhibit the oxidative decomposition of the electrolyte. In addition, ﬂuo-
+rinated compounds have higher ﬂash points, so that thermal stability of
+the electrolyte and the safety performance of lithium-ion batteries could
+be signi ﬁcantly improved in the presence of ﬂuorinated additives [ 24].
+Some disadvantages of the ﬂuorine-containing additives may react with
+water and produce toxic gases [ 25]. In this review, ﬁrstly, the application
+ofﬂuorine-containing additives for manipulating the functionality of
+SEI/CEI ﬁlms is discussed. Then, the use of ﬂuorinated additives for
+enhancing the safety performance and the related functioning mecha-
+nism in lithium-ion batteries is introduced. Finally, some personal per-
+spectives on future development of ﬂuorinated additives for higher
+energy density and high safety LIBs are proposed.
+2. SEI ﬁlm-forming additives
+The anode is one of the important components that affect the battery
+performance. Currently, the most intensively studied anodes are
+graphite, silicon-based materials and lithium metal. Solvent co-
+intercalation, large volume variation and growth of lithium dendrites
+are the main reasons that affect the stability of the anode. The SEI ﬁlm is
+an anode interface protecting ﬁlm, which generally could separate the
+electrode from the electrolyte and do no harm to the charge and
+discharge performance of the battery. The dense interface ﬁlm could
+inhibit the decomposition of small solvent molecules at the interface
+which diffuse from electrolyte bulk to the electrode surface. The strongand elastic interface ﬁlm could adapt to the volume change of the anode,
+avoiding the unwanted destruction and regeneration of the interface
+ﬁlm. The uniform interface ﬁlm could achieve the uniform lithium
+deposition, prevent the growth of lithium dendrites and improve safety
+and stability of lithium metal battery. The interface ﬁlm is composed of
+decomposition products of electrolyte components, and the properties of
+the interface ﬁlm could be manipulated by ﬁlm-forming additives.
+Therefore, the use of an effective ﬁlm-forming additive is regarded one of
+the important approaches to improve the electrochemical performance of
+batteries.
+2.1. FEC ﬁlm-forming additive
+Fluoroethylene carbonate (FEC) is currently considered as a ﬁlm-
+forming additive with excellent performance, and is also a well-
+established ﬂuorine-containing additive [ 26–32]. Quantum chemical
+calculation results show that [ 33] the LUMO energy of FEC is much lowerthan that of ethylene carbonate (EC), indicating that FEC can be reduced
+at a higher potential and inhibit the reductive decomposition of the main
+solvents of the electrolyte (EC, DEC, EMC) at ~0.8 V [ 34]. In addition,
+FEC can also form a more stable SEI ﬁlm with low impedance at the
+anode interface, which can effectively improve the cycle stability and
+rate performance of the battery, especially for the silicon-carbon anode.
+The low temperature performance of lithium-ion batteries can be
+improved by the FEC-oriented interface layer, which has less resistant
+and is favorable for the reversible intercalation/de-intercalation of
+lithium ions [ 35,36]. Therefore, FEC is considered an ideal ﬁlm-forming
+additive according to the previous reports by battery researchers.
+Studies have shown that the kinetics of lithium ion transfer at the
+graphite interface is affected by the composition of the SEI layer and the
+electrolyte [ 37,38]. Xu et al. [ 39] showed that the speci ﬁc discharge
+capacity and cycle performance of graphitized mesocarbon microbeads
+(MCMB)//Li batteries could be signi ﬁcantly improved by adding FEC
+into the electrolyte. The SEI ﬁlm on the anode surface was mainly
+composed of the decomposition product of FEC at about 1 V. The ﬁlm was
+thin and stable, which bene ﬁted the deintercalation of lithium ions. The
+SEIﬁlm structure generated by FEC contains polymer constituents
+enriched more LiF, which reduced the interface kinetical barrier for fast
+lithium ion insertion and extraction, therefore improving the low tem-
+perature performance of lithium ion batteries [ 29,40
+,41]. Liao et al. [ 42]
+found that SEI ﬁlm formed at the interface of MCMB electrode in
+FEC-containing electrolyte had higher ionic conductivity, which could be
+the reason for the improved rate performance and low temperature cycleperformance. Via the three-electrode experiment of the pouch-type bat-
+tery, Bian et al. [ 43] further proved that the use of FEC reduced the
+charge and discharge polarization of graphite anode at low temperature.
+Especially, the charge transfer resistance (R
+ct) of the graphite interface
+was effectively reduced. LiF is one of the important components of the
+anode interface ﬁlm, because the high-modulus LiF shell could suppress
+the Li xSi pulverization [ 44], and its high chemical stability could effec-
+tively suppress side reactions at the interface [ 45]. In addition, LiF-rich
+SEI exhibits a high interfacial energy with Li metal, which effectively
+promotes the planar growth of Li metal and inhibits the formation of Li
+dendrites [ 46]. The current quantitative analysis methods used for LiF
+are mainly XPS and cryo-electron microscopy [ 21]. FEC is conducive to
+the formation of LiF-rich SEI layer. Therefore, the addition of FEC can
+also generate a smooth and stable SEI layer on the surface of the silicon
+thinﬁlm [31,47] and the lithium metal [ 32]. Electrolyte containing 2 vol
+% FEC had better rate performance for graphite//Li[Ni 0.5Mn0.3Co0.2]O2
+batteries, and could also suppress the uneven lithium deposition [ 48].
+Mogi et al. [ 49] studied the effects of FEC on the deposition and stripping
+of lithium. The results showed that the addition of 5 wt% FEC could
+effectively improve the cycle ef ﬁciency and generate an interface ﬁlm
+with low impedance. The in situ Atomic Force Microscopy (AFM)
+research showed that a uniform and tightly packed granular deposit layer
+with a diameter of about 100 to 150 nm appeared on the surface of the
+electrode in FEC-containing electrolyte. The mechanism by which FEC
+improved the lithium deposition was that lower interface impedance was
+beneﬁcial for the uniform distribution of current and reduced the growth
+of lithium dendrites. Through Fourier Transform Infrared (FTIR) spectra,
+Markevich et al. [ 50] found that the relative content of the polycarbonate
+species and the reduction products of the cyclic carbonate in the surface
+ﬁlms formed in FEC-containing electrolyte was higher than in
+EC-containing electrolyte. Thus, in FEC-containing electrolyte, the SEI on
+Li electrodes was enriched with FEC and salt-reduction products,
+ensuring long-term stable cycling of Li metal electrodes. Zhang et al. [ 51]
+found that FEC additives could achieve an LiF-rich SEI and effectively
+protect Li metal. The ﬁrst-principles calculations indicated that FEC
+could easily be reduced on the surface of Li metal anode to form LiF-rich
+SEI, which was ef ﬁcient to suppress Li dendrite growth. 5wt% FEC
+electrolyte is capable of enabling the uniform and dense deposition of Li,
+while improving the coulombic ef ﬁciency of Li//Cu cells (98%) and
+reducing polarization.N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+2
+The silicon-carbon anode is being developed for next generation
+lithium ion batteries in pursuit of higher energy density. However,
+silicon-based anodes have signi ﬁcant volume changes during lithiation
+and delithiation, leading to the instability and structural degradation of
+SEIﬁlms on silicon-carbon anode surface, which is considered the main
+reason for the rapid capacity decline of Si anode-based battery. Marke-
+vich et al. [ 52] studied the in ﬂuence of FEC on the cycling performance of
+Si//Li batteries. The result presented that Si//Li batteries could reach
+about 2000 stable cycles in FEC-containing electrolyte. In both EC-based
+and FEC-based electrolyte ( Fig. S1a ), the Si electrodes would turn into
+separate islands after cycling, about 10 –30μm in diameter. In the case of
+the FEC-containing electrolyte, these islands were coated with homoge-
+neous and relatively thin surface ﬁlm. F 1s and C 1s XPS spectra of Si
+electrodes after 500 cycles were shown in Fig. S1b . The ratio of LiF was
+higher for the FEC-containing electrolyte than the EC-based one. The C 1s
+spectra demonstrated a pronounced difference between the electrodes ’
+surface chemistry in the two kinds of electrolyte in terms of the
+oxygen-containing species in the surface ﬁlms. The rising ratio of LiF, the
+predominance of the oxygen-free organic species (probably polymeric),
+the higher content of Li xPOyFzspecies, were the causes of improved
+performance of Si//Li batteries with FEC. Nie et al. [ 53] used nuclear
+magnetic resonance (NMR) spectroscopy to study the composition of the
+SEI of Si electrode after cycling in FEC-containing electrolyte. The pri-
+mary components of the SEI formed with EC-containing electrolyte were
+lithium ethylene dicarbonate, LiF, and Li xSiO y. The predominant prod-
+ucts of SEI formed with FEC-containing electrolyte are LiF, an insolublepolymeric species, and Li
+xSiO y. As FEC was an additional source of LiF,
+the concentration of LiF was much higher for Si electrodes cycled with
+FEC than with EC. The SEI formed with the FEC-containing electrolyte
+provides superior passivation of the Si electrodes, leading to better ca-
+pacity and structure retention. Schroder et al. [ 54] used X-ray Photo-
+electron Spectroscopy (XPS) and Time-of-Flight Secondary Ion Mass
+Spectrometry (ToF-SIMS) to explore the SEI structure and composition,
+which evidenced that FEC reduction led to ﬂuoride ion and LiF forma-
+tion. They also found that these species decrease the solubility of Li 2Oi n
+the SEI and thus increase the reactivity of the silicon surface. They
+concluded that the effectiveness of FEC at improving the coulombic ef-
+ﬁciency and capacity retention was due to ﬂuoride ion formation from
+reduction of the electrolyte, which led to the formation of a kinetically
+stable SEI on the silicon-oxide anode surface.
+FEC has a good ﬁlm-forming effect as an electrolyte additive.
+Therefore, in some special materials, FEC is considered indispensable and
+often used in combination with other additives for achieving the desired
+results. Therefore, it is necessary to develop suitable additives to work
+with FEC. Han et al. [ 55] reported lithium malonato(di ﬂuoro)borate
+(LiFMDFB) showed good electrochemical performance in the silicon
+graphite composite (SGC)//lithium-rich (Li 1.17Ni0.17Mn0.5Co0.17O2)
+battery when it was used in combination with FEC. Whereas the energy
+density of SGC//Li-rich full cells with baseline electrolyte faded severelyover 200 cycles, the use of LiFMDFB led to an obvious improvement in
+the retention of energy density ( Fig. 1 a). The severely cracked surfaces of
+the SGC particles revealed that the FEC-derived SEI did not tolerate the
+volumetric strain induced by the expansion and contraction of Si during
+cycling. In contrast, the combination of LiFMDFB and FEC produced a
+thin and uniform SEI on the SGC particles and the FEC þLiFMDFB-dic-
+tated SEI was mechanically robust upon repeated cycling ( Fig. 1 b). The
+SEM and mapping ( Fig. 1 c–j) also showed that FEC þLiFMDFB could
+effectively improve the structural stability of SGC anode. In addition,
+LiFMDFB was also a dual-functional additive. It is possible that additives
+participate in the formation of SEI and CEI in a LIB cell. When the redox
+potential of the additive is between the solvent and the lithium salt, the
+additive can undergo preferential oxidation and reduction reactions. The
+LiFMDFB-oriented CEI functioned to trap O 2underneath it, thereby
+reducing the formation of reactive superoxide anion radicals, which
+promoted solvent decomposition. Moreover, the controlled cath-
+ode –electrolyte interface promoted by LiFMDFB could prevented severe
+intergranular cracking and mitigated the phase transformation from a
+layered to spinel phase of the Li-rich cathode. Jo et al. [ 56] used FEC and
+bis(2,2,2-tri ﬂuoroethyl) carbonate (DFDEC) as additives for
+silicon-carbon anodes. The study found that the SEI ﬁlm formed by this
+binary additive contains not only Li 2CO3, anhydride and carboxylate
+formed by FEC, but also alkyl carbonate, LiF and OPF 3-y(OR) y/LixPFyOz
+produced by DFDEC. This SEI layer with a mixture of organic and inor-ganic compounds could effectively passivate the anode interface [ 57],
+stabilized the electrode structure, and signi ﬁcantly improved the cycling
+performance of the silicon-carbon anode. Ren et al. [ 58] studied the
+synergistic effect of LiAsF
+6and FEC. The results showed that the SEI layer
+contained Li xAs alloy and LiF was generated by the reduction of LiAsF 6.
+The addition of FEC not only realized the uniform distribution of Li xAs
+crystal nucleus, but also improved the ﬂexibility of SEI layer. Therefore,
+the electrolyte containing LiAsF 6and FEC effectively improved the cycle
+life of Li metal battery. In addition, there may be a certain degree of
+competitiveness or con ﬂict effects between the combination of various
+additives, and unsuitable combinations will have a negative effect on the
+battery performance. Jeff Dahn [ 59] found that different combinations of
+additives and different electrolyte solvents will cause great diversity in
+the electrochemical performance of the same battery system.
+As an important ﬁlm-forming additive, the study on the reaction
+mechanism of FEC could help to design more superior additives. Li et al.
+[60] studied the composition, structure and distribution of SEI on silicon
+carbon composite electrode with or without FEC additive by NMR
+spectroscopy, XPS and X-ray Photoemission Electron Microscopy
+(X-PEEM). The results showed that a large amount of LiF produced by
+FEC decomposition could cover the surface of silicon particles and alle-
+viate the volume change during the cycle. In addition, the decomposition
+of FEC formed a dense SEI layer with more uniform component distri-
+bution at different depths. This effectively inhibited the migration of
+LiPF 6and small molecules generated by its hydrolysis to the inner layer
+Fig. 1. (a) Retention of energy density of SGC//Li 1.17Ni0.17Mn0.5Co0.17O2full cells with and without LiFMDFB at 0.5C and 25/C14C; (b) Schematic representation
+revealing the role of the FEC þLiFMDFB-derived SEI toward the morphological stability of SGC anode; Cross-sectional SEM images of cycled SGC anodes (c) without
+and (g) with LiFMDFB; Elemental mapping images (O, Si and F) of cycled SGC anodes (d ~ f) without and (h ~ j) with LiFMDFB [ 55].N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+3
+of the electrode. In order to explore the mechanism of FEC as an elec-
+trolyte additive to enhance the performance of silicon anodes, Jin et al.
+[61] used NMR and Solid State Nuclear Magnetic Resonance (SSNMR)
+techniques to deeply diagnose the organic substances in the SEI layer of
+silicon nanowires ( Fig. 2 ).1H and13C NMR spectra showed that during
+the reduction process, FEC was converted into soluble vinyloxy, vinylene
+carbonate (VC) and some oligomers, which then underwent reactions to
+form insoluble polymers similar to crosslinked groups, mixtures con-
+taining aliphatic units, crosslinked substances, and polymers similar to
+polyethylene carbonate in the SEI layer. The combination of these
+products may have better ﬂexibility. The formation of these cross-linked
+polymer constituents was considered to be the key to improve the
+interfacial stability of Si anodes and enhance the electrochemical per-
+formance of Si anode based lithium-ion batteries [ 62].
+The composition and structure of the SEI layer evolve dynamically
+during charging and discharging. There are multiple reaction pathways
+for electrochemical organic reactions inside the battery. Many active
+intermediates and transition states are dif ﬁcult to track through in-situ
+detection. Even some stable reaction products are dif ﬁcult to analyze
+and quantify. The complexity and variability of the internal reaction of
+the battery has greatly hindered the study of the mechanism of additives.
+Theoretical calculation and modeling insight [ 63] are quantum-level
+research methods and are bene ﬁcial for understanding the mechanism
+of additives. Studies found that EC and FEC would adsorb to amorphous
+silicon through carbonyl oxygen atoms. Moreover, FEC could induce EC
+molecules to form an orderly orientation on the surface of Si [ 64], which
+contributed to the diffusion of Liþ. In addition, FEC coordinated with Liþ
+would reduce decomposition at a higher potential [ 65], and preferen-
+tially generate a passive SEI ﬁlm at the anode interface. The proportion of
+LiF in the FEC-containing electrolyte reduction product was higher than
+that of the EC-containing electrolyte. Julibeth et al. [ 66] used density
+functional theory and ab initio molecular dynamics simulations to study
+the reduction mechanism of FEC at the silicon surface. The results
+showed that FEC could react in three different ways. In some cases, FEC
+and VC would form the same reduction products. However, FECmolecules could also react through two other ways to generate some
+active small molecules which further polymerize to form SEI layer of
+different components. In addition, in FEC decomposition pathways, the
+presence of ﬂuorine atoms made FEC easy to be decomposed reductively,
+thereby forming LiF on the anode surface. Yukihiro et al. [ 67] found
+through theoretical calculations that the most reasonable product of FEC
+by reductive decomposition was LiF, and systematically studied its effect
+towards SEI. The results showed that LiF played a role of gluing in the
+organic components in the SEI layer. In addition, the interface structure
+between this LiF aggregate and the lithiated silicon anode was also
+strongly bonded. The effect of this strong adhesion may be well corre-
+lated with the enhanced performance of the silicon anode. Moreover, FEC
+would be reductively decomposed more easily in silicon anodes at a
+higher lithiated state or a full battery with a higher state of charge [ 68].
+The reasons for the differences between the experimental test and the
+theoretical calculation may be as follows: (1) In the actual charging and
+discharging process, the FEC reaction is affected by many factors (the
+environment of electrolyte solvent, partial voltage changes, the property
+of the electrode-electrolyte interface, etc) and the product is complicated.
+And the experimental test can only detect the stable parts of the products,
+so the NMR analysis also has a certain deviation; (2) Theoretical calcu-
+lation infers the possible reaction products of FEC from the perspective of
+energy. It cannot truly reappear the complex and changeable environ-
+ment of electrolyte solvent and electrode interface. Although there are
+some differences between experimental tests and theoretical calcula-
+tions. However, in order to explore the mechanism of FEC well, it isnecessary to combine experiments and theoretical calculations. Both of
+them are important veri ﬁcation methods.
+FEC is one of the important components to improve the cycling per-
+formance of silicon carbon anode. However, batteries with FEC would
+suddenly fail [ 69]. The results of on-line electrochemical mass spec-
+trometry showed that FEC could inhibit the reductive decomposition of
+electrolyte components. However, when all the FEC was depleted, the
+polarization of the silicon-carbon anode suddenly increased and the ca-
+pacity dropped rapidly. In addition, the study found that the electrolyte
+Fig. 2. Decomposition products of FEC
+and possible reaction pathways. (1)
+Reduction of ﬂuoethylene carbonate; (2,
+3) Examples of reactions between VCand vinoxyl radicals as the initial steps
+for radical polymerization to form pol-
+y(VC); (4, 5) Reactions between alkenetermination and vinoxyl radicals; (6)
+Possible reactions between vinoxyl
+radical B and aldehyde species, formingthe vinoxyl units of the type detected bysolution NMR; (7) Reaction between
+secondary radical formed in (5) and
+aldehyde species, forming branchedstructure found in solution NMR; (8)
+Possible reaction between alkene termi-
+nation with reduced EC intermediate[61].N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+4
+containing FEC showed poor cycling ability at high temperature, and the
+interface resistance would increase rapidly [ 70]. Under high temperature
+conditions, excess FEC could easily be de ﬂuorinated in the presence of
+Lewis acids (e.g. PF 5) and decompose to form HF and various acidic
+compounds [ 71], which lead to the dissolution of transition metal ions
+and decrease of the reversible capacity. Xu et al. [ 72] found that although
+FEC could form passivating SEI ﬁlm on the electrode, it also reduced the
+stability of the LiPF 6based electrolyte. Trace water would induce LiPF 6
+hydrolysis, producing HF and PF 5, which would further trigger the ring
+opening of FEC and subsequent polymerization. As shown in Fig. 3 a, a
+polymer with a partially ﬂuorinated structure and an ole ﬁn motif can be
+produced by the FEC ring opening reaction catalyzed by PF 5[71]. At
+elevated temperatures, these reactions would be signi ﬁcantly promoted,
+leading to the formation of a three-dimensional ﬂuorinated solid polymer
+network. This kind of structure would quickly consume LiPF 6and FEC in
+the electrolyte. In this regard, if water-removing agent, such as lithium 4,
+5-dicyano-2-(tri ﬂuoromethyl)imidazole (LiTDI), was incorporated into
+the electrolyte based on LiPF 6, the degradation reaction of FEC could be
+suppressed and the stability of the electrolyte could be improved
+(Fig. 3 b).
+2.2. Non-FEC ﬁlm-forming additives
+In addition to the ﬂuorinated additives represented by FEC, some
+other ﬂuorinated molecules also show good anode ﬁlm-forming effects.
+Li et al. [ 73] showed that SEI ﬁlm formed by 4- ﬂuorophenylacetate
+(4-FPA) is more protective than phenyl acetate (PA), which could
+effectively prevent the co-intercalation of PC [ 74] and suppress the
+peeling of graphite layered structure, so as to improve the cycle stability
+of lithium-ion battery. The ﬂuorine in 4-FPA made it easier to be reduced
+than PA, and the introduction of ﬂuorine and aromatic ring reduction
+product into SEI ﬁlm in 4-FPA was helpful to improve the protective
+effect of SEI ﬁlm on graphite. Yamagiwa et al. [ 75] found that the elec-
+trolyte containing 1,2-bis (di ﬂuoromethylsilyl) ethane (FSE) could form a
+thin and stable SEI layer containing Si and F compounds on the graphiteinterface, which could effectively inhibit the decomposition of electro-
+lyte and self-discharge even at high temperatures. Chen et al. [ 76] syn-
+thesized allyl tris(2,2,2-tri ﬂuoroethyl) carbonate (ATFEC) as a
+ﬁlm-forming additive. It was found that ATFEC had good electro-
+chemical compatibility with natural graphite anode and LiCoO
+2cathode
+material. The electrolyte containing 1 vol% ATFEC showed high thermal
+stability, high ionic conductivity and good ﬁlm-forming properties. Also,
+the co-intercalation of PC into graphite anode could be suppressed. Tong
+et al. [ 77] synthesized trimethylsilyl ( ﬂuorosulfonyl) (n-non-
+aﬂuorobutanesulfonyl) imide (TMS-FNFSI) as a SEI ﬁlm-forming additive
+for lithium metal anodes ( Fig. 4 ) and showed excellent electrochemical
+performance. The studies have shown that it could be preferentially
+reduced prior to the reductive decomposition of the main components of
+the electrolyte. XPS results showed that the organic SEI ﬁlm rich in LiFand Silicon-compound was produced, which effectively inhibited the
+growth of lithium dendrites. Ma et al. [ 78] found that tris(2,2,
+2-triﬂuoroethyl) borate (TTFEB) could improve the interface properties
+of lithium metal anodes, promote the uniform deposition of lithium, and
+suppress the formation of lithium dendrites. The reason was that the
+ﬂuorine-containing groups in TTFEB could promote the formation of
+LiF-rich SEI ﬁlms, which stabilized the lithium metal/electrolyte inter-
+face. Lee et al. [ 79] synthesized a series of ﬂuorinated aryl and ﬂuori-
+nated alkyl borate compounds, functioning as anion acceptors, which
+were bene ﬁcial for improving the ionic conductivity of the electrolyte. In
+addition, the stronger the electron-withdrawing ability of the substituent
+groups in the borate compound, the higher the conductivity
+enhancement.
+In addition to ﬂuorinated organic additives, ﬂuorinated lithium salts
+also show good ﬁlm-forming ability, and have been demonstrated to
+improve the battery cycling performance. Liao et al. [ 80] found that
+lithium di ﬂuorobis(oxalate) lithium phosphate (LiDFBOP) could signi ﬁ-
+cantly improve the low-temperature performance of lithium-ion batte-
+ries. Under low temperature conditions (0/C14C), the baseline electrolyte
+was severely decomposed during the cycling, resulting in a large amount
+of deposits covering the surface of the electrode (especially the graphite
+anode). This would cause quick increase of interface impedance and slow
+down the kinetics of lithium ion insertion/extraction process. However,
+LiDFBOP could take precedence over the reduction reaction of the elec-
+trolyte solvent to form an interface protective ﬁlm on the graphite anode.
+In addition, the interface ﬁlm generated by LiDFBOP could not only
+suppress the decomposition of the electrolyte and show a higher ionic
+conductivity, but also could improve the cycle stability of graph-
+ite//LiNi 0.5Co0.2Mn0.3O2full battery at low temperature. Other research
+results [ 81] showed that 5 wt% lithium di ﬂuoro(sulfate) borate
+(LiBF 2SO4) could signi ﬁcantly reduce the interface impedance of the
+battery, show higher ionic conductivity on the MCMB surface and
+improve the rate performance of the battery. Sharova et al. [ 82] added
+lithium ﬂuorosulfonyl(tri ﬂuoromethanesulfonyl)imide (LiFTFSI) into the
+electrolyte and found that the ﬁrst coulombic ef ﬁciency and long-term
+cycling stability of the graphite//LiFePO 4battery was signi ﬁcantly
+improved. Their studies showed that the electrolyte containing LiFTFSI
+could obtain a thinner SEI ﬁlm and promote the diffusion of Liþin the SEI
+layer.
+3. CEI-forming additives
+Cathode is another important component that determines the energy
+density of lithium ion battery. Representative cathode materials are
+Lithium Cobalt Oxide (LCO) [ 83], LiNi 1/C0x/C0yCoxMnyO2(NCM) [ 84],
+Lithium Nickel Manganese Oxide (LNMO) [ 85], and lithium-rich (Li-r-
+ich) materials [ 86]. Elevating charge cutoff voltage [ 87] is one of the
+facile strategies to utilize more lithium ion per formula unit of cathode
+and thus to achieve higher energy density, which however poses a big
+Fig. 3. (a) Ring-opening reaction of FEC and the formation of polymer species with PF 5[71]; (b) Mechanism of the improvement effect of water removing agent LiTDI
+on FEC in LiPF 6based electrolyte [ 72].N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+5
+challenge for cathode materials [ 88–90]. The irreversible phase trans-
+formation of the cathode structure, the catalytic reaction at the active site
+of the cathode, and the dissolution of transition metal ions are the key
+factors affecting the performance of the battery. In particular, the con-
+ventional electrolyte composed of carbonate solvents and LiPF 6un-
+dergoes severe oxidative decomposition when the voltage exceeds 4.5 V
+[91]. This leads to quick depletion of electrolyte and fast capacity
+degradation of lithium-ion batteries. Developing functional electrolyte
+additives for interface protection is one of the most cost-effective
+methods to solve these problems. Among them, ﬂuorine-containing ad-
+ditives are inclined to form a stable CEI ﬁlm, which is able to hinder the
+direct contact between cathode and electrolyte, and reduce the oxidation
+decomposition of electrolyte. Furthermore, the stabilized CEI layer could
+also inhibit the dissolution of transition metal ions, improving the
+high-voltage cycling performance of lithium-ion batteries.
+Fluorinated esters have been reported as CEI-forming additives,
+showing a protective effect on cathode material interface. Lee et al. [ 92]
+demonstrated using methyl (2,2,2-tri ﬂuoroethyl) carbonate (FEMC) to
+stabilize cathode surface, and improved the high voltage cycling per-
+formance of Li//LiNi 0.5Co0.2Mn0.3O2(NCM523) battery at 3 –4.6 V
+(Fig. S2a ). Studies showed that the addition of 5 wt% FEMC could
+generate metal ﬂuoride and C –F-containing compounds in the CEI layer,
+effectively passivating the cathode surface ( Figs. S2b and c ). Zheng et al.
+[93] introduced two kinds of ﬂuoroester additives, methyl 3,3,3-tri ﬂuor-
+opropionate (MTFP) and ethyl 3,3,3-tri ﬂuoropropionate (ETFP), forgraphite//NCM111 batteries. The results presented that with 0.5 wt%
+ETFP, the capacity retention of the battery after 100 charge-discharge
+cycles was increased to 76.1% as compared to 45.6% for the baseline.
+The improved battery performance was ascribed to the thinner and more
+stable CEI layer derived from MTFP and ETFP, which reduced the
+interface impedance and suppressed the oxidative decomposition of the
+electrolyte at high voltages. Zhu et al. [ 94] synthesized per ﬂuorooctyl
+substituted ethylene carbonate (PFO-EC) which was then used as an
+electrolyte additive for graphite//Li 1.2Ni0.15Mn0.55Co0.1O2batteries.
+This per ﬂuoroalkane-substituted compound had amphiphilic groups,
+leading to the formation of a double-layer SEI ﬁlm on the electrode
+surface. This SEI ﬁlm prevented direct contact between the electrolyte
+and the cathode/anode active materials, inhibited the parasitic reaction
+of electrolyte, and improved the cycling stability of the battery.
+Fluorinated additives containing phosphorus and nitriles also show
+positive effects on improving the high-voltage stability of lithium-ion
+batteries. Representatively, ethoxy-(penta ﬂuoro)-cyclotriphosphazene
+(PFN) has been reported as a good additive for high-voltage LNMO bat-
+teries [ 95]. Studies found that PFN could preferentially undergo oxida-
+tive decomposition, producing linear polymers, polycyclic polymers,
+LiNO 3, RONO 2Li (R stands for organic residues) etc., and simultaneously
+generating Li 3PO4and ROPO 3Li (ROPO 3: phosphate monoester). These
+substances gathered at the surface of the cathode, facilitating the for-
+mation of a dense, uniform and thin CEI ﬁlm, which suppressed the
+decomposition of the electrolyte and protected the LNMO material from
+Fig. 4. (a) Cycle performance and coulombic ef ﬁciency of Li//LiFePO 4battery with and without TMS-FNFSI in electrolyte at 0.2 C. (b) Possible decomposition
+pathways of TMS-FNFSI [ 77].N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+6
+structural damage. Besides, Xu et al. [ 96] found that tris (penta-
+ﬂuorophenyl) phosphine (TPFPP) additive could be preferably oxidized
+on LNMO cathode during charge process, forming a protective CEI layer
+on the cathode which prevents the electrolyte from oxidation decom-
+position. Cresce et al. [ 97] used 1 wt% tris(hexa ﬂuoro- iso-propyl)phos-
+phate (HFiP) in graphite//LNMO batteries (charged to 5.0 V vs. Li/Liþ)
+and found that HFiP could form a protective interphase layer not only on
+the cathode but also on anode surface, which hindered the direct contact
+between the electrolyte and the active materials. As a result, the capacity
+retention after 200 cycles in the HFiP-containing electrolyte (88%) was
+signiﬁcantly higher than the baseline electrolyte (58%). Huang et al. [ 98]
+developed 4-(tri ﬂuoromethyl)-benzonitrile (4-TB) as an additive for
+high-voltage LNMO battery system, which improved the capacity reten-
+tion to 91% after 300 cycles (vs. 75% for baseline). Moreover, 4-TB as an
+electrolyte additive can also improve the rate capability and cycling
+performance of 5 V high-voltage LNMO [ 99]. The performance
+improvement could be explained by the preferential oxidation of 4-TB
+(prior to solvents), forming a CEI ﬁlm on the cathode surface to sup-
+press the oxidative decomposition of the electrolyte and the dissolution
+of Mn and Ni. Zheng et al. [ 100] used tris(penta ﬂuorophenyl)borane
+(TPFPB) as an anion receptor could effectively improve the stability of
+the electrode/electrolyte interface. As shown in Fig. 5 a and b, due to the
+strong coordination ability and high oxygen solubility of TFPPB, the
+reactivity of highly active oxygen species released from the structural
+lattice was effectively depressed, and the deposition of by-products on
+the surface of the cathode was reduced. The use of TPFPB slowed downthe accumulation of side reaction products and stabilized the interface
+between the cathode and the electrolyte during the cycling, thereby
+signiﬁcantly improving the cycling performance ( Fig. 5 c). In addition, for
+Li//LiFePO
+4battery, TPFPB could not only be able to increase the
+dissociation of LiPF 6in electrolyte but also help LiF formed at the surface
+of electrode materials dissolved back into electrolyte. This meant that the
+blocked Liþinsertion and extraction channels could be reopened and the
+electrochemical activity could be restored [ 101].
+In addition to ﬂuorinated organic additives, several ﬂuorinated
+lithium salts could also function well as cathode CEI-forming additives.
+Zhao et al. [ 102] demonstrated the effectiveness of using lithium
+diﬂuorophosphate (LiPO 2F2) as an electrolyte additive for the NCM523
+cathode system. The results showed that 1 wt% LiPO 2F2could signi ﬁ-
+cantly improve the initial coulombic ef ﬁciency, cycling stability both at
+RT and 55/C14C, and rate performance of Li//NCM523 batteries. Studies
+showed that the use of LiPO 2F2not only reduced the surface ﬁlm
+impedance of the electrode, but also greatly suppressed the increase of
+charge transfer impedance during battery operation. As shown in Fig. S3 ,
+a part of LiPO 2F2would be converted to more stable LiF and Li 3PO4
+species during cycling, which contributed to forming a stable and denseinterface ﬁlm. This is because LiF [ 33] is a robust electrical insulator
+(/C2510
+/C031Sc m/C01) which can prevent electrons from crossing the CEI
+layer, it can effectively passivate the electrode interface and inhibit the
+decomposition of electrolyte. Song et al. [ 103] found that traditionaladditives, such as FEC, accelerated the decomposition of LiPF 6in the
+electrolyte. The addition of LiPO 2F2not only stabilized LiPF 6, but also
+inhibited the side reactions and self-discharge of the battery under high
+temperature storage. Ma et al. [ 104] studied the combination of LiPO 2F2
+þFEC, LiPO 2F2þVC and LiPO 2F2þDiFEC for NCM111 lithium-ion
+batteries. The combination of additives could effectively improve the
+coulombic ef ﬁciency of the battery, reduce side reactions and suppress
+the impedance-rise, prolonging the cycle life as a result. With these
+combined additives, the ﬂuorine content increased while the oxygen
+content decreased in the CEI layer. The modi ﬁed CEI layer components
+are considered to be responsible for the improved electrochemical per-
+formance of Li-ion batteries when LiPO 2F2was combined with other
+additives.
+Hu et al. [ 105] investigated the effect of lithium di ﬂuoro (oxalate)
+borate (LiDFOB) for high-voltage LiCoPO 4batteries, showing higher
+reversible charge/discharge capacity and better cycling stability. LiDFOB
+was found to be oxidized and decomposed at 4.35 V to form a stable
+interphase ﬁlm and passivate the surface of the cathode. Another study
+found that LiDFOB could not only improve the cycling stability, but also
+reduce the self-discharge of the Ni-rich LiNi 0.83Mn0.05Co0.12O2battery
+during storage at 4.4 V at high temperature and room temperature [ 106].
+The mechanism was that the interface ﬁlm enriched with inorganic
+boron, ﬂuorine and carbonate as derived from LiDFOB was bene ﬁcial for
+interface protection and Liþmigration. Zhu et al. [ 107] found that the
+CEIﬁlm formed in the presence of LiDFOB at the lithium-rich
+(Li1.2Ni0.15Mn0.55Co0.1O2) cathode surface could suppress the oxidative
+decomposition of the electrolyte and reduce the dissolution of Ni, Co, and
+Mn ions. Li et al. [ 108] proposed a new series of 2- ﬂuoro-2-alkylmalonate
+borate additives. The results showed that this kind of additives could
+form a dense SEI ﬁlm at the interface of both graphite and LNMO elec-
+trode, and improve the initial coulombic ef ﬁciency and cycling stability
+of LNMO-based lithium-ion battery. The electrochemical ﬂoating-charge
+test showed that when the voltage was higher than 5.0 V, the oxidation
+current for the electrolyte containing borate additives was much lower,
+indicating a good passivation effect. Han et al. [ 55] used lithium ﬂuo-
+romalonate borate (LiFMDFB) to improve the structural stability of
+lithium-rich (Li 1.17Ni0.17Mn0.5Co0.17O2) cathode. This borate additive
+could produce a stable CEI ﬁlm on lithium-rich cathode, suppressing the
+irreversible layered to spinel phase transformation and delaying the
+voltage decay of lithium-rich cathode.
+4. Safety-enhancing additives
+In order to improve the safety performance of batteries, the most
+effective and economical method is to manipulate the electrode/elec-
+trolyte interfacial stability by using functional electrolyte additives
+[109 –111]. The safety additives we often mention include two main
+categories: ﬂame retardant additives and anti-overcharge additives. The
+main mechanism of the ﬂame retardant additive is the free radical
+trapping mechanism [ 10], that is, when the ﬂame retardant is heated, it
+Fig. 5. Scheme of the functioning mechanism of TPFPB. (a) Thick passivation layer formed in baseline electrolyte. (b) Signi ﬁcantly reduced passivation layer
+accumulated in TPFPB added electrolyte. (c) Cycling performance of cathode material Li[Li 0.2Ni0.2Mn0.6]O2at C/3 after three formation cycles at C/10 [ 100].N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+7
+releases the free radicals with ﬂame retardancy. The free radicals can
+capture the hydrogen free radicals or oxyhydrogen free radicals in the gas
+phase, block the chain reaction, and make the organic electrolyte dif ﬁcult
+to be burnt. The boiling point of ﬂame-retardant additives and the con-
+tent of ﬂame retardant elements are important indicators of the ﬂame
+retardant properties. So far, most ﬂame retardant additives are com-
+pounds rich in one or more phosphorus, nitrogen and ﬂuorine elements.
+Previously, organic phosphorus-based ﬂame retardant additives have
+been widely recognized and applied because of their good ﬂame
+retarding effect, but their higher viscosity lowers down the conductivity
+of the electrolyte [ 112,113] and deteriorates battery performance. Many
+traditional ﬂame retardants, such as phosphate esters [ 109], when used
+in large amounts, will result in some worse effects on the electrochemical
+performance of the battery. However, in recent years, the negative effects
+of modi ﬁedﬂame retardant additives ( ﬂuoro-modi ﬁed) on performance
+have been greatly reduced. Due to its weak polarity, the introduction of
+ﬂuorine in phosphorus additives could reduce the viscosity of the elec-
+trolyte (in comparison with their un ﬂuorinated counterparts), improve
+the conductivity of the electrolyte [ 114], help to generate a stable SEI
+ﬁlm [115], and improve the electrochemical performance of the battery.
+In addition, the ﬂuorinated additive will generate ﬂuorine free radicals
+when it is heated a certain temperature [ 116]. Then they will combine
+with hydrogen radicals generated by the decomposition of gaseous car-
+bonate solvents to inhibit the combustion chain reaction of the electro-
+lyte and improve the safety performance of the battery [ 117]. Theanti-overcharge additive is stable within the normal operating voltage
+range of the battery. However, under overcharge conditions, it could be
+decomposed irreversibly and consumes charge [ 118], which plays an
+overload protection role and should not affect the normal working state
+of the battery.
+4.1. Flame retardant additives
+Phosphate or phosphorus nitrogen compounds could achieve good
+ﬂame retardant performance. However, as an additive, the amount of ad-
+ditives is often more than 5% to achieve good result. With the increase of the
+content, the compatibility of electrolyte with cathode and anode is of a
+concern. For example, Feng et al. [ 119] found that dimethyl phosphonate
+(DMMP) had a good ﬂame-retardant effect. However, DMMP was easy to be
+co-intercalated into graphite and destroy the layered structure of graphite,
+which made it dif ﬁcult to be used for graphite electrode. Hu et al. [ 120]
+synthesized bis(N,N-diethyl)(2-methoxyethoxy)methylphosphonamidate
+(DEMEMPA), a new ﬂame retardant additive containing P –Ne l e m e n t .
+The results showed that by adding 5 vol% DEMEMPA to the electrolyte, the
+self-extinguishing time of the electrolyte decreased from 174 s/g to 133 s/g,
+which could be further decreased with the increase of DEMEMPA content.
+However, the presence of DEMEMPA led to poor electrochemical compat-
+ibility between electrolyte and graphite electrode. In order to improve
+compatibility with the cathode and anode, many researchers have intro-
+duced F elements on the basis of the introduction of P and N elements, such
+Fig. 6. DSC curves of (a) electrolyte with/without PFPN, (b) heat ﬂow pro ﬁles of the Li xCoO 2charged to 4.5 V after 2 cycles with different contents of PFPN [ 126].
+(c ~ f) Flammability test of electrolytes with and without 4-MPPFPP additives [ 127].N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+8
+as the ﬂuorination Phosphazene-based additives. They contain three ﬂame
+retarding elements, P, N, and F, which not only exhibit excellent ﬂame
+retardancy, but also have good ﬁlm-forming properties on the surface of the
+cathode and anode [ 121]. Xia et al. [ 122] showed that 5 wt% of (ethoxy)
+penta ﬂuorocyclotriphosphazene (PFPN) could make LiCoO 2battery ach-
+ieve better ﬂame-retardant effect, and showed good electrochemical
+compatibility between graphite anode and LiCoO 2cathode. This could be
+attributed to the synergistic effectof organic ﬂuorine and cyclophosphazene
+with high ﬂame retardant ef ﬁciency and good electrochemical stability. In
+addition, PFPN additive could effectively improve the cycle performance of
+LiCoO 2electrode at 4.5 V high voltage. Moreover, research found that PFPN
+could reduce the charge transfer resistance of the battery [ 123], thereby
+reducing the polarization of the LiCoO 2cathode and improving the elec-
+trochemical performance of the lithium ion battery. Li et al. [ 124] used
+(triﬂuoroethoxy) penta ﬂuorocyclotriphosphazene (TFPN) as a ﬂame
+retardant additive. It was found that TFPN could not only make the elec-
+trolyte non ﬂammable, but also form a stable SEI layer at the lithium metal
+interface, which inhibit the growth of lithium dendrites and reduce the
+overpotential for lithium stripping/deposition. The results of Zhang et al.
+[125] showed that 5 wt% ﬂuorinated cyclotriphosphazene (FCPN) elec-
+trolyte had no obvious exothermic peak under 400/C14C, and was electro-
+chemically stable in the voltage window of LiCoO 2cathode (3 –4.3 V). Ji
+etal.[ 126] studiedthe improving mechanism ofphenoxycyclophosphazene
+(PFPN) on the thermal stability of the 4.5 V delithiated Li xCoO 2electrode.
+The results showed that PFPN could not only reduce the heat release of the
+electrolyte system ( Fig. 6 a) but also participate in the formation of the CEI
+ﬁlm which could also further improve the thermal stability of the whole
+battery system ( Fig. 6 b).
+In the safety test of electrolyte, Tsujikawa et al. [ 128] studied the
+ﬂame-retarding property of several ﬂuorinated phosphazenes. It is found
+that when the content of ﬂuorinated phosphazene reaches 15%, the
+electrolyte turned completely incombustible, while still maintaining
+good stability in the overcharge test of 0.2 C, 10 V and the heating test at
+200/C14C. Dagger et al. [ 129] used phenoxy-containing penta-
+ﬂuoropropionic anhydride cyclotriphosphazene (FPPN) as a
+ﬂame-retardant additive. The self-extinguishing test result showed that
+the commercial electrolyte was ignited within 1 s, but the 5% FPPN
+containing electrolyte is non- ﬂammable within 10 s. Through adiabatic
+reaction calorimetry (ARC), it was found that phosphazene could absorb
+oxygen from the gas phase and generate phosphate ester to reduce the
+self-heating rate. The results of overcharge tests at 1C, 10 V showed that
+the batteries containing FPPN had superior safety performance without
+any explosion or ﬁre. In addition, no side reactions occurred between
+PFPN additive and the other components in the electrolyte during six
+weeks of storage [ 130], indicating its high chemical stability. Huang
+et al. [ 127] used (4-methoxy) - phenoxypenta ﬂuorocyclotriphosphazene
+(4-MPPFPP) as a ﬂame retardant additive. As shown in Fig. 6 (c ~ f),
+4-MPPFPP could signi ﬁcantly reduce the ﬂammability of electrolyte and
+inhibit the spread of ﬂame. In addition, 4-MPPFPP could also be used as
+an anti-overcharge additive. The results showed that in the 5 V over-
+charge test, electrochemical polymerization of 4-MPPFPP occurred on
+the electrode surface, forming a thick polymer layer and delaying the
+potential growth to protect the battery from thermal runaway.
+4.2. High-temperature additives
+In addition to phosphazene additives, other ﬂuorine-containing
+compounds also have good high temperature stability, which can
+improve the safety performance of lithium ion batteries. SEI is consisted
+of the decomposition product of electrolyte on the electrode surface. It
+has ion conductivity and is an important component to maintain the
+normal operation of the battery. Wang et al. [ 131] found that the main
+component of the SEI ﬁlm formed on the surface of lithium metal in the
+electrolyte containing (tetra ﬂuoro-1-(2,2,2-tri ﬂuoroethoxy)ethane was
+LiF with good thermal stability, which was bene ﬁcial for the stable
+operation of the electrode at high temperatures. On the contrary, the SEIproduced by lithium metal in the traditional carbonate electrolyte was
+thicker, and the outer layer contained a lot of thermally unstable or-
+ganics, which was unfavorable for the high temperature operation of the
+batteries. Jung et al. [ 132] found that 3- ﬂuoro-1,3-propane sultone (FPS)
+was able to improve the interface stability of both anode and cathode.
+The SEI derived from FPS exhibited higher onset temperature (129/C14C)
+than the base (120/C14C). Thus, the thermal stability of the SEI derived from
+FPS was supposed to be higher than that from baseline. In addition, it
+could also improve the high-temperature cycling stability of the Ni-rich
+cathode and 5 V-class lithium ion batteries. Chen et al. [ 76] synthe-
+sized allyl tris(2,2,2-tri ﬂuoroethyl) carbonate (ATFEC) as a bi-functional
+additive of ﬂame retardant and interphase layer formation in electrolytes
+for lithium ion batteries. As shown in Fig. S4 , the results of DSC and SET
+showed that ATFEC could improve the thermal stability of the baseline
+electrolyte and showed certain ﬂame-retardant properties. Adding 1 vol
+% ATFEC in 1 M LiPF 6/propylene carbonate (PC) could effectively
+enhance the thermal stability of the electrolyte and suppress the
+co-intercalation of PC into the graphitic anode. Lu et al. [ 133] found that
+bis(2,2,2-tri ﬂuoroethyl) carbonate (TFEC) could reduce the
+self-extinguishing time of the electrolyte. Nail penetration experiments
+showed that the addition of TFEC could signi ﬁcantly reduce the tem-
+perature of the battery under short-circuit condition. The thermal shock
+test at high temperature showed that the addition of TFEC could signif-
+icantly improve the battery's endurance time. Similarly, propyl-2,2,
+2-triﬂuoroethyl carbonate (PTFEC) also showed good high temperature
+performance as an additive [ 134]. Besides, Zhang et al. [ 135] found that
+tris (2,2,2-tri ﬂuoroethyl) phosphite (TTFP) could combine PF 5decom-
+posed from LiPF 6, effectively inhibiting the reaction activity and side
+reactions of PF 5, and improving the stability of LiPF 6. Furthermore, the
+safety performance of the battery in high temperature environment was
+improved.
+5. Summary and outlook
+Input of bipolar characteristics of ﬂuorine element in the additive
+molecule has been proved to be a good strategy to improve ﬁlm-forming
+additives. Fluorination can increase the ring-opening and reductionreactivity of some cyclic and short-chain additives, and improve the
+effectiveness of ﬁlm formation. Fluorine-addition can further improve
+the compactness and ﬂexibility of the SEI ﬁlm, which is compatible with
+the volume change of the anode. Fluorocarbonates, ﬂuoronitriles and
+ﬂuoroborates are excellent cathode ﬁlm-forming additives and can sta-
+bilize the catalytic sites of the cathode surface. As an auxiliary additive,
+perﬂuorinated chains and anionic cyclic compounds play a role of
+modifying the interface membrane. In addition, the ﬁlm-forming addi-
+tives that improve the electrochemical performance of lithium ion bat-
+teries should be helpful to ﬁlm-forming process. The fast and uniform
+ﬁlm formation process should be bene ﬁcial for the formation of a dense
+and stable interfacial ﬁlm. The high lithium mobility further stabilizes
+the structure of the interfacial ﬁlm. This means molecular components
+with fast kinetics and high reactivity are expected to become excellent
+ﬁlm-forming additives. Therefore, ﬂuorinated additives contain highly
+reactive groups and transform into uniform and thickness-controllable
+ﬁlm.
+Safety is the top concern of lithium-ion batteries using non-aqueous
+liquid organic electrolytes, which still limits their application for large-
+scale energy storage. To date, most effective ﬂame retardants are ﬂuo-
+rinated phosphazene additives. In addition, some ﬂuoroesters also have
+good ﬂame retardancy and high temperature stability, which can
+improve the safety performance of lithium ion batteries. However, the
+inﬂuence of the position and the number of ﬂuorine substitution on the
+performance of additives still needs further investigation. Therefore, the
+choice of ﬂame retardant elements and structure is particularly important
+for safe additives. Effective ﬂame retardant elements can inhibit the
+progress of combustion, and ef ﬁcient mechanism requires reasonable
+structural characteristics. Some future additives containing ﬂame-N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+9
+retarding elements and active functional groups are expected to achieve
+better safety performance.
+Clarifying the working mechanism of ﬂuorinated additives will
+readily contribute to the development of functional electrolytes with
+improved effectiveness. But we must also realize that the working
+mechanism of the ﬂuorinated additives is still very vague due to the
+complexity and stability of SEI layer and battery reaction. The problem
+mainly remains in the relationship between composition, structure and
+evolution of the SEI layer and its electrochemical performance. At pre-
+sent, the research on the mechanism of ﬁlm-forming additives mainly
+focuses on FEC and the more effective research methods are mainly ex-
+situ liquid NMR and solid state NMR. However, in the battery system,
+the SEI ﬁlm has been in the process of dynamic evolution. Therefore,
+there is an urgent need to develop some operando and reliable charac-
+terization techniques to understand SEI layer, so that we can design anddevelop better functional electrolytes. In addition, theoretical calcula-
+tions can also assist in proposing the correct reaction pathways, on the
+basis of the experimental evidence.
+Declaration of competing interest
+The authors declare no competing ﬁnancial interest.
+Acknowledgements
+National Key Research and Development Program of China (grant no.
+2018YFB0905400, 2016YFB0901502), National Natural Science Foun-
+dation of China (grant no. 21935009, 21761132030), Xiamen Science
+and Technology Plan Project (No. 3502Z20193024).
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at https://doi.org/10.1016/j.powera.2020.100043 .
+Appendix
+Fig. 7. Summary of the types and applications of ﬂuorinated additives in lithium ion batteries.
+Tabe1
+The types, structure and mechanism of ﬂuorinated additives
+Type of
+additiveStructure of additive Cathode and anode material Mechanism Performance
+improvementReferences
+SEI-forming
+additives
+MCMB、graphite、 1) Thin SEI ﬁlms are bene ﬁcial for
+Liþremoval;
+2) SEI ﬁlms contain more LiF,
+which reduces interfacialimpedance;
+3) Reduce anode polarization;Improved rate and
+cycling performance athigh and lowtemperatures[29]、
+[39]、
+[40]、
+[41]、
+[42]、
+[43]、
+[48]
+Li metal silicon-based materials 1) Reduces interface impedance
+for uniform current distributionand lithium dendrite reduction;
+2) Soft interfacial ﬁlm can adapt to
+volume changes;Improved cycle stability [ 49]
+[50]
+[51]
+[52]
+[53]
+[54]
+(continued on next page )N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+10
+Tabe1 (continued )
+Type of
+additiveStructure of additive Cathode and anode material Mechanism Performance
+improvementReferences
+Li1.17Ni0.17Mn0.5Co0.17O2、SGC LiFMDFB can adjust the orientation
+of FEC on silicon-graphite anode togenerate stable SEI ﬁlmCapacity retention after
+200 cycles is 85%[55]
+silicon-graphite anode SEI layer of mixed organic and
+inorganic compounds effectivelypassivates the anode interface;Improved capacity
+retention and coulombefﬁciency[56]
+Li metal 1) Reduction of LiAsF 6can
+generate Li xAs and LiF, acting
+as a crystalline species forlithium growth and forming asolid interfacial ﬁlm;
+2) FEC makes Li
+xAs uniformly
+distributed and improvesﬂexibility of interfacial ﬁlm;Stabilize lithium metal
+anode, improve cycle life[58]
+Graphite Introduction of ﬂuorine and
+aromatic rings from 4-FPAreduction products into SEImembranes helps to improve theprotection of graphite by SEImembranes;Capacity retention after
+90 cycles is 92%[73]
+Graphite 、LiMn 2O4 1) Form a thin and stable SEI layer
+containing Si and F compounds;
+2) Inhibits self-discharge and
+manganese ion dissolution;Improve coulombic
+efﬁciency and 60/C14C
+cycle stability[75]
+Li metal Produces LiF-rich organic F and Si
+SEI membranes to inhibit Lidendrite growth1200 h of stable cycling
+with an averagecoulombic ef ﬁciency of
+96.5%.[77]
+Li metal 1) Produces LiF-rich SEI
+membranes;
+2) Promotes uniform lithium
+deposition, inhibits thegeneration of lithium dendrites;Improve coulombic
+efﬁciency and long cycle
+(1000 h) performance[78]
+Graphite Reductive decomposition occurs
+preferentially, generating aprotective ﬁlm and introducing
+lithium ions into the interfacial ﬁlm
+to improve ionic conductivity;Reduce interfacial
+resistance; improvecycling and low
+temperature
+performance[80]
+Graphite 、LiFePO 4 A thinner SEI ﬁlm with more LiF to
+facilitate the diffusion of Liþin the
+SEI layer;Only 2% capacity loss
+after 600 cycles[82]
+CEI-forming
+additives
+NCM523 1) Generates metal ﬂuoride and
+C–F substances, effectively
+passivating the anode interface;
+2) Inhibits transition metal ion
+dissolution and oxygen loss;Improve cycling
+performance for batteryoperation at 3 –4.6 V[92]
+NCM111 1) Formation of CEI is thinner and
+more stable;
+2) Inhibits high pressure
+decomposition of lithium salt;Improve capacity
+retention of batteriesoperating at 3 –4.6V[93]
+Li1.2Ni0.15Mn0.55Co0.1O2、 Deposition of interfacial ﬁlms with
+bilayer structure and stabilize theinterfacial structureCapacity retention after
+200 cycles is 66%;[94]
+LNMO (1) Oxidative decomposition of
+PFN occurs preferentially and
+generates CEI ﬁlm, which
+inhibits the decomposition ofthe reference electrolyte;
+(3) Inhibits HF corrosion of
+interfacial ﬁlms;
+(4) Thin and uniform CEI ﬁlm
+shortens the lithium ion
+diffusion path and reducesinterface impedance;(1) Improve cycling
+stability and
+multiplicationperformance;
+(2) SET time is 0 s when
+containing 5 wt%PFN electrolyte;[95]
+LNMO Forms a CEI ﬁlm at the anode
+interface to inhibit the oxidativedecomposition of the electrolyteand the dissolution of Mn and Ni;Increase capacity
+retention[98]、
+[99]
+(continued on next page )N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+11
+Tabe1 (continued )
+Type of
+additiveStructure of additive Cathode and anode material Mechanism Performance
+improvementReferences
+Li[Li 0.2Ni0.2Mn0.6]O2 Strong coordination capability and
+high oxygen solubility effectivelyinhibits the release of highly
+reactive oxygen species from the
+structural lattice and reduces thedeposition of by-products on theanode surface;Capacity retention after
+500 cycles is 76.8%;[100]、
+[101]
+LiNi 0.5Mn0.25Co0.25O2、NCM111 (1) The conversion of LiPO 2F2to
+stable LiF and Li 3PO4can form
+a stable interfacial ﬁlm.
+(2) Stabilize LiPF 6and inhibit side
+reactions and self-discharge ofthe battery during high tem-perature storage;Improve capacity
+retention and doublingperformance for cyclingat high and roomtemperatures;[102]、
+[103]、
+[104]
+LiCoPO 4、
+LiNi 0.83Mn0.05Co0.12O2、Li1.2Ni0.15Mn0.55Co0.1O2Decompose at 4.35V and form a
+stable interphase ﬁlm, inhibits the
+catalytic decomposition oftransition metal ions to theelectrolyte, and reduces the Ni, Co,Mn ion dissolution;(1) Improve charge and
+discharge capacitiesand capacityretention rates;
+(2) Suppress the self-
+dischargephenomenon;[105]、
+[106]、
+[107]
+Li1.17Ni0.17Mn0.5Co0.17O2 Inhibits phase transition of
+Li1.17Ni0.17Mn0.5Co0.17O2anode
+from laminar to spinel phase;Increase capacity
+retention;[55]
+Flame
+retardantadditives
+Li metal Electrolyte with 5%
+TFPN is non- ﬂammable[124]
+LiCoO 2 No signi ﬁcant
+exothermic peaks below400
+/C14C[125]
+LiCoO 2 1) The polymerized CEI is
+electrochemically stable,reducing the exothermic natureof the thermal reaction.
+2) Phosphazene can absorb
+oxygen and generate phosphate
+to slow down the self-heating
+rate;Electrolyte with 5%
+FPPN is non- ﬂammable
+within 10 s;[126]、
+[129]、
+[130]
+LiCoO 2 Synergistic effect of organo ﬂuorine
+with high ﬂame retardant
+efﬁciency and cyclo phosphazene
+with good electrochemicalstability;5 wt% PFPN makes the
+electrolyte completelynon-ﬂammable;[122]、
+[123]、
+[130]
+LiMn 2O4 1) Self-extinguishing
+performance in
+accordance with UL-94V0;
+2) Stable at 200
+/C14C;[128]
+LiMn 2O4 In the overcharging test at 5 V,
+electrochemical polymerizationcan occur on the electrode surface,forming a thicker polymer layer
+and protect the batteryReduce the ﬂammability
+of the electrolyte toinhibit the spread of ﬁre[127]
+High-
+temperature
+additives
+Li metal Forming stable SEI ﬁlm with good
+thermal conductivity;Ensure stable operation
+of the battery at 70/C14C;[131]
+LiCoO 2、graphite Fluorine additive improves thermal
+stability of anode and cathode;Improve the thermal
+stability of hightemperature (90
+/C14C)
+cycling of Li-ion batteriesabove 5 V;[132]
+LiCoO 2 TFEC facilitates the formation of a
+stable and effective passivation1) Reduce the self-
+extinguishing time of[133]
+(continued on next page )N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+12
+References
+[1] P. Albertus, S. Babinec, S. Litzelman, A. Newman, Status and challenges in
+enabling the lithium metal electrode for high-energy and low-cost rechargeable
+batteries, Nat. Energy 3 (2018) 16 –21,https://doi.org/10.1038/s41560-017-
+0047-2 .
+[2] Z.P. Cano, D. Banham, S. Ye, A. Hintennach, J. Lu, M. Fowler, Z. Chen, Batteries
+and fuel cells for emerging electric vehicle markets, Nat. Energy 3 (2018)
+279 –289, https://doi.org/10.1038/s41560-018-0108-1 .
+[3] X. Feng, M. Ouyang, X. Liu, L. Lu, Y. Xia, X. He, Thermal runaway mechanism of
+lithium ion battery for electric vehicles: a review, Energy Storage Mater. 10
+(2018) 246 –267, https://doi.org/10.1016/j.ensm.2017.05.013 .
+[4] M. Li, J. Lu, Z. Chen, K. Amine, 30 Years of lithium-ion batteries, Adv. Mater. 30
+(2018), https://doi.org/10.1002/adma.201800561 .
+[5] P.K. Nayak, L. Yang, W. Brehm, P. Adelhelm, From lithium-ion to sodium-ion
+batteries: advantages, challenges, and surprises, Angew. Chem. Int. Ed. 57 (2018)
+102 –120, https://doi.org/10.1002/anie.201703772 .
+[6] J.B. Goodenough, Y. Kim, Challenges for rechargeable Li batteries, Chem. Mater.
+22 (2010) 587 –603, https://doi.org/10.1021/cm901452z .
+[7] J.B. Goodenough, Y. Kim, Challenges for rechargeable batteries, J. Power Sources
+196 (2011) 6688 –6694, https://doi.org/10.1016/j.jpowsour.2010.11.074 .
+[8] J.B. Goodenough, Y. Kim, Challenges for rechargeable Li batteries y, Chem. Mater.
+22 (2010) 587 –603, https://doi.org/10.1021/cm901452z .
+[9] S. Abada, G. Marlair, A. Lecocq, M. Petit, V. Sauvant-Moynot, F. Huet, Safety
+focused modeling of lithium-ion batteries: a review, J. Power Sources 306 (2016)
+178 –192, https://doi.org/10.1016/j.jpowsour.2015.11.100 .
+[10] A.M. Haregewoin, A.S. Wotango, B.-J. Hwang, Electrolyte additives for lithium ion
+battery electrodes: progress and perspectives, Energy Environ. Sci. 9 (2016)
+1955 –1988, https://doi.org/10.1039/c6ee00123h .
+[11] S.S. Zhang, A review on electrolyte additives for lithium-ion batteries, J. Power
+Sources 162 (2006) 1379 –1394, https://doi.org/10.1016/
+j.jpowsour.2006.07.074 .
+[12] J. Zheng, M.H. Engelhard, D. Mei, S. Jiao, B.J. Polzin, J.-G. Zhang, W. Xu,
+Electrolyte additive enabled fast charging and stable cycling lithium metal
+batteries, Nat. Energy 2 (2017), https://doi.org/10.1038/nenergy.2017.12 .
+[13] H. Zhao, X. Yu, J. Li, B. Li, H. Shao, L. Li, Y. Deng, Film-forming electrolyte
+additives for rechargeable lithium-ion batteries: progress and outlook ,
+J. Mater. Chem. 7 (2019) 8700 –8722, https://doi.org/10.1039/c9ta00126c .
+[14] S. Phul, A. Deshpande, B. Krishnamurthy, A Mathematical model to study the
+effect of potential drop across the SEI layer on the capacity fading of a lithium ion
+battery, Electrochim. Acta 164 (2015) 281 –287, https://doi.org/10.1016/
+j.electacta.2015.02.189 .
+[15] S. Tobishima, K. Takei, Y. Sakurai, J. Yamaki, Lithium ion cell safety, J. Power
+Sources 90 (2000) 188 –195, https://doi.org/10.1016/s0378-7753(00)00409-2 .
+[16] D.P. Abraham, E.P. Roth, R. Kostecki, K. McCarthy, S. MacLaren, D.H. Doughty,
+Diagnostic examination of thermally abused high-power lithium-ion cells,
+J. Power Sources 161 (2006) 648 –657, https://doi.org/10.1016/
+j.jpowsour.2006.04.088 .
+[17] P.G. Balakrishnan, R. Ramesh, T.P. Kumar, Safety mechanisms in lithium-ion
+batteries, J. Power Sources 155 (2006) 401 –414, https://doi.org/10.1016/
+j.jpowsour.2005.12.002 .
+[18] F. Joho, P. Novak, M.E. Spahr, Safety aspects of graphite negative electrode
+materials for lithium-ion batteries, J. Electrochem. Soc. 149 (2002)
+A1020 –A1024, https://doi.org/10.1149/1.1488915 .
+[19] W. Zhao, Y. Ji, Z. Zhang, M. Lin, Z. Wu, X. Zheng, Q. Li, Y. Yang, Recent advances
+in the research of functional electrolyte additives for lithium-ion batteries, Curr.Opin. Electrochem. 6 (2017) 84 –91,https://doi.org/10.1016/
+j.coelec.2017.10.012 .
+[20] B.W. Deng, D.M. Sun, Q. Wan, H. Wang, T. Chen, X. Li, M.Z. Qu, G.C. Peng, Review
+of electrolyte additives for ternary cathode lithium-ion battery, Hua Hsueh Hsueh
+Pao 76 (2018) 259 –277, https://doi.org/10.6023/A17110517 .[21] J. Chen, X. Fan, Q. Li, H. Yang, M.R. Khoshi, Y. Xu, S. Hwang, L. Chen, X. Ji,
+C. Yang, H. He, C. Wang, E. Garfunkel, D. Su, O. Borodin, C. Wang, Electrolyte
+design for LiF-rich solid –electrolyte interfaces to enable high-performance
+microsized alloy anodes for batteries, Nat. Energy 5 (2020) 386 –397, https://
+doi.org/10.1038/s41560-020-0601-1 .
+[22] G.Q. Ma, L. Wang, J.J. Zhang, H.C. Chen, X.M. He, Y.S. Ding, Lithium-ion battery
+electrolyte containing ﬂuorinated solvent and additive, Prog. Chem. 28 (2016)
+1299 –1312, https://doi.org/10.7536/Pc151212 .
+[23] N. von Aspern, G.V. Roschenthaler, M. Winter, I. Cekic-Laskovic, Fluorine and
+lithium: ideal partners for high-performance rechargeable battery electrolyte s,
+Angew. Chem. (2019), https://doi.org/10.1002/anie.201901381 . International
+Edition in English.
+[24] Y. Xu, Effect of Fluoride-type Flame Retardant Additive on the Electrochemical
+Performance of Lithium-Ion Battery[M], China University of Mining and
+Technology, 2015 .
+[25] J. Nan, D. Han, M. Yang, M. Cui, X. Hou, Recovery of metal values from a mixture
+of spent lithium-ion batteries and nickel-metal hydride batteries, Hydrometallurgy
+84 (2006) 75 –80,https://doi.org/10.1016/j.hydromet.2006.03.059 .
+[26] L. Ma, S.L. Glazier, R. Petibon, J. Xia, J.M. Peters, Q. Liu, J. Allen, R.N.C. Doig,
+J.R. Dahn, A guide to ethylene carbonate-free electrolyte making for Li-ion cells,
+J. Electrochem. Soc. 164 (2017) A5008 –A5018, https://doi.org/10.1149/
+2.0191701jes .
+[27] T.S. Sahu, S. Mitra, Exfoliated MoS2 sheets and reduced graphene oxide-an
+excellent and fast anode for sodium-ion battery, Sci. Rep. 5 (2015), https://
+doi.org/10.1038/srep12571 .
+[28] K. Yao, J.P. Zheng, R. Liang, Ethylene carbonate-free ﬂuoroethylene carbonate-
+based electrolyte works better for freestanding Si-based composite paper anodes
+for Li-ion batteries, J. Power Sources 381 (2018) 164 –170, https://doi.org/
+10.1016/j.jpowsour.2018.02.013 .
+[29] A. Bordes, K. Eom, T.F. Fuller, The effect of
+ﬂuoroethylene carbonate additive
+content on the formation of the solid-electrolyte interphase and capacity fade of
+Li-ion full-cell employing nano Si –graphene composite anodes, J. Power Sources
+257 (2014) 163 –169, https://doi.org/10.1016/j.jpowsour.2013.12.144 .
+[30] X. Chen, X. Li, D. Mei, J. Feng, M.Y. Hu, J. Hu, M. Engelhard, J. Zheng, W. Xu,
+J. Xiao, J. Liu, J.-G. Zhang, Reduction mechanism of ﬂuoroethylene carbonate for
+stable solid-electrolyte interphase ﬁlm on silicon anode, ChemSusChem 7 (2014)
+549 –554, https://doi.org/10.1002/cssc.201300770 .
+[31] N.-S. Choi, K.H. Yew, K.Y. Lee, M. Sung, H. Kim, S.-S. Kim, Effect of ﬂuoroethylene
+carbonate additive on interfacial properties of silicon thin- ﬁlm electrode, J. Power
+Sources 161 (2006) 1254 –1259, https://doi.org/10.1016/
+j.jpowsour.2006.05.049 .
+[32] J. Heine, P. Hilbig, X. Qi, P. Niehoff, M. Winter, P. Bieker, Fluoroethylene
+carbonate as electrolyte additive in tetraethylene glycol dimethyl ether based
+electrolytes for application in lithium ion and lithium metal batteries,
+J. Electrochem. Soc. 162 (2015) A1094 –A1101, https://doi.org/10.1149/
+2.0011507jes .
+[33] X.Q. Zhang, X.B. Cheng, X. Chen, C. Yan, Q. Zhang, Fluoroethylene carbonate
+additives to render uniform Li deposits in lithium metal batteries, Adv. Funct.
+Mater. 27 (2017), https://doi.org/10.1002/adfm.201605989 .
+[34] C. Wang, Study on Effect of Fluoroethylene Carbonate on the Peformance of
+Lithium-Ion Battery [M], Hubei University of Technology, 2011 .
+[35] L.X. Liao, X.Q. Cheng, Y.L. Ma, P.J. Zuo, W. Fang, G.P. Yin, Y.Z. Gao,
+Fluoroethylene carbonate as electrolyte additive to improve low
+temperature performance of LiFePO4 electrode , Electrochim. Acta 87 (2013)
+466 –472, https://doi.org/10.1016/j.electacta.2012.09.083 .
+[36] B.X. Liu, B. Li, S.Y. Guan, Effect of ﬂuoroethylene carbonate additive on low
+temperature performance of Li-ion batteries, Electrochem. Solid State Lett. 15
+(2012) A77 –A79, https://doi.org/10.1149/2.027206esl .
+[37] Y. Yamada, Y. Iriyama, T. Abe, Z. Ogumi, Kinetics of lithium ion transfer at the
+interface between graphite and liquid electrolytes: effects of solvent and surface
+ﬁlm, Langmuir 25 (2009) 12766 –12770, https://doi.org/10.1021/la901829v .Tabe1 (continued )
+Type of
+additiveStructure of additive Cathode and anode material Mechanism Performance
+improvementReferences
+ﬁlm at the anode interface, and a
+stable passivation ﬁlm can also
+have a ﬂame retarding effect;combustion of the
+electrolyte and thetemperature under
+short-circuit
+conditions;
+2) High temperature
+thermal shock testshows that TFEC canimprove the battery'sendurance time;
+MCMB、LiNiCoO 2 Improve high voltage stability due
+to its low HOMO energyImproved high
+temperature storage
+stability[134]
+graphite、Li TTFP can combine the PF 5
+decomposed by LiPF 6to inhibit the
+reactivity and side reactions of PF 5;Improve thermal stability
+of LiPF 6-based
+electrolyte;[135]N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+13
+[38] Y. Ishihara, K. Miyazaki, T. Fukutsuka, T. Abe, Kinetics of lithium-ion transfer at
+the interface between Li4Ti5O12 thin ﬁlms and organic electrolytes, Ecs
+Electrochem. Lett. 3 (2014) A83 –A86, https://doi.org/10.1149/2.0011408eel .
+[39] J. Xu, W.H. Yao, Y.W. Yao, Z.C. Wang, Y. Yang, Effect of ﬂuoroethylene carbonate
+additive on the performance of lithium ion battery, Acta Phys. Chim. Sin. 25
+(2009) 201 –206, https://doi.org/10.3866/Pku.Whxb20090201 .
+[40] I.A. Profatilova, S.-S. Kim, N.-S. Choi, Enhanced thermal properties of the solid
+electrolyte interphase formed on graphite in an electrolyte with ﬂuoroethylene
+carbonate, Electrochim. Acta 54 (2009) 4445 –4450, https://doi.org/10.1016/
+j.electacta.2009.03.032 .
+[41] H. Lixin, W. Chao, C. Xiaoqin, Z. Yanlin, Low temperature properties research of
+lithium ion battery electrolyte, N. Chem. Mater. 39 (2011) 62 –64.
+[42] L. Liao, P. Zuo, Y. Ma, Y. An, G. Yin, Y. Gao, Effects of ﬂuoroethylene carbonate
+on low temperature performance of mesocarbon microbeads anode ,
+Electrochim. Acta 74 (2012) 260 –266, https://doi.org/10.1016/
+j.electacta.2012.04.085 .
+[43] B. Feng-ju, Z. Zhong-ru, Y. Yong, Effects of ﬂuoroethylene carbonate additive on
+low temperature performance of Li-ion batteries, J. Electrochem. 19 (2013)355 –360, https://doi.org/10.13208/j.electrochem.2013.04.003 .
+[44] J. Chen, X.L. Fan, Q. Li, H.B. Yang, M.R. Khoshi, Y.B. Xu, S. Hwang, L. Chen, X. Ji,
+C.Y. Yang, H.X. He, C.M. Wang, E. Garfunkel, D. Su, O. Borodin, C.S. Wang,
+Electrolyte design for LiF-rich solid-electrolyte interfaces to enable high-
+performance microsized alloy anodes for batteries, Nat. Energy (2020) 12, https://
+doi.org/10.1038/s41560-020-0601-1 .
+[45] Y.X. Yuan, F. Wu, Y. Bai, Y. Li, G.H. Chen, Z.H. Wang, C. Wu, Regulating Li
+deposition by constructing LiF-rich host for dendrite-free lithium metal
+anode , Energy Storage Mater. 16 (2019) 411 –418, https://doi.org/10.1016/
+j.ensm.2018.06.022 .
+[46] C.Y. Cui, C.Y. Yang, N. Eidson, J. Chen, F.D. Han, L. Chen, C. Luo, P.F. Wang,
+X.L. Fan, C.S. Wang, A highly reversible, dendrite-free lithium metal anodeenabled by a lithium- ﬂuoride-enriched interphase, Adv. Mater. 32 (2020) 9,
+https://doi.org/10.1002/adma.201906427 .
+[47] S. Dalavi, P. Guduru, B.L. Lucht, Performance enhancing electrolyte additives for
+lithium ion batteries with silicon anodes, J. Electrochem. Soc. 159 (2012)
+A642 –A646, https://doi.org/10.1149/2.076205jes .
+[48] X. Ma, J. Li, S.L. Glazier, L. Ma, K.L. Gering, J.R. Dahn, A study of highly
+conductive ester co-solvents in Li[Ni0.5Mn0.3Co0.2]O2/Graphite pouch
+cells , Electrochim. Acta 270 (2018) 215 –223, https://doi.org/10.1016/
+j.electacta.2018.03.006 .
+[49] R. Mogi, M. Inaba, S.K. Jeong, Y. Iriyama, T. Abe, Z. Ogumi, Effects of some
+organic additives on lithium deposition in propylene carbonate, J. Electrochem.
+Soc. 149 (2002) A1578 –A1583, https://doi.org/10.1149/1.1516770 .
+[50] E. Markevich, G. Salitra, F. Chesneau, M. Schmidt, D. Aurbach, Very stable lithium
+metal stripping-plating at a high rate and high areal capacity in ﬂuoroethylene
+carbonate-based organic electrolyte solution, Acs Energy Lett. 2 (2017)
+1321 –1326, https://doi.org/10.1021/acsenergylett.7b00300 .
+[51] X.-Q. Zhang, X.-B. Cheng, X. Chen, C. Yan, Q. Zhang, Fluoroethylene carbonate
+additives to render uniform Li deposits in lithium metal batteries, Adv. Funct.
+Mater. 27 (2017), https://doi.org/10.1002/adfm.201605989 .
+[52] E. Markevich, G. Salitra, D. Aurbach, Fluoroethylene carbonate as an
+important component for the formation of an effective solid electrolyte
+interphase on anodes and cathodes for advanced Li-ion batteries , Acs Energy
+Lett. 2 (2017) 1337 –1345, https://doi.org/10.1021/acsenergylett.7b00163 .
+[53] M. Nie, D.P. Abraham, Y. Chen, A. Bose, B.L. Lucht, Silicon solid electrolyte
+interphase (SEI) of lithium ion battery characterized by microscopy and
+spectroscopy, J. Phys. Chem. C 117 (2013) 13403 –13412, https://doi.org/
+10.1021/jp404155y .
+[54] K. Schroder, J. Avarado, T.A. Yersak, J. Li, N. Dudney, L.J. Webb, Y.S. Meng,
+K.J. Stevenson, The effect of ﬂuoroethylene carbonate as an additive on the solid
+electrolyte interphase on silicon lithium-ion electrodes, Chem. Mater. 27 (2015)
+5531 –5542, https://doi.org/10.1021/acs.chemmater.5b01627 .
+[55] J.-G. Han, J.B. Lee, A. Cha, T.K. Lee, W. Cho, S. Chae, S.J. Kang, S.K. Kwak, J. Cho,
+S.Y. Hong, N.-S. Choi, Unsymmetrical ﬂuorinated malonatoborate as an
+amphoteric additive for high-energy-density lithium-ion batteries , Energy
+Environ. Sci. 11 (2018) 1552 –1562, https://doi.org/10.1039/C8EE00372F .
+[56] H. Jo, J. Kim, N. Dan-Thien, K.K. Kang, D.-M. Jeon, A.R. Yang, S.-W. Song,
+Stabilizing the solid electrolyte interphase layer and cycling performance of
+silicon-graphite battery anode by using a binary additive of ﬂuorinated
+carbonates, J. Phys. Chem. C 120 (2016) 22466 –22475, https://doi.org/10.1021/
+acs.jpcc.6b07570 .
+[57] Z.L. Hu, L.B. Zhao, T. Jiang, J. Liu, A. Rashid, P.F. Sun, G.L. Wang, C.L. Yan,
+L. Zhang, Triﬂuoropropylene carbonate-driven interface regulation enabling
+greatly enhanced lithium storage durability of silicon-based anodes
+advanced , Funct. Mater. 29 (2019) 11, https://doi.org/10.1002/adfm.201906548 .
+[58] X. Ren, Y. Zhang, M.H. Engelhard, Q. Li, J.-G. Zhang, W. Xu, Guided lithium metal
+deposition and improved lithium coulombic ef ﬁciency through synergistic effects
+of LiAsF6 and cyclic carbonate additives, ACS Energy Lett. 3 (2017) 14 –19,
+https://doi.org/10.1021/acsenergylett.7b00982 .
+[59] J. Xia, K.J. Nelson, Z. Lu, J.R. Dahn, Impact of electrolyte solvent and additive
+choices on high voltage Li-ion pouch cells, J. Power Sources 329 (2016) 387 –397,
+https://doi.org/10.1016/j.jpowsour.2016.08.100 .
+[60] Q. Li, X. Liu, X. Han, Y. Xiang, G. Zhong, J. Wang, B. Zheng, J. Zhou, Y. Yang,
+Identi ﬁcation of the solid electrolyte interface on the Si/C composite anode with
+FEC as the additive, ACS Appl. Mater. Interfaces 11 (2019) 14066 –14075, https://
+doi.org/10.1021/acsami.8b22221 .[61] Y. Jin, N.H. Kneusels, P. Magusin, G. Kim, E. Castillo-Martinez, L.E. Marbella,
+R.N. Kerber, D.J. Howe, S. Paul, T. Liu, C.P. Grey, Identifying the structural basis
+for the increased stability of the solid electrolyte interphase formed on silicon with
+the additive ﬂuoroethylene carbonate, J. Am. Chem. Soc. 139 (2017)
+14992 –15004, https://doi.org/10.1021/jacs.7b06834 .
+[62] C. Xu, F. Lindgren, B. Philippe, M. Gorgoi, F. Bjorefors, K. Edstrom, T. Gustafsson,
+Improved performance of the silicon anode for Li-ion batteries: understanding the
+surface modi ﬁcation mechanism of ﬂuoroethylene carbonate as an effective
+electrolyte additive, Chem. Mater. 27 (2015) 2591 –2599, https://doi.org/
+10.1021/acs.chemmater.5b00339 .
+[63] O. Borodin, X. Ren, J. Vatamanu, A. von Wald Cresce, J. Knap, K. Xu, Modeling
+insight into battery electrolyte electrochemical stability and interfacial structure,
+Acc. Chem. Res. 50 (2017) 2886 –2894, https://doi.org/10.1021/
+acs.accounts.7b00486 .
+[64] Y. Horowitz, H.L. Han, F.A. Soto, W.T. Ralston, P.B. Balbuena, G.A. Somorjai,
+Fluoroethylene carbonate as a directing agent in amorphous silicon anodes:
+electrolyte interface structure probed by sum frequency vibrational
+spectroscopy and ab initio molecular dynamics , Nano Lett. 18 (2018)
+1145 –1151, https://doi.org/10.1021/acs.nanolett.7b04688 .
+[65] T. Hou, G. Yang, N.N. Rajput, J. Self, S.-W. Park, J. Nanda, K.A. Persson, The
+inﬂuence of FEC on the solvation structure and reduction reaction of LiPF6/EC
+electrolytes and its implication for solid electrolyte interphase formation, Nano
+Energy 64 (2019) 103881, https://doi.org/10.1016/j.nanoen.2019.103881 .
+[66] J.M. Martinez de la Hoz, P.B. Balbuena, Reduction mechanisms of additives on
+Si anodes of Li-ion batteries , Phys. Chem. Chem. Phys. 16 (2014) 17091 –17098,
+https://doi.org/10.1039/c4cp01948b .
+[67] Y. Okuno, K. Ushirogata, K. Sodeyama, Y. Tateyama, Decomposition of the
+ﬂuoroethylene carbonate additive and the glue effect of lithium ﬂuoride
+products for the solid electrolyte interphase: an ab initio study , Phys. Chem.
+Chem. Phys. 18 (2016) 8643 –8653, https://doi.org/10.1039/c5cp07583a .
+[68] L.H. Sprowl, L. Arnadottir, M.K.Y. Chan, Fluoroethylene carbonate breakdown
+mechanisms and energetics on two lithium silicide surfaces, J. Phys. Chem. C 123
+(2019) 26743 –26751, https://doi.org/10.1021/acs.jpcc.9b04980 .
+[69] R. Jung, M. Metzger, D. Haering, S. Solchenbach, C. Marino, N. Tsiouvaras,
+C. Stinner, H.A. Gasteiger, Consumption of ﬂuoroethylene carbonate (FEC) on Si-C
+composite electrodes for Li-ion batteries, J. Electrochem. Soc. 163 (2016)
+A1705 –A1716, https://doi.org/10.1149/2.0951608jes .
+[70] H. Shin, J. Park, A.M. Sastry, W. Lu, Effects of ﬂuoroethylene carbonate (FEC) on
+anode and cathode interfaces at elevated temperatures, J. Electrochem. Soc. 162
+(2015) A1683 –A1692, https://doi.org/10.1149/2.0071509jes .
+[71] K. Kim, I. Park, S.Y. Ha, Y. Kim, M.H. Woo, M.H. Jeong, W.C. Shin, M. Ue,
+S.Y. Hong, N.S. Choi, Understanding the thermal instability of ﬂuoroethylene
+carbonate in LiPF6-based electrolytes for lithium ion batteries , Electrochim.
+Acta 225 (2017) 358 –368, https://doi.org/10.1016/j.electacta.2016.12.126 .
+[72] C. Xu, G. Hernandez, S. Abbrent, L. Kober, R. Konefal, J. Brus, K. Edstrom,
+D. Brandell, J. Mindemark, Unraveling and mitigating the storage instability of
+ﬂuoroethylene carbonate-containing LiPF6 electrolytes to stabilize lithium metal
+anodes for high-temperature rechargeable batteries, ACS Appl. Energy Mater. 2
+(2019) 4925 –4935, https://doi.org/10.1021/acsaem.9b00607 .
+[73] B. Li, Y. Wang, H. Lin, X. Wang, M. Xu, Y. Wang, L. Xing, W. Li, Performance
+improvement of phenyl acetate as propylene carbonate-based electrolyte additive
+for lithium ion battery by ﬂuorine-substituting, J. Power Sources 267 (2014)
+182 –187, https://doi.org/10.1016/j.jpowsour.2014.05.073 .
+[74] W. Yao, Z. Zhang, J. Gao, J. Li, J. Xu, Z. Wang, Y. Yang, Vinyl ethylene sul ﬁte as a
+new additive in propylene carbonate-based electrolyte for lithium ion batteries,
+Energy Environ. Sci. 2 (2009), https://doi.org/10.1039/b905162g .
+[75] K. Yamagiwa, D. Morita, N. Yabuuchi, T. Tanaka, M. Fukunishi, T. Taki,
+H. Watanabe, T. Otsuka, T. Yano, J.-Y. Son, Y.-T. Cui, H. Oji, S. Komaba,
+Improved high-temperature performance and surface chemistry of graphite/LiMn2O4 Li-ion cells by ﬂuorosilane-based electrolyte additive , Electrochim.
+Acta 160 (2015) 347 –356, https://doi.org/10.1016/j.electacta.2015.02.004 .
+[76] S. Chen, Z. Wang, H. Zhao, H. Qiao, H. Luan, L. Chen, A novel ﬂame retardant and
+ﬁlm-forming electrolyte additive for lithium ion batteries, J. Power Sources 187
+(2009) 229 –232, https://doi.org/10.1016/j.jpowsour.2008.10.091 .
+[77] B. Tong, J. Wang, Z. Liu, L. Ma, P. Wang, W. Feng, Z. Peng, Z. Zhou, CH3)3Si-N
+[(FSO2)(n-C4F9SO2)]: an additive for dendrite-free lithium metal anode, J. Power
+Sources 400 (2018) 225 –231, https://doi.org/10.1016/j.jpowsour.2018.08.007 .
+[78] Y. Ma, Z. Zhou, C. Li, L. Wang, Y. Wang, X. Cheng, P. Zuo, C. Du, H. Huo, Y. Gao,
+G. Yin, Enabling reliable lithium metal batteries by a bifunctional anionic
+electrolyte additive , Energy Storage Mater. 11 (2018) 197 –204, https://doi.org/
+10.1016/j.ensm.2017.10.015 .
+[79] H.S. Lee, Z.F. Ma, X.Q. Yang, X. Sun, J. McBreen, Synthesis of a series of
+ﬂuorinated boronate compounds and their use as additives in lithium battery
+electrolytes, J. Electrochem. Soc. 151 (2004) A1429 –A1435, https://doi.org/
+10.1149/1.1779407 .
+[80] B. Liao, H. Li, M. Xu, L. Xing, Y. Liao, X. Ren, W. Fan, L. Yu, K. Xu, W. Li, Designing
+low impedance interface ﬁlms simultaneously on anode and cathode for high
+energy batteries, Adv. Energy Mater. 8 (2018) n/a, https://doi.org/10.1002/
+aenm.201800802 .
+[81] C. Li, Y. Xue, W. Zhao, S. Li, D. Zhang, Lithium di ﬂuoro(sulfato)borate as a novel
+additive for LiPF6-based electrolytes, Ionics 21 (2015) 737 –742, https://doi.org/
+10.1007/s11581-014-1210-4 .
+[82] V. Sharova, A. Moretti, T. Diemant, A. Varzi, R.J. Behm, S. Passerini, Comparative
+study of imide-based Li salts as electrolyte additives for Li-ion batteries ,
+J. Power Sources 375 (2018) 43 –52,https://doi.org/10.1016/
+j.jpowsour.2017.11.045 .N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+14
+[83] X. Yang, M. Lin, G. Zheng, J. Wu, X. Wang, F. Ren, W. Zhang, Y. Liao, W. Zhao,
+Z. Zhang, N. Xu, W. Yang, Y. Yang, Enabling stable high-voltage LiCoO2 operation
+by using synergetic interfacial modi ﬁcation strategy, Adv. Funct. Mater. (2020),
+https://doi.org/10.1002/adfm.202004664 .
+[84] Y. Zheng, N. Xu, S. Chen, Y. Liao, G. Zhong, Z. Zhang, Y. Yang, Construction of a
+stable LiNi0.8Co0.1Mn0.1O2 (NCM811) cathode interface by a multifunctionalorganosilicon electrolyte additive, ACS Appl. Energy Mater. 3 (2020) 2837 –2845,
+https://doi.org/10.1021/acsaem.9b02486 .
+[85] X. Zheng, Y. Liao, Z. Zhang, J. Zhu, F. Ren, H. He, Y. Xiang, Y. Zheng, Y. Yang,
+Exploring high-voltage ﬂuorinated carbonate electrolytes for LiNi0.5Mn1.5O4
+cathode in Li-ion batteries, J. Energy Chem. 42 (2020) 62 –70,https://doi.org/
+10.1016/j.jechem.2019.05.023 .
+[86] K. Zhou, S. Zheng, H. Liu, C. Zhang, H. Gao, M. Luo, N. Xu, Y. Xiang, X. Liu,
+G. Zhong, Y. Yang, Elucidating and mitigating the degradation of cationic-anionic
+redox processes in Li1.2Mn0.4Ti0.4O2 cation-disordered cathode materials, ACS
+Appl. Mater. Interfaces 11 (2019) 45674 –45682, https://doi.org/10.1021/
+acsami.9b16011 .
+[87] S. Tan, Y.J. Ji, Z.R. Zhang, Y. Yang, Recent progress in research on high-voltage
+electrolytes for lithium-ion batteries, ChemPhysChem 15 (2014) 1956 –1969,
+https://doi.org/10.1002/cphc.201402175 .
+[88] W. Zhao, B. Zheng, H. Liu, F. Ren, J. Zhu, G. Zheng, S. Chen, R. Liu, X. Yang,
+Y. Yang, Toward a durable solid electrolyte ﬁlm on the electrodes for Li-ion
+batteries with high performance, Nano Energy 63 (2019), https://doi.org/
+10.1016/j.nanoen.2019.06.011 .
+[89] W. Zhao, J. Zheng, L. Zou, H. Jia, B. Liu, H. Wang, M.H. Engelhard, C. Wang,
+W. Xu, Y. Yang, J.-G. Zhang, High voltage operation of Ni-rich NMC cathodes
+enabled by stable electrode/electrolyte interphases advanced , Energy Mater. 8
+(2018), https://doi.org/10.1002/aenm.201800297 .
+[90] W. Zhao, L. Zou, J. Zheng, H. Jia, J. Song, M.H. Engelhard, C. Wang, W. Xu,
+Y. Yang, J.G. Zhang, Simultaneous stabilization of LiNi0.76 Mn0.14 Co0.10 O2cathode and lithium metal anode by lithium bis(oxalato)borate as additive,
+ChemSusChem 11 (2018) 2211 –2220, https://doi.org/10.1002/cssc.201800706 .
+[91] M. Xu, W. Li, L. Xing, Research processes on electrolytes for high voltage
+lithium ion battery , Sci. Sin. Chim. 44 (2014) 1289 –1297, https://doi.org/
+10.1360/n032014-00114 .
+[92] Y.M. Lee, K.M. Nam, E.H. Hwang, Y.G. Kwon, D.H. Kang, S.S. Kim, S.W. Song,
+Interfacial origin of performance improvement and fade for 4.6 V
+LiNi0.5Co0.2Mn0.3O2 battery cathodes, J. Phys. Chem. C 118 (2014)
+10631 –10639, https://doi.org/10.1021/jp501670g .
+[93] X. Zheng, T. Huang, Y. Pan, W. Wang, G. Fang, K. Ding, M. Wu, Enhancing the
+high-voltage cycling performance of LiNi1/3Co1/3Mn1/3O2/graphite batteries
+using alkyl 3,3,3-tri ﬂuoropropanoate as an electrolyte additive, ACS Appl. Mater.
+Interfaces 9 (2017) 18758 –18765, https://doi.org/10.1021/acsami.7b03014 .
+[94] Y. Zhu, M.D. Casselman, Y. Li, A. Wei, D.P. Abraham, Per ﬂuoroalkyl-substituted
+ethylene carbonates: novel electrolyte additives for high-voltage lithium-ion
+batteries, J. Power Sources 246 (2014) 184 –191, https://doi.org/10.1016/
+j.jpowsour.2013.07.070 .
+[95] J. Liu, X. Song, L. Zhou, S. Wang, W. Song, W. Liu, H. Long, L. Zhou, H. Wu,
+C. Feng, Z. Guo, Fluorinated phosphazene derivative - a promising electrolyte
+additive for high voltage lithium ion batteries: from electrochemical performanceto corrosion mechanism, Nano Energy 46 (2018) 404 –414, https://doi.org/
+10.1016/j.nanoen.2018.02.029 .
+[96] M. Xu, Y. Liu, B. Li, W. Li, X. Li, S. Hu, Tris (penta ﬂuorophenyl) phosphine: an
+electrolyte additive for high voltage Li-ion batteries, Electrochem. Commun. 18(2012) 123 –126, https://doi.org/10.1016/j.elecom.2012.02.037 .
+[97] A. von Cresce, K. Xu, Electrolyte additive in support of 5 V Li ion chemistry,
+J. Electrochem. Soc. 158 (2011) A337 –A342, https://doi.org/10.1149/
+1.3532047 .
+[98] W. Huang, L. Xing, Y. Wang, M. Xu, W. Li, F. Xie, S. Xia, 4-(Tri ﬂuoromethyl)-
+benzonitrile: a novel electrolyte additive for lithium nickel manganese oxide
+cathode of high voltage lithium ion battery, J. Power Sources 267 (2014)
+560 –565, https://doi.org/10.1016/j.jpowsour.2014.05.124 .
+[99] R. Ning, L. Shi-gang, Performance research on 4-TB as electrolyte additive for
+Li-ion battery , Chin. J. Power Sources 40 (2016) 1753 –1756 .
+[100] J. Zheng, J. Xiao, M. Gu, P. Zuo, C. Wang, J.-G. Zhang, Interface modi ﬁcations by
+anion receptors for high energy lithium ion batteries, J. Power Sources 250 (2014)
+313 –318, https://doi.org/10.1016/j.jpowsour.2013.10.071 .
+[101] S.-h. Wu, A. Huang, Effects of tris(penta ﬂuorophenyl)borane (TPFPB) as an
+electrolyte additive on the cycling performance of LiFePO4 batteries,
+J. Electrochem. Soc. 160 (2013) A684 –A689, https://doi.org/10.1149/
+2.074304jes .
+[102] W. Zhao, G. Zheng, M. Lin, W. Zhao, D. Li, X. Guan, Y. Ji, G.F. Ortiz, Y. Yang,
+Toward a stable solid-electrolyte-interfaces on nickel-rich cathodes: LiPO 2 F 2
+salt-type additive and its working mechanism for LiNi 0.5 Mn 0.25 Co 0.25 O 2
+cathodes, J. Power Sources 380 (2018) 149 –157, https://doi.org/10.1016/
+j.jpowsour.2018.01.041 .
+[103] W. Song, Z. Qin, B. Duan, B. Hong, Y. Liu, S. Hong, LiPO2F2 as a LiPF6 stablizer
+additive to improve the high-temperature performance of the NCM811/SiOx@C
+battery, Int. J. Electrochem. Sci. 14 (2019) 9069 –9079, https://doi.org/
+10.20964/2019.09.55 .
+[104] L. Ma, L. Ellis, S.L. Glazier, X. Ma, J.R. Dahn, Combinations of LiPO2F2 and other
+electrolyte additives in Li[Ni0.5Mn0.3Co0.2]O2/graphite pouch cells,
+J. Electrochem. Soc. 165 (2018) A1718 –A1724, https://doi.org/10.1149/
+2.0661809jes .[105] M. Hu, J. Wei, L. Xing, Z. Zhou, Effect of lithium di ﬂuoro(oxalate)borate (LiDFOB)
+additive on the performance of high-voltage lithium-ion batteries, J. Appl.
+Electrochem. 42 (2012) 291 –296, https://doi.org/10.1007/s10800-012-0398-0 .
+[106] Q. Dong, F. Guo, Z. Cheng, Y. Mao, R. Huang, F. Li, H. Dong, Q. Zhang, W. Li,
+H. Chen, Z. Luo, Y. Shen, X. Wu, L. Chen, Insights into the dual role of lithium
+diﬂuoro(oxalato)borate additive in improving the electrochemical performance of
+NMC811 jjGraphite cells, ACS Appl. Energy Mater. 3 (2020) 695 –
+704, https://
+doi.org/10.1021/acsaem.9b01894 .
+[107] Y. Zhu, Y. Li, M. Bettge, D.P. Abraham, Positive electrode passivation by LiDFOB
+electrolyte additive in high-capacity lithium-ion cells, J. Electrochem. Soc. 159
+(2012) A2109 –A2117, https://doi.org/10.1149/2.083212jes .
+[108] Y. Li, G.M. Veith, K.L. Browning, J. Chen, D.K. Hensley, M.P. Paranthaman, S. Dai,
+X.-G. Sun, Lithium malonatoborate additives enabled stable cycling of 5 V lithium
+metal and lithium ion batteries, Nano Energy 40 (2017) 9 –19,https://doi.org/
+10.1016/j.nanoen.2017.07.051 .
+[109] X. Cao, Y. Li, X. Li, J. Zheng, J. Gao, Y. Gao, X. Wu, Y. Zhao, Y. Yang, Novel
+phosphamide additive to improve thermal stability of solid electrolyte interphase
+on graphite anode in lithium-ion batteries, ACS Appl. Mater. Interfaces 5 (2013)11494 –11497, https://doi.org/10.1021/am4024884 .
+[110] S. Chen, G. Zhong, X. Cao, Y. Gao, Y. Jin, A. Wu, Z. Gong, R. Fu, Y. Zhao, Y. Yang,
+An approach to probe solid electrolyte interface on Si anode by 31P MAS NMR,
+ECS Electrochem. Lett. 2 (2013) A115 –A117, https://doi.org/10.1149/
+2.002312eel .
+[111] J. Zheng, D. Zhu, Y. Yang, Y. Fung, The effects of N-methyl-N-butylpyrrolidinium
+bis(tri ﬂuoromethylsulfonyl)imide –based electrolyte on the electrochemical
+performance of high capacity cathode material Li[Li0.2Mn0.54Ni0.13Co0.13]O2,
+Electrochim. Acta 59 (2012) 14 –22,https://doi.org/10.1016/
+j.electacta.2011.09.069 .
+[112] I. van der Veen, J. de Boer, Phosphorus ﬂame retardants: properties, production,
+environmental occurrence, toxicity and analysis, Chemosphere 88 (2012)1119 –1153, https://doi.org/10.1016/j.chemosphere.2012.03.067 .
+[113] Q. Wang, P. Ping, X. Zhao, G. Chu, J. Sun, C. Chen, Thermal runaway caused ﬁre
+and explosion of lithium ion battery, J. Power Sources 208 (2012) 210 –224,
+https://doi.org/10.1016/j.jpowsour.2012.02.038 .
+[114] X. Fan, L. Chen, O. Borodin, X. Ji, J. Chen, S. Hou, T. Deng, J. Zheng, C. Yang, S.-
+C. Liou, K. Amine, K. Xu, C. Wang, Non- ﬂammable electrolyte enables Li-metal
+batteries with aggressive cathode chemistries, Nat. Nanotechnol. 13 (2018)
+715 –722, https://doi.org/10.1038/s41565-018-0183-2 .
+[115] X. Moennighoff, P. Murmann, W. Weber, M. Winter, S. Nowak, Post-mortem
+investigations of ﬂuorinated ﬂame retardants for lithium ion battery electrolytes
+by gas chromatography with chemical ionization, Electrochim. Acta 246 (2017)
+1042 –1051, https://doi.org/10.1016/j.electacta.2017.06.125 .
+[116] S.Y. Chen, Z.X. Wang, H.L. Zhao, H.W. Qiao, H.L. Luan, L.Q. Chen, A novel ﬂame
+retardant and ﬁlm-forming electrolyte additive for lithium ion batteries, J. Power
+Sources 187 (2009) 229 –232, https://doi.org/10.1016/j.jpowsour.2008.10.091 .
+[117] Y.P. Qin, Z.M. Ren, Q. Wang, Y.Y. Li, J. Liu, Y. Liu, B.K. Guo, D.Y. Wang,
+Simplifying the electrolyte systems with the functional cosolvent, ACS Appl.Mater. Interfaces 11 (2019) 27854 –27861, https://doi.org/10.1021/
+acsami.9b07827 .
+[118] T. Boettcher, B. Duda, N. Kalinovich, O. Kazakova, M. Ponomarenko, K. Vlasov,
+M. Winter, G.V. Roeschenthaler, Syntheses of novel delocalized cations and
+ﬂuorinated anions, new ﬂuorinated solvents and additives for lithium ion
+batteries, Prog. Solid State Chem. 42 (2014) 202 –217, https://doi.org/10.1016/
+j.progsolidstchem.2014.04.013 .
+[119] J.K. Feng, P. Ma, H.X. Yang, L. Lu, Understanding the interactions of phosphonate-
+based ﬂame-retarding additives with graphitic anode for lithium ion batteries,
+Electrochim. Acta 114 (2013) 688 –692, https://doi.org/10.1016/
+j.electacta.2013.10.104 .
+[120] J.L. Hu, Z.X. Jin, H. Hong, H. Zhan, Y.H. Zhou, Z.Y. Li, A new phosphonamidate as
+ﬂame retardant additive in electrolytes for lithium ion batteries, J. Power Sources
+197 (2012) 297 –300, https://doi.org/10.1016/j.jpowsour.2011.09.012 .
+[121] L. Xia, Y. Xia, C. Wang, H. Hu, S. Lee, Q. Yu, H. Chen, Z. Liu, 5V-class electrolytes
+based on ﬂuorinated solvents for Li-ion batteries with excellent Cyclability,
+ChemElectroChem 2 (2015) 1707 –1712, https://doi.org/10.1002/
+celc.201500286 .
+[122] L. Xia, Y. Xia, Z. Liu, A novel ﬂuorocyclophosphazene as bifunctional additive for
+safer lithium-ion batteries, J. Power Sources 278 (2015) 190 –196, https://
+doi.org/10.1016/j.jpowsour.2014.11.140 .
+[123] X. Li, W. Li, L. Chen, Y. Lu, Y. Su, L. Bao, J. Wang, R. Chen, S. Chen, F. Wu, Ethoxy
+(penta ﬂuoro) cyclotriphosphazene (PFPN) as a multi-functional ﬂame retardant
+electrolyte additive for lithium-ion batteries, J. Power Sources 378 (2018)707 –716, https://doi.org/10.1016/j.jpowsour.2017.12.085 .
+[124] Y. Li, Y. An, Y. Tian, H. Fei, S. Xiong, Y. Qian, J. Feng, Stable and safe lithium
+metal batteries with Ni-rich cathodes enabled by a high ef ﬁciency ﬂame
+retardant additive , J. Electrochem. Soc. 166 (2019) A2736 –A2740, https://
+doi.org/10.1149/2.0081913jes .
+[125] Q. Zhang, H. Noguchi, H. Wang, M. Yoshio, M. Otsuki, T. Ogino, Improved thermal
+stability of LiCoO2 by cyclotriphosphazene additives in lithium-ion batteries,
+Chem. Lett. 34 (2005) 1012 –1013, https://doi.org/10.1246/cl.2005.1012 .
+[126] Y. Ji, P. Zhang, M. Lin, W. Zhao, Z. Zhang, Y. Zhao, Y. Yang, Toward a stable
+electrochemical interphase with enhanced safety on high-voltage LiCoO 2
+cathode: a case of phosphazene additives, J. Power Sources 359 (2017) 391 –399,
+https://doi.org/10.1016/j.jpowsour.2017.05.091 .
+[127] T. Huang, X.Z. Zheng, G.F. Fang, Y. Pan, W.G. Wang, M.X. Wu, 4-Methoxy)-
+phenoxy penta ﬂuorocyclotriphosphazene as a novel ﬂame retardant andN. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+15
+overcharge protection additive for lithium-ion batteries, RSC Adv. 7 (2017)
+47775 –47780, https://doi.org/10.1039/c7ra09416g .
+[128] T. Tsujikawa, K. Yabuta, T. Matsushita, T. Matsushima, K. Hayashi, M. Arakawa,
+Characteristics of lithium-ion battery with non- ﬂammable electrolyte, J. Power
+Sources 189 (2009) 429 –434, https://doi.org/10.1016/j.jpowsour.2009.02.010 .
+[129] T. Dagger, C. Luerenbaum, F.M. Schappacher, M. Winter, Electrochemical
+performance evaluations and safety investigations of penta ﬂuoro(phenoxy)
+cyclotriphosphazene as a ﬂame retardant electrolyte additive for application in
+lithium ion battery systems using a newly designed apparatus for improved self-
+extinguishing time measurements, J. Power Sources 342 (2017) 266 –272, https://
+doi.org/10.1016/j.jpowsour.2016.12.007 .
+[130] T. Dagger, B.R. Rad, F.M. Schappacher, M. Winter, Comparative performance
+evaluation of ﬂame retardant additives for lithium ion batteries - I. Safety,
+chemical and electrochemical stabilities , Energy Technol. 6 (2018)
+2011 –2022, https://doi.org/10.1002/ente.201800132 .
+[131] X. Fan, X. Ji, L. Chen, J. Chen, T. Deng, F. Han, J. Yue, N. Piao, R. Wang, X. Zhou,
+X. Xiao, L. Chen, C. Wang, All-temperature batteries enabled by ﬂuorinatedelectrolytes with non-polar solvents, Nat. Energy 4 (2019) 882 –890, https://
+doi.org/10.1038/s41560-019-0474-3 .
+[132] H.M. Jung, S.-H. Park, J. Jeon, Y. Choi, S. Yoon, J.-J. Cho, S. Oh, S. Kang, Y.-
+K. Han, H. Lee, Fluoropropane sultone as an SEI-forming additive that outperforms
+vinylene carbonate, J. Mater. Chem. 1 (2013) 11975 –11981, https://doi.org/
+10.1039/c3ta12580g .
+[133] G. Lu, Synthesis of Bis (2,2,2,-tri ﬂuoroethyl) Carbonate and its Application in
+Lithium-Ion Battery [M], Guangdong University of Technology, 2015 .
+[134] M.C. Smart, B.V. Ratnakumar, V.S. Ryan-Mowrey, S. Surampudi, G.K.S. Prakash,
+J. Hu, I. Cheung, Improved performance of lithium-ion cells with the use of
+ﬂuorinated carbonate-based electrolytes, J. Power Sources 119 –121 (2003)
+359 –367, https://doi.org/10.1016/S0378-7753(03)00266-0 .
+[135] S.S. Zhang, K. Xu, T.R. Jow, A thermal stabilizer for LiPF6-based electrolytes of Li-
+ion cells, Electrochem. Solid State Lett. 5 (2002) A206 –A208, https://doi.org/
+10.1149/1.1499669 .N. Xu et al. Journal of Power Sources Advances 7 (2021) 100043
+16

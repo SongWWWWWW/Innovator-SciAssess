@@ -1,0 +1,665 @@
+Preparation and characterization of gel polymer
+electrolytes using poly(ionic liquids) and high
+lithium salt concentration ionic liquids †
+Xiaoen Wang,
+aHaijin Zhu,
+aGaetan M. A. Girard,
+aRuhamah Yunis,a
+Douglas R. MacFarlane,
+bDavid Mecerreyes,
+cAninda J. Bhattacharyya,
+d
+Patrick C. Howlett
+aand Maria Forsyth
+ *a
+Polymerized ionic liquids or poly(ionic liquids) (polyILs) have been considered as promising hosts for
+fabrication of gel polymer electrolytes (GPEs) containing ionic liquids. In this work, a novel GPE based on
+a polyIL, poly(diallyldimethylammonium) bis(tri ﬂuoromethanesulfonyl)imide (PDADMA TFSI), and a high
+lithium-concentration phosphonium ionic liquid, trimethyl(isobutyl)phosphonium bis( ﬂuorosulfonyl)imide
+(P111i4FSI), is prepared. The composition-dependent behaviour of the GPEs is investigated by di ﬀerential
+scanning calorimetry (DSC), electrochemical impedance spectroscopy (EIS) and solid-state nuclearmagnetic resonance (solid-state NMR). The e ﬀects of Al
+2O3nano-particles on the polymer electrolyte
+properties are also discussed. It is shown that the introduction of high lithium-concentration ionic liquidsinto the polyIL can e ﬀectively decrease the glass transition temperature ( T
+g) of the resulting GPE, leading
+to improved ion dynamics and higher ionic conductivity. The Al 2O3nano-particles e ﬀectively enhanced
+the mechanical stability of the GPEs. Most importantly, although adding PDADMA TFSI to the ionic
+liquids decreases the di ﬀusion coe ﬃcient of both Li+and anions, a greater decrease in the anion
+diﬀusion is observed, resulting in a higher Li+transport number (as evaluated by NMR) than that seen in
+the original ILs. Finally, a highly conductive free-standing GPE membrane is fabricated, and extremelystable lithium symmetrical cell performance is demonstrated.
+1. Introduction
+Lithium batteries have been widely used in many aspects of our
+daily lives such as smart phones, laptops and other wearableelectronics.
+1However, due to the use of highly ammable
+carbonate-based liquid electrolytes such as ethylene carbonate(EC), propylene carbonate (PC) and diethyl carbonate (DEC),safety issues including leakage, re and explosion are a concern.
+2,3
+This is even a greater issue when lithium metal is used as the
+anode in high energy density lithium batteries.4–6Solid polymer
+electrolytes are an alternative for fabrication of next generationlithium batteries; they o ﬀer increased safety due to lower volatility
+and ammability, and exibility through their favourable
+mechanical stability.
+7Unfortunately, solvent-free polymerelectrolytes ( e.g., single ion conducting polymers or polymer/salt
+systems) have not shown su ﬃcient ionic conductivity for many
+practical applications, especially at ambient temperature.8–10
+Combining the high ionic conductivity of liquid electrolytes
+and the good mechanical stability of the host polymer, gel poly-
+mer electrolytes (GPEs) have demonstrated their advantages forpreparing all-solid-state, safe lithium or sodium batteries as wellas other energy storage devices.
+11–15GPEs can be easily prepared by
+solvent casting of a polymer together with plasticizers, or throughimpregnating a pre-prepared porous polymer matrix into liquidelectrolytes to form a swollen system.
+16,17From a safety point of
+view, ionic liquids (ILs) are suitable plasticizers for fabrication of
+new GPEs, due to their high thermal stability, low volatility, non-
+ammability and broad electrochemical window.18,19In this
+particular case, when ionic liquids are used, the GPEs are alsoknown as iongels or ionogels. For example, a poly(methyl meth-acrylate) (PMMA)-based GPE was successfully prepared by in situ
+polymerization of methyl methacrylate monomers together with1-ethyl-3-methylimidazolium bis(tri uoromethane sulfonyl)imide
+(EMIMTFSI) ionic liquid,
+20and a conductivity close to 10/C02Sc m/C01
+(at room temperature) was achieved. In general, ionic liquids
+consist of large organic cations such as quaternary ammonium,pyrrolidinium or phosphonium, coupled with inorganic ororganic anions.
+21The additional mobile species present in the IL,aInstitute for Frontier Materials, Deakin University, Geelong, VIC 3217, Australia.
+E-mail: maria.forsyth@deakin.edu.au
+bSchool of Chemistry, Monash University, Clayton, VIC 3800, Australia
+cPOLYMAT, University of the Basque Country UPV/EHU, Joxe Mari Korta Center, Avda.
+Tolosa72, 20018 Donostia-San Sebastian, Spain
+dSolid State and Structural Chemistry Unit, Indian Institute of Science, Bangalore
+560012, India
+†Electronic supplementary information (ESI) available. See DOI:
+10.1039/c7ta08233aCite this: J. Mater. Chem. A ,2 0 1 7 , 5,
+23844
+Received 18th September 2017
+Accepted 2nd November 2017
+DOI: 10.1039/c7ta08233a
+rsc.li/materials-a
+23844 |J. Mater. Chem. A ,2 0 1 7 , 5,2 3 8 4 4 –23852 This journal is © The Royal Society of Chemistry 2017Journal of
+Materials Chemistry A
+PAPER
+Published on 02 November 2017. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:18:53 AM. 
+View Article Online
+View Journal
+ | View Issue
+other than Li+, usually result in a relatively low Li+transference
+number. Using high lithium concentrations can be a promising
+strategy to enhance Li+transport. For instance, it has been re-
+ported that the mobility of Li+relative to that of the other ionic
+species is greater than in solutions with lower lithium concen-trations in LiFSI-pyrrolidinium IL systems.
+22Highly concentrated
+IL electrolytes, e.g.3.2 mol kg/C01in a LiFSI-pyrrolidinium IL
+system, also show excellent charge/discharge rate capability.23
+However, such high concentration IL systems have not as yet
+received much attention in combination with polymers to form
+GPEs.
+Furthermore, the polymer host in GPEs is another important
+factor which can in uence the mechanical properties and lithium
+ion transport. Watanabe et al. compared the gelation ability of
+diﬀerent polymers with plasticizers,24and found that the poly-
+(acrylonitrile) (PAN) and poly(vinylidene uoride) (PVDF) hosts
+can form homogeneous gel structures, where the salt and plasti-
+cizer are molecularly dispersed.24Meanwhile, other polymers
+such as poly(ethylene oxide) (PEO), and PMMA have also beenused resulting in relatively high conductivities have been ach-ieved.
+13Recently, Sen et al. revealed that addition of a second
+polymer with acrylate groups into a physically cross-linked PANnetwork provides a promising method to improve mechanicalcompliance and chain exibility, as well as a higher ionic
+conductivity compared with an uncon ned IL electrolyte.
+25
+However, it is revealed that these traditional polymers have
+a strong coordinating interaction between speci cg r o u p sa n dL i+,
+which normally limits Li+mobility.26On the other hand, poly-
+merized ionic liquids or poly(ionic liquids) (polyILs) have receivedincreasing attention as iongel polymer electrolyte matrices due totheir potentially greater compatibility with ILs.
+19Pont et al.
+synthesized a family of pyrrolidinium-based polyILs with di ﬀerent
+anions and found that poly(diallyldimethylammonium) bis(tri-
+uoromethanesulfonyl)imide (PDADMA TFSI) showed promising
+performance when blended with lithium bis(tri-uoromethanesulfonyl)imide (LiTFSI) salt and N-methyl- N-butyl-
+pyrrolidinium bis(tri uoromethanesulfonyl)imide (C
+4mpyrTFSI).
+These materials could be prepared as a free-standing electrolytelm with a wide electrochemical stability window ( /C245.0 V) and
+high room temperature conductivity (>10
+/C04Sc m/C01).27PDADMA
+TFSI is nowadays the most successful polyIL matrix for gel poly-
+mer electrolytes based on pyrrolidonium and imidazolium ILs,
+showing great performance in lithium and lithium-sulfurbatteries and supercapacitors.
+27–30
+In the present work, high lithium-concentration phospho-
+nium ionic liquids are used, for the rst time, to prepare
+PDADMA TFSI-based GPEs. The e ﬀects of nano-particle incor-
+poration and polyIL content are investigated by DSC, conduc-tivity, FTIR and solid-state NMR measurements. It is found that
+Al
+2O3nano-particles can improve GPE mechanical stability,
+resulting in free-standing electrolyte lms even at higher IL
+content. Most importantly, di ﬀusion coe ﬃcient measurements
+conrm that the PDADMA TFSI can further increase the Li+
+transport number compared with that of the initial IL electro-
+lytes. As a demonstration, a highly conductive, free-standingGPE was fabricated, and the assembled lithium symmetricalcell presents an exceptional, stable performance over 250 h.2. Experimental
+2.1 Materials and sample fabrication
+Trimethylisobutylphosphonium dimethylphosphate (P 111i4DMP)
+(mixture with dimethylphosphoric acid) (>99.5%, Cytec SolvayCanada) and potassium bis( uorosulfonyl)imide (>99.9%, Suzhou
+Fluolyte China) were used as received. P
+111i4FSI was synthesized
+by the known procedure.31P111i4DMP (12.1 g, 24 mmol) was dis-
+solved in 50 mL of distilled water and KFSI (5.4 g, 24.4 mmol) wasdissolved in 50 mL of distilled water. A er mixing both solutions,
+CH
+2Cl2(100 mL) was added and the solution was stirred at room
+temperature for an hour. The organic layer was washed withdeionized water (6 /C250 ml). The organic solvent was removed in
+vacuo ,t oo b t a i nt h ec o l o r l e s sl i q u i dP
+111i4FSI. The colorless liquid
+was dried at 55/C14C for 72 hours (7 g with a yield of 90%).
+The ionic liquid mixture electrolyte consisting of 3.8 mol
+LiFSI per kg of P 111i4FSI (3.8 m Li-IL) was prepared by dissolving
+the appropriate amount of LiFSI salt (Coors Tek) in P 111i4FSI
+according to previous work.32
+Poly(diallyldimethylammonium) bis(tri uoromethane-
+sulfonyl)imide, PDADMA TFSI, was synthesized by anionmetathesis of poly(dia llyldimethylammonium) chloride (Sigma-
+Aldrich, 20 wt%, M
+w¼400 000 –5 0 0 0 0 0 )( P D A D M C )a n d
+lithium bis(tri uoromethanesulfonyl)imide (LiTFSI), according to
+a previous report.33PDADMAC (50 g, 62 mmol) was diluted with
+150 ml of DI water and LiTFSI (21 g, 74 mmol) was dissolved in100 ml of DI water, and the two solutions stirred for 10 min. Thenthe solutions were mixed and stirred for 4 hours to allow completeion exchange. The white solid precipitate was washed and ltered
+until no white AgCl precipitate appeared when the ltrate was
+checked with chloride presence with AgNO
+3solution. Finally, the
+product was completely dried under vacuum at 50/C14Cf o r2 4h o u r s
+to obtain a white solid PDADMA TFSI (21.38 g with a yield of 85%).
+A solvent casting method was used for preparing GPEs. The
+solution was prepared by dissolving the IL electrolyte (consist-ing of 3.8 m LiFSI in P
+111i4FSI) and PDADMA TFSI in acetonitrile
+followed by pouring onto a purpose-designed Te on mould and
+the solvent to evaporate at room temperature. The cast lm,
+together with the mould, was transferred into a vacuum oven
+and completely dried at 50/C14C for 2 days. For preparation of
+composite GPEs containing nano-particles, the Al 2O3nano-
+particles were rst dispersed in acetonitrile and sonicated for
+5 min to improve dispersion, then the same casting method wasfollowed. 5 wt% of Al
+2O3(the weight ration of Al 2O3to 3.8 m Li-
+IL and polyIL) was selected considering the favourableconductivity observed in other polymer/salt systems.
+34
+For convenience, the prepared samples with Al 2O3are
+denoted as GPE-AA/BB-Al 2O3, where AA/BB is the weight ratio of
+the 3.8 m Li-IL to PDADMA TFSI. The GPEs without Al 2O3are
+donated as GPE-AA/BB, accordingly.
+2.2 Characterization
+2.2.1 Scanning electron microscopy (SEM). The morphol-
+ogies and microstructures of the composite GPEs were analysedusing a JEOL JSM-IT300 SEM at an accelerating voltage of 2 kV.To avoid contamination or side reactions of the GPEs with
+This journal is © The Royal Society of Chemistry 2017 J. Mater. Chem. A ,2 0 1 7 , 5,2 3 8 4 4 –23852 | 23845Paper Journal of Materials Chemistry A
+Published on 02 November 2017. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:18:53 AM. 
+View Article Online
+atmospheric moisture and oxygen, the samples were trans-
+ferred from the glove box to the SEM in a sealed stainless steel
+vessel lled with argon. The vessel was introduced into the SEM
+viaa purpose-designed load-lock chamber for loading air-
+sensitive samples into the SEM chamber.
+2.2.2 Di ﬀerential scanning calorimetry (DSC). A Netzsch
+DSC (214 polyma), calibrated with cyclohexane, was used toinvestigate the thermal behaviour of the GPEs. 6 –10 mg of
+material was sealed in an Al pan in an argon- lled glove box.
+The heating and cooling rate was 10
+/C14C min. All samples were
+cooled to /C0120/C14Crst and then three temperature scans were
+followed. The data were analysed using Netzsch-Proteus So -
+ware and results reported were extracted from the secondheating scan.
+2.2.3 Ionic conductivity. Electrochemical impedance spec-
+troscopy (EIS) was performed on a MTZ-35 impedance analyzer(Bio-Logic Science Instruments, France), equipped with a Euro-
+therm 2204 temperature controller. The sample was prepared
+by punching a circular membrane (diameter 13 mm) from a pre-dried cast lm, around 200 mm thick. Before measurement, the
+sample was placed between two stainless steel electrodes andthen sealed inside a home-designed barrel cell. For the so 
+samples (with high content of IL electrolyte), a Te on spacer
+was used to keep their physical shape during the measurement.The barrel cell was equilibrated for 20 min at every set
+temperature before the EIS scan. The frequency range was set
+from 1 MHz to 1 Hz and the amplitude was 100 mV. Two heatingscans with 10
+/C14C intervals were conducted and the data shown
+in this study were extracted from the second heating scan.
+2.2.4 Attenuated total re ectance Fourier transform
+infrared spectroscopy (ATR-FTIR). ATR-FTIR analysis was
+carried out on a PerkinElmer IR 101820 series spectrometerwith a frequency range from 4000 cm
+/C01to 500 cm/C01. To avoid
+interference from moisture, the instrument was placed in a N 2-
+purged environmental box and the H 2O level was monitored
+during data acquisition (H 2O < 100 ppm).
+2.2.5 Solid-state NMR. Both the static and magic angle
+spinning (MAS)7Li NMR spectra were recorded on a Bruker
+Avance III 500 MHz wide-bore NMR spectrometer equipped witha 4 mm H/F-X double resonance MAS probe. The samples werepacked into 4 mm NMR MAS rotors in the glove box lled with
+argon gas and sealed with a Vespel cap. Both the static and MAS
+NMR spectra were recorded with a RF pulse length of 4 msa n d
+a recycle delay of 10 s. The spinning rate for MAS spectra was 4kHz. Pulse eld gradient (PFG) NMR measurements were per-
+formed on a Bruker Avance III 300 MHz wide-bore NMR spec-trometer equipped with a 5 mm Di ﬀ5 0p r o b eh e a d .T h em a x i m u m
+gradient strength of the ampli er is 29.4 T m
+/C01.T h e1H,19Fa n d
+7Li NMR di ﬀusion coe ﬃcients were measured using a speci c
+insert for each nuclei. For di ﬀusion measurements, the same
+4 mm NMR rotors for spectroscopy measurements were insertedinto a 5 mm glass tube and then tted into the di ﬀusion probe.
+The pulsed eld gradient stimulated echo (PFG-STE) pulse
+sequence was used to obtain the di ﬀusion coe ﬃcients.
+35The
+gradient pulse duration was set to 1 ms for7Li, 5 –10 ms for19F,
+and 10 –20 ms for1H. The typical di ﬀusion time was 5 ms for7Li,
+15 ms for19F, and 30 ms for1H. Gradient strength was variedbetween 0.01 and 25 T m/C01in 32 steps in a log scale to obtain the
+whole NMR signal attenuation curve. The sample temperature in
+the Diﬀ50 probe was calibrated in the temperature range of 0 –
+70/C14C, using the relative chemical shi separation between the OH
+and CH 3resonances of dry methanol.36
+The lithium transport number or apparent transference
+number ( TLi+) is based on the calculation of di ﬀusion coe ﬃcient
+(D) of each of the cations and anions in the electrolyte according
+to the following equation:
+TLiþ¼NLiþDLiþX
+iNv;iDi
+where Nv,iis the number density of the individual ions.
+2.2.6 Li/GPE/Li symmetric cell cycling. The lithium metal/
+electrolyte compatibility and the cycling stability of theprepared GPEs were evaluated viathe use of Li|Li symmetric
+cells. The Li|Li cells were assembled inside an argon- lled glove
+box with Li metal used as the working and counter electrodesaccording to the following procedure. CR2032-type lithium
+symmetrical cells were prepared with 10 mm diameter lithium
+disks (Sigma Aldrich ™, 200 mm thick) and a 200 mm thick
+punched GPE (13 mm diameter) in an argon- lled glove box.
+The active area of the cells thus fabricated was ca.0.785 cm
+2. All
+Li|Li cells were placed in an oven 1 –2 hours a er assembly, with
+a consistent period between assembly and transfer to ensuresimilar initial solid electrolyte interphase (SEI) properties. Cellswere then stored for 24 hours at 50
+/C14C inside the oven (Precision
+Compact, Thermo Scienti c,DT¼/C6 0.1/C14C) prior to
+commencement of the cycling experiments.
+Li symmetrical cell cycling tests and voltammetric experi-
+ments were carried out using a Multi Potentiostat VMP3 (Bio-Logic) at 50
+/C14C. Firstly, the Li symmetrical cells were tested at
+a current density j¼0.01 mA cm/C02for 15 cycles (10 min ‘plating ’
++1 0m i n ‘stripping ’per cycle) as a pre-conditioning step. Then,
+two higher amounts of charge were consecutively applied: the
+cells were cycled at a current density j¼0.05 mA cm/C02for 50
+cycles (10 min ‘plating ’+1 0m i n ‘stripping ’per cycle), followed by
+another cycling procedure at a current density j¼0.05 mA cm/C02,
+100 times (1 h ‘plating ’+1h ‘striping ’per cycle) with cut-o ﬀ
+voltages of +0.5 V and /C00.5 V vs.Li/Li+.
+Cyclic voltammograms were obtained using a stainless steel
+(surface area 1.2 cm2) working electrode and lithium metal disk
+as counter and reference electrodes (1.2 cm2) in a coin cell setup
+with a potential sweep rate of 10 mV s/C01at 50/C14C.
+The interfacial resistance evolution was monitored viaelec-
+trochemical impedance spectroscopy using a Multi PotentiostatVMP3 (Bio-Logic). The spectra were recorded between 5 mHzand 7 MHz with an amplitude of 10 mV. The data was analysedwith the EC-Lab so ware (Z Fit v. 10.44) and the impedance was
+reported within 2% error.
+3. Results and discussion
+3.1 GPE preparation
+The iongel GPEs were prepared as described in Fig. 1a. The
+components polyIL, ionic liquid, lithium salt and alumina
+23846 |J. Mater. Chem. A ,2 0 1 7 , 5, 23844 –23852 This journal is © The Royal Society of Chemistry 2017Journal of Materials Chemistry A Paper
+Published on 02 November 2017. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:18:53 AM. 
+View Article Online
+nanoparticles were dissolved/mixed in acetonitrile and free-
+standing membranes were obtained by casting onto Te on
+moulds. It has been reported that P 111i4FSI shows a wide elec-
+trochemical stability window, and that the high LiFSI concen-tration (3.8 m LiFSI) can signi cantly improve the lithium
+stripping/plating e ﬃciency.
+32Therefore, this same composi-
+tion of ionic liquid with high lithium salt content was selectedfor the current work. It is worth noting that the mechanicalproperties of the prepared GPEs are highly dependent on the
+polymer content. For the GPEs without Al
+2O3nano-particles,
+a colourless and transparent lm (Fig. 1b) can be prepared
+when the PDADMA TFSI content is higher than 60 wt%. O ﬀ-
+white colour lms were obtained when Al 2O3nano-particles
+were added into the composite GPEs (Fig. 1c –e). Most impor-
+tantly, the small addition of Al 2O3nano-particles allows the
+incorporation of a higher IL fraction, whereas non-free standingGPEs were obtained without nano-particles. This mechanical
+reinforcement could be ascribed to the entanglements between
+nano-particles and the polymer backbones regularly observed inpolymer-based nanocomposite systems.
+37Dynamic mechanical
+analysis (DMA) measurement reveals that solid electrolyte withelastic modulus of 6.4 MPa at 30
+/C14C and 4.4 MPa at 95/C14C
+(Fig. S3 †) can be obtained for GPE-50/50-Al 2O3, which is su ﬃ-
+cient for use as a stand-alone polymer electrolyte. For investi-gations of the microscopic morphology of the GPE, the GPE-40/
+60-Al
+2O3and GPE-50/50-Al 2O3were selected for further study. As
+demonstrated in the SEM images in Fig. S1 (ESI †), the thickness
+of the prepared GPE is around 200 mm and the Al 2O3nano-
+particles are distributed uniformly in the GPE matrix, suggest-ing good compatibility between Al
+2O3and the GPE matrix.
+3.2 Di ﬀerential scanning calorimetry (DSC)
+In general, the glass transition behaviour critically a ﬀects ion
+dynamics and di ﬀusion in polymer based electrolyte systems
+(e.g., PEO/salt system).38As illustrated in Fig. 2, the introduction
+of the IL electrolyte changes the glass transition temperature
+(Tg) of the GPEs. For pure PDADMA TFSI, no obvious glasstransition was detected in the temperature range of /C040 to
+150/C14C, however, considering its rigid nature at room temper-
+ature and the trend of GPEs in Fig. 2b, we can be con dent that
+theTgof the pure polymer is higher than room temperature.
+When mixed with 10 wt% of IL electrolyte (GPEs without nano-particles), the GPE-10/90 shows a T
+gnear 8/C14C; subsequent IL
+electrolyte addition from 10 to 50 wt% decreases Tggradually
+from 10 to 50 wt%. The incorporation of Al 2O3nano-particles
+appears slightly shi theTgto a higher temperature (Fig. 2b),
+consistent with the improved mechanical behaviour. Consid-
+ering the inert surface of Al 2O3, this small shi could be
+attributed to physical entanglements between nano-particlesand polymer backbones.
+37
+3.3 ATR-FTIR
+ATR-FTIR spectroscopy was used to investigate the molecular-
+level interactions between the IL electrolyte and PDADMATFSI, and how these are e ﬀected by Al
+2O3nano-particles
+incorporation. It can be seen that no obvious peak shi was
+observed upon addition of Al 2O3nano-particles to either the IL
+electrolyte or PDADMA TFSI (Fig. S2 †). However, a considerable
+peak shi is observed when PDADMA TFSI is blended with the
+IL electrolyte. For example, the symmetrical stretching peak ofthe–SO
+2group at 1130 cm/C01and symmetrical stretching peak
+of the –SO2–N–SO2–group at 1050 cm/C01(both from TFSI39), are
+shied to 1134 and 1057 cm/C01, respectively. This blue shi 
+suggests stronger interactions of TFSI anions with positivelycharged species such as P
+111i4+,L i+or other charged aggregates
+which are normally formed in IL electrolytes.40,41With respect to
+the IL electrolyte, upon combining with the PDADMA TFSI, theS–N–S asymmetric and symmetric stretching peaks (assigned to
+FSI anions from the IL) located at 840 cm
+/C01and 745 cm/C01, shi
+to lower wavenumbers, indicating weakened interactions withthe FSI anions resulting from the presence of PDADMA TFSI. Itis worth noting that these two peaks (especially the one locatedat 754 cm
+/C01) are correlated with the Li –FSI ion pairs.22,42Thus,
+from this analysis it would appear that the FSI anions, which are
+Fig. 1 The schematic preparation procedure (a) and the pictures of prepared GPEs: GPE-30/70 (b), GPE-30/70-Al 2O3(c), GPE-40/60-Al 2O3(d)
+and GPE-50/50-Al 2O3(e).
+This journal is © The Royal Society of Chemistry 2017 J. Mater. Chem. A ,2 0 1 7 , 5, 23844 –23852 | 23847Paper Journal of Materials Chemistry A
+Published on 02 November 2017. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:18:53 AM. 
+View Article Online
+strongly associated with Li+cations in the 3.8 m Li-IL, are
+interacting to a lesser degree with the Li+and that the TFSI
+which is introduced viathe PDADMA TFSI interacts in addition
+to the FSI, thus accounting for the shi s in the vibrational
+bands for these two anions. The incorporation of PDADMA TFSIinto an IL electrolyte can therefore in uence the Li
++coordina-
+tion, probably leading to overall increased lithium dissociationfrom the anions, as demonstrated by previous NMR studies.
+26,433.4 Ionic conductivity
+The ionic conductivity is thought to be one of the key parame-
+ters for designing high performance solid state electrolytes. Forthe GPEs investigated in this work, the e ﬀects of PDADMA TFSI
+and Al
+2O3nano-particles on the conductivity are illustrated in
+Fig. 4. Overall, the conductivity shows a strong dependence onIL content –the more IL in the GPE, the higher the ionic
+conductivity (Fig. 4a). In particular, as shown in Fig. 4b, when
+10 wt% of IL electrolyte is blended with PDADMA TFSI, the
+obtained GPE-10/90 shows very low conductivity, around 8.6 /C2
+10
+/C09Sc m/C01at 30/C14C. The conductivity increased steadily with
+an increased IL content and the highest conductivity at 30/C14C
+approaches 8.6 /C210/C05Sc m/C01when 40 wt% of IL is added. It
+should be pointed out that a so gel (non-free-standing) is
+formed when more IL is added into the GPE in the absence ofAl
+2O3nano-particles. On the other hand, the incorporation of
+nano-particles can improve the mechanical stability, which
+then allows more IL electrolyte to be incorporated into the GPE,i.e., 50 wt% IL content, while still retaining useful mechanical
+properties. In this way a further enhancement in ionicconductivity to 0.28 mS cm
+/C01at 30/C14C, can be achieved. We note
+that the conductivity reported here is considerably higher thanthat of other plasticised polymer electrolytes containing lowlithium concentration ionic liquids ( e.g., 0.17 mS cm
+/C01at 40/C14C
+(ref. 27)).
+Fig. 2 DSC traces of GPEs (with/without Al 2O3nano-particles) as a function of PDADMA TFSI content (wt%), and the extracted glass transition
+temperatures ( Tg, midpoint) of di ﬀerent GPEs.
+Fig. 4 (a) Temperature dependence of conductivity of GPEs with varying compositions, neat P 111i4FSI and 3.8 m Li-IL, and (b) conductivity at
+30/C14C as a function of polyIL content in GPEs.
+Fig. 3 FTIR spectra of PDADMA TFSI and GPEs with varying compo-
+sitions. For comparison, the 3.8 m Li-IL is also included.
+23848 |J. Mater. Chem. A ,2 0 1 7 , 5,2 3 8 4 4 –23852 This journal is © The Royal Society of Chemistry 2017Journal of Materials Chemistry A Paper
+Published on 02 November 2017. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:18:53 AM. 
+View Article Online
+3.5 NMR measurements
+To investigate the di ﬀusivity of di ﬀerent ions in GPEs, the pulse-
+eld gradient (PFG-STE) di ﬀusion measurements were per-
+formed at 20/C14C, 40/C14C and 60/C14C, and the di ﬀusion coe ﬃcients
+for1H,7Li, and19F are shown in Fig. 5. The 3.8 m Li-IL and 3.8
+m Li-IL with 5 wt% of Al 2O3were also measured for comparison.
+The addition of IL into the PDADMA TFSI leads to a smooth
+increase in the1Hd iﬀusion coe ﬃcient when the IL content
+changes from 20 to 50 wt%. It is worth mentioning here that the
+1Hd iﬀusion obtained by PFG-NMR is attributed to the P 111i4+
+rather than the polymer, since the protons from the polymer
+chains are essentially static with respect to long range trans-lational motion. At low IL content, most of the IL ions areassumed to interact with PDADMA TFSI (as indicated in Fig. 3)and this interaction will result in relatively higher T
+g(Fig. 2) and
+lower ion mobility compared with the GPE containing higher IL
+content. Further increasing the IL content can greatly plasticize
+the polymer, which results in increased ion dynamics. Inaddition, the di ﬀusion coe ﬃcient of P
+111i4+is also a ﬀected by
+the Al 2O3nano-particles. For instance, the di ﬀusion coe ﬃcient
+of P 111i4+slightly decreased (by ca.3.2%) when Al 2O3was added
+into the 3.8 m Li-IL liquid electrolyte at 60/C14C. In contrast, the
+GPE-50/50 and GPE-40/60 samples show 11.8% and 23.5%decreases in the di ﬀusion coe ﬃcient, respectively, upon the
+addition of Al
+2O3nano-particles at the same temperature, far
+more signi cant changes than those seen for the 3.8 m Li-IL
+liquid electrolyte.
+Fig. 5b shows the19Fd iﬀusion coe ﬃcients of the GPEs and
+IL electrolyte with/without Al 2O3. Some di ﬀusion data are
+missing due to both the extremely short T2relaxation time and
+the slow di ﬀusion of these species. Interestingly,19F(TFSI)
+diﬀusion is observed at 40 and 60/C14C for the GPE with IL/
+polymer ratio of 40/60 and 50/50, suggesting a high mobilityof TFSI/C0anions in both GPEs. Given that all the TFSI/C0anions
+are from the PDADMA TFSI backbone, this is a strong evidence
+that the TFSI/C0becomes decoupled from the polymer cations,
+and is exchanged very e ﬃciently with FSI/C0from the IL.
+The7Li diﬀusion coe ﬃcients of all the samples measured at
+three di ﬀerent temperatures are summarized in Fig. 5c. The
+most impressive observation here is that despite the similardiﬀusion coe ﬃcient for
+7Li and anions (19F, Fig. 5b) found in
+the liquid 3.8 m Li-IL electrolyte, at higher polymer content the
+7Li shows signi cantly faster di ﬀusion than that of the anions.
+The greater is the polymer concentration, the bigger this
+diﬀerence becomes. To demonstrate this more clearly, we have
+summarized the di ﬀusion coe ﬃcient data of GPE-40/60, GPE-
+50/50 and IL electrolyte in Table 1. The D7Li/D19Fratio
+increases from 0.98 to 1.24 and 1.51 as the polymer concen-tration increases from 0 to 50 and 60 wt%, respectively. Thissuggests that the apparent transport number, T
+Li+(NMR trans-
+port number) increases from 0.27 (3.8 m Li-IL) to 0.40 when
+60 wt% polyIL is present. This is a strong evidence that although
+the actual di ﬀusion coe ﬃcient of the7Li ions decreases, adding
+polymer is bene cial for enhancing the ratio of mobile Li+to
+other charged species, i.e., increasing the transport number.
+Static NMR lineshape analysis is also a useful technique to
+investigate the ion dynamics. Fig. 6 shows a comparison of the
+7Li-NMR spectra of the pure IL and SPE samples measured at
+room temperature. For the GPEs with di ﬀerent IL contents, the
+7Li peak is narrower when the IL content increased from 20 to
+40 wt%, suggesting improved Li ion mobility. Surprisingly,although the 50 wt% PIL sample shows the highest
+7Li diﬀusion
+among all the GPEs, the7Li peak is signi cantly broadened,
+particularly when compared to those of the GPE-40/60 and GPE-30/70 samples. This behaviour might be explained by chemicalexchange between two competitive coordination environments
+Fig. 5 Diﬀusion coe ﬃcient measurements of1H from P 111i4+(a),19F (b) and7Li (c) at various temperatures.
+This journal is © The Royal Society of Chemistry 2017 J. Mater. Chem. A ,2 0 1 7 , 5, 23844 –23852 | 23849Paper Journal of Materials Chemistry A
+Published on 02 November 2017. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:18:53 AM. 
+View Article Online
+with two anions (Li-FSI and Li-TFSI) as suggested in Fig. 6b.
+However, this explanation is contradictory to the7Li-MAS NMR
+results shown in Fig. 6c and d where single resonance lines withmuch narrower linewidths were observed for both 50 wt%samples. This result clearly suggests that the line broadening inthis case is not due to chemical exchange (considering thisexchange is an isotropic process and the that such exchangebroadening would not be reduced by MAS, which only a ﬀects
+anisotropic interactions such as dipolar interactions, quad-
+rupolar interactions, and chemical shi anisotropy, etc.).
+44One
+possible mechanism to account for the apparent contradictoryNMR data is that, both the GPE-50/50 (with and without Al
+2O3)
+samples exhibit relatively slow local dynamics ( T2relaxation
+which is related to linewidth) and faster long-range transfer(diﬀusion measured from PFG-NMR). This decoupled long-
+range transport ability from the local molecular dynamics hasbeen observed in polymer electrolyte systems before.
+45There-
+fore, the7Li-NMR lineshape data suggests that, with increasing
+the polymer content, the local dynamics rst increase to
+a maximum (minimum linewidth) at 60 wt%, and then decreaseagain. In contrast, the long-range transport decreases monoto-nously with increasing polymer content.
+3.6 Symmetrical cell cycling performance
+Cycling measurements were conducted to determine the
+compatibility between a Li metal electrode and the GPE-50/50-
+Al
+2O3solid electrolyte. The stripping and plating results of
+Li|GPE|Li symmetrical cells at 50/C14C are shown in Fig. 7. The
+symmetrical cell was cycled at 0.01 mA cm/C02with 10 minintervals, as a preconditioning step, to allow formation of
+a smooth SEI on the Li metal electrode. The current density was
+then increased to 0.05 mA cm/C02with 10 min and 1 h intervals
+(corresponding to the amounts of charge of Li reduced/oxidisedTable 1 Summary of di ﬀusion coe ﬃcient results (m2s/C01)a
+DP111i4+ DTFSI/C0 DFSI/C0cDLi+ TLi+d
+3.8 m Li-IL 1.95 /C210/C011—b2.04/C210/C0112.01/C210/C0110.27
+GPE-50/50 2.05 /C210/C0121.78/C210/C012— 2.20/C210/C0120.32
+GPE-40/60 1.18 /C210/C0128.21/C210/C013— 1.24/C210/C0120.40
+aThe diﬀusion coe ﬃcient obtained by PFG-NMR measurements at 60/C14C.bNo TFSI anions present in the IL.cDiﬀusion of FSI in the GPE samples
+was not measurable due to the extremely short T2relaxation time.dThe NMR transport number is calculated per previous ref. 43.
+Fig. 67Li NMR spectra of the various electrolytes measured at 20/C14C. (a) E ﬀect of polymer content on the lithium ion mobility; (b) e ﬀect of Al 2O3
+addition on the lithium ion mobility; (c) MAS spectrum of the 50 wt% PIL sample, showing a single7Li-NMR line; (d) MAS spectrum of the 50 wt%
+PIL + Al 2O3sample, showing a single7Li-NMR line.
+Fig. 7 (a) Polarisation pro ﬁle of Li|Li symmetrical cell with GPE-50/50-
+Al2O3solid electrolyte at several current densities ( j¼0.01 and 0.05
+mA cm/C02) and plating/stripping amounts at 50/C14C; (b) Nyquist plots of
+the impedance spectra of the cell post-fabrication (initial), after 24
+hours OCP and at di ﬀerent intervals of plating/stripping cycles at 50/C14C
+and (c) cycling dependence of the overall cell resistance of the Li|Licell. Colour coding in (b) is the same as (c).
+23850
+|J. Mater. Chem. A ,2 0 1 7 , 5,2 3 8 4 4 –23852 This journal is © The Royal Society of Chemistry 2017Journal of Materials Chemistry A Paper
+Published on 02 November 2017. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:18:53 AM. 
+View Article Online
+of 8.3 /C210/C03and 0.05 mA h cm/C02, respectively). Overall,
+extremely stable polarisation was observed for all current
+densities with an increase of polarisation of up to ca.0.05 V
+(vs.Li+) at 0.05 mA cm/C02for 1 h Li plating/stripping. Further
+electrochemical characterisations of the GPE materials are inprogress and will be reported soon; these include measure-ments of lithium cation transference number, and galvanostaticcycling at higher current densities closer to practical operatingconditions for Li symmetrical and full cells.
+The Li metal electrode impedance was also recorded prior to
+and during cycling each time the amount of charge being cycledwas increased, as illustrated in Fig. 7b. From the impedancedata, the overall cell resistance, being R
+cell¼Relectrolyte +
+Relectrode surface , can be obtained and the values are reported in
+Fig. 7c.46,47The post-fabrication EIS analysis at open circuit
+potential (OCP) over 24 hours shows evidence of passivation ofthe Li metal electrode, as the electrode impedance increases.
+The shape of the impedance spectra, a ngerprint of the SEI
+structure, remained unchanged during cycling. The overall cellresistance decreased from 313 /C616 ohm cm
+2to 256 /C613 ohm
+cm2, as the amount of charge was increased from 1.7 /C210/C03to
+0.05 mA h cm/C02respectively. This observation con rms that the
+SEI formed on the Li metal electrode supports su ﬃcient
+lithium-ion transport to ensure stable device operation.
+In order to evaluate the high voltage behaviours of the ion gel
+electrolytes, linear sweep voltammograms (CV) from /C00.5 to
++5 V vs.Li/Li+were performed and reversible Li plating/
+stripping was observed for both GPE-50/50-Al 2O3and GPE-40/
+60-Al 2O3electrolytes (ESI, Fig. S4 †), indicating high voltage
+stability for the prepared electrolytes. Therefore, combined withthe low ammability of ionic liquids and suitable mechanical
+property of the electrolyte, it is believed the proposed GPEs arepromising candidates for applications of high voltage and high
+safety lithium batteries. There is an ongoing study to determine
+device performance in these solid state cells.
+4. Conclusions
+In this work, we demonstrated a novel iongel polymer electro-lyte (GPE) containing two di ﬀusive anions obtained by mixing
+a TFSI-containing poly(ionic liquids) (PDADMA TFSI) and anionic liquid electrolyte with a high concentration of LiFSI salt.Although adding Al
+2O3nano-particles slightly decreased the
+conductivity by limiting the polymer segmental relaxation(higher T
+g), the nano-particles enable the use of more IL elec-
+trolyte in the composite GPE while still retaining good
+mechanical stability. Thus, by optimizing the composition ofthe GPEs through varying the polyIL/IL ratio and adding Al
+2O3
+nano-particles, a free-standing GPE with 5 wt% Al 2O3and 50%
+of IL was prepared, having a high ionic conductivity of0.28 mS cm
+/C01at 30/C14C. More importantly, solid-state NMR
+measurements have identi ed that the incorporation of
+PDADMA TFSI can a ﬀect the di ﬀusion coe ﬃcient of Li+and
+anions di ﬀerently –the anions are slowed more signi cantly
+with increasing polymer content –which leads to greatly relative
+enhancement of the lithium transport. This distinctive advan-tage of an ionomer host provides an e ﬀective way to preparehigh conductivity solid polymer electrolytes with improved Li
++
+transport, which enables an extremely stable polarisation
+observed in Li|Li symmetrical cycling tests, indicating prom-ising performance for applications in all-solid-state lithiumbatteries.
+Conﬂicts of interest
+There are no con icts to declare.
+Acknowledgements
+This work is nancially supported by the Australia-India Stra-
+tegic Research Fund (AISRF). Professors Maria Forsyth andDouglas MacFarlane thank the ARC for Australian LaureateFellowship (FL110100013 and FL120100019). Professor DavidMecerreyes thanks for the nancial support from the European
+Research Council through Starting Grant “Innovative Polymers
+for Energy Storage ”(iPes 306250). Deakin University's Advanced
+Characterisation Facility is acknowledged for use of the NMR
+facility.
+References
+1 B. Scrosati and J. Garche, J. Power Sources , 2010, 195, 2419 –
+2430.
+2 H. Huo, Y. Xing, M. Pecht, B. J. Z ¨uger, N. Khare and
+A. Vezzini, Energies , 2017, 10, 793.
+3 A. Mauger and C. M. Julien, Ionics , 2017, 23, 1933 –1947.
+4 A. C. Luntz, J. Voss and K. Reuter, J. Phys. Chem. Lett. , 2015, 6,
+4599 –4604.
+5 S. Xin, Y. You, S. Wang, H.-C. Gao, Y.-X. Yin and Y.-G. Guo,
+ACS Energy Lett. , 2017, 2, 1385 –1394.
+6 M. D. Tikekar, S. Choudhury, Z. Tu and L. A. Archer, Nat.
+Energy , 2016, 1, 16114.
+7 J. M. Tarascon and M. Armand, Nature , 2001, 414, 359 –367.
+8 K. Murata, S. Izuchi and Y. Yoshihisa, Electrochim. Acta ,
+2000, 45, 1501 –1508.
+9 J. Li, H. Zhu, X. Wang, M. Armand, D. R. MacFarlane and
+M. Forsyth, Electrochim. Acta , 2015, 175, 232 –239.
+10 J. Li, H. Zhu, X. Wang, D. R. MacFarlane, M. Armand and
+M. Forsyth, J. Mater. Chem. A , 2015, 3, 19989 –19995.
+11 F. Bella, A. Lamberti, S. Bianco, E. Tresso, C. Gerbaldi and
+C. F. Pirri, Adv. Mater. Technol. , 2016, 1, 1600002.
+12 H. Che, S. Chen, Y. Xie, H. Wang, K. Amine, X.-Z. Liao and
+Z.-F. Ma, Energy Environ. Sci. , 2017, 10, 1075 –1101.
+13 A. Manuel Stephan, Eur. Polym. J. , 2006, 42,2 1–42.
+14 R. Vellacheri, H. Zhao, M. M ¨uhlst ¨adt, J. Ming, A. Al-Haddad,
+M. Wu, K. D. Jandt and Y. Lei, Adv. Mater. Technol. , 2016, 1,
+1600012.
+15 M. Y. Zhang, M. X. Li, Z. Chang, Y. F. Wang, J. Gao, Y. S. Zhu,
+Y. P. Wu and W. Huang, Electrochim. Acta , 2017, 245, 752 –
+759.
+16 M. X. Li, X. W. Wang, Y. Q. Yang, Z. Chang, Y. P. Wu and
+R. Holze, J. Membr. Sci. , 2015, 476, 112 –118.
+17 X. Wang, C. Gong, D. He, Z. Xue, C. Chen, Y. Liao and X. Xie,
+J. Membr. Sci. , 2014, 454, 298 –304.
+This journal is © The Royal Society of Chemistry 2017 J. Mater. Chem. A ,2 0 1 7 , 5, 23844 –23852 | 23851Paper Journal of Materials Chemistry A
+Published on 02 November 2017. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:18:53 AM. 
+View Article Online
+18 M. Armand, F. Endres, D. R. MacFarlane, H. Ohno and
+B. Scrosati, Nat. Mater. , 2009, 8, 621 –629.
+19 I. Osada, H. de Vries, B. Scrosati and S. Passerini, Angew.
+Chem., Int. Ed. , 2016, 55, 500 –513.
+20 M. A. B. H. Susan, T. Kaneko, A. Noda and M. Watanabe, J.
+Am. Chem. Soc. , 2005, 127, 4976 –4983.
+21 D. R. MacFarlane, M. Forsyth, P. C. Howlett, M. Kar,
+S. Passerini, J. M. Pringle, H. Ohno, M. Watanabe, F. Yan,W. Zheng, S. Zhang and J. Zhang, Nat. Rev. Mater. , 2016, 1,
+15005.
+22 H. Yoon, A. S. Best, M. Forsyth, D. R. MacFarlane and
+P. C. Howlett, Phys. Chem. Chem. Phys. , 2015, 17, 4656 –4663.
+23 H. Yoon, P. C. Howlett, A. S. Best, M. Forsyth and
+D. R. MacFarlane, J. Electrochem. Soc. , 2013, 160, A1629 –
+A1637.
+24 M. Watanabe, M. Kanba, H. Matsuda, K. Tsunemi,
+K. Mizoguchi, E. Tsuchida and I. Shinohara, Macromol.
+Rapid Commun. , 1981, 2, 741 –744.
+25 S. Sen, S. Malunavar, D. Radhakrishnan, C. Narayana,
+P. Soudant, R. Bouchet and A. J. Bhattacharyya, Mol. Syst.
+Des. Eng. , 2016, 1, 391 –401.
+26 R. Bhandary and M. Sch ¨onhoﬀ,Electrochim. Acta , 2015, 174,
+753–761.
+27 G. B. Appetecchi, G. T. Kim, M. Montanino, M. Carewska,
+R. Marcilla, D. Mecerreyes and I. De Meatza, J. Power
+Sources , 2010, 195, 3668 –3675.
+28 M. Safa, A. Chamaani, N. Chawla and B. El-Zahab,
+Electrochim. Acta , 2016, 213, 587 –593.
+29 M. Baloch, A. Vizintin, R. K. Chellappan, J. Moskon,
+D. Shanmukaraj, R. Dedryv `ere, T. Rojo and R. Dominko, J.
+Electrochem. Soc. , 2016, 163
+, A2390 –A2398.
+30 G. Ayalneh Tiruye, D. Mu ˜noz-Torrero, J. Palma, M. Anderson
+and R. Marcilla, J. Power Sources , 2015, 279, 472 –480.
+31 D. Nucciarone, S. I. Zavorine, K. M. Whitbread and
+M. Moser, EP2952518 A1, 2015.
+32 G. M. A. Girard, M. Hilder, H. Zhu, D. Nucciarone,
+K. Whitbread, S. Zavorine, M. Moser, M. Forsyth,D. R. MacFarlane and P. C. Howlett, Phys. Chem. Chem.
+Phys. , 2015, 17, 8706 –8713.
+33 A.-L. Pont, R. Marcilla, I. De Meatza, H. Grande and
+D. Mecerreyes, J. Power Sources , 2009, 188, 558 –563.
+34 S. Das and A. Ghosh, J. Appl. Phys. , 2015, 117, 174103.
+35 J. E. Tanner and E. O. Stejskal, J. Chem. Phys. , 1968, 49, 1768 –
+1777.
+36 A. L. Van Geet, Anal. Chem. , 1970, 42, 679 –680.
+37 L. Xie, F. Xu, F. Qiu, H. Lu and Y. Yang, Macromolecules ,
+2007, 40, 3296 –3305.
+38 J.-H. Shin, W. A. Henderson and S. Passerini, Electrochem.
+Commun. , 2003, 5, 1016 –1020.
+39 Q. Lin, Y. Lu, W. Ren and Y. Zhang, RSC Adv. , 2015, 5, 90031 –
+90040.
+40 J. B. Haskins, W. R. Bennett, J. J. Wu, D. M. Hern ´andez,
+O. Borodin, J. D. Monk, C. W. Bauschlicher andJ. W. Lawson, J. Phys. Chem. B , 2014, 118, 11295 –11309.
+41 C.-Y. Chen, T. Kiko, T. Hosokawa, K. Matsumoto, T. Nohira
+and R. Hagiwara, J. Power Sources , 2016, 332,5 1–59.
+42 K. Fujii, H. Hamano, H. Doi, X. Song, S. Tsuzuki,
+K. Hayamizu, S. Seki, Y. Kameda, K. Dokko, M. Watanabeand Y. Umebayashi, J. Phys. Chem. C , 2013, 117, 19314 –
+19324.
+43 M. Brinkk ¨otter, E. I. Lozinskaya, D. O. Ponkratov,
+P. S. Vlasov, M. P. Rosenwinkel, I. A. Malyshkina,
+Y. Vygodskii, A. S. Shaplov and M. Sch ¨onhoﬀ,Electrochim.
+Acta, 2017, 237, 237 –247.
+44 P. Schanda and M. Ernst, Prog. Nucl. Magn. Reson. Spectrosc. ,
+2016, 96,1–46.
+45 H. A. Every, F. Zhou, M. Forsyth and D. R. MacFarlane,
+Electrochim. Acta , 1998, 43, 1465 –1469.
+46 L. Porcarelli, A. S. Shaplov, F. Bella, J. R. Nair, D. Mecerreyes
+and C. Gerbaldi, ACS Energy Lett. , 2016, 1, 678 –682.
+47 G. Bieker, M. Winter and P. Bieker, Phys. Chem. Chem. Phys. ,
+2015, 17, 8670 –8679.
+23852 |J. Mater. Chem. A ,2 0 1 7 , 5, 23844 –23852 This journal is © The Royal Society of Chemistry 2017Journal of Materials Chemistry A Paper
+Published on 02 November 2017. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:18:53 AM. 
+View Article Online

@@ -1,0 +1,801 @@
+This is an Accepted Manuscript, which has been through the 
+Royal Society of Chemistry peer review process and has been accepted for publication.
+Accepted Manuscripts are published online shortly after 
+acceptance, before technical editing, formatting and proof reading. Using this free service, authors can make their results available to the community, in citable form, before we publish the edited article. We will replace this Accepted Manuscript with the edited and formatted Advance Article as soon as it is available.
+You can find more information about Accepted Manuscripts in the 
+Information for Authors.
+Please note that technical editing may introduce minor changes 
+to the text and/or graphics, which may alter content. The journal’s standard Terms & Conditions and the Ethical guidelines still 
+apply. In no event shall the Royal Society of Chemistry be held responsible for any errors or omissions in this Accepted Manuscript  
+or any consequences arising from the use of any information it contains. Accepted ManuscriptJournal of
+ Materials Chemistry C
+www.rsc.org/materialsC
+View Article Online
+View Journal
+This article can be cited before page numbers have been issued, to do this please use:  X. Huang, K.
+Weng, L. Huo, B. Fan, C. Yang, X. Sun and Y. Sun, J. Mater. Chem. C, 2016, DOI: 10.1039/C6TC02915A.
+Journal of Materials  Chemistry  C  
+ARTICLE 
+This journal is © The Royal Society of Chemistry  20xx  J. Name ., 2013, 00, 1‐3 | 1  
+Please do not adjust margins 
+Please do not adjust margins a. Department  of Chemistry,  School of Science, Beijing Jiaotong University,  Beijing 
+100044, P. R. China. E‐mail: chy@bjtu.edu.cn  
+b. Heeger Beijing Research  and Development  Center, School of Chemistry  and 
+Environment,  Beihang University,  Beijing 100191, P. R. China. E‐mail: 
+huolijun@buaa.edu.cn;  sunym@buaa.edu.cn  
+†Electronic  Supplementary  Information  (ESI) available:  TGA curves,
+Current−voltage characteris Ɵcs of OFET devices, Current density‐voltage
+characteristics  and IPCE spectra of solar cells  at different weight ratios and
+different DIO concentrations,  Photovoltaic  performance  of solar cells based on
+different weight ratios and different DIO additive contents.  See
+DOI: 10.1039/x0xx00000x.  
+‡These authors (X. H. and K. W.) contributed  equally. Received 00th January 20xx, 
+Accepted  00th January 20xx 
+DOI: 10.1039/x0xx00000x  
+www.rsc.org/  Effect of heteroatomic  benzothienothiophenedione  acceptor on 
+properties  of a series of wide‐bandgap photovoltaic  polymers   
+Xinxin Huang,‡a Kangkang  Weng,‡b Lijun Huo,*,b Bingbing Fan,b Chunhe Yang,*,a Xiaobo Sun,b 
+Yanming Sun*,b  
+A series of benzodithiophene  (BDT) and benzothienothiophenedione  (BTTDO) alternating  wide‐bandgap (WBG) 
+copolymers,  PBDT‐O1, PBDT‐S1 and PBDT‐Se1 were designed and synthesized,  in which heteroatoms  (O, S and Se) were 
+incorporated  into the electron‐deficient BTTDO motif. The effect of heteroatom  on thermal stability, absorption  spectra, 
+energy level, charge carrier mobility, and photovoltaic  property of these WBG polymers  was systematically  studied. The 
+results indicated  that with increasing  the size of heteroatom,  the maximum  absorption  peaks were red‐shifted and the 
+optical bandgap decreased.  Solar cells with a conventional  structure of ITO/PEDOT:PSS/polymers:  PC70BM (1:1, w/w) 
+/Ca/Al were fabricated.  Among the three polymers,  PBDT‐S1 achieved the best photovoltaic  performance,  with a high 
+power conversion  efficiency  (PCE) of 9.0%, with an open‐circuit voltage (Voc) of 0.91 V, a short‐circuit current (Jsc) of 12.99 
+mA/cm2,  and  an  unprecedented   fill  factor  (FF)  of  74.9%.
+Introduction  
+As one of the effective strategies  to solve the environmental  
+pollution and energy crisis, polymer solar cells (PSCs) have 
+attracted   tremendous  attention  due to the advantages  of light 
+weight, flexibility,  low cost, solution processability.1‐5 The most 
+successful  device structure for PSCs is the so‐called bulk 
+heterojunction  (BHJ), which  consists of electron‐donating 
+conjugated  polymers  and electron‐withdrawing  fullerene 
+derivatives  as active layers.6 In the past two decades, BHJ has 
+received significant  progress,  the power conversion  efficiencies  
+(PCEs) of single‐junction solar cells have been achieved over 10%.7 
+In order to obtain high performance  PSCs, the related photovoltaic  
+parameters  have been widely studied.8‐9 It is found that the open‐
+circuit voltage (Voc) is mainly determined  by the difference  between 
+the LUMO level of the acceptor and the HOMO level of the donor;10 
+the short‐circuit current (Jsc) strongly depends on the sunlight 
+harvesting  capability,  charge carrier mobility, and morphology  of 
+the active layers;11 the fill factor (FF) is mainly affected by charge 
+carrier mobility, active layer morphology,  chare carrier transport  and recombination  12  
+Recent years, the typical donor‐acceptor (D‐A) molecular  
+structure has been widely used to improve aforementioned  
+photovoltaic  parameters.13‐14 The advances  of D‐A copolymers  
+include extended  conjugation  length, optimized  bandgaps,  
+enhanced  intermolecular  interactions,  increased  π ‐ π * overlaps 
+between neighboring  polymers  to improve charge carrier 
+mobilities,15‐17 and side chain engineering  to tune the solubility and 
+crystallinity  of the polymers.18‐20 Among the various electron‐
+donating building blocks utilized for designing  D‐A conjugated  
+polymers,  the donor building block BDT has shown high 
+performance  on account of its high structural  symmetry,  planar 
+molecular  framework  and high stability against oxidation  ability.21‐22 
+Therefore,  developing  BDT‐based D‐A copolymers  with different 
+acceptor units have exhibited  great potential in fine tuning the 
+optical, electrochemical  and photovoltaic  properties.23‐24 Among 
+the various effective acceptor motifs, benzothienothiophenedione  
+(BTTDO) is one of  promising  acceptor subunits to construct  high‐
+performance  conpolymers.25‐26 The PBDT‐S1 polymer with BDT and 
+BTTDO units showed a high PCE.27  
+On the other hand, the strategy of varying the heteroatom  on 
+conjugated  building blocks have been shown as one of the simple 
+methods to adjust the optical‐electronic  properties  of polymers.28 
+However,  current heteroatoms  modifications  mainly focus on low‐
+bandgap (LBG, Eg < 1.6 eV) and medium‐bandgap (MBG, Eg:1.6‐1.8 
+eV) photovoltaic  polymers.  For example, Najari and co‐works 
+synthesized  a series of LBG conjugated  polymers  based on TPD, FPD, 
+SePD, and the TPD‐containing  polymer of C3‐DPPTT‐T led to air‐
+processed  polymer solar cells with a PCE of 8.8%.29 Jiang and co‐
+works reported that various heteroatom  side chain substituents  on 
+BDT units of three MBG conjugated  polymers  could change the 
+polymer solubility,  conformations,  and electronic  properties,  as well Page 1 of 9 Journal of Materials Chemistry C
+Journal of Materials Chemistry C Accepted Manuscript 
+Published on 03 September 2016. Downloaded by Cornell University Library on 05/09/2016 07:39:34. 
+View Article Online
+DOI: 10.1039/C6TC02915A
+Journal Name ARTICLE 
+This journal is © The Royal Society of Chemistry  20xx  J. Name ., 2013, 00, 1‐3 | 2 Please do not adjust margins 
+Please do not adjust margins as the photovoltaic  properties.30 However,  it should be noted that 
+compared  to LBG and MBG polymers,  WBG polymers  have received 
+limited attention  and only few examples  of wide‐bandgap polymers  
+with PCEs over 8% have been reported.31‐33 Development  of high 
+efficiency  BDT‐based WBG polymers  still remains a challenge.34 
+Inspired by heteroatom  effect on LBG and MBG polymers,  
+through varying the heteroatoms  on the acceptor unit of BTTDO, 
+we herein reported a series of wide‐bandgap copolymers  of PBDT‐
+O1, PBDT‐S1 and PBDT‐Se1. The effect of heteroatom  on the 
+thermal stability, absorption  spectra, energy levels, charge carrier 
+transport,  and photovoltaic  performances  of polymers  was 
+systematically  investigated  in this study. 
+  
+  
+ 
+  
+ 
+  
+ 
+  
+ 
+Scheme 1. Synthetic  routes of PBDT‐X1 copolymers  (X=O, S, Se) 
+ 
+Results and Discussion  
+Synthesis  
+The synthetic routes of the polymers  PBDT‐O1, PBDT‐S1 and 
+PBDT‐Se1 are shown in Scheme 1. The donor unit BDT was 
+synthesized  according  to reported methods.  The acceptor units are 
+based on three different heteroatomic  functional  groups, 2,5‐
+di(octan‐3‐yl)furan/thiophene/selenophene  (2a, 2b and 2c). 1,3‐
+dibromo‐5,7‐bis(2‐ethylhexyl) ‐4H,8H‐
+furan/thiophene/selenophene[3',4':4,5]benzo[1,2 ‐c]thiophene ‐4,8‐
+dione (5a, 5b and 5c) were synthesized  through cyclization  reaction. 
+Then,  5,7‐bis(2‐ethylhexyl) ‐1,3‐di(thiophen ‐2‐yl)‐4H,8H‐
+furan/thiophene/selenophene[3',4':4,5]benzo[1,2 ‐c]thiophene ‐4,8‐
+dione (6a, 6b and 6c) were synthesized  through classical Stilling 
+coupling reactions.  After that, ,3‐bis(5‐bromothiophen ‐2‐yl)‐5,7‐
+bis(2‐ethylhexyl) ‐4H,8H‐
+furan/thiophene/selenophene[3',4':4,5]benzo[1,2 ‐c]thiophene ‐4,8‐
+dione (O1, S1 and Se1) could be achieved by adding Br at α position in thiophene.  Finally, through the classical Stilling coupling reactions,  
+O1/S1/Se1  monomers  were copolymerized  with BDT unit 
+respectively,  to obtain three new WBG polymers  of PBDT‐O1/PBDT‐
+S1/PBDT‐Se1. These three polymers  were purified by Soxhlet 
+extractions  using successively  solvents of methanol,  acetone, and 
+chloroform.  The purified polymers  were obtained from the 
+chloroform  fraction. The weight‐average molecular  weight (Mw) 
+and polydispersity  index (PDI) values of PBDT‐O1/PBDT‐S1/PBDT‐
+Se1 were 22.0 K, 34.2 K, 27.3 K, and 1.1, 1.8, and 1.6, respectively.  
+All polymers  showed good solubility in common organic solvents, 
+such as chloroform  (CF) and o‐dichlorobenzene  (o‐DCB). 
+Optical Properties   
+ 
+ 
+ 
+                  Fig. 1 UV‐vis absorption  spectra of the polymers  PBDT‐O1, PBDT‐S1 
+and PBDT‐Se1 (a) in CHCl
+3 solutions and (b) thin films. 
+ 
+UV‐vis absorption  spectra of PBDT‐O1, PBDT‐S1 and PBDT‐Se1 in 
+diluted chloroform  solutions and thin films at room temperature  
+are displayed  in Fig. 1. The three copolymers  exhibit similar 
+absorption  spectra, featuring two broad absorption  bands from 320 
+to 400 nm and 500 to 750 nm, respectively.  Meanwhile,  the 
+pronounced  absorption  shoulder peaks observed  in rather diluted 
+solutions indicate strong aggregations  for all polymers.  As shown in 
+Fig. 2, in the solid state, the absorption  spectra of the three 
+copolymers  were similar to those of polymers  in chloroform  
+solutions and slightly broad and red‐shifted absorption  of the main 
+peaks can be attributed  to the enhanced  intermolecular  
+interactions  in the thin films. Table 1 summarized  the 
+corresponding  absorption  data. The absorption  main peaks and 
+absorption  onsets of the corresponding  copolymers  occurred red‐
+shift as group VI is ascended.  Among these copolymers,  PBDT‐Se1 
+exhibited  relatively red‐shifted absorption  than PBDT‐O1, PBDT‐S1 
+both in solutions and in thin films. Evaluated  from the absorption  
+onsets of 682 nm, 684 nm and 687 nm for PBDT‐O1, PBDT‐S1 and 
+PBDT‐Se1, these corresponding  polymers  show comparable  optical 
+band‐gaps (Egopt) of 1.82 eV, 1.81 eV and 1.80 eV, respectively.  
+400 500 600 7000.00.20.40.60.81.0 Normalized absorption (a.u.)
+Wavelength (nm) PBDT-O1
+ PBDT-S1
+ PBDT-Se1(b) films300 400 500 600 7000.00.20.40.60.81.0
+  Normalized absorption (a.u.)
+Wavelength(nm) PBDT-O1
+ PBDT-S1
+ PBDT-Se1(a) solutionsPage 2 of 9 Journal of Materials Chemistry C
+Journal of Materials Chemistry C Accepted Manuscript 
+Published on 03 September 2016. Downloaded by Cornell University Library on 05/09/2016 07:39:34. 
+View Article Online
+DOI: 10.1039/C6TC02915A
+Journal Name ARTICLE 
+This journal is © The Royal Society of Chemistry  20xx  J. Name ., 2013, 00, 1‐3 | 3 Please do not adjust margins 
+Please do not adjust margins  
+Table 1 Optical and electrochemical  properties  of PBDT‐O1, PBDT‐
+S1 and PBDT‐Se1 
+polymer λabsmax (nm) λonsetaEgb  HOMO LOMO Egc 
+solution  film  (nm)  (eV)  (eV)  (eV)  (eV)
+PBDT‐O1  569  578  682  1.82 ‐ 5.51 ‐ 3.52 1.99
+PBDT‐S1  581  585  684  1.81 ‐ 5.53 ‐ 3.57 1.96
+PBDT‐Se1  586  593  687  1.80 ‐ 5.46 ‐ 3.53 1.93
+a measured  in film, b Optical band gap, c Electrochemical  band gap. 
+ 
+Thermal properties  
+The thermal stabilities  of the three polymers  were investigated  
+by thermogravimetric  analysis (TGA). Fig. S1 shows the TGA curves 
+of PBDT‐O1, PBDT‐S1 and PBDT‐Se1 at the heating rate of 10 ℃ 
+min‐1 under nitrogen atmosphere.  The 5% weight‐loss temperatures  
+(Td) of the polymers  were 357 ℃, 397 ℃, 401 ℃, respectively.  
+Among them, PBDT‐O1 shows the lowest weight‐loss temperatures  
+but all of the polymers  exhibit enough adaptability  of the 
+applications  in PSCs and other optoelectronic  devices.  
+Electrochemical  properties  
+To investigate  heteroatomic  impact on the electronic  energy 
+levels of these polymers,  we used cyclic voltammograms  (CV) to 
+measure the electrochemical  behaviors  of PBDT‐O1, PBDT‐S1 and 
+PBDT‐Se1. Fig. 2 shows the CV curves of the three polymers,  and 
+the corresponding  measured  parameters  are summarized  in Table 1. 
+The potentials  were referenced  to Ag/Ag+, The potential of 
+ferrocene/ferrocenium  (Fc/Fc+) was used as the standard.  The 
+potential of the Fc/Fc+ redox couple was measured  at 0.30 V 
+relative to the Ag/Ag+ reference  electrode.  Both reversible  n‐
+doping/dedoping  (reduction/re ‐oxidation)  and p‐doping/dedoping  
+(oxidation/re ‐reduction)  processes  occur for each of these polymers.  
+The onset oxidation  potentials  (Eoxtonset, vs. Ag/Ag+) for PBDT‐O1, 
+PBDT‐S1 and PBDT‐Se1 were 1.01, 1.03, and 0.96 V, respectively;  
+their onset reduction  potentials  (Eredonset, vs. Ag/Ag+) were −0.98, 
+−0.93, and −0.97 V, respectively.  On the basis of these onset 
+potentials,  the HOMO levels of PBDT‐O1, PBDT‐S1 and PBDT‐
+Se1 were −5.51 eV, −5.53 eV, and −5.46 eV, respectively.  The higher 
+HOMO value of ‐5.46 eV for PBDT‐Se1 than these values of PBDT‐
+O1 and PBDT‐S1 may be due to the difference  on electron‐donating 
+strength of group VI. PBDT‐O1 and PBDT‐Se1 show similar LUMO 
+values of ‐3.52 eV and ‐3.53 eV, and PBDT‐Se1 shows a lower LUMO 
+value of ‐3.57 eV. The electrochemical  band‐gaps (Egec) estimated  
+from the difference  between the HOMO and LUMO values are 1.99 
+eV, 1.96 eV and 1.93 eV for PBDT‐O1, PBDT‐S1 and PBDT‐Se1, 
+respectively,  in good agreement  with the trend obtained from their 
+absorption  data. 
+ 
+  
+ 
+  
+ 
+ 
+ 
+ 
+  
+ 
+  
+      
+Fig. 2. (a) Cyclic voltammograms  of PBDT‐O1, PBDT‐S1 and PBDT‐
+Se1; (b) Energy level diagrams of the polymers.  
+ 
+Theoretical  simulation  
+Density functional  theory (DFT) calculations  were adopted to 
+evaluate the electronic  distribution  and geometrical  configuration  
+of PBDT‐O1, PBDT‐S1 and PBDT‐Se1 at B3LYP/6‐31 G (d, p) level. To 
+simplify the calculations,  we used the methyl groups replaced the 
+alkyl side chains. Fig. 3 shows the simulated  electron density 
+distributions,  theoretical  level and the dihedral angles. Three 
+polymers  showed similar delocalized  electron density. For the 
+highest occupied molecular  orbital (HOMO) of these polymers,  
+extended  delocalization  was featured both BDT and acceptor units. 
+Relatively,  the lowest unoccupied  molecular  orbital (LUMO) of 
+these polymers  were more effected on the acceptor unit, which 
+indicated  strong electron withdrawing  effect of the acceptor units. 
+PBDT‐O1, PBDT‐S1 and PBDT‐Se1 showed similar simulated  HOMO 
+and LUMO values of ‐4.83 and ‐2.54 eV, ‐4.83 and ‐2.55 eV, ‐4.82 
+and ‐2.55 eV, which means similar theoretical  energy bands of 2.29, 
+2.28 and 2.27 eV, respectively.  For the geometrical  configuration,  
+all polymers  exhibited  nearly planar structures.  For PBDT‐O1 and 
+PBDT‐S1, there are slightly larger steric angles between the BDT 
+unit and the thienyl π‐bridge in comparison  with that of PBDT‐Se1. 
+The thienyl π‐bridge and BTTDO acceptor unit exhibited  comparable  
+small angles of 13.0°, 12.4°, and 12.7°, respectively.  In a word, these 
+polymers  show good linear conformation,  which is favourable  for 
+charge carries transport.  
+ -3
+-4
+-5
+-6E (eV)LUMO
+HOMO1.991.961.93-3.52
+-5.51-5.46-3.53
+-5.53-3.57X=           O         S Se
+(PBDT-O1) (PBDT-S1) (PBDT-Se1)
+-5.87-3.91
+PC70BM-1 0 1 2 Current (a.u.)
+Potential (V vs Ag/Ag+) PBDT-O1
+ PBDT-S1
+ PBDT-Se1
+(b)(a)Page 3 of 9 Journal of Materials Chemistry C
+Journal of Materials Chemistry C Accepted Manuscript 
+Published on 03 September 2016. Downloaded by Cornell University Library on 05/09/2016 07:39:34. 
+View Article Online
+DOI: 10.1039/C6TC02915A
+Journal Name ARTICLE 
+This journal is © The Royal Society of Chemistry  20xx  J. Name ., 2013, 00, 1‐3 | 4 Please do not adjust margins 
+Please do not adjust margins  
+  
+ 
+ 
+        Fig. 3. Theoretical  calculations  of HOMO and LUMO electron density distributions  of PBDT‐O1, PBDT‐S1 and PBDT‐Se1, determined  by DFT 
+at the B3LYP/6–31  G (d, p) level.
+ 
+ 
+Photovoltaic  properties  
+ 
+ 
+  
+ 
+ 
+ 
+Fig. 4. (a) J‐V curves of PBDT‐O1; (b) J‐V curves of PBDT‐S1; (c) J‐V 
+curves of PBDT‐Se1 and (d) IPCE spectra of polymer: PC70BM solar 
+cells without and with DIO. 
+Fig. 4 shows the current density‐voltage (J‐V) curves of three 
+copolymer ‐based solar cells. A typical device structure was used: 
+indium tin oxide (ITO)/poly  (3, 4‐ethylenedioxythiophene):  poly 
+(styrenesulfonate)  (PEDOT:PSS)/PBDT ‐O1 (PBDT‐S1 or PBDT‐
+Se1):PC 70BM/Ca/Al.  A blend of copolymer  or and PC70BM was 
+firstly optimized  with different weigh ratios. Finally, a 1:1 weight 
+ratio was found to be the optimal ratio for all these copolymers.  
+Furthermore,  a typical solvent additive (1, 8‐diiodooctane,  DIO) 
+was used to optimize the active layer morphology.  As clearly seen 
+from the Table 2, one can find that DIO plays an important  role in 
+improving  photovoltaic  performances  of all copolymers.  Without 
+using DIO, the PCEs of PBDT‐O1, PBDT‐S1 and PBDT‐Se1 were 
+1.92%, 2.54 %, 4.95%, respectively.  However,  after adding 0.5% 
+DIO into the blends, PCEs were significantly  improved  to 5.16%, 
+9.01%, 8.32%, respectively.  It was found that further increase DIO 
+content to 1% DIO led to decreased  PCEs. As a result, 0.5% DIO is 
+the best volume. Among these copolymers,  PBDT‐S1 shows the highest Voc of 0.91 V, which is ascribed to its deepest HOMO value 
+than other copolymers.  Meanwhile,  PBDT‐S1 shows higher Jsc of 
+12.99 mA/cm2 and unprecedented  FF of 74.9%, which are higher 
+than these of PBDT‐O1 and PBDT‐Se1, leading to an impressive  
+PCE over 9%. The selenium‐containing  polymer of PBDT‐Se1 shows 
+a moderate  PCE. The furan‐based polymer (PBDT‐O1) showed the 
+lower PCE of 5.16%. It should be noted here that the Jsc values 
+calculated  by integrating  the incident photon conversion  efficiency  
+(IPCE) spectra are in good agreement  with the values measured  
+from J‐V curves. 
+Hole mobility 
+ 
+ 
+ 
+  
+ 
+Fig. 5. Hole mobility of polymers:PC
+70BM without and with 0.5% 
+DIO. 
+To further understand  the impact of heteroatoms  to 
+photovoltaic  performance,  the hole mobilities  of the three 
+polymers  were measured  by using the space‐charge‐limited 
+current (SCLC) method with the hole‐only devices of 
+ITO/MoO x/polymers:PC 70BM (1:1) /MoO x/Al. Fig. 5 shows the J‐
+V cures of hole‐only devices. Without using DIO, the hole 
+mobilities  of PBDT‐O1, PBDT‐S1 and PBDT‐Se1 were measured  
+as 1.2×10‐4 cm2 V‐1 s‐1, 2.9×10‐4 cm2 V‐1 s‐1 and 2.4×10‐4 cm2 V‐1 s‐1, 
+respectively,  which agrees well with the photovoltaic  
+performance  of the three polymers.  When 0.5% DIO was used, 
+the hole mobilities  of PBDT‐O1, PBDT‐S1 and PBDT‐Se1 were 
+increased  to 7.2×10‐4 cm2 V‐1 s‐1, 11.7×10‐4 cm2 V‐1 s‐1 and 
+9.6×10‐4 cm2 V‐1 s‐1, respectively.  0.1 110-1100101102103104
+  
+ PBDT-S1:PC70BM (0.5% DIO )
+ PBDT-Se1:PC70BM
+ PBDT-Se1:PC70BM (0.5% DIO) PBDT-O1:PC70BM
+ PBDT-O1:PC70BM (0.5% DIO)
+ PBDT-S1:PC70BM
+Applied voltage (V)Current density (mA/cm2) 
+-0.2 0.0 0.2 0.4 0.6 0.8 1.0-12-9-6-303
+   
+Voltage (V)Current density (mA/cm2)
+ 0% DIO
+ 0.5% DIO
+ 1% DIOPBDT-O1 (a)
+- 0 . 2 0 . 00 . 20 . 40 . 60 . 81 . 0-12-9-6-303
+ 0% DIO
+ 0.5% DIO
+ 1% DIO 
+ Current density (mA/cm2)
+Voltage (V)(b) PBDT-S1
+-0.2 0.0 0.2 0.4 0.6 0.8 1.0-12-9-6-303
+  
+Voltage (V)Current density (mA/cm2)
+ 0% DIO
+ 0.5% DIO
+ 1% DIOPBDT-Se1 (c)
+300 400 500 600 700020406080
+  IPCE (%)
+Wavelength (nm) PBDT-F1
+ PBDT-S1
+ PBDT-Se1(d)Page 4 of 9 Journal of Materials Chemistry C
+Journal of Materials Chemistry C Accepted Manuscript 
+Published on 03 September 2016. Downloaded by Cornell University Library on 05/09/2016 07:39:34. 
+View Article Online
+DOI: 10.1039/C6TC02915A
+Journal of Materials  Chemistry  C  
+ARTICLE 
+This journal is © The Royal Society of Chemistry  20xx  J. Name ., 2013, 00, 1‐3 | 5  
+Please do not adjust margins 
+Please do not adjust margins Table 2. Photovoltaic  performance  of the optimized  devices based on PBDT‐X1:PC 70BM (1:1, w/w) with 0.5% DIO  additive in a conventional  
+structure under the illumination  of AM1.5G, 100 mW/cm2. 
+Film morphology
+ 
+ 
+ 
+ 
+  
+ 
+ 
+Fig. 6. AFM topography  images. (a) PBDT‐O1:PC
+70BM blend film, (b) 
+PBDT‐O1:PC 70BM blend film with 0.5% DIO, (c) PBDT‐S1:PC 70BM 
+blend film, (d) PBDT‐S1:PC 70BM blend film with 0.5% DIO, (e) 
+PBDT‐Se1:PC 70BM blend film, (f) PBDT‐Se1:PC 70BM blend film with 
+0.5% DIO 
+Atomic force microscopy  (AFM) was used to study the surface 
+morphologies  of PBDT‐O1:PC 70BM, PBDT‐S1:PC 70BM and PBDT‐
+Se1:PC 70BM blend films (Fig.6). Without using DIO, the three 
+active layers had rough surfaces with the root‐mean‐square (RMS) 
+surface roughness  values of 1.36 nm, 1.60 nm and 1.32 nm, 
+respectively.  It is observed  that the surface roughness  was 
+obviously  decreased  with RMS values of 1.20 nm, 1.08 nm and 
+1.09 nm, respectively.  For PBDT‐S1:PC 70BM and PBDT‐O1:PC 70BM films with 0.5% DIO, fibrillar features were observed  (Fig. S8), 
+indicating  well formed interpenetrating  networks  in the active 
+layers, which would facilitate the charge carrier transport.  As a 
+result, solar cells based on PBDT‐S1 and PBDT‐Se1 showed better 
+photovoltaic  performance  than PBDT‐O1. 
+Conclusions  
+In summary,  we synthesized  three wide‐bandgap BDT‐based 
+copolymers,  in which different heteroatom  substituents  such as 
+oxygen, sulphur and selenium was incorporated  into the acceptor 
+units. With increasing  the size of heteroatom,  PBDT‐Se1 exhibited  
+red‐shifted absorption  spectrum  and higher crystallinity  than 
+PBDT‐O1 and PBDT‐S1. We noticed that PBDT‐S1 possessed  
+deeper HOMO energy levels than PBDT‐O1‐based polymers  and 
+PBDT‐Se1‐based polymers,  which can yield a higher Voc. As a result, 
+solar cells based on PBDT‐S1 showed a high PCE of 9.0%, with a 
+high Voc of 0.90 V. Compared  to PBDT‐S1, PBDT‐Se1‐based solar 
+cells showed a moderate  PCE of 8.3%, with a Voc of 0.85 V.  PBDT‐
+O1‐based solar cells showed a relatively lower PCE of 5.2% and a 
+Voc of 0.86 V. The results indicate that the acceptor unit containing  
+different chalcogen  atoms strongly influence  the performance  of 
+conjugated  polymers.  Compared  to PBDT‐O1 and PBDT‐Se1, PBDT‐
+S1 is an excellent wide bandgap polymer donor for the fabrication  
+of high‐performance  solar cells. 
+ Active layer  DIO  Voc (V)  Jsc (mA/cm2)  FF (%)  PCEa (%)  PCEmax (%)
+PBDT‐O1:PC 70BM 
+PBDT‐ST1:PC 70BM 
+PBDT‐Se1:PC 70BM 0% 
+0.5% 
+1% 
+0% 
+0.5% 
+1% 
+0% 
+0.5% 
+1% 0.88 ± 0.01 
+0.86 ± 0.01 
+0.85 ± 0.01 
+0.92 ± 0.01 
+0.90 ± 0.01 
+0.86 ± 0.01 
+0.87 ± 0.01 
+0.85 ± 0.01 
+0.85 ± 0.01 5.3 ± 0.1 
+9.3 ± 0.1 
+7.6 ± 0.3 
+7.5 ± 0.2 
+13.4 ± 0.3 
+12.5 ± 0.2 
+10.3 ± 0.5 
+12.9 ± 0.2 
+12.6 ± 0.2 39.1 ± 0.7 
+63.3 ± 0.7 
+53.5. ± 0.7 
+36.5 ± 0.2 
+74.2 ± 0.5 
+69.9 ± 0.7 
+51.4 ± 0.5 
+73.6 ± 1.1 
+71.3 ± 1.5 1.8 ± 0.1 
+5.1 ± 0.1 
+3.4 ± 0.1 
+2.5 ± 0.1 
+8.9 ± 0.2 
+7.5 ± 0.2 
+4.6 ± 0.1 
+8.1 ± 0.1 
+7.7 ± 0.2 1.9 
+5.2 
+3.6 
+2.6 
+9.0 
+7.8 
+4.6 
+8.3 
+7.9 
+aThe average PCE value was calculated  from 10 devices for each condition.  
+  
+Page 5 of 9 Journal of Materials Chemistry C
+Journal of Materials Chemistry C Accepted Manuscript 
+Published on 03 September 2016. Downloaded by Cornell University Library on 05/09/2016 07:39:34. 
+View Article Online
+DOI: 10.1039/C6TC02915A
+Journal Name ARTICLE 
+This journal is © The Royal Society of Chemistry  20xx  J. Name ., 2013, 00, 1‐3 | 6 Please do not adjust margins 
+Please do not adjust margins Experiment  
+Materials  
+All chemical reagents and solvents were purchased  from 
+commercial  suppliers and used without further purification.  
+Tetrahydrofuran  (THF) was freshly distilled from sodium/ 
+benzophenoneketyl  prior to use. All reactions  were performed  
+under a nitrogen atmosphere.  Benzo[1,2 ‐b:3,4‐b]dithiophene  (BDT) 
+and  1,3‐Bis(5‐bromothiophen ‐2‐yl)‐5,7‐bis(2‐ethylhexyl) ‐ 
+benzo[1,2 ‐c:4,5‐c′]dithiophene ‐4,8‐dione (S1) were prepared 
+according  to the reported methods.24 
+Instrumentation  
+1H and 13C NMR spectra were measured  on a Bruker AVANCE 
+400 MHz spectrometer  using CDCl 3 as the solvent. TGA 
+measurements  were performed  on a Perkin‐Elmer Pyris 1 
+thermogravimetric  analyzer. UV‐vis spectra were measured  on 
+SHIMADZU  UV‐2600 spectrophotometer  at room temperature.  
+Cyclic voltammograms  (CVs) were recorded on a computer ‐
+controlled  CHI‐660E electrochemical  workstation  in a conventional  
+three‐electrode  cell with a Pt button as working electrode  of 2 mm 
+in diameter,  a Pt wire as counter electrode,  and a Ag/Ag+ 
+electrode  as reference  electrode.  Reduction  CV of the molecule 
+was carried out in CH2Cl2 containing  tetra‐n‐butylammonium  
+hexaliuorophosphate  (Bu 4NPF 6) (0.1M) as a supporting  electrolyte.  
+The energy levels were calculated  using the ferrocene  (EFOC) 
+value of 4.8 eV as the standard.  Theoretical  calculations  using DFT 
+were performed  using the Gaussian03  package at the B3LYP level 
+of theory with a basis set of 6‐31G(d,p).  Atomic force microscopy  
+(AFM) images were obtained using a NanoMan  VS microscope  in 
+the tapping mode. 
+General procedure  for the preparation  of 2,5‐di(octan‐3‐
+yl)furan/thiophene/selenophene  (2a and 2c) 
+In a 250 mL nitrogen purged flask, n‐butyl lithium hextane 
+solution (2.5 M, 50 mL, 125 mmol ) was added into a solution of 
+furan (1a) or selenophene  (1c) (50 mmol) in THF (80 mL) at 0 ℃ 
+and the mixture was warmed up to 50 ℃ and stirred for 2 hour. 
+After cooling down to room temperature,  3‐(bromomethyl)  
+heptane (28.9 g, 150 mmol ) was injected one potion and the 
+mixture was stirred overnight  at the 50 ℃ and then poured into 
+ice water. The mixture was extracted  by ethyl ether twice and the 
+combined  organic phase was concentrated  to obtain the raw 
+compound  2a or 2c. 
+2,5‐di(octan‐3‐yl)furan (2a) 
+Further purification  was carried out by distill to obtain pure 
+compound  2a as liquid (7.6 g, yield 52%).  1H NMR (CDCl 3, 
+400MHz),  δ (ppm): δ 5.83 (d, 2H), 2.51 (m, 4H), 1.60 (s, 2H), 1.43‐
+1.27 (br, 16H), 0.89‐0.84 (br, 12H). 13C NMR (CDCl 3, 100MHz),  δ 
+(ppm): 153.51, 106.12, 38.79, 32.74, 32.04, 29.03, 25.92, 23.05, 
+14.12, 10.88  
+2,5‐di(octan‐3‐yl)selenophene  (2c) Further purification  was carried out by distill to obtain pure 
+compound  2c as liquid (14.4 g, yield 81%).  1HNMR (CDCl 3, 
+400MHz),  δ(ppm): δ6.71 (s, 2H), 2.78 (d, 4H), 1.55 (s, 2H), 1.46‐
+1.33 (br, 16H), 0.93‐0.90 (br, 12H). 13C NMR (CDCl 3, 100MHz),  
+δ(ppm): 149.2, 126.6, 42.3, 37.1, 32.6, 29.1, 25.7, 23.3, 14.2, 11.0   
+General procedure  for the preparation  of 1,3‐dibromo‐5,7‐bis(2‐
+ethylhexyl) ‐4H,8H‐furan/selenophene[3',4':4,5]benzo[1,2 ‐
+c]thiophene ‐4,8‐dione (5a, 5b and 5c) 
+In a 100 mL nitrogen purged flask, oxalyl chloride (10 mL) and 
+one drop of N,N‐Dimethylformamide  (DMF) was injected into 
+compound  3 (2 g, 6.06 mmol) in toluene (30 mL) at room 
+temperature  and the mixture was warmed up to 65℃ and stirred 
+for 2 hour. The mixture was concentrated  to obtain the raw 
+compound  4. In a 100 mL flask, aluminium  trichloride  (3.57 g, 
+26.67 mmol) was slowly added into a solution of raw compound  4 
+and compound  2a or 2c (6.06 mmol) in anhydrous  
+dichloromethane  (50 mL) at 0 ℃ and stirred for 30 minutes. Then 
+the mixture was poured into ice water and extracted  by 
+dichloromethane  twice and the combined  organic phase was 
+concentrated  to obtain the raw compound  5a or 5c. 
+1,3‐dibromo‐5,7‐bis(2‐ethylhexyl) ‐4H,8H‐
+furan[3',4':4,5]benzo[1,2 ‐c]thiophene ‐4,8‐dione (5a) 
+Further purification  was carried out by a silica gel column 
+using dichloromethane/  petroleum  ether (1/6) eluent to obtain 
+pure compound  5a as pale yellow solid (0.51g, yield 14%). 1H NMR 
+(CDCl 3, 400MHz),  δ (ppm): δ 2.99 (d, 4H), 21.80 (t, 2H),  1.32‐1.19 
+(br, 16H), 0.85‐0.78 (br, 12H). 13C NMR (CDCl 3, 100MHz),  δ (ppm): 
+174.3, 160.8, 134.6, 118.4, 118.0, 37.8, 31.8, 30.9, 27.7, 25.1, 22.0, 
+13.0, 9.8   
+1,3‐dibromo‐5,7‐bis(2‐ethylhexyl) ‐4H,8H‐
+selenophene[3',4':4,5]benzo[1,2 ‐c]thiophene ‐4,8‐dione (5c) 
+ Further purification  was carried out by a silica gel column 
+using dichloromethane/  petroleum  ether (1/6) eluent to obtain 
+pure compound  5c as pale yellow solid (0.7 g, yield 18%). 1HNMR 
+(CDCl 3, 400MHz),  δ(ppm): δ3.45 (s, 4H), 1.67 (s, 2H), 1.38‐1.30 (br, 
+16H), 1.13‐0.76 (br, 12H). 13C NMR (CDCl 3, 100MHz),  δ (ppm): 
+176.2, 166.1, 135.2, 134.7, 119.3, 43.0, 36.9, 33.0, 29.0, 26.3, 23.1, 
+14.2, 11.1 
+General procedure  for the preparation  of 5,7‐bis(2‐
+ethylhexyl) ‐1,3‐di(thiophen ‐2‐yl)‐4H,8H‐furan/selenophene  
+[3',4':4,5]benzo[1,2 ‐c]thiophene ‐4,8‐dione (6a and 6c) 
+In a 100 mL argon purged flask, compound  5a or 5c (1 mmol) 
+was added into a solution of trimethyl(thiophen ‐2‐yl)stannane  
+(1.12 g, 3 mmol) in toluene (30 mL) at room temperature.  When 
+the flask was purged by argon for 5 minutes, 115 mg of Pd(PPh 3)4 
+was added as catalyst, and then the mixture was purged by argon 
+for another 15 minutes. The reactant was heated to reflux 
+overnight.  Then the mixture was concentrated  to obtain the raw 
+compound  6a or 6c.  Page 6 of 9 Journal of Materials Chemistry C
+Journal of Materials Chemistry C Accepted Manuscript 
+Published on 03 September 2016. Downloaded by Cornell University Library on 05/09/2016 07:39:34. 
+View Article Online
+DOI: 10.1039/C6TC02915A
+Journal Name ARTICLE 
+This journal is © The Royal Society of Chemistry  20xx  J. Name ., 2013, 00, 1‐3 | 7 Please do not adjust margins 
+Please do not adjust margins 5,7‐bis(2‐ethylhexyl) ‐1,3‐di(thiophen ‐2‐yl)‐4H,8H‐
+furan[3',4':4,5]benzo[1,2 ‐c]thiophene ‐4,8‐dione (6a) 
+Further purification  was carried out by a silica gel column 
+using dichloromethane/  petroleum  ether (1/6) eluent to obtain 
+pure compound  6a as orange solid (0.37g, yield 62%). 1H NMR 
+(CDCl 3, 400MHz),  δ (ppm): δ 7.58 (m, 2H), 7.41 (d, 2H), 7.02 (m, 
+2H), 2.99 (t, 4H), 1.78 (t, 2H), 1.29‐1.18 (br, 16H), 0.84‐0.80 (br, 
+12H). 13C NMR (CDCl 3, 100MHz),  δ (ppm): 176.4, 159.7, 141.6, 
+132.5, 132.2, 129.6, 128.2, 126.2, 118.2, 37.8, 31.9, 30.6, 27.8, 
+25.2, 22.0, 13.1, 9.9  
+5,7‐bis(2‐ethylhexyl) ‐1,3‐di(thiophen ‐2‐yl)‐4H,8H‐
+selenophene[3',4':4,5]benzo[1,2 ‐c]thiophene ‐4,8‐dione (6c) 
+Further purification  was carried out by a silica gel column 
+using dichloromethane/  petroleum  ether (1/6) eluent to obtain 
+pure compound  6c as orange solid (0.52 g, yield 79%). 1HNMR 
+(CDCl 3, 400MHz),  δ(ppm): δ7.72 (d, 2H), 7.48 (d, 2H), 7.11 (d, 2H), 
+3.44 (t, 4H), 1.65 (m, 2H), 1.45‐1.26 (br, 16H), 0.95‐0.89 (br, 
+12H).13C NMR (CDCl 3, 100MHz),  δ(ppm): 178.5, 164.1, 142.2, 135.6, 
+133.7, 132.7, 130.5, 129.3, 127.3, 43.0, 36.6, 33.1, 29.1, 26.3, 23.2, 
+14.3, 11.1 
+General procedure  for the preparation  of 1,3‐bis(5‐
+bromothiophen ‐2‐yl)‐5,7‐bis(2‐ethylhexyl) ‐4H,8H‐
+furan/selenophene[3',4':4,5]benzo[1,2 ‐c]thiophene ‐4,8‐dione 
+(O1 and Se1). 
+In a 50 mL flask, N‐bromosuccinimide  (NBS) (0.36 g, 2mmol) 
+was slowly added into a solution of compound  6a or 6c (1 mmol) 
+in chloroform  (20 mL) at room temperature  and stirred for 2 hours 
+and then poured into ice water. The mixture was extracted  by 
+dichloromethane  twice and the combined  organic phase was 
+concentrated  to obtain the raw compound  O1 or Se1.  
+1,3‐bis(5‐bromothiophen ‐2‐yl)‐5,7‐bis(2‐ethylhexyl) ‐4H,8H‐
+furan[3',4':4,5]benzo[1,2 ‐c]thiophene ‐4,8‐dione (O1). 
+Further purification  was carried out by a silica gel column 
+using dichloromethane/  petroleum  ether (1/10) eluent to obtain 
+pure compound  O1 as orange solid (0.59 g, yield 79%).1H NMR 
+(CDCl 3, 400MHz),  δ (ppm): δ 7.41 (b, 2H), 7.05 (b, 2H), 3.07 (b, 4H), 
+1.86 (t, 2H), 1.37‐1.26 (br, 16H), 0.93‐0.89 (br, 12H).  13C NMR 
+(CDCl 3, 100MHz),  δ (ppm): 176.4, 160.2, 140.5, 133.5, 132.0, 129.5, 
+128.8, 117.9, 116.9, 37.9, 31.9, 30.7, 27.8, 25.2, 22.0, 13.1, 9.9 
+1,3‐bis(5‐bromothiophen ‐2‐yl)‐5,7‐bis(2‐ethylhexyl) ‐4H,8H‐
+selenophene[3',4':4,5]benzo[1,2 ‐c]thiophene ‐4,8‐dione (Se1). 
+Further purification  was carried out by a silica gel column 
+using dichloromethane/  petroleum  ether (1/10) eluent to obtain 
+pure compound  Se1 as orange solid (0.62 g, yield 75.6%).1HNMR 
+(CDCl 3, 400MHz),  δ(ppm): δ7.39 (d, 2H), 7.03 (d, 2H), 3.42 (m, 4H), 
+1.68 (d, 2H), 1.45‐1.26 (br, 16H), 0.96‐0.89 (br, 12H). 13CNMR 
+(CDCl 3, 100MHz),  δ(ppm): 178.2, 164.7, 141.3, 135.1, 134.9, 132.0, 
+130.3, 129.8, 118.2, 42.9, 36.7, 33.2, 29.2, 26.4, 23.2, 14.3, 11.1 General method of polymerization  by Stille coupling reaction for 
+the polymers  (PBDT‐O1, PBDT‐S1 and PBDT‐Se1).  
+The compound  7 (0.15 mmol) and the monomer  of O1, S1 or 
+Se1 (0.15 mmol) were mixed in 10 ml of toluene. When the flask 
+was purged by argon for 5 minutes, 8 mg of Pd(PPh3)4  was added 
+as catalyst, and then the mixture was purged by argon for another 
+5 minutes. The reactant was heated to reflux for 8 hours. When 
+the reactant was cooled to room temperature,  the polymer was 
+precipitated  by addition of 100 ml methanol,  and then filtered 
+through a Soxhlet thimble, which was then subjected  to Soxhlet 
+extraction  with methanol,  hexane, and chloroform.  The 
+corresponding  polymer was recovered  as solid powder from the 
+chloroform  fraction by precipitation  from methanol.   
+Polymerization  of PBDT‐O1 
+After the polymers  were dried under vacuum, the yields and 
+molecular  weight are as follows: PBDTS‐Se1: Yield: 79%. Elements  
+analysis: cal: C, 66.28; H, 6.50; found: C, 65.03; H, 6.49. 
+Synthesis  of PBDT‐O1 and PBDT‐S1 
+PBDT‐O1 and PBDT‐S1 were synthesized  by using the same means 
+as for PBDT‐Se1. 
+PBDT‐O1: yield: 70%, Elements  analysis: cal: C, 69.86; H, 6.85; 
+found: C, 67.21; H, 6.74. 
+PBDT‐S1: yield: 81%, Elements  analysis: cal: C, 68.9; H, 6.76; found: 
+C, 67.74; H, 6.72. 
+Fabrication  and characterization  
+The solar cell devices were fabricated  with a structure of 
+ITO/PEDOT:PSS/active  layer:PC 70BM/Ca/Al.  The ITO glass 
+substrates  were cleaned with detergent,  ultrasonicated  in water, 
+acetone, and isopropyl alcohol for 15 mins each and dried in an 
+oven overnight.  PEDOT:PSS  (Heraeus Clevios P VP A 4083) was 
+spin‐coated at 4000rpm onto the ITO glass, and baked at 150°C 
+for 10mins in air. After substrates  being transferred  into nitrogen‐
+filled glovebox,  a blend solution of polymer:PC 70BM with different 
+ratio and DIO concentration  was spin‐coated on PEDOT:PSS  layer. 
+Then a thin layer of Ca (10 nm) and Al layer (100 nm) were 
+sequentially  deposited  at the vacuum condition  of 5×10‐5 Pa. The 
+active area is 4.5 mm2. Current density‐voltage (J‐V) characteristics  
+were measured  using a Keithley 2400 Source Measure Unit under 
+an Air Mass 1.5 Global (AM 1.5 G) solar simulator  (Class AAA solar 
+simulator,  Model 94063A, Oriel) with an irradiation  intensity of 
+100 mW cm‐2. The intensity of the solar simulator  was measured  
+by a calibrated  reference  solar cell and a readout meter (Model 
+91150V, Newport).  IPCE spectra were measured  by using a QEX10 
+Solar Cell IPCE measurement  system (PV measurements,  Inc.). 
+Acknowledgements  
+This work was financially  supported  by the National Natural 
+Science Foundation  of China (NSFC) (No. 51473009,  
+21674007,  51273203,  51273203,  51261160496),  the Page 7 of 9 Journal of Materials Chemistry C
+Journal of Materials Chemistry C Accepted Manuscript 
+Published on 03 September 2016. Downloaded by Cornell University Library on 05/09/2016 07:39:34. 
+View Article Online
+DOI: 10.1039/C6TC02915A
+Journal Name ARTICLE 
+This journal is © The Royal Society of Chemistry  20xx  J. Name ., 2013, 00, 1‐3 | 8 Please do not adjust margins 
+Please do not adjust margins International  Science & Technology  Cooperation  Program of 
+China (No. 2014DFA52820),  and the 111 project (B14009).  
+Notes and references  
+1  Y. F. Li, Acc. Chem. Res., 2012, 45, 723. 
+2  S. H. Park, A. Roy, S. Beaupre,  S.Cho, N. Coates, J. S. Moon, 
+D. Moses, M. Leclere, K. Lee and A. J. Heeger, Nat. 
+Photonics ,, 2009, 3, 297. 
+3 J. S. Wu, S.W. Cheng, Y. J. Cheng and C. S. Hsu, Chem. Soc. 
+Rev., 2015 , 44 ,1113. 
+4 Y. J. Cheng, S. H. Yang and C. S. Hsu, Chem, Rev., 2009, 109, 
+5868. 
+5 K. A. Mazzio and C. K. Luscombe,  Chem. Soc. Rev., 2015, 44, 
+78. 
+6 G. Yu, J. Gao, J. C. Hummelen,  F. Wudl, A. J. Heeger, Sci., 
+1995, 270, 1789. 
+7 S. H. Liao, H. J. Jhuo,  P. N. Yeh, Y. S. Cheng, Y. L. Li, Y. H. Lee, 
+S. Sharma and S. A. Chen, Sci. Rep., 2014, 4, 6813 
+8 X. P. Xu, K. Feng, K. Li and Q. Peng, J. Mater. Chem. A, 2015, 
+3, 23149. 
+9 P. Shen, H. J. Bin, L. X. Chen, Z. G. Zhang, Y. F. Li, Polymer , 
+2015, 79, 119. 
+10 J. Warnan, C. Cabanetos,  R. Bude, A. E. Labban, L. Li and P. 
+M. Beaujuge,  Chem. Mater ., 2014, 26, 2829. 
+11 S. Liu, P. You, J. Li, C. S. Lee, B. S. Ong, C. Surya and F. Yan, 
+Energy Environ. Sci.,2015, 8, 1463. 
+12 Q. Peng, X. J. Liu, D. Su, G. W. Fu, J. Xu and L. M. Dai, Adv. 
+Mater. , 2011, 23, 4554. 
+13 L. Ye, S. Zhang and J. Hou, Acc. Chem. Res., 2014, 47, 1595. 
+14 L. Lu and L. Yu, Adv. Mater ., 2014, 26, 4413. 
+15 C. V. Kumar, L. Cabau, A. Viterisi, S. Biswas, G. D. Sharma 
+and E. Palomares,  J. Phys. Chem. C, 2015, 119, 20871.  
+16 S. Nishinaga,  H. Mori and Y. Nishihara,  Macromolecules , 
+2015, 48, 2875. 
+17 J. S. Wu, S. W. Cheng, Y. J. Cheng and C. S. Hsu, Chem. Soc. 
+Rev., 2015, 44, 1113. 
+18 Z. G. Zhang, Y. F. Li, Sci. China Chem. , 2015, 58, 192‐209. 
+19 M. J. Guo, B. Z. Nan, Chem. Mater. , 2014, 26, 604‐615. 
+20 X. X. Pan, L. J. Huo, Chin. J. Org. Chem. , 2016, 36, 687‐699. 
+21 L. J. Huo, S. Q. Zhang, H. Y. Chen and Y. Yang, Angew. Chem. 
+Int. Ed., 2010, 49, 1500. 
+22 M. J. Zhang, Y. Gu, X. Guo, F. Liu, S. Q. Zhang, L. J. Huo, T. P. 
+Russell and J. H. Hou, Adv.Mater. , 2013, 25, 4944. 
+23 L. Ye, X. C. Jiao, H. Zhang, S. S. Li, H. F. Yao, H. Ade and J. H. 
+Hou, Macromolecules , 2015, 48, 7156. 
+24 Y. Liu, F. Wu, B. Zhao and P. Shen, European  Polymer 
+Journal , 2016, 74, 180. 
+25 L. J. Huo, T. Liu, B. B. Fan, Z. Y. Zhao, X. B. Sun, D. H. Wei, M. 
+M. Yu, Y. Q. Liu and Y. M. Sun, Adv. Mater. , 2015, 27, 6969. 
+26 D. Sun, D. Meng, Y. H. Cai, B. B. Fan, Y. Li, W. Jiang, L. J. Huo, 
+Y. M. Sun and Z. H. Wang, J. Am. Chem. Soc., 2015, 137, 
+11156. 
+27 L. J. Huo, T. Liu, X. B. Sun, Y. H. Cai, A. J. Heeger, Y. M. Sun, 
+Adv. Mater , 2015, 27, 2938. 
+28 M. Jeffries‐EL, B. M. Kobilka and B. J. Hale, Macromolecule s, 
+2014, 47, 7253. 29 A. Najari, S. Beaupre,  N. Allard, M. Ouattara,  J. Pouliot, P. 
+Charest, S. Besner, M. Simoneau,  M. Leclerc, Adv. Energy 
+Mater , 2015, 150, 1213. 
+30 J. M. Jiang, P. Raghunath,  Y. C. Lin, H. K. Lin, C. L. Ko, Y. W. 
+Su, M. C. Lin and K. H. Wei, Polymer , 2015, 79, 262. 
+31 L. J. Huo, T. Liu, X. B. Sun, Y. H. Cai, A. J. Heeger, Y. M. Sun, 
+Adv. Mater , 2015, 27, 2938. 
+32 C. Cui, W. Y. Wong, Y. Li, Energy Environ. Sci., 2014, 7, 2276. 
+33 T. Liu, D. Meng, Y. H. Cai, X. B. Sun, Y. Li, L. J. Huo, F. Liu, Z. 
+H. Wang, T. P. Russell and Y. M. Sun, Adv. Sci., 2016, 
+1600117.  
+34 J. B. You, L.T. Dou, Z. R. Hong, G. Li, Y. Yang, Prog. Polym. 
+Sci., 2013, 38, 1909. 
+ 
+ Page 8 of 9 Journal of Materials Chemistry C
+Journal of Materials Chemistry C Accepted Manuscript 
+Published on 03 September 2016. Downloaded by Cornell University Library on 05/09/2016 07:39:34. 
+View Article Online
+DOI: 10.1039/C6TC02915A
+ 
+ToC figure 
+ 
+ 
+ 
+ 
+ 
+ 
+ Page 9 of 9 Journal of Materials Chemistry C
+Journal of Materials Chemistry C Accepted Manuscript 
+Published on 03 September 2016. Downloaded by Cornell University Library on 05/09/2016 07:39:34. 
+View Article Online
+DOI: 10.1039/C6TC02915A

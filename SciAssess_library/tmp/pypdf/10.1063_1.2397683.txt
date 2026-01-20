@@ -1,0 +1,882 @@
+Solubility of KF and NaCl in water by molecular simulation
+E. Sanz and C. Vega 
+ 
+Citation: The Journal of Chemical Physics 126, 014507 (2007); doi: 10.1063/1.2397683 
+View online: http://dx.doi.org/10.1063/1.2397683 
+View Table of Contents: http://scitation.aip.org/content/aip/journal/jcp/126/1?ver=pdfcov 
+Published by the AIP Publishing 
+ 
+Articles you may be interested in 
+Temperature-dependent solubilities and mean ionic activity coefficients of alkali halides in water from molecular
+dynamics simulations 
+J. Chem. Phys. 143, 044505 (2015); 10.1063/1.4926840 
+ 
+Molecular dynamics study of salt–solution interface: Solubility and surface charge of salt in water 
+J. Chem. Phys. 140, 144705 (2014); 10.1063/1.4870417 
+ 
+Solubility of NaCl in water by molecular simulation revisited 
+J. Chem. Phys. 136, 244508 (2012); 10.1063/1.4728163 
+ 
+Calculation of the melting point of NaCl by molecular simulation 
+J. Chem. Phys. 118, 728 (2003); 10.1063/1.1522375 
+ 
+Solubility of KF in water by molecular dynamics using the Kirkwood integration method 
+J. Chem. Phys. 117, 4947 (2002); 10.1063/1.1498820 
+ 
+ 
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+Solubility of KF and NaCl in water by molecular simulation
+E. Sanza/H20850and C. Vegab/H20850
+Departamento de Química Física, Facultad de Ciencias Químicas, Universidad Complutense,
+28040 Madrid, Spain
+/H20849Received 30 June 2006; accepted 23 October 2006; published online 4 January 2007 /H20850
+The solubility of two ionic salts, namely, KF and NaCl, in water has been calculated by Monte Carlo
+molecular simulation. Water has been modeled with the extended simple point charge model /H20849SPC/
+E/H20850, ions with the Tosi-Fumi model and the interaction between water and ions with the Smith-Dang
+model. The chemical potential of the solute in the solution has been computed as the derivative ofthe total free energy with respect to the number of solute particles. The chemical potential of thesolute in the solid phase has been calculated by thermodynamic integration to an Einstein crystal.The solubility of the salt has been calculated as the concentration at which the chemical potential ofthe salt in the solution becomes identical to that of the pure solid. The methodology used in thiswork has been tested by reproducing the results for the solubility of KF determined previously byFerrario et al. /H20851J. Chem. Phys. 117, 4947 /H208492002 /H20850/H20852. For KF, it was found that the solubility of the
+model is only in qualitative agreement with experiment. The variation of the solubility withtemperature for KF has also been studied. For NaCl, the potential model used predicts a solubilityin good agreement with the experimental value. The same is true for the hydration chemicalpotential at inﬁnite dilution. Given the practical importance of solutions of NaCl in water the modelused in this work, whereas simple, can be of interest for future studies. © 2007 American Institute
+of Physics ./H20851DOI: 10.1063/1.2397683 /H20852
+I. INTRODUCTION
+The knowledge of the physical and chemical properties
+of ionic solutions is of great interest from a geological andbiological perspective.
+1Whereas experimental studies pro-
+vide useful macroscopic information, molecular simulationcan offer a microscopical picture of the solution. There are anumber of simulation studies of ionic salts. The majority ofthem deal with the determination of the properties of thepure solution.
+2–11However, the possible phase transitions of
+the mixture are also of interest, especially when the solutionis in contact with a solid phase. When the pressure is ﬁxed,the phase diagram of water-salt solutions present, at low tem-peratures, a eutectic point.
+12In the eutectic point, two coex-
+istence lines meet. The ﬁrst one determines the equilibriumcomposition of the solution when in contact with pure ice.This line is the branch of interest when studying colligative
+properties of water /H20849i.e., the depression of the freezing point
+of water by the addition of salt /H20850. There is an increasing in-
+terest in studying the equilibrium between ice and saltsolutions.
+13,14It is obvious that to study colligative properties
+from simulation, knowledge of the melting point of ice forthe used water model is needed. In the last two years, wehave established the melting point of a number of watermodels
+15–18so that one may anticipate that the determination
+of the depression of the melting point in salt solutions will bean active area of research in the future. The second coexist-ence line that emerges from the eutectic point determines thesolubility of the pure salt in water. It is striking to realize thatthere is only one previous paper estimating the solubility of a
+pure salt in water by computer simulation. The seminal workof Ferrario et al.
+19illustrates that it is possible to determine
+the solubility of ionic salts by computer simulation. Obvi-ously, the knowledge of the solubility of a certain model ofsalt in water is needed before performing kinetics studies ofthe crystallization of the solute in water
+20,21or of the disso-
+lution of the salt.22,23In all these studies, it would have been
+convenient—or even necessary—to know the solubility andthe degree of saturation of the model selected; mainly if crys-tallization in a supersaturated solution is studied.
+20,21The
+assumption that the solubility of the model is the same asthat of the real salt is not necessarily true.
+19
+In the present work we calculate, from computer simu-
+lation, the solubility of KF and NaCl in water. The choice ofthese two salts is motivated by several reasons. Since theonly solubility determined previously is that of KF it seemsobvious to test the programs and methodology used in thiswork by comparing with the only previously published re-sult. The choice of NaCl as the second salt to be studied ismotivated by the practical interest of studying water solu-tions of sodium chloride. The potential model used in thiswork for KF and NaCl is of the same type. Water is de-scribed by the extended simple point charge /H20849SPC/E /H20850model,
+the ion-ion interactions are described by the Tosi-Fumipotential,
+24and water-ion interactions are described by the
+Smith-Dang model.25–28The choice of this type of potential
+can be explained by the fact that we did not want to use adifferent type of force ﬁeld for NaCl in water than that usedfor KF in water. Moreover, since Ferrario et al.
+19used these
+kinds of interactions for the KF system, we basically followtheir approach.a/H20850Electronic mail: eduardo@ender.quim.ucm.es
+b/H20850Electronic mail: cvega@quim.ucm.esTHE JOURNAL OF CHEMICAL PHYSICS 126, 014507 /H208492007 /H20850
+0021-9606/2007/126 /H208491/H20850/014507/13/$23.00 © 2007 American Institute of Physics 126 , 014507-1
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+The solubility of a certain salt in a given solvent is
+reached when its chemical potential in solution equals thechemical potential of the solid. The Einstein crystal methodproposed by Frenkel and Ladd
+29has become a standard pro -
+cedure to compute the chemical potential of solidsnumerically.
+15,30The chemical potential of ions in solution
+has been determined in a number of simulation studies.31–37
+In most of the cases, the chemical potential at inﬁnite dilu-
+tion was obtained by computing the free energy differencebetween the solvent with an ionic pair and the pure solvent.Nevertheless, there is not a great consensus yet in the proce-dure to be followed in these calculations. Some authorschoose to insert simultaneously the ionic pair in order topreserve the system electroneutrality,
+32while others prefer to
+avoid the interaction between the ions by inserting them
+separately.37Among the last ones, some utilize a neutralizing
+uniform background to keep the system electroneutral37,38
+and some others do not explicitly mention to have done any-
+thing in this respect.31,33Besides, on some occasions, a ﬁnite
+size correction is applied to the calculations,37while some
+other times it is not.33
+Extending these techniques to concentrated solutions,
+Ferrario and co-workers calculated the solubility of KF inwater.
+19In their work, the chemical potential of KF in solu -
+tion was calculated at different concentrations as the sum ofthe contributions of K
++and F−, computed separately by
+means of thermodynamic integration between the solutionand the solution with an extra ion. They made use of a ho-mogeneous neutralizing background in order to compensatethe charge of the extra ion that is inserted in the solution. Inthis work we present a new methodology to compute thechemical potential of the salt in the solution. The Gibbs freeenergy of the whole solution is computed for several saltconcentrations keeping constant the number of water mol-ecules. This is done by performing thermodynamic integra-tion and transforming the solution /H20849solvent and solution /H20850into
+a pure Lennard-Jones /H20849LJ/H20850ﬂuid. Electroneutrality is pre-
+served when doing this thermodynamic integration. Once thetotal Gibbs free energy of the solution is known, then thesolute chemical potential is obtained simply by determiningthe slope of the Gibbs free energy versus the number of ionicpairs in solution /H20849at constant number of solvent molecules /H20850.
+The aim of this work, on the one hand, is to test the
+accuracy of the selected potential model in predicting thesolubility of the NaCl. It is not necessarily true that theSPC/E and the Tosi-Fumi models, which describe fairly wellwater and alkali halides, respectively, are also good models
+to simulate salt aqueous solutions. On the other hand, thevalue of the maximum solubility of the NaCl solution modelcan be of great interest for many computational studies, forinstance, in the analysis of the crystallization of NaCl in thesupersaturated solution.
+20Furthermore, with this work we
+establish a general methodology for the calculation of solute
+chemical potential and solubility.
+The article is organized as follows. In Sec. II, the model
+selected to simulate ionic aqueous solutions is described. InSec. III, simulation details and the method to compute thefree energy of the solid phase and of the solution will bedescribed. In Sec. IV the results of this work will be pre-
+sented, and in Sec. V the main conclusions of this work willbe discussed.
+II. MODEL POTENTIAL
+To study the solubility of an ionic salt in water, a model
+for the interactions between the ions, a model of water and amodel for the interaction between the ions and water areneeded. In this work we will use the SPC/E model of waterproposed by Berendsen and co-workers.
+39Although SPC/E
+model is not able to mimic real water perfectly /H20849no model
+actually does /H20850, we have decided to use the same model as
+Ferrario and co-workers in order to compare our results withtheirs for the KF solutions. In this model the O–H bonddistance is set t o 1 Å and the H–O–H bond angle adopts the
+tetrahedral value. A positive partial charge /H20849with a value of
+0.4238 e/H20850is located on each of the hydrogen atoms and a
+negative charge is located on the oxygen. Besides the Cou-lombic interaction between the charges of two water mol-ecules, an additional LJ interaction exists between the oxy-gen atoms. The interaction between two water molecules isgiven by
+u
+H2O-H2O=4/H9255O-O/H20875/H20873/H9268O-O
+rOO/H2087412
+−/H20873/H9268O-O
+rOO/H208746/H20876
++/H20858
+l=13
+/H20858
+m=13qlqm
+4/H9266/H9255orlm, /H208491/H20850
+where landmindex the point charges qof each molecule
+and O makes reference to the oxygen. The values of /H9268O-O
+=3.1656 Å and /H9255O-O/k=78.2 K are used in the SPC/E poten-
+tial. The interaction between ions is given by the Born-Mayer-Huggins-Tosi-Fumi potential
+24,40–42:
+uij=Aije−rij//H9267ij−Cij
+rij6−Dij
+rij8+qiqj
+4/H9266/H9255orij. /H208492/H20850
+The parameters Aij,/H9267ij,Cij, and Dijare given in Table I.
+Finally, the ion-water cross interaction /H20849i-H2O/H20850is given
+by a Lennard-Jones potential plus the electrostatic interaction
+between the point charges of the water molecule and the ion:
+ui-H2O=4/H9255i-O/H20875/H20873/H9268i-O
+riO/H2087412
+−/H20873/H9268i-O
+riO/H208746/H20876+qi/H20858
+m=13qm
+4/H9266/H9255orim.
+/H208493/H20850
+The Lennard-Jones parameters for the ion-water interaction
+are given in Table II. They were obtained by applying Lor-TABLE I. Parameters of the Born-Mayer-Huggins-Tosi-Fumi model for ion-
+ion interactions, as taken from Table I of Ref. 43.
+Salt Interaction Aij/H20849kJ/mol /H20850/H9267ij/H20849Å/H20850Cij/H20849kJ Å6/mol /H20850Dij/H20849kJ Å8/mol /H20850
+Na+-Na+40 870 0.317 101 48
+NaCl Na+-Cl−121 075 0.317 674 837
+Cl−-Cl−336 259 0.317 6986 14032
+K+-K+146 278 0.338 1463 1445
+KF K+-F−50 508 0.338 1174 1265
+F−-F−16 350 0.338 1120 1325014507-2 Sanz et al. J. Chem. Phys. 126 , 014507 /H208492007 /H20850
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+entz Berthelot rules to the LJ parameters of SPC/E water and
+to the LJ parameters proposed by Smith and Dang for theions.
+25–28The total potential energy is obtained by adding up
+all the pair interactions present in the system.
+The same combination of potential models has been used
+in some other computational studies of ionic aqueoussolutions
+19–22. The SPC/E properly describes many proper -
+ties of pure liquid water.39Unfortunately, it describes cor -
+rectly neither the phase diagram of water nor the meltingpoint.
+15Let us just mention that although SPC/E water may
+be successful in describing the solubility of certain salts, it
+will fail in describing the other coexistence line emergingfrom the eutectic point /H20849i.e., the freezing of ice from dilute
+salt solutions /H20850. This is so because the melting temperature of
+SPC/E pure water is 215 K, which is about 60 K below theexperimental value. The use of other models for solubilitystudies should be considered in the future. However, at thisstage it seems sufﬁcient to show that solubilities can be com-puted and that qualitative agreement with experimental re-sults can be achieved. For the ion-ion interaction, the use ofthe Born-Mayer-Huggins-Tosi-Fumi potential is easily justi-ﬁed. This model describes the solid phases reasonably well
+43
+and moreover, it has been shown recently30to describe cor -
+rectly the melting point of NaCl. This could guarantee agood estimate of the solid salt chemical potential, which isessential in predicting the solubility. Once two reasonablemodels are found for the pure substances, a good cross-interaction model is also needed to mimic the mixture. Smithand Dang potential /H20849as derived for ions in SPC/E water /H20850de-
+scribes fairly well the structure and dynamics of inﬁnitelydiluted solutions of NaCl.
+28We will study whether this com -
+bination of potentials is able to predict the solubility of NaCland KF in water.
+III. SIMULATION METHODOLOGY
+The determination of the solubility of a salt requires two
+types of simulations. First, NpT Monte Carlo /H20849MC /H20850simula-
+tions should be performed both for the solid phase and forthe water solution. Second, free energy calculations shouldbe performed for the salt in the solid phase and for the solu-tion /H20849at different concentrations of salt /H20850to determine the
+chemical potential. This is needed since the solubility of asalt in water is just the concentration at which the chemicalpotential of the salt in the water solution becomes identicalto the chemical potential of the salt in the solid:/H9262AXsolid=/H9262AXsolution, /H208494/H20850
+where AXrepresents a generic monovalent salt, which in our
+particular case is either NaCl or KF. Let us ﬁrst describe thedetails of the NpT simulations.
+A.NpT simulations
+Before performing free energy calculations, NpT Monte
+Carlo simulations were carried out in order to obtain anequilibrated conﬁguration of the solution and to determinethe average density of the system at a certain pressure, tem-perature, and in the case of the solution, composition.
+Let us denote by N
+Athe number of cations in a certain
+phase and NXas the number of anions. Obviously for an AX
+saltNAX=NA=NX. Let us denote as Nthe total number of
+particles of a certain phase. For the salt in the solid phaseN=N
+A+NX. For the water solution N=NH2O+NA+NX. In this
+work, the number of water molecules in the solution was
+ﬁxed to 270. We denote as /H9267the number density of particles
+in the solution per cubic Ångstrom /H20849i.e., N/Vwith the V
+expressed in Å3/H20850. The number of molecules of salt used, i.e.,
+NAX, ranged from 1 for the most dilute solution, to 280 for
+the most concentrated one. In this work the solubility at 1 barand 298 K of NaCl in water, and the solubility at 1 bar and320 K of KF in water will be determined. The conditionsselected for KF are identical to those used by Ferrarioet al. ,
+19so that it is possible to compare the results of this
+work with those published previously.
+Now we give some details on the simulations of the solid
+phases. Both, NaCl and KF present a NaCl-like structure inthe solid phase. The total number of ions used in the simu-lations of the solid phase was of N=512. The non-Coulombic
+part of the potential was truncated at 10 Å and long rangecorrections to the energy were added by assuming thatg/H20849r/H20850=1 beyond the cutoff. The Coulombic part of the poten-
+tial was treated by using Ewald sums.
+44The Coulombic part
+of the potential was truncated in the real space sum at 10 Å
+and the value of the screening constant /H9251was set to
+0.25 Å−1. The number of vectors used in the reciprocal space
+was of about 1000. Since the NaCl structure is cubic, isotro-picNpT simulations were performed for the solid phase.
+Typically, about 50 000 cycles were used for equilibrationand 50 000 cycles for obtaining the averages, where a cycleindicates a trial move per particle plus a trial volume change.
+The initial conﬁguration of the salt solution was obtained
+from an initial large system of SPC/E water molecules, byselecting randomly some water molecules and transformingthem into ions. Since the number of water molecules wasﬁxed to N
+H2O=270 in this work, the remaining water mol-
+ecules were deleted. Several NpT runs were then performed
+between 390 K and the temperature of interest to equilibratethe initial conﬁguration. Once the desired temperature wasobtained, then long NpT runs were performed. A Monte
+Carlo cycle consisted of a trial NVT move per particle plus
+an attempt of changing the system volume. In the case ofwater, rotational moves were also included. The maximumangle of rotation, the maximum modulus of the displacementvector, and the maximum change of volume were adjusted inthe equilibration stage in such way that the acceptance ofTABLE II. LJ parameters of the ion-water interaction. They were obtained
+by applying Lorentz-Berthelot rules to the LJ parameters of the SPC/Emodel of water /H20849Ref. 39/H20850and to the LJ models of the ions. The LJ param-
+eters of the ions are those proposed in Refs. 25and26for K
++and F−and
+from Refs. 27and28for Na+and Cl−.
+Interaction /H9268i-O/H20849Å/H20850 /H9255i-O/kB/H20849K/H20850
+K+-O 3.249 62.73
+F−-O 3.143 84.17
+Na+-O 2.758 71.52
+Cl−-O 3.783 62.73014507-3 Solubility of KF and NaCl in water J. Chem. Phys. 126 , 014507 /H208492007 /H20850
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+each kind of trial move was between 30% and 40%. The
+number of cycles used to equilibrate the solution was be-tween 10
+5for the most diluted solutions and 106for the most
+concentrated ones. The difference in equilibration length wasdue to the fact that, for high concentrations, the particles inthe system do not diffuse easily.
+7We considered that the
+system was equilibrated when the density and the internal
+energy ﬂuctuated around a mean value for more than 50 000MC cycles. A comparison of the mean value of the densityand the internal energy with molecular dynamics simulationsof other authors is also a good test to verify that our conﬁgu-rations are sufﬁciently equilibrated /H20849see discussion later in
+the text /H20850. In our simulations of the solutions, the non-
+Coulombic part of the potential was truncated a t 9 Å and tail
+corrections were added assuming g/H20849r/H20850=1 beyond the cutoff.
+Coulombic interactions were calculated with the Ewald sums
+technique.
+44The real space cutoff /H20849rc/H20850was set to 9 Å and the
+screening parameter in Fourier space to /H9251=0.29 Å-1. The
+number of vectors used in the reciprocal space was of about600.
+B. Free energy calculations
+Without any doubt, the determination of the chemical
+potential of the salt both in the solid and in the solutionrepresents the more difﬁcult part of the determination of thesolubility. Different methodologies will be used to determinethe chemical potential of the salt in the solid and in thesolution.
+The chemical potential of the salt in the crystal can be
+obtained from the Gibbs free energy of the crystal G
+solidas
+/H9262AXsolid=Gsolid//H20849N/2/H20850/H20849recall that Nis the total number of ions
+in the crystal, so that NAX=N/2/H20850. Since Gsolid=Asolid
++pVsolidand the volume Vsolidof the crystal at a certain tem-
+perature and pressure is known from the NpT simulations,
+the only problem is to compute the Helmholtz free energyA
+solid. The Helmholtz free energy of the crystal is calculated
+using the Einstein crystal method ﬁrst proposed by Frenkeland Ladd.
+29The Hamiltonian of the Einstein crystal is given
+by
+UEin=/H9011E/H20858
+i=1N
+/H20849r/H6023i−r/H6023io/H208502, /H208495/H20850
+where /H9011Eis the strength of the spring connecting each ion
+located in r/H6023ito the equilibrium lattice position r/H6023io.I nt h e
+Frenkel-Ladd method, a reversible path is generated connect-ing the Einstein crystal—for which the free energy can becomputed analytically—with the real crystal. This path isperformed in two steps. In the ﬁrst step harmonic springs areadded in addition to the pair potential. The pair potential inthis stage is given by
+U/H20849/H9261/H20850=U+/H9261U
+Ein, /H208496/H20850
+where Uis the energy of the crystal in a given conﬁguration.
+In the second step the free energy difference between thebare Einstein crystal /H20849with just springs and no interionic in-
+teractions /H20850and the system with the interaction given by
+U/H20849/H9261=1/H20850is computed by umbrella sampling /H20849see Refs. 45and
+46for details /H20850. It is possible to show that the Helmholtz freeenergy of the crystal is given by /H20849Refs. 45and46/H20850:
+A
+solid
+NkBT=−1
+Nln/H20875/H20873h
+/H208812/H9266mkBT/H20874−3N/H20873/H9266
+/H9252/H9011E/H208743/H20849N−1/H20850/2
+VsolidN−3/2/H20876
+−/H20885
+/H9261=0/H9261=1/H20883UEin
+NkBT/H20884
+N,V,T,/H9261d/H9261+Uo
+NkBT
+−1
+Nln/H20855exp /H20851−/H9252/H20849U−Uo/H20850/H20852/H20856Eins, /H208497/H20850
+where U0is the lattice energy of the crystal when the ions
+stand in their equilibrium lattice position, /H9252=1/ /H20849kBT/H20850and
+Vsolidis the total volume. The bracket with subindex “Eins”
+means that the conﬁgurations are obtained from simulationof an Einstein crystal, as given by Eq. /H208495/H20850. The bracket within
+the integral is the average of the spring energy /H20851Eq. /H208495/H20850/H20852
+evaluated over an ensemble interacting through the potentialgiven by Eq. /H208496/H20850for a certain value of /H9261. The center of mass
+of the Einstein crystal should be ﬁxed in the simulations. Werefer the reader to previous work for further details.
+45–47The
+integral of Eq. /H208497/H20850was evaluated by using about ten values of
+/H9261. For simplicity, we shall assume that the mass of the cation
+is identical to that of the anion and moreover that the value
+of thermal de Broglie length h//H208812/H9266mkBT=1 Å. Although
+these choices affect the value of the Helmholtz free energythey do not affect the coexistence properties as far as thesame choice is done for all phases. Notice also that thischoice of the thermal wavelength means that the volumeV
+solidin Eq. /H208497/H20850should be given in Å3and the constant /H9011Ein
+kT/Å2.
+Let us now describe the procedure used to compute the
+chemical potential of the salt in the solution. The chemicalpotential of the salt in solution is obtained from the relation
+/H9262AXsolution=/H20873/H11509Gsolution
+/H11509NAX/H20874
+T,p,NH2O, /H208498/H20850
+where Gsolution is the Gibbs free energy of the solution. In this
+work, we will use Eq. /H208498/H20850to compute the chemical potential
+of the salt in water. In fact, we shall compute the total Gibbsfree energy for several amounts of salt while keeping con-stant the number of water molecules /H20849i.e.,N
+H2O=270 /H20850. After
+that we will compute the derivative given by Eq. /H208498/H20850to ob-
+tain the chemical potential of the salt. All that is needed is aprocedure to compute the total Gibbs energy of the solution.For a certain composition, the Gibbs energy of the solutionG
+solution is given as
+Gsolution =Asolution +pVsolution . /H208499/H20850
+The term pVsolution is obtained from an NpT run for a certain
+pressure, temperature, and composition. Therefore, a methodto compute A
+solution is needed. The Helmholtz free energy of
+the solution can be split into a residual and an ideal part:A
+solution =Asolutionid+Asolutionres. A residual thermodynamic prop-
+erty is deﬁned as the difference between the actual value ofthe thermodynamic property in the system and that of anideal gas at the same temperature, volume, and composition .
+The ideal value of the Helmholtz free energy of the solutionis given as
+48014507-4 Sanz et al. J. Chem. Phys. 126 , 014507 /H208492007 /H20850
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+Asolutionid
+NkBT=xH2Oln/H20849/H9267H2O/H9261b,H2O3/H20850+xAln/H20849/H9267A/H9261b,A3/H20850
++xXln/H20849/H9267X/H9261b,X3/H20850−1 , /H2084910/H20850
+where it should be recalled that N=NH2O+NA+NXand the
+molar fraction of each component is xi,xi=Ni/N, whereas /H9267i
+stands for the number density of component i:/H9267i=Ni/V. For
+convenience, we shall set the de Broglie thermal wavelength/H9261
+bof all species to 1 Å. This choice implies that the number
+densities given in Eq. /H2084910/H20850should be given in number of
+particles per Å3. For this reason, in this work all number
+densities reported will be given as number of molecules perÅ
+3. The choice made here for the thermal wavelength is
+consistent with that used for the solid phase. Obviously, thevalue of the de Broglie wavelength depends on the mass ofthe particles and the temperature. However, since the goal ofthis article is to obtain phase equilibria and not absolute val-ues of the free energies, the value of 1 Å will be assigned toall particles. The phase equilibria are not affected by sucharbitrary assignment since the de Broglie wavelength, whicharises from the contribution of the momenta to the free en-ergy, appears in all phases, and therefore its contribution can-cels out when the phase equilibria is considered.
+A
+solutionreswas obtained by means of thermodynamic inte-
+gration in the NVT ensemble from the solution to a Lennard-
+Jones reference ﬂuid /H20849LJ,ref /H20850for which the residual free en-
+ergy is known.49In the thermodynamic path, both the
+molecules of water and the ions of the system are trans-
+formed into LJ particles. The thermodynamic path is gener-ated by using a coupling parameter /H9261:
+U/H20849/H9261/H20850=/H9261U
+LJ,ref+/H208491−/H9261/H20850U, /H2084911/H20850
+where /H9261varies from 0 to 1 along the integration path. The
+residual free energy of the solution is then obtained as
+Asolutionres=ALJ,refres+/H9004A=ALJ,refres+/H20885
+01
+/H20855U−ULJ,ref /H20856N,V,T,/H9261d/H9261.
+/H2084912/H20850
+The volume used in these NVT simulations is just the
+average volume of the system obtained in the NpT runs. The
+integrand is evaluated at several points between /H9261=0 and
+/H9261=1. We have evaluated the integrand at eight points of /H9261,
+distributed between 0 and 1 according to a Gaussian quadra-ture. Each of these NVT simulations consisted of 10 000
+cycles of equilibration plus 20 000 of averaging, in the caseof NaCl solutions, and of 20 000 plus 30 000 in the KF so-lution. The ﬁnal conﬁguration of the run for a certain valueof/H9261was used as the initial conﬁguration of the next run. In
+Fig.1the integrand is plotted as a function of /H9261for three
+different solutions of NaCl and for other three of KF. As canbe seen in the plot, the higher the salt content, the bigger thefree energy difference between the LJ ﬂuid and the solution.Notice also that there is no divergence of the integrand in theintegration limits. Such a divergence may appear when goingfor instance from a solution to an ideal gas, but it does notappear when going from the solution to the LJ referenceﬂuid. For the NaCl solution with 20 ionic pairs, the integrandwas computed in the forward /H20849increasing the value of /H9261/H20850andin the backward /H20849decreasing the value of /H9261/H20850directions. As
+can be seen in Fig. 1, no signiﬁcant differences were found
+in the integrand, although it was necessary to perform longerruns for small values of /H9261to equilibrate the system when the
+integration was done in the backward direction. To test theaccuracy of our integration method, we decided to computefor a few selected solutions the integral of Eq. /H2084912/H20850using 32
+values of /H9261instead of 8. We found that the integral was
+modiﬁed by an small amount of about 0.2 %. That means that
+our choice of eight values of /H9261to perform the integral is
+quite reasonable, since it provides accurate results and stillkeeps the computational effort within reasonable limits. Arough estimate of the effect on the solubility of numericaluncertainties in determining the integral of Eq. /H2084912/H20850yields an
+uncertainty in the solubility of about 10 %/H20849in the direction of
+decreasing the solubility of the salt /H20850. The residual free energy
+of the Lennard-Jones ﬂuid /H20849A
+LJ,refres/H20850was taken from the work
+of Johnson and co-workers.49In order to avoid phase transi -
+tions along the integration path, the choice of /H9255and/H9268of the
+reference LJ ﬂuid must be done with care. The value of theLennard-Jones parameters of the reference ﬂuid,
+/H9268refand/H9255ref,
+have been chosen in such way that the reference LJ system isa dense ﬂuid at the temperature and density at which theintegration is carried out. For NaCl and KF solutions, thevalue /H9255
+ref/kB=78.2 K was used /H20849i.e., the same as the oxygens
+in the SPC/E model /H20850. With this choice, the temperatures T
+=298 K and T=320 K correspond to a reduced temperatures
+FIG. 1. Top, integrand of the transformation of NaCl solutions at 298 K and
+KF solutions at 320 K into a Lennard-Jones ﬂuid. Bottom, integrand of thetransformation of the NaCl solution with 20 NaCl molecules into a Lennard-Jones ﬂuid. We show the comparison between the integration in the direc-tion solution-Lennard-Jones /H20849forward /H20850with the integration in the direction
+Lennard-Jones-solution /H20849backward /H20850.014507-5 Solubility of KF and NaCl in water J. Chem. Phys. 126 , 014507 /H208492007 /H20850
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+ofTkB//H9255ref=3.8 and TkB//H9255ref=4.1, respectively. The value of
+/H9268refwas selected such that the reduced density, i.e., /H9267/H9268ref3,
+was around 1. For this reason, the value /H9268ref=3.14 Å was
+chosen for the NaCl solutions and the value /H9268ref=2.84 Å was
+used for the solutions of KF.
+Once Gsolution has been computed for several composi-
+tions /H20849i.e., number of molecules of salt NAXwhile keeping the
+number of molecules of water NH2O=270 constant /H20850, the
+chemical potential /H9262AXcan be obtained from Eq. /H208498/H20850.
+IV. RESULTS
+We shall start by presenting the values of the free ener-
+gies of the solid phase. This is done in Table III. The free
+energy for the KF and NaCl salts are presented. Most of thefree energy calculations were done with N=512. However,
+for the NaCl we also performed free energy calculations forN=1000. In the system with N=1000, the potential was trun-
+cated at the same distance as in the smaller system. As can beseen, the free energies obtained for both system sizes arepractically identical. For this reason, no system size effectshave been observed for a given truncation of the potential.For the NaCl system we calculated the free energy for twodifferent temperatures, T=298 K and T=1074 K, both at the
+pressure p=1 bar by using the Einstein crystal methodology.
+By using the thermodynamic relation
+G/H20849T
+2,p/H20850
+NkBT2−G/H20849T1,p/H20850
+NkBT1=−/H20885
+T1T2H/H20849T/H20850
+NkBT2dT, /H2084913/H20850
+one can compute the Gibbs free energy at G/H20849T2
+=298 K, 1 bar /H20850//H20849NkT 2/H20850provided the free energy at G/H20849T1
+=1074 K, 1 bar /H20850//H20849NkT 1/H20850is known and that the enthalpy of
+the system along the isobar p=1 bar is known. By using
+thermodynamic integration, we estimated that G/H20849T2
+=298 K, 1 bar /H20850//H20849NkT 2/H20850=−153.2, which is in excellent
+agreement with the value −153.14 obtained via the Einstein
+crystal calculation. Remind that at the thermodynamic con-ditions of this work G/H11015A. As an additional check, we have
+also computed the melting temperature of the NaCl model,obtaining T
+m=1046 /H2084915/H20850, which agrees well with the values
+Tm=1064 /H2084914/H20850of Anwar et al.30andTm=1050 /H208493/H20850of Mastny
+et al.50As can be seen, all tests performed on our free
+energy calculations were passed satisfactorily. The value ofthe chemical potential obtained for the NaCl solid at
+T=298 K and p=1 bar is /H9262NaCl /H20849298 K, 1 bar /H20850=
+−758.9 kJ/mol. The value of the chemical potential for the
+KF solid at T=320 K and p=1 bar is /H9262KF/H20849320 K, 1 bar /H20850=
+−794.8 kJ/mol. Notice that the contribution of the pVterm
+to Gibbs free energy of the solid is quite small, so that themain contribution to Gby far is that of the Helmholtz free
+energy.
+We now present results of the NpT runs for the solutions.
+Let us ﬁrst discuss if the models used in this work are able todescribe the experimental densities.
+51,52In Fig. 2the density
+of the solutions as obtained from our simulations is com-
+pared with experimental data and with simulations per-formed by other authors. As can be seen, the comparisonbetween our simulation results and those of Ferrario andco-workers
+19is satisfactory. For the case of NaCl, the agree -
+ment with the experimental data is quite good for low con-centrations of salt, but it deteriorates a bit at higher concen-trations. This is in agreement with the results of Brodholt,
+10
+who studied the density of NaCl in SPC/E using a modelquite similar to that used in this work /H20849the only difference
+being that ion-ion interactions were of LJ type instead of theTosi-Fumi type /H20850. The model used to simulate KF solutions
+gives densities always higher than the experimental ones. InFig.2we also show the comparison between experiment and
+simulation for the partial molar volume of the salt in KF andNaCl solutions at 298 K. For the case of NaCl solutions themodel is able to predict the correct partial molar volume atlow concentrations. At higher concentrations the agreementdeteriorates and the model prediction is too high. For KFsolutions the prediction of the model is always lower thanthe experimental value. To test further the performance ofourNpT simulations, we have compared our average poten-
+tial energy of KF solutions at 1 bar and 298 K with theresults of Laudernet and co-workers
+7/H20849Fig.3/H20850. The agreement
+is very satisfactory and, along with the comparison shown inFig.2, it gave us conﬁdence in our NpT simulations.
+Let us now present the results for the Gibbs free energy
+of the solutions. The results for the free energy calculationsof the KF and NaCl solutions at 320 and 298 K, respectively,are given in Tables IVandV. All the terms that contribute to
+the total free energy are speciﬁed /H20851see Eqs. /H208499/H20850and /H2084912/H20850/H20852.
+In Fig. 4, the Gibbs free energy of the solution is plottedTABLE III. Free energy calculations for NaCl and KF. All contributions to the free energy are presented. /H9004A1
+is the free energy difference between the alkali halide crystal without and with harmonic springs that couple
+each ion to its lattice position /H20849both situations with the center of mass ﬁxed /H20850and it corresponds to the second
+term on the right-hand side of Eq. /H208497/H20850./H9004A2is the free energy difference between the Einstein crystal with and
+without the interatomic interactions /H20849again, both situations with the center of mass ﬁxed /H20850and it corresponds to
+the last two terms on the right-hand side of Eq. /H208497/H20850.AEins/NkBTcorresponds to the ﬁrst term on the right-hand
+side of Eq. /H208497/H20850. The number density /H9267=N/Vis given in particles per Å3. The number density is that obtained
+from an NpT run at p=1 bar and the temperature indicated in the table. Notice that in the simulations it is
+possible to have a solid as a mechanically stable phase even at temperatures slightly higher than the meltingpoint /H20849Ref. 59/H20850.
+Salt T/H20849K/H20850
+/H9267 A/NkBT/H9004A1/NkBT/H9004A2/NkBTN /H9011E/kBT/H20849Å−2/H20850 AEins/NkBT
+NaCl 1074 0.0388 −41.8 −6.27 −43.1 1000 500. 7.61
+NaCl 1074 0.0388 −41.8 −6.25 −43.1 512 500. 7.61NaCl 298 0.0438 −153.1 −6.26 −156.9 512 2500. 10.02
+KF 320. 0.0521 −149.4 −6.13 −149.4 512 2000. 9.68014507-6 Sanz et al. J. Chem. Phys. 126 , 014507 /H208492007 /H20850
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+as a function of the number of ionic pairs present in the
+system /H20849with a ﬁxed number of water molecules /H20850. We ﬁtted
+the numerical values of the Gibbs free energies of the solu-tion G
+solution to a polynomial. The chemical potential of the
+salt is just the ﬁrst derivative of Gsolution with respect to NAX.
+We used a second-degree polynomial function to ﬁt thecurves. A linear ﬁt cannot be used since it would lead to a
+chemical potential of the salt independent of the concentra-tion, which obviously is an incorrect result. The values of theﬁt are
+G
+solution /H20849NKF/H20850= − 10840 − 821.70 NKF+ 0.054 NKF2, /H2084914/H20850
+Gsolution /H20849NNaCl /H20850= − 10202 − 784.64 NNaCl+ 0.492 NNaCl2,
+/H2084915/H20850
+where Gsolution is given in kJ/mol /H20849i.e., the Gibbs free energy
+for an Avogadro number of solutions of Nparticles each /H20850.
+These ﬁts describe our data quite well. We shall not assignany physical meaning to the coefﬁcients of the ﬁt. Noticethat the polynomial form is used to ﬁt G
+solution for ﬁnite con-
+centrations well away from the inﬁnitely dilute limit. Theresults for the chemical potential of KF and NaCl in water asa function of the molality are presented in Fig. 5. The value
+of the chemical potential for the solid is also presented in
+FIG. 2. Top: density versus molality for NaCl solutions at 298 K and KF
+solutions at 320 and 298 K. We compare our simulation results with experi-mental data /H20849Refs. 51and52/H20850and with simulation results of Ferrario et al.
+/H20849Ref. 19/H20850. At right: partial molar volume of the salt as a function of molal
+concentration for KF and NaCl solutions at 298 K. The experimental partialmolar volumes were obtained through the derivative of a cubic ﬁt to experi-mental data of volume of solutions with 1000 g of water /H20849Ref.52/H20850versus the
+molality.
+FIG. 3. Potential energy of KF aqueous solutions at 298 K and 1 bar ob-tained with our simulations /H20849circles /H20850and with the simulations of Laudernet
+and co-workers /H20849Ref.7/H20850/H20849squares /H20850. In order to compare both sets of numbers
+directly, the energy has been normalized as Laudernet et al. did; i.e., count-
+ing the number of molecules in the system as the number of water moleculesplus the number of ionic pairs. /H20849Note that in the rest of the paper we have
+normalized with the number of water molecules plus the number of ions /H20850.TABLE IV. Free energy of KF solutions at 320 K and 1 bar. All the solu-
+tions have 270 water molecules. Energies are given in kJ/mol. The numberdensity
+/H9267=N/Vis given in particles per Å3.T h e ALJterm is the sum
+ALJ,refres+Asolutionid.
+Mm
+NKF Gsolution −/H9004AALJ pV /H9267 /H20849mol/l /H20850/H20849mol/kg /H20850
+80 −76 212 −72 676 −3537 0.62 0.0420 13.0 16.5
+90 −84 326 −80 649 −3678 0.64 0.0424 14.1 18.5
+100 −92 490 −88 665 −3825 0.66 0.0426 15.1 20.6
+110 −100 622 −96 645 −3978 0.69 0.0428 16.0 22.6
+120 −108 674 −104 540 −4135 0.71 0.0430 16.8 24.7130 −116 726 −112 431 −4296 0.74 0.0431 17.6 26.7140 −124 819 −120 362 −4458 0.77 0.0432 18.3 28.8150 −132 868 −128 250 −4619 0.79 0.0433 18.9 30.8160 −140 956 −136 181 −4776 0.82 0.0434 19.5 32.9180 −156 997 −151 920 −5078 0.87 0.0435 20.7 37.0200 −173 016 −167 640 −5377 0.92 0.0437 21.7 41.1220 −188 977 −183 302 −5676 0.98 0.0438 22.5 45.2240 −204 946 −198 970 −5977 1.03 0.0439 23.3 49.4260 −220 829 −214 548 −6282 1.08 0.0439 24.0 53.5280 −236 703 −230 112 −6592 1.14 0.0440 24.6 57.6
+TABLE V. Free energy of NaCl solutions at 298 K and 1 bar. All the
+solutions have 270 water molecules. Energies are given in kJ/mol. The num-ber density
+/H9267=N/Vis given in particles per Å3.T h e ALJterm is the sum of
+ALJ,refres+Asolutionid.
+Mm
+NNaCl Gsolution −/H9004AALJ pV /H9267 /H20849mol/l /H20850/H20849mol/kg /H20850
+12 −19 563 −17 908 −1655 0.51 0.0346 2.34 2.47
+15 −21 857 −20 158 −1700 0.52 0.0348 2.89 3.0817 −23 394 −21 679 −1716 0.52 0.0349 3.24 3.5020 −25 678 −23 924 −1755 0.53 0.0351 3.76 4.1122 −27 208 −25 432 −1776 0.54 0.0352 4.09 4.5225 −29 536 −27 746 −1790 0.54 0.0353 4.58 5.1427 −31 039 −29 198 −1841 0.55 0.0354 4.90 5.5530 −33 286 −31 416 −1871 0.56 0.0355 5.36 6.1732 −34 827 −32 915 −1912 0.56 0.0355 5.65 6.5837 −38 560 −36 568 −1993 0.58 0.0356 6.36 7.6140 −40 793 −38 737 −2056 0.59 0.0356 6.76 8.23014507-7 Solubility of KF and NaCl in water J. Chem. Phys. 126 , 014507 /H208492007 /H20850
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+Fig.5as an horizontal line. The intersection point between
+this line and the solute chemical potential corresponds to the
+solubility of the salt. Notice the linear variation of the chemi-cal potential of the salt in the solution. This is a consequenceof the use of a second-order polynomial for G
+solution . One
+may wonder if the use of a polynomial of higher order wouldmodify this physical image /H20849a linear increase of the chemical
+potential with the concentration /H20850. For KF we have also ﬁtted
+G
+solution to a cubic form. The value of the chemical potential
+obtained from this cubic ﬁt is also presented in Fig. 5. As can
+be seen, the difference with the results of the second orderpolynomial are quite small and the value of the solubility ishardly affected by the choice of the polynomial. For thisreason, a second-order polynomial will be used to ﬁt G
+solution .
+More evidence of the convenience of the quadratic ﬁt is ob-tained from the square root of the mean quadratic deviation/H20849i.e., the square root of the average quadratic deviation be-
+tween the tabulated results and the results of the ﬁt /H20850.I t
+changes from 193 to 23 when going from the linear ﬁt to thesecond-order polynomial, but it decreases only to 22 whengoing to the cubic ﬁt. The quadratic deviation, therefore, alsojustiﬁes the use of a second degree polynomial. A similaranalysis was performed for the NaCl solution where againthe cubic ﬁts provides a marginal improvement over the qua-dratic ﬁt. Therefore, we considered the second-degree poly-nomial to be a good approximation. In that case, the chemi-cal potential of the solute varies linearly with the number ofionic pairs in the solution. We found that this is indeed a verygood approximation for concentrated solutions—at least forthe salts considered in this work. Obviously, for dilute solu-
+tions, the variation of the chemical potential with salt con-centration is not linear, as will be discussed later on for theNaCl solution.
+We discuss now the value of the solubility found in this
+work for the two considered salts. The value of the solubili-ties are presented in Table VI. Let us start by discussing the
+results for KF. In the saturated KF solution there are almostas many molecules of salt as water molecules. KF is prob-ably one of the salts with the higher solubility. For this rea-son it is a rather difﬁcult salt to study. Ferrario et al.
+19ob-
+tained the chemical potential of the KF as a function of themolarity of the salt. We also present the chemical potential ofthe salt as a function of the molarity. This is done in Fig. 6.
+As it can be seen the increase of the chemical potential of KFwith molarity is not linear but presents a certain curvature.This is due to the fact that the change in density of KF with
+FIG. 4. Gibbs free energy of solutions containing 270 water molecules and
+NAXionic pairs at p=1 bar. The plot on the top shows the results obtained
+for KF solutions at 320 K and the bottom one for NaCl at 298 K.
+FIG. 5. In the top, the chemical potential of KF in solution as a function ofthe molality. The different curves correspond to different orders of the ﬁtG
+solution /H20849NKF/H20850. The horizontal dashed line is the solid chemical potential. In
+the bottom, the same is plotted for the NaCl solutions, but only the linecoming from a quadratic ﬁt to G
+solution /H20849NNaCl /H20850is shown.
+TABLE VI. Solubilities of KF and NaCl as obtained in this work and from
+experiment. Simulations results from Ferrario /H20849Ref. 19/H20850are also included.
+Salt T/H20849K/H20850 Source Mm
+KF 320 This work 24 /H208493/H20850 51/H208496/H20850
+KF 320 Ferrario 26KF 320 Experiment 17
+NaCl 298 This work 4.8 /H208497/H20850 5.4/H208498/H20850
+NaCl 298 Experiment 5.4 6.14014507-8 Sanz et al. J. Chem. Phys. 126 , 014507 /H208492007 /H20850
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+salt concentration is not linear, as was presented before. The
+dashed horizontal line of Fig. 6is the chemical potential of
+the salt in the solid phase. Again, the crossing point corre-sponds to the solubility, which for the KF model amounts to24/H208493/H20850M, which is in fairly good agreement with the data of
+Ferrario et al. ; namely, 26 M. The experimental value of the
+solubility of real KF in water /H20849as taken from the paper of
+Ferrario /H20850is of 17 M. As can be seen, the model describes only
+qualitatively the solubility of KF in water. This is more
+clearly visible on a molality scale since the solubility of realKF in water is 24 m, whereas that of the model is of 51 /H208496/H20850m.
+Due to the small size of the ﬂuoride ion, its interactions with
+the protons could be too strong, since for the SPC/E modelno LJ interaction site is located on the hydrogens.
+In Fig. 6the chemical potential of NaCl is presented as a
+function of the molarity of the solution. Again a certain cur-vature is observed, which is due to the non linear dependenceof the density on the number of molecules of salt. The NaClsolubility is 4.8 /H208497/H20850M, which comprises the experimental
+value 5.416 M/H20849see Ref. 53/H20850within its error. When given in
+terms of molality, the solubility of the NaCl model as ob-tained in this work is of 5.4 /H208498/H20850m, which is in good agreement
+with the experimental
+53value 6.144 m. Taking into account
+that solubility varies in orders of magnitude between differ-
+ent salts, the prediction of the model is surprisingly good.The model has also been able to predict that, as is the caseexperimentally, KF solubility is higher than NaCl one.
+The model of NaCl aqueous solution predicts quitenicely the experimental solubility. It seems to be about 10 %
+below the experimental value /H20849although the experimental
+value of the solubility is within the error bar of our estimate /H20850.
+For KF the results are worse. In fact the model of KF over-estimates signiﬁcantly the solubility. Further work is neededto understand why the agreement was better for NaCl thanfor KF. In any case the determination of the solubility is adifﬁcult test to pass since it requires, a good water model, agood model for the salt /H20849i.e., providing good values of the
+chemical potential of the salt /H20850, and a good model for the
+cross interaction between the salt and the water. In order tobuild an accurate potential to mimic solutions, one shouldﬁrst start from accurate potentials for the pure solute and thepure solvent separately. It would only then be worthwhile totry to ﬁt the parameters of the interaction water-ion to predictthe experimental solubility.
+It is not very costly to calculate the Gibbs free energy of
+a solution at any temperature once it is known at one point,as illustrated by Eq. /H2084913/H20850. We have performed NpT simula-
+tions of several KF solutions at 1 bar pressure and tempera-tures ranging from 320 to 230 K /H20849the freezing point of SPC/E
+water is of 215 K, so that these temperatures are well abovethe melting point of the model /H20850. This provided us with a
+function H/H20849T/H20850/Nk
+BT2for each solution. With Eq. /H2084913/H20850we
+have calculated the Gibbs free energy for the solutions at
+different temperatures /H20849see Table VII /H20850. The same has been
+done for the KF salt in the solid phase. The values of thechemical potential of the KF crystal for T=298 K,
+T=260 K, and T=230 K were found to be −795.6, −797.05,
+and −798.3 kJ/mol, respectively. The solubility can now becalculated for each temperature as described previously forKF solutions at 320 K. The results are shown in Table VIII.
+As can be seen, the simulations have been able to capture theincrease of solubility with temperature, which is also ob-
+FIG. 6. Chemical potential of the ionic pair in solution versus the molar
+concentration /H20849continuous line /H20850. The dashed horizontal line represents the
+solid chemical potential. In the top the results for KF solutions at 320 K and1 bar are represented; in the bottom for NaCl at 298 K and 1 bar. Thecrossing point determines the solubility of the model.TABLE VII. Gibbs free energy—in kJ/mole of solutions—of KF solutions
+with 270 water molecules and the indicated number of ionic pairs /H20849NKF/H20850at 1
+bar and different temperatures.
+Gsolution /H20849kJ/mol /H20850
+NKF 298 K 260 K 230 K
+100 −92 840 −93 510 −94 100
+120 −109 040 −109 740 −110 340140 −125 190 −125 900 −126 520160 −141 350 −142 080 −142 710180 −157 410 −158 190 −158 860200 −173 440 −174 230 −174 910220 −189 410 −190 210 −190 910240 −205 390 −206 210 −206 920
+TABLE VIII. Calculated solubility of KF in water for different temperatures
+at 1 bar.
+T/H20849K/H20850 m/H20849mol/kg /H20850
+320 51.3
+298 50.4260 49.5230 48.9014507-9 Solubility of KF and NaCl in water J. Chem. Phys. 126 , 014507 /H208492007 /H20850
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+served in experimental results. This is illustrated in Fig. 7.
+The agreement with the experimental solubilities is ratherpoor. Nevertheless, the slope of the change of solubility withtemperature seems to be in good agreement with experiment.The kink observed in the experimental curve at low tempera-tures is due to the fact that KF /H20849H
+2O/H208502is formed at low tem-
+peratures instead of KF. In this work no attempt has been
+done to compute the solubility of KF /H20849H2O/H208502. It is good to
+know that the model is able to capture the increases of solu-
+bility of KF with temperature.
+We have also done an analysis of the inﬂuence of the
+model parameters over the solubility. Given that SPC/Emodel is a reasonable water model /H20849although it can be
+improved
+54/H20850, and that the Tosi-Fumi parametrization seems
+to describe accurately the properties of pure NaCl,30we have
+focused our attention in the interaction water-ion. In particu-
+lar, we have done an estimation of the solubility of twonewly conceived models: one in which the parameter
+/H9268of
+the cross-interaction water-Cl−has been decreased in 0.5 Å
+with respect to the original model, and another one in whichthe same has been done with the interaction water-Na
++. The
+free energy of the modiﬁed model G/H20849N,p,T,/H9261=1/H20850is related
+to the free energy of the original one G/H20849N,p,T,/H9261=0/H20850by
+G/H20849N,p,T,/H9261=1 /H20850−G/H20849N,p,T,/H9261=0 /H20850
+=/H20885
+/H9261=0/H9261=1/H20883/H11509U/H20849/H9261/H20850
+/H11509/H9261/H20884
+N,p,T,/H9261d/H9261, /H2084916/H20850
+where U/H20849/H9261/H20850=/H208491−/H9261/H20850U0+/H9261U1is a linear combination between
+the potential energy of the original model /H20849U0/H20850and the po-
+tential energy of the modiﬁed one /H20849U1/H20850. The parameter /H9261
+varies from 0 to 1 along the integration of Eq. /H2084916/H20850, such that
+when /H9261=0 the system is governed by the original model and
+when /H9261=1 the sampling of conﬁgurations is dictated by the
+modiﬁed one. The numerical integration of Eq. /H2084916/H20850requires
+the evaluation of the integrand, by NpT simulations, at sev-
+eral values of /H9261, which in our case were distributed between
+0 and 1 according to a Gauss quadrature. In this way, wehave calculated the free energy of several NaCl solutions at 1bar and 298 K for both the modiﬁed models. The chemicalpotential of the solid is not affected by the change of theion-water interaction since the ion-ion interaction is the sameas before /H20849i.e., the Tosi-Fumi potential /H20850and in the solid only
+ion-ion interactions are present. The results are given inTable IX. From this data, and following the same procedure
+as we did with the original model, we have calculated thesolubility of the solutions modeled with the modiﬁed inter-action parameters. For the case of the change in the interac-tion Cl
+−-O, a solubility of 17 mhas been found, while after
+the modiﬁcation of Na+-O interactions, the solubility
+changed to 24 m. The value of these solubilities have a large
+error, since they are out of the range of concentrations inwhich the ﬁt of the Gibbs free energy has been done. Nev-ertheless, they can serve us perfectly for a qualitative analy-sis. The solubility predicted by the original model was 5.4 m.
+Either for Cl
+−or for Na+, a decrease in the ionic diameter
+/H20849when interacting with water /H20850has meant an increase of solu-
+bility. This is the expected behavior, since the hydration ofthe ions is favored if water can get closer to them. The solu-bility has been more affected in the case of the modiﬁcationof the Na
++-O interaction than in the Cl−-O one. This study
+provides a rough estimate of the change of solubility withthese potential parameters, which could be used as an initialguess for a model whose solubility was the experimentalone; but this is beyond the scope of this work.
+Let us ﬁnish this paper by discussing the possibility of
+computing activity coefﬁcients and properties of the salt atinﬁnite dilution by using computer simulation. For this pur-pose we shall consider the NaCl solution. In a thermody-namic treatment of 1:1 electrolytes in water the chemicalpotential of the salt is given by
+/H9262NaCl=/H9262NaCl0+2RTln/H20849m/H9253/H20850, /H2084917/H20850
+where /H9262NaCl0is the chemical potential of the salt in the stan-
+dard state and Ris the gas constant 0.008 314 kJ//H20849mol K /H20850.
+The activity coefﬁcient /H9253for a certain concentration can be
+easily obtained from Eq. /H2084917/H20850provided that /H9262NaCland/H9262NaCl0
+are known. When the concentration of the salt is moderate or
+high, it is a good approximation to assume that the totalGibbs free energy of the mixture for a ﬁxed amount of water/H20849and therefore the chemical potential of the salt /H20850can be ap-
+proximated by a polynomial expression. However, this is nota good approximation for very dilute solutions. It is neces-sary to determine an expression for the total Gibbs free en-ergy of the mixture in the limit of highly diluted solutions.
+FIG. 7. Solubility /H20849in mol/kg /H20850as a function of temperature of KF aqueous
+solutions at 1 bar. The model predictions are represented with circles and theexperimental data with squares /H20849Ref. 57/H20850.TABLE IX. Free energy of NaCl solutions /H20849in kJ/mol of solutions with 270
+water molecules /H20850at 1 bar and 298 K after modifying the value of /H9268for LJ
+the interactions Cl−-O and Na+-O.
+NNaCl GCl−-O GNa−-O
+10 −19 340 −19 450
+15 −23 830 −24 02020 −28 410 −28 57025 −32 980 −33 14030 −37 180 −37 60035 −41 570 −42 13040 −45 890 −46 440014507-10 Sanz et al. J. Chem. Phys. 126 , 014507 /H208492007 /H20850
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+We shall now work out such a expression. We shall assume
+that the activity coefﬁcient of the salt is given by
+ln/H20849/H9253/H20850= − 1.174/H20881m
+1+/H20881m+bm. /H2084918/H20850
+Equation /H2084918/H20850is just the Debye-Huckel theory for a salt
+in water at room temperature and pressure /H20849for a 1:1 elec-
+trolyte the ionic strength is just the molality of the salt /H20850plus
+a linear correction term given by bm, which is commonly
+used in semiempirical theories of activity coefﬁcients.55
+Equation /H2084918/H20850is expected to be valid for diluted solutions.
+By replacing Eq. /H2084918/H20850into Eq. /H2084917/H20850one obtains/H9262NaCl=/H9262NaCl0+2RTln/H20849m/H20850
++2RT/H20873− 1.174/H20881m
+1+/H20881m+bm/H20874, /H2084919/H20850
+This equation contains two unknowns; namely, /H9262NaCl0
+and the constant b. The chemical potential of water and the
+chemical potential of the salt are related through the Gibbs-Duhem equation since
+N
+H2Od/H9262H2O+NNaCld/H9262NaCl=0 . /H2084920/H20850
+By integrating the Gibbs Duhem equation from m=0 to
+mand assuming that the chemical potential of the solute is
+given by Eq. /H2084919/H20850one obtains for the chemical potential of
+water:
+/H9262H2O=/H9262H2O0−WH2ORT/H20851− 1174 /H20881m+ 250 b/H20849m2+m5/2/H20850−8 7m+ 500 m3/2+ 1174 /H208491+/H20881m/H20850ln/H208491+/H20881m/H20850/H20852
+2.5/H11003105/H208491+/H20881m/H20850, /H2084921/H20850
+where WH2Ois the molecular weight of water. The Gibbs free
+energy of a solution of NaCl in water is given by
+G=NH2O/H9262H2O+NNaCl/H9262NaCl. /H2084922/H20850
+According to this, for sufﬁciently dilute solutions of
+NaCl in water, the total Gibbs energy will be given by Eq./H2084922/H20850, where
+/H9262NaClis given by Eq. /H2084919/H20850and/H9262H2Ois given by
+Eq. /H2084921/H20850. The analytical expression for Gcontains three un-
+knowns; namely, /H9262H2O0,/H9262NaCl0, and the constant b. We have
+computed the Gibbs free energy for diluted solutions of
+NaCl. The values of the Gibbs free energy were ﬁtted to Eq./H2084922/H20850so that the value of the three constants
+/H9262H2O0,/H9262NaCl0, and
+bwere obtained from the ﬁt. In Table Xwe present the
+results for the Gibbs free energy of dilute NaCl water solu-tions obtained by the same procedure used for concen-trated solutions. After performing the ﬁt, we obtained
+/H9262H2O0=−38.091 kJ/mol, /H9262NaCl0=−768.95 kJ/mol, and
+b=−0.040 79 kg/mol. Let us see if the value obtained com-
+pare well with previously published results. For pure SPC/Ewater, we have computed the chemical potential at T
+=298 K and p=1 bar in previous work. The value obtained
+in this work
+/H9262H2O0=−38.091 kJ/mol compares quite well
+with the value of our previous work on the phase diagram of
+water. In fact, in our previous work on the phase diagram ofSPC/E we obtained for the free energy of SPC/E model thevalues −40.85, −38.09, and −35.68 kJ/mol for the tempera-tures 225, 298, and 443 K, respectively. As can be seen forT=298 K, the results of this work agree quite nicely with
+those of our previous work. For a salt, the chemical potentialof the reference state
+/H9262NaCl0is the chemical potential of a
+virtual state with molality 1, but with a residual chemicalpotential given by the inﬁnite dilution limit
+/H9262NaClres/H20849m=0/H20850. Ac-
+cording to this,/H9262NaCl0=/H9262NaClres/H20849m=0 /H20850+2RTln/H20873NAv
+1027/H20874. /H2084923/H20850
+The second term on the right-hand side of Eq. /H2084923/H20850is the
+ideal term /H20849in molecules per Å3for an ideal 1 msolu-
+tion /H20850. From Eq. /H2084923/H20850we have obtained /H9262NaClres/H20849m=0/H20850
+=−732 kJ/mol. This value is in excellent agreement with the
+residual chemical potential at inﬁnite dilution obtained byLynden-Bell et al.
+33for the same model used in this work,
+which amounts to −730 kJ/mol. Let us now turn to the point
+of whether the model is able to describe the experimentalresults for NaCl in water. It is common to tabulate experi-mentally the so-called hydration chemical potential. The hy-dration chemical potential is the difference between thechemical potential of the reference state in the solution andthe chemical potential of the reference state in the gas /H20849i.e., a
+TABLE X. Free energy of NaCl solutions at 298 K and 1 bar. All the
+solutions have 270 water molecules. Energies are given in kJ/mol. The num-ber density
+/H9267=N/Vis given in particles per Å3. The ALJterm is the sum
+ALJ,refres+Asolutionid.
+Mm
+NNaCl Gsolution −/H9004AALJ pV /H9267 /H20849mol/l /H20850/H20849mol/kg /H20850
+1 −11 067 −9 546 −1521 0.49 0.0334 0.20 0.20
+2 −11 845 −10 313 −1533 0.49 0.0336 0.41 0.413 −12 616 −11 074 −1543 0.49 0.0337 0.61 0.624 −13 399 −11 845 −1554 0.49 0.0339 0.81 0.825 −14 171 −12 624 −1548 0.49 0.0340 1.01 1.037 −15 698 −14 108 −1590 0.50 0.0342 1.40 1.44
+10 −18 016 −16 392 −1624 0.51 0.0344 1.97 2.0612 −19 563 −17 908 −1655 0.51 0.0346 2.34 2.4715 −21 857 −20 158 −1700 0.52 0.0348 2.89 3.08014507-11 Solubility of KF and NaCl in water J. Chem. Phys. 126 , 014507 /H208492007 /H20850
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+mole of NaCl molecules in an ideal gas at the same Tandp
+than the solution /H20850. The hydration chemical potential /H9262hyd0of
+the model can be obtained as
+/H9262hyd0=/H9262NaClres/H20849m=0 /H20850+2RTln/H20849RT/pV0/H20850, /H2084924/H20850
+where V0is 1 dm3andp=1 bar. Therefore, 2 RTln/H20849RT/pV0/H20850
+has a value of 15.915 kJ/mol. The value obtained in this
+work for /H9262hyd0=−714 kJ/mol is in excellent agreement with
+the experimental value: /H9262hyd0,exp=−720 kJ/mol.56
+Let us now compare the values of the activity coefﬁ-
+cients obtained in this work with the experimentalvalues.
+57,58Recall that to compute /H9253/H20849for a certain composi -
+tion /H20850the values of /H9262NaCland/H9262NaCl0are needed. We have
+already shown that /H9262NaCl0=−768.95 kJ/mol. The values of
+/H9262NaClwill be obtained by differentiating Gsolution with respect
+toNNaCl. For dilute solutions we shall use Eq. /H2084922/H20850along
+with Eqs. /H2084919/H20850and /H2084921/H20850to describe G. When this is done,
+/H9262NaClis simply given by Eq. /H2084919/H20850. For concentrated solutions
+we shall use Eq. /H2084915/H20850forG. We fail to obtain a unique
+equation able to describe Gcorrectly at low and high con-
+centrations of salt. For this reason, we will use two differentexpressions for G, one working quite well at low concentra-
+tions of salt and another working quite well for concentratedsolutions. The values of the activity coefﬁcient of NaCl inwater, for the model used in this work, are presented in Fig.8along with the experimental results.
+57,58As can be seen, the
+model describe only qualitatively the variation of the activity
+coefﬁcient with salt concentration. It seems that the solubil-ity of NaCl in water is underestimated by the model mostlydue to an slightly higher value of the chemical potential ofthe reference state, and by a too sharp increase of the activitycoefﬁcient at high concentrations /H20849although of course it
+would be necessary to establish more clearly if the chemicalpotential of the solid is properly described by the model /H20850.I t
+should be recognized that the evaluation of activity coefﬁ-cients is a very demanding calculation from a computationalpoint of view containing many possible sources of error. Forthis reason we estimate that the typical error of the activitycoefﬁcient determined in this work is of about 15 %. To the
+best of our knowledge, this is the ﬁrst time the activity co-efﬁcient has been obtained for a salt close to the solubilitylimit, in a model with explicit treatment of the water mol-ecules. A subproduct of the calculations of this work is the
+variation of the chemical potential of water by adding smallamounts of salt. In fact this is given by Eq. /H2084921/H20850. When a
+similar analysis to that performed in this work would bedone at temperatures close to the melting point of the sol-vent, then it would be possible to determine the depression ofthe melting point of a model of water by the addition of salt/H20849notice that SPC/E water would not be particularly useful for
+this purpose since its melting point is T=215 K /H20850, but other
+models with higher melting points, as, for instance,TIP4P/Ice
+18or TIP4P/200554could be studied.
+V. SUMMARY AND CONCLUSIONS
+We have calculated, by means of molecular simulation,
+the equilibrium solid-solution for two ionic salts: NaCl and
+KF. We have calculated the solid chemical potential with theEinstein crystal technique. We have developed a new meth-odology to compute the chemical potential of the salt in thesolution. The methodology is relatively straightforward andcan be easily implemented. Even though it was applied toionic solutions of water, it is general and valid for any typeof solution. We have obtained that, as is the case in nature,KF solubility is much higher than that of NaCl. The predic-tion of NaCl solubility is, within the error of the method, inagreement with the experimental value. However, the predic-tion of the model is not so good for the KF case, as reportedpreviously.
+19The overestimation of the solubility of the KF
+model is compatible with a bad parametrization of the pure
+salt model, that underestimates the melting point. Neverthe-less, it cannot be discarded that ion-water interaction has alsosome inﬂuence. We observe a decrease of solubility whendecreasing temperature for KF aqueous solutions. This is inqualitative agreement with what occurs experimentally, al-though a quantitative comparison was not possible. As ex-pected, decreasing the ion size in the interaction ion-waterprovoked an increase of the solubility predicted for NaClsolutions. The fact that water molecules can come closer tothe ions yields a more energetically favored hydration. Wehave also done an estimation of the solvation chemical po-tential of NaCl at inﬁnite dilution. We obtained good agree-ment with the residual chemical potential obtained by otherauthors for the same model
+33and with the experimental
+value of the hydration chemical potential.56Also the activity
+coefﬁcient for NaCl in water has been computed. It appears
+that the model is able to describe only qualitatively the varia-tion of the activity coefﬁcient of the salt with its concentra-tion. The work of Ferrario et al.
+19and this one illustrates how
+it is possible indeed with current resources and methodolo-
+gies to use computer simulations to determine the solubilityof an ionic salt in water.
+ACKNOWLEDGMENTS
+This project has been ﬁnanced by grants FIS2004–
+06227-C02–02 of Direccion General de Investigacion and bythe project S-0505/ESP/0299 of the Comunidad de Madrid.
+1D. Williams, Chem. Rev. /H20849Washington, D.C. /H2085072, 203 /H208491972 /H20850.
+2A. P. Lyubartsev and A. Laaksonen, J. Phys. Chem. 100, 16410 /H208491996 /H20850.
+3S. Koneshan and J. Rasaiah, J. Chem. Phys. 113, 8125 /H208492000 /H20850.
+FIG. 8. Activity coefﬁcient of NaCl in water as obtained in this work from
+computer simulation /H20849solid line /H20850, and as obtained from experiment /H20849dashed
+line /H20850. Experimental results were taken from Refs. 57and58.014507-12 Sanz et al. J. Chem. Phys. 126 , 014507 /H208492007 /H20850
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38
+4S. Koneshan, J. C. Rasaiah, and L. X. Dang, J. Chem. Phys. 114, 7544
+/H208492001 /H20850.
+5S. Chandrasekhar and S. Krishna Prasad, Contemp. Phys. 40, 237
+/H208491999 /H20850.
+6M. Cavallari, C. Cavazzoni, and M. Ferrario, Mol. Phys. 102, 959
+/H208492004 /H20850.
+7Y. Laudernet, T. Cartailler, P. Turq, and M. Ferrario, J. Phys. Chem. B
+107, 2354 /H208492003 /H20850.
+8L. Degrève and F. L. B. da Silva, J. Chem. Phys. 110, 3070 /H208491999 /H20850.
+9L. Degrève and F. L. B. da Silva, J. Chem. Phys. 111, 5150 /H208491999 /H20850.
+10J. P. Brodholt, Chem. Geol. 151,1 1 /H208491998 /H20850.
+11E. Guàrdia, J. Martí, L. García-Tarres, and D. Laria, J. Mol. Liq. 117,6 3
+/H208492005 /H20850.
+12F. Franks, Water a Matrix of Life /H20849Royal Society of Chemistry, Cam -
+bridge, 2000 /H20850.
+13L. Vrbka and P. Jungwirth, Phys. Rev. Lett. 95, 148501 /H208492005 /H20850.
+14M. A. Carignano, E. Baskaran, P. B. Shepson, and I. Szleifer, J. Cryst.
+Growth /H20849in press /H20850.
+15E. Sanz, C. Vega, J. L. F. Abascal, and L. G. MacDowell, Phys. Rev. Lett.
+92, 255701 /H208492004 /H20850.
+16E. Sanz, C. Vega, J. L. F. Abascal, and L. G. MacDowell, J. Chem. Phys.
+121,1 1 6 5 /H208492004 /H20850.
+17C. Vega, E. Sanz, and J. L. F. Abascal, J. Chem. Phys. 122, 114507
+/H208492005 /H20850.
+18J. L. F. Abascal, E. Sanz, R. G. Fernandez, and C. Vega, J. Chem. Phys.
+122, 234511 /H208492005 /H20850.
+19M. Ferrario, G. Ciccotti, E. Spohr, T. Cartailler, and P. Turq, J. Chem.
+Phys. 117, 4947 /H208492002 /H20850.
+20D. Zahn, Phys. Rev. Lett. 92, 040801 /H208492004 /H20850.
+21I. Okada, Y. Namiki, H. Uchida, M. Aizawa, and K. Itatani, J. Mol. Liq.
+118,1 3 1 /H208492005 /H20850.
+22H. Shinto, T. Sakakibara, and K. Higashitani, J. Phys. Chem. B 102,
+1974 /H208491998 /H20850.
+23Y. Yang, S. Meng, L. F. Xu, and E. G. Wang, Phys. Rev. E 72, 012602
+/H208492005 /H20850.
+24F. Fumi and M. Tosi, J. Phys. Chem. Solids 25,3 1 /H208491964 /H20850.
+25L. X. Dang, Chem. Phys. Lett. 200,2 1 /H208491992 /H20850.
+26L. X. Dang, J. Am. Chem. Soc. 117, 6954 /H208491995 /H20850.
+27L. Dang and D. E. Smith, J. Chem. Phys. 99, 6950 /H208491993 /H20850.
+28D. E. Smith and L. X. Dang, J. Chem. Phys. 100, 3757 /H208491994 /H20850.
+29D. Frenkel and A. J. C. Ladd, J. Chem. Phys. 81, 3188 /H208491984 /H20850.
+30J. Anwar, D. Frenkel, and M. G. Noro, J. Chem. Phys. 118, 728 /H208492003 /H20850.
+31T. Straatsma and H. Berendsen, J. Chem. Phys. 89, 5876 /H208491988 /H20850.
+32A. Lyubartsev, O. Forrisdahl, and A. Laaksonen, J. Chem. Phys. 108,227 /H208491998 /H20850.
+33R. Lynden-Bell, J. Rasaiah, and J. Noworyta, Pure Appl. Chem. 73, 1721
+/H208492001 /H20850.
+34K. M. Åberg, A. P. Lyubartsev, S. P. Jacobsson, and A. Laaksonen, J.
+Chem. Phys. 120, 3770 /H208492004 /H20850.
+35D. H. Herce, T. Darden, and C. Sagui, J. Chem. Phys. 119, 7621 /H208492003 /H20850.
+36G. Hummer, L. R. Pratt, and A. E. García, J. Phys. Chem. 100, 1206
+/H208491996 /H20850.
+37E. Smith, T. Bryk, and A. Haymet, J. Chem. Phys. 123, 034706 /H208492005 /H20850.
+38M. Ferrario, G. Ciccotti, E. Spohr, T. Cartailler, and P. Turq, J. Chem.
+Phys. 117,4 9 4 7 /H208492002 /H20850.
+39H. J. C. Berendsen, J. R. Grigera, and T. P. Straatsma, J. Phys. Chem. 91,
+6269 /H208491987 /H20850.
+40J. E. Mayer, J. Chem. Phys. 1,2 7 0 /H208491933 /H20850.
+41M. L. Huggins and J. E. Mayer, J. Chem. Phys. 1,6 4 3 /H208491933 /H20850.
+42M. Tosi and F. Fumi, J. Phys. Chem. Solids 25,4 5 /H208491964 /H20850.
+43D. J. Adams and I. R. McDonald, J. Phys. C 7, 2761 /H208491974 /H20850.
+44D. Frenkel and B. Smit, Understanding Molecular Simulation /H20849Aca-
+demic, New York, 2002 /H20850, Chap. 12.1.
+45C. Vega and P. A. Monson, J. Chem. Phys. 102,1 3 6 1 /H208491995 /H20850.
+46C. Vega and P. A. Monson, J. Chem. Phys. 109,9 9 3 8 /H208491998 /H20850.
+47C. Vega, J. L. F. Abascal, C. McBride, and F. Bresme, J. Chem. Phys.
+119, 964 /H208492003 /H20850.
+48L. L. Lee, Molecular Thermodynamics of Nonideal Fluids /H20849Butterworths,
+London, 1988 /H20850.
+49J. K. Johnson, J. A. Zollweg, and K. E. Gubbins, Mol. Phys. 78,5 9 1
+/H208491993 /H20850.
+50E. A. Mastny and J. J. de Pablo, J. Chem. Phys. 122, 124109 /H208492005 /H20850.
+51S. Lengyel, J. Tamás, J. Giber, and J. Holderith, Acta Chim. Hung. 40,
+125 /H208491964 /H20850.
+52V. M. M. Lobo and J. L. Quaresma, Electrolyte Solutions: Thermody -
+namic and Transport Properties /H20849Dep. de Química da Universidade de
+Coimbra, Coimbra, Portugal, 1981 /H20850.
+53L. J. M. Smits and E. M. Duyvis, J. Phys. Chem. 70, 2747 /H208491966 /H20850.
+54J. L. F. Abascal and C. Vega, J. Chem. Phys. 123, 234505 /H208492005 /H20850.
+55K. S. Pitzer, J. Phys. Chem. 77, 268 /H208491973 /H20850.
+56R. M. Noyes, J. Am. Chem. Soc. 84, 513 /H208491962 /H20850.
+57J. M. Prausnitz, R. N. Lichtenthaler, and E. G. de Azevedo, Molecular
+Thermodynamics of Fluid Phase Equilibria /H20849Prentice Hall, White Plains,
+NY, 1999 /H20850.
+58R. C. Weast, Handbook of Chemistry and Physics /H20849CRC, Boca Raton, FL,
+1986 /H20850.
+59C. McBride, C. Vega, E. Sanz, L. G. MacDowell, and J. L. F. Abascal,
+Mol. Phys. 103,1 /H208492005 /H20850.014507-13 Solubility of KF and NaCl in water J. Chem. Phys. 126 , 014507 /H208492007 /H20850
+ This article is copyrighted as indicated in the article. Reuse of AIP content is subject to the terms at: http://scitation.aip.org/termsconditions. Downloaded to  IP:
+137.149.200.5 On: Tue, 11 Aug 2015 18:17:38

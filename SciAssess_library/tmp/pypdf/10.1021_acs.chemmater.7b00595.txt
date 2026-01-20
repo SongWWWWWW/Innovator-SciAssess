@@ -1,0 +1,755 @@
+High-Eﬃciency Organic Photovoltaics with Two-Dimensional
+Conjugated Benzodithiophene-Based Regioregular Polymers
+Honggi Kim,†Bogyu Lim, *,‡Hyojung Heo,†Geonik Nam,†Hyungjin Lee,†Ji Young Lee,‡Jaechol Lee,‡
+and Youngu Lee *,†
+†Department of Energy Systems Engineering, Daegu Gyeongbuk Institute of Science and Technology (DGIST), 333, Techno
+jungang-daero, Hyeonpung-Myeon, Dalseong-Gun, Daegu 42988, Republic of Korea
+‡Corporate R&D, Future Technology Research Center, LG Chem Research Park, 188, Moonji-ro, Yuseong-gu, Daejeon 34122,
+Republic of Korea
+*SSupporting Information
+ABSTRACT: We synthesized and characterized two kinds of
+regioregular polymers that were based on thieno[3,4- b]-
+thiophene as an electron-accepting unit and benzo[1,2- b:4,5-
+b′]dithiophene as the electron-donating unit with di ﬀerent side
+chain, alkylthio and alkyl thiophenes, named rr-PTBS and rr-PTB7-Th, respectively. Because of the partial introduction ofthe alkylthio thiophene side chain, rr-PTBS showed red-shiftedabsorption and a deeper HOMO level compared to those of rr-PTB7-Th. In addition, both rr-PTBS:PC
+71BM and rr-PTB7-
+Th:PC 71BM blended ﬁlms showed face-on orientations
+stronger than those of regiorandom PTB7-Th. However, therr-PTB7-Th:PC
+71BM blended ﬁlm showed a peak in the out-
+of-plane direction much weaker than those of rr-PTBS:PC
+71BM and PTB7-Th:PC 71BM blended ﬁlms. Moreover, the rr-PTBS:PC 71BM blended ﬁlm exhibited charge carrier
+mobility ( μe/μh∼1.01) much more balanced than that of the rr-PTB7-Th:PC 71BM blended ﬁlm (μe/μh∼1.23). The bulk-
+heterojunction organic photovoltaic (OPV) device based on rr-PTBS and the 1,8-diiodooctane additive showed a high powerconversion e ﬃciency (PCE) of 8.68%, while the OPV device based on rr-PTB7-Th and the 1,8-diiodooctane additive showed a
+PCE of 7.04%. Finally, an OPV device using rr-PTBS, the diphenyl ether additive, and Micro Lens Film exhibited a short-circuitcurrent ( J
+sc) of 19.72 mA/cm2, an open-circuit voltage ( Voc) of 0.82 V, and a ﬁll factor (FF) of 63.82%, thus resulting in a PCE of
+10.31%.
+1. INTRODUCTION
+Bulk-heterojunction (BHJ) organic photovoltaic (OPV)devices have been extensively studied over the past decadebecause of their unique advantages, some of which are their low
+cost of manufacturing, the fact that they are lightweight, their
+mechanical ﬂexibility, their visible transparency, and the fact
+that they are aesthetically pleasing.
+1−7Great e ﬀorts have been
+devoted to improving the photovoltaic performance of BHJ
+OPV devices, including development of novel materials, devicearchitecture, and the printing process, over the past twodecades. The most representative approach to high-perform-
+ance BHJ OPV devices was to develop new low-bandgap
+materials with a deep highest occupied molecular orbital(HOMO) level and high mobility.
+8−13Among many reported
+low-bandgap donor polymers, alternating copolymers based on
+thieno[3,4- b]thiophene (TT) as an electron-accepting unit (A)
+and benzo[1,2- b:4,5-b′]dithiophene (BDT) as an electron-
+donating unit (D) (called PTB polymer series) have attracted
+considerable attention because of their low bandgap properties,
+relatively high hole mobility, and promising photovoltaicproperties.14−18These polymers exhibited low-bandgap char-acteristics through quinoid resonance structure stabilization,
+which could potentially enhance hole mobility because of therigid backbone.
+19A PTB7 polymer with a ﬂuorine atom in a
+TT unit reached a power conversion e ﬃciency (PCE) of 7.4%
+because of the improved open-circuit voltage ( Voc) caused by
+the HOMO level being deeper than those of previous PTBseries.
+20Recently, Liu et al. achieved a PCE of ≥10% using a
+two-dimensional conjugated polymer by replacing alkoxy side
+chains with alkyl thiophene side chains in a BDT unit of PTB7,namely PTB7-Th, which exhibited an extended absorptionrange, improved hole mobility, and a deeper HOMO levelcompared to those of PTB7.
+21Even though this polymer has
+achieved high e ﬃciency, however, the ﬂuorine atom from the
+TT unit has unde ﬁned regioregularity in the polymer backbone,
+which can limit the electrical and optical properties of polymerﬁlms.
+Received: February 12, 2017
+Revised: April 11, 2017
+Published: April 28, 2017Article
+pubs.acs.org/cm
+© 2017 American Chemical Society 4301 DOI: 10.1021/acs.chemmater.7b00595
+Chem. Mater. 2017, 29, 4301 −4310
+Downloaded via SHANGHAI JIAO TONG UNIV on May 27, 2025 at 07:50:38 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+Conjugated polymers with regioregularity demonstrated
+well-ordered structure in ﬁlm because their π-stacking
+orientation was better than that of regiorandom polymers.22−24
+Therefore, these polymers exhibited better device perform-
+ance. For example, Ying et al. reported a dramatic increase inﬁeld-eﬀect hole mobility and highly improved photovoltaic
+performance using regioregular pyridal[2,1,3]thiadiazole-basedpolymers.
+25Recently, regioregular low-bandgap polymers using
+monomers with an A −D−A structure showed greatly enhanced
+OPV device performance.26−32Kim et al. synthesized a
+regioregular BDT- and TT-based polymer, which exhibited anOPV device performance that was better than that of aregiorandom counterpart because of an enhanced short-circuitcurrent ( J
+sc). The improved device performance is caused by an
+increase in charge carrier mobility due to highly e ﬀective
+molecular ordering between polymer backbones.27Very
+recently, to improve the photovoltaic performance of PTB7-Th, we synthesized a regioregular PTB7-Th ( Scheme S1 , coded
+rr-PTB7-Th) through a previously reported synthetic route.28
+Contrary to expectations, however, the PCE of the regioregularPTB7-Th-based OPV device was lower than that of theconventional PTB7-Th-based OPV device.
+In this study, we report the synthesis and characterization of
+regioregular PTB7-Th-based copolymers with A −D
+1−A−D2
+and A−D1−A−D1conﬁgurations containing BDT as D and TT
+as A, named rr-PTBS and rr-PTB7-Th, respectively. In rr-PTBS, an ethylhexyl thio-thiophene side chain-substituted BDTas the D
+2unit has been successfully introduced to control its
+physical properties and improve processability by breaking themolecular symmetry of the polymer backbone. Both polymersexhibit improved hole mobility values because they areregioregular. In addition, replacing alkyl side chains with analkylthio side chain on rr-PTBS can enhance V
+ocbecause of the
+deeper HOMO level.33BHJ OPV devices based on rr-PTBS
+demonstrated a PCE of 8.68% that was higher than that of BHJOPV devices based on rr-PTB7-Th (7.04%). It is also foundthat rr-PTBS promotes the formation of highly ordered crystalswith a π−πstacking interval much shorter than that of rr-
+PTB7-Th. Furthermore, a rr-PTBS:PC
+71BM blended ﬁlm has a
+much more ideal morphology with favorable phase separationand a bicontinuous network of internal donor −acceptor
+heterojunctions. In addition, the rr-PTBS:PC
+71BM blended
+ﬁlm shows values of hole and electron mobility that are higher
+than those of the rr-PTB7-Th:PC71BM blended ﬁlm. As a
+result, a rr-PTBS-based BHJ OPV device exhibits a Vocof 0.82
+V, a ﬁll factor (FF) of 63.82% and a Jscof 19.72 mA/cm2,
+resulting in an excellent PCE of 10.31% using a diphenyl etheradditive with Micro Lens Film.
+2. RESULTS AND DISCUSSION
+The molecular structures of rr-PTBS and rr-PTB7-Th areshown in Figure 1 a. To synthesize regioregular rr-PTBS and rr-
+PTB7-Th, the bis-brominated TT-BDT-TT monomer wassynthesized according to the literature procedures.
+28Then,
+both polymers were synthesized by conventional Stille cross-coupling reactions between bis-brominated TT-BDT-TT
+monomers and bis-trimethylstannylated BDT monomers as
+shown in Scheme S1 . The detailed synthesis of the monomers
+and polymers is described in Scheme S1 . After polymerization,
+both polymers were puri ﬁed by Soxhlet extraction with
+methanol, acetone, hexane, dichloromethane, chloroform, andchlorobenzene. The chlorobenzene fraction of each polymerwas obtained as a dark black solid. The yields of rr-PTBS andrr-PTB7-Th were 91 and 42%, respectively. Unlike rr-PTBS, rr-
+PTB7-Th dissolved well in chloroform, and the yield of rr-PTB7-Th in the chloroform fraction was 52%. The number-average molecular weights ( M
+n) and polydispersity indices
+(PDI, Mw/Mn) of rr-PTBS and rr-PTB7-Th were estimated by
+high-temperature gel-permeation chromatography (HT-GPC)analysis at 150 °C in 1,2,4-trichlorobenzene as an eluent relative
+to polystyrene standards to be 40.7 and 35.8 kDa, respectively,and 2.53 and 2.49, respectively. The GPC pro ﬁles of rr-PTBS
+and rr-PTB7-Th show that both polymers are mainly composedof high-molar mass polymers ( Figures S7 and S8 ). It is well-
+known that the molecular mass distribution of the polymers hasas t r o n ge ﬀect on their optoelectronic properties and
+photovoltaic performances.
+34,35
+Figure 1 b shows the normalized ultraviolet −visible (UV −vis)
+absorption spectra of rr-PTBS and rr-PTB7-Th in achlorobenzene solution and thin solid ﬁlms. The corresponding
+optoelectronic properties, including absorption peak wave-length and optical bandgap, are summarized in Table 1 . Both
+polymers exhibit a broad absorption band from 300 to 800 nm.In addition, they show distinct vibrational features next to theirabsorption maxima in solution as well as ﬁlm, indicating the
+existence of ordered aggregation and strong intermolecularπ−πstacking. Because rr-PTBS possesses an electron-donating
+ethylhexyl thio-thiophene side chain in the BDT segment, it
+shows an absorption in solution and ﬁlm that is red-shifted by
+10−15 nm compared to that of rr-PTB7-Th.
+33Both polymers
+exhibit strong vibronic features in the UV −vis spectra of the
+diluted solution, which are similar to the UV −vis spectra of
+theirﬁlms. This result indicates that their molecular rigidity can
+form intermolecular interactions in solution.36When both
+Figure 1. (a) Chemical structures of PTB7-Th, PBDTT-S-TT, rr-
+PTB7-Th, and rr-PTBS. (b) Normalized ultraviolet −visible absorption
+spectra of rr-PTBS and rr-PTB7-Th as thin ﬁlms and in a
+chlorobenzene solution.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.7b00595
+Chem. Mater. 2017, 29, 4301 −43104302
+
+solutions are heated, their absorption maxima are blue-shifted
+because of a decrease in the level of interaction between thepolymer backbones as shown in Figure S10 .37The maximal
+absorption peak of rr-PTBS in ﬁlm exhibits a slight red-shift
+compared to that of rr-PTBS in solution because of the
+electron-donating ethylhexyl thio-thiophene side chain.33
+The optical bandgaps ( Egopt) of rr-PTBS and rr-PTB7-Th are
+1.58 and 1.61 eV, respectively. These results suggest that bothpolymers can be used as promising electron donor materials forBHJ OPV devices. The highest occupied molecular orbital(HOMO, E
+HOMO ) and lowest unoccupied molecular orbital
+(LUMO, ELUMO ) energy levels of both polymers were evaluated
+by electrochemical cyclic voltammetry (CV) as shown in Figure
+S11andTable 1 . The HOMO levels of rr-PTBS and rr-PTB7-
+Th are −5.22 and −5.20 eV, respectively. The LUMO levels of
+rr-PTBS and rr-PTB7-Th are −3.84 and −3.68 eV, respectively.
+These results clearly demonstrate that both HOMO andLUMO energy levels of rr-PTBS are down-shifted because of itsethylhexyl thio-thiophene side chain compared to those of rr-PTB7-Th.
+33
+To investigate and compare the photovoltaic properties of rr-
+PTBS and rr-PTB7-Th, BHJ OPV devices with an indium tin
+oxide (ITO)/ZnO/polymer:[6,6]-phenyl C 71butyric acid
+methyl ester (PC 71BM)/MoO 3/Ag inverted device con ﬁgu-
+ration were fabricated. The OPV devices were fabricated usingrr-PTBS or rr-PTB7-Th as an electron donor and PC
+71BM as
+an electron acceptor material in the photoactive layer. Theoptimization of the BHJ OPV device was systemicallyperformed by adjusting major factors such as the blend ratio
+of the donor and acceptor, the polymer:PC
+71BM concentration,
+and the ratio of the processing additive ( Figures S12, S13, S16,
+and S17 ). The OPV device performance was ﬁrst optimized by
+processing polymer:PC 71BM (1:1.5 weight ratio) at a
+concentration of 15 mg/mL in a chlorobenzene solvent with3% (v/v) 1,8-diiodooctane (DIO) as an additive, which weretypically optimized conditions for PTB7-based polymers.Figure 2 a shows the current density −voltage ( J−V) character-
+istics of the BHJ OPV devices under AM 1.5G illumination
+(100 mW/cm
+2). The photovoltaic characteristics of the OPV
+devices, including the corresponding open-circuit voltage ( Voc),
+short-circuit current ( Jsc),ﬁll factor (FF), and power conversion
+eﬃciency (PCE), are listed in Table 2 . Contrary to our
+expectations, rr-PTB7-Th-based OPV devices show a powerconversion e ﬃciency (PCE) of 7.04% with an open-circuit
+voltage ( V
+oc) of 0.78 V, a short-circuit current ( Jsc) of 15.36
+mA/cm2, and a ﬁll factor (FF) of 59.08%. The Jscvalue is
+increased because of the regioregularity of rr-PTB7-Th, whilethe FF value is decreased compared to those of conventionalPTB7-Th-based OPV devices.
+33In contrast, OPV devices based
+on rr-PTBS exhibit a highly improved Jscof 16.97 mA/cm2,a
+FF of 64.16%, and a Vocof 0.80 V, resulting in a PCE of 8.68%.
+These results verify that the signi ﬁcant improvement in the
+photovoltaic performance of the rr-PTBS is mainly due to the
+incorporation of alkyl thio-thiophene-substituted BDT withregioregularity in the polymer backbone. Figure 2 b shows the
+external quantum e ﬃciencies (EQEs) of the OPV devices based
+on the rr-PTBS:PC 71BM and rr-PTB7-Th:PC 71BM blended
+ﬁlms with 3% (v/v) DIO under AM 1.5G illumination (100
+mW cm−2). The rr-PTBS-based OPV device shows a
+photoresponse in the range of 350 −800 nm and has the
+highest EQE value of >70% at 710 nm, which is consistent withthe UV −vis absorption spectrum of the rr-PTBS ﬁlm. However,
+the rr-PTB7-Th-based OPV device exhibits a relatively lowerEQE,∼60% in the range of 480 −700 nm, with a maximum of
+63.1% at 690 nm. This result supports the possibility that therr-PTBS-based OPV device shows a J
+scand a PCE that are
+higher than those of the rr-PTB7-Th-based OPV device. Tounderstand why the rr-PTBS-based OPV devices show betterphotovoltaic performance than rr-PTB7-Th-based OPV
+devices, we examined the dependence of J
+scand Vocon light
+intensity. Figure 3 a presents the double-logarithmic diagram of
+theJscon the light intensity. It is linearly ﬁtted with the power
+law Jsc∝Iα, where Iis the light intensity and αis the
+recombination parameter. It is well-known that the αvalue can
+be related to bimolecular recombination in the photoactivelayer. In addition, an αvalue closer to 1 leads to negligibleTable 1. Optical and Electrochemical Properties of rr-PTBS and rr-PTB7-Th
+polymer λmaxsolaλmaxﬁlmbλonsetﬁlmbHOMOc(eV) LUMOd(eV) EgU Ve(eV) EgC Vf(eV)
+rr-PTBS 705 710 785 −5.22 −3.84 1.58 1.38
+rr-PTB7-Th 695 695 770 −5.20 −3.68 1.61 1.52
+aMeasurements in a chlorobenzene solution.bMeasurements in ﬁlms spin-casted on a glass.cHOMO level estimated from cyclic voltammetry
+measurement.dLUMO level estimated from cyclic voltammetry measurement.eOptical bandgap determined from the onset of the absorption in the
+ﬁlm.fElectrochemical bandgap estimated by cyclic voltammetry measurement.
+Figure 2. rr-PTBS or rr-PTB7-Th:PC 71BM (1:1.5 weight ratio) in a
+chlorobenzene solvent with 3% (v/v) 1,8-diiodooctane (DIO) as anadditive: (a) current density −voltage ( J−V) characteristics and (b)
+EQE spectra of BHJ OPV devices based on both polymers.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.7b00595
+Chem. Mater. 2017, 29, 4301 −43104303
+
+bimolecular recombination. The extracted αvalues of the rr-
+PTBS- and rr-PTB7-Th-based OPV devices are 0.992 and0.949, respectively. This result clearly indicates that thebimolecular recombination in the rr-PTBS-based OPV devicesis suppressed.
+38−42Figure 3 b shows the plots of Vocas a
+logarithmic function of light intensity with a slope of kT/q,
+where kis Boltzmann ’s constant, qis the elementary charge,
+andTis the temperature. If the slope is larger than kT/q, trap-
+assisted recombination takes place in the photoactive layer.This can be caused by a decreased bimolecular recombination
+rate. The rr-PTBS-based OPV devices show less V
+ocdepend-
+ence on light intensity (1.18 kT/q) than the rr-PTB7-Th-based
+OPV devices (1.38 kT/q). Therefore, trap-assisted recombina-
+tion is also suppressed in the photoactive layer of the rr-PTBS-based OPV devices. As a result, the rr-PTBS-based OPVdevices show less bimolecular and trap-assisted recombination,resulting in highly enhanced J
+sc, FF, and PCE values.43To understand this enhancement of photovoltaic perform-
+ance based on rr-PTBS compared to rr-PTB7-Th, it is
+necessary to investigate the various physical properties of the
+polymers such as crystallinity, BHJ ﬁlm morphology, and
+charge carrier mobility. First, to investigate the molecular
+ordering structures of polymers, grazing incidence wide-angle
+X-ray scattering (GIWAXS) analysis was performed on pristineand blended polymer ﬁlms. Figure 4 shows the GIWAXS
+images of pristine polymers and polymer:PC
+71BM [1:1.5 (w/
+w)] blended ﬁlms containing 3% (v/v) DIO. As shown in
+Figure 4 a−c, GIWAXS images on the pristine ﬁlms of rr-PTBS,
+rr-PTB7-Th, and PTB7-Th show a perfect face-on orientation.
+However, the rr-PTBS and rr-PTB7-Th ﬁlms exhibit a face-on
+orientation pattern with the pronounced π−πstacking peak
+(010) intensities in the out-of-plane direction ( qz≈1.59−1.63
+Å−1) that is stronger than that of the PTB7-Th ﬁlm. This result
+indicates that the structural regioregularity for polymer
+backbones of rr-PTBS and rr-PTB7-Th improves the face-on
+orientation in their ﬁlms compared to that of PTB7-Th with a
+regiorandomly oriented packing structure. Furthermore, the rr-
+PTBS ﬁlm exhibits π−πstacking spacing [ d(010)≈3.83 Å]
+much shorter than those of rr-PTB7-Th and PTB7-Th ﬁlms,
+which were 3.93 and 3.90 Å, respectively ( Figure S14b and
+Table S3 ). This dense π−πstacking ordering of rr-PTBS can be
+favorable for e ﬀective charge transport and consequently
+improved Jscand FF. On the other hand, rr-PTBS shows a
+lamellar spacing [ d(100)≈24.18 Å] slightly longer than those of
+rr-PTB7-Th [ d(100)≈23.97 Å] and PTB7-Th [ d(100)≈23.48
+Å]. This result can be attributed to the elongated side chains by
+introducing a sulfur atom on the BDT segment of rr-PTBS
+compared to the side chain without the sulfur atom of rr-PTB7-Th or PTB7-Th. The crystallite correlation length ( L
+c) for the
+pristine polymers is calculated with the Scherrer equation.44,45
+The corresponding lamellar correlation length [ Lc(100)from the
+in-plane direction] and π−πstacking correlation length [ Lc(010)
+from the out-of-plane direction] of rr-PTBS, rr-PTB7-Th, and
+PTB7-Th are summarized in Table S4 . The lamellar correlation
+lengths of rr-PTBS, rr-PTB7-Th, and PTB7-Th pristine ﬁlms
+are 67.16, 57.62, and 56.53 Å, respectively. The π−πstacking
+correlation lengths of rr-PTBS, rr-PTB7-Th, and PTB7-Thpristine ﬁlms are 18.84, 16.71, and 16.91 Å, respectively. The rr-
+PTBS exhibits crystallite correlation lengths in both lamellar
+andπ−πstacking for the face-on orientation more increased
+than those of rr-PTB7-Th and PTB7-Th, whereas rr-PTB7-Th
+and PTB7-Th show similar lamellar and π−πcorrelation
+lengths. As a result, rr-PTBS shows improved crystallinity aswell as face-on orientation packing in a ﬁlm compared to those
+of rr-PTB7-Th and PTB7-Th ﬁlms. It is well-known that the
+face-on orientation with the high crystallinity of polymers is
+advantageous for photovoltaic applications and producesTable 2. Comparison of Photovoltaic Characteristics with Those of Previously Reported Highly E ﬃcient PTB-Based Polymersa
+polymer Voc(V) Jsc(mA/cm2) FF (%) PCE (%) ref
+PTB7-Th 0.77 14.99 63.92 7.42 33
+PBDTT-S-TT 0.84 15.32 65.49 8.42 33
+rr-PTB7-Thb0.78 (0.78 ±0.01) 15.36 (15.35 ±0.01) 59.08 (58.27 ±0.81) 7.04 (6.96 ±0.08) this work
+rr-PTBSb0.80 (0.80 ±0.01) 16.97 (17.02 ±0.05) 64.16 (62.06 ±2.10) 8.68 (8.46 ±0.22) this work
+rr-PTBSc0.83 (0.82 ±0.01) 18.53 (18.06 ±0.47) 63.50 (64.13 ±0.63) 9.71 (9.48 ±0.23) this work
+rr-PTBSd0.82 (0.82 ±0.01) 19.72 (19.63 ±0.09) 63.82 (63.33 ±0.49) 10.31 (10.19 ±0.12) this work
+aAverage values in parentheses were obtained from >16 devices.bPolymer:PC71BM (1:1.5 weight ratio) in a chlorobenzene solvent with 3% (v/v)
+DIO.cPolymer:PC71BM (1:1.5 weight ratio) in a chlorobenzene solvent with 2% (v/v) DPE.dPolymer:PC71BM (1:1.5 weight ratio) in a
+chlorobenzene solvent with 2% (v/v) diphenyl ether and Micro Lens Film (MLF).
+Figure 3. Dependence of (a) Jscand (b) Vocon light intensity for the
+rr-PTBS and rr-PTB7-Th:PC71BM blended ﬁlm with DIO.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.7b00595
+Chem. Mater. 2017, 29, 4301 −43104304
+
+eﬃcient charge carrier transport of separated holes and
+electrons.46−48Panels d −fo fFigure 4 and panels c and d of
+Figure S14 display the GIWAXS images and pro ﬁles of rr-
+PTBS, rr-PTB7-Th, and PTB7-Th blended ﬁlms with PC71BM
+containing 3% (v/v) DIO. In the blended ﬁlms, polymer
+ordering structures have dramatically changed to show bimodal
+structures with edge-on and face-on orientations. As shown in
+Figure 4 d−f and Figure S14d , the rr-PTBS:PC 71BM and PTB7-
+Th:PC71BM blended ﬁlms show π−πstacking peaks in the out-
+of-plane direction ( qz≈1.58−1.59 Å−1), whereas the rr-PTB7-
+Th:PC 71BM blended ﬁlm exhibits a much weaker peak ( qz≈
+1.59 Å−1) in the same direction. As a result, the rr-
+PTBS:PC 71BM and PTB7-Th:PC 71BM blended ﬁlms possessa face-on orientation that is better than that of the rr-PTB7-
+Th:PC 71BM blended ﬁlm. However, π−πstacking spacings,
+d(010), for the blended ﬁlms of rr-PTBS, rr-PTB7-Th, and
+PTB7-Th are almost similar (3.93, 3.94, and 3.97 Å,
+respectively). The lamellar spacing values, d(100), in the in-
+plane direction of the rr-PTBS:PC 71BM, rr-PTB7-Th:PC 71BM,
+and PTB7-Th:PC 71BM blended ﬁlms are 22.21, 21.51, and
+21.65 Å, respectively. The out-of-plane lamellar spacing values,d
+(100), of the rr-PTBS:PC71BM, rr-PTB7-Th:PC71BM, and
+PTB7-Th:PC 71BM blended ﬁlms are 21.33, 20.38, and 20.85
+Å, respectively. The rr-PTBS:PC 71BM blended ﬁlm shows a
+lamellar spacing in both directions due to the introduction of a
+sulfur atom on its side chains that is slightly longer than those
+Figure 4. Grazing incidence wide-angle X-ray scattering (GIWAXS) of pristine polymer ﬁlms for (a) rr-PTBS, (b) rr-PTB7-Th, and (c) PTB7-Th
+and polymer:PC71BM blended ﬁlms with 3% (v/v) DIO for (d) rr-PTBS, (e) rr-PTB7-Th, and (f) PTB7-Th.
+Figure 5. Tapping mode AFM topographies and TEM images of blended ﬁlms of (a and d) the rr-PTBS:PC71BM blended ﬁlm with DIO, (b and e)
+the rr-PTB7-Th:PC71BM blended ﬁlm with DIO, and (c and f) the PTB7-Th:PC71BM blended ﬁlm with DIO.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.7b00595
+Chem. Mater. 2017, 29, 4301 −43104305
+
+of rr-PTB7-Th:PC 71BM and PTB7-Th:PC 71BM blended ﬁlms.
+The calculated lamellar stacking correlation lengths, Lc(100),i n
+the in-plane direction are 125.72, 94.25, and 115.22 Å for therr-PTBS:PC
+71BM, rr-PTB7-Th:PC 71BM, and PTB7-
+Th:PC 71BM blended ﬁlms, respectively ( Table S5 ). The
+calculated lamellar stacking correlation lengths, Lc(100), in the
+out-of-plane direction are 97.45, 83.12, and 93.56 Å for rr-
+PTBS:PC71BM, rr-PTB7-Th:PC71BM, and PTB7-Th:PC71BM
+blended ﬁlms, respectively ( Table S5 ). These results con ﬁrm
+that rr-PTBS has molecular ordering structure and crystallinitythat are favorable for photovoltaic applications not only in thepristine ﬁlm but also in the blended ﬁlm compared to those of
+rr-PTB7-Th and PTB7-Th.
+Atomic force microscopy (AFM) and transmission electron
+microscopy (TEM) were used to evaluate the nanoscalemorphology of rr-PTBS:PC
+71BM, rr-PTB7-Th:PC 71BM, and
+PTB7-Th:PC 71BM blended ﬁlms prepared in chlorobenzene
+without and with DIO as a processing additive. Without theDIO processing additive, large aggregations in all blended ﬁlms
+are observed in AFM and TEM images as shown in Figure S15 .
+They can reduce the level of exciton dissociation and charge
+recombination, which lowers J
+scand FF. On the other hand,
+after all the blended ﬁlms are processed with the DIO additive,
+their morphology changes obviously. As shown in Figure 5 , the
+rr-PTBS:PC 71BM and PTB7-Th:PC 71BM blended ﬁlms show
+favorable phase separation and a homogeneous interpenetratingnetwork with a moderate root-mean-square (RMS) surfaceroughness of 2.41 and 2.97 nm, respectively.
+49However, the rr-
+PTB7-Th:PC 71BM blended ﬁlm exhibits a very smooth surface
+with a RMS roughness of around 1 nm, leading to a reduced
+level of charge collection because of the decrease in the contact
+area between the photoactive layer and interfacial layer.50,51In
+addition, it shows the ﬁbril-like morphology with small domains
+(around 30 nm in diameter), which cause an unfavorableexciton dissociation and charge transport.40,52Therefore, it
+results in Jsc, FF, and PCE values that are lower than the values
+of the others. The balanced charge carrier mobility between thehole and electron is also an important factor for high-e ﬃciency
+BHJ OPV devices. To examine the charge carrier mobility ofthe rr-PTBS:PC
+71BM and rr-PTB7-Th:PC 71BM blended ﬁlms,
+hole- and electron-only devices were fabricated with ITO/
+PEODT:PSS/polymer:PC71BM/Au and ITO/ZnO/poly-
+mer:PC 71BM/LiF/Al con ﬁgurations, respectively.53−55Hole
+and electron mobility were calculated from the space-charge-limited current (SCLC) measurements as shown in panels aand b of Figure 6 . The hole mobilities of rr-PTBS and rr-PTB7-
+Th are 9.25 ×10
+−5and 4.74 ×10−5cm2V−1s−1, respectively.
+The electron mobilities of rr-PTBS and rr-PTB7-Th are 9.33 ×
+10−5and 5.85 ×10−5cm2V−1s−1, respectively.56These results
+verify that the hole and electron mobility of rr-PTBS are ∼2.0
+and∼1.6 times higher than those of rr-PTB7-Th, respectively.
+In addition, rr-PTBS exhibits a charge carrier mobility ( μe/μh∼
+1.01) much more balanced than that of rr-PTB7-Th ( μe/μh∼
+1.23). This result clearly con ﬁrms that rr-PTBS has
+bicontinuous interpenetrating pathways for hole and electrontransport more desirable than those of rr-PTB7-Th, leading toenhanced FF and J
+scvalues. To further improve the
+performance of the rr-PTBS polymer for BHJ OPV devices,we utilized di ﬀerent additives to fabricate OPV devices (see
+Figure S16 ).57,58
+In particular, the diphenyl ether (DPE) additive showed the
+best photovoltaic performance. As shown in Figure 7 b, the BHJ
+OPV device with rr-PTBS using 2% (v/v) DPE shows a Jscof
+Figure 6. (a) Hole carrier mobility ( μh) and (b) electron carrier
+mobility ( μe) of rr-PTBS:PC 71BM and rr-PTB7-Th:PC 71BM blended
+ﬁlms with DIO.
+Figure 7. (a) Schematic representation of the inverted structure BHJ
+OPV with Micro Lens Film. (b) Current density −voltage ( J−V)
+characteristics of inverted BHJ OPVs based on rr-PTBS and PC 71BM
+blended ﬁlms using a CB solvent containing 2% (v/v) DPE without
+and with Micro Lens Film.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.7b00595
+Chem. Mater. 2017, 29, 4301 −43104306
+
+18.53 mA/cm2,aVocof 0.83 V, and a FF of 63.50%, thus
+resulting in a PCE of 9.71%. The improvement in thephotovoltaic performance is mainly due to the enhancedcharge extraction (as shown in Figure S17 ). Finally, to achieve
+the highest PCE of ≥10% using rr-PTBS, Micro Lens Film
+(MLF) is integrated into the bottom side of the BHJ OPVdevice as shown in Figure 7 a.
+59,60After MLF is integrated, the
+BHJ OPV device exhibits a PCE of 10.31% with a Jscof 19.72
+mA/cm2,aVocof 0.82 V, and a FF of 63.82%, indicating that
+theJscvalue can be increased by ∼6% because of additional
+light absorption by the photoactive layer.
+3. CONCLUSION
+In conclusion, we demonstrate a systematic study of molecularconstruction in the PTB7-Th-based regioregular polymers withan A−D
+1−A−D2or A−D1−A−D1conﬁguration. These two
+regioregular polymers employ the same conjugated backbonebut possess di ﬀerent side chains, ethylhexyl thiophene and
+ethylhexyl thio-thiophene. A di ﬀerent molecular construction
+has led to di ﬀerent intermolecular interactions, optoelectronic
+properties, and device performance. The rr-PTB7-Th-basedOPV devices exhibited a PCE of only 7.04%, but rr-PTBS withalternating ethylhexylthio side chains showed an improved PCEof 8.68%. The GIWAXS results indicated that the rr-PTBS:PC
+71BM blended ﬁlm exhibited a face-on orientation
+that was stronger than that of the rr-PTB7-Th:PC 71BM
+blended ﬁlm. In the morphology analysis, the rr-PTBS:PC 71BM
+blended ﬁlm exhibited favorable phase separation and moderate
+surface roughness, while the rr-PTB7-Th:PC 71BM blended ﬁlm
+showed a very smooth surface and ﬁbril-like morphology with
+small domains. The rr-PTBS:PC 71BM blended ﬁlm exhibited
+hole and electron mobility more balanced than that of the rr-PTB7-Th:PC
+71BM blended ﬁlm, which indicates that rr-PTBS
+has bicontinuous interpenetrating pathways for hole andelectron transport that are more desirable than those of rr-PTB7-Th. The best-optimized rr-PTBS-based OPV devicesshowed a PCE of 10.31%. These results can serve as a guidelinefor future material design.
+4. EXPERIMENTAL SECTION
+All chemical reagents were purchased from commercial supplies and
+used without further puri ﬁcation.
+4.1. rr-PTB7-Th. Monomeric TB7 (0.305 g, 0.224 mmol) and a
+DiSn-BDT (0.202 g, 0.224 mmol), toluene (5 mL), and
+dimethylformamide (DMF) (3 mL) were charged into a ﬂask under
+a nitrogen atmosphere to obtain a clear solution. The solution was
+bubbled with nitrogen for 30 min. Then, tetrakis(triphenylphosphine)-
+palladium [Pd(PPh3)4, 5.5 mg, 4.8 μmol] was added to the solution.
+The mixed solution was stirred at 100 °Cf o r7 2h .A f t e r
+polymerization, 4-bromobenzotri ﬂuoride (0.5 mL) was added to the
+solution. The resulting solution was stirred for 12 h and then cooled toroom temperature.61Then, the reaction mixture was poured into
+methanol (100 mL). The precipitated polymer was puri ﬁed by Soxhlet
+extraction using methanol, acetone, hexane, dichloromethane, chloro-
+form, and chlorobenzene. The chlorobenzene extract was concentrated
+and then poured into methanol. The puri ﬁed polymer was collected
+and dried under vacuum overnight. Therefore, puri ﬁed rr-PTB7-Th
+with a purple-black luster (164 mg, 42%) was obtained. Mn= 35.8
+kDa, and PDI = 2.49. Anal. Calcd (%) for (C99H117F2O4S12)n:C ,
+66.29; H, 6.57; S, 21.45. Found: C, 66.29; H, 6.44; S, 21.32.
+4.2. rr-PTBS. Monomeric TB7 (0.739 g, 0.543 mmol) and DiSn-
+BDTS (0.526 g, 0.543 mmol), toluene (12 mL), and DMF (5 mL)
+were charged into a ﬂask under a nitrogen atmosphere to obtain a clear
+solution. The solution was bubbled with nitrogen for 30 min. Then,tetrakis(triphenylphosphine)palladium [Pd(PPh
+3)4, 11.6 mg, 0.01mmol] was added to the solution. The mixed solution was stirred at
+100°C for 72 h. After polymerization, 4-bromobenzotri ﬂuoride (0.8
+mL) was added to the solution. Then, the resulting solution was
+stirred for 12 h and cooled to room temperature.61Then, the reaction
+mixture was poured into methanol (200 mL). The precipitatedpolymer was puri ﬁed by Soxhlet extraction using methanol, acetone,
+hexane, dichloromethane, chlor oform, and chlorobenzene. The
+chlorobenzene extract was concentrated and then poured intomethanol to obtain the puri ﬁed polymer. The puri ﬁed polymer was
+collected and dried under vacuum overnight. Therefore, puri ﬁed rr-
+PTBS with a purple-black luster (915 mg, 91%) was obtained. M
+n=
+40.7 kDa, and PDI = 2.53. Anal. Calcd (%) for (C99H117F2O4S14)n:C ,
+64.00; H, 6.31; S, 24.16. Found: C, 63.48; H, 6.35; S, 24.15.
+4.3. Characterization and Measurements. Materials were
+characterized by1H nuclear magnetic resonance (NMR) and13C
+NMR spectroscopy (AVANTEC III, 400 MHz). The number- andweight-average molecular weights of polymers were measured by high-
+temperature gel-permeation chromatography (HT-GPC) using 1,2,4-
+trichlorobenzene as an eluent at 150 °C relative to polystyrene
+standards. UV −vis spectra were obtained with Mecasys Optizen Pop
+spectrophotometer. All cyclic voltammetry (CV) measurements were
+performed using an AutoLab analyzer with platinum as a counter
+electrode, indium tin oxide (ITO) coated with a thin ﬁlm as a working
+electrode, and a Ag/Ag
++electrode as a reference electrode at a scan
+rate of 100 mV/s. The supporting electrolyte was 0.1 M
+tetrabutylammonium hexa ﬂuorophosphate (Bu4NPF6) in an anhy-
+drous acetonitrile solution. A ferrocene/ferrocenium (Fc/Fc+) redox
+couple was used as a calibration reference to estimate the energy levels
+of polymers from the vacuum energy level. The half-wave potential
+(E1/2) for oxidation of the Fc/Fc+redox couple is assumed to be 4.8
+eV below the vacuum level. The surface morphology of polymers was
+determined using atomic force microscopy (AFM) (NX10, Park
+systems) and transmission electron microscopy (TEM) (Hitachi, HF-3300).
+4.4. GIWAXS Measurement and Characterization. GIWAXS
+measurements were performed at the Pohang Accelerator Laboratory ’s
+PLS-II 9A U-SAXS beamline. X-rays originating from an in-vacuum
+undulator (IVU) were monochromated ( E
+k= 11.070 keV, and λ=
+1.119 Å) using a Si (111) double-crystal monochromator and focused
+horizontally and vertically at the sample position [450 ( H)μm×60
+(V)μm in full width at half-maximum (fwhm)] with a K −B-type
+focusing mirror system. A GIWAXS sample stage was equipped with a
+seven-axis motorized stage for ﬁne alignment of thin samples, and the
+incidence angle of the X-rays was adjusted to 0.12 °. GIWAXS patterns
+were recorded using a two-dimensional CCD detector (Rayonix
+SX165). X-ray irradiation required 3 s, depending on the saturation
+level of the detector. The di ﬀraction angle was calibrated to a sucrose
+standard (monoclinic, P21,a= 10.8631 Å, b= 8.7044 Å, c= 7.7624 Å,
+andβ= 102.938 °). The sample −detector distance was ∼225.42 mm.
+Samples for GIWAXS measurements were prepared by spin-coating
+p o l y m e ro rp o l y m e r : P C71BM (1:1.5 w/w) blended solutions
+(chlorobenzene, 15 mg/mL) without or with 3% (v/v) DIO onto Sisubstrates. The GIWAXS images were evaluated on the basis of the
+relationship between the scattering vector ( q) and dspacing ( q=2π/
+d). The crystallite correlation lengths ( L
+cin angstroms) for the pristine
+polymers and polymer:PC 71BM blended ﬁlms with 3% (v/v) DIO
+were calculated with the equation Lc=( 2πK)/fwhm (Å−1).Kis a
+shape factor ( ∼0.9). The fwhm values are estimated by a Gaussian
+function ﬁtted to the (100) and (010) di ﬀractions.
+4.5. Hole and Electron Mobility Measurements. Hole-only and
+electron-only devices were fabricated with an ITO/PEDOT:PSS/
+polymer:PC71BM/Au and ITO/ZnO/polymer:PC71BM/LiF/Al struc-
+ture.54,55The hole and electron carrier mobility were calculated by
+Mott−Gurney ’s law ( eq 1)
+εεμ=JV
+L9
+8r02
+3 (1)
+where ε0is the free-space permittivity, εris the dielectric constant of
+the polymer:PC 71BM blend ﬁlm,μis the charge carrier mobility, VisChemistry of Materials Article
+DOI: 10.1021/acs.chemmater.7b00595
+Chem. Mater. 2017, 29, 4301 −43104307
+
+the applied voltage ( V=Vap−Vbi−Vr, where Vapis the applied bias,
+Vbiis the built-in potential due to the di ﬀerence in the electrical
+contact work function, and Vris the voltage drop due to contact
+resistance and series resistance across the electrodes), and Lis the
+thickness of a photoactive layer.53
+4.6. Fabrication and Measurements of BHJ OPV Devices.
+BHJ OPV devices were prepared as follows. An indium tin oxide
+(ITO)-coated glass was cleaned using ultrasonic treatment in acetone,
+deionized (DI) water, and isopropyl alcohol. The cleaned ITO-coatedglass was treated in a UV −ozone chamber for 20 min and spin-coated
+with a ZnO solution. The ZnO solution was prepared by dissolving
+zinc acetate dihydrate [Zn(CH
+3COO) 2·2H2O, 1.0 g] and ethanol-
+amine (NH2CH2CH2OH, 0.28 g) in 2-methoxyethanol
+(CH3OCH2CH2OH, 10 mL). The ZnO-coated ITO glass was
+annealed for 1 h at 200 °C in the atmosphere. The thickness of the
+ZnO layer was ∼40 nm. The blended polymer and [6,6]-phenyl-C71-
+butyric acid methyl ester (PC71BM) in di ﬀerent weight ratios were
+dissolved in chlorobenzene with DIO or DPE. The polymer:PC71BM
+blended solution was spin-coated onto the ZnO layer and dried at
+room temperature. Then, MoO3(10 nm) and Ag (100 nm) were
+deposited using thermal evaporation in a high-vacuum thermalevaporator (<10
+−7Torr). Finally, Micro Lens Film was attached to
+the glass substrate. Therefore, inverted-type BHJ OPV devices with a
+MLF/ITO/ZnO (40 nm)/polymer:PC71BM/MoO3(10 nm)/Ag (100
+nm) con ﬁguration were fabricated. The current density −voltage ( J−V)
+characteristics of the BHJ OPV devices without encapsulation were
+measured in air using a solar simulator (K-3300, McScience). Acrystalline Si photodiode (K801S-K13, McScience) was used as astandard to compensate for a light intensity of 1 sun (100 mW cm
+−2).
+■ASSOCIATED CONTENT
+*SSupporting Information
+The Supporting Information is available free of charge on the
+ACS Publications website at DOI: 10.1021/acs.chemma-
+ter.7b00595 .
+Experimental details of the synthesis of monomers and
+polymers,1H and13C NMR spectra, UV −vis spectra,
+cyclic voltammograms, and photovoltaic performances of
+BHJ OPV devices ( PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+*E-mail: youngulee@dgist.ac.kr .
+*E-mail: bglim@lgchem.com .
+ORCID
+Youngu Lee: 0000-0001-5014-1117
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+This research was supported by the Technology Development
+Program to Solve Climate Changes of the National Research
+Foundation (NRF) funded by the Ministry of Science, ICT &
+Future Planning (NRF-2015M1A2A2056216). This researchwas supported by the Basic Science Research Program through
+the National Research Foundation of Korea (NRF) funded by
+the Ministry of Education, Science, and Technology (NRF-2015R1A2A2A01003622). This work was also supported by
+the Ministry of Education (MOE) and National Research
+Foundation of Korea (NRF) through the Human ResourceTraining Project for Regional Innovation (2015035858).■REFERENCES
+(1) Heeger, A. J. Semiconducting polymers: the Third Generation.
+Chem. Soc. Rev. 2010 ,39, 2354−2371.
+(2) Li, G.; Zhu, R.; Yang, Y. Polymer solar cells. Nat. Photonics 2012 ,
+6, 153−161.
+(3) Huang, Y.; Kramer, E. J.; Heeger, A. J.; Bazan, G. C. Bulk
+Heterojunction Solar Cells: Morphology and Performance Relation-ships. Chem. Rev. 2014 ,114, 7006−7043.
+(4) Lu, L.; Zheng, T.; Wu, Q.; Schneider, A. M.; Zhao, D.; Yu, L.
+Recent Advances in Bulk Heterojunction Polymer Solar Cells. Chem.
+Rev.2015 ,115, 12666 −12731.
+(5) Ha, Y.-H.; Lee, J. E.; Hwang, M.-C.; Kim, Y. J.; Lee, J.-H.; Park,
+C. E.; Kim, Y.-H. A New BDT-Based Conjugated Polymer withDonor-Donor Composition for Bulk Heterojunction Solar Cells.Macromol. Res. 2016 ,24, 457−462.
+(6) Yeom, J. H.; Park, S.; Kim, J.; Rhee, S.; Yu, J.-W. Rapid
+Processing for Organic Photovoltaic Devices. Macromol. Res. 2016 ,24,
+881−886.
+(7) He, Z.; Xiao, B.; Liu, F.; Wu, H.; Yang, Y.; Xiao, S.; Wang, C.;
+Russell, T. P.; Cao, Y. Single-junction polymer solar cells with highefficiency and photovoltage. Nat. Photonics 2015 ,9, 174−179.
+(8) Dou, L.; Liu, Y.; Hong, Z.; Li, G.; Yang, Y. Low-Bandgap Near-IR
+Conjugated Polymers/Molecules for Organic Electronics. Chem. Rev.
+2015 ,115, 12633 −12665.
+(9) Kesters, J.; Verstappen, P.; Raymakers, J.; Vanormelingen, W.;
+Drijkoningen, J.; D ’Haen, J.; Manca, J.; Lutsen, L.; Vanderzande, D.;
+Maes, W. Enhanced Organic So lar Cell Stability by Polymer
+(PCPDTBT) Side Chain Functionalization. Chem. Mater. 2015 ,27,
+1332−1341.
+(10) Liu, J.; Choi, H.; Kim, J. Y.; Bailey, C.; Durstock, M.; Dai, L.
+Highly Crystalline and Low Bandgap Donor Polymers for EfficientPolymer Solar Cells. Adv. Mater. 2012 ,24, 538−542.
+(11) Kim, H.; Lee, H.; Jeong, Y.; Park, J.-U.; Seo, D.; Heo, H.; Lee,
+D.; Ahn, Y.; Lee, Y. Synth. Met. 2016 ,211
+,7 5−83.
+(12) Kim, J. Y.; Kim, Y. U.; Kim, H. J.; Um, H. A.; Shin, J.; Cho, M.
+J.; Choi, D. H. Side-Chain Engineering of Diketopyrrolopyrrole-basedCopolymer Using Alkyl Ester Group for Efficient Polymer Solar Cell.Macromol. Res. 2016 ,24, 980−985.
+(13) Liu, P.; Zhang, K.; Liu, F.; Jin, Y.; Liu, S.; Russell, T. P.; Yip, H.-
+L.; Huang, F.; Cao, Y. Effect of Fluorine Content in Thienothio-phene−Benzodithiophene Copolymers on the Morphology and
+Performance of Polymer Solar Cells. Chem. Mater. 2014 ,26, 3009−
+3017.
+(14) Liang, Y.; Feng, D.; Wu, Y.; Tsai, S.-T.; Li, G.; Ray, C.; Yu, L.
+Highly Efficient Solar Cell Polymers Developed via Fine-Tuning ofStructural and Electronic Properties. J. Am. Chem. Soc. 2009 ,131,
+7792−7799.
+(15) Liang, Y.; Wu, Y.; Feng, D.; Tsai, S.-T.; Son, H.-J.; Li, G.; Yu, L.
+Development of New Semiconducting Polymers for High Perform-ance Solar Cells. J. Am. Chem. Soc. 2009 ,131,5 6−57.
+(16) Chen, H.-Y.; Hou, J.; Zhang, S.; Liang, Y.; Yang, G.; Yang, Y.;
+Yu, L.; Wu, Y.; Li, G. Polymer solar cells with enhanced open-circuit
+voltage and efficiency. Nat. Photonics 2009 ,3, 649−653.
+(17) Kim, J.; Shim, J. Y.; Song, S.; Kim, J.; Kim, I.; Kim, J. Y.; Suh, H.
+2,2-Dimethyl-2H-Benzimidazole Based Small Molecules for OrganicSolar Cells. Macromol. Res. 2015 ,23, 214−222.
+(18) Hou, J.; Chen, H.-Y.; Zhang, S.; Chen, R. I.; Yang, Y.; Wu, Y.;
+Li, G. Synthesis of a Low Band Gap Polymer and Its Application inHighly Efficient Polymer Solar Cells. J. Am. Chem. Soc. 2009 ,131,
+15586−15587.
+(19) Kleinhenz, N.; Yang, L.; Zhou, H.; Price, S. C.; You, W. Low-
+Band-Gap Polymers That Utilize Quinoid Resonance Structure
+Stabilization by Thienothiophene: Fine-Tuning of HOMO Level.Macromolecules 2011 ,44, 872−877.
+(20) Liang, Y.; Xu, Z.; Xia, J.; Tsai, S.-T.; Wu, Y.; Li, G.; Ray, C.; Yu,
+L. For the Bright Future Bulk Heterojunction Polymer Solar Cells
+with Power Conversion Efficiency of 7.4%. Adv. Mater. 2010 ,22,
+E135−E138.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.7b00595
+Chem. Mater. 2017, 29, 4301 −43104308
+
+(21) Liu, C.; Yi, C.; Wang, K.; Yang, Y.; Bhatta, R. S.; Tsige, M.; Xiao,
+S.; Gong, X. Single-Junction Polymer Solar Cells with Over 10%Efficiency by a Novel Two-Dimensional Donor −Acceptor Conjugated
+Copolymer. ACS Appl. Mater. Interfaces 2015 ,7, 4928−4935.
+(22) Sirringhaus, H.; Brown, P. J.; Friend, R. H.; Nielsen, M. M.;
+Bechgaard, K.; Langeveld-Voss, B. M. W.; Spiering, A. J. H.; Janssen, R.
+A. J.; Meijer, E. W.; Herwig, P.; de Leeuw, D. M. Two-dimensionalcharge transport in self-organized, high-mobility conjugated polymers.Nature 1999 ,401, 685−688.
+(23) McCulloch, I.; Heeney, M.; Bailey, C.; Genevicius, K.;
+Macdonald, I.; Shkunov, M.; Sparrowe, D.; Tierney, S.; Wagner, R.;
+Zhang, W.; Chabinyc, M. L.; Kline, R. J.; McGehee, M. D.; Toney, M.
+F. Liquid-crystalline semiconducting polymers with high charge-carriermobility. Nat. Mater. 2006 ,5, 328−333.
+(24) Lim, B.; Baeg, K.-J.; Jeong, H.-G.; Jo, J.; Kim, H.; Park, J.-W.;
+Noh, Y.-Y.; Vak, D.; Park, J.-H.; Park, J.-W.; Kim, D.-Y. A NewPoly(thienylenevinylene) Derivative with High Mobility and Oxidative
+Stability for Organic Thin-Film Transistors and Solar Cells. Adv.
+Mater. 2009 ,21, 2808−2814.
+(25) Ying, L.; Hsu, B. B. Y.; Zhan, H.; Welch, G. C.; Zalar, P.; Perez,
+L. A.; Kramer, E. J.; Nguyen, T.-Q.; Heeger, A. J.; Wong, W.-Y; Bazan,G. C. Regioregular Pyridal [2,1,3] thiadiazole π-Conjugated Copoly-
+mers. J. Am. Chem. Soc. 2011 ,133, 18538 −18541.
+(26) Qin, T.; Zajaczkowski, W.; Pisula, W.; Baumgarten, M.; Chen,
+M.; Gao, M.; Wilson, G.; Easton, C. D.; Mu ̈llen, K.; Watkins, S. E.
+Tailored Donor −Acceptor Polymers with an A −D1−A−D2 Structure:
+Controlling Intermolecular Interactions to Enable Enhanced PolymerPhotovoltaic Devices. J. Am. Chem. Soc. 2014 ,136, 6049−6055.
+(27) Kim, H.; Lee, H.; Seo, D.; Jeong, Y.; Cho, K.; Lee, J.; Lee, Y.
+Regioregular Low Bandgap Polymer with Controlled Thieno [3,4-b]
+thiophene Orientation for High-Efficiency Polymer Solar Cells. Chem.
+Mater. 2015 ,27, 3102−3107.
+(28) Heo, H.; Kim, H.; Lee, D.; Jang, S.; Ban, L.; Lim, B.; Lee, J.; Lee,
+Y. Regioregular D
+1-A-D2-A Terpolymer with Controlled Thieno [3,4-b]
+thiophene Orientation for High-Efficiency Polymer Solar CellsProcessed with Nonhalogenated Solvents. Macromolecules 2016 ,49,
+3328−3335.
+(29) Yao, H.; Zhao, W.; Zheng, Z.; Cui, Y.; Zhang, J.; Wei, Z.; Hou, J.
+PBDT-TSR: a highly efficient conjugated polymer for polymer solarcells with a regioregular structure. J. Mater. Chem. A 2016 ,4, 1708−
+1713.
+(30) Wen, W.; Ying, L.; Hsu, B. B. Y.; Zhang, Y.; Nguyen, T.-Q.;
+Bazan, G. C. Regioregular pyridyl [2,1,3] thiadiazole-co-indacenodithio-
+phene conjugated polymers. Chem. Commun. 2013 ,49, 7192−7194.
+(31) Wang, M.; Wang, H.; Yokoyama, T.; Liu, X.; Huang, Y.; Zhang,
+Y.; Nguyen, T.-Q.; Aramaki, S.; Bazan, G. C. High Open Circuit
+Voltage in Regioregular Narrow Band Gap Polymer Solar Cells. J. Am.
+Chem. Soc. 2014 ,136, 12576 −12579.
+(32) Deng, Y.; Liu, J.; Wang, J.; Liu, L.; Li, W.; Tian, H.; Zhang, X.;
+Xie, Z.; Geng, Y.; Wang, F. Dithienocarbazole and Isoindigo basedAmorphous Low Bandgap Conjugated Polymers for Efficient PolymerSolar Cells. Adv. Mater. 2014 ,26, 471−476.
+(33) Cui, C.; Wong, W.-Y.; Li, Y. Improvement of open-circuit
+voltage and photovoltaic properties of 2D-conjugated polymers byalkylthio substitution. Energy Environ. Sci. 2014 ,7, 2276−2284.
+(34) Lu, L.; Zheng, T.; Xu, T.; Zhao, D.; Yu, L. Mechanistic Studies
+of Effect of Dispersity on the Photovoltaic Performance of PTB7Polymer Solar Cells. Chem. Mater. 2015 ,27, 537−543.
+(35) Vangerven, T.; Verstappen, P.; Drijkoningen, J.; Dierckx, W.;
+Himmelberger, S.; Salleo, A.; Vanderzande, D.; Maes, W.; Manca, J. V.Molar Mass versus Polymer Solar Cell Performance: Highlighting theRole of Homocouplings. Chem. Mater. 2015 ,27, 3726−3732.
+(36) Lim, B.; Yeo, J.-S.; Khim, D.; Kim, D.-Y. Synthesis and
+Photovoltaic Properties of a Thienylenevinylene and Diketopyrrolo-
+pyrrole Copolymer with High Mobility. Macromol. Rapid Commun.
+2011 ,32, 1551−1556.
+(37) Fei, Z.; Boufflet, P.; Wood, S.; Wade, J.; Moriarty, J.; Gann, E.;
+Ratcliff, E. L.; McNeill, C. R.; Sirringhaus, H.; Kim, J.-S.; Heeney, M.Influence of Backbone Fluorination in Regioregular Poly(3-alkyl-4-
+fluoro)thiophenes. J. Am. Chem. Soc. 2015 ,137, 6866−6879.
+(38) Cowan, S. R.; Roy, A.; Heeger, A. J. Recombination in polymer-
+fullerene bulk heterojunction solar cells. Phys. Rev. B: Condens. Matter
+Mater. Phys. 2010 ,82, 245207.
+(39) Deng, Y.; Li, W.; Liu, L.; Tian, H.; Xie, Z.; Geng, Y.; Wang, F.
+Low bandgap conjugated polymers based on mono-fluorinatedisoindigo for efficient bulk het erojunction polymer solar cells
+processed with non-chlorinated solvents. Energy Environ. Sci. 2015 ,
+8, 585−591.
+(40) Kini, G. P.; Lee, S. K.; Shin, W. S.; Moon, S.-J.; Song, C. E.; Lee,
+J.-C. Achieving a solar power conversion efficiency exceeding 9% bymodifying the structure of a simple, inexpensive and highly scalablepolymer. J. Mater. Chem. A 2016 ,4, 18585 −18597.
+(41) Wang, K.; Yi, C.; Liu, C.; Hu, X.; Chuang, S.; Gong, X. Effects of
+Magnetic Nanoparticles and External Magnetostatic Field on the BulkHeterojunction Polymer Solar Cells. Sci. Rep. 2015 ,5, 9265.
+(42) Jung, J. W.; Jo, J. W.; Chueh, C.-C.; Liu, F.; Jo, W. H.; Russell,
+T. P.; Jen, A. K.-Y. Fluoro-Substituted n-Type Conjugated Polymersfor Additive-Free All-Polymer Bulk Heterojunction Solar Cells withHigh Power Conversion Efficiency of 6.71%. Adv. Mater. 2015 ,27,
+3310−3317.
+(43) Yao, K.; Intemann, J. J.; Yip, H.-L.; Liang, P.-W.; Chang, C.-Y.;
+Zang, Y.; Li, Z.; Chen, Y.; Jen, A. K.-Y. Efficient all polymer solar cellsfrom layer-evolved processing of a bilayer inverted structure. J. Mater.
+Chem. C 2014 ,2, 416−420.
+(44) Son, S. Y.; Kim, Y.; Lee, J.; Lee, G.-Y.; Park, W.-T.; Noh, Y.-Y.;
+Park, C. E.; Park, T. High-Field-Effect Mobility of Low-CrystallinityConjugated Polymers with Localized Aggregates. J. Am. Chem. Soc.
+2016 ,138, 8096−8103.
+(45) Rivnay, J.; Mannsfeld, S. C. B.; Miller, C. E.; Salleo, A.; Toney,
+M. F. Quantitative Determination of Organic Semiconductor Micro-structure from the Molecular to Device Scale. Chem. Rev. 2012 ,112,
+5488−5519.
+(46) Kim, J.-H.; Park, J. B.; Jung, I. H.; Grimsdale, A. C.; Yoon, S. C.;
+Yang, H.; Hwang, D.-H. Well-controlled thieno [3,4-c] pyrrole-4,6-
+(5H)-dione based conjugated polymers for high performance organicphotovoltaic cells with the power conversion efficiency exceeding 9%.Energy Environ. Sci. 2015 ,8, 2352−2356.
+(47) Osaka, I.; Saito, M.; Koganezawa, T.; Takimiya, K. Thiophene −
+Thiazolothiazole Copolymers: Significant Impact of Side ChainComposition on Backbone Orientation and Solar Cell Performances.Adv. Mater. 2014 ,26, 331−338.
+(48) Jung, J.; Lee, W.; Lee, C.; Ahn, H.; Kim, B. J. Controlling
+Molecular Orientation of Naphthalenediimide-Based Polymer Accept-ors for High Performance All-Polymer Solar Cells. Adv. Energy Mater.
+2016 ,6, 1600504.
+(49) Somasundaram, S.; Jeon, S.; Park, S. Triphenylamine and
+Benzothiadiazole-Based D-A-A ′and A ′-A-D-D-A-A ′Type Small
+Molecules for Solution-Processed Organic Solar Cells. Macromol.
+Res.2016 ,24, 226−234.
+(50) Wu, Q.; Zhao, D.; Schneider, A. M.; Chen, W.; Yu, L.
+Covalently Bound Clusters of Alpha-Substituted PDI Rival Electron
+Acceptors to Fullerene for Organic Solar Cells. J. Am. Chem. Soc. 2016 ,
+138, 7248−7251.
+(51) Li, G.; Shrotriya, V.; Yao, Y.; Yang, Y. Investigation of annealing
+effects and film thickness dependence of polymer solar cells based onpoly(3-hexylthiophene). J. Appl. Phys. 2005 ,98, 043704.
+(52) Shi, S.; Liao, Q.; Tang, Y.; Guo, H.; Zhou, X.; Wang, Y.; Yang,
+T.; Liang, Y.; Cheng, X.; Liu, F.; Guo, X. Head-to-Head LinkageContaining Bithiophene-Based Polymeric Semiconductors for HighlyEfficient Polymer Solar Cells. Adv. Mater. 2016 ,28, 9969−9977.
+(53) Blom, P. W. M.; de Jong, M. J. M.; van Munster, M. G. Electric-
+field and temperature dependence of the hole mobility in poly(p-phenylene vinylene). Phys. Rev. B: Condens. Matter Mater. Phys. 1997 ,
+55, R656 −R659.
+(54) Vohra, V.; Kawashima, K.; Kakara, T.; Koganezawa, T.; Osaka,
+I.; Takimiya, K.; Murata, H. Efficient inverted polymer solar cellsChemistry of Materials Article
+DOI: 10.1021/acs.chemmater.7b00595
+Chem. Mater. 2017, 29, 4301 −43104309
+
+employing favourable molecular orientation. Nat. Photonics 2015 ,9,
+403−408.
+(55) Li, X.; Choy, W. C. H.; Huo, L.; Xie, F.; Sha, W. E. I.; Ding, B.;
+G u o ,X . ;L i ,Y . ;H o u ,J . ;Y o u ,J . ;Y a n g ,Y .D u a lP l a s m o n i c
+Nanostructures for High Performance Inverted Organic Solar Cells.Adv. Mater. 2012 ,24, 3046−3052.
+(56) Zhao, L.; Zhao, S.; Xu, Z.; Qiao, B.; Huang, D.; Xu, X. Two
+effects of 1,8-diiodooctane on PTB7-Th:PC
+71BM polymer solar cells.
+Org. Electron. 2016 ,34, 188−192.
+(57) Wan, Q.; Guo, X.; Wang, Z.; Li, W.; Guo, B.; Ma, W.; Zhang,
+M.; Li, Y. 10.8% Efficiency Polymer Solar Cells Based on PTB7-Th
+and PC 71BM via Binary Solvent Additives Treatment. Adv. Funct.
+Mater. 2016 ,26, 6635−6640.
+(58) Zheng, Y.; Goh, T.; Fan, P.; Shi, W.; Yu, J.; Taylor, A. D.
+Toward Efficient Thick Active PTB7 Photovoltaic Layers Using
+Diphenyl Ether as a Solvent Additive. ACS Appl. Mater. Interfaces
+2016 ,8, 15724 −15731.
+(59) Chen, Y.; Elshobaki, M.; Ye, Z.; Park, J.-M.; Noack, M. A.; Ho,
+K.-M.; Chaudhary, S. Microlens array induced light absorption
+enhancement in polymer solar cells. Phys. Chem. Chem. Phys. 2013 ,
+15, 4297−4302.
+(60) Myers, J. D.; Cao, W.; Cassidy, V.; Eom, S.-H.; Zhou, R.; Yang,
+L.; You, W.; Xue, J. A universal optical approach to enhancingefficiency of organic-based photovoltaic devices. Energy Environ. Sci.
+2012 ,5, 6900−6904.
+(61) Shim, C.; Kim, M.; Ihn, S.-G.; Choi, Y. S.; Kim, Y.; Cho, K.
+Controlled nanomorphology of PCDTBT −fullerene blends via
+polymer end-group functionalization for high efficiency organic solarcells. Chem. Commun. 2012 ,48, 7206−7208.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.7b00595
+Chem. Mater. 2017, 29, 4301 −43104310
+

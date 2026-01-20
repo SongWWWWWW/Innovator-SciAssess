@@ -1,0 +1,387 @@
+© 2013 WILEY-VCH Verlag GmbH & Co. KGaA, Weinheim 4766
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.comCOMMUNICATION  Sih-Hao   Liao  ,     Hong-Jyun   Jhuo  ,     Yu-Shan   Cheng  ,         and   Show-An   Chen   *    Fullerene Derivative-Doped Zinc Oxide Nanoﬁ  lm as the 
+Cathode of Inverted Polymer Solar Cells with Low-Bandgap Polymer (PTB7-Th) for High Performance  
+  S.-H. Liao, H.-J. Jhuo, Y .-S. Cheng, Prof. S.-A. Chen 
+Chemical Engineering Department and Frontier Research Center on Fundamental and Applied Sciences of Matters National Tsing-Hua University Hsinchu 30013, Taiwan, ROC  E-mail:  sachen@che.nthu.edu.tw    
+ DOI: 10.1002/adma.201301476  Bulk-heterojunction (BHJ) polymer solar cells (PSCs) [  1  ]  with 
+an active layer composed of a conjugated polymer as the donor and a fullerene derivative as the acceptor have attracted great attention because of their ease of fabrication, promising ﬂ  ex-
+ibility, and capability for large-scale and low-cost production. Poly(3-hexylthiophene) (P3HT) with high regioregularity and [6,6]-phenyl-C61-butyric acid methyl ester (PC 
+61 BM) are the 
+most representative conjugated polymer donor material and acceptor material, respectively. PSCs based on these two mate-rials can reach power conversion efﬁ  ciencies (PCEs) of 4–5%. 
+[  2  ]  
+There are two types of device structure of BHJ PSCs: conven-tional PSCs (c-PSCs) and inverted PSCs (i-PSCs). For a c-PSC, an active layer composed of polymer donor and acceptor mate-rial is sandwiched between transparent conducting indium tin oxide (ITO), usually coated with poly(3,4-ethylenedioxy-thiophene) poly(styrenesulfonate) (PEDOT:PSS), as the anode and a low-work-function metal electrode as the cathode. How-ever, prolonged exposure of this kind of device to air can lead to an oxidation of the air-sensitive metal cathode, resulting in degradation of the PSC. 
+[  3  ]  In order to alleviate this problem, 
+an approach involving an inversion of the device architecture (i-PSC) is employed, in which a less air-sensitive high-work-function metal (Ag, Au) is used as the back, hole-collecting electrode and ZnO or TiO 
+ x   is used as the electron-collecting 
+interlayer between ITO and the active layer. [  4–6  ]  However, the 
+inorganic electron-collecting interlayer could have poor interfa-cial contact with the organic active layer, resulting in poor elec-tron extraction, 
+[  7  ]  and thus interface modiﬁ  cation becomes an 
+important issue for improving electron extraction in i-PSCs. 
+ To reach high PCE, one has to use a low-bandgap polymer 
+as the donor with high highest occupied molecular orbital (HOMO) energy level to harvest more sunlight (and thus higher short circuit current  J  
+sc ) and higher open circuit voltage  V  oc , 
+and use interlayers or electrode modiﬁ  cation for effective col-
+lection of charges. Among the reported effective low-bandgap polymers, the series of copolymers composed of the two basic fused-ring comonomer units benzodithiophene (BDT) and thieno[3,4-b]thiophene (TT) are of particular interest since they offer very high PCE resulting from higher  J  
+sc  and  V  oc . Modiﬁ  ca-
+tions to these two basic units were made by incorporating the electron-donating 2-ethylhexyloxy group as side chains into the BDT unit and electron-withdrawing ﬂ  uorine atoms into the TT 
+unit with the  n -octyl carboxylate group as a side chain, giving 
+PCE  =  6.1% 
+[  8  ]  in c-PSC, in which the ﬂ  uorine substituent is 
+to increase its HOMO level. This PCE is signiﬁ  cantly higher 
+than that without F-substitution (4.1%). Further ﬁ  ne tuning of 
+the chemical structure above by replacing the carboxylic ester group in the F-substituted TT unit with an n-heptylacyl group (designated as PBDTTT-CF) 
+[  9  ]  or a 2-ethylhexyl carboxylate 
+group (designated as PTB7) [  10  ]  increased PCE to 7.73% and 
+7.4%, respectively. Another way the structure of the PBDTTT copolymer was modiﬁ  ed was to tune the BDT unit by incorpo-
+ration of alkyl-thienyl groups as its side chains, while the TT unit was only modiﬁ  ed with an alkylcarbonyl group, without 
+F-substitution (designated as PBDTTT-C-T); 
+[  11  ]  the PCE of the 
+c-PSC was then 7.59%, close to the case with modiﬁ  cation of 
+the TT unit by F-substitution. The modiﬁ  cations to the BDT 
+unit or TT unit above provided very similar device performance in terms of  J  
+sc ,  V  oc , and PCE. 
+ In order to improve electron and hole collection for further 
+PCE enhancement, interlayers have been inserted between the electrodes. In c-PSCs, the alcohol-soluble electron transport layer (ETL) having optical spacer functionality based on polyﬂ  u-
+orene grafted with a K + -intercalated crown ether (PFCn6:K + ) 
+[  12  ]  
+used with the donor:acceptor pair P3HT:indene − C60 bisad-
+duct (ICBA) enhanced the PCE from 5.78% to 7.5%, while the alcohol:acetic acid (99.8:0.2, v/v)-soluble polyﬂ  uorene 
+grafted with the polar functional group  N , N -dimethylamino 
+(PFN) applied for the pair PTB7:PC 
+71 BM increased PCE from 
+7.13% to 8.37%. [  13  ]  Meanwhile, in i-PSCs, the insertion of a 
+self-assembled monolayer of fullerene derivatives [  14  ]  on a ZnO 
+surface raised PCE for the P3HT:PC 61 BM pair from 3.47% to 
+4.4%, while applying the crosslinkable fullerene derivative [6,6]-phenyl-C 
+61 -butyric styryl dendron ester (PCBSD) [  7  ]  to the 
+P3HT:PC 61 BM pair changed PCE from 3.5% to 4.4%, and to the 
+P3HT:ICBA pair, from 4.8% to 6.2%. [  15  ]  Applying a crosslinked 
+fullerene as a nanorod array on ZnO for the P3HT:ICBA pair gave PCE  =  7.3%, 
+[  16  ]  and applying PFN as interlayer on the 
+ITO cathode surface for the pair PTB7:PC 71 BM gave PCE up 
+to 9.21%. [  17  ]  
+ Here we propose a novel PBDTTT-type low-bandgap polymer 
+as the donor that combines the advantage of incorporating the 2-ethylhexyl-thienyl group into the BDT unit (BDT-T) in PTB7 to improve the coplanarity of the main chain so that the absorp-tion band can be extended to longer wavelengths by 25 nm, 
+Adv. Mater.  2013 , 25, 4766–4771
+4767
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com © 2013 WILEY-VCH Verlag GmbH & Co. KGaA, WeinheimCOMMUNICATION
+along with increased absorption coefﬁ  cient, with the advan-
+tage of retaining the ﬂ  uorine-substituted TT unit (F-TT) with 
+the 2-ethylhexyl carboxylate group for higher HOMO level. This novel copolymer (designated as PTB7-Th) as the donor ( Scheme     1  a), along with PC 
+71 BM as the acceptor, is used as the 
+active layer of the present i-PSC. For effective collection of elec-trons, we further propose a fullerene derivative (PCBE-OH)-doped ZnO nanometer-thick ﬁ  lm (40 nm) as the cathode (desig-
+nated as ZnO-C60, Scheme  1 b). The doping creates a negative polaron state of ZnO 0.39 eV below its lowest unoccupied 
+molecular orbital (LUMO) level and improves the bulk electron conductivity. Yet the interface of ZnO-C60 with the active layer is rich in the fullerene derivative. The resulting device with the active layer PTB7-Th:PC 
+71 BM and the cathode ZnO-C60 gives 
+PCE  =  9.35%, which is higher than that obtained by replacing 
+PTB7-Th with PTB7 (8.21%); corresponding devices with pris-tine ZnO give PCE  =  7.64% and 6.65%, respectively. The PCE 
+of 9.35% is one of the best results that have been reported so far. 
+ 
+ The copolymer PTB7-Th was synthesized through a 
+Stille coupling reaction between the bis(trimethyltin) BDT-T monomer and the dibromide F-TT. The detailed synthesis pro-cedures for the monomers and polymers are described in the Supporting Information. 
+ The UV-vis absorption spectra of PTB7 and PTB7-Th 
+ﬁ lms and their blends with PC 
+71 BM as ﬁ  lms formed by spin-
+casting from the solutions in chlorobenzene (CB, for the polymers) and CB/1,8-diiodooctane (CB/DIO, for the blends; 97:3, v/v), respectively, are shown in  Figures     1  a,b. The range 
+of the absorption band of PTB7-Th (500–785 nm) is extended toward longer wavelengths by 25 nm relative to that of PTB7 (500–760 nm), yet the former has slightly higher absorption coefﬁ  cient than the latter. The optical bandgap determined 
+from the absorption onset for PTB7 (1.63 eV) is higher by 0.05 eV than that of PTB7-Th (1.58 eV), which can be attributed to the enhanced intermolecular   
+π  – π  stacking by the incorpora-
+tion of two thiophene units as side chains in PTB7-Th. [  11  ,  21  ]  For 
+the blend ﬁ  lms (Figure  1 b), as in the case of polymer alone, 
+PTB7-Th:PC 71 BM gives a wider absorption range toward longer 
+wavelength and slightly higher absorption coefﬁ  cient relative to 
+that for PTB7:PC 71 BM.   
+ To conﬁ  rm that PTB7-Th blended with PC 71 BM provides 
+better intermolecular   π  –  π   stacking than PTB7 blended with 
+PC 71 BM, thin-ﬁ  lm grazing incidence wide-angle X-ray scat-
+tering (GIWAXS) measurements were performed on them; the results are given in Figure S10 (Supporting Information). Both the in-plane and out-of-plane scattering patterns are similar in character for both blends, indicating that the intermolecular   
+π  –  π   stacking domains are randomly distributed. Their lamellar 
+spacings are 17.95 Å ( q   =  0.35 Å  − 1 ) and 17 Å ( q   =  0.36 Å  − 1 ) 
+and their   π  –  π   stacking distances between the backbones are 
+3.22 Å ( q   =  1.95 Å  − 1 ) and 3.47 Å ( q   =  1.81 Å  − 1 ), respectively. The 
+PTB7-Th:PC 71 BM blend has a peak at 0.35 Å  − 1  with higher and 
+sharper intensity (600 counts), from  q   =  0.2 to 0.45 Å  − 1 , than 
+the peak at 0.36 Å  − 1  of the PTB7:PC 71 BM blend (400 counts) 
+from  q   =  0.2 to 0.6 Å  − 1 . These results indicate that PTB7-Th in 
+the blend has high co-planarity of the main chain as a result of the introduction of 2-ethylexyl-thienyl groups into benzodithio-phene as side chains. 
+ From the density functional theory (DFT) calculation, it 
+can be observed that at the side chains of the monomers, the HOMO level of PTB7-Th is more delocalized than that of PTB7, as shown in Figures S1a,b (Supporting Information). This difference can be ascribed to the enhanced conjugation that extends the absorption band toward longer wavelength. The DFT calculation also gives the HOMO energy levels of the monomers of PTB7 and PTB7-Th as 5.03 and 5.13 eV and their corresponding LUMOs as 2.17 and 2.23 eV, respectively. The      Scheme  1 .     a) Chemical structures of the materials used for device fab-
+rication. b) Reaction scheme for synthesis of ZnO-C60. c) Energy level diagram for ZnO-C60 determined from UPS, UV-vis, and CV results, and taken from the literature for all the other materials: P3HT and PEDOT, 
+[  12  ]  
+PC 71 BM, [  18  ]  ICBA, [  19  ]  and MoO 3 . [  20  ]   
+Adv. Mater.  2013 , 25, 4766–4771
+ 15214095, 2013, 34, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/adma.201301476 by Soochow University, Wiley Online Library on [31/01/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+4768
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com © 2013 WILEY-VCH Verlag GmbH & Co. KGaA, WeinheimCOMMUNICATIONatomic force microscopy (AFM) morphology 
+measurements, as shown in Figure S11 (Sup-porting Information). Before and after CS 
+2  
+rinsing (which removes residual PCBE-OH and impurities on the surface), the ZnO ﬁ lms show similar lattice grain morphology, 
+while the ZnO-C60 ﬁ  lms show destroyed lat-
+tice grain morphology. The rinsed ZnO-C60 exhibited less-aligned grains on the surface compared to ZnO-C60 before rinsing. Note that the morphology of the present ZnO is different from that in the previous report 
+[  22  ]  
+since the amount of ethanolamine used is less. 
+ XPS measurements for binding energy 
+(BE) spectra of various types of carbon on the surface and the element content depth proﬁ les for ZnO-C60 and ZnO nanoﬁ  lms are 
+shown in Figures  1 c,d. The C 1s BE spectrum of ZnO in Figure  1 c shows two characteristic peaks: the one located at lower BE (285 eV) is from C–OR 
+[  23  ]  (R  =  C 2 H 5  group) and the 
+other, at higher BE (288.5 eV), is from the carbonyl 
+[  23  ]  group. In ZnO-C60, there are also 
+two characteristic peaks: one at lower BE (285.7 eV, which is higher than that of C-OR 
+by 0.7 eV) and the other at higher BE (288.7 eV), which is from the carbonyl 
+[  23  ]  group. The BE spectra of C60 and PC 61 BM were 
+found to contain the same main peak (C 1s), at 285.2 eV, con-tributed by the aromatic carbon, 
+[  24  ]  while for PCBM there were 
+also two smaller peaks: at 286.9 eV, contributed by the carbon of the methyl group, and at 289.8 eV, associated with the car-bonyl group. 
+[  24  ]  Thus, the major C 1s peak at 285.7 eV of C 1s 
+can be attributed to aromatic carbons from fullerene derivatives (PCBE-OH) in ZnO-C60, which is in agreement with the con-tact angle result above. The shift to higher BE by 0.5 eV could be attributed to the electron transfer to ZnO by the doping. Since the fullerene content in the bulk solid of the precursor is only 0.5 wt% and the surface is fullerene rich, it is necessary to examine the atomic content proﬁ  les along the ZnO-C60 layer. 
+It can be clearly observed from Figure  1 d that, at the surface, the C/Zn atomic ratio of ZnO-C60 (1.01) is higher than that of ZnO (0.85) by 0.16 (or a factor of 1.19), which is also higher than that of the unsintered homogeneous case (0.07) by a factor of 2 (because the C/Zn of unsintered Zn-C60 is calculated to be 2.06 and that of ZnO is 1.99). This indicates that the surface of ZnO-C60 is rich in fullerene derivative. In contrast, the In/Zn atom ratio proﬁ  les in both cases are very close and, for a 
+sputtering time less than about 300 s, nearly zero, which would indicate that a sputtering time of 300s is equivalent to the thick-ness of both coated layers, 40 nm. The C/Zn atom ratio proﬁ  les 
+of ZnO-C60 (1.01) and ZnO (0.85) are reduced rapidly to 0.59 and 0.61, respectively, at a sputtering time of 40 s, indicating that the fullerene derivative in ZnO-C60 is mainly located in a region within 5.3 nm of the interface, as estimated by assuming a linear variation of sputtering time with thickness. 
+ Further analysis of XPS results on BE for zinc, oxygen, and 
+carbon atoms at the surfaces of ZnO and ZnO-C60 are given below to reveal that ZnO in ZnO-C60 is doped. The BE spectra results of cyclic voltammetry (CV) measurements in Figure S1c 
+and Table S1 (both in the Supporting Information) also show the same trend: that PTB7-Th also has a higher HOMO level (5.22 eV) — by 0.08 eV — than PTB7 (5.14 eV). The higher HOMO level of PTB7-Th is expected to give a higher  V  
+oc  in 
+i-PSC, as will be revealed below. 
+ ZnO-C60 and pristine ZnO nanoﬁ  lms (40 nm thick) were 
+prepared by spin-casting either a solution of the mixture of 0.5 wt% PCBE-OH and 99.5 wt% zinc acetate (Zn(Ac) 
+2 ) in a 
+mixture of 2-methoxyethanol and ethanolamine, or a solution without PCBE-OH, also in a mixture of 2-methoxyethanol and ethanolamine, on top of ITO and then sintering at 180  ° C in 
+air as shown in Scheme  1 b. The procedure for preparation of the ZnO nanoﬁ  lm was in accordance with that reported 
+previously 
+[  22  ]  but the ethanolamine weight ratio used is less 
+by 10 wt% (see details in the Supporting Information). The resulting ZnO-C60 and pristine ZnO ﬁ  lms on ITO were then 
+rinsed with a solvent of PCBE-OH, carbon disulﬁ  de (CS 
+2 ), to 
+remove the nonbonding residual PCBE-OH on the surface, and subsequently dried for further characterization by contact angle measurement, X-ray and ultraviolet photoelectron spectroscopy (XPS and UPS), ultraviolet-visible absorption spectroscopy (UV-vis), and charge transport measurement. 
+ We measured the contact angles of the nanoﬁ  lms with 
+deionized (DI) water (Figure S2, Supporting Information) and found that the ZnO-C60 surface is more hydrophobic than the pristine ZnO (designated as ZnO) surface, since the contact angle changes from 28 °  for ZnO to 47 °  for ZnO-C60. Taking 
+into consideration that the contact angle of C 
+60  self-assembled 
+monolayers (C60-SAMs) ranges from 40 °  to 60 ° , [  14  ]  we can 
+infer that the surface of ZnO-C60 is mostly covered with the fullerene derivative. We also prepared samples of ZnO and ZnO-C60 on ITO glass before and after rinsing with CS 
+2  for      Figure  1 .     a,b) UV-visible absorption spectra of thin ﬁ  lms of PTB7 and PTB7-Th (a), and PTB7 
+and PTB7-Th blend with PC 71 BM (b). c,d) XPS analysis on ITO/ZnO and ITO/ZnO-C60: 
+c) carbon C 1s BE and d) depth proﬁ  les of the atom ratios C/Zn and In/Zn in ZnO and ZnO-C60.   
+300 400 500 600 700 8000.02.0x1044.0x1046.0x1048.0x1041.0x1051.2x105(a)Absorption coefficient (cm-1)
+Wavelength (nm) PTB7
+ PTB7-Th
+PTB7
+abs-onset
+PTB7-Th
+abs-onset
+300 400 500 600 700 80001x1042x1043x1044x1045x104(b)Absorption coefficient (cm-1)
+ PTB7:PC 71BM
+ PTB7-Th:PC 71BM
+Wavelength (nm)
+0 100 200 300 400 500 6000.00.20.40.60.81.0(d)Atom ratio(atom/Zn)
+Sputter time (s) C/Zn (ZnO-C60)
+ In/Zn (ZnO-C60)
+ C/Zn (ZnO)
+ In/Zn (ZnO)
+Adv. Mater.  2013 , 25, 4766–4771
+ 15214095, 2013, 34, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/adma.201301476 by Soochow University, Wiley Online Library on [31/01/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+4769
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com © 2013 WILEY-VCH Verlag GmbH & Co. KGaA, WeinheimCOMMUNICATION
+layer/MoO 3 /Ag under simulated 100 mW cm  − 2  AM 1.5G illu-
+mination; their performance characteristic values are listed in  Figure     2  a and  Table     1  . For the devices with the active layer 
+PTB7:PC 
+71 BM, use of ZnO-C60 as the cathode gives remarkably 
+enhanced performance relative to that with ZnO, as the PCE increases from 6.65% to 8.21%. For the devices with the pre-sented novel low-bandgap polymer PTB7-Th as the donor and PC 
+71 BM as the acceptor, use of ZnO-C60 also gives remarkably 
+increased performance relative to that with ZnO, as the PCE increases from 7.64% to 9.35%; all three of the corresponding parameters ( V  
+oc , the short-circuit current density  J  sc , and the 
+ﬁ ll factor FF) were improved, from 0.79 V, 14.02 mA cm  − 2 , 
+and 69.1%, to 0.80 V, 15.73 mA cm  − 2 , and 74.3%, respectively. 
+Besides PTB7 and PTB7-Th, we also investigated another active layer, P3HT:ICBA. For the device ITO/ZnO or ZnO-C60/active layer/PEDOT: PSS/Ag, their  J  −  V  curves are given in Figure S6 of C 1s, O 1s, Zn 2p 
+1/2 , and Zn 2p 3/2  of ZnO and ZnO-C60 are 
+shown in Figure S3 (Supporting Information). As can be seen, the BE peaks of Zn 2p 
+1/2  (1023.44 eV) and 2p 3/2  (1046.49 eV) 
+of ZnO-C60 are both higher by 0.7 eV than those of ZnO (Zn 2p 
+1/2  (1022.74 eV) and 2p 3/2  (1045.79 eV)). We infer that the 
+electronic states of ZnO in ZnO-C60 are similar to those in Al-doped ZnO (N-type), 
+[  25  ]  in which its Zn 2p 1/2  and 2p 3/2  BE 
+both shift to higher energy by 0.9 eV [  25  ]  relative to ZnO. The BE 
+peaks of O 1s in the ZnO are 532.5 eV and 531.5 eV for O-H [  26  ]  
+and Zn-O, [  26  ]  respectively, while those in ZnO-C60 give only 
+one peak, at 530.8 eV, which can be attributed to O in ZnO by shifting to lower energy by 0.7 eV relative to the pristine ZnO. The signal of BE O 1s of 532.5 eV (OH) disappears in ZnO-C60, indicating that the defect with O–H on the ZnO surface is eliminated after the doping, which would also contribute par-tially to the enhancement in electron extraction efﬁ  ciency. 
+[  22  ]  
+ To investigate whether ZnO in the bulk of ZnO-C60 is also 
+doped by PCBE-OH as on its surface, we examined the UV-vis spectra (Figure S4a, Supporting Information) of the ZnO-C60 and ZnO and found that the former shows additional absorp-tion in the range 400–500 nm, indicating the occurrence of doping by which additional electronic states are generated in the bandgap. 
+[  27  ]  We then turn to determining the electronic 
+energy levels (HOMO and LUMO levels of ZnO and ZnO-C60) using UPS (Figure S4b and Table S2, see details in Text S3, Supporting Information). ZnO-C60’s HOMO level (7.01 eV) is lowered by 0.23 eV relative to ZnO’s HOMO level (7.24 eV). Note that such change is due to the n-doping rather than interfacial dipole as evidenced by the generation of additional optical absorption indicated above. The LUMO levels of ZnO and ZnO-C60 can then be determined by including their optical bandgaps as follows: LUMO level  =  HOMO level – optical 
+bandgap, where the optical bandgaps of ZnO and ZnO-C60 are 3.10 and 2.48 eV, respectively as determined from the optical absorption spectra in Figure S4a (Supporting Information). The resulting LUMO levels are 4.14 (ZnO) and 4.53 eV (ZnO-C60). The doping creates a new transport pathway for electrons. Fur-thermore the higher content of fullerene at the surface offers a better contact to the fullerene derivative in the active layer to facilitate electron collection. The energy levels so determined along with those of the other materials are summarized in Scheme  1 c. 
+ In ZnO-C60, the created electronic states would allow an 
+improvement in conductivity relative to ZnO as expected. We measured electron mobility (  
+μ  ) across the ﬁ  lm by applying 
+single-carrier space charge limited conduction (SCLC) on the electron-only device ITO/Al/ZnO or ZnO-C60/Al, and the results are shown in Figure S5 and Table S3 (Supporting Infor-mation). The electron mobility of ZnO-C60 is signiﬁ  cant higher 
+than that of ZnO by a factor of 50, from 4.9  ×  10 
+ − 5  to 2.7  ×  
+10  − 3  cm 2  V  − 1  s  − 1  (the value for ZnO is close to the reported 
+value 1.8  ×  10  − 4  cm 2  V  − 1  s  − 1 ). [  28  ]  Furthermore, we also measured 
+the surface conductivities for ZnO and ZnO-C60 using the four-probe method and found that the surface conductivity increases by a factor of 73 from 0.015 (ZnO) to 1.09 (ZnO-C60) S cm 
+ − 1  
+(the ZnO value is lower than the reported value 0.187 S cm  − 1  
+using the same method) [  29  ]  (Table S4, Supporting Information). 
+ We then applied ZnO-C60 coated on ITO as the cathode for 
+i-PSCs with the device structure ITO/ZnO or ZnO-C60/active    T a b l e   1 .      Photovoltaic performance of i-PSCs based on PC 71 BM with the 
+device structure ITO/ZnO or ZnO-C60 (40 nm)/PTB7: PC 71 BM or PTB7-
+Th: PC 71 BM (1:1.5 w/w,100 nm)/MoO 3  (10 nm)/Ag (100 nm). 
+Cathode Donor  V  oc  
+[V] J  sc  
+[mA cm  − 2 ]FF 
+[%]PCE 
+[%]
+ZnO PTB7 0.70 13.75 69.0 6.65
+ZnO-C60 PTB7 0.73 15.41 73.0 8.21ZnO PTB7-Th 0.79 14.02 69.1 7.64
+ZnO-C60 PTB7-Th 0.80 15.73 74.3 9.35     Figure  2 .     a,b) Performance of i-PSC under simulated 100 mW cm  − 2  AM 
+1.5G illumination.  J – V  curves (a) and EQE spectra (b) of the devices 
+ITO/ZnO or ZnO-C60 (40 nm)/PTB7:PC 71 BM or PTB7-Th:PC 71 BM (1:1.5 
+w/w,100 nm)/MoO 3  (10 nm)/Ag (100 nm).  
+Adv. Mater.  2013 , 25, 4766–4771
+ 15214095, 2013, 34, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/adma.201301476 by Soochow University, Wiley Online Library on [31/01/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+4770
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com © 2013 WILEY-VCH Verlag GmbH & Co. KGaA, WeinheimCOMMUNICATION We also prepared PTB7-Th with different molecular weight 
+( M  w ) and polydispersity index (PDI) for device fabrication by 
+use of different polymerization times. The corresponding  J – V  
+curves of the devices fabricated therewith are given in Figure S9 (Supporting Information), and their characteristic parameters are listed in Table S8 (Supporting Information). For PTB7-Th with  M  
+w   =  124000 Da and PDI  =  1.7, all of the parameters 
+for the corresponding device are the highest among the PTB7-Th polymers we investigated. It seems that the polymer with narrow PDI and medium  M  
+w  gives better performance. This 
+best PTB7-Th sample was used in the devices reported in the text. 
+ In conclusion, we have presented the novel low-bandgap 
+polymer PTB7-Th as a donor by combining the advantage of incorporating the 2-ethylhexyl-thienyl group into the BDT unit (BDT-T) to improve the coplanarity of the main chain (so that the absorption band can be extended to longer wavelengths by 25 nm along with enhanced absorption coefﬁ  cient relative 
+to PTB7) with the advantage of retaining the ﬂ  uorine-substi-
+tuted TT unit with the 2-ethylhexyl carboxylate group (F-TT) for a higher HOMO level. This PTB7-Th with PC 
+71 BM as the 
+acceptor is used as the active layer for i-PSCs. For effective collection of electrons, we present a simple and fast method for modiﬁ  cation of ZnO as the cathode for i-PSCs by doping 
+it with a fullerene derivative (PCBE-OH, 0.5 wt% of the ZnO precursor) to give a ZnO-C60 nanoﬁ  lm (40 nm) on ITO as the 
+cathode. This ZnO-C60 cathode provides dual functionalities for enhanced electron collection, including producing a fullerene-derivative-rich cathode surface and promotion of electron con-ductivity at the interface and bulk. For the device with ZnO-C60 as the cathode the PCE is improved for PTB7-Th:PC 
+71 BM from 
+7.64% to 9.35%, for PTB7:PC 71 BM from 6.65% to 8.21%, and 
+for P3HT:ICBA from 5.26% to 6.60%, compared to that with ZnO cathode. The PCE of 9.35% is one of the best results that have been reported so far. 
+ 
+ Experimental Section 
+ The details of the synthesis of materials (monomers, polymers, 
+PCBE-OH); puriﬁ  cation procedures; fabrication of i-PSC; UPS, XPS, GIWAXS, and AFM measurements; and general instrumental measurements ( J–V  characteristics, UV-vis spectra, EQEs, CV 
+characteristics) are described in the Supporting Information.   
+ Supporting Information 
+ Supporting Information is available from the Wiley Online Library or from the author.  
+   Acknowledgements  
+ We thank the National Science Council for ﬁ  nancial aid through project 101-2120-M-007-004 and Dr. Jey-Jau Lee for kind help with the grazing incidence wide-angle X-ray scattering (GIWAXS) of PTB7:PC 
+71 BM and 
+PTB7-Th:PC 71 BM at beamline BL17A1 of the National Synchrotron 
+Radiation Research Center (NSRRC, Taiwan).   
+  Received: April 3, 2013 
+  Revised: June 8, 2013
+Published online: August 13, 2013   and their performance parameters are listed in Table S5 (Sup-
+porting Information). The use of ZnO-C60 as the cathode gives signiﬁ  cantly improved performance relative to that with ZnO, 
+as the PCE increases from 5.29% to 6.60%.
+   
+ According to the characterization of ZnO-C60 above, the 
+improvement in PCE can be attributed mainly to the additional transport pathway for electrons created by the high coverage of the fullerene derivatives on the ZnO surface (Schemes  1 b,c) and to the promoted electron conduction on the surface and in the bulk of ZnO-C60. Therefore the chance for electron/hole recombination at the interface is reduced by cutting off the chance of direct contact of polymer with the ZnO, facilitating a more effective collection of electrons from the bulk. PTB7-Th provides higher PCE than PTB7 by about 1% for both ZnO-C60 and ZnO and the physics behind this is given above; the cor-responding  V  
+oc  of PTB7-Th (0.80 V) is only higher than that of 
+PTB7 (0.73 V) by 0.07 V, which correlates well with the increase in HOMO level by 0.08 V (Table  1 ). Therefore the improvement in PCE from 8.21% (PTB7) to 9.35% (PTB7-Th) results mainly from the promotion of intermolecular coplanarity by intro-ducing two thiophene units to the BDT unit. Overall, this work proposes modiﬁ  cations of PTB7 in the active layer and ZnO 
+cathode, which lead to a great improvement in PCE from 6.65% to 9.35%. 
+ External quantum efﬁ  ciency (EQE) measurements for the 
+devices with PTB7 and PTB7-Th show overall enhancement in the entire absorption range when ZnO-C60 is used instead of ZnO as the cathode (Figure  2 b), which implies that the increase of current density results from more-efﬁ  cient electron collec-
+tion by the ZnO-C60 than ZnO. With ZnO-C60 cathode for both devices with PTB7 and PTB7-Th, the EQEs from 500 to 700 nm are in the range 65%–75%, which are much higher than those with ZnO (55%–65%); at the same time, those of the latter polymer (PTB7-Th) are slightly higher than those of PTB7 in both types of cathode. However, the EQEs in the absorp-tion range 700–750 nm of the PTB7-Th device are signiﬁ  cantly 
+higher than those of the PTB7 device for both types of cathode, which is due to the additional absorption provided by PTB7-Th. The additional electron collection enhancement can also be manifested by the calculations of series resistance ( R  
+s ) and 
+shunt resistance ( R  sh ) from reciprocals of the slopes of the  J – V  
+curves at  I   =  0 and  V   =  0. [  12  ]  For the PTB7 devices with ZnO and 
+ZnO-C60, a signiﬁ  cant drop in  R  s  from 15.13 to 4.16  Ω  cm 2 , 
+and a drastic rise in  R  sh  from 957 to 1378  Ω  cm 2 , respectively 
+(Table S6, Supporting Information) are found. For the PTB7-Th devices with ZnO and ZnO-C60, a signiﬁ  cant drop in  R  
+s  
+from 13.46 to 2.78  Ω  cm 2 , and a drastic rise in  R  sh  from 1001 
+to 1451  Ω  cm 2 , respectively (Table S6) are found. Indeed, the 
+electrical leakage for the devices with ZnO-C60 is considerably suppressed (Figure S7, Supporting Information). In addition, we also measured  R  
+s  from impedance in the dark under a bias 
+of 0.8 V. For the same devices of PTB7 with ZnO and ZnO-C60, a drop in  R  
+s  from 31 to 26  Ω  cm 2  (Figure S8 and Table S7, 
+Supporting Information) is found; and for the same devices of PTB7-Th with ZnO and ZnO-C60, a drop in  R  
+s  from 26 to 
+18  Ω  cm 2  (Figure S8 and Table S7) is found. These indicate that 
+the devices with ZnO-C60 cathode do actually give a reduced  R  s  
+by promotion of electron conductivity at the interface and in the bulk of the cathode. 
+Adv. Mater.  2013 , 25, 4766–4771
+ 15214095, 2013, 34, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/adma.201301476 by Soochow University, Wiley Online Library on [31/01/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+4771
+www.advmat.de
+www.MaterialsViews.com
+wileyonlinelibrary.com © 2013 WILEY-VCH Verlag GmbH & Co. KGaA, WeinheimCOMMUNICATION    [ 16 ]     C.  -Y . Chang  ,   C.  -E. Wu  ,   S.  -Y . Chen  ,   C.   Cui  ,   Y .-J.   Cheng  ,   C.-S.   Hsu  , 
+  Y .  -L. Wang  ,   Y .   Li  ,  Angew. Chem. Int. Ed.    2011  ,  50 ,  9386 .  
+    [ 17 ]     Z.   He  ,   C.   Zhong  ,   S.   Su  ,   M.   Xu  ,   H.   Wu  ,   Y .   Cao  ,  Nat. Photonics    2012 ,  6 ,  591 .  
+    [ 18 ]     B.   Walker  ,   A. B.   Tamayo  ,   X.  -D. Dang  ,   P.   Zalar  ,   J. H.   Seo  ,   A.   Garcia  , 
+  M.   Tantiwiwat  ,   T.  -Q. Nguyen  ,  Adv. Funct. Mater.    2009  ,  19 ,  3063 .  
+    [ 19 ]     H.-L.   Yip  ,   A. K. Y .   Jen  ,  Energy Environ. Sci.    2012  ,  5 ,  5994 .  
+    [ 20 ]     J.   Liu  ,   S.   Shao  ,   G.   Fang  ,   B.   Meng  ,   Z.   Xie  ,   L.   Wang  ,  Adv. Mater.    2012  , 
+ 24 ,  2774 .  
+    [ 21 ]     X.   Li  ,   W. C. H.   Choy  ,   L.   Huo  ,   F.   Xie  ,   W. E. I.   Sha  ,   B.   Ding  ,   X.   Guo  , 
+  Y .   Li  ,   J.   Hou  ,   J.   You  ,   Y .   Yang  ,  Adv. Mater.    2012  ,  24 ,  3046 .  
+    [ 22 ]     Y .   Sun  ,   J. H.   Seo  ,   C. J.   Takacs  ,   J.   Seifter  ,   A. J.   Heeger  ,  Adv. Mater.   
+ 2011  ,  23 ,  1679 .  
+    [ 23 ]     S. T.   Tan  ,   X. W.   Sun  ,   Z. G.   Yu  ,   P.   Wu  ,   G. Q.   Lo  ,  Appl. Phys. Lett.    2007  , 
+ 91 ,  72101 .  
+    [ 24 ]    a)      A. J.   Maxwell  ,   P. A.   Brühwiler  ,   A.   Nilsson  ,   N.   Mårtensson  , 
+  P.   Rudolf  ,  Phys. Rev. B    1994  ,  49 ,  10717 ;      b)      M. P.   Felicissimo  , 
+  D.   Jarzab  ,   M.   Gorgoi  ,   M.   Forster  ,   U.   Scherf  ,   M. C.   Scharber  ,   S.   Svensson  ,   P.   Rudolf  ,   M. A.   Loi  ,  J. Mater. Chem.    2009  ,  19 ,  4899 .  
+    [ 25 ]     D.   Gao  ,   J.   Zhang  ,   G.   Yang  ,   J.   Zhang  ,   Z.   Shi  ,   J.   Qi  ,   Z.   Zhang  ,   D.   Xue   ,  
+ J. Phys. Chem. C    2010  ,  114 ,  13477 .  
+    [ 26 ]     B.   Yang  ,   P.   Feng  ,   A.   Kumar  ,   R. S.   Katiyar  ,   M.   Achermann  ,  J. Phys. D: 
+Appl. Phys.    2009  ,  42 ,  195402 .  
+    [ 27 ]    a)      O.   Game  ,   U.   Singh  ,   A. A.   Gupta  ,   A.   Suryawanshi  ,   A.   Banpurkarb  , 
+  S.   Ogale  ,  J. Mater. Chem.    2012  ,  
+22 ,  17302 ;      b)      S.-M.   Park  ,   T.   Ikegami  , 
+  K.   Ebihara  ,   P.-K.   Shin  ,  Appl. Surf. Sci.    2006  ,  253 ,  1522 .  
+    [ 28 ]     A. S.   Riad  ,   S. A.   Mahmoud  ,   A. A.   Ibrahim  ,  Physica B    2001  ,  296 ,  319 .  
+    [ 29 ]     N. S. M.   Sauki  ,   M. H. R. A.   Rahim  ,   S. H.   Herman  ,   M. R.   Mahmood  , 
+ 2012 IEEE Symposium on Humanities, Science and Engineering 
+Research (SHUSER)  ,  IEEE ,  Piscataway, NJ   2012  , DOI:10.1109/
+SHUSER.2012.6268824.          [ 1 ]     G.   Yu  ,   J.   Gao  ,   J. C.   Hummelen  ,   F.   Wudl  ,   A. J.   Heeger  ,  Science    1995  , 
+ 270 ,  1789 .  
+     [ 2 ]     W.   Ma  ,   C.   Yang  ,   X.   Gong  ,   K.   Lee  ,   A. J.   Heeger  ,  Adv. Funct. Mater.   
+ 2005  ,  15 ,  1617 .  
+     [ 3 ]     F. C.   Krebs  ,   K.   Norrman  ,  Prog. Photovoltaics: Res. Appl.    2007  ,  15 , 
+ 697 .  
+     [ 4 ]     G.   Li  ,   C. W.   Chu  ,   V.   Shrotriya  ,   J.   Huang  ,   Y .   Yang  ,  Appl. Phys. Lett.   
+ 2006  ,  88 ,  253503 .  
+     [ 5 ]     S. K.   Hau  ,   H. L.   Yip  ,   N. S.   Baek  ,   J.   Zou  ,   K.   O’Malley  ,   A. K. Y .   Jen  , 
+ Appl. Phys. Lett.    2008  ,  92 ,  253301 .  
+     [ 6 ]     S. K.   Hau  ,   H. L.   Yip  ,   O.   Acton  ,   N. S.   Baek  ,   H.   Ma  ,   A. K. Y .   Jen  , 
+ J. Mater. Chem.    2008  ,  18 ,  5113 .  
+     [ 7 ]     C.-H.   Hsieh  ,   Y .-J.   Cheng  ,   P.-J.   Li  ,   C.-H.   Chen  ,   M.   Dubosc  , 
+  R.-M.   Liang  ,   C.-S.   Hsu  ,  J. Am. Chem. Soc.    2010  ,  132 ,  4887 .  
+     [ 8 ]     Y .   Liang  ,   D.   Feng  ,   Y .   Wu  ,   S.-T.   Tsai  ,   G.   Li  ,   C.   Ray  ,   L.   Yu  ,  J. Am. Chem. 
+Soc.   2009  ,  131 ,  7792 .  
+     [ 9 ]     H. Y .   Chen  ,   J. H.   Hou  ,   S. Q.   Zhang  ,   Y . Y .   Liang  ,   G. W.   Yang  ,   Y .   Yang  , 
+  L. P.   Yu  ,   Y .   Wu  ,   G.   Li  ,  Nat. Photonics    2009  ,  3 ,  649 .  
+    [ 10 ]     Y .   Liang  ,   Z.   Xu  ,   J.   Xia  ,   S. T.   Tsai  ,   Y .   Wu  ,   G.   Li  ,   C.   Ray  ,   L.   Yu  ,  Adv. 
+Mater.    2010  ,  22 ,  1 .  
+    [ 11 ]     L. J.   Huo  ,   S. Q.   Zhang  ,   X.   Guo  ,   F.   Xu  ,   Y . F.   Li  ,   J. H.   Hou  ,  Angew. 
+Chem. Int. Ed.    2011  ,  50 ,  9697 .  
+    [ 12 ]     S.-H.   Liao  ,   Y .-L.   Li  ,   T.-Z.   Jen  ,   Y .-S.   Cheng  ,   S.-A.   Chen  ,  J. Am. Chem. 
+Soc.   2012  ,  134 ,  14271 .  
+    [ 13 ]     Z.   He  ,   C.   Zhong  ,   X.   Huang  ,   W.-Y .   Wong  ,   H.   Wu  ,   Li.   Chen  ,   S.   Su  , 
+  Y .   Cao  ,  Adv. Mater.    2011  ,  23 ,  4636 .  
+    [ 14 ]     S. K.   Hau  ,   Y .-J.   Cheng  ,   H.-L.   Yip  ,   Y .   Zhang  ,   H.   Ma  ,   A.   K.-Y . Jen  ,  ACS 
+Appl. Mater. Interfaces    2010  ,  2 ,  1892 .  
+    [ 15 ]     Y .-J.   Cheng  ,   C.-H.   Hsieh  ,   Y .   He  ,   C.-S.   Hsu  ,   Y .   Li  ,  J. Am. Chem. Soc.   
+ 2010  ,  132 ,  17381 .  
+Adv. Mater.  2013 , 25, 4766–4771
+ 15214095, 2013, 34, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/adma.201301476 by Soochow University, Wiley Online Library on [31/01/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+

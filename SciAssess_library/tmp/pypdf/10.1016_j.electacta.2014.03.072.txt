@@ -1,0 +1,1418 @@
+Electrochimica  Acta  130  (2014)  606–618
+Contents  lists  available  at  ScienceDirect
+Electrochimica  Acta
+j  our  na  l  ho  me  pa  g  e:  www.elsevier.com/locate/electacta
+Pulsed-Field  Gradient NMR Self  Diffusion  and  Ionic  Conductivity
+Measurements
+ for Liquid Electrolytes Containing  LiBF 4and  Propylene
+Carbonate
+P.M.  Richardson∗,  A.M.  Voice,  I.M.  Ward
+Soft  Matter  Physics,  School  of  Physics  and  Astronomy,  University  of  Leeds,  Leeds,  LS2  9JT,  UK
+a  r  t  i  c  l  e  i  n  f  o
+Article  history:
+Received
+ 23  May  2013
+Received
+ in  revised  form  12  March  2014
+Accepted
+ 14  March  2014
+Available
+ online 28 March 2014
+Keywords:NMRLiquid electrolyte
+ConductivityIonic associationa  b  s  t  r  a  c  t
+Liquid  electrolytes  have  been  prepared  using  lithium  tetraﬂuoroborate  (LiBF 4)  and  propylene  carbonate
+(PC). Pulsed-ﬁeld  gradient nuclear magnetic  resonance (PFG-NMR) measurements  were  taken  for  the
+cation, anion  and  solvent  molecules  using  lithium  (7Li),  ﬂuorine  (19F)  and  hydrogen  (1H)  nuclei,  respec-
+tively. It was found that lithium diffusion  was  slow  compared  to  the  much  larger  ﬂuorinated  BF4anion
+likely resulting  from  a  large  solvation  shell  of  the  lithium.  Ionic  conductivity  and  viscosity  have  also
+been measured for a range of salt concentrations  and  temperatures.  By  comparing  the  measured  conduc-
+tivity with  a  ideal  predicted  conductivity  derived  from  the  Nernst-Einstein  equation  and  self  diffusion
+coefﬁcients the degree of ionic association  of  the  anion  and  cation  was  determined  and  was  observed
+to  increase  with  salt  concentration  and  temperature.  Using  the  measured  viscosity  and  self  diffusion
+coefﬁcients the effective radius of  each  of  the  species  was  determined  for  various  salt  concentrations.
+©  2014  Elsevier  Ltd.  All  rights  reserved.
+1.  Introduction
+Liquid  electrolytes  are  of  scientiﬁc  interest  due  to  their  use  in
+electrochemical  devices,  they  consist  of  an  ionic  salt  dissolved  in
+a  solvent.  The  choices  of  these  materials  play  a  vital  role  in  deter-
+mining  the  dynamics  of  the  ions  in  solution.  Usually  lithium  based
+salts  are  chosen  due  to  the  high  charge  density  that  the  lithium
+ions possess.  The  anion  is  usually  chosen  to  be  relatively  large  in
+size  to  create  an  uneven  charge  distribution,  which  promotes  ionic
+dissociation.  Since  the  primary  application  of  liquid  electrolytes  is
+in  electrochemical  devices  it  is  important  for  the  ions  to  be  rela-
+tively  mobile  and  free  to  conduct,  therefore  a  low  ionic  association
+is  desired  in  these  systems.  In  this  study  lithium  tetraﬂuoroborate
+(LiBF 4)  was  dissolved  in  propylene  carbonate  (PC)  at  molar  con-
+centrations  between  0.1–1.5  M  (mol  dm−3),  which  corresponded
+to  molal  concentrations  between  0.08–1.37  mol  kg−1.  The  aim  of
+this  current  research  is  to  probe  the  motion  of  the  ions  in  solution
+as  a  function  of  both  temperature  and  salt  concentration.  A  sec-
+ondary  aim  of  this  paper  is  to  pave  the  way  for  future  publications
+∗Corresponding author.
+E-mail addresses:  phypmr@leeds.ac.uk  (P.M.  Richardson),  a.m.voice@leeds.ac.uk
+(A.M. Voice),  i.m.ward@leeds.ac.uk  (I.M.  Ward).on  polymer  gel  electrolytes;  which  involve  adding  polymer  to  a
+liquid  electrolyte  at  high  temperatures  to  form  a  porous  polymer
+network  ﬁlled  with  liquid  electrolyte.
+Following  the  pioneering  research  of  Wright  [1]  and  Armand  [2]
+into  solid  polymer  electrolytes  and  their  potential  for  use  in  lithium
+batteries,  thermo-reversible  polymer  gel  electrolytes  (PGEs)  [3,4]
+have been  studied  at  the  University  of  Leeds  with  the  introduc-
+tion of  solvents  [5,6] .  These  gel  electrolytes  combine  the  high  ionic
+mobility  of  conventional  liquid  electrolytes  with  the  mechanical
+advantage  of  incorporating  a  polymer.  Typical  PGEs  comprise  of
+poly(vinylidene)  ﬂuoride  (PVDF),  propylene  carbonate  (PC)  and
+lithium  salts  [7,8] .  A  ﬁrst  stage  in  developing  a  fundamental  under-
+standing  of  these  gel  electrolytes  has  been  to  study  the  behaviour
+of  model  liquid  electrolyte  solutions.  Understanding  the  transport
+properties  of  these  liquid  electrolytes  is  important  to  use  as  a  basis
+of  comparison.  Therefore  in  this  paper  the  pure  liquid  electrolyte
+system  is  reported  which  will  aid  in  the  understanding  of  future
+papers  concerning  polymer  gel  electrolytes.
+The  experimental  techniques  which  have  been  used  to  under-
+stand  the  dynamics  of  the  current  system  are  pulsed-ﬁeld  gradient
+NMR,  dielectric  spectroscopy  and  viscosity  measurements.  NMR
+has been  proven  to  be  a  valuable  tool  for  understanding  the
+dynamics  of  liquid  solutions  via  different  techniques.  In  a  previous
+publication  it  has  been  shown  that  the  use  of  NMR  relaxation  times
+http://dx.doi.org/10.1016/j.electacta.2014.03.072
+0013-4686/© 2014  Elsevier  Ltd.  All  rights  reserved.
+P.M.  Richardson  et  al.  /  Electrochimica  Acta  130  (2014)  606–618  607
+yield  valuable  information  about  the  rotational  and  translational
+motion  of  the  ions  in  solution  [9].  In  this  paper  pulsed-ﬁeld  gradient
+NMR  was  used  in  order  to  measure  the  translational  self  diffusion
+constants.  It  is  possible  to  isolate  individual  nuclei  using  the  corre-
+sponding  resonant  frequency.  In  this  paper  results  for1H,7Li  and
+19F  nuclei  have  been  measured  which  corresponds  to  the  solvent
+molecules,  lithium  cation  and  ﬂuorinated  BF4anions,  respectively.
+Therefore  measuring  the  diffusion  constant  in  this  manner  can
+yield  information  about  the  dynamics  of  each  constituent  within
+the  liquid  electrolytes;  and  these  have  been  observed  with  chang-
+ing  temperature  and  salt  concentration.  Pulsed-ﬁeld  gradient  NMR
+measurements  have  been  carried  out  elsewhere  on  LiBF 4/PC  sys-
+tems  for  both  liquids  and  polymer  gel  electrolytes  [10,11] ;  however
+usually  covering  many  samples  over  a  small  number  of  concentra-
+tions  and  temperatures.
+Dielectric  spectroscopy  has  been  employed  to  measure  the  ionic
+conductivity  of  the  liquid  electrolytes.  The  ionic  conductivity  of  an
+electrolyte  is of scientiﬁc  interest  due  to  the  primary  application
+of  these  solutions  as  electrochemical  devices;  which  require  high
+conductivities to adequately  perform.  Detailed  research  into  liq-
+uid  electrolytes  containing  LiBF 4have  been  measured  elsewhere
+with carbonated solvents  such  as  propylene  carbonate  and  their
+mixtures  [12–15] .  In  these  papers  many  salt  concentrations  and
+temperatures have been  probed  and  have  a  main  emphasis  on
+covering  a  large  range  of  solvent  mixtures.  In  the  research  pre-
+sented  here  a  single  salt  and  solvent  system  was  chosen  in  order
+to  understand  the  core  principals  of  the  dynamics  of  the  individual
+constituents.  It  should  also  be  noted  that  in  this  research  a  con-
+ductivity  cell  was  used  which  are  commonly  used  in  solid  or  gel
+research.  The  reason  for  choosing  such  a  technique  was  in  order
+to  later  compare  the  polymer  gel  electrolyte  conductivity  which
+were  measured  using  the  same  conductivity  cell.  This  paper  will
+not  only  consider  the  conductivity  at  many  different  tempera-
+tures  and  salt  concentrations,  but  will  compare  these  results  with
+the  diffusion  constants  which  allow  a  more  in  depth  study  of  the
+dynamics  and  solvation  of  the  ions  in  solution  than  previously
+reported.
+Viscosity measurements  were  also  taken  at  various  tempera-
+tures  and  salt  concentrations.  The  viscosity  of  a  liquid  electrolyte
+directly affects  the  mobility  of  the  ions  and  therefore  the  con-
+ductivity.  The  viscosity  was  measured  using  a  standard  Ostwald
+viscometer  which  relies  on  a  calibration  sample  and  measured  den-
+sity.  The  density  of  the  liquid  electrolytes  was  measured  alongside
+the  viscosity  measurements  using  several  volumetric  ﬂasks,  which
+were  housed  in  the  same  water  bath  as  the  viscometer.  The  use  of
+the  viscosity  in  this  research  was  to  determine  trends  in  the  aver-
+age  radius  of  the  solvent  molecules,  lithium  cations  and  ﬂuorinated
+BF4anions.  It  is  also  suggested  in  this  research  that  by  ﬁtting  a  sim-
+ple  exponential  to  the  viscosity  and  diffusion  data  as  a  function
+of  salt  concentration  that  the  trends  in  the  effective  radii  can  be
+determined.
+It is  commonly  known  that  the  ionic  conductivity  will  be
+affected  by  the  number  of  charge  carriers  that  form  neutral  pairs.
+It  is  possible  by  using  the  Nernst-Einstein  equation  along  with
+the  translational  diffusion  constants  to  predict  the  conductivity;
+with  the  assumption  that  all  charge  carriers  are  unpaired  and  con-
+tributing  to  the  conductivity.  Therefore  by  comparing  the  predicted
+and  measured  conductivities  it  was  possible  to  give  an  estima-
+tion  of  the  degree  of  ionic  association  in  the  liquid  electrolytes.
+Other  methods  have  been  employed  to  probe  the  ion-ion  inter-
+actions  such  as  Raman  spectroscopy  as  well  as  using  the  Walden
+product  and  limiting  molar  conductivities  [16,17] ,  however  the  use
+of  the  Nernst-Einstein  equation  to  predict  conductivity  was  been
+proven  to  be  effective  for  both  liquid  electrolytes  [18–23]  and  poly-
+mer gel  electrolytes  [24–27]  and  has  been  shown  to  yield  a  good
+approximation  of  the  ionic  interactions.2.  Experimental
+2.1.  Sample  Preparation
+All  samples  were  prepared  in  an  oxygen-free  nitrogen  ﬁlled
+glove  box.  The  liquid  electrolytes  were  prepared  by  mixing  LiBF 4
+salt  with  PC  solvent  at  molar  concentrations  of  0.1–1.5  M  at  room
+temperature  with  magnetic  stirrer  bars.  In  this  study  the  salt  con-
+centration  is  expressed  as  salt  molality  rather  than  molarity;  as
+molality  is  independent  of  temperature.  The  molar  concentrations
+of  0.1–1.5  M  corresponds  to  molal  concentrations  in  the  range  of
+0.08–1.37  mol  kg−1.  The  PC  used  was  99.7%  anhydrous,  both  the  PC
+and  LiBF 4were  vacuum  sealed  from  Sigma-Adrich.  The  liquid  elec-
+trolyte  samples  for  the  NMR  diffusion  measurements  were  sealed
+into  10  mm  glass  tubes  for  the19F  and7Li  measurements  and  5  mm
+glass  tubes  for  the1H  measurements.  The  tubes  were  sealed  in  the
+nitrogen  atmosphere  of  the  glovebox  to  avoid  any  moisture  in  the
+samples.
+The conductivity  samples  were  also  sealed  inside  the  cell  while
+in the glovebox,  to  reduce  the  chance  of  any  moisture  entering
+the  system.  While  inside  the  Novocontrol  BS1200  conductivity  rig
+there was a  constant  supply  of  nitrogen  gas  which  kept  the  sample
+in  a  nitrogen  atmosphere  during  measurements.  Some  prelimi-
+nary measurements were  taken  for  liquid  samples  that  were  left
+in  the  cell  for  extended  periods  of  time  before  being  measured;
+these  measurements  yielded  the  same  results  and  therefore  it  was
+assumed  that  moisture  in  the  atmosphere  was  not  affecting  the
+sample.
+2.2.  NMR  Diffusion
+NMR  diffusion  previously  measured  at  Leeds  [25]  used  a
+Stejskal-Tanner  pulse  sequence.  Here  the  NMR  pulse  sequence
+used  was  a  complex  bipolar  stimulated  echo  pulsed-ﬁeld  gradient
+(BPStE-PFG)  originally  designed  by  Cotts  [28] .  Cotts  sequence  was
+an  adapted  form  of  a  Stejskal-Tanner  pulse  sequence  which  elimi-
+nates  background  magnetic  ﬁelds  and  has  been  used  here  at  Leeds
+in  previous  studies  [8].
+Background  magnetic  ﬁeld  gradients  manifest  due  to  inhomo-
+geneities  in  the  magnetic  ﬁeld.  The  use  of  bipolar  pulses  removes
+these  background  magnetic  ﬁeld  gradients.  This  introduces  the
+relation  for  intensity  of  signal  in  the  form  of;
+I =  I0exp/parenleftbigg
+−4/EM2/CR2ı2G2D/parenleftbigg
+/Delta1  −ı
+3/parenrightbigg/parenrightbigg
+(1)
+where G  is  the  gradient  ﬁeld  strength,  /Delta1  is  the  time  between  subse-
+quent  gradient  pulses,  ı  is  the  gradient  pulse  duration  and  D  is  the
+self  diffusion  coefﬁcient.  The  NMR  parameters  used  were  /Delta1  =  40  ms,
+ı  =  10  ms  and  the  time  between  radio  frequency  (rf)  and  gradient
+pulses  was  1  ms  [25] ;  these  values  were  unchanged  throughout
+the  experiments.  The  diffusion  experiments  are  two  dimensional
+as  they  are  performed  multiple  times  each  with  a  different  value
+for  the  pulsed-ﬁeld  gradient  strength  G.  As  the  gradient  is  increased
+the  intensity  would  decrease  and  therefore  by  ﬁtting  equation  1  to
+the  decay  of  intensity  as  a  function  of  gradient  strength  the  diffu-
+sion  constants  were  determined.  The  software  that  was  used  was
+Bruker  Topspin  1.5,  this  software  contains  a  function  that  calculates
+the  maximum  gradient  strength  to  be  used  depending  on  the  value
+of  the  diffusion  constant  being  measured.  Between  the  application
+of  each  of  the  various  gradient  strengths  a  time  was  left  in  order  for
+the  magnetisation  from  the  previous  run  to  dissipate.  This  delay  is
+known  as  the  recycle  delay  and  was  set  here  to  5T1.
+The  three  different  nuclei  used  here  were1H,7Li  and19F  which
+correspond to  the  solvent  molecules,  cations  and  anions,  respec-
+tively.  The  diffusion  coefﬁcients  were  measured  using  a  400  MHz
+608  P.M.  Richardson  et  al.  /  Electrochimica  Acta  130  (2014)  606–618
+Bruker  AVANCE  II  Ultrashield  NMR  spectrometer.  All  diffusion
+measurements  were  carried  out  using  a  Diff60  probe  supplied  by
+Bruker.  Three  resonant  frequencies  were  used,  400  MHz,  155  MHz
+and  376  MHz  for  the1H,7Li  and19F  nuclei,  respectively.  The  90◦
+pulse  durations  were  measured  using  an  inbuilt  software  function
+of  Bruker  Topspin  1.5  which  was  used  as  an  interface  for  the  diffu-
+sion  measurements.  The  pulse  durations  used  were  determined  to
+be  6.6  /H9262s  at  a  power  level  of  0  dB,  15.4  /H9262s  and  19.6  /H9262s  at  a  power
+level  of  3  dB  for  the1H,7Li  and19F,  respectively.
+The  ﬁtting  of  the  equation  1  has  been  carried  out  using  Bruker
+topspin1.5  software  which  utilises  an  iterative  process  based  on
+the  Levenberg-Marquardt  algorithm  [29,30] ,  in  each  case  the  inte-
+grated  intensities  were  used.
+2.3.  Ionic  Conductivity
+Electrical  conductivity  has  two  contributing  factors,  the  conduc-
+tivity  of  the  ions  within  the  liquid  electrolytes  (ionic  conductivity)
+and the conductivity arising from the  movement  of  electrons  (elec-
+tronic
+ conductivity).  The  liquid  electrolytes  are  dominated  by  the
+ionic conductivity here making the  electronic  conductivity  negli-
+gible. Therefore  the  term  conductivity  was  synonymous  with  ionic
+conductivity in these liquid  electrolytes.  The  conductivity  is  deﬁned
+as the  inverse  of  the  resistivity  of  the  sample  and  was  determined
+by using;
+/ESC  =1
+/SUB=d
+ARs(2)
+where /ESC  is  the  ionic  conductivity,  /SUB  is  the  resistivity  of  the  solu-
+tion, d  is  the  thickness  of  the  sample,  A  is  the  cross-sectional  area
+of  the  electrodes  and  Rsis  the  bulk  resistance  of  the  sample.  The
+bulk  resistance  was  taken  as  the  real  impedance  at  the  point  where
+the  imaginary  impedance  was  zero.  The  conductivity  cell  used  had
+a  cross  sectional  area  of  (0.975  ±  0.009)  cm2and  a  thickness  of
+(2.01  ±  0.02)  mm.  Therefore  the  cell  constant  used  for  all  measure-
+ments  was  given  by  the  ratio  of  d/A  of  (0.22  ±  0.01)  cm−1.
+Conductivity  measurements  were  taken  with  a  Novocontrol
+Alpha  Beta  frequency  analyser  which  was  connected  to  a  modi-
+ﬁed  BDS1200  Novocontrol  conductivity  rig.  The  conductivity  cells
+were  custom  built  and  consisted  of  two  stainless  steel  electrodes
+with  polytetraﬂuoroethylene  (PTFE)  spacers;  PTFE  was  chosen  as
+the  spacer  as  it  is  inert  and  has  a  very  high  melting  temperature.
+The  cells  were  made  using  inert  stainless  steel  blocking  electrodes
+prohibiting  the  lithium  ions  from  chemically  reacting  with  the  elec-
+trodes.  An  alternating  current  (AC)  was  applied  to  the  cell  by  the
+Novocontrol analyser  in  the  frequency  range  of  1–107Hz.  The  total
+impedance  of  the  conductivity  cell  is  given  by;
+ZCell=/bracketleftbigg
+Rs
+1 +(ωCsRs)2/bracketrightbigg
+−  i/bracketleftbigg
+ωCsR2
+s
+1 +(ωCsRs)2+1
+ωCdl/bracketrightbigg
+(3)
+where
+ Csis  the  capacitance  of  the  electrolyte,  Cdlis  the  capacitive
+term  from  the  electrodes  (or  double  layer),  ω  is  the  frequency  of
+the  AC  signal  and  i  denotes  the  imaginary  term  of  the  impedance.
+When  ωCs«  Rsthe  total  impedance  of  the  cell  can  be  reduced  to;
+ZCell≈  Rs−i
+ωCdl(4)
+therefore the  real  part  of  the  impedance  was  equal  to  the  bulk
+resistance  of  the  sample  when  the  imaginary  impedance  was  zero.
+In  order  to  determine  the  point  at  which  this  occurs  Cole-Cole
+(Nyquist)  plots  were  used.
+The  temperature  of  the  sample  was  maintained  by  a  ﬂow  of
+nitrogen  gas  through  with  a  400  W  heater.  The  heater  was  moni-
+tored  and  controlled  by  a  Eurotherm  thermostat.  In  this  research
+each sample  was  sealed  inside  the  conductivity  cell  and  all  temper-
+atures  were  measured  consecutively  from  low  temperature  (253  K)to  high  temperature  (353  K).  Each  sample  was  repeated  a  minimum
+of  three  times  in  order  to  obtain  an  average  with  an  uncertainty
+which  indicates  the  reproducibility  of  the  measurements.  It  was
+found  that  between  repeat  readings  the  variance  was  no  more  than
+2%.
+2.4.  Viscosity
+The  viscosity  of  the  liquid  electrolytes  were  measured  at
+different  temperatures  and  salt  concentration  using  a  standard  Ost-
+wald  viscometer  (‘U’  tube).  The  temperature  was  controlled  via  a
+water  bath  placed  on  a  hotplate  operated  by  a  thermocouple  and
+Eurotherm  thermostat.  This  method  only  allowed  a  limited  the
+temperature  range  of  293–333  K.  Two  thermocouples  were  placed
+inside  the  water  bath  in  order  to  ensure  there  was  no  temperature
+gradient.  One  was  placed  at  the  bottom  of  the  bath  and  was  con-
+nected  to  the  thermostat,  the  other  at  the  top  which  was  used  as  a
+reference  temperature. In addition  a  mechanical  stirrer  was  placed
+in  the  bath  in  an  attempt  to  keep  the  temperature  of  the  bath  homo-
+geneous. At all  times  the  two  thermocouples  were  within  0.5  K  of
+each  other.
+A  calibration  sample  was  used  in  order  to  to  eliminate  the  need
+for  geometrical  constants,  the  ratio  of  the  viscosities  is  given  by:
+/DC1Sample
+/DC1Calibration=tSample /SUBSample
+tCalibration /SUBCalibration(5)
+where /SUBSample and  /SUBCalibration are  the  densities  of  the  sample  solu-
+tion  and  calibration  solution,  respectively  and  tSample and  tCalibration
+are  the  time  taken  to  fall  a  given  length  through  the  tube  in  each
+instance.  Here  pure  PC  was  used  as  the  calibration  liquid  as  it  has
+been  well  characterised  elsewhere  [31] .  Only  the  viscosity  of  pure
+PC  was  used  from  Barthel  et  al.  [31] ;  the  density  of  the  pure  PC  was
+measured in  situ.  The  density  was  measured  using  10  ml  volumetric
+ﬂasks,  these  ﬂasks  were  housed  in  the  same  water  bath  as  the  vis-
+cometer;  this  was  to  ensure  a  systematic  temperature  between  the
+two  measurements.  Two  different  volumetric  ﬂasks  were  placed
+in  the  water  bath,  both  containing  the  same  solution;  this  was  to
+achieve  an  average  and  an  attempt  to  reduce  the  error.  In  intervals
+of  10  K  the  ﬂasks  were  set  at  the  10  ml  line  and  weighed.  It  was
+found  that  there  was  very  little  difference  between  the  two  ﬂasks.
+3. Results
+3.1.  NMR  Self  Diffusion
+Pulsed-ﬁeld  gradient  stimulated  echo  NMR  diffusion  mea-
+surements  of  liquid  electrolytes  containing  PC/LiBF 4were
+measured  for  samples  with  salt  concentration  in  the  range  of
+0.1–1.5  M,  which  corresponds  to  molal  concentrations  in  the  range
+0.08–1.37  mol  kg−1.  This  upper  limit  was  chosen  due  to  the  salt
+reaching  saturation.  It  has  been  shown  that  the  stimulated  echo
+pulse  sequence  is  a  more  reliable  method  of  measuring  self  dif-
+fusion  than  a  standard  gradient  echo  sequence  [32] .  The  three
+resonant  frequencies  used  were  for  the1H,7Li  and19F  nuclei  in
+order  to  track  the  diffusion  of  the  PC  molecules,  cation  and  anion,
+respectively.  When  choosing  the  diffusion  time  /Delta1  for  the  self-
+diffusion  measurements  the  longitudinal  relaxation  times  (T1)  have
+to  be  considered.  The  diffusion  times  are  usually  set  so  that  the  T1
+values  are  much  longer  than  the  diffusion  time.  This  is  to  ensure
+that  there  is  no  decay  of  the  signal  during  the  diffusion  measure-
+ment.  However  since  the  pulsed-ﬁeld  gradient  stimulated  echo
+pulse  sequence  was  a  constant  time  experiment  the  value  the  dif-
+fusion  time  did  not  have  to  be  much  smaller  than  T1.  If  the  diffusion
+time  was  too  long  (i.e.  2-3T1)  then  the  signal  would  decay  too  much
+and therefore  the  signal  to  noise  ratio  (SNR)  would  be  insufﬁcient.
+The  longitudinal  relaxation  times  were  measured  for  this  system
+P.M.  Richardson  et  al.  /  Electrochimica  Acta  130  (2014)  606–618  609
+Fig. 1.  NMR  spectra  for  PC/LiBF 4liquid  electrolytes  using1H,7Li  and19F.  The1H
+and7Li  spectra  are  for  PC/LiBF 4(0.89  mol  kg−1)  and  PC/LiBF 4(0.61  mol  kg−1)  for
+the19F  spectrum.  The1H,7Li  and19F  nuclei  were  used  to  measure  diffusion  of  PC
+molecules,
+ lithium  cation  and  ﬂuorinated  anion  respectively.  All  spectra  taken  at
+303
+ K. Arbitrary chemical shift reference was used.  Inset  shows  structure  of  propyl-
+ene carbonate  (PC).
+elsewhere [9] and found to  be  of  the  order  of  seconds.  The  diffu-
+sion time  used  here  was  40  ms,  which  is  two  orders  of  magnitude
+smaller,  therefore no decay occurred  during  the  diffusion  measure-
+ments and  the  SNR  was  observed  to  be  very  good.
+Typical spectra for  each  nuclei  are  displayed  in  Fig.  1  which
+shows  the  NMR  spectra  for  PC/LiBF 4(0.89  mol  kg−1)  for  the  hydro-
+gen  and  lithium  nuclei  and  PC/LiBF 4(0.61  mol  kg−1)  for  the  ﬂuorine
+nucleus.  The  ﬂuorine  and  lithium  spectra  exhibited  a  single  peak  in
+the  NMR  spectra.  There  was  a  slight  shoulder  to  some  of  the  ﬂuorine
+spectra  however  this  was  attributed  to  the  shimming.  The  hydrogen
+spectrum  which  was  essentially  the  NMR  spectrum  for  the  propyl-
+ene  carbonate  molecule  exhibited  four  peaks.  The  four  peaks  were
+attributed  to  the  various  hydrogen  sites  on  the  molecule.  The  inset
+to  Fig.  1  shows  the  structure  of  the  propylene  carbonate  molecule
+which has  a  C–H,  a  C–H 2and  a  C–H 3bond  attached  the  the  ring.
+The  four  peaks  of  the  NMR  spectra  are  attributed  to  these  differ-
+ent  hydrogen  sites.  The  peaks  have  been  denoted  1–4  where  peak
+1  represents  the  C–H  bond,  peaks  2  and  3  represent  the  C–H 2and
+peak  4  represents  the  C–H 3bond.  Peak  4  exhibited  a  much  higher
+intensity  than  the  other  peaks,  this  was  attributed  to  the  C–H  bond
+having  three  times  the  number  of  hydrogen  atoms  than  the  other
+sites.
+The  diffusion  for  the  hydrogen  nucleus  was  determined  from
+the  area  of  the  spectrum  as  a  function  of  gradient  strength  (G),
+the  entire  spectrum  was  used.  However  clearly  it  is  possible  to
+also  determine  the  diffusion  of  each  of  the  peaks  of  the  hydro-
+gen  spectrum.  The  diffusion  measurements  of  each  peak  were
+found  to  be  very  similar  within  error  of  each  other.  Taking  for
+example  a  PC/LiBF 4(0.89  mol  kg−1)  liquid  electrolyte  at  293  K  the
+values  of  diffusion  were  (2.07  ±  0.02),  (2.06  ±  0.02),  (2.06  ±  0.02)
+and  (2.06  ±  0.01)  (10−10m2s−1)  for  peaks  1–4  of  the  PC  molecule,
+respectively.  The  largest  deviance  between  peaks  was  observed  at
+higher  temperatures,  however,  the  deviance  was  around  0.5%  at
+maximum.  The  intensity  was  used  to  ﬁt  the  peaks  as  there  was
+some  overlap  of  peaks  1–3  and  therefore  an  area  ﬁt  would  contain
+contributions  of  the  neighboring  peaks.  When  ﬁtting  the  spectrum
+as  a  whole  the  area  was  more  reliable  as  the  strongest  peak  (peak
+4)  would  overpower  the  others  in  an  intensity  ﬁt.
+The  diffusion  coefﬁcients  for  the1H,7Li  and19F  nuclei  as  a  func-
+tion of  salt  concentration  are  shown  in  Fig.  2  which  represent  the  PC
+molecules,  lithium  cation  and  ﬂuorinated  BF4anion,  respectively.Fig.  2.  Self  diffusion  coefﬁcients  for  PC/LiBF 4liquid  electrolytes  with  increasing
+salt
+ concentration.  All  diffusion  measurements  carried  out  at  293  K.1H,7Li  and19F
+nuclei are  displayed  which  represent  the  PC  molecules,  lithium  cation  and  ﬂuori-
+nated
+ anion  (BF 4)  respectively.  The  error  values  for  the  diffusion  were  determined
+from
+ both  the  ﬁtting  of  the  diffusion  decay  curve  and  repeat  readings  and  were  of
+the
+ order  0.05  ×  10−10m2s−1.  The  data  has  been  ﬁtted  with  equation  6.
+For  most  salt  concentrations  the  PC  molecules  were  the  fastest  dif-
+fusing  entity  followed  by  the  BF4anion  then  the  lithium  cations.
+This  is  counter-intuitive  as  the  lithium  ions  are  the  smallest  entity
+and  therefore  since  all  ions  and  molecules  are  traveling  through  the
+same  medium,  should  exhibit  the  largest  diffusion  coefﬁcient.  This
+was  attributed  to  the  fact  that  solvents  such  as  PC  which  are  polar
+protic,  have  been  found  to  solvate  the  cation  more  favourably  than
+the  anion  [33] .  This  is  due  to  the  cation  having  a  high  charge  den-
+sity  which  is  more  attractive  than  the  dispersed  charge  of  the  anion.
+Also  the  structure  of  PC  contains  a  carbonyl  group  (C=O)  which  pro-
+trudes  from  the  ring,  containing  a  small  negative  charge  which  will
+easily  bond  with  the  lithium  positive  charge.  This  results  in  the
+effective  radius  of  the  lithium  ions  being  large  due  to  the  solva-
+tion  shell  [34] ;  this  diffusion  order  has  been  seen  in  many  different
+lithium  salts  in  various  other  solvents  [35,36,19,18,11] .  There  are
+a  considerable  number  of  publications  on  the  diffusion  of  the  sol-
+vent  molecules,  cation  and  anion  of  lithium  based  salts  in  various
+solvents  using  this  method  [18,19,11,37,21] .  With  increasing  salt
+concentration  the  diffusion  of  the  lithium  cations  and  BF4anions
+converge;  ionic  association  is  the  likely  cause  of  such  a  convergence
+in  the  case  where  the  BF4anions  are  associating  with  lithium-
+solvent  clusters.  This  convergence  has  been  seen  elsewhere  in  a
+system  containing  EC:EMC  (ethylene  carbonate:  ethylene  methy-
+lene  carbonate)  (2:8)  with  LiBF 4[38] .
+The  salt  concentration  dependence  of  the  diffusion  measure-
+ments  were  ﬁtted  to  a  simple  exponential  in  the  form;
+D(m)  =  D0exp/bracketleftBigm
+AD/bracketrightBig
+(6)
+where D0is  the  diffusion  at  inﬁnite  dilution,  m  is  the  molal  salt
+concentration  and  ADis  an  exponential  ﬁtting  parameter.  The  AD
+factor determines  the  rate  at  which  the  diffusion  decreases  with
+increasing  salt  concentration.  A  smaller  value  of  ADcorresponds
+to  the  diffusion  decreasing  at  a  faster  rate.  If  the  diffusion  decrease
+was  caused  purely  from  the  increase  in  viscosity  of  the  system  then
+it  would  be  expected  that  the  ADvalues  would  be  the  same  for  all
+nuclei.  The  parameters  of  these  ﬁts  are  displayed  in  Table  1.  It  was
+observed  that  the  order  of  the  ADvalues  were1H  >7Li  >19F,  which
+meant  that  the  ﬂuorine  species  had  the  most  signiﬁcant  variation
+with  increasing  salt  concentration.  These  values  can  be  compared
+610  P.M.  Richardson  et  al.  /  Electrochimica  Acta  130  (2014)  606–618
+Table 1
+Salt
+ concentration  ﬁtting  parameters  ADand  D0for  diffusion  constants  for  PC/LiBF 4
+liquid  electrolytes  using1H,7Li  and19F  nucleus  which  represents  the  solvent
+molecules,
+ cation  and  anion  respectively.
+Temperature/K D0/10−10m2s−1AD/mol  kg−1
+1H7Li19F1H7Li19F
+283 — 1.66  3.08  —  0.87  0.70
+293 4.99  2.15  3.95  0.98  0.96  0.75
+303 6.23  2.81  4.94  1.07  1.02  0.79
+313
+ 7.72  3.50  6.00  1.13  1.08  0.83
+323
+ 9.16  4.21  7.30  1.19  1.15  0.86
+333
+ 11.6  4.99  9.04  1.15  1.23  0.89
+343
+ 12.5  5.91  10.5 1.33 1.33  0.93
+353 —  8.26  12.2  —  1.23  0.99
+with  similar  values  determined  for  the  viscosity,  which  is  discussed
+further  in  section  3.3.  All  ADvalues  were  observed  to  increase  with
+increasing  temperature  which  was  attributed  to  the  increase  in  ions
+to solution.
+The  temperature  range  of  the  diffusion  measurements  was
+293–353  K;  the  upper  limit  here  was  set  due  to  concerns  of  tem-
+perature  gradients  in  the  samples  at  high  temperatures  which  is
+a  known  problem  in  NMR  diffusion  measurements.  A  new  type  of
+NMR  tube  has  been  devised  elsewhere  [39]  to  avoid  this  problem,
+however  here  standard  NMR  tubes  were  used.  Arrhenius  plots  for
+the  diffusion  are  shown  in  Fig.  3,  which  involves  plotting  the  nat-
+ural  log  of  the  diffusion  values  against  the  inverse  of  temperature.
+If  the  resulting  Arrhenius  plots  can  be  ﬁtted  well  with  a  linear  ﬁt
+then  the  system  is  considered  to  exhibit  Arrhenius  type  tempera-
+ture  dependence.  Linear  ﬁts  have  been  applied  to  Fig.  3,  it  can  be
+readily  observed  that  the  linear  line  ﬁts  the  data  well,  suggesting
+Arrhenius  type  dependence  of  the  form;
+D  =  D∞exp/bracketleftBigED
+RT/bracketrightBig
+(7)
+where  D∞is  a  diffusion  at  inﬁnite  temperature  and  EDis  the  energy
+required for the  activation  of  diffusion.  VTF  type  temperature
+dependence  has  been  seen  for  other  systems  with  LiPF 6in  carbon-
+ated  solvents  ethylene  carbonate  (EC),  dimethyl  carbonate  (DEC)
+and  propylene  carbonate  (PC),  however  this  dependence  was  seen
+for  measurements  in  a  much  wider  temperature  range  (233–353  K)
+[21] .  Therefore  it  was  expected  that  the  diffusion  values  would
+Fig. 3.  Arrhenius  plot  for  self  diffusion  coefﬁcients  for  PC/LiBF 4(0.43  mol  kg−1)
+liquid
+ electrolyte.  Here  linear  ﬁts  have  been  applied  suggesting  Arrhenius  type  tem-
+perature
+ dependence.1H,7Li  and19F  nuclei  are  displayed  which  represent  the  PC
+molecules,
+ lithium  cation  and  ﬂuorinated  anion  (BF 4)  respectively.Fig. 4.  Activation  energies  for  self  diffusion  coefﬁcients  for  PC/LiBF 4liquid  elec-
+trolytes
+ for1H,7Li  and19F  nuclei  are  displayed  which  represent  the  PC  molecules,
+lithium
+ cation  and  ﬂuorinated  anion  (BF 4)  respectively.  The  errors  included  were
+determined
+ from  the  ﬁtting  of  the  Arrhenius  equation  to  the  data  and  were  found
+to
+ be the order of 0.1 kJ mol−1.  All  data  was  ﬁtted  with  linear  lines.
+exhibit VTF type  temperature  dependence  at  a  larger  temperature
+range.  The  activation  energy  EDshown  in  Fig.  4  increased  with  salt
+concentration.  This  is  intuitively  reasonable  as  at  high  salt  con-
+centrations  the  solution  is  more  viscous  and  hence  requires  more
+energy  for  the  ions  to  translate,  therefore  increasing  the  activation
+energy.
+The  activation  energy  of  the  lithium  ions  is  greater  than  that  of
+the  ﬂuorine,  suggesting  again  that  the  lithium  ions  are  larger  than
+the  ﬂuorine  ions,  therefore  requiring  more  energy  to  move  through
+the  liquid.  However,  the  activation  energies  converge  at  high  salt
+concentrations,  supporting  the  hypothesis  that  the  ﬂuorine  and
+lithium  become  more  associated  at  high  salt  concentrations.
+3.2. Conductivity
+In this section  the  conductivity  results  of  LiBF 4in  propylene
+carbonate  are  discussed.  Propylene  carbonate  is  a  popular  choice
+of  solvent  both  as  a  single  solvent  [40]  and  as  part  of  a  multiple
+solvent  system  [41,14,15,42]  with  various,  usually  lithium  based
+salts.  Conductivity  measurements  of  PC/LiBF 4solutions  have  been
+measured  previously  elsewhere  [43,13] ,  however  in  this  paper  the
+conductivity  measurements  will  be  used  along  with  the  diffusion
+measurements  to  determine  the  ionic  association  of  the  solution.  In
+the  previous  publication  of  the  conductivity  behaviour  of  PC/LiBF 4
+solutions  [43,13] ,  the  conductivity  was  determined  using  an  LCR
+meter  with  an  overall  accuracy  of  0.5%  quoted.  It  should  be  noted
+that  the  conductivity  measurements  were  in  good  agreement  with
+the  measurements  taken  previously  [43,13] .  Ding  has  previously
+measured  the  conductivity  of  a  PC/LiBF 4(0.2863  mol  kg−1)  liq-
+uid  electrolyte  at  292.5  K  as  2.976  mS  cm−1[43] ,  comparing  this
+value  to  the  closest  possible  value  measured  here  of  PC/LiBF 4
+(0.26  mol  kg−1)  at  293  K  gave  (2.77  ±  0.03)  mS  cm−1.  In  the  same
+publication  the  conductivity  of  a  PC/LiBF 4(0.8373  mol  kg−1)  liq-
+uid  electrolyte  at  292.5  K  was  3.134  mS  cm−1[43] ,  again  comparing
+this  value  to  the  closest  possible  value  measured  here  of  PC/LiBF 4
+(0.89 mol  kg−1)  at  293  K  gave  (3.03  ±  0.03)  mS  cm−1.  Therefore  both
+of  these  examples  show  that  the  data  measured  here  are  in  good
+agreement  with  those  measured  earlier,  with  the  slight  discrepan-
+cies being  attributted  to  the  difference  in  salt  concentration  and
+temperature.
+P.M.  Richardson  et  al.  /  Electrochimica  Acta  130  (2014)  606–618  611
+Fig.  5.  Arrhenius  plot  for  conductivity  data  of  PC/LiBF 4(0.08,  0.89  and  1.18  mol  kg−1)
+liquid
+ electrolytes.  Both  linear  (dashed)  and  non-linear  (solid)  ﬁts  have  been  used
+here, where  the  linear  ﬁt  represents  Arrhenius  type  behaviour  and  non-linear  ﬁt
+(equation
+ 8)  represents  a  VTF  type  temperature  dependence.  The  errors  included
+here
+ were  seen  to  be  around  2%  due  to  very  reproducible  data  between  repeat  read-
+ings.
+ Inset  shows  the  reduced  temperature  range  Arrhenius  type  behaviour  of  the
+liquid
+ electrolytes.
+Conductivity measurements  were  carried  out  over  a  temper-
+ature  range of 253–353 K  in  10  K  intervals.  A  frequency  range  of
+1–107Hz  was  used  in  these  measurements.  A  Cole-Cole  plot  was
+used  to determine the  point  at  which  the  imaginary  impedance  was
+zero.  The  high  frequency  semi-circles  normally  characteristic  of  a
+Cole-Cole  plot were  absent  in  this  research  due  to  the  conductive
+nature  of  the  electrolytes  studied.  However  the  high  frequency  end
+of  the semi-circle along  with  the  linear  diffusive  layer  response  was
+present.  The  bulk  resistance  of  the  sample  that  was  used  in  equa-
+tion  2 was  determined  as  the  real  impedance  when  the  imaginary
+impedance  was  zero  on  the  Cole-Cole  plot.
+The  temperature  dependence  of  the  conductivity  was  deter-
+mined  in  the  same  manner  as  the  diffusion,  Arrhenius  plots  for
+PC/LiBF 4(0.08,  0.89  and  1.18  mol  kg−1)  liquid  electrolytes  are
+shown  in  Fig.  5.  Both  linear  (dashed)  and  non-linear  (solid)  ﬁts
+were  applied  and  it  has  been  determined  that  the  non-linear  Vogel-
+Tamman-Fulcher  (VTF)  type  dependence  is  the  optimum  ﬁt  for  the
+conductivity  data  in  the  form;
+/ESC(T)  =  /ESC0exp[−E/prime
+/ESC
+R(T  −  T0)] (8)
+where the  pre-exponential  factor  /ESC0is  thought  to  be  related  to
+the  number  of  charge  carriers  [44] ,  E/prime
+/ESCis  a  temperature  depend-
+ent  energy  term  which  is  dependent  on  the  free  energy  barrier
+opposing  mobility  and  T0is  the  ideal  glass  transition  temperature.
+The  values  of  these  parameters  have  been  determined  for  vary-
+ing  salt  concentration  of  LiBF 4.  The  ionic  conductivities  of  liquid
+electrolytes  are  commonly  seen  to  exhibit  VTF  type  temperature
+dependence  [19,45] .
+It  was  found  that  the  value  of  T0was  independent  of  salt  con-
+centration,  so  was  set  to  the  average  value  of  155  K.  This  was
+in  agreement  with  work  previously  reported  that  showed  that
+T0is  independent  of  salt  concentration  in  systems  containing
+poly(ethylene  glycol)  with  LiCF 3SO3,  LiCl0 4,  NaClO 4,  LiBF 4and
+NaBF 4[44] .  Fig.  6  shows  that  the  activation  energy  of  the  con-
+duction  mechanism  increases  with  increasing  salt  concentration;
+attributed to  the  ions  requiring  more  energy  as  the  liquid  becomes
+more  viscous.  The  value  of  /ESC0was  seen  to  increase  with  saltFig.  6.  VTF  energy  term  (E/prime
+/ESC)  and  Arrhenius  activation  energy  (E/ESC)  for  reduced
+temperature
+ range  (293–353  K)  for  conductivity  measurements  of  PC/LiBF 4liquid
+electrolytes.
+ For  the  VTF  energy  term  T0was  held  constant  for  at  155K  for  all  ﬁts.
+concentration and this  is  attributed  to  the  increase  in  the  number
+of  ions  in  solution.
+It would be reasonable  to  assume  that  if  the  diffusion  mea-
+surements exhibited  Arrhenius  type  temperature  dependence  that
+the  conductivity  would  exhibit  similar  temperature  dependence.
+The  conductivity  measurements  covered  a  temperature  range  of
+253–353  K,  where  as  the  diffusion  measurements  were  limited  to
+293–353  K.  Non-Arrhenius  type  temperature  dependence  is  usu-
+ally seen at  temperatures  near  to  the  glass  transition  temperature
+of  the  sample.  Therefore  the  diffusion  temperature  dependence
+was  assumed  to  be  Arrhenius  at  the  temperature  range  measured,
+however  would  likely  be  non-Arrhenius  at  lower  temperatures.
+In  order  to  compare  the  activation  energies  of  the  diffusion  and
+conductivity,  the  temperature  range  of  the  conductivity  was  ana-
+lysed  with  a  reduced  temperature  range  of  293–353  K.  The  inset  of
+Fig. 5  shows  Arrhenius  plots  for  the  reduced  temperature  range
+for PC/LiBF 4(0.08,  0.89  and  1.18  mol  kg−1)  liquid  electrolytes.  It
+should  be  noted  that  for  the  temperature  range  293–353  K  the
+conductivity  data  exhibited  Arrhenius  type  temperature  depend-
+ence  and  therefore  the  diffusion  data  was  assumed  to  be  Arrhenius
+due  to  the  limited  temperature  range.  Arrhenius  type  temperature
+dependence  when  in  the  temperature  range  298–343  K  has  been
+witnessed  elsewhere  for  a  different  liquid  electrolyte  [46] .  Similar
+to  the  diffusion  Arrhenius  ﬁtting  the  conductivity  data  was  ﬁtted
+to  an  Arrhenius  equation  of  the  form;
+/ESC(T) =  /ESC∞exp[E/ESC
+RT] (9)
+where  /ESC∞is  the  conductivity  at  inﬁnite  temperature  and  E/ESCis  the
+activation  energy  of  the  ionic  conduction.  The  activation  energies  of
+the  VTF  ﬁts  and  the  reduced  temperature  Arrhenius  ﬁts  are  shown
+in  Fig.  6  which  shows  that  the  activation  energy  increases  with  salt
+concentration  for  both  ﬁtting  procedures.  The  activation  energies
+were  seen  to  exhibit  a  linear  relationship  with  salt  concentration
+much  like  the  activation  energies  of  the  diffusion  constants.  The
+activation  energies  of  the  Arrhenius  ﬁts  were  all  seen  to  be  larger
+than  the  corresponding  VTF  activation  energies.  This  result  was  rea-
+sonably  intuitive  from  simply  observing  the  equations  as  the  VTF
+equation  is  scaled  by  the  ideal  glass  transition  temperature.
+Fig. 7  shows  the  conductivity  of  liquid  electrolytes  as  a  function
+of  salt  concentration  for  PC/LiBF 4at  253  K,  293  K,  313  K  and  333  K.
+Analysis  of  Fig.  7  clearly  shows  that  the  conductivity  increases
+with  increasing  salt  concentration  at  low  salt  concentrations,  then
+above a  critical  salt  concentration  the  ionic  conductivity  begins
+to  decrease.  The  peak  was  attributed  to  a  competition  between
+612  P.M.  Richardson  et  al.  /  Electrochimica  Acta  130  (2014)  606–618
+Fig. 7.  Conductivity  for  PC/LiBF 4liquid  electrolytes  against  salt  concentration.  Mea-
+surements
+ shown  taken  at  253  K,  293  K,  313  K  and  333  K  for  all  salt  concentrations.
+Casteel-Amis
+ (equation  10)  ﬁts  have  been  employed  to  the  data  (solid  lines).  The
+linear
+ black  line  has  been  included  to  highlight  the  shift  in  the  position  of  the  max-
+imum
+ with temperature. Error in salt concentration taken  as  0.02  mol  kg−1which
+was determined  as  the  most  reliable  the  samples  could  be  produced.
+number  of  ions  added  to  solution,  viscosity  and  ionic  association
+of the solution. Increasing the salt concentration introduces  more
+charge
+ carriers  into  the  solution,  however,  viscosity  of  the  solution
+also increases hindering the motion of  the  ions.  The  ionic  associa-
+tion
+ is  deﬁned  as  the  measure  of  how  many  of  the  salt  ions  added
+to the solution  are  free  for  conduction.  The  balance  between  these
+factors  is  manifested  as  a  broad  peak  in  conductivity  with  salt  con-
+centration; seen commonly  in  other  systems  [13] .  Aihara  et  al.  [47]
+have  measured  the  conductivity  of  PC/LiBF 4liquid  electrolytes  at
+1.0  M  of  salt  at  room  temperature  (293  K).  They  found  the  conduc-
+tivity  to  be  around  3.0  mS  cm−1which  was  in  very  good  agreement
+with the value  obtained  here  of  (3.00  ±  0.06)  mS  cm−1.  The  black
+linear  line  shown  in  Fig.  7  was  the  ﬁtted  through  the  position  of  the
+maximum  for  each  temperature.  It  can  be  readily  noted  that  the  lin-
+ear  line  had  a  positive  gradient  suggesting  that  the  position  of  the
+peak  shifted  with  increasing  temperature,  this  has  been  discussed
+further  in  the  discussion  section.
+The  Casteel-Amis  equation  [48]  was  used  to  ﬁt  the  data  in  Fig.  7
+and  has  the  form,
+/ESC(m)  =  /ESCMaxm
+mMaxa
+exp/braceleftBig
+b(m  −  mMax)2−a
+mMax(m  −  mMax)/bracerightBig
+(10)
+where
+ m  is  the  salt  concentration  in  molality,  /ESCMaxis  the  maximum
+conductivity  at  any  given  temperature,  mMax is  the  salt  concentra-
+tion  at  which  the  conductivity  is  at  a  maximum  and  a  and  b  are
+ﬁtting  parameters.  The  Casteel-Amis  equation  is  a  semi-empirical
+equation  which  is  commonly  used  for  determining  the  salt  concen-
+tration  dependence  of  liquid  electrolytes  [49–51] .  A  Casteel-Amis
+plot  is  shown  in  Fig.  8  where  the  conductivity  and  salt  concentra-
+tion  have  been  normalised  by  using  the  value  of  /ESCMax and  mMax
+for  each  temperature  respectively.  Casteel-Amis  plots  have  been
+prepared  to  show  that  the  conduction  mechanism  in  the  liquid
+electrolyte is  unchanged  with  both  increasing  temperature  and  salt
+concentration.  All  of  the  curves  overlap  suggesting  that  the  ions
+are  conducting  in  the  same  manner  regardless  of  temperature  and
+concentration.
+3.3.  Viscosity
+Viscosity measurements  have  been  taken  for  PC/LiBF 4
+liquid  electrolytes  at  salt  concentrations  in  the  range  ofFig. 8.  Casteel-Amis  plot  for  PC/LiBF 4liquid  electrolytes,  normalised  for  relevant
+maximum
+ values.  Temperature  taken  from  253  K  to  353  K  for  all  salt  concentrations.
+Casteel-Amis
+ (equation  10)  was  ﬁtted  to  all  data  (solid  line).
+0.08–1.37 mol kg−1at  temperatures  between  298–333  K.  The
+viscosity
+ in  Fig.  9  was  seen  to  increase  with  salt  concentration.
+This trend was expected as the  more  salt  introduced  to  the  system
+the
+ more  it  will  impede  the  ﬂow  of  the  ions.  The  rise  in  temper-
+ature gives more energy towards  activation  and  therefore  allows
+higher mobility  of  the  ions.  The  salt  concentration  dependence  is
+classically characterised by the Jones and  Dole  equation  [52] ;
+/DC1
+/DC10=  1  +  A√
+c  +  Bc  (11)
+where /DC1 is  the  bulk  viscosity  of  the  system,  /DC10is  the  viscosity  of
+the  pure  solvent  in  this  case  PC,  c  is  the  concentration  of  the  salt
+in  the  solution  and  A  and  B  are  ﬁtting  parameters.  A  is  related  to
+the  mobility  and  interactions  of  the  ions  in  solution  and  B  is  related
+to  the  interactions  between  the  ions  and  solvent  molecules  [53] .
+Equation  11  is  only  valid  for  salt  concentrations  c  <  0.1  M  [54]  and
+therefore  cannot  be  used  here.
+For  electrolytes  at  higher  salt  concentrations  terms  of  higher
+orders  of  magnitude  were  introduced  to  allow  ﬁtting  of  these
+Fig.  9.  Viscosity  against  salt  concentration  for  liquid  electrolytes  containing
+PC/LiBF 4at  various  temperatures.  The  data  has  been  ﬁtted  with  a  simple  exponential
+of
+ the  form  of  equation  13.
+P.M.  Richardson  et  al.  /  Electrochimica  Acta  130  (2014)  606–618  613
+Table 2
+Viscosity
+ salt  concentration  ﬁtting  parameters  A/DC1and  viscosity  of  pure  PC  (/DC10)  for
+PC/LiBF 4liquid  electrolytes.  Both  extrapolated  /DC10values  and  those  measured  by
+Barthel
+ et  al  are  included  [31] .
+/DC10/mPa  s
+Temperature/K A/DC1/mol  kg−1Extrapolated  Measured
+298 0.86 2.49  2.51
+303 0.88  2.26  2.28
+308 0.91  2.02  2.08
+313
+ 0.96  1.88  1.91
+318
+ 1.00  1.74  1.75
+323
+ 1.02  1.59  1.62
+328
+ 1.05  1.47  1.50
+333 1.09  1.38  1.40
+concentrations.  Jones  and  Talley  [55] ,  Kaminsky  [56]  among  others
+introduced a  quadratic  term  to  equation  11  in  the  form;
+/DC1
+/DC10=  1  +  A√
+c  +  Bc  +  Dc2(12)
+where
+ the  Dc2term  includes  all  solute-solvent  and  solute-solute
+interactions  that  were  previously  unaccounted  for  in  equations  11.
+The  concentration  range  for  this  equation  is  c  <  0.2  M;  which  again
+is  too  limited  for  this  system.  There  are  also  many  other  empirical
+ﬁts  to  salt  concentration  dependence  of  the  viscosity  data  of  liq-
+uid  electrolytes  including  equations  by  Vand,  Afzal,  Othmer,  Kestin,
+Klugman,  Feldenkamp  and  Einstein  a  summary  of  which  is  in  ref-
+erences  [57]  and  [58] .  In  this  research  it  was  found  that  the  best  ﬁt
+was  a  simple  exponential  of  the  form;
+/DC1(m)  =  /DC10exp/bracketleftbigg
+m
+A/DC1/bracketrightbigg
+(13)
+where  /DC10is  the  viscosity  of  the  pure  solvent,  m  is  the  molal  salt
+concentration  and  A/DC1is  a  ﬁtting  constant.  This  equation  has  the
+same  form  as  the  diffusion  salt  concentration  equation  (equa-
+tion  6);  the  salt  concentration  ﬁtting  parameters  are  displayed  in
+table 2.  The  extrapolated  pure  solvent  viscosity  was  comparable  to
+the  measured  viscosity  measured  elsewhere  [31]  suggesting  that
+ﬁt  was  valid.  By  comparing  A/DC1with  the  earlier  discussed  ADfor
+the  diffusion  measurements  it  revealed  that  for  the  hydrogen  and
+lithium  measurements  A/DC1<  ADwhich  means  that  the  diffusion  was
+decreasing  at  a  slower  rate  than  described  by  the  viscosity.  This
+result  therefore  suggests  that  the  ionic  radii  of  the  hydrogen  and
+lithium  nuclei  decreases  with  salt  concentration.  The  inverse  was
+observed  for  the  ﬂuorine  measurements  as  A/DC1>  ADwhich  suggests
+that  the  diffusion  is  decreasing  at  a  faster  rate  than  described  by  the
+viscosity,  suggesting  an  increase  in  ionic  radii  with  salt  concentra-
+tion.  The  A/DC1parameter  was  observed  to  increase  with  temperature
+which  was  attributed  to  a  decrease  in  the  viscosity  of  the  system.
+Arrhenius  plots  of  viscosity  have  been  produced  in  Fig.  10  and
+linear  ﬁts  suggest  Arrhenius  type  behaviour,  expressed  via:
+/DC1(T)  =  /DC1∞exp[E/DC1
+RT]  (14)
+where /DC1∞is  the  viscosity  at  inﬁnite  temperatures  and  E/DC1is  the
+activation  energy  of  the  motion  of  the  ions.  The  viscosity  and  dif-
+fusion  have  both  been  shown  to  display  Arrhenius  type  behaviour,
+whereas  the  conductivity  exhibits  VTF  type  dependence.  The  dif-
+ference  in  the  temperature  dependence  type  was  attributed  to  the
+larger  temperature  range  of  the  conductivity  measurements,  as
+VTF  temperature  dependence  is  usually  observed  close  to  the  glass
+transition  temperature  of  the  sample.  Therefore  the  diffusion  and
+viscosity  measurements  were  too  high  to  observe  the  VTF  depend-
+ence. These  trends  have  been  seen  elsewhere  with  different  liquid
+electrolyte  systems  [59] .Fig.  10.  Arrhenius  plot  for  PC/LiBF 4liquid  electrolyte  viscosity.  Linear  ﬁts  have  been
+used
+ here,  suggesting  that  the  temperature  behaviour  is  Arrhenius.
+4. Discussion
+Table 3 shows the activation  energies  for  the  diffusion,  con-
+ductivity and  viscosity  processes.  As  with  the  other  processes  the
+activation energy of viscosity  increased  with  increasing  salt  con-
+centration, which  suggests  that  the  energy  required  for  the  ions  to
+translate and thus  the  activation  energy  increases  with  salt  con-
+centration.  In  order  to  compare  the  different  activation  energies,
+the  conductivity  activation  energy  was  taken  as  the  reduced  ﬁt
+Arrhenius  values.  The  diffusion  activation  energies  at  low  salt  con-
+centration  (0.26  mol  kg−1)  were  (16.9  ±  0.5)  kJ  mol−1,  (19.4  ±  0.7)
+kJ  mol−1,  (17.8  ±  0.2)  kJ  mol−1for  the1H,7Li  and19F  nuclei,  respec-
+tively  which  suggested  that  the  size  order  of  each  nuclei  was
+1H  <19F  <7Li  as  a  larger  activation  energy  suggests  a  larger  radius.
+It  would  be  expected  that  the  activation  energies  of  the  diffu-
+sion  and  viscosity  would  be  comparable  as  both  mechanisms  are
+purely  translational,  however  the  diffusion  are  microscopic  mea-
+surements  and  the  viscosity  measurements  are  macroscopic.  The
+activation  energy of the  viscosity  for  the  PC/LiBF 4(0.26  mol  kg−1)
+sample  was  (15.1  ±  0.1)  kJ  mol−1which  was  comparable  to  the
+diffusion  activation  energies.  The  reduced  temperature  range  con-
+ductivity  activation  energy  was  (12.6  ±  0.2)  kJ  mol−1which  is  lower
+than  the  other  activation  energies.  The  conductivity  was  not  a
+purely  translational  mechanism  and  therefore  it  was  assumed  that
+the  degree  of  ionic  association  would  affect  the  activation  energy.
+Table  3
+Activation
+ energies  for  diffusion  constants  using1H,7Li  and19F  nuclei  which  rep-
+resents
+ the  PC  molecule,  cation  and  ﬂuorinated  anion  (BF 4)  respectively  as  well
+as
+ activation  energies  of  viscosity  and  reduced  temperature  range  conductivity  for
+PC/LiBF 4liquid  electrolytes.  All  activation  energies  determined  from  Arrhenius  ﬁt-
+ting
+ of  the  data.  The  error  on  the  activation  energies  were  all  found  to  be  of  the  order
+0.1
+ kJ  mol−1.
+Activation Energy/kJ mol−1
+Diffusion
+Salt  Conc.  /  mol  kg−1  1H7Li19F  Conductivity  Viscosity
+0.08  —  —  —  12.9  14.9
+0.26
+ 16.9  19.4  17.8  12.6  15.1
+0.43
+ 17.5  20.4  18.7  13.6  16.4
+0.61
+ 17.9  21.5  19.9  13.8  17.5
+0.89
+ 19.9  21.9  22.3  15.3  19.1
+1.18
+ 20.6  23.6  22.2  16.5  20.5
+1.37
+ 22.5  24.0  23.2  18.0  21.6
+614  P.M.  Richardson  et  al.  /  Electrochimica  Acta  130  (2014)  606–618
+The  activation  energies  at  high  salt  concentration
+(1.37  mol  kg−1)  were  (22.5  ±  0.7)  kJ  mol−1,  (24.0  ±  0.6)  kJ  mol−1,
+(23.2  ±  0.3)  kJ  mol−1for  the1H,7Li  and19F  diffusion,  respectively
+which  again  suggested  a  size  order  of1H  <19F  <7Li;  this  trend
+was  unaffected  by  salt  concentration.  It  should  be  noted  that
+the  activation  energies  of  the  ﬂuorine  and  lithium  nuclei  have
+converged  at  higher  salt  concentration  suggesting  that  the  ﬂuorine
+radius  has  increased.  At  higher  salt  concentrations  the  ﬂuorine
+was  likely  associating  with  the  lithium  ions,  therefore  observing
+a  convergence  of  the  activation  energies.  The  activation  energy
+of  the  viscosity  for  the  PC/LiBF 4(1.37  mol  kg−1)  sample  was
+(21.6  ±  0.2)  kJ  mol−1which  again  was  comparable  to  the  diffusion
+activation  energies.  The  reduced  temperature  range  conductivity
+activation  energy  was  (18.0  ±  0.3)  kJ  mol−1which  was  observed
+to  be  lower  than  the  other  activation  energies.  It  should  be  noted
+that  the  ratio  of  conductivity  and  viscosity  activation  energies
+was  practically  unchanged  with  salt  concentration  which  suggests
+that  the increase in  the  activation  energy  of  the  conductivity
+was  primarily  due  to  the  viscosity.  It  was  also  observed  that
+the activation energies  of  the  diffusion  and  viscosity  converged
+at  high  salt  concentration.  The  conductivity  activation  energies
+were within 20%  of  the  viscosity  energies,  where  as  the  diffusion
+activation  energies  of  were  within  10%,  20%  and  15%  for  the1H,7Li
+and19F  of  the  viscosity  energies  respectively.
+4.1.  Ionic  Association
+Using  the  diffusion  coefﬁcients  of  the  anion  and  cation  along
+with  the  Nernst-Einstein  equation  (equation  15)  a  predicted  value
+of  conductivity  can  be  determined,
+/ESC(T)  =nq2
+kBT/bracketleftbig
+D/parenleftbig19F/parenrightbig
++  D/parenleftbig7Li/parenrightbig/bracketrightbig
+(15)
+where
+ n  is  the  number  of  ions  per  unit  volume  of  charge  q  added
+to the electrolyte.  D(19F)  and  D(7Li)  correspond  to  the  diffusion
+coefﬁcients of  the  BF4anion  and  lithium  cation,  respectively;
+obtained from pulsed-ﬁeld gradient NMR  experiments.  Using  this
+equation requires  the  assumption  that  there  is  no  association
+between anion and  cation.  Therefore  the  difference  between  the
+measured  conductivity  and  that  determined  from  equation  15  is
+the degree of  ionic  association  can  be  calculated  using:
+˛  =/parenleftBig
+1  −/ESCMeasured
+/ESCPredicted/parenrightBig
+(16)
+where
+ ˛  is  the  degree  of  ionic  association  and  /ESCMeasured and  /ESCPredicted
+refer to  the  directly  measured  conductivity  and  conductivity  pre-
+dicted  from  equation  15,  respectively.  Therefore  the  degree  of  ionic
+association is  the  number  of  ions  which  are  neutral  entities  within
+the  liquid  electrolyte  which  do  not  contribute  to  the  conductivity.
+The  Nernst-Einstein  equation  is  a  commonly  used  tool  to  deter-
+mine  the  level  of  ionic  association  (sometimes  expressed  as  the
+ionic  dissociation)  for  liquid  electrolytes  [45,60,61] .
+Fig.  11  shows  the  predicted  conductivity  was  signiﬁcantly
+higher  than  the  corresponding  measured  conductivity.  It  also
+shows  that  the  predicted  conductivity  exhibits  a  peak,  but  at  a
+signiﬁcantly  higher  salt  concentration  than  the  measured  conduc-
+tivity.  Since  the  viscosity  is  the  same  for  each  case,  this  difference
+has  been  attributed  to  ionic  association  and  will  be  discussed  later
+in  section  4.2.  Using  equation  16  and  the  ratio  of  measured  and
+predicted  conductivity  the  ionic  association  was  calculated.
+Fig. 12  shows  the  degree  of  ionic  association  for  these  liquid
+electrolytes as  a  function  of  salt  concentration.  It  can  be  seen  that
+there  is  an  increase  of  ionic  association  with  salt  concentration,  a
+similar  result  has  been  shown  for  six  different  lithium  based  salts
+with gamma-butyrolactone  (GBL)  as  the  solvent  [11] .  Also  high-
+lighted  by  the  Aihara  et  al.  research  (ref  [11] )  was  that  the  order  ofFig. 11. Conductivity for both  directly  measured  (square)  and  predicted  (circle)  from
+the Nernst-Einstein  equation  with  salt  concentration  for  PC/LiBF 4at  293  K.  Both  sets
+of
+ data  were  ﬁtted  with  the  Casteel-Amis  equation  (equation  10).
+association  for  the  six  different  salts  were  LiSO 3CF3>  LiBF 4>  LiBETI
+≈  LiBOB  ≈  LiTFSI  ≈  LiPF 6.  This  suggests  that  the  salt  used  here
+(LiBF 4)  had  one  of  the  largest  ionic  associations  of  the  six  salts
+analysed  in  their  research.  The  trend  with  increasing  salt  concen-
+tration  was  attributed  to  an  increased  density  of  ions,  resulting  in
+a  decreased  inter-ion  distance.
+The  temperature  dependence  of  the  ionic  association  is  shown  in
+Fig.  13,  which  reveals  an  increase  in  the  ionic  association  with  tem-
+perature.  This  has  been  seen  in  other  systems  and  was  attributed
+to  the  lowering  of  free  energy  of  ion  pair  formation  at  higher  tem-
+peratures  [25] .  This  result  is  somewhat  counter  intuitive  since  as
+the  temperature  is  raised  the  ions  would  have  more  thermal  energy
+and  therefore  one  might  expect  this  to  promote  ionic  dissociation.
+It  has  been  stated  by  Olender  et  al.  [25,62]  that  for  a  chemical  reac-
+tion  such  as  this,  in  the  form  MA  /harpoonleftright  M++  A−,  an  equilibrium  constant
+can  be  deﬁned  as:
+K  =  exp[−/Delta1G0
+RT]  (17)
+Fig.  12.  Degree  of  ionic  association  against  salt  concentration  for  PC/LiBF 4at  293  K.
+Error
+ values  were  determined  from  error  propagation  from  the  values  of  diffusion
+of
+ both  the  cation  and  anion  as  well  as  the  the  measured  conductivity.
+P.M.  Richardson  et  al.  /  Electrochimica  Acta  130  (2014)  606–618  615
+Fig.  13.  Degree  of  ionic  association  against  temperature  for  PC/LiBF 4liquid  elec-
+trolytes.
+ Error  values  were  determined  from  error  propagation  from  the  values  of
+diffusion
+ of both the  cation  and  anion  as  well  as  the  the  measured  conductivity.
+Linear ﬁts  have  been  applied  to  the  data.
+where  K  is  the  equilibrium  constant,  G0is  the  difference  between
+the  standard Gibbs free energy  of  the  reactants  and  the  products
+and T  is  the  absolute  temperature.  The  difference  in  free  energy
+can be simply expressed  as:
+/Delta1G0=  /Delta1H0−  T/Delta1S0(18)
+where /Delta1H0is  the  change  in  enthalpy  and  /Delta1S0is  the  change  in
+entropy.  The  enthalpy  can  be  broken  down  into  two  different  com-
+ponents,  the  positive  energy  term  for  promoting  dissociation  of
+the salt ions and  a  term  dependent  on  the  pressure  and  volume
+change due  to  the  reaction.  It  was  stated  by  Olender  et  al.  [62]
+that the volumetric  term  of  the  enthalpy  can  outweigh  the  posi-
+tive  energy  term  and  also  be  negative  due  to  electrostriction.  This
+would  allow  the  ionic  association  to  increase  with  increasing  tem-
+perature  as  observed  in  this  study.  It  has  also  been  found  in  research
+elsewhere  that  the  dielectric  constant  of  a  liquid  electrolyte  can
+decrease  with  increasing  temperature,  which  would  also  increase
+the  ionic  association  at  higher  temperatures  [63] .
+4.2. Conductivity  Peak  Shift
+It  was  shown  earlier  that  a  peak  in  the  conductivity  was
+observed  with salt concentration.  This  was  attributed  to  an  initial
+increase  in the  number  of  free  ions  however  an  inevitable  increase
+in  viscosity  eventually  dominates  the  system  and  the  conductivity
+starts  to  decrease.  It  was  also  stated  earlier  that  there  was  a  shift  in
+the  position  of  the  peak  with  increasing  temperature.  Fig.  14  shows
+the  position  of  the  maximum  (mMax)  as  a  function  of  temperature
+for the  predicted  and  measured  conductivity  of  the  liquid  elec-
+trolytes.  The  temperature  dependence  of  the  mMax parameter  has
+been shown  in  other  liquid  systems  based  on  propylene  carbonate
+[64] .
+It was  observed  that  the  predicted  conductivity  exhibited  a
+much  higher  peak  position  (mMax)  than  the  measured  conductiv-
+ity.  It  was  stated  earlier  that  since  the  only  difference  between  the
+measured  and  predicted  conductivities  is  the  degree  of  ionic  asso-
+ciation,  as  the  predicted  conductivity  assumed  no  ionic  association.
+An increase  in  the  ionic  association  would  result  in  a  lowering  of
+the  conductivity  and  therefore  a  reduction  of  the  position  of  the
+maximum  (mMax).Fig.  14.  Salt  concentration  at  maximum  conductivity  (mMax)  against  temperature
+for
+ PC/LiBF 4liquid  electrolytes  for  both  measured  and  calculated  conductivity.  The
+data
+ here  has  been  ﬁtted  with  linear  lines.
+4.3. Effective Ion  Radius
+The Stokes-Einstein equation (equation 19)  can  be  used  to  cal-
+culate a  value  of  the  effective  radius  of  the  ions.  The  assumptions
+of  using this equation  are  that  the  micro-diffusion  relates  to  the
+macro-viscosity  and  also  that  all  of  the  ion  structures  are  spherical,
+r  =kBT
+6cSE/EMD/DC1(19)
+where r is  the  effective  radius  of  an  ion,  kBis  Boltzmann’s  constant,
+T  is  temperature,  D  is  the  self  diffusion  coefﬁcient  of  the  relevant
+ion,  /DC1  is  the  bulk  viscosity  and  6cSEis  a  factor  that  is  usually  between
+4  and  6  for  a  perfect  slip  boundary  and  stick  boundary,  respectively
+[65] .  If  cSEtakes  the  value  of  1,  then  equation  19  becomes  the  clas-
+sical  Stokes-Einstein  equation  which  assumes  that  the  translating
+object is  perfectly  spherical;  therefore  a  deviance  of  cSEaway  from
+can  indicate  a  non  spherical  structure.  The  cSEparameter  for  the
+hydrogen  diffusion  measurements  has  been  determined  empiri-
+cally  by  taking  a  ratio  of  the  known  Van  der  Waals  radii  and  the
+pure  solvent  measurements.  It  has  been  shown  elsewhere  that  the
+Van  der  Waals  radius  of  the  PC  molecule  is  0.276  nm  [66] .  The
+average  value  of  the  ionic  radii  measured  here  for  pure  PC  was
+(0.153  ±  0.004)  nm  which  is  signiﬁcantly  lower  due  to  a  deviance
+from  the  hard  sphere  model.  By  taking  a  ratio  of  the  measured
+radius  and  the  radius  determined  elsewhere  yields  a  correction
+factor  of  (0.55  ±  0.01),  which  agrees  with  a  value  of  cSEempirically
+determined  elsewhere  for  PC  [35] .  The  previously  determined  value
+of  the  radius  of  PC  was  done  so  by  using  molecular  mechanics  cal-
+culations  (MM2)  [66] .  The  authors  have  determined  the  size  of  the
+molecule  in  three  dimensions  x,  y  and  z,  which  they  labeled  a,  b
+and  c,  respectively  [66] .  They  go  on  to  say  that  if  there  is  a  differ-
+ence  between  the  three  parameters  then  the  molecule  cannot  be
+considered  spherical  and  the  best  way  to  determine  the  deviance
+is  to  use  c/a.  They  found  that  a  =  0.781  and  c  =  0.430,  which  yields
+a  value  of  the  ratio  of  c/a  =  0.55  for  PC  [66] ;  therefore  the  value
+obtained  elsewhere  perfectly  coincides  with  the  value  measured
+directly  here.
+The  correction  factor  for  the  BF4anion  has  been  analysed  else-
+where  [66] ,  it  was  shown  in  that  the  factor  was  c/a  =  0.89  and
+c/a  =  0.92  from  crystallographic  data  and  MM2  calculations,  respec-
+tively. By  taking  an  average  of  these  values  it  yields  cSE=  0.9.
+To  determine  the  cSEfactor  for  the  lithium  cations  was  more
+616  P.M.  Richardson  et  al.  /  Electrochimica  Acta  130  (2014)  606–618
+Table 4
+Ionic
+ radius  calculations  for  PC  molecules,  lithium  cation  and  BF4anion  at  salt  con-
+centrations
+ between  0–1.37  mol  kg−1(corresponding  to  a  molarity  of  0–1.5  M)  at
+303
+ K  and  323  K.
+Ionic Radius/10−10m
+303 K 323  K
+Salt  Conc./mol  kg−1PC  Li  BF4 PC  Li  BF4
+0.00 2.86 —  —  2.88 — —
+0.26 2.68 3.59 2.26  2.82  3.64  2.30
+0.43 2.70  3.49  2.38  2.88  3.63  2.55
+0.61
+ 2.65  3.46  2.52  2.86  3.57  2.65
+0.89
+ 2.29  3.12  2.44  2.48  3.27  2.66
+1.18
+ 2.34  3.10  2.63  2.54  3.23  2.83
+1.37
+ 2.14 3.01  2.61  2.37 3.16 2.80
+difﬁcult than  for the PC  molecules;  however  it  has  been  determined
+elsewhere and  will  be  used  here  as  0.95  [66] .
+The Stokes-Einstein equation is  used  frequently  to  calculate  the
+radius  using  NMR  diffusion  constants  and  viscosity  measurements
+[67,68,22] . It should  be  noted  that  for  the  ionic  radii  to  be  accurately
+obtained in  this  way  the  diffusive  species  has  to  much  larger  than
+the liquid particles driving  the  Brownian  motion,  therefore  the  val-
+ues reported  here  are  to  show  the  trends  with  salt  concentration
+rather than a  deﬁnitive  value  of  the  ionic  radius.  Using  the  diffusion
+and  bulk  viscosity  values  the  effective  radii  of  the  ﬂuorinated  BF4
+anion, lithium cation  and  PC  molecules  can  now  be  determined.
+Table  4  shows  the  effective  radius  calculations  for  the  PC
+molecules,  cation  and  BF4anion  with  increasing  salt  concentration
+at  303  K  and  323  K.  It  can  be  seen  from  table  4  that  the  lithium  cation
+is  the  largest  entity,  this  is  due  to  the  cation  associating  with  sev-
+eral  solvent  molecules  [33] .  It  has  been  observed  elsewhere  that  on
+average  four  PC  molecules  will  associate  with  a  single  lithium  cation
+[34] .  Since  the  radius  of  a  single  lithium  ion  is  around  0.076  nm  [69] ,
+it  is  clear  that  the  lithium  ions  are  solvated  by  the  solvent  molecules.
+It  can  readily  observed  from  table  4  that  the  lithium  ions  decrease
+in  radius  with  increasing  salt  concentration.  For  the  303  K  calcu-
+lations  the  lithium  radii  range  from  0.359–0.301  nm  from  low  to
+high salt  concentration.  This  result  was  attributed  to  an  increase  in
+ionic  association  with  increasing  salt  concentrations,  as  described
+above.  This  would  therefore  mean  that  as  the  ionic  association
+increased  the  lithium  cations  would  partially  lose  their  PC  solvation
+shell  in  order  to  associate  to  the  ﬂuorinated  BF4anions.  Since  the
+radius  calculations  are  strictly  averages  of  all  molecules  and  clus-
+ters  contained  within  the  liquid  electrolyte,  the  average  effective
+radius  of  a  lithium  cation  would  decrease  since  the  lithium-ﬂuorine
+LiBF 4structure  is  smaller  than  the  solvated  lithium  one.  It  has
+been  shown  elsewhere  that  the  radius  for  a  lithium  ion  solvated
+by  four  PC  molecules  is  around  0.370  nm  [18] ,  this  is  comparable
+to  the  measurements  here  at  low  salt  concentrations.  Therefore  it
+is  assumed  that  at  low  salt  concentrations  the  ionic  association  is
+low  and  therefore  the  lithium  ions  are  predominantly  solvated  by
+multiple  solvent  molecules.
+The  effective  radii  of  the  BF4anion  is  also  displayed  in  table  4.  It
+can  be  observed  that  unlike  the  lithium  ions  the  effective  radii  of  the
+BF4anions  increases  with  salt  concentration.  This  was  attributed
+to  the  increase  in  ionic  association,  as  the  anion  and  cation  start  to
+associate  the  size  will  increase.  This  also  offers  an  explanation  to
+the  convergence  of  the  lithium  and  ﬂuorine  diffusion  coefﬁcients
+shown  in  Fig.  2.  For  the  303  K  calculations  the  BF4ions  were
+observed  to  exhibit  effective  radii  in  the  range  0.226–0.261  nm,
+from  low  to  high  salt  concentration.  The  low  salt  concentration  cal-
+culation  of  0.226  nm  is  comparable  to  the  known  BF4anion  radius
+of 0.229  nm  [66] .  This  therefore  has  a  strong  indication  that  the
+BF4anion  does  not  have  a  solvation  shell  like  the  lithium  cation.The  increase  in  size  with  salt  concentration  is  attributed  to  the
+increased  ionic  association  at  higher  salt  concentrations.
+The  effective  radii  of  the  PC  molecules  (from1H  NMR  measure-
+ments)  has  also  been  displayed  in  Table  4.  Similar  to  the  effective
+radii  of  the  lithium  ions,  the  PC  molecules  radii  decrease  with  salt
+concentration.  This  agrees  with  the  hypothesis  that  as  the  cation
+and  anion  associate,  the  lithium-PC  structures  are  being  partially
+separated  in  favour  of  ionic  association,  therefore  resulting  in  a
+reduction  in  the  average  effective  radius  of  the  PC  molecules.  The
+lithium,  PC  and  BF4radii  are  relatively  unaffected  by  a  change  in
+temperature,  which  has  also  been  seen  in  previous  work  in  a  system
+of  tetraethylene  glycol  dimethyl  ether  (TG)  with  LiCF 3SO3[25] .
+Using  this  method  to  calculate  the  ionic  radius  can  be  problem-
+atic  as  it  uses  micro-diffusion  with  macro-viscosity.  From  equation
+19  it  can  be  seen  that  by  plotting  ln(diffusion)  against  ln(viscosity)
+that  the  gradient  should  be  close  to  unity  if  the  equation  is  valid.
+It  was  observed  that  all  values  of  the  gradient  for  all  three  nuclei
+were  reasonably close to  unity,  which  suggests  that  it  is  valid  to
+use  the  micro-diffusion  with  the  bulk  viscosity  of  the  liquid  elec-
+trolytes. The average  gradients  over  the  range  of  concentrations
+were  (1.05  ±  0.02),  (1.12  ±  0.03)  and  (1.03  ±  0.02)  for  the1H,7Li
+and19F  measurements,  respectively.  Therefore  since  all  of  these
+values  are  close  to  one  it  can  summarised  that  using  the  Stokes-
+Einstein equation can  be  assumed  to  give  a  good  to  estimation  of
+the  effective  radii.
+5.  Conclusions
+Pulsed-ﬁeld  gradient  diffusion  measurements  were  taken  using
+1H,7Li  and19F  nuclei  for  PC/LiBF 4liquid  electrolytes  as  a  precursor
+to  understanding  the  conduction  mechanism  in  polymer  gel  elec-
+trolytes.  Conductivity  and  viscosity  measurements  have  also  been
+taken  in  order  to  understand  the  dynamics  of  the  constituents  of
+the  solution.
+The  lithium  ion  diffusion  was  found  to  be  slower  than  the  hydro-
+gen  and  ﬂuorine  due  to  the  lithium  ion  solvating  PC  molecules
+resulting  in  a  large  effective  radius  of  the  lithium  species.  The  dif-
+fusion and  viscosity  measurements  both  exhibit  Arrhenius  type
+behaviour  whereas  the  conductivity  displayed  VTF  temperature
+dependence.  This  has  been  attributed  to  the  extended  temperature
+range  of  the  conductivity  measurements  which  was  253–353  K,
+where  as  the  viscosity  and  diffusion  were  measured  using  a
+range  of  293–353  K.  Therefore  the  extension  to  lower  tempera-
+tures  has  revealed  the  VTF  type  temperature  dependence  as  we
+are  approaching  the  glass  transition  temperature.
+All  liquid  electrolytes  were  seen  to  exhibit  a  peak  in  conductivity
+with  increasing  salt  concentration.  This  was  attributed  to  a  compe-
+tition  between  number  of  free  ions  and  viscosity.  However,  with
+the  increase  of  temperature  the  peak  exhibits  a  shift  to  higher  salt
+concentrations.  This  has  been  attributed  to  the  lowering  of  viscos-
+ity  at  high  temperatures  allowing  more  salt  to  be  dissolved  before
+viscous  effects  become  the  dominating  factor;  the  ionic  association
+is  also  believed  to  affect  the  position  of  the  maximum.
+The  Nernst-Einstein  equation  was  used  to  predict  conductiv-
+ity  from  NMR  diffusion  coefﬁcient  measurements.  It  was  found
+that  the  predicted  conductivity  was  signiﬁcantly  larger  than  the
+measured  values  due  to  the  assumption  that  the  anion  and  cation
+travel  through  the  medium  as  dissociated  ions.  From  the  difference
+between  the  predicted  and  measured  conductivity  the  degree  of
+ionic  association  was  calculated  for  the  PC/LiBF 4liquid  electrolytes.
+The  ionic  association  was  seen  to  increase  with  temperature  which
+has  been  attributed  to  the  lowering  of  free  energy  of  ion  pair  for-
+mation at  higher  temperatures.  The  ionic  association  also  increases
+with  salt  concentration  and  this  has  been  attributed  to  the  increase
+P.M.  Richardson  et  al.  /  Electrochimica  Acta  130  (2014)  606–618  617
+in  ion  density  in  the  electrolyte  causing  more  interaction  between
+the  anion  and  cation.
+The  Stokes-Einstein  equation  was  used  to  predict  the  ionic  radii
+of  the  PC  molecules,  lithium  cation  and  BF4anion.  It  should  be  noted
+that  in  order  to  use  the  Stokes-Einstein  equation  to  calculate  the
+effective  radii  the  radius  of  the  relevant  diffusing  species  has  to  be
+signiﬁcantly  larger  than  the  liquid  particles  driving  the  Brownian
+motion.  The  ionic  radii  reported  here  were  used  to  compare  the
+different  constituents  as  well  as  observing  trends  with  salt  con-
+centration.  The  size  order  of  the  constituents  were  PC  molecules,
+ﬂuorinated  BF4anion  and  lithium  cations  from  smallest  to  largest.
+The  lithium  is  known  to  be  well  solvated,  with  a  large  solvation
+shell.  The  BF4anions  and  lithium  cation  were  observed  to  converge
+at  high  salt  concentration  and  this  was  attributed  to  increased  asso-
+ciation  between  the  ﬂuorine  and  lithium.  There  was  no  evidence
+that  the  BF4anions  were  solvated  as  the  calculated  radii  were  sim-
+ilar  to  that  measured  elsewhere  for  a  single  BF4ion.  The  effective
+radii  of the PC  molecules  were  also  seen  to  decrease  with  salt  con-
+centration,  this  is  consistent  with  the  hypothesis  that  the  lithium
+ions are dissociating  from  the  PC  molecules  in  favour  of  the  ﬂuori-
+nated  BF4anions.
+Acknowledgments
+Dr R.A.  Damion,  for  help  with  the  setting  up  of  the  NMR  probes
+and coils for  the  NMR  diffusion  measurements.  Mr  S.C.  Wellings,
+for  help  with  glove  box  operations.  EPSRC  for  providing  the  stu-
+dentship  for  P.M.  Richardson.
+References
+[1] P.V. Wright, Recent trends  in  polymer  electrolytes  based  on  poly(ethylene
+oxide), Journal  of  Macromolecular  Science-Chemistry  A26  (1989)  519–550.
+[2]  M.  Armand,  Polymer  solid  electrolytes  -  an  overview,  Solid  State  Ionics  9–10
+(1983)  745–754.
+[3] S.A. Dobrowski, G.R. Davies, J.E.  McIntyre,  I.M.  Ward,  Ionic  conduction  in
+poly(n,n-dimethyl-acrylamide)
+ gels  complexing  lithium  salts,  Polymer  32
+(1991)  2887–2891.
+[4]  N.  Boden,  S.A.  Leng,  I.M.  Ward,  Ionic-conductivity  and  diffusivity  in  polyethyl-
+ene oxide electrolyte-solutions as models  for  polymer  electrolytes,  Solid  State
+Ionics 45 (1991)  261–270.
+[5]  A.M.  Voice,  J.P.  Southall,  V.  Rogers,  K.H.  Matthews,  G.R.  Davies,  J.E.  Mclntyre,
+I.M.  Ward,  Thermoreversible  polymer  gel  electrolytes,  Polymer  35  (16)  (1994)
+3363–3372.
+[6] I.M. Ward,  H.V.St.A.  Hubbard,  Polymer  electrolytes:  conduction  mechanisms
+and battery  applications,  Chapter  21,  in  Ionic  interactions  in  natural  and  syn-
+thetic  macromolecules,  Wiley  and  Sons  Inc,  2012.
+[7] J.E.  McIntyre,  I.M.  Ward,  H.V.St.A.  Hubbard,  and  V.  Rogers,  Uk  patent  application
+pct/gb92/01781.  1992.
+[8] P.M.  Richardson,  A.M.  Voice,  I.M.  Ward,  Two  distinct  lithium  diffusive  species
+for  polymer  gel  electrolytes  containing  LiBF4,  propylene  carbonate  (PC)  and
+PVDF, The International  Journal  of  Hydrogen  Energy  39  (6)  (2014)  2904–2908.
+[9]  P.M.  Richardson,  A.M.  Voice,  and  I.M.  Ward,  Nmr  t1  relaxation  time  measure-
+ments  and  calculations  with  translational  and  rotational  components  for  liquid
+electrolytes  containing  libf4  and  propylene  carbonate.  139  (2013)  214501.
+[10] K. Hayamizu, Y.  Aihara,  S.  Arai,  W.S.  Price,  Self-diffusion  coefﬁcients  of  lithium,
+anion,
+ polymer,  and  solvent  in  polymer  gel  electrolytes  measured  using  li-
+7,f-19,  and  h-1  pulsed-gradient  spin-echo  nmr,  Electrochimica  Acta  45  (2000)
+1313–1319.
+[11] Y.  Aihara,  T.  Bando,  H.  Nakagawa,  H.  Yoshida,  K.  Hayamizu,  E.  Akiba,  W.S.  Price,
+Ion transport  properties  of  six  lithium  salts  dissolved  in  gamma-butyrolactone
+studied  by  self-diffusion  and  ionic  conductivity  measurements,  Journal  of  The
+Electrochemical  Society  151  (1)  (2004)  A119–A122.
+[12]  M.S.  Ding,  Electrolytic  conductivity  and  glass  transition  temperatures  as  func-
+tions  of  salt  content,  solvent  composition,  or  temperature  for  libf4  in  propylene
+carbonate  plus  diethyl  carbonate,  Journal  of  Chemical  and  Engineering  Data  49
+(2004)  1102–1109.
+[13] M.S.  Ding,  T.R.  Jow,  How  conductivities  and  viscosities  of  pc-dec  and  pc-ec
+solutions of libf4, lipf6,  libob,  et4nbf4,  and  et4npf6  differ  and  why,  Journal  of
+The Electrochemical  Society  151  (12)  (2004)  A2007–A2015.
+[14] G. Moumouzias,  G.  Ritzoulis,  D.  Siapkas,  D.  Terzidis,  Comparative  study  of  LiBF4,
+LiAsF6, LiPF6,  and  LiClO4  as  electrolytes  in  propylene  carbonate-diethyl  car-
+bonate solutions  for  Li/LiMn2O4  cells,  Journal  of  Power  Sources  122  (1)  (2003)
+57–66.
+[15] M.S. Ding,  Conductivity  and  viscosity  of  PC-DEC  and  PC-EC  solutions  of  LiBF4,
+Journal  of  The  Electrochemical  Society  151  (1)  (2004)  A40–A47.[16]  P.K.  Muhuri,  D.K.  Hazra,  Electrical  conductances  for  some  tetraalkylammonium
+bromides,  lithium  tetraﬂuoroborate  and  tetrabutylammonium  tetrabutylbo-
+rate  in  propylene  carbonate  at  25  [degree]c,  Journal  of  the  Chemical  Society,
+Faraday Transactions  87  (1991)  3511–3513.
+[17]  H.  Tsunekawa,  A.  Narumi,  M.  Sano,  A.  Hiwara,  M.  Fujita,  H.  Yokoyama,
+Solvation  and  ion  association  studies  of  libf4-propylenecarbonate  and
+libf4-propylenecarbonate-trimethyl  phosphate  solutions,  Journal  of  Physical
+Chemistry  B 107 (2003)  10962–10966.
+[18]  Y.  Saito,  H.  Yamamoto,  H.  Kageyama,  O.  Nakamura,  T.  Miyoshi,  M.  Matsuoka,
+Investigation of  the  solution condition of  lithium  electrolyte  solutions  with
+LiCF3SO3 salt,  Journal  of  Materials  Science  35  (4)  (2000)  809–812.
+[19] Y. Aihara,  K.  Sugimoto,  W.S. Price, K.  Hayamizu,  Ionic  conduction  and  self-
+diffusion near  inﬁnitesimal  concentration  in  lithium  salt-organic  solvent
+electrolytes,  The  Journal of Chemical  Physics  113 (5) (2000)  1981–1991.
+[20]  K.  Hayamizu,  Y.  Aihara,  Ion  and  solvent  diffusion  and  ion  conduction  of  PC-DEC
+and PC-DME binary  solvent  electrolytes of LiN(SO2CF3)2, Electrochimica Acta
+49
+ (20)  (2004)  3397–3402.
+[21]  K.  Hayamizu, Temperature dependence  of  self-diffusion coefﬁcients of ions and
+solvents
+ in  ethylene  carbonate,  propylene  carbonate,  and  diethyl  carbonate
+single solutions  and  ethylene  carbonate  +diethyl  carbonate  binary  solutions  of
+LiPF6  studied  by  NMR,  Journal  of  Chemical  &  Engineering  Data  57  (7)  (2012)
+2012–2017.
+[22]  J.S.  Kim,  Z.  Wu,  A.R.  Morrow,  A.  Yethiraj,  A.  Yethiraj,  Self-diffusion  and  viscosity
+in electrolyte  solutions,  The  Journal  of  Physical  Chemistry  B  116  (39)  (2012)
+12007–12013.
+[23]  K.  Kuratani,  N.  Uemura,  H.  Senoh,  H.T.  Takeshita,  T.  Kiyobayashi,  Conductivity,
+viscosity  and  density  of  MClO4  (m  =  li  and  na)  dissolved  in  propylene  carbonate
+and gamma-butyrolactone  at  high  concentrations,  Journal  of  Power  Sources
+223  (2013)  175–182.
+[24]  H.V.St.A.  Hubbard,  J.P.  Southall,  J.M.  Cruickshank,  G.R.  Davies,  I.M.  Ward,  A
+comparison  of  ionic  conductivity  behaviour  in  various  ethylene  oxide  based
+polymer electrolytes, Electrochimica  Acta  43  (10-11)  (1998)  1485–1492.
+[25]  M.J.  Williamson,  J.P.  Southall,  H.V.St.A.  Hubbard,  S.F.  Johnston,  G.R.  Davies,  I.M.
+Ward,  Nmr  measurements  of  ionic  mobility  in  model  polymer  electrolyte  solu-
+tions,  Electrochimica  Acta  43  (10-11)  (1998)  1415–1420.
+[26] M.J. Williamson, J.P.  Southall,  H.V.St.A.  Hubbard,  G.R.  Davies,  I.M.  Ward,  Pulsed
+ﬁeld gradient  nmr  diffusion  measurements  on  electrolyte  solutions  containing
+licf3so3,  Polymer  40  (1999)  3945–3955.
+[27]  I.M.  Ward,  M.J.  Williamson,  H.V.St.A.  Hubbard,  J.P.  Southall,  G.R.  Davies,  Nmr
+studies of ionic  mobility  in  polymer  gel  electrolytes  for  advanced  lithium  bat-
+teries, Journal  of  Power  Sources  81-82  (1999)  700–704.
+[28]  R.M.  Cotts,  M.J.R.  Hoch,  T.  Sun,  J.T.  Markert,  Pulsed  ﬁeld  gradient  stimulated
+echo  methods  for  improved  nmr  diffusion  measurements  in  heterogeneous
+systems, Journal of Magnetic  Resonance  83  (1989)  252–266.
+[29] K. Levenberg,  A  method  for  the  solution  of  certain  non-linear  problems  in  least
+squares,  Quarterly  of  Applied  Mathematics  2  (1944)  164–168.
+[30]  D.  Marquardt,  An  algorithm  for  least-squares  estimation  of  nonlinear  parame-
+ters, SIAM Journal on  Applied  Mathematics  11  (2)  (1963)  431–441.
+[31] J. Barthel,  R.  Neueder,  H.  Roch,  Density,  relative  permittivity,  and  viscosity  of
+propylene  carbonate  plus  dimethoxyethane  mixtures  from  25  degrees  c  to  125
+degrees  c,  Journal  of  Chemical  and  Engineering  Data  45  (6)  (2000)  1007–1011.
+[32] G. Annat,  D.R.  MacFarlane,  M.  Forsyth,  Transport  properties  in  ionic  liquids  and
+ionic  liquid  mixtures:  The  challenges  of  NMR  pulsed  ﬁeld  gradient  diffusion
+measurements,  The  Journal  of  Physical  Chemistry  B  111  (30)  (2007)  9018–9024.
+[33]  H.L.  Yeager,  J.D.  Fedyk,  R.J.  Parker,  Spectroscopic  studies  of  ionic  solvation  in
+propylene  carbonate,  Journal  of  Physical  Chemistry  77  (20)  (1973)  2407–2410.
+[34] H.  Ohtani,  Y.  Hirao,  A.  Ito,  K.  Tanaka,  O.  Hatozaki,  Theoretical  study  on  ther-
+mochemistry  of  solvated  lithium-cation  with  propylene  carbonate,  Journal  of
+Thermal Analysis  Calorimetry  99  (2010)  139–144.
+[35] Kikuko Hayamizu,  Yuichi  Aihara,  Shigemasa  Arai,  and  Garcia,  Pulse-gradient
+spin-echo  1H,  7Li,  and  19F  NMR  diffusion  and  ionic  conductivity  measurements
+of 14  organic  electrolytes  containing  LiN(SO2CF3)2.  The  Journal  of  Physical
+Chemistry  B,  103  (3)  (1999)  519–524.
+[36] Kazutaka  Kondo,  Mitsuru  Sano,  Akio  Hiwara,  Takehiko  Omi,  Miho  Fujita,  Akio
+Kuwae,  Masayasu  Iida,  Koichi  Mogi,  and  Haruhiko  Yokoyama,  Conductivity  and
+solvation  of  li+ions  of  LiPF6  in  propylene  carbonate  solutions.  The  Journal  of
+Physical  Chemistry  B,  104(20)(2000)5040-5044.
+[37] T. Fromling, M.  Kunze,  M.  Schonhoff,  J.  Sundermeyer,  B.  Roling,  Enhanced
+lithium transference  numbers  in  ionic  liquid  electrolytes,  The  Journal  of  Phys-
+ical Chemistry  B  112  (41)  (2008)  12985–12990.
+[38]  C.  Capiglia,  Y.  Saito,  H.  Kageyama,  P.  Mustarelli,  T.  Iwamoto,  T.  Tabuchi,  H.
+Tukamoto,  Li-7  and  f-19  diffusion  coefﬁcients  and  thermal  properties  of  non-
+aqueous  electrolyte  solutions  for  rechargeable  lithium  batteries,  Journal  of
+Power  Sources  81-82  (1999)  859–862.
+[39]  K.  Hayamizu,  W.S.  Price,  A  new  type  of  sample  tube  for  reducing  convection
+effects  in  PGSE-NMR  measurements  of  self-diffusion  coefﬁcients  of  liquid  sam-
+ples,  Journal  of  Magnetic  Resonance  167  (2)  (2004)  328–333.
+[40] A.M. Christie,  C.A.  Vincent,  Conductivities  of  selected  lithium  salt  complexes
+in propylene  carbonate,  The  Journal  of  Physical  Chemistry  100  (11)  (1996)
+4618–4621.
+[41] M.S.  Ding,  T.R.  Jow,  Conductivity  and  viscosity  of  PC-DEC  and  PC-EC  solu-
+tions  of  LiPF6,  Journal  of  The  Electrochemical  Society  150  (5)  (2003)
+A620–A628.
+[42]  M.S.  Ding,  K.  Xu,  T.R.  Jow,  Conductivity  and  viscosity  of  PC-DEC  and  PC-EC
+solutions of  LiBOB,  Journal  of  The  Electrochemical  Society  152  (1)  (2005)
+A132–A140.
+618  P.M.  Richardson  et  al.  /  Electrochimica  Acta  130  (2014)  606–618
+[43]  M.S.  Ding,  Electrolytic  conductivity  and  glass  transition  temperatures  as  func-
+tions  of  salt  content,  solvent  composition,  or  temperature  for  LiBF4  in  propylene
+carbonate  +diethyl  carbonate,  Journal  of  Chemical  &  Engineering  Data  49  (4)
+(2004) 1102–1109.
+[44]  J.  Cruickshank,  H.V.St.A.  Hubbard,  N.  Boden,  I.M.  Ward,  The  role  of  ionic  salts
+in  determining  t-g  and  ionic-conductivity  in  concentrated  peg  electrolyte-
+solutions,  Polymer  36  (19)  (1995)  3779–3781.
+[45]  K. Hayamizu, E.  Akiba,  T.  Bando,  Y.  Aihara,  1h,  7li,  and  19f  nuclear  magnetic
+resonance and  ionic  conductivity  studies  for  liquid  electrolytes  composed  of
+glymes and  polyetheneglycol  dimethyl ethers of  CH3O(CH2CH2O)nCH3  (n  =
+3–50) doped  with  LiN(SO2CF3)2,  The  Journal  of  Chemical  Physics  117  (12)
+(2002) 5929–5939.
+[46] T.J.  Simons,  P.C.  Howlett,  A.A.J.  Torriero,  D.R.  MacFarlane,  M.  Forsyth,
+Electrochemical,  transport,  and spectroscopic properties  of  1-ethyl-3-
+methylimidazolium ionic  liquid  electrolytes  containing  zinc  dicyanamide,  The
+Journal of Physical  Chemistry  C 117 (6) (2013) 2662–2669.
+[47]  Y.  Aihara,  S.  Arai,  K.  Hayamizu,  Ionic  conductivity,  dsc  and  self  diffusion
+coefﬁcients  of  lithium, anion, polymer,  and  solvent of polymer gel electrolytes:
+the
+ structure  of  the  gels  and  the  diffusion  mechanism  of  the  ions,  Electrochi-
+mica Acta  45  (2000)  1321–1326.
+[48]  J.F.  Casteel,  E.S.  Amis,  Speciﬁc  conductance  of  concentrated  solutions  of  magne-
+sium  salts  in  water-ethanol  system,  Journal  of  Chemical  and  Engineering  Data
+17  (1)  (1972)  55–59.
+[49] A.  de  Diego,  J.M.  Madariaga,  E.  Chapela,  Empirical  model  of  general  application
+to  ﬁt  (k,c,t)  experimental  data  from  concentrated  aqueous  electrolyte  solutions,
+Electrochimica  Acta  42  (9)  (1997)  1449–1456.
+[50]  M.S.  Ding,  Casteel-amis  equation:  Its  extension  from  univariate  to  multivariate
+and its  use  as  a  two-parameter  function,  Journal  of  Chemical  &  Engineering
+Data  49  (5)  (2004)  1469–1474.
+[51]  Q.  Zhang,  S.  Sun,  S.  Pitula,  Q.  Liu,  U.  Welz-Biermann,  J.  Zhang,  Electrical  con-
+ductivity  of  solutions  of  ionic  liquids  with  methanol,  ethanol,  acetonitrile,  and
+propylene carbonate, Journal  of  Chemical  &  Engineering  Data  56  (12)  (2011)
+4659–4664.
+[52] G.  Jones,  M.  Dole,  The  viscosity  of  aqueous  solutions  of  strong  electrolytes  with
+special  reference  to  barium  chloride,  Journal  of  the  American  Chemical  Society
+51 (1929) 2950.
+[53]  J.  Jiang,  S.I.  Sandler,  A  new  model  for  the  viscosity  of  electrolyte  solutions,
+Industrial  &  Engineering  Chemistry  Research  42  (25)  (2003)  6267–6272.
+[54]  H.  Jenkins,  B.  Donald,  Y.  Marcus,  Viscosity  b-coefﬁcients  of  ions  in  solution,
+Chemical Reviews 95  (8)  (1995)  2695–2724.
+[55]  G.  Jones,  S.K.  Talley,  The  viscosity  of  aqueous  solutions  as  a  function  of  the
+concentration,  Journal  of  the  American  Chemical  Society  55  (2)  (1933)  624–642.[56]  M.  Kaminsky,  Z.  Phys.  Chem  12  (1957)  206.
+[57] G. Hefter,  P.M.  May,  P.  Sipos,  A.  Stanley,  Viscosities  of  concentrated
+electrolyte  solutions,  Journal  of  Molecular  Liquids  103–104  (2003)  261–
+273.
+[58]  A.L.  Horvath,  Handbook  of  aqueous  electrolyte  solutions:  physical  properties,
+estimation  and  correlation  methods,  Ellis  Horwood,  1985.
+[59]  M.  Deepa,  N.  Sharma,  S.A.  Agnihotry,  S.  Singh,  T.  Lal,  R.  Chandra,  Conductivity
+and viscosity  of  liquid  and  gel  electrolytes  based  on  liclo4,  lin(cf3so2)(2)  and
+pmma,  Solid  State  Ionics  152–153  (2002)  253–258.
+[60]  K. Hayamizu, A.  Matsuo,  J.  Arai,  A  divalent  lithium  salt  Li2B12F12  dissolved  in
+propylene carbonate  studied  by  nmr  methods,  Journal  of  The  Electrochemical
+Society 156  (9)  (2009) A744–A750.
+[61]  M.  Takeuchi,  Y.  Kameda,  Y.  Umebayashi,  S.  Ogawa,  T.  Sonoda,  S.  Ishiguro,  M.
+Fujita, M. Sano,  Ion-ion  interactions of lipf6  and  libf4  in  propylene  carbonate
+solutions, Journal  of  Molecular  Liquids  148  (2009)  99–108.
+[62]  R.  Olender, A. Nitzan, Ion solvation  and  association  in  complex  solvents:  Theo-
+retical
+ considerations,  Electrochimica  Acta  37  (9)  (1992)  1505–1509.
+[63] M. Forsyth,  V.A.  Payne, M.A. Ratner, S.W. de  Leeuw,  D.F.  Shriver,  Molecular
+dynamics
+ simulations  of  highly  concentrated  salt  solutions:  Structural  and
+transport  effects  in  polymer  electrolytes,  Solid  State  Ionics  53-56  (Part  2)  (1992)
+1011–1026.
+[64]  R.  Zarrougui,  M.  Dhahbi,  D.  Lemordant,  Effect  of  temperature  and  composition
+on the transport and thermodynamic properties of  binary  mixtures  of  ionic
+liquid
+ n-butyl-n-methylpyrrolidinium  bis(triﬂuoromethanesulfonyl)imide
+and  propylene  carbonate,  Journal  of  Solution  Chemistry  39  (7)  (2010)
+921–942.
+[65] K. Umemoto, N. Matsuura, Formulation of stokes  radii  in  DMF,  DMSO  and
+propylene carbonate  with  solvent  structure  cavity  size  as  parameter,  Bul-
+letin  of  The  Chemical  Society  of  Japan  -  BULL  CHEM  SOC  JPN  48  (8)  (1975)
+2253–2257.
+[66]  M.  Ue,  Mobility  and  ionic  association  of  lithium  and  quaternary  ammonium
+salts  in  propylene  carbonate  and  gamma-butyrolactone,  Journal  of  The  Elec-
+trochemical  Society  141  (12)  (1994)  3336–3342.
+[67] Y.  Saito,  H.  Yamamoto,  O.  Nakamura,  H.  Kageyama,  H.  Ishikawa,  T.  Miyoshi,
+M.  Matsuoka,  Determination  of  ionic  self-diffusion  coefﬁcients  of  lithium  elec-
+trolytes using the pulsed  ﬁeld  gradient  nmr,  Journal  of  Power  Sources  81–82
+(1999) 772–776.
+[68]  O.  Soderman,  W.S.  Price,  M.  Schonhoff,  D.  Topgaard,  NMR  diffusometry  applied
+to  liquids,  Journal  of  Molecular  Liquids  156  (1)  (2010)  38–44.
+[69] M. Ue,  Ionic  radius  of  (cf3so2)3c  -  and  applicability  of  stokes  law  to  its  propyl-
+ene carbonate  solution,  Journal  of  The  Electrochemical  Society  143  (11)  (1996)
+L270–L272.

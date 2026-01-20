@@ -1,0 +1,651 @@
+2,7-Carbazole and thieno[3,4-c]pyrrole-4,6-dione based copolymers
+with deep highest occupied molecular orbital for photovoltaic cells
+Mohammad Afsar Uddina,b, Taehyo Kimc, Seungjib Yuma,b, Hyosung Choic,
+Sungu Hwangd, Jin Young Kimc,*, Han Young Wooa,b,**
+aDepartment of Nanofusion Engineering, Pusan National University, Miryang 627-706, Republic of Korea
+bDepartment of Cogno-Mechatronics Engineering, Pusan National University, Miryang 627-706, Republic of Korea
+cSchool of Energy and Chemical Engineering, Ulsan National Institute of Science and Technology (UNIST), Ulsan 689-798, Republic of Korea
+dDepartment of Nanomechatronics Engineering, Pusan National University, Miryang 627-706, Republic of Korea
+article info
+Article history:
+Received 18 December 2014Received in revised form19 February 2015Accepted 22 February 2015
+Available online 26 February 2015
+Keywords:
+Polymer solar cell
+Thienopyrroledione
+CarbazolePhotovoltaic polymerCharge recombinationabstract
+Three kinds of donor eacceptor (D eA) type photovoltaic polymers were synthesized based on 2,7-
+carbazole and thieno[3,4-c]pyrrole-4,6-dione (TPD). The conjugation of weakly electron (e)-donating2,7-carbazole and strongly e-accepting TPD moieties yielded a deep highest occupied molecular orbital(HOMO) and its energy level was ﬁne-controlled to be /C05.72, /C05.67 and /C05.57 eV through the incor-
+poration of thiophene (T), thieno[3,2-b]thiophene (TT) and bithiophene (BT) as a
+p-bridge. Poly-
+mer:[6,6]-phenyl-C 71butyric acid methyl ester (PC 71BM) based bulk heterojunction solar cells exhibited
+a high open-circuit voltage ( VOC) in the range, 0.86 e0.94 V, suggesting good agreement with the
+measured HOMO levels. Despite the high VOC, the thiophene (or thienothiophene)-containing PCTTPD
+(orPCTTTPD ) showed poor power conversion ef ﬁciency (PCE, 1.14 and 1.25%) because of the very low
+short-circuit current density ( JSC). The voltage-dependent photocurrent and photoluminescence
+quenching measurements suggested that hole transfer from PC 71BM to polymer depends strongly on the
+HOMO level of the polymer. The PCTTPD andPCTTTPD devices suffered from electron ehole recombi-
+nation at the polymer/PC 71BM interfaces because of the insuf ﬁcient energy offset between the HOMOs of
+the polymer and PC 71BM. The PCBTTPD :PC 71BM device showed the best PCE of 3.42% with a VOCand JSC
+of 0.86 V and 7.79 mA cm/C02, respectively. These results show that photovoltaic polymers should be
+designed carefully to have a deep HOMO level for a high VOCand suf ﬁcient energy offset for ensuring
+efﬁcient hole transfer from PC 71BM to the polymer.
+©2015 Elsevier B.V. All rights reserved.
+1. Introduction
+Over the past few decades, organic solar cells comprising a
+conjugated polymer (as an electron donor) and fullerene derivative
+(as an electron acceptor) have witnessed rapid development
+through optimization of the material structure, device architecture
+and fabrication condition [1e3]. Power conversion ef ﬁciencies
+(PCEs) as high as ~9% have been reported recently for conventional-
+and inverted-type single cells [4e6]. To increase the short-circuit
+current density ( JSC), broad light absorption covering from thevisible to near infrared regions is desirable, which has been
+demonstrated by designing low bandgap (LBG) conjugated donor
+materials [7e9]. On the other hand, the use of LBG donor materials
+often results in a low open-circuit voltage ( VOC) when donor:-
+acceptor bulk heterojunction (BHJ) systems are prepared with
+fullerene derivatives as acceptors.
+The VOCcan be estimated roughly from the energy offset be-
+tween the highest occupied molecular orbital (HOMO) of conju-
+gated polymers and lowest unoccupied molecular orbital (LUMO)
+of fullerene derivatives [10]. Therefore, the design strategy to
+maximize the offset was investigated by ﬁne-tuning the energy
+level of the conjugated polymer or fullerene derivative to obtain
+high VOC[11,12] . A range of electron rich and de ﬁcient moieties
+were incorporated into a conjugated backbone in an alternating
+manner (donor eacceptor (D eA) type conjugated polymer) [13,14] .
+2,7-Carbazole, as a weak donor in the D eA conjugated polymer*Corresponding author.
+**Corresponding author. Department of Cogno-Mechatronics Engineering, Pusan
+National University, Miryang 627-706, Republic of Korea.
+E-mail addresses: jykim@unist.ac.kr (J.Y. Kim), hywoo@pusan.ac.kr (H.Y. Woo).
+Contents lists available at ScienceDirect
+Current Applied Physics
+journal homepage: www.elsevier.com/locate/cap
+http://dx.doi.org/10.1016/j.cap.2015.02.019
+1567-1739/ ©2015 Elsevier B.V. All rights reserved.Current Applied Physics 15 (2015) 654 e661
+backbone, showed promising photovoltaic properties [15,16] . Poly
+[N-900-heptadecanyl-2,7-carbazole-alt-5,5-(40,70-di-2-thienyl-
+20,10,30-benzothiadiazole)] (PCDTBT) reported by Leclerc et al.
+exhibited a deep HOMO level ( /C05.5 eV), affording signi ﬁcantly high
+VOC(~0.9 V) with [6,6] -phenyl-C 61butyric acid methyl ester
+(PC 61BM) [11]. The copolymerization of carbazole with various
+electron accepting moieties, such as benzothiadiazole (BT)
+[11,13,15] and 1,4-diketopyrrolopyrrole (DPP) [17,18] , afforded a
+HOMO level of /C05.3 ~/C05.5 eV, indicating that the carbazole unit is a
+versatile weak electron donating moiety to obtain a high VOC.I n
+addition, a thieno[3,4-c]pyrrole-4,6-dione (TPD) unit has found
+wide utility in photovoltaic cells as a building block for the syn-
+thesis of conjugated polymers with rigid and electron-de ﬁcient
+character, rendering a deep HOMO level. Copolymerization with
+benzo[1,2-b:3,4-b]dithiophene (BDT) [19,20] , dithienosilole (DTS)
+[21], dithienogermole (DTG) [22], or bithiophene showed the
+HOMO level of /C05.5 ~ /C05.7 eV with VOCof 0.85 e0.95 V. While
+maintaining the deep HOMO level of a polymer for a high VOC, the
+HOMO level offset between a conjugated polymer and fullerene
+derivative should be suf ﬁciently large to ensure ef ﬁcient hole
+transfer [23,24] . McGehee et al. reported a photovoltaic cell based
+on poly[bis(2-ethylhexyloxy)benzo[1,2-b:4,5-b0]dithiophene- co-
+octylthieno[3,4-c]pyrrole-4,6-dione] (PBDTTPD) and indene-C60
+bisadduct (ICBA, HOMO: /C05.59 eV, LUMO: /C03.90 eV), which has
+higher HOMO and LUMO levels than PC 61BM (HOMO: /C05.79 eV,
+LUMO: /C04.07 eV), showing a very high VOCof ~1.09 V [23]. On the
+other hand, hole transfer from ICBA to PBDTTPD was found to be
+inefﬁcient, resulting in a reduced JSCandﬁll factor ( FF).
+In the present study, three types of deep HOMO conjugated
+polymers were reported based on 2,7-carbazole and TPD moieties.
+Previously, Leclerc et al. reported poly[N-90-heptadecanyl-2,7-
+carbazole-alt-5-octylthieno[3,4-c]pyrrole-4,6-dione] (PCTPD) with
+a very deep HOMO level of /C05.88 eV and an optical bandgap of
+2.36 eV but it was not further investigated for photovoltaic appli-
+cation [25]. The molecular structures were modi ﬁed by incorpo-
+rating 3 different thiophene-based p-bridges (thiophene, thieno
+[3,2-b]thiophene, bithiophene) to yield three D eA conjugated
+polymers, PCTTPD ,PCTTTPD andPCBTTPD ,b yﬁne-controlling the
+HOMO levels. The HOMO levels were up-shifted gradually by
+extending the p-conjugation, showing /C05.72, /C05.67 and /C05.57 eV
+forPCTTPD ,PCTTTPD andPCBTTPD , respectively. Polymer:[6,6]-
+phenyl-C 71butyric acid methyl ester (PC 71BM) based photovoltaic
+cells resulted in high VOC(0.86e0.94 V), which matches the energy
+offset of the LUMO of PC 71BM and the HOMO of the polymer. On the
+other hand, PCTTPD andPCTTTPD with a deeper HOMO (relative to
+PCBTTPD ) suffered from low JSC(2.70e3.86 mA cm/C02), resulting in
+an overall PCE of approximately 1%. The measured voltage-
+dependent photocurrent and PL quenching data by blending with
+PC71BM suggests that an excessively deep HOMO of polymer may
+yield inef ﬁcient hole transfer from PC 71BM to the polymer, sug-
+gesting signi ﬁcant electron ehole (e eh) recombination at the
+polymer/PC 71BM interfaces.
+2. Experimental section2.1. Measurement
+1H and13C NMR spectra were recorded on a JEOL (JNM-AL300)
+FT NMR system operating at 300 MHz and 75 MHz, respectively.
+Elemental analysis was performed at Korea polymer testing &
+research institute (Thermo ﬁnnigan EA 1110). The polymerization
+reaction was done by using a microwave reactor (Biotage Initi-
+ator™). The number- and weight-average molecular weights of
+polymers were determined by gel permeation chromatography
+(GPC) with chloroform for PCTTPD ,PCTTTPD and withtrichlorobenzene for PCBTTPD as eluent on an Agilent GPC 1200
+series, relative to polystyrene as a standard. Thermogravimetric
+analysis (TGA) and differential scanning calorimetry (DSC) mea-
+surements were performed using a TA instrument TGA 2050 ther-
+mogravimetric analyzer and DSC Q200 under a nitrogen
+atmosphere at a heating and cooling rate of 10/C14C/min. UV eVis
+absorption spectra were measured using a Jasco (V-630) spectro-
+photometer. Cyclic voltammetry (CV) data were measured on a
+Versa STAT 3 (Princeton Applied Research) with a three-electrode
+cell in 0.1 M tetrabutylammonium tetra ﬂuoroborate (Bu 4NBF 4)i n
+CH3CN at a scan rate of 50 mV s/C01. A platinum electrode coated with
+a thin polymer ﬁlm was used as the working electrode and plat-
+inum and Ag/AgNO 3electrodes were used as the counter- and
+reference electrodes, respectively. All measurements were cali-
+brated against an internal standard of ferrocene (Fc), the ionization
+potential (IP) value of which was assumed to be /C04.80 V for the Fc/
+Fcþredox system. Atomic force microscopy (AFM) images
+(5/C25mm2) were obtained using a Park Systems XE-100 microscope
+in a tapping mode. Photoluminescence (PL) spectra were obtained
+on a Horiba (Fluorolog-3) spectro ﬂuorometer with a Xenon lamp
+excitation source.
+2.2. Polymer solar cell fabrication
+Photovoltaic devices were fabricated on an indium tin oxide
+(ITO)-coated glass substrate with a conventional (ITO/poly(3,4-
+ethylenedioxythiophene):polystyrene sulfonate (PEDOT:PSS)/pol-
+ymer:PC 71BM/Al) device con ﬁguration. The ITO-coated glasses
+were cleaned with detergent and ultrasonicated in deionized water,
+acetone and isopropyl alcohol and dried in an oven for a day. The
+PEDOT:PSS (Al4083) solution was spin-coated on ITO substrates
+(after UV-ozone treatments for 15 min) and dried at 140/C14C. The
+resulting substrates were transferred to a nitrogen- ﬁlled globe box
+and spin-casted with polymer (0.76 wt%)/PC 71BM (1.51 wt%) mix-
+tures in o-dichlorobenzene. Subsequently, the device was pumped
+down under vacuum ( <10/C06torr) and Al electrode (ca. 100 nm
+thick) was deposited. The area of Al electrode is 13 mm2. The
+photovoltaic characteristics were measured inside the glove box
+using a high quality optical ﬁber to guide light from a solar simu-
+lator. The current evoltage characteristics were measured using a
+Keithley 2635A source measurement unit under AM 1.5G illumi-
+nation at 100 mWcm/C02. The external quantum ef ﬁciency was
+measured using an EQE system (Model QEX7) by PV measurement
+Inc (Boulder, Colorado).
+2.3. Materials
+All chemical reagents were purchased from Aldrich and Tokyo
+chemical industry, and used without further puri ﬁcation. 1,3-
+dibromo-5-(2-hexyldecyl)-thieno[3,4-c]pyrrole-4,6-dione (4), 5-
+trimethylstannyl-2,20-bithiophene (3), 2,7-bis(40,40,50,50-tetra-
+methyl-10,30,20-dioxaborolan-20-yl)-N-900-heptadecanylcarbazole
+(M4) and 1,3-bis(20-bromothiophen-50-yl)-5-(2-hexyldecyl)thieno
+[3,4-c]pyrrole-4,6-dione (M1) were synthesized according to pre-
+viously reported procedures [11,25e27]. M2 and M3 were synthe-
+sized by modifying the previously reported procedures [25].
+2.3.1. 2-(Trimethylstannyl)thieno[3,2-b]thiophene ( 2)
+Thieno[3,2-b]thiophene (500 mg, 3.56 mmol) was dissolved in
+anhydrous tetrahydrofuran (THF, 20 mL) in a dried round bottom
+ﬂask under nitrogen. n-Butyllithium (1.6 M in pentane, 2.23 mL)
+was added dropwise at /C078/C14C. After stirring 1 h, trimethyltin
+chloride (1 M in THF, 3.56 mL) was added and the mixture was
+stirred for 2 h at /C078/C14C. Then the mixture was allowed to warm to
+room temperature and quenched by adding water. The resultingM.A. Uddin et al. / Current Applied Physics 15 (2015) 654 e661 655
+solution was extracted with dichloromethane and the extract was
+washed with brine, and dried over anhydrous MgSO 4. A crude
+product (910 mg, 84%) was used for the next step without further
+puriﬁcation.1H NMR (300 MHz, CDCl 3)d(ppm) 7.35 (d, 1H), 7.28 (s,
+1H), 7.23 (d, 1H), 0.4 (s, 9H).13C NMR (75 MHz, CDCl 3)d(ppm)
+145.11, 141.46, 141.13, 127.17, 126.33, 118.92, /C08.23.
+2.3.2. 1,3-Bis(thieno[3,2-b]thiophen-50-yl)-5-(2-hexyldecyl)thieno
+[3,4-c]pyrrole-4,6-dione ( 6)
+1,3-Dibromo-5-(2-hexyldecyl)-thieno[3,4-c]pyrrole-4,6-dione
+(535 mg, 1 mmol), tris(dibenzylideneacetone)dipalladium(0)
+(3 mol%, 27.5 mg) and tri( o-tolyl)phosphine (16 mol%, 48.7 mg)
+were dissolved in anhydrous toluene (15 mL) in a well-dried round
+bottom ﬂask under nitrogen. Compound 2(3 eq, 910 mg, 3 mmol)
+was added to the reaction mixture. The solution was re ﬂuxed for
+12 h, then cooled down and poured into water. The reaction
+mixture was extracted with dichloromethane three times. The
+combined organic layer was washed with brine and dried over
+anhydrous MgSO 4. The crude product was puri ﬁed by column
+chromatography (eluent: petroleum ether/dichloromethane ¼5/2,
+v/v) to give compound 6as a yellow solid (444 mg, 68%).1H NMR
+(300 MHz, CDCl 3)d(ppm) 8.47 (s, 2H), 7.50 (d, 2H), 7.24 (d, 2H), 3.57
+(d, 2H), 1.88 (br, 1H), 1.46 e1.26 (m, 24H), 0.94 e0.88 (m, 6H).13C
+NMR (75 MHz, CDCl 3)d(ppm) 162.97, 141.08, 140.37, 136.95, 133.82,
+130.30, 128.81, 122.38, 119.46, 43.08, 37.15, 31.93, 31.87, 31.69, 31.64,
+30.03, 29.74, 29.59, 29.34, 26.43, 22.71, 22.69, 14.14.
+2.3.3. 1,3-Bis(2,20-bithiophen-50-yl)-5-(2-hexyldecyl)thieno[3,4-c]
+pyrrole-4,6-dione ( 7)
+Compound 7was prepared similarly as described for compound
+6using 1,3-dibromo-5-(2-hexyldecyl)-thieno[3,4-c]pyrrole-4,6-
+dione (980 mg, 1.83 mmol), compound 3(3 eq, 1.81 g,
+5.49 mmol), tris(dibenzylideneacetone)dipalladium(0) (3 mol%,
+50.3 mg) and tri( o-tolyl)phosphine (16 mol%, 89.2 mg) in anhy-
+drous toluene (40 mL) to yield a yellow solid (1.13 g, 87%).1H NMR
+(300 MHz, CDCl 3)d(ppm) 7.95 (d, 2H), 7.29 (m, 4H), 7.18 (d, 2H),
+7.06 (m, 2H), 3.58 (d, 2H), 1.92 (br, 1H), 1.46 e1.26 (m, 24H),
+0.94e0.88 (m, 6H).13C NMR (75 MHz, CDCl 3)d(ppm) 162.82,
+140.73, 136.39, 135.80, 130.97, 130.84, 128.37, 128.09, 125.63, 124.83,
+124.69, 42.98, 36.99, 31.89, 31.82, 31.59, 31.55, 30.01, 29.70, 29.55,
+29.30, 26.35, 36.33, 22.67, 22.63, 14.09.
+2.3.4. 1,3-Bis(20-bromothieno[3,2-b]thiophen-50-yl)-5-(2-
+hexyldecyl)thieno[3,4-c]pyrrole-4,6-dione ( M2)
+Compound 6(450 mg, 0.688 mmol) was dissolved in a mixture
+of acetic acid and chloroform (120 mL, v/v ¼1/2). N-bromosucci-
+nimide (2.1 eq, 258 mg, 1.45 mmol) was added to the solution in
+several portions in the dark. After the reaction mixture was stirred
+for 12 h, the resulting solution was poured into water and extracted
+with chloroform three times. The combined organic layer was
+washed with saturated sodium bicarbonate, brine and water, and
+then dried over anhydrous MgSO 4. The crude product was puri ﬁed
+by column chromatography (eluent: petroleum ether/chloroform ¼5/3, v/v), followed by recrystallization from toluene
+to give M2as a yellow solid (360 mg, 64%).
+1H NMR (300 MHz,
+CDCl 3)d(ppm) 8.30 (s, 2H), 7.26 (s, 2H), 3.60 (d, 2H), 1.90 (br, 1H),
+1.46e1.26 (m, 24H), 0.94 e0.88 (m, 6H).13C NMR (75 MHz, CDCl 3)
+d(ppm) 162.80, 140.60, 139.95, 136.44, 133.22, 129.21, 122.17, 121.81,
+117.01, 43.22, 37.19, 31.91, 31.83, 31.79, 30.00, 29.68, 29.53, 29.28,
+26.47, 22.65, 22.63, 14.00. Elemental analysis: calcd (%) for
+C34H37Br2NO2S5: C 50.30, H 4.59, N 1.73, S 19.75; found: C 50.99, H
+4.73, N 1.87, S 19.83.2.3.5. 1,3-Bis(20-bromo-2,20-bithiophen-50-yl)-5-(2-hexyldecyl)
+thieno[3,4-c]pyrrole-4,6-dione ( M3)
+M3was synthesized similarly as described for M2using 7(1.13 g,
+1.60 mmol), N-bromosuccinimide (2.1 eq, 598 mg, 3.36 mmol) in a
+mixture of acetic acid and chloroform (140 mL, v/v ¼1/2). The
+product was puri ﬁed by recrystallization from ethyl acetate to give
+M3as an orange solid (1.05 g, 75%).1H NMR (300 MHz, CDCl 3)
+d(ppm) 7.90 (d, 2H), 7.10 (d, 2H), 7.01 (m, 4H), 3.56 (d, 2H), 1.89 (br,
+1H), 1.46 e1.26 (m, 24H), 0.94 e0.88 (m, 6H).13C NMR (75 MHz,
+CDCl 3)d(ppm) 162.67, 139.53, 137.79, 135.54, 131.27, 130.91, 130.77,
+128.60, 124.82, 124.79, 112.50, 42.99, 37.00, 31.88, 31.81, 31.58,
+31.54, 30.00, 29.69, 29.54, 29.29, 26.33, 26.32, 22.65, 22.63, 14.08,
+14.06. Elemental analysis: calcd (%) for C 38H41Br2NO2S5: C 52.83, H
+4.78, N 1.62, S 18.56; found: C 53.03, H 4.85, N 1.75, S 18.52.
+2.3.6. Poly[(N-90-heptadecanyl-2,7-carbazole)-alt-(1,3-
+dithiophene-5-(2-hexyldecyl)thieno[3,4-c]pyrrole-4,6-dione)]
+(PCTTPD )
+M1(211 mg, 0.302 mmol), M4(198 mg, 0.302 mmol), tris(di-
+benzylideneacetone)dipalladium(0) (3 mol%, 8.3 mg), tri( o-tolyl)
+phosphine (18 mol%, 16.5 mg) and 2 drops of aliquat 336 wereadded into a microwave vial. The vial was ﬁlled with nitrogen and
+sealed with a cap, and then ﬁlled with toluene (3.5 mL) and an
+aqueous solution of K
+2CO3(2 M, 1.4 mL). The toluene and aqueous
+K2CO3solutions were purged with nitrogen prior to use. The re-
+action mixture was heated at 100/C14C for 5 min, at 120/C14C for 5 min
+and at 140/C14C for 1 h in a microwave reactor. The resulting solution
+was end-capped with 2-bromobenzene and phenylboronic acid,
+cooled down to room temperature and then precipitated into a
+mixture of MeOH:HCl (250 mL:10 mL). The precipitated polymer
+was ﬁltered and puri ﬁed by sequential Soxhlet extraction in
+acetone (24 h), n-hexane (24 h) and chloroform (3 h). The dissolved
+chloroform fraction was concentrated and precipitated into MeOH.
+Theﬁnal product was obtained after drying under vacuum at 50/C14C
+to give PCTTPD as a dark purple solid (140 mg, 49%).1H NMR
+(300 MHz, CDCl 3)d(ppm) 8.17 (br, 2H), 7.60 e7.20 (br, 8H), 4.70 (br,
+1H), 3.64 (br, 2H), 2.43 (br, 2H), 2.09 (br, 3H), 1.46 e1.26 (br, 48H),
+0.94e0.83 (br, 12H).
+2.3.7. Poly[(N-90-heptadecanyl-2,7-carbazole)-alt-(1,3-bis(thieno
+[3,2-b]thiophene)-5-(2-hexyldecyl)thieno[3,4-c]pyrrole-4,6-dione)]
+(PCTTTPD )
+The polymer was synthesized following the same procedure as
+forPCTTPD .M2(135 mg, 0.166 mmol), M4(109 mg, 0.166 mmol),
+tris(dibenzylideneacetone)dipalladium(0) (3 mol%, 4.56 mg), tri( o-
+tolyl)phosphine (18 mol%, 9.1 mg) and 2 drops of aliquat 336 were
+reacted in a mixture of toluene (5 mL) and an aqueous solution of
+K2CO3(2 M, 2 mL). Yield: 108 mg (61%).1H NMR (300 MHz, CDCl 3)
+d(ppm) 8.30 e7.22 (br, 10H), 4.66 (br, 1H), 3.68 (br, 2H), 2.43 (br,
+5H), 1.46 e1.26 (m, 48H), 0.31 e0.05 (br, 12H).
+2.3.8. Poly[(N-90-heptadecanyl-2,7-carbazole)-alt-(1,3-bis(2,20-
+bithiophene)-5-(2-hexyldecyl)thieno[3,4-c]pyrrole-4,6-dione)]
+(PCBTTPD )
+The polymer was synthesized following the same procedure as
+forPCTTPD .M3(148 mg, 0.172 mmol), M4(113 mg, 0.172 mmol),
+tris(dibenzylideneacetone)dipalladium(0) (3 mol%, 4.7 mg), tri( o-
+tolyl)phosphine (18 mol%, 11.9 mg) and 2 drops of aliquat 336 were
+reacted in a mixture of toluene (3.5 mL) and an aqueous solution of
+K2CO3(2 M, 1.4 mL). Yield: 140 mg (73%) as a dark green solid.1H
+NMR (300 MHz, C 6D4Cl2)d(ppm) 7.82 e7.67 (br, 2H), 7.30 e6.73 (br,
+12H), 4.57 (br, 1H), 3.51 (br, 2H), 2.27 (br, 2H), 1.93 (br, 3H),
+1.26e0.97 (br, 48H), 0.67 e0.61 (br, 12H).M.A. Uddin et al. / Current Applied Physics 15 (2015) 654 e661 656
+3. Result and discussion
+3.1. Design, synthesis and characterization
+Scheme 1 presents the synthetic routes to the monomers and
+corresponding copolymers. The monomers (M1 eM3) were syn-
+thesized using a slight modi ﬁcation of the procedures reported
+elsewhere [25]. Brie ﬂy, Stille coupling between 2-(trimethyl-
+stannyl)thieno[3,2-b]thiophene (2) and 1,3-dibromo-5-(2-
+hexyldecyl)thieno[3,4-c]pyrrole-4,6-dione produced compound 6
+in 68% yield, and successive bromination with N-bromosuccinimide
+in a mixture of acetic acid and chloroform yielded M2 (64%). The
+other monomers, M1 and M3, were also prepared using a similar
+procedure [25,27] . The three types of copolymers ( PCTTPD ,
+PCTTTPD ,PCBTTPD ) were synthesized in 49 e73% yield via the
+Suzuki cross coupling of 2,7-bis(40,40,50,50-tetramethyl-10,30,20-
+dioxaborolan-20-yl)-N-900-heptadecanylcarbazole (M4) and
+dibromo monomers (M1~M3) using Pd 2(dba) 3/P(o-tol) 3as a cata-
+lyst in a mixture of toluene and aqueous K 2CO3solutions.
+PCTTPD was readily soluble in chlorinated organic solvents
+(such as chloroform, chlorobenzene, 1,2-dichlorobenzene, etc.).PCTTTPD and PCBTTPD have limited solubility in chlorinated
+benzene solvents because of the more extended conjugation by
+incorporation of thienothiophene or bithiophene. The number- and
+weight-average molecular weights of the polymers were deter-
+mined to be 20 (polydispersity index, PDI ¼1.81), 13 (3.27) and 20(3.23) Kg/mol for PCTTPD ,PCTTTPD andPCBTTPD , respectively. All
+polymers showed high thermal stability with decomposition tem-
+peratures (with 5 wt.% weight loss) in a range of 350 e444
+/C14C
+(Fig. S1 ). Neither melting nor recrystallization peaks were observed
+in the DSC measurements, suggesting the amorphous nature of the
+polymers caused by branched bulky alkyl chains on both the
+carbazole and TPD units.
+3.2. Optical and electrochemical properties
+Fig. 1 shows the UV eVis absorption spectra of the polymers in a
+dilute solution ( o-dichlorobenzene) and in thin ﬁlm. The polymers
+showed absorption spectra in the range of 350 e650 nm. The optical
+bandgap of PCTTPD ,PCTTTPD andPCBTTPD was estimated to be
+2.03, 2.02 and 1.91 eV, respectively, from the onset point of the
+absorption spectra in the thin ﬁlm. With increasing conjugation
+length by the incorporation of thieno[3,2-b]thiophene ( PCTTTPD )
+or bithiophene ( PCBTTPD ), the absorption was red-shifted in both
+solution and ﬁlm form, relative to the thiophene-containing
+PCTTPD .PCTTPD and PCTTTPD showed featureless absorption
+spectra in solution but the spectra in the ﬁlm were red-shifted by
+~10 nm with a vibronic shoulder peak at 544 nm or 556 nm,
+respectively, indicating enhanced pepstacking with the neigh-
+boring polymer chains. In the case of PCBTTPD , an inter-chain
+packing-related shoulder peak was observed, even in solution.
+The similar absorption pro ﬁles in solution and ﬁlm with a clear
+(a)
+(b)
+Scheme 1. Synthetic scheme for (a) monomers and (b) polymers.M.A. Uddin et al. / Current Applied Physics 15 (2015) 654 e661 657
+shoulder peak suggest that PCBTTPD adopts pronounced inter-
+molecular interactions, which might originate from the elongated
+conjugation length and reduced steric hindrance between the two
+bulky alkyl chains (on the carbazole and TPD units) due to the
+presence of a bithiophene bridge (or spacer) in between [28].A s
+shown in Table 1 ,PCBTTPD showed a larger extinction coef ﬁcient
+than PCTTPD andPCTTTPD , which is suitable for harvesting more
+solar energy [29].
+The electrochemical properties of three polymers were evalu-
+ated by cyclic voltammetry (CV) in the thin ﬁlm to estimate the
+electronic energy levels relative to the standard Fc/Fcþredox sys-
+tem [30]. All polymers showed clear oxidation but no reductive
+current. The HOMO levels were determined to be /C05.72, /C05.67
+and/C05.57 eV for PCTTPD ,PCTTTPD and PCBTTPD , respectively.The LUMO levels calculated from the HOMO level and the corre-
+sponding optical bandgap were /C03.69 ( PCTTPD ),/C03.65 ( PCTTTPD )
+and/C03.66 eV ( PCBTTPD ).Table 1 lists the physical, optical, elec-
+trochemical and thermal characteristics of three polymers.
+The energy minimum conformation and frontier orbital struc-
+tures were calculated by density functional theory (DFT; Jaguar
+quantum chemistry software, B3LYP/6-31G** level) ( Fig. 2 ,S2). For
+simplicity, methyl substituents were considered for calculations in
+the place of the heptadecanyl or hexyldecyl side-chains. According
+to the torsional pro ﬁles of TPD and thiophene (or thienothiophene),
+a coplanar geometry is expected for three polymers with intra-
+molecular hydrogen bonding between the carbonyl oxygen (in TPD)
+and hydrogen (in the neighboring thiophene or thinethiophene).
+The thiophene and carbazole linkage was calculated to have aFig. 1. (a) UVeVis absorption spectra in o-dichlorobenzene (dotted) and in ﬁlm (solid) and (b) cyclic voltammogram for PCTTPD, PCTTTPD and PCBTTPD.
+Table 1
+Summary of physical, optical, electrochemical and thermal properties.
+Polymer Mna(g mol/C01) PDI Solution Film EHOMOc(eV) ELUMOd(eV) Td(/C14C)e
+labs(nm) εmax(cm/C01M/C01) labs(nm) Egoptb(eV)
+PCTTPD 20,000 1.81 487 41,600 498 2.03 /C05.72 /C03.69 436
+PCTTTPD 12,500 3.27 517 42,500 521 2.02 /C05.67 /C03.65 350
+PCBTTPD 20,200 3.23 528,558 52,600 528,563 1.91 /C05.57 /C03.66 444
+aNumber-average molecular weight determined by GPC with chloroform or trichlorobenzene eluent.
+bOptical bandgap in ﬁlm.
+cHOMO level was estimated from the tangential onset of oxidation ( Eoxonset) by cyclic voltammetry. HOMO (eV) ¼/C0(Eoxonset/C0Eferroceneonsetþ4.8).
+dLUMO level was estimated from the HOMO value and optical bandgap in ﬁlm.
+eDecomposition temperature ( Td) was determined by TGA (with 5% weight-loss).
+Fig. 2. Calculated HOMO, LUMO and side-view for (a) PCTTPD, (b) PCTTTPD and (c) PCBTTPD (In side-view, yellow: sulfur, red: oxygen, blue: nitrogen). (For int erpretation of the
+references to colour in this ﬁgure legend, the reader is referred to the web version of this article.)M.A. Uddin et al. / Current Applied Physics 15 (2015) 654 e661 658
+torsional angle of ~25/C14. The deep HOMO levels ( /C05.57 ~ /C05.72 eV)
+of the polymers were achieved by a combination of the carbazole
+(weak e-donor) and strongly electron-accepting TPD moieties,
+where a high VOCand oxidation stability are expected. With
+increasing conjugation length, the HOMO level was up-shifted
+gradually while the LUMO level remained similar. This is consis-
+tent with the extended conjugation affording a destabilized HOMO,
+which is subjected mainly to the electron-rich units, suggesting its
+negligible in ﬂuence on the LUMO. The LUMO is localized mainly onthe e-poor TPD moiety ( Fig. 2 ). The LUMO level offset for photo-
+induced electron transfer from the polymers to PC 71BM (LUMO:
+ca./C04.1 eV) is expected to be suf ﬁciently large [23].
+3.3. Photovoltaic property
+To examine photovoltaic properties, the BHJ-type PSC was
+fabricated with a conventional device con ﬁguration of ITO/
+PEDOT:PSS/polymer:PC 71BM/Al. The device fabrication details are
+described in the Experimental Section. To optimize the device
+fabrication conditions, the PSC devices were tested under a range of
+conditions, such as the different blend ratio, thermal treatments
+and processing additives ( Figs. S3 and S4 ). The best performing
+device was obtained using the blend, polymer:PC 71BM¼1:2 (by
+weight) in o-dichlorobenzene (10 mg/mL). The current density ( J)e
+voltage ( V) curves for the optimized devices are shown in Fig. 3 and
+the detailed photovoltaic characteristics are summarized in Table 2 ,
+S1 and S2 . The VOCfor the blended PCTTPD ,PCTTTPD andPCBTTPD
+devices was measured to be 0.94, 0.90 and 0.86 V, respectively.Fig. 3. (a) Current density evoltage ( JeV) characteristics and (b) incident photon to current ef ﬁciency (IPCE) spectra.
+Table 2
+Summary of photovoltaic parameters of polymer:PC 71BM devices.
+JSC(mA cm/C02) VOC(V) FF PCE (%) JCAL(mA cm/C02)b
+PCTTPDa2.70 0.94 0.45 1.14 2.60
+PCTTTPD 3.86 0.90 0.36 1.25 3.61
+PCBTTPD 7.79 0.86 0.51 3.42 7.25
+aWith 2% 1,8-diiodoocatane as a processing additive.
+bCalculated JSCfrom the IPCE curve.
+Fig. 4. AFM topography (a ~ c) and phase (d ~ f) images of (a, d) PCTTPD (b, e) PCTTTPD (c, f) PCBTTPD blend ﬁlms with PC 71BM.M.A. Uddin et al. / Current Applied Physics 15 (2015) 654 e661 659
+With increasing the conjugation length ( PCTTPD/PCBTTPD ), the
+VOCgradually decreased due to the increased HOMO level. The JSC
+was measured to be 2.70, 3.86 and 7.79 mA cm/C02and the overall
+PCE was determined to be 1.14, 1.25 and 3.42% for PCTTPD ,
+PCTTTPD andPCBTTPD devices, respectively.
+Several factors can account for the improved JSCvalue for
+PCBTTPD :PC 71BM compared to the other polymers. First, the
+higher molar absorption coef ﬁcient of the PCBTTPD ﬁlm enables a
+strong light absorption with a similar active layer thickness. In
+addition, the ﬁlm morphology has a signi ﬁcant effect on the photo-
+induced charge generation and their transport to the electrodes.
+The surface morphology of the polymer:PC 71BM blended ﬁlms was
+measured by atomic force microscopy (AFM) ( Fig. 4 ). In the case of
+PCTTPD :PC 71BM, a large phase separation with a domain size of
+300e400 nm (in diameter) was measured, suggesting that it is
+difﬁcult for the generated excitons to reach the polymer/PC 71BM
+interfaces before recombination. This can explain why the
+PCTTPD :PC 71BM device shows a poor JSCvalue. The PCTTTPD and
+PCBTTPD blend ﬁlms showed a well distributed intermixed surface
+morphology. Surprisingly, the PCTTTPD :PC 71BM (domain size
+~100 nm) blend generates a much smaller JSCcompared to
+PCBTTPD :PC 71BM (domain size ~150 nm).
+To compare the photo-induced charge transfer processes of the
+three polymer blends, the photoluminescence (PL) spectra of
+polymer ﬁlms were measured with and without blending PC 71BM
+(Fig. S5 ). Efﬁcient PL quenching can be understood in terms of the
+efﬁcient dissociation of photo-generated excitons [31]. Although
+this comparison is only approximate, the estimated PL quenching
+efﬁciencies of the PCTTPD ,PCTTTPD and PCBTTPD blend ﬁlms
+were 93, 97 and 98%, respectively. The relatively low PL quenching
+for PCTTPD :PC 71BM may be related (partially) to the ﬁlm
+morphology (see Fig. 4 ), suppressing exciton diffusion and disso-
+ciation at the polymer/PC 71BM interface [32].PCTTTPD :PC 71BM
+showed similar PL quenching with PCBTTPD :PC 71BM but the
+former exhibited much smaller JSCvalues (3.86 vs. 7.79 mA cm/C02).
+The relatively poor JSCofPCTTPD andPCTTTPD devices might be
+related to their deeper HOMO energy levels (relative to PCBTTPD ),
+yielding less ef ﬁcient hole transfer from PC 71BM to the polymers
+[24]. Previously, McGehee et al. reported the energy offset between
+the HOMOs of fullerene and the donor polymer for ef ﬁcient hole
+transfer with minimized electron ehole recombinations [23].A
+sufﬁcient energy offset for the PCBTTPD :PC 71BM blend
+(ca./C00.3 eV) enables ef ﬁcient hole transfer from PC 71BM to the
+polymer. On the other hand, the relatively small energy offset be-
+tween the HOMOs of PC 71BM (ca. /C05.8 eV) and PCTTPD (or
+PCTTTPD ) suggests potential signi ﬁcant electron ehole recombi-
+nation at the polymer/PC 71BM interfaces, decreasing the JSC.
+To understand the underlying mechanism for the different de-
+vice characteristics for three polymers, charge recombination was
+also examined by comparing the saturated photocurrent ( Jph)a sa
+function of the bias and light intensity. The photocurrent
+(Jph¼JL/C0JD) was analyzed by subtracting the current density in the
+dark ( JD) from the current density under illumination ( JL) with
+changing illumination intensity. According to the JpheVcharacter-
+istics, the compensation voltage ( V0) at which Jph¼0 was obtained.
+Fig. 5 shows the measured photocurrent as a function of the
+effective voltage ( V0eV). In the case of PCBTTPD :PC 71BM, the
+photocurrent showed two regimes: a linear regime and a saturation
+regime, where the Jphwas saturated quickly at V0eV>0.3V. This
+ﬁeld-independent region suggests that the PCBTTPD :PC 71BM sys-
+tem has negligible trapped charges and most of the generated
+charge carriers are extracted and collected by the electrodes with
+insigni ﬁcant recombination. In contrast, the Jphof the other poly-
+mer blends ( PCTTPD ,PCTTTPD ) showed a strong ﬁeld dependence
+across a large bias range without showing a clear saturation regime,suggesting serious electron ehole recombination. A stronger elec-
+tricﬁeld is needed to sweep out the photo-generated charge car-
+riers before recombination and separate the geminate
+electron ehole pairs. From the measured Jphdata, the higher
+photovoltaic properties of PCBTTPD :PC 71BM can be understood in
+terms of the suppressed charge recombination by ef ﬁcient hole
+transfer from PC 71BM to the polymer.
+The charge carrier transport characteristics were also evaluated
+by fabricating hole-only and electron-only devices with a con ﬁg-
+uration of ITO/PEDOT:PSS/polymer:PC 71BM/Au and FTO ( ﬂuorine-
+doped tin oxide)/polymer:PC 71BM/Al. Space-charge-limited cur-
+rent measurements were used to calculate the hole- and electron
+mobility ( Fig. S6 )[33,34] . The extension of the conjugation length
+from PCTTPD toPCTTTPD resulted in ~1 order higher mobility with
+a more balanced hole/electron mobility ratio ( mh/me)
+(mh¼3.5/C210/C06, 2.3/C210/C05;me¼4.4/C210/C05,1 . 3/C210/C04cm2/V s forFig. 5. Photocurrent measurement as a function of effective voltage for (a)
+PCTTPD :PC 71BM, (b) PCTTTPD :PC 71BM and (c) PCBTTPD :PC 71BM.M.A. Uddin et al. / Current Applied Physics 15 (2015) 654 e661 660
+PCTTPD :PC 71BM and PCTTTPD :PC 71BM, respectively). The
+PCBTTPD :PC 71BM blend with further extended p-conjugation
+showed slightly higher charge mobilities ( mh¼3.9/C210/C05,
+me¼1.4/C210/C04cm2/V s). Therefore, the higher hole mobility of
+PCBTTPD :PC 71BM with the more balanced mh/mevalue might also
+account for the higher JSCcompared to the other polymeric systems.
+4. Conclusion
+This paper reported three types of D eA conjugated polymers
+with a deep HOMO, based on the carbazole and TPD moieties with
+different thiophene spacers to ﬁne-tune the HOMO level. Extending
+the conjugation length by the incorporation of thiophene, thieno
+[3,2-b]thiophene and bithiophene yielded an up-shift of the HOMO
+level from /C05.72 to /C05.57 eV. The deeper HOMO level of PCTTPD
+andPCTTTPD (compared to PCBTTPD ) afforded a higher VOCof 0.94
+and 0.90 V, respectively. On the other hand, a poor JSC
+(2.7e3.86 mA cm/C02) was measured for both PCTTPD :PC 71BM and
+PCTTTPD :PC 71BM devices, yielding PCEs of ~1%. The voltage and
+light intensity-dependent photocurrent and PL quenching mea-
+surements suggested signi ﬁcant electron ehole recombination at
+the polymer/PC 71BM interfaces due to the insuf ﬁcient energy offset
+for hole transfer between the HOMOs of PC 71BM and the polymer.
+ThePCBTTPD polymer with the higher HOMO level showed the
+best PCE of 3.42% with a signi ﬁcantly improved JSCof 7.79 mA cm/C02.
+The HOMO level of the photovoltaic polymers should be ﬁne-
+adjusted carefully by considering ef ﬁcient hole transfer as well as
+a high VOC.
+Acknowledgment
+Uddin, Kim and Yum contributed equally to this work. This work
+was supported by the National Research Foundation (NRF) of Korea
+(2009-0093020, 2012R1A1A2005855) and the New &Renewable
+Energy Core Technology Program of the Korea Institute of Energy
+Technology Evaluation and Planning (KETEP), granted ﬁnancial
+resource from the Ministry of Trade, Industry &Energy, Republic of
+Korea (No. 20113010010030, 20133030011330).
+Appendix A. Supplementary data
+Supplementary data related to this article can be found at http://
+dx.doi.org/10.1016/j.cap.2015.02.019 .
+References
+[1]J.Y. Kim, K. Lee, N.E. Coates, D. Moses, T.-Q. Nguyen, M. Dante, A.J. Heeger,
+Efﬁcient tandem polymer solar cells fabricated by all-solution processing,
+Science 317 (2007) 222 e225.
+[2]S.H. Park, A. Roy, S. Beaupre, S. Cho, N. Coates, J.S. Moon, D. Moses, M. Leclerc,
+K. Lee, A.J. Heeger, Bulk heterojunction solar cells with internal quantum ef-
+ﬁciency approaching 100%, Nat. Photonics 3 (2009) 297 e302.
+[3]H.-Y. Chen, J. Hou, S. Zhang, Y. Liang, G. Yang, Y. Yang, L. Yu, Y. Wu, G. Li,
+Polymer solar cells with enhanced open-circuit voltage and ef ﬁciency, Nat.
+Photonics 3 (2009) 649 e653.
+[4]T.L. Nguyen, H. Choi, S.J. Ko, M.A. Uddin, B. Walker, S. Yum, J.E. Jeong,
+M.H. Yun, T.J. Shin, S. Hwang, J.Y. Kim, H.Y. Woo, Semi-crystalline photovoltaicpolymers with ef ﬁciency exceeding 9% in a [similar]300 nm thick conven-
+tional single-cell device, Energy Environ. Sci. 7 (2014) 3040 e3051 .
+[5]Y. Liu, J. Zhao, Z. Li, C. Mu, W. Ma, H. Hu, K. Jiang, H. Lin, H. Ade, H. Yan, Ag-
+gregation and morphology control enables multiple cases of high-ef ﬁciency
+polymer solar cells, Nat. Commun. 5 (2014) .
+[6]Z. He, C. Zhong, S. Su, M. Xu, H. Wu, Y. Cao, Enhanced power-conversion ef-
+ﬁciency in polymer solar cells using an inverted device structure, Nat. Pho-
+tonics 6 (2012) 591 e595.
+[7]K.H. Hendriks, W. Li, M.M. Wienk, R.A.J. Janssen, Small-bandgap semi-
+conducting polymers with high near-infrared photoresponse, J. Am. Chem.
+Soc. 136 (2014) 12130 e12136 .
+[8]E. Jeong, G.-h. Kim, I.H. Jung, P. Jeong, J.Y. Kim, H.Y. Woo, 2,5-di(thiophen-2-yl)
+thiazolo[5,4-d]thiazole-based donor eacceptor type copolymers forphotovoltaic cells, Curr. Appl. Phys. 12 (2012) 11 e16.
+[9]M.H. Yun, J. Lee, S. Cho, C. Yang, J.Y. Kim, Photovoltaic performance of
+bifunctional low band gap conjugated copolymer, Curr. Appl. Phys. 12 (2012)
+531e533.
+[10] M.C. Scharber, D. Mühlbacher, M. Koppe, P. Denk, C. Waldauf, A.J. Heeger,
+C.J. Brabec, Design rules for donors in bulk-heterojunction solar cells dto-
+wards 10 % energy-conversion ef ﬁciency, Adv. Mat. 18 (2006) 789 e794.
+[11] N. Blouin, A. Michaud, M. Leclerc, A low-bandgap poly(2,7-carbazole) deriv-
+ative for use in high-performance solar cells, Adv. Mat. 19 (2007) 2295 e2300 .
+[12] G. Zhao, Y. He, Y. Li, 6.5% ef ﬁciency of polymer solar cells based on poly(3-
+hexylthiophene) and indene-C60 bisadduct by device optimization, Adv.
+Mat. 22 (2010) 4355 e4358 .
+[13] N. Blouin, A. Michaud, D. Gendron, S. Wakim, E. Blair, R. Neagu-Plesu,
+M. Bellet ^ete, G. Durocher, Y. Tao, M. Leclerc, Toward a rational design of
+poly(2,7-carbazole) derivatives for solar cells, J. Am. Chem. Soc. 130 (2007)
+732e742.
+[14] Y.-J. Cheng, S.-H. Yang, C.-S. Hsu, Synthesis of conjugated polymers for organic
+solar cell applications, Chem. Rev. 109 (2009) 5868 e5923 .
+[15] Y. Sun, C.J. Takacs, S.R. Cowan, J.H. Seo, X. Gong, A. Roy, A.J. Heeger, Ef ﬁcient,
+air-stable bulk heterojunction polymer solar cells using MoOx as the anode
+interfacial layer, Adv. Mat. 23 (2011) 2226 e2230 .
+[16] T.-Y. Chu, S. Alem, S.-W. Tsang, S.-C. Tse, S. Wakim, J. Lu, G. Dennler, D. Waller,
+R. Gaudiana, Y. Tao, Morphology control in polycarbazole based bulk heter-ojunction solar cells and its impact on device performance, Appl. Phys. Lett. 98
+(2011) 253301 .
+[17] Y. Zou, D. Gendron, R. Neagu-Plesu, M. Leclerc, Synthesis and characterization
+of new low-bandgap diketopyrrolopyrrole-based copolymers, Macromole-
+cules 42 (2009) 6361 e6365 .
+[18] Y. Zou, D. Gendron, R. Badrou-Aïch, A. Najari, Y. Tao, M. Leclerc, A high-
+mobility low-bandgap poly(2,7-carbazole) derivative for photovoltaic appli-cations, Macromolecules 42 (2009) 2891 e2894 .
+[19] Y. Zou, A. Najari, P. Berrouard, S. Beaupr /C19e, B. R /C19eda Aïch, Y. Tao, M. Leclerc,
+A thieno[3,4-c]pyrrole-4,6-dione-based copolymer for ef ﬁcient solar cells,
+J. Am. Chem. Soc. 132 (2010) 5330 e5331 .
+[20] A. Najari, S. Beaupr /C19e, P. Berrouard, Y. Zou, J.-R. Pouliot, C. Lepage-P /C19erusse,
+M. Leclerc, Synthesis and characterization of new thieno[3,4-c]pyrrole-4,6-
+dione derivatives for photovoltaic applications, Adv. Funct. Mater. 21 (2011)
+718e728.
+[21] T.-Y. Chu, J. Lu, S. Beaupr /C19e, Y. Zhang, J.-R. Pouliot, S. Wakim, J. Zhou, M. Leclerc,
+Z. Li, J. Ding, Y. Tao, Bulk heterojunction solar cells using thieno[3,4-c]pyrrole-
+4,6-dione and dithieno[3,2-b:2
+0,30-d]silole copolymer with a power conver-
+sion ef ﬁciency of 7.3%, J. Am. Chem. Soc. 133 (2011) 4250 e4253 .
+[22] C.M. Amb, S. Chen, K.R. Graham, J. Subbiah, C.E. Small, F. So, J.R. Reynolds,
+Dithienogermole as a fused electron donor in bulk heterojunction solar cells,
+J. Am. Chem. Soc. 133 (2011) 10062 e10065 .
+[23] E.T. Hoke, K. Vandewal, J.A. Bartelt, W.R. Mateker, J.D. Douglas, R. Noriega,
+K.R. Graham, J.M.J. Fr /C19echet, A. Salleo, M.D. McGehee, Recombination in poly-
+mer:fullerene solar cells with open-circuit voltages approaching and
+exceeding 1.0 V, Adv. Energy Mater. 3 (2013) 220 e230.
+[24] G. Ren, C.W. Schlenker, E. Ahmed, S. Subramaniyan, S. Olthof, A. Kahn,
+D.S. Ginger, S.A. Jenekhe, Photoinduced hole transfer becomes suppressed
+with diminished driving force in polymer-fullerene solar cells while electron
+transfer remains active, Adv. Funct. Mater. 23 (2013) 1238 e1249 .
+[25] A. Najari, P. Berrouard, C. Ottone, M. Boivin, Y. Zou, D. Gendron, W.-O. Caron,
+P. Legros, C.N. Allen, S. Sadki, M. Leclerc, High open-circuit voltage solar cells
+based on new thieno[3,4-c]pyrrole-4,6-dione and 2,7-carbazole copolymers,
+Macromolecules 45 (2012) 1833 e1838 .
+[26] X. Guo, R.P. Ortiz, Y. Zheng, M.-G. Kim, S. Zhang, Y. Hu, G. Lu, A. Facchetti,
+T.J. Marks, Thieno[3,4-c]pyrrole-4,6-dione-based polymer semiconductors:toward high-performance, air-stable organic thin- ﬁlm transistors, J. Am.
+Chem. Soc. 133 (2011) 13685 e13697 .
+[27] J.-Y. Li, C.-Y. Chen, C.-P. Lee, S.-C. Chen, T.-H. Lin, H.-H. Tsai, K.-C. Ho, C.-G. Wu,
+Unsymmetrical squaraines incorporating the thiophene unit for panchromatic
+dye-sensitized solar cells, Org. Lett. 12 (2010) 5454 e5457 .
+[28] D. Dang, M. Xiao, P. Zhou, J. Shi, Q. Tao, H. Tan, Y. Wang, X. Bao, Y. Liu, E. Wang,
+R. Yang, W. Zhu, Manipulating backbone structure with various conjugatedspacers to enhance photovoltaic performance of D eA-type two-dimensional
+copolymers, Org. Electron. 15 (2014) 2876 e2884 .
+[29] P. Heremans, D. Cheyns, B.P. Rand, Strategies for increasing the ef ﬁciency of
+heterojunction organic solar cells: material selection and device architecture,
+Acc. Chem. Res. 42 (2009) 1740 e1747 .
+[30] D.M. de Leeuw, M.M.J. Simenon, A.R. Brown, R.E.F. Einerhand, Stability of n-
+type doped conducting polymers and consequences for polymeric micro-
+electronic devices, Synth. Met. 87 (1997) 53 e59.
+[31] K. Tvingstedt, K. Vandewal, A. Gadisa, F. Zhang, J. Manca, O. Ingan €as, Elec-
+troluminescence from charge transfer states in polymer solar cells, J. Am.Chem. Soc. 131 (2009) 11819 e11824 .
+[32] K. Tvingstedt, K. Vandewal, F. Zhang, O. Ingan €as, On the dissociation ef ﬁciency
+of charge transfer excitons and Frenkel excitons in organic solar cells: a
+luminescence quenching study, J. Phys. Chem. C 114 (2010) 21824 e21832 .
+[33]
+D. Natali, M. Sampietro, Field-dependent mobility from space-charge-limited
+current evoltage curves, J. Appl. Phys. 92 (2002) 5310 e5318 .
+[34] T.-Y. Chu, O.-K. Song, Hole mobility of N,N0-bis(naphthalen-1-yl)-N,N0-
+bis(phenyl) benzidine investigated by using space-charge-limited currents,
+Appl. Phys. Lett. 90 (2007) 203512 .M.A. Uddin et al. / Current Applied Physics 15 (2015) 654 e661 661

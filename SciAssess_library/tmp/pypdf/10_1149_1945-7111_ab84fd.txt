@@ -1,0 +1,435 @@
+Journal of The
+Electrochemical Society
+      
+Reformulation of Electrolyte for Enhanced Fast-
+Charge Capability of Li-Ion Battery
+To cite this article: Sheng S. Zhang 2020 J. Electrochem. Soc.  167 060527 
+ 
+View the article online  for updates and enhancements. You may also like 
+Direct Solid Oxide Fuel Cell Operation 
+Using a Dimethyl Ether/Air Fuel Mixture 
+E. Perry Murray, S. J. Harris, J. Liu et al. -
+Dimethyl Ether Fueled Intermediate 
+Temperature SOFC Using LaGaO 3-Based 
+Perovskite Electrolytes 
+Shizhong Wang, Tatsumi Ishihara and 
+Yusaku Takita -
+Promotion Effect of Adding Cr/Al/Fe to 
+Cu/ZnO on the Stability of Hydrogen 
+Produciton Catalyst for Dimethyl Ether 
+Steam Reforming 
+Jing Xie, Kaijie Ding, Ranjia Li et al. -
+ 
+This content was downloaded from IP address 218.193.185.84 on 27/05/2025 at 08:29
+Reformulation of Electrolyte for Enhanced Fast-Charge Capability
+of Li-Ion Battery
+Sheng S. Zhangz
+Energy Storage Branch, FCDD-RLS-DC, Energy and Biotechnology Division, Sensors and Electron Devices Directorate,
+U.S. Army Research Laboratory, Adelphi, Maryland 20783-1138, United States of America
+Solvent crucially determines ionic conductivity and operating temperature range of liquid electrolytes, which consequently affects
+the cycling performance of Li-ion batteries. Aimed to enhance fast-charge capability, in this work the effects of 1,2-dimethoxyethane (DME) and ethyl acetate (EA) on the rate capability and cycle life of Li-ion batteries are studied by selecting a
+graphite-LiNi
+0.80Co0.15Al0.05O2chemistry and replacing 10 wt% of ethyl methyl carbonate (EMC) with either DME or EA in a
+1.0 m LiPF 63:7 (wt.) ethylene carbonate (EC)/EMC electrolyte. It is shown that both of DME and EA increase ionic conductivity
+of the resultant electrolytes whereas their adverse impacts on the electrochemical stability and the formation of solid electrolyteinterphase with the graphite anode are negligible. As such, the rate capabilities for both of the discharging and charging processes
+are enhanced in the order of DME >EA>the baseline electrolyte. Analyses on the Li-ion cell ’s impedance reveal that
+enhancements in the rate capability of Li-ion batteries are attributed to a signi ﬁcantly reduced charge-transfer resistance, or in other
+words, a signi ﬁcantly increased cell reaction kinetics.
+© 2020 The Electrochemical Society ( “ECS ”). Published on behalf of ECS by IOP Publishing Limited. [DOI: 10.1149/1945-7111/
+ab84fd ]
+Manuscript submitted February 24, 2020; revised manuscript received March 8, 2020. Published April 14, 2020.
+Long charging time of Li-ion batteries compared with the fast
+refueling of traditional internal combustion vehicles is a crucial
+challenge for popularizing electric vehicles (EVs). Therefore,
+research on the fast-charge capability has recently become one of
+the hottest subjects in the Li-ion battery community.1–4At present,
+EV batteries are based mainly on the chemistry of Ni-rich layered
+oxide cathode and graphite anode. When charged at high rate or at
+low temperature, such batteries suffer accelerated performancedegradation and increases safety risks.2–6The former is due to
+structural deterioration of the layered oxide cathode materials and
+decomposition of the electrolyte components, such as irreversible
+phase transformation, transition metal ion dissolution, secondary
+particle structure cracking and electrolyte depletion, which are oftenaccompanied by impedance growth and the volumetric swelling of
+batteries.2,4,6–9The latter is generally believed to occur because of Li
+plating on the graphite anode, which potentially pierces the separator
+and electrically shorts the battery.2–7Theoretically, Li plating occurs
+and competes with the normal Li+ion intercalation as long as the
+potential of graphite anode falls below 0 V vs Li/Li+.7,10–12Near the
+fully charged state of Li-ion batteries, there is only a ∼0.1 V gap in
+potential between the graphite anode and Li metal. Such a small
+potential gap can be easily surpassed by polarization as the battery is
+charged at high rate or at low temperature.5,6,10,13,14Owing to the
+high reactivity with electrolyte solvents and poor depositing
+morphology of Li metal, Li plating results in low cycling
+Coulombic ef ﬁciency, and irreversibly depletes Li+ion inventory
+of the cathode. However, several recent works showed that Li
+plating would not be an issue for fast-charging of a health Li-ion
+battery15,16or fast-charging of a Li-ion battery at elevated
+temperature.17This is attributed to a low overall impedance of the
+Li-ion batteries together with a high cathode-to-anode impedanceratio so that polarization in the charging process is not large enough
+to drive the anode ’s potential to lower than 0 V vs Li/Li+.16In view
+of a battery ’s materials and engineering, a number of strategies have
+shown to be suitable for enhancing a battery ’s fast-charge
+capability,1–4such as, (1) reducing particle size of the electrode
+active materials, (2) coating the electrode active materials with
+conducting agent or increasing the content of conducting carbon in
+the electrode composition, (3) reducing thickness (as a consequence
+the loading) of the electrodes, (4) increasing the number of current
+collector tabs, (5) adopting advanced electrolyte with high ionicconductivity and Li+transfer number, and (6) optimizing thecharging protocol. In most cases, however, the enhancements in
+the fast-charge capability are achieved at more or less expense of the
+battery ’s speci ﬁc capacity and cycle life.
+Among various strategies for enhancing fast-charge capability,
+adopting advanced electrolytes seems to be the most practicallyacceptable because it does not require changing existing battery
+manufacturing lines. In this effort, Du et al.18demonstrated that
+replacing LiPF 6with lithium bis( ﬂuorosulfonyl)imide (LiFSI) salt in
+a 1.5 M LiPF 6in 3:7 (wt.) ethylene carbonate (EC)/ethyl methyl
+carbonate (EMC) electrolyte signi ﬁcantly enhanced the fast-charge
+capability and capacity retention of graphite-LiNi 0.8Co0.1Mn0.1O2
+Li-ion pouch cells, which was attributed to the increased ionicconductivity and Li+transfer number. However, anodic corrosion of
+the aluminum cathode current collector at high potentials is a critical
+challenge for the use of a single LiFSI salt as the electrolyte solute
+when the LiFSI is not super-concentrated.19–22On the other hand,
+modifying the composition of the solvent blend was shown to be
+very effective in enhancing the rate capability and widening theoperating temperature range of Li-ion batteries.23–26In this regard,
+Ma et al.24showed that introducing an ester into a carbonate-based
+electrolyte greatly enhanced cycling performance of the Li-ion
+battery at high rate and at low temperature, which are attributed to
+the low viscosity and low melting point of esters. Ethers, anothercategory of organic solvents, have long been used as the electrolyte
+solvent for low-voltage Li metal batteries. However, they have been
+rarely studied as the electrolyte solvent for high-voltage Li-ionbatteries mainly because of their rather poor oxidative stability on
+the cathode and their inferior ability to form robust solid electrolyte
+interphase (SEI) on the graphite anode.
+27In previous work on the
+primary Li-CF xbattery,28we found that acetonitrile (AN), a very
+reactive solvent with Li metal, can form a stable electrolyte againstthe Li metal when it combines with γ-butyrolactone (GBL) to form a
+1:1 (wt) AN/GBL solvent blend. In a similar principle, Yamada
+et al.29reported that AN can form a chemically compatible
+electrolyte with the graphite anode when the salt reaches super-
+concentrated levels ( >4 M). The above exceptions are attributed to
+the AN ’s kinetic stability enabled by the protection of robust SEI on
+the Li metal and graphite surface, respectively. Inspired by the above
+knowledge, we believe that the weaknesses of ethers in Li-ion
+batteries can be kinetically overcome as long as the content of ether
+in the electrolyte is limited to a certain level or the concentration ofelectrolyte salt is raised suf ﬁciently high. Based on this assumption,
+in this work we study and discuss the effects of 1,2-dimethoxyethane
+(DME) and ethyl acetate (EA) on the fast-charge capability and
+cycling performance of Li-ion batteries by replacing 10 wt% EMC
+zE-mail: shengshui.zhang.civ@mail.mil ;shengshui@gmail.comJournal of The Electrochemical Society , 2020 167060527
+1945-7111/2020/167(6)/060527/7/$40.00 © 2020 The Electrochemical Society ( “ECS ”). Published on behalf of ECS by IOP Publishing Limited
+with the solvent of interest in a 1.0 m LiPF 63:7 (wt.) EC-EMC
+electrolyte and selecting a graphite-LiNi 0.80Co0.15Al0.05O2(NCA)
+Li-ion cell as the testing vehicle.
+Experimental
+Two-side coated graphite and NCA electrodes were received from a
+battery manufacturer. Prior to use, one side of the electrodes was
+removed by ﬁrst wetting/swelling the ele ctrode with N-methyl-2-
+pyrrolidone and then scraping it fro m the metal substrate, followed
+by punching into small circular disks (1.27 cm2for the graphite anode
+a n d0 . 9 7c m2for the NCA cathode) and drying under vacuum at
+100 °C overnight. Areal capacities determined by cycling Li half-cell at
+0.1C were 1.47 mAh cm−2for the graphite anode and 1.38 mAh cm−2
+for the NCA cathode, respectively, which leads to a 0.94 of cathode-to-
+anode (C/A) capacity ratio (or a 1.06 negative-to-positive, N/P,
+capacity ratio as described elsewhere).16A solution of 1.0 mol kg−1
+(m) LiPF 6dissolved in a 3:7 (wt.) EC/EMC solvent blend was used as
+the baseline electrolyte (EL01), a nd those with 10 wt% EMC replaced
+by DME or EA were referred to EL02 and EL03, respectively.
+All electrochemical measurements were made at 20 °C using a
+Solartron SI 1287 Electrochemical Interface in combination with a
+Solartron SI 1260 Impedance/Gain-Phase Analyzer, and cyclingtests of the coin cells were performed at room temperature on a
+Maccor 4000 cycler. Ionic conductivity of the electrolyte was
+measured at various temperatures by using a two-electrode Pt cell
+with a cell constant of 1.586 cm−1. A carbon electrode consisting of
+90% Super-P carbon and 10% polyvinylidene ﬂuoride binder was
+coated onto a carbon-coated Al foil. Using the resultant carbon
+electrode, a three-electrode Li-Li-carbon coin cell was assembled for
+evaluating oxidative stability of the electrolyte by both the linear
+potential sweep (LPS) at a potential scan rate of 0.5 mV s−1and
+potentiostatic polarization at various potentials for 1 h. Additionally,the oxidative stability of the electrolyte was further examined by
+assembling an anode-free Cu/NCA coin cell and charging it at 0.1C
+to and holding at 4.5 V for a total of 100 h.
+Li-ion coin cells were assembled with 40 μl of electrolyte,
+followed by cycling at 0.1C between 3.0 V and 4.2 V for two cycles
+to complete SEI formation. Unless noted otherwise, a constant
+current-constant voltage (CCCV) charging protocol was used in all
+cycling tests. In the test of charging rate capability, the total chargingtime was calculated by the C-rate, for example, a 0.5C equals to 2 h
+(120 min) and 10C to 6 min. In the fast-charge cycling test, a slow
+cycle at 0.1C between 3.0 V and 4.2 V was added in increments of
+every 10 fast-charge cycles to assess the retained capacity. Li-ion
+cell impedance was measured in the fully charged state with a10 mV perturbation in the frequency range from 100,000 Hz to
+0.01 Hz by charging the cell at 0.5C to and holding at 4.2 V until the
+current declined to 0.1C. In all cells, a Celgard 2350 membrane was
+used as the separator, and a current density of 1.30 mA cm
+−2was
+deﬁned as the 1C rate.
+Results and Discussion
+Basic physical properties of the solvents used in this work are list
+in Table I. By selecting a 1.0 m LiPF 63:7 EC/EMC solution as the
+baseline electrolyte (EL01), two modi ﬁed electrolytes, EL02 and
+EL03, were prepared by replacing 10 wt% of EMC with DME and
+EA, respectively. The ionic conductivity at selected temperatures forthe three electrolytes are summarized in Table IIand compared in
+Fig.1. Compared with EMC (see Table I), DME and EA not only
+have lower melting point (T m) and viscosity ( η), but also have much
+higher dielectric constant ( ε), which make EL02 and EL03 higher
+ionic conductivity and lower freezing temperature than EL01. As
+seen in Fig. 1, the ionic conductivities of three electrolytes are
+increased in an order of EL02 >EL03>EL01. This agrees well
+with the rule of thumb, that is, high dielectric constant promotes
+dissociation of the electrolyte salt and low viscosity increases
+mobility of the dissociated ions. In particular, the difference of
+ionic conductivity is widened with a decrease in the temperature
+(Fig. 1), and is attributed to a combined effect of the viscosity and
+freezing temperature of the electrolyte solution. It is worth noting
+that EL02 has higher ionic conductivity than EL03 although DME
+has slightly higher viscosity than EA. This suggests that incomparison with viscosity, the dielectric constant is a more
+important factor in affecting ionic conductivity of the electrolytes.
+Electrochemical stability with the Li-ion chemistry is always the
+highest priority when developing or modifying new electrolytes.
+Therefore, the oxidative stability of three electrolytes was evaluatedby multiple techniques. First, the oxidative stability was examined
+by the LPS and potentiostatic polarization methods using a Super-P
+carbon electrode consisting of 90% carbon and 10% binder. In the
+LPS experiment (Figs. 2a–2c), anodic current shows a peak in the
+ﬁrst potential sweep and decreases to signi ﬁcantly lower values in
+the second potential sweep. This is an excellent characteristic of the
+suppressed/passivated oxidation, suggesting that all three electro-
+lytes are kinetically stable in the potential range where the cathode
+of Li-ion cells normally operates. Next, the cell was potentiostati-
+cally polarized at 4.2, 4.5, 4.8, 5.0 and 5.2 V vs Li/Li
++, respectively.
+As observed in Figs. 2d and 2f, the current of EL01 and EL03
+rapidly declines to and stabilizes at negligible values in all ﬁve
+potential polarizations. These results indicate that EL01 and EL03
+are oxidatively stable up to at least 5.2 V vs Li/Li+on the carbon
+surface. As known previously,27however, the oxidative stability of
+EL02 is rather limited (Fig. 2e). It can be seen that the anodic current
+was able to rapidly decline and stabilize at negligible values only up
+to 4.5 V vs Li/Li+, above which the current became too high to be
+acceptable for application in the Li-ion batteries. In other words,
+EL02 and EL03 are suitable for Li-ion batteries as long as the
+cathode ’s potential does not exceed 4.5 V vs Li/Li+.
+The oxidative stability of the electrolyte was further examined by
+using an anode-free Cu/NCA cell. In this experiment, three Cu/NCAcells with EL01, EL02 and EL03, respectively, were assembled and
+charged using a CCCV protocol for total 100 h. All three cells are
+found to have a ∼0.2 V open-circuit voltage, i.e., the potential
+difference between the lithiated NCA and Cu foil. In charging, the
+cell’s voltage gradually increases to ∼3.7 V, during which a very
+thin Li layer is expected to form on the Cu foil surface. After this,
+the remaining Li metal is plated onto the pre-formed Li layer,
+functioning as a normal Li/NCA cell. As such, the cell is charged to
+4.5 V, followed by holding the voltage at 4.5 V for total 100 h
+(Fig. 3). It is important to observe that the voltage curves of three
+cells are entirely overlapping, indicating that three cells have
+identical capacity and voltage pro ﬁle. Of particular importance, the
+voltage of all three cells can remain stable at 4.5 V without any drop.This result further veri ﬁes that EL02 and EL03 are able to support
+the Li/NCA cells up to 4.5 V.
+Table I. Typical physical properties of solvents.
+Solvent T m(°C) T b(°C) η(cP), 25 °C ε, 25 °C Dipole moment (D)
+Ethylene carbonate 36 243 1.90, 40 °C 89.78 4.61
+Ethyl methyl carbonate −53 110 0.65 2.96 0.89
+1,2-dimethoxyethane −58 85 0.46 7.2 1.15
+Ethyl acetate −84 77.1 0.43 6.02 1.78Journal of The Electrochemical Society , 2020 167060527
+The effect of DME and EA on the formation of SEI on the
+graphite anode is investigated by comparing the voltage pro ﬁle and
+Coulomb ef ﬁciency (CE) of the ﬁrst two cycles of graphite-NCA Li-
+ion cells, as illustrated in Figs. 4a–4c. It is determined that the CEs
+of the ﬁrst two cycles for the EL01, EL02 and EL03 cells are
+respectively 83.2%/99.5%, 83.6%/99.7%, and 83.1%/99.7%.Additionally, the speci ﬁc capacity and CE of these three cells are
+plotted together in Fig. 4d as a function of the cycle number,
+showing that all differences in the capacity and CE of three cells are
+within the range of experimental errors. In other words, it can be said
+that the adverse effect of DME and EA on the SEI formation ofgraphite anode is negligible if the replacement of EMC by DME and
+EA in the carbonate-based electrolytes does not exceed 10 wt%.
+Now, discharging rate capability of three Li-ion cells is examined
+by charging the cell at 0.5C and discharging at speci ﬁc rates between
+3.0 V and 4.2 V. Discharge capacities of three cells at variousdischarging rates are compared in Fig. 5a. First, one sees that EL02
+cell has higher capacities than EL01 and EL03 cells. This is probably
+because the presence of DME favors the liquid electrolyte per-
+meating into micropores of the cathode secondary particle structure,
+leading to higher utilization of the cathode active material. Second, itis observed that the capacities of EL01 and EL03 cells are very
+similar when the discharging rate is lower than 3C. However, the
+capacities of three cells are signi ﬁcantly different in the order of
+EL02>EL03>EL01 as the discharging rate increases to 5C and
+higher, showing the great bene ﬁt of DME and EA in enhancing the
+discharge rate capability. Additionally, voltage curves of three cells
+at 0.5C, 5C, and 10C discharging rates are compared in Figs. 5b–5d,
+which clearly show that the replacement of EMC by DME and EAnot only increases capacity but also reduces polarization during the
+discharging process.
+Following the discharging rate capability tests, the charging rate
+capability of the cells was examined by charging the cells at speci ﬁc
+rates to 4.2 V and discharging at 0.5C to 3.0 V, in which thecharging time was determined by the C-rate, for example, the 0.5C
+equals to a 2 h charging time and 10C to a 6 min charging time.
+Discharge capacities of three cells at various charging rates are
+plotted together in Fig. 6a. It is observed that capacities of three cells
+at high charging rates ( >5C) are increased in the order of EL02 >
+EL03>EL01, being in the same order as that observed in Fig. 5a.
+By comparing Figs. 5a and 6a, it is found that the fast-charging
+capability signi ﬁcantly outperforms the fast-discharging capability.
+For example, the averaged capacity of EL02 cell in 10C-charging is
+1.02 mAh cm
+−2(Fig. 6a), whereas that in 10C-discharging is only
+0.76 mAh cm−2(Fig. 5a). This discrepancy is attributed to the
+asymmetry cycling protocols, i.e., the CCCV charging vs CC
+discharging. As observed from the voltage curves of three cells
+(Figs. 6b–6d), the charge capacity consists of CC-capacity and CV-
+capacity, and the CV/CC capacity ratio rapidly increases with thecharging rate. In particular, in 10C-charging (Fig. 6d), the charge
+capacity is largely contributed by the CV-capacity. On contrast, in
+10C-discharging (Fig. 5d), the discharge capacity is entirely
+contributed by the CC-capacity, leading to low capacity.
+In order to understand the role of DME and EA in enhancing the
+rate capability of Li-ion cells, the Li-ion cells ’impedances in various
+testing stages were measured and summarized in Fig. 7.I ti s
+observed that the cells ’impedance spectra are composed of two
+partially overlapped semicircles and a sloping straight line, which
+respectively re ﬂect a bulk resistance (R
+b) by the intercept in the high
+frequency origin, a surface layer resistance (R sl) by the diameter of
+theﬁrst semicircle, a charge-transfer resistance (R ct) by the diameter
+of the second semicircle, and a Warburg impedance (W) by thesloping straight line at the low frequency end. In the above electric
+elements, the R
+bmeasures overall resistance of the cell ’s hardware
+and electrolyte/separator, the R slcorresponds to Ohmic resistance of
+the surface layer on the electrode particles, the R ctto Faradic
+resistance re ﬂecting the cell ’s reaction kinetics, and the W relates to
+diffusion process of the Li+ions on the electrolyte-electrode
+interface. In each box of Fig. 7, three impedance spectra are
+presented for each cell in three different testing stages of (1) after
+SEI formation (red circles), (2) after discharging rate capability test
+(blue squares), and (3) after charging rate capability test (greentriangles). It is observed from the right panel of Fig. 7that the
+impedance of all three cells is progressively increased with the
+progress of experiments, and that the overall impedance of all threecells is mainly originated from the R
+ct. In particular, all the R b,Rsl
+(see the left panel of Fig. 7), R ctand the overall impedance (see the
+right panel of Fig. 7) are decreased in the order of EL02 <EL03<
+EL01, which fully follows the change in the ionic conductivity of
+three electrolytes (i.e., in an increasing order of EL02 >EL3>
+EL01). Without exception, however, three resistances in all im-
+pedance spectra are distributed in the order of R ct?Rsl>Rb. The
+above results reveal that the rate capability of the Li-ion cells is
+determined mainly by the R ct, and that the role of DME and EA in
+enhancing the rate capability is to signi ﬁcantly reduce the cell ’sRct,
+or in other words signi ﬁcantly increase the cell ’s reaction kinetics.Table II. Composition and ionic conductivity at selected temperatures of electrolytes.
+Conductivity (mS cm−1)
+Electrolyte Composition (by wt.) −40 °C 20 °C 60 °C
+EL01 1.0 m LiPF 63:7 EC/EMC 0.67 8.6 15.8
+EL02 1.0 m LiPF 63:6:1 EC/EMC/DME 1.56 11.3 18.7
+EL03 1.0 m LiPF 63:6:1 EC/EMC/EA 1.00 9.1 15.9
+Figure 1. Arrhenius plot of the ionic conductivity of three electrolytes.Journal of The Electrochemical Society , 2020 167060527
+The impact of DME and EA on capacity retention of the fast-
+charge cycling is further evaluated by charging the cell at 10C and
+discharging at 0.5C between 3.0 V and 4.0 V, and the results are
+presented in Fig. 8. Before 10C-charge cycling tests, the cells were
+cycled at 0.1C for 2 cycles and at 0.5C for 5 cycles to complete the
+SEI formation, and the retained capacity was determined at 0.1C
+between 3.0 V and 4.2 V after every 10 fast-charge cycles. The
+initial capacities in the 8th cycle are determined to be 1.40, 1.43, and
+1.38 mAh cm−2for the EL01, EL02, and EL03 cell, respectively.
+After 100 10C-charging cycles, the capacities are declined to 1.21,
+1.33, and 1.00 mAh cm−2, equivalent to a capacity retention of
+86.4%, 93.0%, and 72.5%, for the EL01, EL02, and EL03 cell,
+respectively. It is found that after 100 10C-charging cycles, EL02
+cell with 10 wt% DME had the best capacity retention (93.0%) whileEL03 cell with 10 wt% EA having the worst capacity retention
+(72.5%). According to previous work on the present graphite-NCA
+Li-ion cells,8,16the accelerated capacity degradation in the fast-
+charge cycling is mainly caused by the electrochemical reduction of
+electrolyte solvents on the graphite anode and the structural
+deterioration of the layered NCA cathode. Since the same NCA
+Figure 2. Anodic stability of three electrolytes on Super-P carbon, determined by linear potential sweep (a) –(c) and potentiostatic polarization (b) –(f),
+respectively. (a) & (d) EL01, (b) & (e) EL02, and (c) & (f) EL03.
+Figure 3. Anodic stability of three electrolytes on NCA cathode, determined
+by charging anode-free Cu/NCA cell at 0.1C to and holding at 4.5 V for total100 h.Journal of The Electrochemical Society , 2020 167060527
+Figure 4. (1) Voltage pro ﬁles of the ﬁrst two cycles of Li-ion cells with EL01 (a), EL02 (b), and EL03 (c), and (2) Discharge capacity and Coulomb ef ﬁciency of
+three Li-ion cells (d).
+Figure 5. (1) Discharging rate capability of three Li-ion cells (a), and (2) voltage curves of Li-ion cells by charging at 0.5C and discharging at 0.5C (b), 5C (c) ,
+and 10C (d), respectively.Journal of The Electrochemical Society , 2020 167060527
+cathode was used in the EL02 and EL03 cells, the worse capacity
+retention of the EL03 cell can be attributed to the inferior SEI
+formed in the presence of 10 wt% EA cells. The results of this work
+indicate that the replacement of EMC with an appropriate amount ofDME in the standard LiPF
+6-EC-EMC electrolytes not only increases
+the rate capability but also stabilizes the capacity retention of the Li-
+ion batteries, which are attributed to the signi ﬁcantly increased cell ’s
+reaction kinetics and the stabilized SEI on the graphite anode.
+Finally, it is necessary to stress that there is a compromise betweenthe content of DME and battery performance, and that it varies with
+the chemistry of cathode materials. Therefore, further work is
+needed for optimizing the content of DME in the electrolytes for
+applications of each type of Li-ion chemistries.
+Conclusions
+Aimed to enhance the fast-charge capability, DME and EA were
+studied as two categories (ether and ester) of co-solvents for the
+Figure 6. (1) Charging rate capability of three Li-ion cells (a), and (2) voltage curves of Li-ion cells by discharging at 0.5C and charging at 0.5C for 2 h (b), 5C
+for 12 min (c), and 10C for 6 min (d), respectively.
+Figure 7. Impedance spectra of three Li-ion cells after SEI formation (red circles), discharging rate capability test (blue squares), and charging rate capab ility
+test (green triangles), respectively. All impedances were measured in the charged state by charging the cell at 0.5C to and holding at 4.2 V until the cu rrent
+declined to 0.1C.Journal of The Electrochemical Society , 2020 167060527
+electrolyte of Li-ion batteries by replacing 10 wt% EMC in the
+standard 1.0 m LiPF 63:7 (wt.) EC/EMC electrolyte. It is shown that
+the replacement effectively increases ionic conductivity of the
+resultant electrolytes while adverse impacts on the oxidative stability
+in the NCA cathode and SEI formation in the graphite anode are
+negligible as long as the operating potential of the cathode does notexceed 4.5 V vs Li/Li+. Ascribing to the increased ionic conduc-
+tivity, the replacement of EMC by DME or EA signi ﬁcantly
+enhances the Li-ion cell ’s discharging and charging rate capabilities.
+In particular, the replacement by DME not only enhances the rate
+capability, but also stabilizes capacity retention in the fast-charge
+cycling, whereas the replacement by EA causes accelerated capacity
+degradation due to inferior SEI formation. Impedance analyses
+reveal that the overall resistance of the Li-ion cells is mainlyoriginated from R
+ct, and that the enhancement of rate capability by
+DME and EA is attributed to a signi ﬁcantly reduced R ct, or in other
+words a signi ﬁcantly increased cell ’s reaction kinetics. The results of
+this work indicate that modi ﬁcation of the existing carbonate-based
+electrolytes using appropriate amounts of DME would be apractically feasible means for enhancing the fast-charge capability
+of Li-ion batteries.Acknowledgments
+The author acknowledges support of U.S. Army Research
+Laboratory.
+ORCID
+Sheng S. Zhang
+https://orcid.org/0000-0003-4435-4110
+References
+1. C. Michelbacher et al., J. Power Sources ,367, 214 (2017).
+2. A. Tomaszewska et al., eTransportation ,1, 100011 (2019).
+3. Y. Liu, Y. Zhu, and Y. Cui, Nat. Energy ,4, 540 (2019).
+4. G. L. Zhu, C. Z. Zhao, J. Q. Huang, C. He, J. Zhang, S. Chen, L. Xu, H. Yuan, and
+Q. Zhang, Small ,15, 1805389 (2019).
+5. T. Waldmann, B. I. Hogg, and M. Wohlfahrt-Mehrens, J. Power Sources ,384, 107
+(2018).
+6. X. Han, L. Lu, Y. Zheng, X. Feng, Z. Li, J. Li, and M. Ouyang, eTransportation ,1,
+100005 (2019).
+7. Q. Liu, C. Du, B. Shen, P. Zuo, X. Cheng, Y. Ma, G. Yin, and Y. Gao, RSC Adv. ,6,
+88683 (2016).
+8. S. S. Zhang, ChemElectroChem ,7, 555 (2020).
+9. S. S. Zhang, Energy Storage Mater. ,24, 247 (2020).
+10. C. Uhlmann, J. Illig, M. Ender, R. Schuster, and E. Ivers-Tiffée, J. Power Sources ,
+279, 428 (2015).
+11. T. Waldmann and M. Wohlfahrt-Mehrens, Electrochim. Acta ,230, 454 (2017).
+12. T. R. Tanim, E. J. Dufek, C. C. Dickerson, and S. M. Wood, J. Electrochem. Soc. ,
+166, A2689 (2019).
+13. M. Petzl, M. Kasper, and M. A. Danzer, J. Power Sources ,275, 799 (2015).
+14. C. Mao, R. E. Ruther, J. Li, Z. Du, and I. Belharouak, Electrochem. Commun. ,97,
+37 (2018).
+15. T. R. Tanim et al., J. Electrochem. Soc. ,166, A1926 (2019).
+16. S. S. Zhang, InfoMat. ,2(2020).
+17. X. G. Yang, T. Liu, Y. Gao, S. Ge, Y. Leng, D. Wang, and C. Y. Wang, Joule ,3,
+3002 (2019).
+18. Z. Du, D. L. Wood, and I. Belharouak, Electrochem. Commun. ,103, 109 (2019).
+19. H. B. Han et al., J. Power Sources ,196, 3623 (2011).
+20. L. Li, S. Zhou, H. Han, H. Li, J. Nie, M. Armand, Z. Zhou, and X. Huang,
+J. Electrochem. Soc. ,158, A74 (2011).
+21. L. Zhang, L. Chai, L. Zhang, M. Shen, X. Zhang, V. S. Battaglia, T. Stephenson,
+and H. Zheng, Electrochim. Acta ,127, 39 (2014).
+22. K. Park, S. Yu, C. Lee, and H. Lee, J. Power Sources ,296, 197 (2015).
+23. M. C. Smart, B. V. Ratnakumar, and S. Surampudi, J. Electrochem. Soc. ,146, 486
+(1999).
+24. X. Ma, R. S. Arumugam, L. Ma, E. Logan, E. Tonita, J. Xia, R. Petibon, S. Kohn,
+and J. R. Dahn, J. Electrochem. Soc. ,164, A3556 (2017).
+25. Q. Li, S. Jiao, L. Luo, M. S. Ding, J. Zheng, S. S. Cartmell, C. M. Wang, K. Xu,
+J. G. Zhang, and W. Xu, ACS Appl. Mater. Interfaces ,9, 18826 (2017).
+26. E. R. Logan, E. M. Tonita, K. L. Gering, J. Li, X. Ma, L. Y. Beaulieu, and
+J. R. Dahn, J. Electrochem. Soc. ,165, A21 (2018).
+27. K. Xu, Chem. Rev. ,104, 4303 (2004).
+28. S. S. Zhang, D. Foster, and J. Read, J. Power Sources ,188, 532 (2009).
+29. Y. Yamada, K. Furukawa, K. Sodeyama, K. Kikuchi, M. Yaegashi, Y. Tateyama,
+and A. Yamada, J. Amer. Chem. Soc. ,136, 5039 (2014).
+Figure 8. Capacity retention of Li-ion cells in 10C-charging cycling test,
+which was determined at 0.1C between 3.0 V and 4.2 V after every 10 fast-charge cycles by charging at 10C to 4.0 V for 6 min and discharging at 0.5Cto 3.0 V. Before 10C-charging cycling test, the cells were cycled at 0.1C for
+2 cycles and at 0.5C for 5 cycles, as indicated by the shade region.Journal of The Electrochemical Society , 2020 167060527

@@ -1,0 +1,951 @@
+Salt formation to improve drug solubility☆
+Abu T.M. Serajuddin⁎
+Science, Technology and Outsourcing Section, Novartis Pharmaceuticals Corporation, One Health Plaza, East Hanover, NJ 07936, USA
+Received 23 April 2007; accepted 10 May 2007
+Available online 29 May 2007
+Abstract
+Salt formation is the most common and effective method of increasing solubility and dissolution rates of acidic and basic drugs. In this article,
+physicochemical principles of salt solubility are presented, with special reference to the influence of pH –solubility profiles of acidic and basic
+drugs on salt formation and dissolution. Non-ideality of salt solubility due to self-association in solution is also discussed. Whether certain aci dic
+or basic drugs would form salts and, if salts are formed, how easily they would dissociate back into their free acid or base forms depend oninterrelationships of several factors, such as S
+0(intrinsic solubility), pH, p Ka,Ksp(solubility product) and pH max(pH of maximum solubility). The
+interrelationships of these factors are elaborated and their influence on salt screening and the selection of optimal salt forms for development are
+discussed. Factors influencing salt dissolution under various pH conditions, and especially in reactive media and in presence of excess commonions, are discussed, with practical reference to the development of solid dosage forms.
+© 2007 Elsevier B.V . All rights reserved.
+Keywords: Salt; solubility; pH –solubility profile; Common-ion effect; Self-association; Dissolution rate; Salt selection; Counterion; Microenvironmental pH
+Contents
+1. Introduction .............................................................. 6 0 4
+2. Principles of salt formation and salt solubility ............................................ 6 0 4
+2.1. pH –solubility interrelationship of free base and its salt .................................... 6 0 4
+2.2. pH –solubility interrelationship of free acid and its salt .................................... 6 0 5
+2.3. Effect of counterion on salt solubility ............................................. 6 0 6
+2.4. Effects of solubility, p KaandKspon pH max.......................................... 6 0 6
+2.5. Deviation of pH –solubility interrelationship from ideality .................................. 6 0 7
+2.6. Structure –solubility relationships ............................................... 6 0 8
+2.7. Effect of organic solvent on salt solubility .......................................... 6 0 9
+3. Principles of salt dissolution ..................................................... 6 0 9
+3.1. General solubility –dissolution rate relationships ....................................... 6 0 9
+3.2. Dissolution in reactive media ................................................. 6 1 0
+3.3. Common-ion effect on dissolution of salts .......................................... 6 1 1
+4. Solubility considerations in salt screening .............................................. 6 1 1
+4.1. Identification of chemical form ................................................ 6 1 2
+4.2. Determination of salt solubility ................................................ 6 1 3
+4.3. Recent trends in salt forms .................................................. 6 1 3
+Advanced Drug Delivery Reviews 59 (2007) 603 –616
+www.elsevier.com/locate/addr
+☆This review is part of the Advanced Drug Delivery Reviews theme issue on “Drug solubility: How to measure it, how to improve it ”.
+⁎Tel.: +1 862 778 3995; fax: +1 973 781 7329.
+E-mail address: abu.serajuddin@novartis.com .
+0169-409X/$ - see front matter © 2007 Elsevier B.V. All rights reserved.
+doi:10.1016/j.addr.2007.05.010
+5. Practical considerations of salt solubility in dosage form design ................................... 6 1 4
+5.1. Liquid formulations ...................................................... 6 1 4
+5.2. Microenvironmental pH of salts in solid dosage forms .................................... 6 1 4
+6. Conclusions and outlook ....................................................... 6 1 4
+References ................................................................. 6 1 5
+1. Introduction
+Salts of acidic and basic drugs have, in general, higher solu-
+bilities than their corresponding acid or base forms. Salt formationto increase aqueous solubility is the most preferred approach forthe development of liquid formulations for parenteral adminis-tration [1]. For solid dosage forms, Nelson [2,3] demonstrated as
+early as in 1950s that dissolution rates of salt forms of several
+weakly acidic compounds under gastrointestinal (GI) pH con-
+ditions were much higher than those of their respective free acidforms. He attributed the higher dissolution rate of a salt to itshigher solubility (relative to the free acid form) in the aqueousdiffusion layer surrounding the solid. Pronounced differenceswere observed in rates and extents of absorption of novobiocin [4]
+and tolbutamide [5]as compared to their respective sodium salts.
+Monkhouse and coworkers [6,7] reviewed physicochemical and
+biopharmaceutical advantages of salts over their free acid or base
+forms. The interest in salt formation has grown greatly over thepast half a century and, in recent years, it has become the mostcommonly applied technique of increasing solubility and dis-solution rate in drug product development.
+The primary reason for the increased interest in salt formation
+is that with the progress in medicinal chemistry and, especiallydue to the recent introduction of combinatorial chemistry and
+high-throughput screening in identifying new chemical entities
+(NCE) [8,9], the solubility of new drug molecules has decreased
+sharply [10]. While a value of less than 20 μg/mL for the solu-
+bility of a NCE was practically unheard of until the 1980s, thesituation has changed so much that in the present day drugcandidates with intrinsic solubilities (solubility of neutral orunionized form) of less than 1 μg/mL are very common [11].
+Lipinski [12]reported that 31.2% of a group of 2246 compounds
+synthesized in academic laboratories between 1987 and 1994 had
+solubility equal to or less than 20 μg/mL. According to the recent
+experience of the present author, approximately one-third of newcompounds synthesized in medicinal chemistry laboratories havean aqueous solubility less than 10 μg/mL, another one-third have
+a solubility from 10 to 100 μg/mL, and the solubility of the
+remaining third is N100μg/mL. With such a predominance of
+poorly water-soluble compounds, careful attention must be paid
+to identification and selection of optimal salt forms for de-
+velopment. In certain cases, salt formation may not be feasible dueto physical and chemical properties of NCEs. In other cases, eventhough salts can be synthesized, they may not serve the purpose ofenhancing dissolution rate and bioavailability. It is important thatthe reasons behind such situations are understood.
+Despite major advantages of the use of salts, only limited
+attention has been paid historically to the selection of optimal
+salt forms for pharmaceutical product development [6,13] .A tthe beginning of drug development programs, salts were often
+selected based on ease of synthesis, ease of crystallization, costof raw material, etc., and no systematic studies to evaluate their
+physicochemical properties, such as physical and chemicalstability, processability into dosage forms, solubility and dis-solution rate at different pH conditions, etc., were conducted. If
+a salt was later found to be suboptimal for the desired formu-lation or if problems developed, it was often difficult to change
+the salt form without delaying the drug development program,
+since it required repeating most of the biological, toxicological,formulation and stability tests that had already been performed[14]. For most practical purposes, identification and selection of
+salt forms of NCEs still remain a trial and error process.
+One major objective of the present article is to review the basic
+principles of salt formation and how salts influence solubility anddissolution rate in a comprehensive manner, such that they can be
+easily applied to the development of drug substances as well as
+dosage forms. Efforts will be made to indicate the application ofsuch principles in screening various salt candidates for a NCE,identification of optimal salt form, and ultimately formulation ofdosage forms using the selected salt. Wherever possible, advan-tages and disadvantages of salt forms relative to their respectivefree acid or base forms will be presented.
+One particular issue with the use of salts in drug development
+is that, while salts are usually prepared from organic solvents,
+they are destined to encounter aqueous environment (water,humidity) during dosage form development and, in case of anorally administered tablet or capsule, at the time of dissolution inGI fluid. Therefore, a perfectly good salt isolated from an or-ganic solvent may not behave well in an aqueous environmentdue to low solubility, conversion to free acid or base forms, poorstability, etc., thus limiting its use in dosage forms.
+2. Principles of salt formation and salt solubility
+The aqueous solubility of an acidic or basic drug as a function
+of pH dictates whether the compound will form suitable salts ornot and, if salts are formed, what some of their physicochemicalproperties might be [15].p H–solubility interrelationships also
+dictate what counterions would be necessary to form salts, how
+easily the salts may dissociate into their free acid or base forms,
+what their dissolution behavior would be under different GI pHconditions, and whether solubility and dissolution rate of saltswould be influenced by common ions [15,16] .
+2.1. pH –solubility interrelationship of free base and its salt
+Kramer and Flynn [17]demonstrated that the pH –
+solubility
+profile of a basic drug may be expressed by two independent604 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616
+curves, one where the free base is the saturation or equilibrium
+species and the other where the salt is the equilibrium species.Essentially, the following equilibrium exists when a basic com-pound or its salt is dissolved in water:
+BH
+þþH2OfKaBþH3Oþð1Þ
+or
+Ka¼B½/C138H3Oþ½/C138
+BHþ½/C138ð2Þ
+where BH+and B represent, respectively, protonated (salt) and
+free base forms of the compound. When the aqueous medium at
+a given pH is saturated with the free base, the total solubility(S
+T) at that pH may be expressed as follows:
+ST;base pH NpHmax ðÞ ¼ B½/C138sþBHþ½/C138 ¼ B½/C138s1þH3Oþ
+Ka/C18/C19
+¼B½/C138s1þ10pKa/C0pH/C0/C1
+ð3Þ
+where the subscript “s”represents the saturation species. On the
+other hand, when the salt is the saturation species, the
+equilibrium solubility at a particular pH may be expressed by:
+ST;salt pH bpHmax ðÞ ¼ BHþ½/C138sþB½/C138 ¼ BHþ½/C138s1þKa
+H3Oþ/C18/C19
+¼BHþ½/C138s1þ10pH/C0pKa/C0/C1
+ð4Þ
+The two independent curves mentioned above may be
+obtained by varying hydroge n ion concentrations (or pH)
+in Eqs. (3) and (4), and the point where the curves intersectis called pH
+max, the pH of maximum solubility. This is
+shown schematically in Fig. 1 , where the solubility profile at
+a pH higher than the pH maxis represented by Eq. (3), while
+Eq. (4) represents the solubility profile below pH max.I f
+the solid phase that is in equilibrium with a solution is ana-lyzed, it would be the free base at pH NpH
+maxand the salt
+at pH bpHmax.O n l ya tp H max, which theoretically representsonly one point, can both the free base and salt coexist as solids.
+If the pH of a saturated solution with excess solid free base islowered from above the pH
+maxto below the pH max, the solid
+phase will convert to the salt, and it is important to note herethat the pH will not drop below pH
+maxuntil enough acid is
+added to convert the entire excess free solid base into salt. Ther e v e r s ei st r u ef o rt h ec o n v e r s i o no fas a l tt ot h ef r e eb a s e ;n o
+free base will precipitate out until the pH is raised above the
+pH
+max.
+There are numerous reports in the literature confirming
+interrelationships of solubilit ies of bases and their salt forms
+as per the schematics in Fig. 1 [17,18 –23]. An example of
+typical pH –solubility profiles is given in Fig. 2 ,w h e r es o l u -
+bilities of haloperidol and its methanesulfonate (mesylate),hydrochloride and phosphate salts as a function of pH are
+shown [24].
+2.2. pH –solubility interrelationship of free acid and its salt
+Fig. 3 shows a schematic diagram for the pH –solubility
+interrelationship of a free acid and its salt form. The free acidwould be the equilibrium species at a pH below pH
+max, and it
+would convert to a salt only if it is equilibrated with a solution at
+a pH above pH maxby adding a sufficient quantity of an alkali or
+Fig. 1. Schematic representation of the pH –solubility profile of a basic drug
+indicating that the solubilities may be expressed by two independent curves and
+that the point where two curves meet is the pH max(reproduced from Ref. [15]
+with permission).
+Fig. 2. pH –solubility profiles of haloperidol determined by using methane-
+sulfonic (mesylic) ( □), hydrochloric ( ○) and phosphoric ( ▵) acids (reproduced
+from Ref. [24] with permission).
+Fig. 3. Schematic representation of the pH –solubility profile of an acidic drug
+indicating that the solubility may be expressed by two independent curves and
+that the point where the two curves meet is the pH max(reproduced from Ref. [15]
+with permission).605 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616
+organic counterion. The relevant equations below and above
+pHmaxare given below [25]:
+ST;acid pH bpHmax ðÞ ¼ AH½/C138sþA/C0½/C138 ¼ AH½/C138s1þKa
+H3Oþ½/C138/C18/C19
+¼AH½/C138s1þ10pH/C0pKa/C0/C1
+ð5Þ
+ST;salt pH NpHmax ðÞ ¼ A/C0½/C138sþAH½/C138 ¼ A/C0½/C138s1þH3O/C0½/C138
+Ka/C18/C19
+¼A/C0½/C138s1þ10pKa/C0pH/C0/C1
+ð6Þ
+As indicated in Fig. 3 , the solid phase in equilibrium with a
+saturated solution at pH bpHmaxis the free acid and the solid
+phase at pH NpHmaxis the salt; only at pH max, both forms coexist.
+Interconversion from the salt to the free acid form or vice versa
+may occur if the pH shifts from one side of the pH maxto the
+other. There are numerous reports in the literature indicating thatEqs. (5) and (6) are, in general, followed for solubilities of freeacids and their salts, respectively [22,23,26 –29]. In all cases, salts
+had higher solubilities than their corresponding free acids,although solubilities of different salt forms of a particular acidcould vary.
+2.3. Effect of counterion on salt solubility
+Salt-forming agents used to prepare salts, such as acids to
+form salts of basic drugs and bases to form salts of acidic drugs,exert influences on salt solubility by exerting common-ioneffects in solution. This may be seen in Fig. 2 , where solubilities
+of methanesulfonate, hydrochloride and phosphate salts of
+haloperidol decreased gradually at pH below 2.5. This is due to
+the common-ion effect since the acids used to lower pHgenerated excess counterions.
+The common-ion effect may be explained by the following
+equilibrium that exists below pH
+maxfor the salt of a basic drug:
+BHþX/C0ðÞsolidfBHþ½/C138sþX/C0½/C138 ð 7Þ
+where (BH+X−)soliddenotes undissolved solid salt that is in
+equilibrium with solution, [BH+]sis the salt solubility, and [X−]
+is the counterion concentration. The apparent solubility product
+(Ksp′) can be derived from Eq. (7) as follows:
+KVsp¼BHþ½/C138sX/C0½/C138 ð 8Þ
+In the absence of excess counterion, [BH+]s=[ X−], and there-
+fore, solubility =ﬃﬃﬃﬃﬃﬃﬃ
+KVspp
+. Under such a condition, the solubility of a
+salt remains unchanged as seen in the flat region of salt solubility in
+Fig. 2 . On the other hand, if a significant amount of excess
+counterion is used either to lower pH or as a formulation adjuvantin dosage form ( e.g., in adjusting ionic strength, tonicity, etc.), a
+major decrease in solubility may be observed, according to:
+BH
+þ½/C138s¼Ksp=X/C0½/C138 ð 9ÞStreng et al. [30]studied the combined effect of the addition
+of NaCl and HCl on aqueous solubility of the HCl salt of a basicdrug; the solubility in the relatively flat region of the pH –
+solubility profile (pH 3 to 6) decreased by a factor of 3 when0.05 M NaCl was added to the solution, while at pH below 3 thesolubility further decreased due to the effect of Cl
+−ion as-
+sociated with HCl added to adjust pH. Similarly, in developing aliquid formulation for the sodium salt of an acidic drug,
+Serajuddin et al. [31] observed a decrease in solubility from
+7.8 mg/mL to 1.1 mg/mL with the addition of 0.1 M NaCl toadjust the ionic strength of solution. The common-ion effectalso has a major influence on solubility and dissolution rates ofsalts in the GI tract, where the solubility of HCl salts areparticularly sensitive to the presence of chloride ion [24].
+The overall impact of counterions on salt solubility depends
+on the magnitude of K
+spvalue. According to Eq. (9), for an
+equal change in [X−], the common-ion effect will be less
+pronounced in a salt of higher Ksp(i.e.higher solubility) than in
+a salt with lower Ksp(i.e.lower solubility). For example, the
+aqueous solubility of tiaramide HCl at 37 °C remainedpractically constant around 200 mg/mL ( ∼0.5 M) during the
+lowering of pH from 4.0 to 1.6 by the addition of HCl, since, ascompared to the drug concentration, changes in the chloride ionconcentration during the pH ad justment were negligible.
+Further, the solubility of tiaramide HCl decreased by just 25%
+to∼150 mg/mL at pH 1. In contrast, there are numerous reports
+in the literature indicating drastic common-ion effects on saltshaving relatively low aqueous solubilities [18,21] ; three such
+examples demonstrating major impacts of maleate and chlorideions on solubilities of a maleate salt [32]and two hydrochloride
+salts [33,34] , respectively, at low pH are shown in Fig. 4 . Since,
+as mentioned earlier, most compounds currently synthesized in
+drug discovery laboratories have poor aqueous solubilities and,
+as a consequence, their salt forms are also found to haverelatively low aqueous solubilities, an investigation of potentialimpacts of common ions is critically important in salt selectionand during dosage form development.
+2.4. Effects of solubility, pK
+aand K spon pH max
+The concept of pH maxis an important one in the physical
+chemistry of salts. It is apparent from Figs. 1 and 3 that pH max
+plays a major role in determining whether a salt would be
+formed or not, and, in case it is formed, whether it would remain‘as is’or would convert to the corresponding free acid or base
+form. As mentioned previously, it is only at the pH
+maxthat both
+forms could coexist. Therefore, at the pH max,both Eqs. (3) and
+(4) can be valid for the solubility of a basic drug and, similarly,
+both Eqs. (5) and (6) can be valid for the solubility of an acidic
+drug. Bogardus and Blackwood [18] proposed that, for a basic
+drug, the saturation solubilities of free base and its salt formmay be set equal at pH
+max, and solving the relevant equations
+for pH max, they derived the following relationship:
+pHmax ¼pKaþlogB½/C138sﬃﬃﬃﬃﬃﬃﬃKspp ð10Þ606 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616
+Pudipeddi et al. [16] depicted the influence of S0(or [B] s),
+pKaandKspon pH max, according to Eq. (10), by using Fig. 5 ,
+where:
+a) an increase in p Kaby one unit increases the pH maxby one
+unit;
+b) an increase in intrinsic solubility, S0, of the base by one order
+of magnitude increases pH maxby one unit; and
+c) a decrease in salt solubility ( Ksp) by one order of magnitude
+increases pH maxby one unit.It is evident from Fig. 5 that a stronger basicity (higher p Ka), a
+higher intrinsic solubility and a lower salt solubility will favor saltformation for a basic drug by increasing pH
+max. Analogous
+relationships may also be derived for the salt formation of anacidic drug where an increase in S
+0and decreases in p Kaand salt
+solubility will decrease pH maxand, therefore, favor salt formation.
+2.5. Deviation of pH –solubility interrelationship from ideality
+Organic compounds often undergo self-association in solu-
+tion because of their amphiphilic nature [35,36] . Indeed, bile
+salts are great examples of how organic compounds exhibitsurface activity and undergo self-association in aqueous solu-tions because of their amphiphilic properties [37]. It has been
+reported that salt forms of many drug molecules undergo similaraggregation in solution [38–41]. Because of self-aggregation,
+activities of saturated solutions of many salts and even non-salts
+are lower than their measured concentrations in solution, re-sulting in non-ideal pH –solubility behavior. An example of
+Fig. 5. Effects of (a) p Ka, (b)S0and (c) Kspon pH max(reproduced from Ref. [16]
+with permission).
+Fig. 4. Typical pH –solubility profiles of poorly water-soluble basic drugs:
+(a) the solubility profile of a compound with intrinsic solubility ( S0)o f2 μg/mL
+and a p Kaof 6.3, for which a pH maxof∼3.4 and a common-ion effect below
+pHmaxwere observed when the pH was lowered using maleic acid (reproduced
+with permission from Ref. [32]); (b) solubility profile of a compound with S0of
+3.4μg/mL and p Kaof 5.7, for which pH maxof 3.2 and common-ion effect below
+pHmaxwere observed when the pH was lowered using HCl; and (c) the solubility
+profile of a base having S0ofb0.0001 μg/mL (below detection limit) and
+estimated p Kain the range of 5.5 to 6.0, for which the pH was adjusted by HCl
+and the hydrochloride salt did not have acceptable properties for further
+development due to low pH max(∼1.5), low salt solubility (0.1 mg/mL at pH max)
+and strong common-ion effect (reproduced with permission from Ref. [34]).607 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616
+such non-ideality is shown in Fig. 6 , in which the saturation
+solubility of papaverine hydrochloride at or below pH max
+exhibits higher values than the theoretical profile. There are alsonumerous examples where metastable, supersaturated solutions
+are formed at or near pH
+max[13,19 –22]. Supersaturated solu-
+tions are formed more often when free base or free acid is usedas the starting material in the phase solubility study due to‘kinetic barriers ’in the transformation of free species to the salt
+form. Such kinetic barriers may also be present in the con-version of salts to free species, but they are relatively lesspronounced. Serajuddin and Mufson [20] reported that the
+solubility of papaverine free base at 37 °C increased gradually
+when the pH was decreased by adding HCl to a suspension until
+the pH reached 4. Then, at an almost constant pH of 4±0.1, thesolubility increased from b10 mg/mL to N120 mg/mL; the
+solubility kept on increasing with the addition of HCl as long assolid base was present to dissolve into solution. Although it wasknown that the aqueous solubility of papaverine hydrochloridewas only 40 mg/mL, there was no sign of precipitation of thesupersaturated solution to the salt from even at a concentration
+above 120 mg/mL, and it was only after nucleation of the
+supersaturated solution by adding a few crystals of papaverineHCl that the precipitation of the salt ensued and the solubilitydropped to the level of the salt form. With a similar addition ofHCl to a phenazopyridine aqueous suspension, the solubility ofthe free base at pH
+maxwas observed to reach at least three times
+higher than that of phenazopyridine HCl before precipitation ofthe salt form ensued [21,22] . Such a supersaturation and the
+deviation from the ideal pH –solubility relationship were
+attributed to self-association of drug in solution.
+The aggregation of drug in solution does not occur only at the
+pH
+max. Ledwidge and Corrigan [22] demonstrated that salts of
+both basic and acidic drugs may self-associate and exhibitsurface activity at a wide range of pH. For hydrochloride salts,the addition of an excess of chloride ion during the pH ad-justment showed a decrease in apparent K
+spvalues, which was
+attributed to a decrease in self-association and the consequentincrease in activity coefficients of salts in solution [18,21,22] .I n
+other words, solubilities of HCl salts decreased not only dueto common-ion effect, but also due to salting out effects thatdecreased self-association [42].
+Bergstrom et al. [43]reported that experimentally determined
+solubility profiles of 25 amine drugs differed substantially fromtheoretical pH –solubility profiles generated by using the
+Henderson –Hasselbach (HH) equation. The HH equation used
+is essentially the same as Eq. (3) described earlier for the pH –
+solubility profile of a base. This equation would not describe thesolubility of a salt form and, therefore, a deviation in solubilityprofile at pH bpH
+maxwas expected. Some of the deviations
+observed at pH NpHmaxcould be due to self-association of
+dissolved species, especially at or near pH max. The accuracy of a
+theoretical pH –solubility profile also depends on accuracies of
+intrinsic solubility and p Kavalues used in Eq. (3). The work of
+Bergstrom et al. [43] highlights the importance of accurate S0
+and p Kavalues; otherwise, the theoretical profiles generated may
+fail to appropriately predict the experimental behavior.
+2.6. Structure –solubility relationships
+As shown earlier in Fig. 2 , aqueous solubilities of halo-
+peridol salts differed depending on salt-forming agents used.
+There are numerous other reports in the literature presenting
+such results for both acidic and basic drugs [25,30,44 –48]. For
+example, Streng et al. [30] reported that solubilities of ter-
+fenadine salts formed with phosphoric acid, hydrochloric acid,methanesulfonic acid and lactic acid showed up to 10-folddifferences, ranging from 0.5 mg/mL to 5 mg/mL. It may benoted that acidities and structures of acids used to form the saltsin this study differed greatly. On the other hand, Serajuddin [33]
+reported for a basic drug, avitriptan, that solubilities of salts
+could be similar if structurally similar acids are used ( Table 1 ).
+Although avitriptan is a dibasic compound with p K
+avalues of
+8.0 and 3.6 [15], it formed mono-salts with all acids tested,
+except for HCl, which was also able to form a dihydrochloridesalt. The solubility differed significantly only for the hydro-chloride salts. The results obtained by O'Connor and Corrigan[29] for diclofenac salts with a series of structurally similar
+amines, however, differed from the observation of Serajuddin
+[33]that similar counterions might provide similar solubilities;
+their values differed by a factor as much as N100.
+Anderson and Flora [13] indicated that no predictive
+structure –solubility relationships for pharmaceutical salts have
+yet been established. They, however, suggested that for
+Table 1
+Aqueous solubility of mono-salts of avitriptan containing various counterions
+Acid used p Kaof acid Solubility (mg/mL at 25 °C)
+HCl −6.1 3.4 (9.0)a
+Methanesulfonic acid −1.2 16.3
+Tartaric acid 3.0, 4.4 14.7Lactic acid 3.9 15.2
+Succinic acid 4.2, 5.6 16.1
+Acetic acid 4.8 16.5
+aValue in parentheses is for the dihydrochloride salt.
+Fig. 6. pH –solubility profile of papaverine hyrochloride determined by using HCl
+or NaOH, as necessary, indicating supersaturation around pH maxand common-ion
+effect at low pH. The broken line shows the theoretical solubility profile determinedbased on S
+0and p Ka, and the positive deviation of experimental profile indicates
+self-association (reproduced from Ref. [19]with permission).608 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616
+understanding the effect of a series of salt-forming counterions
+on aqueous solubility, contributions of the counterions to crystallattice energies and solvation energies should be considered. Indissolving a salt in water, the molar free energy of solution,▵G
+soln, may be represented by
+DGsoln¼DGcation þDGanion/C0DGlattice ð11Þ
+where▵Gcation and▵Ganionare molar free energies of hydration
+of the salt cationic and anionic species, respectively, and ▵Glattice
+is the crystal lattice free energy. Thus, the overall effect of
+counterions on salt solubility will depend on whether hydrationenergies or lattice energies are most sensitive to changes in saltstructure. By analyzing data for alkali and alkaline earth metalsalts of several carboxylic acids, the authors suggested that a
+quantitative trend exists where the solubility increases with an
+increase in anion or cation charge and decreases with an increasein ionic radius. A general trend was also observed where solubilityof various ammonium salts of an acidic drug, flurbiprofen,increased with a decrease in melting point, indicating that crystallattice energy plays an important role in salt solubility.
+Several other investigations also attempted to establish
+relationships between salt forms and their aqueous solubilities
+[28,29,44 –46]. However, no general predictive relationships
+could be obtained. For example, it was reported that solubilitiesof diclofenac salts with several structurally related primaryamines varied by a factor of as much as 100, and they did notshow dependence on any one parameter, but on a combinationof factors like salt crystal lattice and pH of saturated saltsolution [29].
+2.7. Effect of organic solvent on salt solubility
+The pH –solubility principles described in this section are
+applicable to aqueous solutions. However, as reported byWermuth and Stahl [49], pharmaceutical salts are usually
+synthesized either from organic solvents or from organic –water
+cosolvents. No systematic studies on the solubility of acidic andbasic drugs in such solvents as a function of added counterions toform salts have been reported in the literature.
+Organic solvents are used not only in the preparation of salts;
+they are also used in parenteral and other liquid dosage forms.Organic solvents may influence the solubility of a drug candidateby (a) increasing solubility of unionized species ( S
+0), (b) de-
+creasing its protonation or ionization, and (c) decreasing solubilityof the salt form [15]. Thus, as reported by Kramer and Flynn [17],
+an increase in S
+0in an organic cosolvent will increase pH maxfor a
+basic drug, thus favoring salt formation. This is, of course,
+assuming that the p Kavalue of the compound would remain
+unchanged. However, the presence of organic solvents mayadversely affect drug ionization by suppressing the dielectricconstant [50]. For example, Albert and Serjeant [51]reported that
+the p K
+aof an acid increased by ∼1 and that of a base decreased by
+∼0.5 in a 60:40 methanol –water mixture. As a consequence, any
+positive influence of organic solvents on salt formation may partlyor fully be negated by the decreased ionization. The decreased salt
+solubility in the presence of organic solvents may influence drugproduct development in two different ways: (a) it favors pre-
+cipitation and crystallization of salts, when suitable organic sol-vents with low dielectric constants are used [52], and, on the other
+hand, (b) a lower solubility may not be desirable in the devel-opment of liquid formulations.
+3. Principles of salt dissolution
+The dissolution is the process by which a solid dissolves in a
+liquid, and the rate at which the dissolution takes place isreferred to as the dissolution rate. There is, however, an im-portant distinction between dissolution and solubility; the latterimplies that the process of dissolution has been complete andthe solution is saturated.
+3.1. General solubility –dissolution rate relationships
+Theories of salt dissolution have been reported in the
+literature [16,26] . The relationship between dissolution rate ( J)
+and solubility ( C
+s) may be expressed by the Noyes –Whitney
+equation [53]:
+J¼KA C s/C0C ðÞ ð 12Þ
+where Kis a constant, Ais the surface area of the dissolving
+solid, and Cis the concentration in the dissolution medium. Eq.
+(12) may be modified according to the Nernst –Brunner
+diffusion layer model [54], which implies that the outermost
+layer of the solid drug dissolves instantly into a thin film ofsolvent to form a saturated solution of concentration C
+s, and the
+transfer of the dissolved drug to the bulk solution occurs by
+diffusion of drug molecules through this layer. If the diffusion
+layer thickness may be denoted by hand the diffusion
+coefficient of the solute in this layer by D, then Kin Eq. (12)
+becomes equivalent to D/h, and the equation may then be
+rewritten as:
+J¼DA
+hCs/C0C ðÞ ð 13Þ
+For a constant surface area Aand under sink conditions
+(Cs≫C), Eq. (13) becomes:
+J¼DAC s
+hð14Þ
+or
+J
+ACs¼D
+hð15Þ
+where the left side of Eq. (15) may remain constant under a
+particular experimental condition, that is, when Dandhremain
+constant.
+Although according to Eq. (14), the dissolution rate is
+proportional to both solubility and surface area, the increase in
+Csis the more effective way of improving the dissolution rate of
+a solid dosage form. For example, if the particle size of a drugsubstance is lowered by a factor of 5, say, from 25 μmt o5 μm,609 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616
+the surface area Aincreases by 5 times and, consequently, the
+dissolution rate Jalso increases by a factor of 5. There is also a
+practical limit how much particle size reduction one canachieve; for solid powders, the lowest particle size that can beachieved by conventional milling is about 2 to 3 μm. On the
+other hand, the salt formation may be able to increase C
+s
+hundreds of times, and Jwould also increase by a similar factor.
+3.2. Dissolution in reactive media
+Eq. (13) functions well when the diffusion coefficient Ddoes
+not change significantly and the drug does not undergo changes,such as degradation, complexation, change in ionization due topH effect, etc.Bogardus and Blackwood [18] reported that
+dissolution rates of doxycycline hydrochloride at pH 4 and 7were significantly higher than those of the free base, although
+solubilities of both forms at these pH conditions were the same.
+Similarly, dissolution rates of sodium salicylate were found tobe higher than that of salicylic acid at all pH conditions studied(pH 1.1, 2.1 and 7.0) [26].
+Such differences in dissolution rates were attributed to
+differences existing between the bulk pH and the diffusion layerpH. Li et al. [23] studied dissolution rates of mesylate salt,
+hydrochloride salt and the free base forms of haloperidol at pH
+1, 2, 3, 5 and 7, and observed that the J/AC
+svalues of a salt did
+not remain constant as per Eq. (15) under all pH conditions. Thedissolution profiles for the mesylate salt are shown in Fig. 7 .
+Although the solubilities of the mesylate salt at pH 3 and 5 wereabout 1000 times higher than that at pH 7, the dissolution rateswere very similar. This was because the pH at the surface ofhaloperidol mesylate solid (pH
+h=0)w a s ∼3d u r i n gt h e
+dissolution in a pH 7 medium ( Fig. 8 ). Once the Csvalue of
+the mesylate salt at pH 3 was used, instead of the solubility
+under the bulk pH condition of 7, the J/ACsvalues under all pH
+conditions became similar. Unlike the mesylate salt, the surfacepH values (pH
+h=0) of the free base during dissolution at bulk
+pH of 1.1, 2.0, 3.0 and 5.0 were 1.1, 4.8, 5.9 and 7.0,respectively. Differences in C
+svalues under surface pH
+conditions are responsible for differences between dissolutionrates of salts and bases, where the rates are, in general, higher
+for the salts.Serajuddin and coworkers [26,55] developed a practical meth-
+od of estimating pH at the surface of a dissolving solid (pH
+h=0)
+and thereby predicting the dissolution rate in a reactive medium.They observed that the pH of a saturated solution of a drugsubstance (salt, acid, base) in a particular aqueous medium isequivalent to the surface pH (pH
+h=0) and that the solubility at this
+pH should be the one used in predicting dissolution rate.
+For haloperidol mesylate, the pH 7 dissolution medium is
+considered to be a reactive medium, since the salt is expected to
+convert to the free base at this pH. Similarly, for salts of acidicdrugs, an acidic dissolution medium would be considered re-active, since the salt would convert to the free acid form at such apH. An investigation of the dissolution of pharmaceutical salts atpH conditions of gastric (pH 1 –3) and intestinal (pH 5 –8) fluids is
+important for the purpose of in vitro –in vivo correlation of solid
+dosage forms, since there is a potential for conversion of salts to
+their respective free acid or base forms [10]. Four situations may
+arise due to possible conversion of salts to relatively less solublefree acid/base forms under GI pH conditions:
+1. The salt continues dissolving in the dissolution medium
+without any conversion to free form either because the drugconcentration is below the saturation limit or a supersatu-rated solution has been formed. This was possibly the case
+during the dissolution of haloperidol mesylate at pH 7
+(Fig. 7 ). There is, however, the potential that a precipitation
+of drug would occur if the dissolution is continued for aprolonged period of time or the dose is high.
+2. The drug concentration reaches saturation limit (or forms a
+transient supersaturation) after initial dissolution in the med-ium and the excess salt dissolving from the solid surfaceconverts to its free form and precipitates out in a finely divided
+state. This situation exists, for example, during the dissolution
+Fig. 7. Dissolution profiles of haloperidol mesylate salt at various pH-stat
+conditions from a constant surface area of 0.5 cm2at 200 rpm. The pH was
+adjusted either by HCl or NaOH (reproduced from Ref. [23] with permission).
+Fig. 8. Graphical representation of the buffering effect of haloperidol mesylate at
+the solid surface during dissolution at different bulk pH conditions. The pHvalues at h=0 were estimated from pH conditions of the media in equilibria with
+excess of solid. The dotted lines are schematic.610 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616
+of phenytoin sodium in an acidic medium. Phenytoin is an
+acidic compound with a p Kavalue of 8.4 and a solubility of
+only 35 to 40 μg/mL at 37 °C in the GI pH range of 1 to 7.4.
+Therefore, after oral intake of a dose of 100 to 300 mg, onlyabout 10 mg of drug dissolves in the GI fluid ( ∼250 mL) and
+the excess drug precipitates out in a finely divided state [56].
+The precipitates, however, redissolve rapidly and maintainsaturation in the GI fluid as the absorption continues [57].T h i s
+is a common situation during dissolution of salts of acidic
+drugs in gastric pH and salts of basic drug in intestinal pH,where the high surface areas of precipitates are responsible forrelatively higher dissolution rates as compared to that of dos-age forms containing free acid or base forms.
+3. The free acid or base may precipitate out at the surface of
+dissolving salt as an insoluble layer. However, as it was dem-onstrated for phenazopyridine hydrochloride at pH 5 and 7, the
+precipitated drug forms a loose and porous layer and the
+dissolution continues, although at a somewhat slower rate dueto the extra barrier to dissolution [21].
+4. In this situation, the precipitated acid or base forms an im-
+permeable layer at the surface of dissolving salt. Furtherdissolution is controlled by the solubility of the free from of thedrug rather than the salt. Although the salt may exist below thesurface layer, it is not available for dissolution. For this reason,
+it was concluded for a weakly basic drug that there was no
+advantage of using a salt form in an oral formulation, and thefree base was selected for further development [58].
+The above situations must carefully be considered in select-
+ing salt forms for development since they might have majorinfluence on both in vitro and in vivo performance of solid
+dosage forms.
+Although salts, in general, are expected to have higher dis-
+solution rates than free acid or base forms, there are situationswhere basic drugs may have higher dissolution rates undergastric pH conditions than that of salts. It has been reported thatphenazopyridine free base had a much higher dissolution rate atpH 1 (0.1 M HCl) than that of the hydrochloride salt. This isbecause the surface pH values of the base and the salt duringdissolution in 0.1 M HCl were 3.4 and 1.2, respectively, and the
+drug had a higher solubility at pH 3.4 than that at pH 1.2.
+Pharmaceutical salts are sometimes used to slow dissolution
+rates. For certain pharmaceutical uses, such as inhalation pro-ducts, parenteral depot systems, etc., drug substances are con-
+verted to relatively less soluble forms by salt formation with long-chain fatty acids like stearic acid, palmitic acid, etc.Jashnani et al.
+[59] reported that albuterol stearate dissolved at pH 7.4 much
+more slowly than the free base and other salt forms, with potential
+application in extending the duration of drug in lungs following
+aerosol delivery. Relatively slow-dissolving salts were also stud-ied for the development of slow-release oral dosage forms [60].I n
+identifying slow-dissolving salts, one needs to pay more attentionto the pH –solubility profile of the salt-forming agent than that of
+the drug candidate. Smith and Anderson [61] reported that the
+pH
+maxof a long-chain fatty acid, lauric acid, was around pH 7 and
+the acid was very insoluble at a low pH. Depending on S0and p Ka,
+other long-chain fatty acids might have similar and even higherpHmax. If a salt of a basic drug is prepared by using such an acid,
+the salt will dissociate to liberate insoluble free acid at the surfaceof the dissolving salt particle under physiological conditions,thereby retarding its dissolution rate.
+3.3. Common-ion effect on dissolution of salts
+It has been reported that dissolution rates of a hydrochloride
+salt decrease as the pH of an aqueous medium is lowered by
+adding HCl [21,23] or if NaCl is added to the medium [24].
+Similarly, the dissolution rate of a sodium salt decreases in thepresence of added NaCl in the medium [31]. Such decreases in
+dissolution rates are due to the common-ion effect. Asmentioned earlier (Section 2.3), the solubility of a salt decreasesif common ions, such as Cl
+−and Na+, are present, and since the
+dissolution rate is proportional to the solubility in the diffusion
+layer at the surface of the solid, any impact of common ion on
+saturation solubility would also influence dissolution rate.
+The chloride ion is also present in the intestinal fluid. Indeed,
+Dressman and Reppas [62]recommended that simulated intestinal
+fluids under fasted and fed conditions should, respectively, contain0.1 and 0.2 M chloride ion. Since the common-ion effect on thedissolution of a HCl salt may occur throughout the GI tract, the
+question arises: Will the chloride ion still exert a common-ion effect
+if a non-HCl salt is selected for development? Li et al. [24]ad-
+dressed this issue for mesylate a nd phosphate salts of haloperidol.
+They observed that a conversion from the non-HCl to the HCl saltform could still occur during dissolution if enough Cl
+−is present in
+the dissolution medium. This was due to the conversion of mesy-late and phosphate salts to the hydrochloride salt at the dissolvingsurface. The common-ion effect, however, depended on the kine-tics of the conversion of non-HCl salts to the HCl salt form.
+Although intrinsic dissolution rates of haloperidol mesylate and
+phosphate decreased in the presence of Cl
+−, they were still higher
+than that of the hydrochloride salt. The role of the non-HCl to HClsalt conversion kinetics was particularly evident during powderdissolution. Because of high surface area, powders of haloperidolmesylate dissolved completely in b5 min at pH 2 (0.01 M HCl
+containing 0.1 M NaCl) before its dissolution rate could beimpeded by the conversion to the HCl salt form. In two other cases
+where besylate (benzenesulfonate) and bisulfate (hydrogen sulfate)
+salts were used, it has been the experience of the present author thatthe salts did not convert to the hydrochloride forms during thedetermination of solubility and dissolution rate in 0.1 M NaCl.Rather, the amorphous gels with hi gh drug solubility and dis-
+solution rates were formed; however, one had to take precautionthat the gel formation did not retard disintegration of solid dosageforms. Thus, non-hydrochloride salt forms may have advantages
+over HCl salts in overcoming the common-ion effect. This was
+possibly the reason for 2.6 and 5 times higher bioavailability ofmesylate salts of two poorly water-soluble bases in dogs than thatof their corresponding HCl salt forms [63].
+4. Solubility considerations in salt screening
+The pH –solubility principles presented in this article (Sec-
+tion 2) may serve as a guide in selecting optimal salt forms for611 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616
+development. They are also helpful in determining solubilities
+of salts accurately during the evaluation of physicochemicalproperties of salts.
+4.1. Identification of chemical form
+High-throughput screening methods are now routinely
+applied to prepare potential salt forms of new drug candidates
+[64–67]. Essentially, in such a method, drug solutions in
+different solvents are prepared in 96-well plates using minutequantities of drugs, solutions of salt-forming agents (counter-ions) are then added to the wells and the contents of the wellsare observed for salt formation. In some cases the salt crys-tallization may be induced by changes in temperature, solventevaporation, etc.Any solids formed in the wells are analyzed by
+Raman spectroscopy, powder X-ray diffraction, etc.Although
+techniques are available for automated solvent dispensing and
+‘hit’analysis, the whole salt-screening process is not such a
+simple one. The number of wells used in any salt screeningcould be in the hundreds, crystals observed in many of the wellsmight not be salts but rather just the free drug or salt-formingagents, so any positive hits must be verified by preparing rela-tively larger quantities of salts and by subjecting them to avariety of tests to assess their suitability for further development.
+Serajuddin and Pudipeddi [15] suggested that the salt-
+screening process may be simplified and many unnecessaryattempts to prepare salts may be eliminated by applying the basicpH–solubility principles outlined earlier in the present article.
+They demonstrated that the presence of an ionizable moiety in anacidic drug and a protonatable moiety in a basic drug does notnecessarily mean that a salt would be formed. As shown in Eq. (4),a salt would be formed only if the pH of an aqueous solution (or
+suspension) of a basic drug is adjusted below its pH
+max,a n d ,a s
+per Eq. (6), the pH of an acidic drug must be adjusted above itspH
+maxto form a salt. From a pH –solubility relationship that may
+be generated either experimentally or theoretically and by havingan idea of pH
+maxfrom a limited experiment data, one may be able
+to ascertain which counterions could provide pH values inappropriate salt-forming ranges [15]; the counterions that would
+not be able to shift the pH accordingly should be eliminated from
+consideration in order to minimize the number of experiments
+(or wells in the high-throughput method). Even if salts could beformed with weaker counterions by using organic solvents, theymay not be suitable for development. In a salt-screening study fora very weakly basic compound [63], successful synthesis of seven
+salts, e.g., hydrochloride, sulfate, mesylate, succinate, tartrate,
+acetate, and phosphate, were initially reported, out of which onlytwo (hydrochloride and mesylate) were considered for further
+evaluation. If the pH –solubility profile and pH
+maxof the com-
+pound were determined, one could possibly find ap r i o r i that
+many of the counterions used would not form acceptable salts.This would save time and resources utilized in preparing andcharacterizing the undesirable salts. Similarly, using a multi-welltechnique, Bastin et al. [67] observed the formation of HCl,
+mesylate, citrate, tartrate and sulfate salt for a basic compoundwith a p K
+aof 5.3 and S0of 10μg/mL. The sulfate salt was selected
+for further development, with the mesylate salt serving as theback-up. Again, if one had considered the pH –solubility prin-
+ciples and determined the pH max, it would have been evident that
+only the relatively stronger acids, such as sulfuric acid, meth-anesulfonic acid, hydrochloric acid, etc., should have been used
+in the first place, and the weaker acids could have been eliminatedfrom consideration ap r i o r i .
+Shanker et al. [68]reported a method, which was later elabo-
+rated by Tong and Whitesell [69], for screening the potential for
+salt formation in aqueous media. In this method, small volumes of
+concentrated drug solutions are prepared by using differentcounterions and the solutions are then set aside for crystallizationof salts. Once crystals are formed, drug concentrations are mea-sured. For basic drugs, the chemical nature of counterions usedand their concentrations should be such that the pH values ofsolutions remain below pH
+max, since, according to Tong and
+Whitesell [69], it is only from solubility experiments below pH max
+that the solubility of a salt can be estimated. Similarly, pH values
+for solutions of acidic drugs are adjusted above their pH max.O n e
+must, however, be careful that supersaturated solutions may beformed at or near the pH
+max, and a lack of crystallization does not
+always mean that a salt would not be formed.
+The identification of a salt form for development becomes
+more complex when an acidic or basic drug has more than oneionizable or protonatable groups. Serajuddin and Pudipeddi [15]
+extended Eqs. (4) and (6) to cover situations where, respectively, a
+basic molecule may be protonated at multiple locations (poly-basic) and an acidic molecule may undergo ionization at multiplesites (polyprotic). Several other authors derived equations todescribe acid –base equilibria of polybasic and polyprotic com-
+pounds [70–72]. In a typical salt-screening study, attempts are
+made to prepare mono- and poly-salts of such compounds byadding stoichiometric quantities of counterions. However, two
+important questions that need to be addressed under such a
+situation are: Is the compound capable of forming both mono- andpoly-salts? If the synthesis of both forms is feasible, which oneis preferred for development? According to Serajuddin andPudipeddi [15], these questions may be answered by utilizing the
+pH–solubility interrelationship of the compound. They studied
+feasibility of salt formation for a basic drug, avitriptan, having p K
+a
+values of 8.0 and 3.6 and the S0of 0.006 mg/mL, and determined
+that the compound had two pH maxvalues, one at pH 5 and the
+other at pH ∼2. All salt-forming agents tested could lower pH
+of the saturated solution of avitriptan below 5, and only HCl couldlower pH below 2. Such information during the salt screening cansave attempts to prepare poly-salts by using relatively weakercounterions, and one can also predict that a di-salt may in casesbe weak and highly acidic ( e.g.the dihydrochloride salt of
+avitriptan).
+Having multiple sites for protonation or ionization in a mole-
+cule may also prevent salt formation. In one salt-screening study[73], extensive efforts to prepare salts for a basic drug with p K
+a
+values of approximately 8, 6 and 4 and the S0value of 0.002 mg/
+mL failed. Although it was assumed that the preparation of allmono-, di- and tri-salt forms of the compound could be possible, apH–solubility profile showed that the compound did not have
+well-separated pH
+max. As a result, the solubility kept on in-
+creasing with a decrease in pH, and Kspvalues for nucleation of612 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616
+any salt crystal were never reached. Also, any attempt to prepare a
+salt by crash precipitation led to amorphous forms only, with non-stoichiometric base-to-counterion ratios. During salt screening ofcompounds with multiple p K
+avalues that are relatively closer
+together, chances are that either poly-salts (satisfying all proto-nation or ionization) are formed or no salts are formed at all.
+4.2. Determination of salt solubility
+One of the important considerations, if not the most important
+one, in the selection of a salt form for development is its aqueoussolubility. However, Anderson and Flora [13] indicated that
+many of the salt solubility values reported in the literature couldbe in error due to conversion of salts to their respective free acidor base forms in aqueous media used. It could be possible that theexcess solids in equilibria with solutions were not salts; they
+were either free forms or mixtures of salts and free forms. This
+situation may be explained by using Figs. 1 and 3 ; if the pH shifts
+to the side of free acid or free base during the determination ofsalt solubility, the solubility would represent that of the free formonly at the equilibrium pH. For the salt of a basic drug, the shiftin pH occurs according to Eq. (1), which indicates that thedissolved salt reacts with water liberating free base and pro-ducing hydrogen ion. Thus, if the hydrogen ion concentration is
+not sufficient enough to maintain pH below pH
+max, the pH of
+solution will shift to a pH higher than pH max, where the free base
+will be the equilibrium species. The situation may be furtherillustrated with a simulated example of the salt of a basic drughaving the pH
+maxof 2, below which the maximum salt solubility
+of 1 mg/mL is attained, and the free base solubility of 1 μg/mL
+above pH 6. If one adds, say, 1 mg of the salt to 10 mL of water(pH∼6) to determine its saturation solubility, the solution may
+equilibrate somewhere around pH 5 and the solubility will be
+very low, which will represent the solubility of the free base atthat pH. If additional amounts of the salt are added to thesolution, the pH will decrease gradually since more and morehydrogen ions will be produced and, consequently, the solubilityof the compound will increase. This will continue until a highexcess of the salt is added, when the pH will drop below 2 and thesolubility of salt will be reached. If, on the other, water is added
+drop by drop to a mass of the solid salt, instead of adding the salt
+to water, a suspension of salt having pH bpH
+maxwill be pro-
+duced representing the solubility of the salt. Similar situationsalso exist for the salts of acidic drugs. Thus, the equilibrium pHand, therefore, the drug solubility may change depending on theamount of salt added and the extent of conversion of a salt to itsfree form. Such conversions of salts to their free forms could beone of the reasons for variable solubilities and pH values
+observed in aqueous media for different salt forms of acidic and
+basic drugs [28,45,67] . Wang et al. [74] reported that the solu-
+bility could also be affected by the conversion of a di-HCl salt toits mono-HCl form.
+4.3. Recent trends in salt forms
+Because of low aqueous solubilities of many basic drugs, pH –
+solubility profiles similar to those in Fig. 4 are very common,where the pH
+maxvalues are relatively low. As a result, most of the
+common carboxylic acids [75] do not usually form acceptable
+salts, and strong acids are needed to form salts with such drugs. Itwas, therefore, of interest to investigate what is the recent trend insalt forms approved by the US Food and Drug Administration(FDA). Table 2 gives the distribution of 120 salts approved by the
+FDA during the 12-year period from 1995 to 2006, where thehydrochloride salt is the predominant salt form among the basic
+drugs and the sodium salt is the predominant form for acidic
+drugs. While 30 years back [6]the mesylate salt was practically
+nonexistent, it now comprises 10% of all salts of basic drugsapproved during the past 12 years. It is also interesting to note that77% of the salts of basic drugs in Table 2 are prepared with
+relatively stronger counterions (hydrochloride, hydrobromide/bromide, sulfate/bisulfate and nitrate). It is expected that this trendin the use of relatively stronger counterions will continue in the
+future and we will see a greater percentage of non-hydrochloride
+salts used. Similarly, 14 out of 19 salts of acidic drugs in Table 2
+are prepared with strong alkalis such as NaOH and KOH, and thistrend is also expected to continue in the future.
+Table 2
+Salt forms of new chemical entities (NCEs) approved by the FDA from 1995 to
+2006a
+Salts of basic drugs Total number
+Hydrochloride 54
+Methanesulfonate (mesylate) 10Hydrobromide/bromide 8
+Acetate 5
+Fumarate 5Sulfate/bisulfate 3
+Succinate 3
+Citrate 2Phosphate 2Maleate 2
+Nitrate 2
+Tartrate 2Benzoate 1Carbonate 1
+Pamoate 1
+Total of all salts of basic drugs 101
+Salts of acidic drugs Total number
+Sodium 12
+Calcium 4Potassium 2
+Tromethamine 1
+Total of all salts of acidic drugs 19
+aSources: D.A. Hussar, New drugs of 1995, J. Am. Pharm. Assoc. 36 (1996)
+158–188; D.A. Hussar, New drugs of 1996, J. Am. Pharm. Assoc. 37 (1997)
+192–234; D.A. Hussar, New drugs of 1997, J. Am. Pharm. Assoc. 38 (1998)
+155–198; D.A. Hussar, New drugs of 1998, J. Am. Pharm. Assoc. 39 (1999)
+151–206; D.A. Hussar, New drugs of 1999, J. Am. Pharm. Assoc. 40 (2000)
+181–231; D.A. Hussar, New drugs of 2000, J. Am. Pharm. Assoc. 41 (2001)
+229–272; D.A. Hussar, New drugs of 2001, J. Am. Pharm. Assoc. 42 (2002)
+227–266; D.A. Hussar, New drugs of 2002, J. Am. Pharm. Assoc. 43 (2003)
+207–248; D.A. Hussar, New drugs of 2003, J. Am. Pharm. Assoc. 44 (2004)
+168–210; D.A. Hussar, New drugs of 2004, J. Am. Pharm. Assoc. 45 (2005)
+185–217; New drugs and biologic product approval, 2005, AJHP News,
+February 15, 2006 ( www.ashp.org ); New drugs and biologic product approval,
+2006, AJHP News, February 15, 2007 ( www.ashp.org ).613 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616
+5. Practical considerations of salt solubility in dosage form
+design
+The topic of how salts can be used advantageously in the
+development of pharmaceutical dosage forms has been review-ed elsewhere [76]and is beyond the scope of the present article.
+Here, only a few points regarding how the solubility prin-ciples described in the present article may be applied to develop
+solution formulations and in resolving stability issues with solid
+dosage forms are discussed.
+5.1. Liquid formulations
+Determination of pH –solubility profiles of NCEs with dif-
+ferent counterions provides information with respect to whatcounterion is best suited to optimize (often maximize) drug
+solubility in a liquid formulation. In selecting a salt form for
+development both as solid and liquid dosage forms, care should betaken to accommodate solubility needs of the liquid formulation.This is because a salt may have acceptable dissolution rate from asolid dosage form, but its solubility may not be adequate for theliquid formulation. Effects of counterions used to adjust tonicityor as buffering agents on drug solubility are also importantconsiderations. Marra-Feil and Anderson [77] reported that the
+addition of multiple counterions so as not to exceed the solubility
+product ( K
+sp) of a salt may sometimes provide higher solubility
+than the use of any single counterion. The use of cosolvent mayalso be helpful when the pH adjustment alone does not providesolubility, since the solvent may modify the solubility profile byincreasing the S
+0value. However, one should be careful that the
+overall solubility of the salt is not decreased due to the solventeffect. Many of the problems associated with liquid formulations
+are due to precipitation of free acid or base forms of drugs. If the
+pH of the solution is adjusted such that the solubility is no longercontrolled by the salt form, special attention must be paid tobuffering the system strong enough that there is no significantshift in pH. This is because the slopes of pH –solubility curves at
+pHNpH
+maxfor a basic drug and pH bpHmaxfor an acidic drug
+could be very steep and a small change in pH may have an adverseeffect on drug solubility [78].
+5.2. Microenvironmental pH of salts in solid dosage forms
+As mentioned earlier, high aqueous solubility in the diffusion
+layer at the dissolving surface is responsible for the highdissolution rate of a salt. The pH in this layer may be differentfrom that in the microenviroment of a solid dosage form, and, ifthe microenvironmental pH of a formulation is significantly
+different from that of a salt, a conversion from the salt to free acid
+or base may occur in the products in accordance with pH –
+solubility and pH
+maxprinciples described earlier. The conversion
+of ifetroban sodium to its free acid form decreased dissolutionrates of tablets during accelerated stability testing [79], and the
+conversion of the maleate salt of an experimental drug to freebase resulted in volatilization of the relatively lower-meltingbase and the consequent decrease in drug assay [32]. Therefore,
+in developing dosage forms of a salt, the potential for anyconversion to the free form needs to be considered and exci-
+pients should be selected such that no such conversion occurs. Ifnecessary, the microenvironmental pH should be adjusted [79].
+6. Conclusions and outlook
+Of approximately 300 NCEs approved by the FDA during the
+12-year period from 1995 to 2006 for marketing, 120 were in salt
+forms. Although the salt formation was sometimes utilized to
+crystallize and purify drug substances, most were prepared toimprove the solubility of drugs. Salts are often used to increasedrug solubility in parenteral and other liquid formulations. Saltformation is also the most common approach of increasingsolubility, dissolution rate and ultimately bioavailability ofpoorly water-soluble ionizable drugs in solid dosage forms. Inapplying the physicochemical principles of salt formation to
+enhance solubility and dissolution rate, care must be taken to
+consider and, if possible, avoid the conversion of salts to theirrespective free acid or base forms. These conversions may alsotake place during the determination of dissolution rates of salts inreactive media. Salts are also prone to common-ion effect thatmay lower solubility and dissolution rate, and they may undergoself-association to form supersaturated solutions. These factors,which can also occur in vivo , should be evaluated carefully
+during salt selection and dosage form development.
+Looking forward to the future, salts formation will remain the
+primary approach to improve solubility and dissolution rate ofpoorly water-soluble acidic and basic drugs. However, as thepotential drug candidates are becoming extremely water-insolu-ble, it might not be possible in many cases to form optimal salts.Careful analysis of the interrelationship of intrinsic solubility, p K
+a
+and possible salt forms will be necessary to minimize unsuc-
+cessful attempts to prepare salts. Stronger anions and cations will
+be commonly utilized to enable salt formation. Even when a salt isformed, it might not be able to enhance bioavailability of drugsadequately. As mentioned earlier in this article, salts may pre-cipitate out in the GI fluid after oral administration into their freeacid and base forms. For newer drugs, the precipitates may notredissolve rapidly due to their very low aqueous solubilities. Toovercome these limitations with salt formation and salt dis-
+solution, it is expected that alternative formulation approaches,
+such as solubilization, complexation, solid dispersion, lipid-baseddrug delivery systems, etc., to enhance bioavailability of poorly
+water-soluble will replace salt formation for many compounds.There is also an increased awareness of the effect of micro-environmental pH on the dissolution of salts from solid dosageforms. The pH-modifiers will be more commonly used in soliddosage forms to minimize conversion of salts to their respective
+free upon storage and also due to pH effects in the GI fluid.
+The situation will become even more complex in the de-
+velopment of solutions for parenteral administration. For a com-pound with the intrinsic solubility 1 μg/mL, even a 1000-fold
+increase in solubility by salt formation will give a concentrationonly of 1 mg/mL, which might not be adequate for the purpose ofdosage form development. In such a case, the salt formation maybe combined with another solubilization strategy to obtain ade-
+quate drug solubility. For example, Kim et al. [80]reported the614 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616
+increase in the solubility of ziprasodone mesylate by inclusion
+complexation with cyclodextrin sulfobutyl ether. The mesylatesalt of ziprasodone has an aqueous solubility of 0.89 mg/mL(pH 2.7) and was used in solid dosage forms; it was only bycyclodextrin complexation that the target concentration in solu-tion in the range of 20 –40 mg/mL for intramuscular admin-
+istration could be obtained. Similar strategy may also be appliedin solid dosage forms by adding suitable adjuvants to enhance
+dissolution rates of salts.
+References
+[1] S. Sweetana, M.J. Akers, Solubility principles and practices for parenteral
+dosage form development, PDA J. Pharm. Sci. Tech. 50 (1996) 330 –342.
+[2] E. Nelson, Solution rate of theophylline salts and effects from oral
+administration, J. Am. Pharm. Assoc. (Sci. Ed.) 46 (1957) 607 –614.
+[3] E. Nelson, Comparative dissolution rates of weak acids and their sodium
+salts, J. Am. Pharm. Assoc. (Sci. Ed.) 47 (1958) 297 –299.
+[4] S. Furesz, Blood levels following oral administration of different pre-
+parations of novobiocin, Antibiot. Chemother. 8 (1958) 446 –449.
+[5] E. Nelson, E.L. Knoechel, W.E. Hamlin, J.G. Wagner, Influence of
+absorption rate of tolbutamide on rate of decline of blood sugar levels innormal humans, J. Pharm. Sci. 51 (1962) 509 –514.
+[6] S.M. Berge, L.D. Bighley, D.C. Monkhouse, Pharmaceutical salts,
+J. Pharm. Sci. 66 (1977) 1 –19.
+[7] L.D. Bighley, S.M. Berge, D.C. Monkhouse, Salt forms of drugs and
+absorption, in: J. Swarbrick, J. Boylan (Eds.), Encyclopaedia of Pharmaceu-
+tical Technology, vol. 13, Dekker, New York, 1996, pp. 453 –499.
+[8] M. Rabinowitz, N. Shankley, The impact of combinatorial chemistry in
+drug discovery, in: C.G. Smith, J.J. O'Donnell (Eds.), The Process of NewDrug Discovery and Development, Informa, New York, 2006, pp. 56 –77.
+[9] C.A. Homon, R.M. Nelson, High-throughput screening: enabling and
+influencing the process of drug discovery, in: C.G. Smith, J.J. O'Donnell(Eds.), The Process of New Drug Discovery and Development, Informa,New York, 2006, pp. 79 –102.
+[10] C.A. Lipinski, F. Lombardo, B.W. Dominy, P.J. Feeny, Experimental and
+computational approaches to estimate solubility and permeability in drugdiscovery and development settings, Adv. Drug Deliv. Rev. (1997) 3 –25.
+[11] S. Li, H. He, L. Parthiban, H. Yin, A.T.M. Serajuddin, IV –IVC
+considerations in the development of immediate-release oral dosage
+form, J. Pharm. Sci. 94 (2005) 1396 –1417.
+[12] C.A. Lipinski, Solubility in water and DMSO: issues and potential
+solutions, in: R.T. Borchardt, E.H. Kerns, C.A. Lipinski, D.R. Thakker, B.
+Wang (Eds.), Pharmaceutical Profiling in Drug Discovery for LeadSelection, AAPS Press, Arlington, Virginia, 2004, pp. 93 –125.
+[13] B.D. Anderson, K.P. Flora, Preparation of water-soluble compounds
+through salt formation, in: C.G. Wermuth (Ed.), The Practice of Medicinal
+Chemistry, Academic Press, London, 1996, pp. 739 –754.
+[14] K.R. Morris, M.G. Fakes, A.B. Thakur, A.W. Newman, A.K. Singh, J.J.
+Venit, C.J. Spagnuolo, A.T.M. Serajuddin, An integrated approach to the
+selection of optimal salt form for a new drug candidate, Int. J. Pharm. 105
+(1994) 209 –217.
+[15] A.T.M. Serajuddin, M. Pudipeddi, Salt-selection strategies, in: P.H. Stahl,
+C.G. Wermuth (Eds.), Handbook of Pharmaceutical Salts: Properties,
+Selection, and Use, Wiley-VCH, Weinheim, 2002, pp. 135 –160.
+[16] M. Pudipeddi, A.T.M. Serajuddin, D.J.W. Grant, P.H. Stahl, Solubility and
+dissolution of weak acids, bases, and salts, in: P.H. Stahl, C.G. Wermuth
+(Eds.), Handbook of Pharmaceutical Salts: Properties, Selection, and Use,
+Wiley-VCH, Weinheim, 2002, pp. 19 –39.
+[17] S.F. Kramer, G.L. Flynn, Solubility of organic hydrochlorides, J. Pharm.
+Sci. 61 (1972) 1896 –1904.
+[18] J.B. Bogardus, R.K. Blackwood, Solubility of doxycycline in aqueous
+solution, J. Pharm. Sci. 68 (1979) 188 –194.
+[19] A.T.M. Serajuddin, M. Rosoff, pH –solubility profile of papaverine
+hydrochloride and its relationship to the dissolution rate of sustained-
+release pellets, J. Pharm. Sci. 73 (1984) 1203 –1208.[20] A.T.M. Serajuddin, D. Mufson, pH –solubility profiles of organic bases
+and their hydrochloride salts, Pharm. Res. 2 (1985) 65 –68.
+[21] A.T.M. Serajuddin, C.I. Jarowski, Effect of diffusion layer pH and
+solubility on the dissolution rate of pharmaceutical bases and their
+hydrochloride salts I: phenazopyridine, J. Pharm. Sci. 74 (1985) 142 –147.
+[22] M.T. Ledwidge, O.I. Corrigan, Effects of surface active characteristics and
+solid state forms on the pH –solubility profiles of drug –salt systems, Int. J.
+Pharm. 174 (1998) 187 –200.
+[23] S. Li, S.M. Wong, S. Sethia, H. Almoazen, Y.M. Joshi, A.T.M. Serajuddin,
+Investigation of solubility and dissolution of a free base and two differentsalt forms as a function of pH, Pharm. Res. 22 (2005) 628 –635.
+[24] S. Li, P. Doyle, S. Metz, A.E. Royce, A.T.M. Serajuddin, Effect of chloride
+ion on dissolution of different salt forms of haloperidol, a model basicdrug, J. Pharm. Sci. 94 (2005) 2224 –2231.
+[25] Z.T. Chowhan, pH –solubility profiles of organic carboxylic acids and their
+salts, J. Pharm. Sci. 67 (1978) 1257 –1260.
+[26] A.T.M. Serajuddin, C.I. Jarowski, Effect of diffusion layer pH and solubility on
+the dissolution rate of pharmaceutical acids and their sodium salts II: salicylic
+acid, theophylline, and benzoic acid, J. Pharm. Sci. 74 (1985) 148 –154.
+[27] B.D. Anderson, R.A. Conradi, Predictive relationships in the water
+solubility of salts of a nonsteroidal anti-inflammatory drug, J. Pharm. Sci.74 (1985) 815 –820.
+[28] K.M. O'Connor, O.W. Corrigan, Comparison of the physicochemical
+properties of the N-(2-hydroxyethyl) pyrrolidine, diethylamine and sodium
+salt forms of diclofenac, Int. J. Pharm. 222 (2001) 281 –293.
+[29] K.M. O'Connor, O.I. Corrigan, Preparation and characterization of a range
+of diclofenac salts, Int. J. Pharm. 226 (2001) 163 –179.
+[30] W.H. Streng, S.K. Hsi, P.E. Helms, H.G. Tan, General treatment of pH –
+solubility profiles of weak acids and bases and the effects of different saltson the solubility of a weak base, J. Pharm. Sci. 73 (1984) 1679 –1684.
+[31] A.T.M. Serajuddin, P.C. Sheen, M.A. Augustine, Common ion effect on
+solubility and dissolution rate of the sodium salt of an organic acid,J. Pharm. Pharmacol. (1986) 587 –591.
+[32] E.A. Zannou, Q. Ji, P.E. Joshi, A.T.M. Serajuddin, Stabilization of the
+maleate salt of a basic drug by adjustment of microenvironmental pH insolid dosage form, Int. J. Pharm. 337 (2007) 210 –218.
+[33] A.T.M. Serajuddin, A systematic approach to the identification of chemical
+and physical forms, Presented at AAPS Workshop on Chemical and
+Physical for Selection of Drug Candidates, American Association ofPharmaceutical Scientists, Arlington, VA, April 25 –26, 2002.
+[34] H.N. Joshi, R.W. Tejwani, M. Davidovich, V.P. Sahasrabudhe, M. Jemal,
+S.A. Varia, A.T.M. Serajuddin, Bioavailability enhancement of a poorly
+water-soluble drug by solid dispersion in polyethylene glycol –polysorbate
+80 mixture, Int. J. Pharm. 269 (2004) 251 –258.
+[35] P. Mukerjee, Micellar properties of drugs –micellar and nonmicellar
+patterns of self-association of hydrophobic solutes of different molecular-structures –monomer fraction, availability, and misuses of micellar
+hypothesis, J. Pharm. Sci. 63 (1974) 972 –981.
+[36] D. Attwood, Thermodynamic properties of amphiphilic drugs in aqueous-
+solution, J. Chem. Soc., Faraday Trans. I 85 (1989) 3011 –3017.
+[37] M.C. Carey, Micelle formation by bile salts —physical –chemical and
+thermodynamic considerations, Arch. Intern. Med. 130 (1972)
+506–527.
+[38] Z.L. Wang, K.R. Morris, B. Chu, Aggregation behavior of fosinopril
+sodium —a new angiotensin-converting enzyme-inhibitor, J. Pharm. Sci.
+84 (1995) 609 –613.
+[39] T. Rades, C.C. Muller-Goymann, Investigations on the micellisation
+behavior of fenoprofen sodium, Int. J. Pharm. 159 (1997) 215
+–222.
+[40] A. Fini, G. Fazio, M. Gonzalez-Rodriguez, C. Cavallari, N. Passerini, L.
+Rodríguez, Formation of ion-pairs in aqueous solutions of diclofenac salts,
+Int. J. Pharm. 187 (1999) 163 –173.
+[41] A. Peresypkin, G. Kwei, M. Ellison, K. Lynn, D. Zhang, T. Rhodes, J.
+Remenar, Supramolecular behavior of the amphiphilic drug (2 R)-2-
+ethylchromane-2-carboxylic acid arginine salt (a novel PPAR alpha/
+gamma dual agonist), Pharm. Res. 22 (2005) 1438 –1444.
+[42] E. Thomas, J. Rubino, Solubility, melting point and salting-out relation-
+ships in a group of secondary amine hydrochloride salts, Int. J. Pharm. 130
+(1996) 179 –183.615 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616
+[43] C.A.S. Bergstrom, K. Luthman, P. Artursson, Accuracy of calculated pH-
+dependent aqueous solubility, Eur. J. Pharm. Sci. 22 (2004) 387 –398.
+[44] A. Fini, M. Garuti, G. Fazio, J. Alvarez-Fuentes, M.A. Holgado, Diclofenac
+salts. I. Fractal and thermal analysis of sodium and potassium diclofenac
+salts, J. Pharm. Sci. 90 (2001) 2049 –2057.
+[45] H. Parshad, K. Frydenvang, T. Liljefors, C.S. Larsen, Correlation of aqueous
+solubility of salts of benzylamine with experimentally and theoretically
+derived parameters. A multivariate data analysis approach, Int. J. Pharm. 237
+(2002) 193 –207.
+[46] H. Parshad, K. Frydenvang, T. Liljefors, H.O. Sorensen, C. Larsen, Aqueous
+solubility study of salts of benzylamine derivatives using X-ray crystallo-
+graphic analysis, Int. J. Pharm. 269 (2004) 157 –168.
+[47] S. Agharkar, S. Lindenbaum, T. Higuchi, Enhancement of solubility of
+drug salts by hydrophilic counterions: properties of organic salts of anantimalarial drug, J. Pharm. Sci. 65 (1976) 747 –749.
+[48] P.L. Gould, Salt selection for basic drugs, Int. J. Pharm. 33 (1986)
+201–217.
+[49] C.G. Wermuth, P.H. Stahl, Selected procedures for the preparation of
+pharmaceutically acceptable salts, in: P.H. Stahl, C.G. Wermuth (Eds.),
+Handbook of Pharmaceutical Salts: Properties, Selection, and Use, Wiley-VCH, Weinheim, 2002, pp. 249 –263.
+[50] K. Izutsu, Acid –Base Dissociation Constants in Dipolar Aprotic Solvents,
+IUPAC Chemical Data Series, vol. 35, Blackwell Scientific Publication,
+Oxford, 1990.
+[51] A. Albert, E. Serjeant, The determination of ionization constants, Chapman
+and Hall, London, 1984, pp. 35 –38.
+[52] J.T. Rubino, E. Thomas, Influence of solvent composition on the solu-
+bilities and solid-state properties of the sodium salts of some drugs, Int. J.Pharm. 65 (1990) 141 –145.
+[53] A.A. Noyes, W.R. Whitney, The rate of solution of solid substances in their
+own solutions, J. Am. Chem. Soc. 19 (1897) 930 –934.
+[54] W.I. Higuchi, Diffusional models useful in biopharmaceutics —drug
+release rate processes, J. Pharm. Sci. 56 (1967) 315 –324.
+[55] M. Pudipeddi, E.A. Zannou, M. Vasanthavada, A. Dontabhaktuni, A.E.
+Royce, Y.M. Joshi, A.T.M. Serajuddin, Measurement of surface pH ofpharmaceutical solids: a critical evaluation of indicator dye-sorptionmethod and its comparison with slurry pH method, J. Pharm. Sci. (in press).
+[56] W.A. Dill, A. Kazenko, L.M. Wolf, A.J. Glazko, Studies on 5,5 ′-
+diphenylhydantoin (Dilantin) in animals and man, J. Pharmacol. Exp. Ther.118 (1956) 270 –279.
+[57] A.T.M. Serajuddin, C.I. Jarowski, Influence of pH on release of phenytoin
+sodium from slow-release dosage forms, J. Pharm. Sci. 82 (1993)
+306–310.
+[58] A.T.M. Serajuddin, P.C. Sheen, D. Mufson, D.F. Bernstein, M.A. Augustine,
+Preformulation study of a poorly water-soluble drug, α-pentyl-3-(2-
+quinolinylmethoxy)benzenemethanol: selection of the base form dosageform development, J. Pharm. Sci. 75 (1986) 492 –496.
+[59] R.N. Jashnani, R.N. Dalby, P.R. Byron, Preparation, characterization, and
+dissolution kinetics of two novel albuterol salts, J. Pharm. Sci. 82 (1993)
+613–616.
+[60] E.J. Benjamin, L.H. Lin, Preparation and in vitro evaluation of salts of an
+antihypertensive agent to obtain slow release, Drug Dev. Ind. Pharm. 11
+(1985) 771 –790.
+[61] S.W. Smith, B.D. Anderson, Salt and mesophase formation in aqueous
+suspensions of lauric acid, Pharm. Res. 10 (1993) 1533 –1543.[62] J.B. Dressman, C. Reppas, In vitro –in vivo correlations for lipophilic,
+poorly water-soluble drugs, Eur. J. Pharm. Sci. 11 (2000) S73 –S80.
+[63] G.L. Engel, N.A. Farid, M.M. Faul, L.A. Richardson, L.L. Winneroski,
+Salt form selection and characterization of LY333531 mesylate mono-
+hydrate, Int. J. Pharm. 198 (2000) 239 –247.
+[64] E.C. Ware, D.R. Lu, An automated approach to salt selection of new
+trazodone salts, Pharm. Res. 21 (2004) 177 –184.
+[65] S.L. Morissette, O. Almarsson, M.L. Peterson, J.F. Remenar, M.J. Read, A.V .
+Lemmo, S. Ellis, M.J. Cima, C.R. Gardner, High-throughput crystallization:polymorphs, salts, co-crystals and solvates of pharmaceutical solids, Adv.Drug Deliv. Rev. 56 (2004) 275 –300.
+[66] T. Kojima, S. Onoue, N. Murase, F. Katoh, T. Mano, Y. Matsuda,
+Crystalline form information from multiwell plate salt screening by use ofRaman microscope, Pharm. Res. 23 (2006) 806 –812.
+[67] R.J. Bastin, M.J. Bowker, B.J. Slater, Salt selection and optimization
+procedures for pharmaceutical new chemical entities, Org. Process Res.
+Dev. 4 (2000) 427 –435.
+[68] R.M. Shanker, K.V. Carola, P.J. Baltusis, R.T. Brophy, T.A. Hatfield,
+Selection of appropriate salt form(s) new drug candidates, Pharm. Res. 11
+(1994) S –236.
+[69] W.Q. Tong, G. Whitesell, In situ salt screening —a useful technique for
+discovery support and preformulation studies, Pharm. Dev. Technol. 3
+(1998) 215 –223.
+[70] M. Sacchetti, General equations for in situ salt screening of multibasic
+drugs in multiprotic acids, Pharm. Dev. Technol. 5 (2000) 579 –582.
+[71] M.B. Maurin, D.J. Grant, P.H. Stahl, The physicochemical background:
+fundamentals of ionic equilibria, in: P.H. Stahl, C.G. Wermuth (Eds.),
+Handbook of Pharmaceutical Salts: Properties, Selection, and Use, Wiley-VCH, Weinheim, 2002, pp. 9 –17.
+[72] H.P. Jones, R.J. Davey, B.G. Cox, Crystallization of a salt of a weak
+organic acid and base: solubility relations, supersaturation control and
+polymorphic behavior, J. Phys. Chem., B 109 (2005) 5273 –5278.
+[73] A.T.M. Serajuddin, Personal communication (unpublished data).
+[74] Z. Wang, L.S. Burrell, W.J. Lambert, Solubility of E2050 at various pH:
+a case in which apparent solubility is affected by amount of excess solid,J. Pharm. Sci. 91 (2002) 1445 –1455.
+[75] P.H. Stahl, C.G. Wermuth, Monographs on acids and bases, in: P.H. Stahl,
+C.G. Wermuth (Eds.), Handbook of Pharmaceutical Salts: Properties,
+Selection, and Use, Wiley-VCH, Weinheim, 2002, pp. 265 –327.
+[76] P.H. Stahl, M. Nakano, Pharmaceutical aspects of the drug salt form, in: P.H.
+Stahl, C.G. Wermuth (Eds.), Handbook of Pharmaceutical Salts: Properties,
+Selection, and Use, Wiley-VCH, Weinheim, 2002, pp. 83 –116.
+[77] M. Marra-Feil, B.D. Anderson, Investigation of K
+sprelationships for salts of
+vicenistatin in a multiple counterion ‘cocktail ’using capillary electrophoresis,
+Presented at the 12th Annual Meeting of the American Association of
+Pharmaceutical Scientists, San Francisco, CA, November, 1998.
+[78] N. Glacona, J. Bauman, J.K. Siepler, Crystallization of three phenytoin
+preparations in intravenous solutions, Am. J. Hosp. Pharm. 39 (1982)
+630–634.
+[79] A.T.M. Serajuddin, A.B. Thakur, R.N. Ghoshal, M.G. Fakes, S.A. Ranadive,
+K.R. Morris, S.A. Varia, Selection of solid dosage form composition throughdrug–excipient compatibility testing, J. Pharm. Sci. 88 (1999) 696 –704.
+[80] Y . Kim, D.A. Oksanen, W. Massefski Jr., J.F. Blake, E.M. Duffy, B. Chrunyk,
+Inclusion complexation of ziprasidone mesylate with β-cyclodextrin
+sulfobutyl ether, J. Pharm. Sci. 87 (1998) 1560 –1567.616 A.T.M. Serajuddin / Advanced Drug Delivery Reviews 59 (2007) 603 –616

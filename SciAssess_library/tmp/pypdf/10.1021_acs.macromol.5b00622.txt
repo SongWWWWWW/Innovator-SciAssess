@@ -1,0 +1,962 @@
+Phenanthrodithiophene −Isoindigo Copolymers: E ﬀect of Side Chains
+on Their Molecular Order and Solar Cell Performance
+Shuhei Nishinaga,†Hiroki Mori,†and Yasushi Nishihara *,†,‡
+†Division of Earth, Life, and Molecular Sciences, Graduate School of Natural Science and Technology, Okayama University, 3-1-1
+Tsushimanaka, Kita-ku, Okayama 700-8530, Japan
+‡ACT-C, Japan Science and Technology Agency, 4-1-8 Honcho, Kawaguchi, Saitama 332-0012, Japan
+*SSupporting Information
+ABSTRACT: The synthesis, characterization, and solar cell
+application of newly developed semiconducting polymerscontaining phenanthro[1,2- b:8,7- b′]dithiophene (PDT) com-
+bined with a bis(thienyl)isoindigo (IID) unit are described.The polymers with longer alkyl chains are su ﬃciently soluble
+to be compatible with the processes required to manufacturesolar cells. In conventional solar cell devices, polymers with allbranched alkyl chains tend to form a higher proportion of awell-ordered face-on crystallite in the π-stack direction than
+those with both linear and branched alkyl chains, which signi ﬁcantly improves the ﬁll factor (FF), resulting in higher power
+conversion e ﬃciency (PCE). In terms of optimizing the alkyl chain lengths, the installation of longer alkyl side chains on the
+polymer backbone leads to low molecular weight polymer, which may promote a large phase separation. As a result, the polymers12OD andBOBO , bearing shorter alkyl groups, performed better, and a BOBO polymer-based solar cell (PSC) showed the best
+PCE value up to 3.83%. In the inverted PSCs, the polymers with all branched alkyl chains have a higher face-on ratio than thosewith both linear and branched alkyl chains. Because of their improved J
+sc, inverted PSCs with BOBO /PC 71BM gave the best
+performance, with a PCE up to 5.28%. Although an obvious dependence of photovoltaic properties on molecular order wasobserved in conventional solar cell devices, no trend was observed in inverted cells, possibly attributable to their amorphousnature, which arises from the axisymmetrical structure of PDT, leading to less e ﬀective π−πoverlap and low crystallinity.
+■INTRODUCTION
+PSCs are state-of-the-art renewable energy sources that can
+replace conventional silicon technology because of their
+lightweight, ﬂexibility, and easy fabrication as large-area devices
+using low-energy processes such as printing technology.1−4In
+recent years, various donor −acceptor (D −A)-type semi-
+conducting polymers, processing methods, and device
+architectures have been developed by many chemists and
+physicists.5−17As a result of these e ﬀorts, power conversion
+eﬃciencies (PCEs) have exceeded 10% for single-junction
+cells18−20and 11 −12% for tandem and triple-junction
+systems.21−23Since many of these high-performance PSCs
+could become practical with somewhat improved materials andthe development of new building units, the elucidation of
+structure −property relationships has become very important
+for the realization and general adoption of these very promising
+devices.
+One of the most e ﬀective approaches to achieving the best
+performance in PSCs is the incorporation of extended π-
+electron cores in the polymer backbone, which can provide
+strong intermolecular interactions and e ﬀective π−πoverlaps
+between neighboring polymers. In addition, the electrostatic
+interaction of D −A-type semiconducting polymers enhances
+their intermolecular interactions, which can facilitate the
+formation of the long-range-ordered structures so importantfor e ﬃcient carrier transport.24−27However, these strong
+intermolecular interactions signi ﬁcantly reduce the solubility of
+the polymers. For this reason, D −A polymers with highly π-
+extended cores require many long and/or bulky solubilizing
+groups to ensure su ﬃcient solubility for e ﬃcient device
+fabrication. From the viewpoint of material design, another
+important concern is the choice of appropriate side chains.
+Installation of optimal side chains can enhance bothintermolecular interactions and crystallinity, which lead to
+suitable morphology and e ﬀective carrier transport.
+28−33In
+addition, the topology, length, and number of side chains
+dramatically a ﬀect the molecular orientation and morphology of
+the polymer backbone.34−39Since PSCs possess a vertically
+arranged electrode, polymers should ideally adhere in a face-on
+orientation, which is known to facilitate carrier transport even
+inﬁlms over 300 nm thick, resulting in high Jscand no loss of
+FF.34,40,41Thus, optimization of the side chains and
+investigation of the relationship between the thin ﬁlm ’s
+structure and its photovoltaic properties are essential to the
+development of high-performance PSCs.
+Received: March 25, 2015
+Revised: April 18, 2015Article
+pubs.acs.org/Macromolecules
+© XXXX American Chemical Society A DOI: 10.1021/acs.macromol.5b00622
+Macromolecules XXXX, XXX, XXX −XXX
+Recently, we reported the synthesis, characterization, and
+electronic device application of newly developed phenanthro-
+[1,2- b:8,7- b′]dithiophene (PDT)42,43-based semiconducting
+polymers in combination with a dialkylated diketopyrrolopyr-
+role (DPP) known as a common acceptor unit.44These PDT-
+based polymers have some superior features, including strongaggregation behavior, high thermal stability, extended absorp-
+tion up to 1000 nm with a small band gap of ∼1.2 eV, and short
+π−πstacking distance (3.5 −3.6 Å), qualities due to the large
+and rigid π-electron systems of PDT. However, such strong
+intermolecular interaction limits molecular weights and also
+leads to their low solubility. Strong aggregation and oligomeric
+features promote a large phase separation, which prevents
+eﬃcient photocurrent generation, resulting in limited J
+sc(∼5
+mA cm−2). In addition, since PDT −DPP polymers with some
+alkyl side chains have a high-lying HOMO energy level ( −5.2
+eV) due to localized HOMO coe ﬃcients on the DPP core,
+their solar cells show a low Vocof 0.65 V and PCE of 2.0%.
+In this study, in order to improve solar cell performance, we
+designed ﬁve new D −A copolymers based on PDT as donor
+unit and bis(thienyl)isoindigo (IID) as acceptor unit (Scheme
+1) for the following reasons. First, IID is a well-known electron-
+acceptor unit in high-performance organic electronics, which
+has strong electron a ﬃnity and a deep HOMO energy level.45
+In combination with weak electron-donor units, such features
+may allow the delocalization of the HOMO over the whole
+polymer molecule. Actually, HOMO coe ﬃcients delocalize over
+the end of a PDT moiety, as is evident from DFT calculations
+on the model compound (Figure S1). Second, a bisthienyl IID
+motif can easily introduce various alkyl chains at the N-position
+of IID and the β-position of a thiophene spacer, which can
+improve the solubility and molecular weight of the polymer. As
+a result, the easily controlled morphology may lead to a high Jsc.
+Third, the installation of alkyl chains with di ﬀerent length and
+topology on the polymer backbone, for instance, the
+combination of linear −branched and branched −branched
+alkyl chains, can change their molecular orientation, which
+can realize a well-de ﬁned structure −property relationship to
+improve PSC performance. In view of published reports,34wechose alkyl chains with similar lengths to facilitate the desired
+face-on orientation. Herein, we report the synthesis andcharacterization of the new PDT-based polymers containing
+the bisthienyl IID unit and evaluate the relationship between
+particular molecular orientations in the solid state and solar cellperformance as part of the discussion of this structure −
+property relationship.
+■EXPERIMENTAL SECTION
+General. All the reactions were carried out under an Ar atmosphere
+using standard Schlenk techniques. Glassware was dried in an oven
+(130 °C) and heated under reduced pressure prior to use. Dehydrated
+tetrahydrofuran (THF), N,N-dimethylformamide (DMF), and toluene
+were purchased from Kanto Chemicals Co., Ltd. For thin layer
+chromatography (TLC) analyses throughout this work, Merckprecoated TLC plates (silica gel 60 GF
+254, 0.25 mm) were used.
+Silica gel column chromatography was carried out using silica gel 60 N
+(spherical, neutral, 40 −100μm) from Kanto Chemicals Co., Ltd. The
+1H and13C{1H} NMR spectra were recorded on a Varian 400-MR
+(400 MHz) spectrometer. Infrared spectra were recorded on a
+Shimadzu IRPrestige-21 spectrophotometer. Elemental analyses werecarried out with a PerkinElmer 2400 CHN elemental analyzer at
+Okayama University. Polymerizations were performed with a Biotage
+initiator microwave reactor. Molecular weights of polymers were
+determined by gel-permeation chromatography (GPC) with a Senshu
+Scienti ﬁc SSC-7120 using a polystyrene standard and o-dichloroben-
+zene ( o-DCB) as the eluent at 140 °C.
+4-Alkyl-2-trimethylstannylthiophenes ( 1a−1d),46(E)-6,6 ′-dibromo-
+1,1′-bis(alkyl)-[3,3 ′-biindolinylidene]-2,2 ′-diones ( 2a−2d),47and 2,9-
+bis(trimethylstannyl)phenanthro[1,2- b:8,7- b′]dithiophene ( 5)44were
+synthesized according to the reported procedures. All other chemicals
+were used without further puri ﬁcation unless otherwise indicated.
+Typical Procedure for the Synthesis of ( E)-1,1 ′-Bis(2-
+decyltetradecyl)-6,6 ′-bis(4-methylthiophen-2-yl)-[3,3 ′-biindo-
+linylidene]-2,2 ′-dione (3a). To a solution of ( E)-6,6 ′-dibromo-1,1 ′-
+bis(2-decyltetradecyl)-[3,3 ′-biindolinylidene]-2,2 ′-dione ( 2a) (2.5 g,
+2.3 mmol) and 4-methyl-2-trimethylstannylthiophene ( 1a) (1.5 g, 5.7
+mmol) in anhydrous toluene (100 mL) was added Pd(PPh3)4(53 mg,
+2 mol %). The mixture was stirred at 100 °C for 24 h. Then the
+mixture was cooled to room temperature, poured into water (20 mL),
+and extracted with diethyl ether (50 mL ×3). The combined organic
+layers were washed with brine and dried over MgSO 4. After theScheme 1. Synthetic Route to Polymers
+Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00622
+Macromolecules XXXX, XXX, XXX −XXXB
+removal of the volatiles under reduced pressure, the obtained solid was
+puriﬁed by silica gel column chromatography using dichloromethane/
+hexane (1/2) as the eluents to a ﬀord3a(Rf= 0.44) as a dark purple
+solid (2.4 g, 93%); mp 95 −97°C. FT-IR (KBr, cm−1): 2922 (m), 1690
+(s), 1610 (s), 1454 (s), 1365 (m), 1108 (m), 855 (m), 812 (s).1H
+NMR (400 MHz, CDCl3, rt): δ0.86 (m, 12H), 1.15 −1.44 (m, 68H),
+1.87 (br, 2H), 2.31 (s, 6H), 3.61 (d, J= 7.2 Hz, 4H), 6.88 (s, 2H), 6.93
+(s, 2H), 7.21 (s, 2H), 7.25 (d, J= 8.4 Hz, 2H), 9.12 (d, J= 8.4 Hz,
+2H).13C{1H} NMR (100 MHz, CDCl3, rt): δ14.1, 15.8, 22.7, 26.6,
+29.4, 29.7, 30.0, 31.8, 36.3, 44.4, 104.8, 119.0, 120.9, 121.5, 126.4,
+130.1, 131.8, 137.8, 138.9, 143.8, 145.6, 168.5. Anal. Calcd for
+C74H114N2O2S2: C, 78.80; H, 10.19; N, 2.48. Found: C, 78.85; H,
+10.14; N, 2.47.
+(E)-1,1 ′-Bis(2-octyldodecyl)-6,6 ′-bis(4-dodecylthiophen-2-yl)-
+[3,3′-biindolinylidene]-2,2 ′-dione ( 3b).Dark purple solid. Yield: 95%
+(dichloromethane/hexane (1/2) as the eluents: Rf= 0.63); mp 59 −61
+°C. FT-IR (KBr, cm−1): 2920 (m), 1695 (s), 1610 (s), 1466 (s), 1360
+(m), 1114 (m), 860 (m), 823 (m), 717 (s).1H NMR (400 MHz,
+CDCl3, rt): δ0.86 (m, 18H), 1.10 −1.50 (m, 100H), 1.65 (m, 4H),
+1.98 (br, 2H), 2.63 (t, J= 7.6 Hz, 4H), 3.70 (d, J= 7.2 Hz, 4H), 6.95
+(m, 4H), 7.25 (m, 4H), 9.15 (d, J= 7.6 Hz, 2H).13C{1H} NMR (100
+MHz, CDCl3, rt): δ14.1, 22.7, 29.3, 29.6, 30.5, 31.9, 36.4, 44.4, 104.9,
+119.0, 120.9, 125.6, 130.1, 131.9, 138.0, 143.7, 144.7, 145.7, 168.7.
+Anal. Calcd for C88H142N2O2S2: C, 79.82; H, 10.81; N, 2.12. Found:
+C, 79.75; H, 10.89; N, 2.06.
+(E)-1,1 ′-Bis(2-decyltetradecyl)-6,6 ′-bis(4-dodecylthiophen-2-yl)-
+[3,3′-biindolinylidene]-2,2 ′-dione ( 3c).Dark purple solid. Yield: 96%
+(dichloromethane/hexane (1/2): Rf= 0.62); mp 57 −58°C. FT-IR
+(KBr, cm−1): 2920 (m), 1687 (s), 1614 (s), 1456 (s), 1361 (m), 1112
+(m), 868 (s), 840 (s), 812 (s), 721 (s).1H NMR (400 MHz, CDCl 3,
+rt):δ0.87 (m, 18H), 1.20 −1.50 (m, 116H), 1.66 (m, 4H), 1.98 (br,
+2H), 2.63 (t, J= 7.6 Hz, 4H), 3.69 (d, J= 7.2 Hz, 4H), 6.95 (m, 4H),
+7.26 (m, 4H), 9.15 (d, J= 8.4 Hz, 2H).13C{1H} NMR (100 MHz,
+CDCl 3, rt): δ14.1, 22.7, 26.6, 29.4, 29.7, 30.5, 31.8, 36.4, 44.4, 104.9,
+119.0, 120.8, 125.5, 130.1, 131.9, 138.0, 143.7, 144.7, 145.6, 168.7.
+Anal. Calcd for C 96H158N2O2S2: C, 80.27; H, 11.09; N, 1.95. Found:
+C, 80.27; H, 10.94; N, 1.95.
+(E)-1,1 ′-Bis(2-butyloctyl)-6,6 ′-bis(4-(2-butyloct yl)thiophen-2-yl)-
+[3,3′-biindolinylidene]-2,2 ′-dione ( 3d).Dark purple solid. Yield: 85%
+(dichloromethane/hexane (1/2): Rf= 0.65); mp 65 −66°C. FT-IR
+(KBr, cm−1): 2926 (m), 1693 (s), 1609 (s), 1454 (s), 1348 (m), 1111
+(s), 845 (s), 820 (s), 725 (s).1H NMR (400 MHz, CDCl3, rt): δ0.86
+(m, 24H), 1.20 −1.48 (m, 64H), 1.63 (br, 2H), 1.95 (br, 2H), 2.57 (d,
+J= 6.8 Hz, 4H), 3.69 (d, J= 7.2 Hz, 4H), 6.92 (s, 2H), 6.95 (s, 2H),
+7.21 (s, 2H), 7.27 (d, J= 8.4 Hz, 2H), 9.14 (d, J= 8.4 Hz, 2H).
+13C{1H} NMR (100 MHz, CDCl3, rt): δ14.1, 22.6, 26.6, 28.8, 29.6,
+31.5, 31.9, 33.0, 33.3, 35.0, 36.4, 38.8, 44.4, 104.9, 119.0, 120.9, 121.7,
+126.0, 130.0, 131.9, 138.0, 143.4, 145.6, 168.7. Anal. Calcd for
+C72H110N2O2S2: C, 78.63; H, 10.08; N, 2.55. Found: C, 78.58 H, 9.83;
+N, 2.54.
+(E)-1,1 ′-Bis(2-hexyldecyl)-6,6 ′-bis(4-(2-hexyldecyl)thiophen-2-yl)-
+[3,3′-biindolinylidene]-2,2 ′-dione ( 3e).Dark purple solid. Yield: 96%
+(dichloromethane/hexane (1/2): Rf= 0.59); mp 42 −43°C. FT-IR
+(KBr, cm−1): 2924 (m), 1693 (s), 1614 (s), 1458 (s), 1361 (m), 1112
+(s), 867 (s), 816 (m), 721 (s).1H NMR (400 MHz, CDCl3, rt): δ0.86
+(m, 24H), 1.20 −1.50 (m, 96H), 1.65 (br, 2H), 1.93 (br, 2H), 2.56 (d,
+J= 6.8 Hz, 4H), 3.70 (d, J= 7.2 Hz, 4H), 6.91 (s, 2H), 6.96 (s, 2H),
+7.20 (s, 2H), 7.27 (d, J= 8.4 Hz, 2H), 9.16 (d, J= 8.4 Hz, 2H).
+13C{1H} NMR (100 MHz, CDCl3, rt): δ14.1, 22.6, 26.6, 29.3, 29.6,
+30.0, 31.8, 33.3, 35.1, 36.4, 38.9, 44.4, 104.9, 119.0, 120.9, 121.7, 126.0,
+130.1, 131.9, 138.0, 143.4, 145.7, 168.7. Anal. Calcd forC
+88H142N2O2S2: C, 79.82; H, 10.81; N, 2.12. Found: C, 80.18; H,
+11.07; N, 2.21.
+Typical Procedure for the Synthesis of ( E)-1,1 ′-Bis(2-
+decyltetradecyl)-6,6 ′-bis(5-bromo-4-met hylthiophen-2-yl)-
+[3,3 ′-biindolinylidene]-2,2 ′-dione (4a). To a solution of 3a(230
+mg, 0.2 mmol) in freshly distilled THF (5 mL), was slowly added N-
+bromosuccinimide (NBS) (35.6 mg, 0.2 mmol) in THF (2.5 mL) over
+10 min at room temperature, and the mixture was stirred for 4 h in the
+dark. The mixture was cooled down to 0 °C, and another portion ofNBS (35.6 mg, 0.2 mmol) in THF (2.5 mL) was slowly added; the
+resulting mixture was stirred for an additional 1 h. Then the reaction
+mixture was quenched by water and extracted with diethyl ether (15mL×2). The combined organic layers were washed with brine and
+dried over MgSO
+4. After the removal of the solvent by a rotary
+evaporator, the resulting solid was puri ﬁed by column chromatography
+on silica gel eluted with hexane/dichloromethane (2/1) to give 4a(Rf
+= 0.51) as dark purple solid (220 mg, 86%); mp 115 −117°C. FT-IR
+(KBr, cm−1): 2922 (m), 1693 (s), 1613 (s), 1460 (s), 1113 (s), 1030
+(s), 868 (s), 812 (s).1H NMR (400 MHz, CDCl3, rt): δ0.84−0.87
+(m, 12H), 1.22 −1.45 (m, 64H), 1.56 (m, 4H), 1.91 (s, 2H), 2.24 (s,
+6H), 3.68 (d, J= 7.2 Hz, 4H), 6.85 (s, 2H), 7.08 (s, 2H), 7.17 (d, J=
+8.8 Hz, 2H), 9.14 (d, J= 8.4 Hz, 2H).13C{1H} NMR (100 MHz,
+CDCl3, rt): δ14.1, 15.3, 22.7, 26.6, 29.4, 29.7, 30.0, 31.7, 32.0, 36.3,
+44.5, 104.5, 110.3, 118.7, 121.2, 126.0, 130.3, 132.0, 137.0, 142.8,143.1, 145.8, 168.6. Anal. Calcd for C
+74H112Br2N2O2S2: C, 69.13; H,
+8.78; N, 2.18. Found: C, 69.24; H, 8.40; N, 2.12.
+Synthesis of ( E)-1,1 ′-Bis(2-octyldodecyl)-6,6 ′-bis(5-bromo-4-
+dodecylthiophen-2-yl)-[3,3 ′-biindolinylidene]-2,2 ′-dione (4b).
+To a solution of 3b(286 mg, 0.2 mmol) in freshly distilled THF (5
+mL) was slowly added a solution of N-bromosuccinimide (NBS) (71.2
+mg, 0.4 mmol) in THF (5 mL) at room temperature in the dark. After
+24 h, the mixture was quenched with water, and the organic phase was
+extracted with diethyl ether (15 mL ×2). The combined organic layers
+were washed with brine and dried over MgSO4. After the removal of
+solvent by a rotary evaporator, the resulting solid was puri ﬁed by
+column chromatography on silica gel eluted with hexane/dichloro-
+methane (2/1) to give 4b(Rf= 0.65) as a purple solid (273 mg, 86%);
+mp 85 −86°C. FT-IR (KBr, cm−1): 2920 (m), 1691 (s), 1614 (s),
+1460 (s), 1351 (m), 1112 (m), 868 (s), 816 (m), 721 (s).1H NMR
+(400 MHz, CDCl3, rt): δ0.86 (m, 18H), 1.10 −1.50 (m, 100H), 1.61
+(m, 4H), 1.96 (br, 2H), 2.58 (t, J= 7.6 Hz, 4H), 3.69 (d, J= 7.2 Hz,
+4H), 6.86 (s, 2H), 7.09 (s, 2H), 7.17 (d, J= 8.4 Hz, 2H), 9.15 (d, J=
+8.4 Hz, 2H).13C{1H} NMR (100 MHz, CDCl3, rt): δ14.1, 22.7, 26.6,
+29.3, 29.6, 30.0, 31.8, 36.4, 44.4, 104.5, 109.9, 118.6, 121.1, 124.9,130.3, 131.9, 137.0, 143.2, 143.6, 145.7, 168.5. Anal. Calcd forC
+88H140Br2N2O2S2: C, 71.32; H, 9.52; N, 1.89. Found: C, 71.34; H,
+9.76; N, 1.86.
+Isoindigo monomers 4c−4ewere synthesized by the same
+procedure as 4b.
+(E)-1,1 ′-Bis(2-decyltetradecyl)-6,6 ′-bis(5-bromo-4 -dodecylthio-
+phen-2-yl)-[3,3 ′-biindolinylidene]-2,2 ′-dione ( 4c).Dark purple solid.
+Yield: 86% (hexane/dichloromethane (2/1): Rf= 0.73); mp 85 −86
+°C. FT-IR (KBr, cm−1): 2920 (m), 1693 (s), 1614 (s), 1466 (s), 1103
+(s), 867 (s), 815 (m), 721 (s), 619 (s).1H NMR (400 MHz, CDCl3,
+rt):δ0.85 (m, 18H), 1.20 −1.50 (m, 116H), 1.63 (m, 4H), 1.96 (br,
+2H), 2.58 (t, J= 7.6 Hz, 4H), 3.68 (d, J= 6.8 Hz, 4H), 6.85 (s, 2H),
+7.08 (s, 2H), 7.18 (d, J= 8.4 Hz, 2H), 9.14 (d, J= 8.4 Hz, 2H).
+13C{1H} NMR (100 MHz, CDCl 3, rt): δ14.1, 22.7, 26.7, 29.3, 29.6,
+30.0, 31.8, 36.4, 44.4, 104.5, 109.9, 118.7, 121.2, 125.0, 130.3, 132.0,
+137.1, 143.3, 143.6, 145.8, 168.6. Anal. Calcd for C96H156Br2N2O2S2:
+C, 72.33; H, 9.86; N, 1.76. Found: C, 72.36; H, 9.83; N, 1.77.
+(E)-1,1 ′-Bis(2-butyloctyl)-6,6 ′-bis(5-bromo-4-(2-butyloctyl)-
+thiophen-2-yl)-[3,3 ′-biindolinylidene]-2,2 ′-dione ( 4d).Dark purple
+solid. Yield: 85% (hexane/dichloromethane (2/1): Rf= 0.60); mp
+121−122°C. FT-IR (KBr, cm−1): 2926 (m), 1692 (s), 1614 (s), 1458
+(s), 1109 (m), 869 (s), 810 (m).1H NMR (400 MHz, CDCl3, rt): δ
+0.87 (m, 24H), 1.20 −1.50 (m, 64H), 1.70 (br, 2H), 1.90 (br, 2H),
+2.52 (d, J= 7.2 Hz, 4H), 3.68 (d, J= 7.2 Hz, 4H), 6.84 (s, 2H), 7.04
+(s, 2H), 7.18 (d, J= 8.4 Hz, 2H), 9.15 (d, J= 8.4 Hz, 2H).13C{1H}
+NMR (100 MHz, CDCl3, rt): δ14.1, 22.7, 23.1, 26.5, 29.7, 31.5, 31.9,
+33.0, 33.3, 34.3, 36.4, 38.5, 44.4, 104.5, 110.6, 118.6, 121.2, 125.5,130.3, 131.9, 137.1, 142.8, 143.0, 145.8, 168.6. Anal. Calcd for
+C
+72H108Br2N2O2S2: C, 68.76; H, 8.66; N, 2.23. Found: C, 68.89; H,
+8.46; N, 2.31.
+(E)-1,1 ′-Bis(2-hexyldecyl)-6,6 ′-bis(5-bromo-4-(2-hexyldecyl)-
+thiophen-2-yl)-[3,3 ′-biindolinylidene]-2,2 ′-dione ( 4e).Dark purple
+solid. Isolated yield: 88% (hexane/dichloromethane (2/1): Rf= 0.63);
+mp 93 −94°C. FT-IR (KBr, cm−1): 2924 (m), 1689 (s), 1614 (s),
+1458 (s), 1112 (m), 870 (s), 810 (m), 721 (s).1H NMR (400 MHz,Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00622
+Macromolecules XXXX, XXX, XXX −XXXC
+CDCl3, rt): δ0.86 (m, 24H), 1.20 −1.50 (m, 96H), 1.70 (br, 2H), 1.90
+(br, 2H), 2.51 (d, J= 7.2 Hz, 4H), 3.68 (d, J= 7.2 Hz, 4H), 6.84 (s,
+2H), 7.04 (s, 2H), 7.18 (d, J= 8.4 Hz, 2H), 9.15 (d, J= 8.4 Hz, 2H).
+13C{1H} NMR (100 MHz, CDCl 3, rt): δ14.1, 22.7, 26.6, 29.3, 29.7,
+30.0, 31.8, 33.4, 34.6, 36.4, 38.6, 44.4, 104.5, 110.5, 118.6, 121.7, 125.5,
+130.3, 132.0, 137.1, 142.8, 143.0, 145.8, 168.5. Anal. Calcd for
+C88H140Br2N2O2S2: C, 71.32; H, 9.52; N, 1.89. Found: C, 71.08; H,
+9.56; N, 1.82.
+Typical Procedure for the Synthesis of Polymers: Poly-
+[phenanthro[1,2- b:8,7-b′]dithiophene-2,9-diyl- alt-(E)-1,1 ′-bis-
+(2-decyltetradecyl)-bis(4-methylthiophe-2-yl)-(3,3 ′-biindoliny-
+lidene)-2,2 ′-dione-6,6 ′-diyl] (1DT). Monomers 4a(129 mg, 0.1
+mmol) and 5(61.6 mg, 0.1 mmol), Pd(PPh 3)4(2.4 mg, 2 μmol), and
+toluene (5 mL) were added to a reaction vessel, which was sealed andreﬁlled with argon, and was heated at 180 °C for 40 min in a
+microwave reactor. After being cooled to room temperature, the
+reaction mixture was poured into 100 mL of methanol containing 5
+mL of concentrated hydrochloric acid and stirred for 3 h. The
+precipitate was then subjected to sequential Soxhlet extraction withmethanol, hexane, and chloroform to remove low-molecular-weight
+fractions. The residue was extracted with chlorobenzene, and
+concentrated solution was poured into 100 mL of methanol. The
+formed precipitates were collected by ﬁltration and dried in vacuo to
+aﬀord the title polymer (6 mg, 9%) as a pale purple solid. GPC ( o-
+DCB, 140 °C):M
+n= 9.4 kDa, Mw= 11.9 kDa, PDI = 1.27. Anal. Calcd
+for C92H122N2O2S4: C, 78.02; H, 8.68; N, 1.98. Found: C, 79.21; H,
+9.42; N, 2.29.
+Poly[phenanthro[1,2-b:8,7-b ′]dithiophen-2,9-diyl-alt-(E)-1,1 ′-bis-
+(2-decyltetradecyl)-bis(4-dodecylthiophen-2-yl)-(3,3 ′-biindolinyli-
+dene)-2,2 ′-dione-6,6 ′-diyl] ( 12OD ).Monomers 4b(148 mg, 0.1
+mmol) and 5(61.6 mg, 0.1 mmol), Pd(PPh 3)4(2.4 mg, 2 μmol), and
+toluene (5 mL) were subjected to the polymerization procedure, andsequential Soxhlet extraction with the same solvents used for 1DT was
+employed to obtain the title polymer (90 mg, 54%) as a metallic
+purple solid. GPC ( o-DCB, 140 °C):M
+n= 26.8 kDa, Mw= 37.3 kDa,
+PDI = 1.39. Anal. Calcd for C 106H150N2O2S4: C, 78.95; H, 9.38; N,
+1.74. Found: C, 78.56; H, 9.01; N, 1.74.
+Poly[phenanthro[1,2-b:8,7-b ′]dithiophen-2,9-diyl-alt-(E)-1,1 ′-bis-
+(2-decyltetradecyl)-bis(4-dodecylthiophen-2-yl)-(3,3 ′-biindolinyli-
+dene)-2,2 ′-dione-6,6 ′-diyl] ( 12DT ).Monomers 4c(159 mg, 0.1
+mmol) and 5(61.6 mg, 0.1 mmol), Pd(PPh3)4(2.4 mg, 2 μmol),
+and toluene (5 mL) were subjected to the polymerization procedure,
+and sequential Soxhlet extraction with methanol, hexane, and thenchloroform was employed to obtain the title polymer (160 mg, 96%)
+as a bright purple solid. GPC ( o-DCB, 140 °C):M
+n= 13.5 kDa, Mw=
+20.5 kDa, PDI = 1.52. Anal. Calcd for C114H166N2O2S4: C, 79.38; H,
+9.70; N, 1.62. Found: C, 78.43; H, 9.59; N, 1.59.
+Poly[phenanthro[1,2-b:8,7-b ′]dithiophen-2,9-diyl-alt-(E)-1,1 ′-bis-
+(2-butyloctyl)-bis(4-(2-butyloctyl)thiophen-2-yl)-(3,3 ′-biindolinyli-
+dene)-2,2 ′-dione-6,6 ′-diyl] ( BOBO ).Monomers 4d(126 mg, 0.1
+mmol) and 5(61.6 mg, 0.1 mmol), Pd(PPh3)4(2.4 mg, 2 μmol), and
+toluene (5 mL) were subjected to the polymerization procedure, and
+sequential Soxhlet extraction with the same solvents used for 1DT was
+employed to obtain the title polymer (108 mg, 78%) as a metallic
+purple solid. GPC ( o-DCB, 140 °C):Mn= 56.9 kDa, Mw= 106.1 kDa,
+PDI = 1.87. Anal. Calcd for C90H118N2O2S4: C, 77.87; H, 8.57; N,
+2.02. Found: C, 77.23; H, 7.76; N, 1.93.
+Poly[phenanthro[1,2-b:8,7-b ′]dithiophen-2,9-diyl-alt-(E)-1,1 ′-bis-
+(2-hexyldecyl)-bis(4-(2-hexyldecyl)thiophen-2-yl)-(3,3 ′-biindolinyli-
+dene)-2,2 ′-dione-6,6 ′-diyl] ( HDHD ).Monomers 4e(148 mg, 0.1
+mmol) and 5(61.6 mg, 0.1 mmol), Pd(PPh 3)4(2.4 mg, 2 μmol), and
+toluene (5 mL) were subjected to the polymerization procedure, and
+sequential Soxhlet extraction with methanol, hexane, and then
+chloroform was employed to obtain the title polymer (144 mg,90%) as a bright purple solid. GPC ( o-DCB, 140 °C):M
+n= 19.0 kDa,
+Mw= 28.7 kDa, PDI = 1.51. Anal. Calcd for C106H154N2O2S4: C, 78.75;
+H, 9.60; N, 1.73. Found: C, 78.75; H, 9.46; N, 1.69.
+Instrumentation and Theoretical Calculations. Diﬀerential
+scanning calorimetry (DSC) was performed on a Mettler Toledos
+DSC-1 at 10 °C/min for both heating and cooling steps. UV −vis
+absorption spectra were measured using a Shimadzu UV-2450 UV −visspectrometer. The PYS spectra of thin ﬁlms were measured using a
+Bunkokeiki BIP-KV201AD photoelectron yield measurement system.Cyclic voltammograms (CVs) were recorded on an electrochemical
+analyzer (CHI-600B) in acetonitrile containing tetrabutylammonium
+hexaﬂuorophosphate (TBAP, 0.1 M) as supporting electrolyte at a
+scan rate of 100 mV/s. A Pt electrode (surface area: A= 0.071 cm
+2,
+BAS), an Ag/Ag+(Ag wire in 0.01 M AgNO3/0.1 M TBAP/CH3CN),
+and a Pt wire electrode were used as working, reference, and counter
+electrodes, respectively. Samples of the polymer ﬁlms were prepared
+by drop-casting on a working electrode from their chloroformsolutions. All the potentials were calibrated with the standard
+ferrocene/ferrocenium redox couple (Fc/Fc
++:E1/2= +0.08 V
+measured under identical conditions). Dynamic force-mode atomicforce microscopy was carried out using an SPA 400-DFM (SII Nano
+Technologies). Two-dimensional grazing incidence X-ray di ﬀraction
+(2D-GIXD) analyses were carried out at SPring-8 on beamlines
+BL19B2 and BL46XU. The samples were irradiated at a ﬁxed angle on
+the order of 0.12 °through a Huber di ﬀractometer with an X-ray
+energy of 12.39 keV ( λ= 1 Å), and the GIXD patterns were recorded
+on a 2D image detector (Pilatus 300 K). Films of the polymers with or
+without PC
+61BM were fabricated by spin-coating on the (PE-
+DOT:PSS) or ZnO-treated ITO substrate. Geometry optimizations
+and normal-mode calculations were performed at the B3LYP/6-
+31G(d) level using the Gaussian 09, Revision A. 02, program
+package.48
+Fabrication and Characterization of Hole-Only Devices. The
+ITO substrates (ITO, Geomatec Co. Ltd., thickness = 150 nm, sheet
+resistance <12 Ωsq−1, transmittance ( λ= 550 nm) ≥85%) were
+successively washed using ultrasonication in a neutral detergent,deionized water, acetone, and isopropanol at room temperature and in
+hot isopropanol for 10 min, respectively. Then ITO substrates were
+treated with UV-ozone for 20 min and spin-coated with poly(3,4-
+ethylene-dioxythiophene):poly( styrenesulfonate) (PEDOT:PSS)
+(Clevios P VP AI 4083) through a 0.45 μm PVDF syringe ﬁlter at
+5000 rpm for 30 s and dried at 120 °C for 10 min in air. After being
+dried, the substrates were immediately transferred into a nitrogen- ﬁlled
+glovebox. Thin ﬁlms of an active layer were deposited by spin-coating
+at 400 rpm for 30 s and 1000 rpm for 5 s from a solution containing
+the polymer samples (4 −13 mg/mL) with respective amounts of
+PC
+61BM in anhydrous chlorobenzene (CB). The thickness of all the
+active layers was 210 −240 nm. After the thin ﬁlms were dried, MoO3
+(5 nm) and Al (80 nm) layers with an active cathode area of 0.16 cm2
+were deposited under high vacuum ( ∼3×10−5Pa) through a shadow
+mask.
+Current density −voltage ( J−V) characteristics of the fabricated
+devices were measured using a Keithley 2401 source meter in the dark.
+Voltage sweeps were performed in the range of 0 −8 V, and hole
+mobilities were estimated from the J−Vcurve of the Mott −Gurney
+space charge limited current (SCLC) law:49
+εεμ=JV
+L9
+80r2
+3
+where ε0is the permittivity of free space, εris the dielectric constant of
+the polymer, μis the hole mobility, Lis the thickness of the active
+layer, and Vis the voltage drop across the device ( V=Vappl−Vbi).
+Fabrication of Conventional B ulk-Heterojunction Solar
+Cells. Conventional bulk-heterojunction solar cell devices were
+fabricated as follows. ITO substrates were washed and treated with
+UV-ozone in the same manner as described above. The substrates
+were spin-coated with PEDOT:PSS (Clevios P VP AI 4083) through a
+0.45 μm PVDF syringe ﬁlter at 5000 rpm for 30 s and dried at 120 °C
+for 10 min in air. After being dried, the substrates were immediately
+transferred into a nitrogen- ﬁlled glovebox. The active layers were spin-
+coated at 400 rpm for 30 s and 1000 rpm for 5 s from a solutioncontaining polymer (3 −10 mg/mL) and the respective amount of
+PC
+61BM in anhydrous chlorobenzene (CB). The thickness of the
+active layers was 120 −130 nm. After the thin ﬁlms were dried, Ca (10
+nm) and Al (80 nm) cathode layers with an active cathode area of 0.16
+cm2were deposited under high vacuum ( ∼3×10−5Pa) through a
+shadow mask.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00622
+Macromolecules XXXX, XXX, XXX −XXXD
+Fabrication of Inverted Bulk-Heterojunction Solar Cells. The
+inverted bulk-heterojunction solar cells were fabricated as follows.ZnO precursor solution was prepared by hydrolysis of Zn(OAc)
+2.50
+Precleaned ITO substrates were spin-coated with 0.2 M ZnOprecursor solution at 4000 rpm for 30 s and then immediatelybaked at 200 °C for 30 min in air. After gradual cooling to room
+temperature, the substrates were rinsed with acetone and isopropanol
+at room temperature and then in hot isopropanol for 10 min. The
+substrates were dried and immediately transferred into a nitrogen- ﬁlled
+glovebox. The active layers with PC
+61BM prepared under the same
+conditions as conventional devices. Thin ﬁlms of an active layer with
+PC71BM were deposited by spin-coating at 400 rpm for 30 s and 1000
+rpm for 5 s from a solution containing a polymer sample (4.5 −15 mg/
+m L )a n dar e s p e c t i v ea m o u n to fP C 71BM in anhydrous o-
+dichlorobenzene ( o-DCB). The thickness of the active layers was in
+the range of 110 −130 nm. MoO3(6 nm) as an anode interlayer and an
+Ag (50 nm) layer were deposited under high vacuum ( ∼3×10−5Pa)
+through a shadow mask. The active area of all devices was 0.16 cm2.
+Characterization of Solar Cell Devices. The characteristics of
+the solar cell devices were measured through a 4 ×4 mm photomask,
+with a Keithley 2401 semiconductor analyzer, using a Xe lamp(Bunkokeiki OTENTO-SAN III type G2) as the light source, under
+AM 1.5 G simulated solar irradiation at 100 mW cm
+−2at room
+temperature under a nitrogen atmosphere. The light intensity was
+determined by a calibrated standard silicon solar cell (Bunkokeiki, BS-
+520BK). The external quantum e ﬃciency (EQE) was measured on a
+Bunkokeiki SM-250 Hyper Monolight system.■RESULTS AND DISCUSSION
+Synthesis of Polymers. The synthetic route to the ﬁve
+polymers in this work is shown in Scheme 1. Palladium-catalyzed Migita −Kosugi −Stille coupling of 3-alkyl-5-trimethyl-
+stannylthiophenes 1a−1dand N-alkylated isoindigo derivatives
+2a−2daﬀorded the corresponding bisthienyl isoindigo
+derivatives 3a−3e, which were then dibrominated to give
+isoindigo monomers 4a−4ein good yields.47PDT and its bis-
+stannylated derivative 5were synthesized by our previously
+reported procedure.44,51The ﬁve target polymers were
+synthesized by the Migita −Kosugi −Stille coupling reaction.
+Polymerization using 4awith a methyl group on the thiophene
+ring a ﬀorded the poorly soluble polymer 1DT , resulting in a
+low yield and number-average molecular weight ( Mn= 9.4 kDa,
+Table 1). In contrast, the other four polymers, with longer alkyl
+chains on the thiophene ring, were su ﬃciently soluble in hot
+chlorobenzene (for 12OD andBOBO ) and hot chloroform
+(for 12DT andHDHD ), respectively. Polymers 12OD and
+BOBO gave high number-average molecular weights ( Mn)o f
+up to 26.8 and 56.9 kDa, respectively. Re ﬂecting their high
+number-average molecular weights, their concentrated solu-tions have high viscosity. In contrast, polymers 12DT and
+HDHD have high solubility, but only low- M
+npolymers (13.5
+and 19.0 kDa) were obtained. Although we optimized thepolymerization conditions, including other catalysts, ligands,and solvents, the desired high- M
+npolymers could not be
+obtained. These results indicate that substitution with bulkierside chains may suppress chain growth during polymerization.
+Physicochemical Properties. Diﬀerential scanning calo-
+rimetry (DSC) was performed to evaluate the thermal stabilityof the polymers (Figure S2). In spite of having long ﬂexible
+alkyl chains, all ﬁve polymers showed no transition peak up to
+250°C. Such high thermal stability is attributed to a rigid
+polymer backbone originating from a largely π-extended PDT
+framework. Figure 1 shows the UV −vis absorption spectra of
+polymers in chlorobenzene (CB) solution and their thin ﬁlms.
+In both solution and ﬁlms, all polymers showed a broad
+absorption up to 780 nm, corresponding to energy gaps of 1.6 −
+1.7 eV. The absorption spectra of polymers 12OD ,12DT , and
+BOBO in solution showed two well-de ﬁned peaks at 620 and
+675 nm, which were almost identical to those observed in theirthin ﬁlms. This result indicates that these three polymers
+strongly aggregate in solution owing to strong intermolecularinteraction. When the solution was heated to ca. 80 °C, the
+absorption peaks of 12OD and 12DT decreased and blue-
+shifted, which re ﬂects the disaggregation of the polymers
+(Figure S3). Moreover, upon heating, the 675 nm in-solutionabsorption peaks of 12OD remained as a shoulder peak, while
+the corresponding peaks of 12DT disappeared, indicating that
+12OD , with shorter branched alkyl chains, has a stronger
+intermolecular interaction than 12DT . In contrast, the
+absorption spectrum of BOBO was not changed even upon
+heating. This result suggests that BOBO forms a polymer
+aggregate even in a high-temperature solution, which re ﬂects
+the contribution from a large number of repeating units. Thesestrong aggregation tendencies are expected to a ﬀord a highly
+ordered structure in the solid state, which can allow e ﬀective
+carrier transport. In contrast to these three polymers, 1DT and
+HDHD in solution showed one broad peak in long-wavelength
+regions, while a quite small shoulder appeared in their thinﬁlms, indicating that 1DT and HDHD have a weaker
+intermolecular interaction.
+Electrochemical properties of the polymers in thin ﬁlms were
+measured by cyclic voltammetry (Figure S4 and Table 2). Allpolymers showed one reversible oxidation peak, and their
+HOMO energy levels were estimated from their oxidation
+onsets to be −5.3 to−5.5 eV. The polymers with all branched
+alkyl chains tend to have slightly deeper HOMO energy levels
+than those with two linear and two branched alkyl chains. Thistendency, except for 12OD , was consistent with their ionization
+potential (IP) as estimated by photoelectron yield spectroscopy(PYS) in air (Figure S5). Thus, BOBO- andHDHD -basedTable 1. Molecular Weights of Polymers
+polymer Mn/kDaaMw/kDaaPDIaDP nb
+1DT 9.4 11.9 1.27 7
+12OD 26.8 37.3 1.39 17
+12DT 13.5 20.5 1.52 8
+BOBO 56.9 106.1 1.87 41
+HDHD 19.0 28.7 1.51 12
+aDetermined by GPC measurements using polystyrene standards and
+o-dichlorobenzene ( o-DCB) as the eluent at 140 °C.bDegree of
+polymerization (DPn) based on the repeating unit.
+Figure 1. UV−vis absorption spectra of polymers (a) in solution and
+(b) in thin ﬁlms.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00622
+Macromolecules XXXX, XXX, XXX −XXXE
+devices are expected to show a slightly higher Vocthan the other
+three polymers.52
+Two-Dimensional Grazing Incidence X-ray Di ﬀraction
+(2D-GIXD) Analysis of Polymer/PC 61BM Blended Films.
+Two-dimensional grazing incidence X-ray di ﬀraction (2D-
+GIXD) analyses of polymer ﬁlms have widely been utilized to
+study molecular orientation and orders of the polymers.532D-
+GIXD patterns of the polymer/PC61BM blended ﬁlms on an
+ITO/(PEDOT:PSS) substrat e are depicted in Figure 2.
+Diﬀraction peaks at 0.26 Å−1along the qxyaxis and 1.75 Å−1
+along the qzaxis, corresponding to a lamellar structure and the
+π−πstacking distance of the polymers, respectively, were
+observed from the 1DT /PC 61BM blended ﬁlms, but these
+diﬀractions were weak and showed a ring. These observations
+indicate that 1DT is almost amorphous in the solid state. Low
+crystallinity and insu ﬃcient solubility of 1DT may result in low
+thin-ﬁlm quality. For 12OD and12DT with mixed linear and
+branched alkyl chains, second- and third-order di ﬀraction peaks
+in the qzaxis direction at 0.32 and 0.30 Å−1, respectively,
+corresponding to a lamellar structure were observed, but such
+(h00) di ﬀractions showed an arc or ring shape. In addition, the
+(010) di ﬀractions along the qzaxis at 1.78 and 1.76 Å−1also
+showed arc or ring shapes, indicating that edge-on and face-on
+crystallites coexist in thin ﬁlms of 12OD and12DT . The face-
+on ratio of 12OD and 12DT , roughly calculated from the
+intensities of the lamellar peaks in qxyand qzaxis ( Ixy/Iz),34,54
+are 0.23 and 0.07, respectively, suggesting that 12OD and
+12DT predominantly have an edge-on orientation. Further-
+more, the π−πstacking distances of 12OD and12DT are 3.52and 3.56 Å, respectively, which are suitable for e ﬀective charge
+transport.
+On the other hand, BOBO andHDHD with all branched
+alkyl chains also showed a ring-shaped ( h00) di ﬀraction, but
+only ﬁrst-order di ﬀraction was observed. In addition, their
+(010) di ﬀractions appeared as a short arc and only in the qzaxis
+direction, indicating that their orientation modes were di ﬀerent
+from those of 12OD and12DT in the solid state. From these
+diﬀractions, BOBO andHDHD seem mainly to form with a
+face-on orientation. However, approximate face-on ratios ofBOBO and HDHD were calculated to be 0.08 and 0.26,
+respectively. Although the edge-on crystallite was dominant, the
+diﬀraction of BOBO was also weak, indicative of its almost
+amorphous structure in the solid state. The edge-on
+component was also predominant in HDHD , but a highly
+ordered face-on crystallite was also present. Among all the
+polymers, we postulated that HDHD has the most suitable
+orientation for PSC. However, BOBO andHDHD have longer
+π−πstacking distances at 3.66 and 3.72 Å, respectively,
+suggesting that four bulky branched alkyl chains diminished the
+eﬃciency of π−πoverlap between neighboring polymer
+backbones.
+Characteristics of Conventional Bulk-Heterojunction
+Solar Cells. To evaluate the solar cell performance of
+polymers, conventional bulk-heterojunction solar cell devices
+with the con ﬁguration of ITO/(PEDOT:PSS)/(poly-
+mer:PC
+61BM)/Ca (10 nm)/Al (80 nm) were fabricated and
+characterized. Figure 3 depicts typical current density −voltage
+(J−V) characteristics under AM 1.5 G simulated solarTable 2. Physicochemical Properties of Polymers
+polymer λmax,rt (λmax,heated )/nmaλmax/nmbEgopt/eVcEHOMO /eVdIP/eVeELUMO /eVf
+1DT 610 (588) 613 1.59 −5.35 5.32 −3.76
+12OD 625, 680 (620, 675) 621, 671 1.60 −5.45 5.25 −3.85
+12DT 622, 680 (613) 621, 674 1.60 −5.45 5.41 −3.85
+BOBO 624, 675 (622, 670) 623, 675 1.69 −5.50 5.49 −3.81
+HDHD 608 (600) 618 1.65 −5.51 5.47 −3.86
+aAbsorption maxima in solution at room temperature and at ca. 80 °C.bAbsorption maxima in thin ﬁlms.cOptical energy gaps in thin ﬁlm estimated
+from absorption edge ( λedge).dEstimated from the oxidation onset vs Ag/Ag+;EHOMO =−4.72−Eox
+onset.eIonization potentials were determined by
+photoelectron yield spectroscopy (PYS) in air.fEstimated with the following equation; ELUMO =EHOMO−Egopt.
+Figure 2. 2D-GIXD patterns of polymer thin ﬁlms blended with PC61BM on (PEDOT:PSS)-treated ITO substrates: (a) 1DT , (b) 12OD , (c)
+12DT , (d) BOBO , and (e) HDHD .Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00622
+Macromolecules XXXX, XXX, XXX −XXXF
+irradiation of the fabricated solar cells at 1 sun (100 mW cm−2),
+and their optimized photovoltaic properties are summarized inTable 3. In general, the use of processing additives such as 1,8-diiodooctane (DIO) and 1-chloronaphthalene is a well-knowneﬀective method to drastically enhance the solar cell perform-
+ance, which typically promote the phase separation during theﬁlm drying processes.
+55However, we found that such solvent
+additives are not so e ﬀective (Figure S6 and Table S1) because
+the strong intermolecular interaction of PDT-based polymersmay excessively drive the phase segregation by adding thesolvent additive. The cell with 1DT showed no photovoltaic
+behavior due to a short circuit because of the low quality of its
+thinﬁlm. Testing 12OD and12DT bearing both linear and
+branched alkyl chains, the cell with 12OD showed the higher
+solar cell performance, with a PCE value up to 2.54%,compared with 1.82% for 12DT . One of the reasons for the
+lower performance of 12DT may be a di ﬀerent molecular order
+in the solid state. The predominant edge-on orientation of12DT is unfavorable for PSC, which prevents a high J
+sc.35,36
+Another reason for their di ﬀering performance may be the
+surface morphology of the blended ﬁlms (Figure 4); 12OD
+formed an appropriate microphase separation structure with aroot-mean-square (RMS) of 0.9 nm, which can lead to e ﬀective
+charge separation, whereas 12DT has larger domains and
+greater roughness (RMS = 3.5 nm). Such a large phaseseparation structure prevents the generation of photocurrent,resulting in a limited J
+sc.56In fact, the cell with 12DT showed a
+lower photovoltaic response, and the contribution of 12DT to
+photocurrent conversion is smaller than that of 12OD (Figure
+3b). Comparing BOBO with HDHD , both of which bear all
+branched alkyl chains, the cell with BOBO also exhibited a
+higher PCE (up to 3.83%) than that with HDHD (1.26%). In
+spite of a suitable face-on orientation for PSC, the Jscof the
+HDHD -based cell is signi ﬁcantly lower. Similarly to 12OD and
+BOBO , a well-separated morphology (RMS = 2.9 nm) for
+HDHD was observed, but HDHD formed well-de ﬁned
+discontinuous spherical grains (150 −200 nm). This large-
+scale phase separation reduces the donor/acceptor interfaceand limits exciton dissociation, resulting in low photocurrent
+generation and poor charge carrier mobility.56−58This result is
+consistent with the fact that the HDHD -based cell showed a
+small photovoltaic response (EQEmax= 5%) throughout UV −
+vis regions and an order-of-magnitude lower SCLC holemobility (3.1 ×10
+−5cm2V−1s−1) than that of BOBO (2.0×
+10−4cm2V−1s−1) (Figure S7). One of the reason for such large
+phase separation in 12DT andHDHD may attributed to their
+low number-average molecular weight. Low- Mnpolymer tends
+to form unsuitable discontinuous network, which could reducecharge-collection e ﬃciency, leading to lower solar cell perform-
+ance.59
+Of all the polymers, solar cell devices using BOBO and
+HDHD with all branched side chains tended to show higher
+Vocthan 12OD and12DT with both linear and branched side
+chains, which is attributed to their deeper HOMO energy
+levels. In addition, BOBO andHDHD also exhibited a higher
+FF than 12OD and12DT . The low FFs of 12OD - and 12DT -
+based cells are attributed to their S-kink curve owing to highseries resistances of 71.7 and 103 Ωcm
+2, respectively. These S-
+kink curves are caused by several factors, such as imbalanced
+hole and electron mobilities in the active layers,60contact
+resistance at bu ﬀer/active layer interfaces,61and a charge
+extraction barrier.62,63From measurements of hole mobilities
+by SCLC, all polymers (except for HDHD) have similar hole
+mobilities (2.0 −2.7×10−4cm2V−1s−1), which may not a ﬀect
+FF. In addition, the HOMO energy levels of BOBO and
+HDHD are slightly deeper than those of 12OD and12DT ,
+which did not contribute to the extraction barrier. Although it is
+uncertain at present why the S-kink curve occurred, one
+possible reason for a large series resistance may be themolecular orientation. From 2D-GIXD patterns, 12OD and
+12DT /PC
+61BMﬁlms have highly oriented edge-on crystallites
+with multiordered ( h00) di ﬀraction compared with BOBO and
+HDHD . We thus speculated that the existence of these
+unfavorable orientations limited charge extraction, leading to alarge contact resistance. In addition, an extremely high number-average molecular weight of BOBO may promote an
+appropriate interpenetrating network in the blended ﬁlms
+with PC
+61BM, allowing e ﬃcient charge dissociation and carrier
+transport with low recombination.59From these results, the cell
+with BOBO showed the best solar cell performance PCE, up to
+3.83%.
+Characteristics of Inverted Bulk-Heterojunction Solar
+Cells. According to the recent literature, inverted PSCs have
+demonstrated better PCE values than typical conventional
+PSCs.15,64,65The main reasons for the higher performance of
+the inverted PSCs are their vertical phase separation and aconcentration gradient in the active layers, which relate to thediﬀerence in surface energy between the polymers and PCBM.
+This vertical phase separation can lead to e ﬃcient charge
+collection and less recombination, resulting in better perform-
+Figure 3. (a)J−Vcharacteristics and (b) EQE spectra of polymer/
+PC61BM-based conventional bulk-heterojunction solar cells.
+Table 3. Device Performance of Polymers
+polymer p/n ratioathickness/nmbJsc/mA cm−2Voc/V FF PCE max(PCE avg)/% μh/cm2V−1s−1c
+12OD 1:1 124 8.18 0.78 0.40 2.54 (2.43) 2.7 ×10−4
+12DT 1:1 119 4.80 0.80 0.47 1.82 (1.64) 2.4 ×10−4
+BOBO 1:3 125 8.03 0.84 0.57 3.83 (3.58) 2.0 ×10−4
+HDHD 1:1 119 2.19 0.92 0.63 1.26 (1.13) 3.1 ×10−5
+aWeight ratios of polymers and PC61BM.bAverage thickness of active layers.cSCLC hole mobility estimated using hole-only devices with the device
+conﬁguration of ITO/(PEDOT:PSS)/polymer:PC 61BM/MoO 3(6 nm)/Al (80 nm).Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00622
+Macromolecules XXXX, XXX, XXX −XXXG
+ance.15,26,66Therefore, we fabricated and characterized inverted
+solar cells with the structure ITO/ZnO/(polymer:PC 61BM or
+PC71BM) to further improve the PCE value. Figure 5 depicts
+current density −voltage ( J−V) characteristics under AM 1.5 G
+simulated solar irradiation of the fabricated solar cells at 1 sun(100 mW cm
+−2); their optimized photovoltaic properties are
+summarized in Table 4. Alone among all the inverted PSCs,HDHD -based cells exhibited poorer performance than conven-
+tional cells due to the reduced J
+scand FF with both fullerene
+acceptors. Surface morphologies of HDHD /PCBM ﬁlms on an
+ITO/ZnO substrate revealed that HDHD formed larger
+domains and showed some de ﬁnite cracks and signi ﬁcant
+roughness, which could be the reason for its poor performance
+as similar to that of conventional solar cells (Figure S8). Incontrast, inverted cells with the other three polymers andPC
+61BM exhibited enhanced performance, with PCEs of 4.66%
+for12OD , 3.07% for 12DT , and 4.53% for BOBO . It is clear
+that the improvement in PCE is mainly attributable to theincreased FF and J
+sc. In particular, the S-kink curve in 12OD
+and12DT completely disappeared, resulting in a very high FF,
+up to 0.70. This might be attributed to the improvement ofcontact resistance at the interfaces, which can promoteenhanced charge extraction and/or less recombination.
+64,67In
+the devices using PC 71BM as an n-type semiconductor, theperformance of the 12DT -based cell was almost identical to
+that with PC 61BM. Re ﬂecting the increased EQE spectra
+(Figure S9), the Jscof12DT /PC 71BM increased from 5.22 to
+6.63 mA cm−2, but FF drastically decreased. Considering the
+almost identical morphologies (Figure S7), the reason may bethe di ﬀerence in electron mobility between PC
+61BM and
+PC71BM,68which can lead to imbalanced mobility. On the
+other hand, the Jscvalues of 12OD - and BOBO -based cells
+increased up to 9.99 and 10.70 mA cm−2, respectively, without
+any noticeable loss in Vocor FF. From EQE spectra, they
+showed higher photoresponse throughout the visible region,which is consistent with the increased J
+sc. As a result, BOBO -
+based cells achieved the best PCE value of 5.28%.
+2D-GIXD Patterns of Polymer/PC61BM Blended Films
+on an ITO/ZnO Substrate. Figure 6 shows 2D-GIXD
+patterns of polymer /PC61BMﬁlms on a ZnO-coated ITO
+substrate. In the ﬁlms of 12OD and12DT ,(h00) di ﬀraction up
+to the second order and (010) di ﬀraction were observed as an
+arc and a ring, respectively. Calculated face-on ratios ( Ixy/Iz) are
+0.03 and 0.08, respectively, which correspond to predominantlyedge-on orientations. In contrast, in the ﬁlms of BOBO and
+HDHD with all branched alkyl chains, ring-shaped (100) and
+weak (010) di ﬀractions in the q
+zaxis direction were observed.
+These ﬁlms have slightly higher face-on ratios of 0.12 and 0.41,
+respectively. These results suggest that BOBO andHDHD
+Figure 4. Error-signal images (2 ×2μm) of polymer/PC61BM
+blended ﬁlm on ITO/(PEDOT:PSS) substrate: (a) 12OD , (b) 12DT ,
+(c)BOBO , and (d) HDHD .
+Figure 5. J−Vcharacteristics of the inverted bulk-heterojunction solar
+cells: (a) polymer/PC 61BM and (b) polymer/PC 71BM.
+Table 4. Solar Cell Performances of Polymer/PCxBM-Based Devices
+polymer acceptor p/n ratioasolventbthickness/nmcJsc/mA cm−2Voc/V FF PCE max(PCE avg)/%
+12OD PC61BM 1:1 CB 121 8.74 0.81 0.66 4.66 (4.39)
+PC71BM 1:1 DCB 120 9.99 0.80 0.63 5.06 (4.46)
+12DT PC61BM 1:1 CB 114 5.22 0.83 0.71 3.07 (2.87)
+PC71BM 1:1 DCB 108 6.63 0.82 0.57 3.10 (2.26)
+BOBO PC61BM 1:3 CB 116 8.93 0.81 0.63 4.53 (4.40)
+PC71BM 1:2 DCB 126 10.70 0.82 0.60 5.28 (5.18)
+HDHD PC61BM 1:1 CB 100 1.41 0.88 0.48 0.60 (0.42)
+PC71BM 1:1 DCB 115 2.05 0.90 0.59 1.09 (0.94)
+aWeight ratios of polymers and PC xBM.bSpin-coating solvent of active layers.cAverage thickness of active layers.
+Figure 6. 2D-GIXD patterns of polymer ﬁlms blended with PC61BM
+on ZnO-coated ITO substrate: (a) 12OD , (b) 12DT , (c) BOBO , and
+(d)HDHD .Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00622
+Macromolecules XXXX, XXX, XXX −XXXH
+ﬁlms self-organize into more suitable orientations for PSC than
+12OD and12DT ﬁlms on an ITO/ZnO substrate, though their
+main molecular orientations are still edge-on. From J−V
+characteristics, their solar cell performances did not depend ontheir molecular orientations. A possible reason for thesephenomena is their weak di ﬀraction patterns. In comparison
+with ﬁlms on an ITO/(PEDOT:PSS) substrate, di ﬀraction
+peaks were weaker. We thus conclude that their amorphousnatures led to no dependence of their photovoltaic perform-ance on their molecular orientations. Such crystallinity changesmay be attributed to the surface energy di ﬀerence of the
+substrates. In addition, the sulfur atoms of neighboringthiophene rings point in the same direction due to theaxisymmetrical structure of PDT to minimize steric strain(Figure 7). Such an axisymmetrical structure reduces theregularity of the polymer backbone, and hence alkyl side chainsdid not point in the same direction. In addition, the alkyl chainsof this axisymmetrical structure occupy the space to someextent, leading to less π−πoverlap and a less ordered
+structure.
+25
+■CONCLUSION
+In summary, we have demonstrated the synthesis, character-ization, and solar cell application of several newly developedPDT-based semiconducting polymers with isoindigo units. Thepolymers with four alkyl side chains have good solubility inorganic solvents. The polymers with shorter alkyl chains tend toshow strong aggregation and intermolecular interaction. Inconventional devices, the polymers with both linear andbranched side chains have higher crystallinity and a higherproportion of edge-on orientation than the polymers with allbranched alkyl chains, which signi ﬁcantly decreased FF and
+lowered PCE. In addition, the e ﬀect of molecular weights on
+photovoltaic performance also cannot be ruled out in thispolymer system. Low number-average molecular weight ofpolymers with longer alkyl chains led to more phase separation,and solar cells based on polymers with longer alkyl chains
+showed lower performance, indicating that high molecular
+weight are needed to form an appropriate bicontinuousnetwork. Among the polymers investigated, the BOBO -based
+cell showed the best performance, with a PCE up to 3.83%. Onthe other hand, the inverted cells of polymers 12OD and
+BOBO exhibited even better performance, with PCEs up to
+5.06 and 5.28%, respectively. Similarly to conventional solarcells, low- M
+npolymers 12DT andHDHD also showed poor
+solar cell performances than that of high- Mnpolymers. The
+polymers with all branched side chains have a higher face-onratio than those with mixed linear and branched alkyl chains,but no relationship was found between their molecular orderand their photovoltaic properties in the inverted PSCs. Theseresults may be attributed to their amorphous nature, originatingin the axisymmetrical structure of PDT, which can lead to lesseﬀective π−πoverlaps. Therefore, further improvements are
+required to achieve high PCE values by molecular modi ﬁcation
+of side chains and backbones. For instance, the substitution ofalkyl side chains at more suitable positions may enhance theπ−πoverlap among polymer backbones and might lead to an
+optimized molecular orientation. Another strategy would becombination with axisymmetrical acceptor units, which canincrease the regularity of the polymer backbone. Furthermodiﬁcation of PDT-based polymers and evaluation of the
+fabricated cells are currently underway in our laboratory.
+■ASSOCIATED CONTENT
+*SSupporting Information
+Full characterizations for all new compounds as well as detailsof physicochemical properties, surface morphologies, anddevice characteristics. The Supporting Information is availablefree of charge on the ACS Publications website at DOI:10.1021/acs.macromol.5b00622.
+■AUTHOR INFORMATION
+Corresponding Author
+*E-mail: ynishiha@okayama-u.ac.jp (Y.N.).
+Notes
+The authors declare no competing ﬁnancial interest.■ACKNOWLEDGMENTS
+This study was partly supported by the MEXT Program for
+promoting the enhancement of research universities, OkayamaFoundation for Science and Technology, and ShoraiFoundation For Science and Technology. The 2D-GIXD
+experiments were performed at BL19B2 and BL46XU of
+SPring-8 with the approval of the Japan Synchrotron RadiationResearch Institute (JASRI) (Proposals 2014A1530 and2014B1583). We gratefully thank Dr. Itaru Osaka (RIKEN,CEMS) and Dr. Tomoyuki Koganezawa (JASRI) for themeasurements of 2D-GIXD images, Dr. Koichi Sakamaki and
+Figure 7. Proposed polymer structure of 12OD .Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00622
+Macromolecules XXXX, XXX, XXX −XXXI
+Mr. Mineki Hasegawa (ADEKA Corporation) for the DSC
+analysis as well as PYS and GPC measurements, Prof. KoichiMitsudo and Prof. Seiji Suga (Okayama University) for the CVmeasurements, Prof. Yoshihiro Kubozono and Ms. ShinoHamao (Okayama University) for the EQE measurements,Prof. Naoshi Ikeda (Okayama University) for the AFM images,and Ms. Megumi Kosaka and Mr. Motonari Kobayashi at theDepartment of Instrumental Analysis, Advanced ScienceResearch Center, Okayama University, for the elementalanalyses.
+■REFERENCES
+(1) Lipomi, D. J.; Bao, Z. Energy Environ. Sci. 2011 ,4, 3314−3328.
+(2) Lizin, S.; Passel, S. V.; De Schepper, E.; Maes, W.; Lutsen, L.;
+Manca, J.; Vanderzande, D. Energy Environ. Sci. 2013 ,6, 3136−3149.
+(3) Krebs, F. C.; Espinosa, N.; Ho ̈sel, M.; Søndergaard, R. R.;
+Jørgensen, M. Adv. Mater. 2014 ,26,2 9−39.
+(4) Andersen, T. R.; Dam, H. F.; Ho ̈sel, M.; Helgesen, M.; Carle, J.
+E.; Larsen-Olsen, T. T.; Gevorgyan, S. A.; Andreasen, J. W.; Adams, J.;
+Li, N.; Machui, F.; Spyropoulos, G. D.; Ameri, T.; Lemaître, N.;Legros, M.; Scheel, A.; Gaiser, D.; Kreul, K.; Berny, S.; Lozman, O. R.;
+Nordman, S.; Va ̈limäki, M.; Vilkman, M.; Søndergaard, R. R.;
+Jørgensen, M.; Brabec, C. J.; Krebs, F. C. Energy Environ. Sci. 2014 ,
+7, 2925−2933.
+(5) Zhou, H.; Yang, L.; You, W. Macromolecules 2012 ,45, 607−632.
+(6) Dou, L.; You, J.; Hong, Z.; Xu, Z.; Li, G.; Street, R. A.; Yang, Y.
+Adv. Mater. 2013 ,25, 6642−6671.
+(7) Jeffries-EL, M.; Kobilka, B. M.; Hale, B. J. Macromolecules 2014 ,
+47, 7253−7271.
+(8) He, Y.; Hong, W.; Li, Y. J. Mater. Chem. C 2014 ,2, 8651−8661.
+(9) Graham, K. R.; Cabanetos, C.; Jahnke, J. P.; Idso, M. N.; El
+Labban, A.; Ndjawa, G. O. N.; Heumueller, T.; Vandewal, K.; Salleo,
+A.; Chmelka, B. F.; Amassian, A.; Beaujuge, P. M.; McGehee, M. D. J.
+Am. Chem. Soc. 2014 ,136, 9608−9618.
+(10) Ameri, T.; Li, N.; Brabec, C. J. Energy Environ. Sci. 2013 ,6,
+2390−2413.
+(11) Adebanjo, O.; Maharjan, P. P.; Adhikary, P.; Wang, M.; Yang, S.;
+Qiao, Q. Energy Environ. Sci.
+2013 ,6, 3150−3170.
+(12) Zhou, H.; Zhang, Y.; Seifter, J.; Collins, S. D.; Luo, C.; Bazan, G.
+C.; Nguyen, T.-Q.; Heeger, A. J. Adv. Mater. 2013 ,25, 1646−1652.
+(13) Lu, L.; Xu, T.; Chen, W.; Lee, J. M.; Luo, Z.; Jung, I. H.; Park,
+H. I.; Kim, S. O.; Yu, L. Nano Lett. 2013 ,13, 2365−2369.
+(14) Choi, H.; Lee, J.-P.; Ko, S.-J.; Jung, J.-W.; Park, H.; Yoo, S.; Park,
+O.; Jeong, J.-R.; Park, S.; Kim, J. Y. Nano Lett. 2013 ,13, 2204−2208.
+(15) He, Z.; Zhong, C.; Su, S.; Xu, M.; Wu, H.; Cao, Y. Nat. Photonics
+2012 ,6, 591−595.
+(16) Li, Y. Acc. Res. Chem. 2012 ,45, 723−733.
+(17) Cui, C.; Wong, W.-Y.; Li, Y. Energy Environ. Sci. 2014 ,7, 2276−
+2284.
+(18) Guo, X.; Zhang, W.; Ma, W.; Ye, L.; Zhang, S.; Liu, S.; Ade, H.;
+Huang, F.; Hou, J. Adv. Mater. 2014 ,26, 4043−4049.
+(19) Liu, Y.; Zhao, J.; Li, Z.; Mu, C.; Ma, W.; Hu, H.; Jiang, K.; Lin,
+H.; Ade, H.; Yan, H. Nat. Commun. 2014 ,5, 5293/1 −8.
+(20) Zhang, S.; Ye, L.; Zhao, W.; Yang, B.; Wang, Q.; Hou, J. Sci.
+China Chem. 2015 ,58, 248−256.
+(21) You, J.; Dou, L.; Yoshimura, K.; Kato, T.; Ohya, K.; Moriarty,
+T.; Emery, K.; Chen, C.-C.; Gao, J.; Li, G.; Yang, Y. Nat. Commun.
+2013 ,4, 1446−1455.
+(22) Chen, C.-C.; Chang, W.-H.; Yoshimura, K.; Ohya, K.; You, J.;
+Gao, J.; Hong, Z.; Yang, Y. Adv. Mater. 2014 ,26, 5670−5677.
+(23) Rashid bin Mohd Yusoff, A.; Kim, D.; Kim, H. P.; Shineider, F.
+K.; da Silva, W. J.; Jang, J. Energy Environ. Sci. 2015 ,8, 303−316.
+(24) McCulloch, I.; Ashraf, R. S.; Biniek, L.; Bronstein, H.; Combe,
+C.; Donaghey, J. E.; James, D. I.; Nielsen, C. B.; Schroeder, B. C.;
+Zhang, W. Acc. Chem. Res. 2012 ,45, 714−722.
+(25) Osaka, I.; Shimawaki, M.; Mori, H.; Doi, I.; Miyazaki, E.;
+Koganezawa, T.; Takimiya, K. J. Am. Chem. Soc. 2012 ,134, 3498−
+3507.(26) Guo, X.; Zhou, N.; Lou, S. J.; Smith, J.; Tice, D. B.; Hennek, J.
+W.; Ortiz, R. P.; Navarrete, J. T. L.; Li, S.; Strzalka, J.; Chen, L. X.;Chang, R. P. H.; Facchetti, A.; Marks, T. J. Nat. Photonics 2013 ,7,
+825−833.
+(27) Wu, Y.; Li, Z.; Ma, W.; Huang, Y.; Huo, L.; Guo, X.; Zhang, M.;
+Ade, H.; Hou, J. Adv. Mater. 2013 ,25, 3449−3455.
+(28) Wang, N.; Chen, Z.; Jiang, Z. J. Am. Chem. Soc. 2013 ,135,
+17060−17068.
+(29) Piliego, C.; Holcombe, T. W.; Douglas, J. D.; Woo, C. H.;
+Beaujuge, P. M.; Fre ́chet, J. M. J. J. Am. Chem. Soc. 2010 ,132, 7595−
+7597.
+(30) Zhou, N.; Guo, X.; Ortiz, R. P.; Li, S.; Zhang, S.; Chang, R. P.
+H.; Facchetti, A.; Marks, T. J. Adv. Mater. 2012 ,24, 2242−2248.
+(31) Son, H. J.; Lu, L.; Chen, W.; Xu, T.; Zheng, T.; Carsten, B.;
+Strzalka, J.; Darling, S. B.; Chen, L. X.; Yu, L. Adv. Mater. 2013 ,25,
+838−843.
+(32) Qin, T.; Zajaczkowski, W.; Pisula, W.; Baumgarten, M.; Chen,
+M.; Gao, M.; Wilson, G.; Easton, C. D.; Mu ̈llen, K.; Watkins, S. E. J.
+Am. Chem. Soc. 2014 ,136, 6049−6055.
+(33) Jianguo, M.; Bao, Z. Chem. Mater.
+2014 ,26, 604−615.
+(34) Osaka, I.; Saito, M.; Koganezawa, T.; Takimiya, K. Adv. Mater.
+2014 ,26, 331−338.
+(35) Osaka, I.; Kakara, T.; Takemura, N.; Koganezawa, T.; Takimiya,
+K.J. Am. Chem. Soc. 2013 ,135, 8834−8837.
+(36) Yang, L.; Tumbleston, J. R.; Zhou, H.; Ade, H.; You, W. Energy
+Environ. Sci. 2013 ,6, 316−326.
+(37) Cabanetos, C.; El Labban, A.; Bartlet, J. A.; Douglas, J. D.;
+Mateker, W. R.; Fre ́chet, J. M. J.; McGehee, M. D.; Beaujuge, P. M. J.
+Am. Chem. Soc. 2013 ,135, 4656−4659.
+(38) Zhang, Z.-G.; Li, Y. Sci. China Chem. 2015 ,58, 192−209.
+(39) Osaka, I.; Takimiya, K. Polymer 2015 ,59,A 1−A15.
+(40) Kroon, R.; de Z. Mendaza, A. D.; Himmelberger, S.; Bergqvist,
+J.; Bäcke, O.; Faria, G. C.; Gao, F.; Obaid, A.; Zhuang, W.; Gedefaw,
+D.; Olsson, E.; Ingana ̈s, O.; Salleo, A.; Mu ̈ller, C.; Andersson, M. R. J.
+Am. Chem. Soc. 2014 ,136, 11578 −11581.
+(41) Nguyen, T. L.; Choi, H.; Ko, S.-J.; Uddin, M. A.; Walker, B.;
+Yum, S.; Jeong, J.-E.; Yun, M. H.; Shin, T. J.; Hwang, S.; Kim, J. Y.;
+Woo, H. Y. Energy Environ. Sci. 2014 ,7, 3040−3051.
+(42) Nishihara, Y.; Kinoshita, M.; Hyodo, K.; Okuda, Y.; Eguchi, R.;
+Goto, H.; Hamao, S.; Takabayashi, Y.; Kubozono, Y. RSC Adv. 2013 ,
+3, 19341 −19347.
+(43) Kubozono, Y.; He, X.; Hamao, S.; Teranishi, K.; Goto, H.;
+Eguchi, R.; Kambe, T.; Gohda, S.; Nishihara, Y. Eur. J. Inorg. Chem.
+2014 , 3806−3819.
+(44) Mori, H.; Suetsugu, M.; Nishinaga, S.; Chang, N.-H.; Nonobe,
+H.; Okuda, Y.; Nishihara, Y. J. Polym. Sci., Part A: Polym. Chem. 2015 ,
+53, 709−718.
+(45) Wang, E.; Mammo, W.; Andersson, M. R. Adv. Mater. 2014 ,26,
+1801−1826.
+(46) Lu, J.; Liang, F.; Drolet, N.; Ding, J.; Tao, Y.; Movileanu, R.
+Chem. Commun. 2008 , 5315−5317.
+(47) Wang, E.; Ma, Z.; Zhang, Z.; Vandewal, K.; Henriksson, P.;
+Inganäs, O.; Zhang, F.; Andersson, M. R. J. Am. Chem. Soc. 2011 ,133,
+14244−14247.
+(48) Gaussian 09, Revision A.02 : Frisch, M. J.; Trucks, G. W.;
+Schlegel, H. B.; Scuseria, G. E.; Robb, M. A.; Cheeseman, J. R.;
+Scalmani, G.; Barone, V.; Mennucci, B.; Petersson, G. A.; Nakatsuji,
+H.; Caricato, M.; Li, X.; Hratchian, H. P.; Izmaylov, A. F.; Bloino, J.;Zheng, G.; Sonnenberg, J. L.; Hada, M.; Ehara, M.; Toyota, K.;
+Fukuda, R.; Hasegawa, J.; Ishida, M.; Nakajima, T.; Honda, Y.; Kitao,
+O.; Nakai, H.; Vreven, T.; Montgomery, J. A., Jr.; Peralta, J. E.;Ogliaro, F.; Bearpark, M.; Heyd, J. J.; Brothers, E.; Kudin, K. N.;
+Staroverov, V. N.; Kobayashi, R.; Normand, J.; Raghavachari, K.;
+Rendell, A.; Burant, J. C.; Iyengar, S. S.; Tomasi, J.; Cossi, M.; Rega,N.; Millam, N. J.; Klene, M.; Knox, J. E.; Cross, J. B.; Bakken, V.;
+Adamo, C.; Jaramillo, J.; Gomperts, R.; Stratmann, R. E.; Yazyev, O.;
+Austin, A. J.; Cammi, R.; Pomelli, C.; Ochterski, J. W.; Martin, R. L.;Morokuma, K.; Zakrzewski, V. G.; Voth, G. A.; Salvador, P.;D a n n e n b e r g ,J .J . ;D a p p r i c h ,S . ;D a n i e l s ,A .D . ;F a r k a s ,O ̈.;Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00622
+Macromolecules XXXX, XXX, XXX −XXXJ
+Foresman, J. B.; Ortiz, J. V.; Cioslowski, J.; Fox, D. J. Gaussian, Inc.:
+Wallingford, CT, 2009.
+(49) Shrotriya, V.; Yao, Y.; Li, G.; Yang, Y. Appl. Phys. Lett. 2006 ,89,
+063505/1 −3.
+(50) Sun, Y.; Seo, J. H.; Takacs, C. J.; Seifter, J.; Heeger, A. J. Adv.
+Mater. 2011 ,23, 1679−1683.
+(51) Hyodo, K.; Nonobe, H.; Nishinaga, S.; Nishihara, Y. Tetrahedron
+Lett. 2014 ,55, 4002−4005.
+(52) Scharber, M. C.; Mu ̈hlbacher, D.; Koppe, M.; Denk, P.;
+Waldauf, C.; Heeger, A. J.; Brabec, C. J. Adv. Mater. 2006 ,18, 789−
+794.
+(53) Rivnay, J.; Mannsfeld, S. C. B.; Miller, C. E.; Salleo, A.; Toney,
+M. F. Chem. Rev. 2012 ,112, 5488−5519.
+(54) Gopal, A.; Saeki, A.; Ide, M.; Seki, S. ACS Sustainable Chem. Eng.
+2014 ,2, 2613−2622.
+(55) Lee, J. K.; Ma, W. L.; Brabec, C. J.; Yuen, J.; Moon, J. S.; Kim, J.
+Y.; Lee, K.; Bazan, G. C.; Heeger, A. J. J. Am. Chem. Soc. 2008 ,130,
+3619−3623.
+(56) Hoppe, H.; Sariciftci, N. S. J. Mater. Chem. 2006 ,16,4 5−61.
+(57) Kouijzer, S.; Michels, J. J.; van den Berg, M.; Gevaerts, V. S.;
+Turbiez, M.; Wienk, M. M.; Janssen, R. A. J. J. Am. Chem. Soc. 2013 ,
+135, 12057 −12067.
+(58) Chen, H.-S.; Chen, Y.-H.; Liu, C.-C.; Chien, Y.-C.; Chou, S.-W.;
+Chou, P.-T. Chem. Mater. 2012 ,24, 4766−4772.
+(59) Chu, T.-Y.; Lu, J.; Beaupre ́, S.; Zhang, Y.; Pouliot, J.-R.; Zhou, J.;
+Najari, A.; Leclerc, M.; Tao, Y. Adv. Funct. Mater. 2012 ,22, 2345−
+2351.
+(60) Tress, W.; Petrich, A.; Hummert, M.; Hein, M.; Leo, K.; Riede,
+M.Appl. Phys. Lett. 2011 ,98, 063301/1 −3.
+(61) Garcia, A.; Welch, G. C.; Ratcliff, E. L.; Ginley, D. S.; Bazan, G.
+C.; Olson, D. C. Adv. Mater. 2012 ,24, 5368−5373.
+(62) Tress, W.; Leo, K.; Riede, M. Adv. Funct. Mater. 2011 ,21,
+2140−2149.
+(63) Tsuji, M.; Saeki, A.; Koizumi, Y.; Matsuyama, N.; Vijayakumar,
+C.; Seki, S. Adv. Funct. Mater. 2014 ,24,2 8−36.
+(64) Deng, Y.; Liu, J.; Wang, J.; Liu, L.; Li, W.; Tian, H.; Zhang, X.;
+Xie, Z.; Geng, Y.; Wang, F. Adv. Mater. 2014 ,26, 471−476.
+(65) Guo, X.; Zhang, M.; Ma, W.; Ye, L.; Zhang, S.; Liu, S.; Ade, H.;
+Huang, F.; Hou, J. Adv. Mater. 2014 ,26, 4043−4049.
+(66) Xu, Z.; Chen, L.-M.; Yang, G.; Huang, C.-H.; Hou, J.; Wu, Y.;
+Li, G.; Hsu, C.-S.; Yang, Y. Adv. Funct. Mater. 2009 ,19, 1227−1234.
+(67) Liu, J.; Shao, S.; Meng, B.; Fang, G.; Xie, Z.; Wang, L.; Li, X.
+Appl. Phys. Lett. 2012 ,100, 213906/1 −3.
+(68) Anthopoulos, T. D.; de Leeuw, D. M.; Cantatore, E.; van ’t Hof,
+P.; Alma, J.; Hummelen, J. C. J. Appl. Phys. 2005 ,98, 054503/1 −3.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00622
+Macromolecules XXXX, XXX, XXX −XXXK

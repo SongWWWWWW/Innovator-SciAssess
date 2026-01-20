@@ -1,0 +1,462 @@
+www.afm-journal.de© 2020 Wiley-VCH GmbH 2008332 (1 of 41)Review
+High Triplet Energy Hosts for Blue Organic 
+Light-Emitting Diodes
+Yaxiong Wang, Ju Hui Yun, Lei Wang,* and Jun Yeob Lee*
+Blue organic light-emitting diodes (OLEDs) have been a bottleneck for 
+OLEDs lighting and flexible displays. Improving the operational lifetimes and 
+simultaneously decreasing efficiency roll-off while maintaining high quantum 
+efficiency is currently a challenge in the scientific community and industry. Optimizing the fabrication process of devices and developing stable and 
+efficient luminescence and transporting materials and developing host mate-
+rials with high triplet energy is an effective way to overcome this obstacle. On the one hand, the host material can disperse the blue emitters to reduce 
+the possibility of exciton annihilation. On the other hand, it can adjust the 
+carrier transport, exciton formation, and energy transfer in the device. In recent years, many efforts have been undertaken for the design, synthesis, 
+and applications of the novel host. A systematic summary and comments on 
+the recent advances of high triplet energy hosts for blue OLEDs are provided here, which specifically include bipolar transport hosts, single thermally 
+activated delayed fluorescence (TADF) hosts, TADF assistant hosts, exciplex 
+hosts, exciplex free type mixed hosts, and electroplex hosts. Moreover, future prospects for host for high performance blue OLEDs are also proposed.
+DOI: 10.1002/adfm.202008332Y . Wang, Prof. L. Wang
+Wuhan National Laboratory for OptoelectronicsHuazhong University of Science and TechnologyWuhan 430074, P. R. ChinaE-mail: wanglei@mail.hust.edu.cn
+Dr. J. H. Yun, Prof. J. Y . Lee
+A School of Chemical EngineeringSungkyunkwan University2066, Seobu-ro, Jangan-gu, Suwon-si, Gyeonggi-do 440–746, KoreaE-mail: leej17@skku.edu
+The ORCID identification number(s) for the author(s) of this article can be found under https://doi.org/10.1002/adfm.202008332.According to spin statistics, the elec-
+trogenerated excitons have a 1:3 ratio of 
+singlet and triplet excitons in OLED. For 
+conventional fluorescent OLEDs, only sin-
+glet excitons can be utilized, thus maximal internal quantum efficiency (IQE) is 25%. To improve triplet excitons utilization, 
+room-temperature phosphorescence and 
+thermally activated delayed fluorescence (TADF) emitters have been put forward by Forrest and co-workers
+[3] and Adachi 
+and co-workers,[4] respectively. Due to 
+the strong spin–orbit coupling of heavy metals
+[3] and reverse intersystem crossing 
+of triplet excitons,[4] all excitons can be 
+used for light emission, which results in 100% of the IQE. After years of develop-
+ment, the green and red phosphorescent 
+OLEDs have already met the requirement of display. However, operational lifetimes and efficiency of blue OLEDs are still 
+inadequate. For instance, the conventional 
+blue fluorescent OLED
+S show long device 
+lifetime and small efficiency roll-off but low efficiency, whereas the blue phosphorescent and TADF OLED
+S exhibit satisfactory 
+efficiency (maximum external quantum efficiency (EQE max) 
+of over 30%)[5] but poor device lifetime (T 90 of 160 h at an ini-
+tial luminance of 2000  cd m−2 for sky-blue phosphorescent 
+OLEDs,[6] T90 of 35.4 h at an initial luminance of 5000 cd m−2, 
+and T 80 of over 60 h at an initial luminance of 1000 cd m−2 for 
+sky-blue and deep-blue TADF-based OLEDs,[7] respectively.) 
+and large efficiency roll-off. Most emitters such as conventional fluorescent, phosphorescent and TADF emitters suffer from 
+concentration-caused emission quenching and exciton annihi-
+lation processes. In particular, in the case of blue phosphores-cent and TADF emitters, high emission energy (>2.7  eV) and long triplet exciton lifetime easily create hot excitons or hot 
+polarons (≈6 eV) by exciton annihilation processes, which accel-
+erates the material aging due to higher energy than bond dis-sociation energies.
+[8] Therefore, to improve efficiency, enhance 
+device lifetime and reduce efficiency roll-off of blue OLEDs, it is necessary to disperse those blue emitters in a high energy 
+host to attenuate exciton concentration and alleviate exciton 
+annihilation.
+Generally, the main roles of the hosts are to transport car -
+riers, generate excitons, and transfer the exciton energy to the 
+blue phosphors or TADF emitters. Holes and electrons are 
+injected from charge transport layers and then transported in the emitting layer mostly through the hosts although some carriers are directly trapped by the dopants. Most holes and 1. Introduction
+Organic light-emitting diodes (OLEDs) have developed rapidly since Dr. Tang prepared the first efficient electroluminescent devices with low-voltage in 1987 .
+[1] Light weight, high contrast, 
+wide-viewing angle, high brightness, fast response time, wide color gamut, low power consumption, and no need for back-
+light have allowed OLEDs to be a hopeful replacement for other 
+display technologies, like liquid crystal display. In OLED, the used materials are mostly organic materials and loose van der Waals bonds between organic molecules endow OLEDs with intrinsic flexibility, so OLEDs are viewed as an ideal candidate 
+for flexible displays.
+[2]
+Adv. Funct. Mater. 2021, 31, 2008332
+
+www.afm-journal.de www.advancedsciencenews.com2008332 (2 of 41) © 2020 Wiley-VCH GmbH
+electrons recombine in the host and form excitons in the host. 
+Instead of photon generation by the host, the exciton energy of the host is transferred to the dopants via Förster and Dexter 
+energy transfer (FET and DET) mechanisms. Eventually, the 
+dopant emits light with the assistance of the host suppressing intermolecular interaction and exciton quenching.
+To fulfil the main functions of the hosts, the host materials 
+for the blue emitters should meet the following requirements: i) The host should have a high triplet energy (E
+T) above 2.7 
+eV to avoid back energy transfer from the dopant to the host; ii) highest occupied molecular orbital (HOMO) and lowest 
+unoccupied molecular orbital (LUMO) energy levels are in 
+close alignment with those of adjacent layers to reduce the charge-injection barriers and device driving voltages; iii) the charge mobility of the host materials should be high and bal-
+anced so that the recombination zone can be widely dispersed 
+within the emitting layer; iv) the emission spectrum of the host needs to be overlapped with the absorption spectrum of the emitter for energy transfer; v) high thermal, morpholog-ical, and chemical bond stabilities are necessary to extend the 
+device lifetime.
+[9]
+A lot of hosts have been developed to satisfy the required cri-
+teria of the hosts for blue phosphors and TADF emitters, which significantly enhanced the external quantum efficiency and 
+device lifetime of blue phosphorescent and TADF OLEDs. How-ever, the device lifetime of the high efficiency blue OLEDs is not long enough and further exploration of the design strategy 
+and new chemical structure is strongly necessary. Therefore, it 
+is timely to trace the progress of the high triplet energy hosts for blue OLEDs and propose the most promising approach to resolve the device performance issues related with the blue 
+OLEDs. In this progress report, we systematically summarize 
+the recent development of host with high E
+T and discuss the 
+design, properties, and device performances of them. The pur -
+pose is to better understand the relationship between molecular 
+structure and properties of host materials and provide valuable 
+insights into the development of excellent host materials. To make an easier discussion in this article, we have categorized the hosts into several groups: bipolar transport host, single 
+TADF host, TADF assistant host, exciplex host, exciplex free 
+type mixed host, and electroplex hosts. There is too much work in bipolar transport host and exciplex host, hence we discussed the bipolar transport host by n-type groups and the exciplex host by emission color of the device. Moreover, future possibili-
+ties of hosts are also proposed.
+2. The Categories, Application, and Performance 
+of High Triplet Energy Hosts
+The high triplet energy host materials can be classified as a 
+single host and a mixed host. The single hosts include pure-hydrocarbon host materials, hole-transport-type (p-type) hosts, 
+electron-transport-type (n-type) hosts, bipolar transport hosts, 
+and TADF hosts, whereas the mixed hosts incorporate exciplex hosts, exciplex free type mixed hosts and electroplex hosts. The pure-hydrocarbon host materials, first proposed in 2005, 
+include no any heterocycles,
+[10] and the E Ts of them are usu-
+ally low, making them suitable for green and red emitters. Although several pure-hydrocarbon hosts with high E T were 
+reported recently, the hole and electron mobilities of them 
+were still low.[11] The p-type and n-type host materials have a 
+dominant hole and electron transport nature, respectively. The bipolar transport hosts can transport hole and electron 
+evenly relative to the p-type and n-type hosts. Therefore, the 
+device performances of the bipolar transport hosts are often better than those of the p-type and n-type hosts due to balanced charge density and broad recombination zone in the emitting 
+layer. The TADF host can also be regarded as a bipolar trans-
+port host because it contains both a hole and an electron trans-port unit. According to its component and function in device, it can be further classified into a single TADF host, a TADF assis-tant host and an exciplex host. The single TADF host with one 
+component belongs to intramolecular-type TADF, while the 
+exciplex TADF host with two components (p-type and n-type host) are generally defined as an intermolecular-type TADF host. TADF assistant host means TADF material only acts as 
+an energy transfer intermediary which harvests the singlet and 
+triplet excitons of host and transfers these energies to emitters without any loss. Currently, the TADF-type hosts are the most effective hosts for highly efficient and long lifetime OLEDs. Similar to the exciplex host, the exciplex free type mixed host 
+and electroplex host also consist of p-type and n-type hosts. 
+However, they are different from the exciplex host in that the exciplex free type mixed host is just a mixture of a p-type host 
+and an n-type host without the formation of intermolecular 
+excited state complex, and the electroplex host is a complex only generated under an electric field between p-type host and an n-type host.
+[12] Owing to minimized carrier trapping, broad 
+emission zone and exciton management, the exciton annihila-tion process is restrained effectively, which improves the effi-
+ciency and lifetime of the electroplex and exciplex free mixed 
+hosts compared to the single p-type host, n-type host and uni-versal bipolar host. In this work, the p-type and n-type hosts are not covered separately because they are one component of 
+the mixed host. Only bipolar transport hosts and TADF type 
+hosts are handled as the single host.
+2.1. Bipolar Transport Host for Blue OLEDs
+Until now, the most successful strategy for the development 
+of bipolar transport host material is to combine the p-type group donor (D) and n-type group acceptor (A) directly or 
+through a π -linker. The p- and n-type groups can transfer 
+holes and electrons, respectively, which can improve the carrier-injection/transport properties and achieve a broad 
+recombination zone and balanced charge in emitting layer (EML). Therefore, the D–A or D–π –A molecular structure is 
+conducive to obtaining the high device performance.
+[13] As 
+shown in Figure  1, the common n-type groups include phos-
+phine oxide (PO), cyano (CN), pyridine, triazole, triazine, car -
+boline, imidazole, diarylborane, sulfone, etc. The common p-type groups include carbazole, arylamine, etc. The common π-linker groups include aromatic ring, thiophene, furfuran, 
+spirofluorene, etc. In this section, we classify the bipolar 
+transport hosts in terms of n-type groups and discuss their 
+performance in blue OLEDs.
+Adv. Funct. Mater. 2021, 31, 2008332
+ 16163028, 2021, 12, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/adfm.202008332 by Peking University Health, Wiley Online Library on [01/01/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.afm-journal.de www.advancedsciencenews.com2008332 (3 of 41) © 2020 Wiley-VCH GmbH
+2.1.1. Phosphine Oxide-Based Bipolar Host
+The PO moiety with high E T and high solubility is known to 
+transport electrons predominantly. It can deepen the LUMO 
+level and improve the electron-injection property without 
+changing the E T of the molecule, so it is frequently used in 
+bipolar transport host materials. The following design strate-
+gies have been adopted to construct PO-based bipolar host. i) 
+PO moiety was used as n-type group to attaching to p-type unit 
+directly; ii) PO moiety was connected with p-type unit through a linker; iii) PO moiety was served as a secondary acceptor to combine with other n-type groups; The combination of (ii) and 
+(iii) was also a useful strategy. iv) PO moiety acted as a non-
+conjugated π-linker and n-type group simultaneously and was 
+inserted between p-type units.
+For the first strategy, PO moiety was mostly attached to car -
+bazole by different linking fashions and different numbers. 
+Two PO-based bipolar hosts, PPO1 and PPO2, were devel-
+oped by modifying 9-phenylcarbazole with one and two diphe-nylphosphine oxide.
+[14] The introduction of PO group in host 
+increased the electron mobility and improved the electron injection, which resulted in balanced charge transport, EQE
+max 
+of 18.4% and 17 .1% was achieved for PPO1 and PPO2-based 
+deep-blue PhOLED, respectively. The quantum efficiency was 
+further enhanced in mCPPO1 by connecting PO to the carba-zole of N,N′-dicarbazolyl-3,5-benzene (mCP) on account of the realization of high triplet energy and bipolar charge transport 
+properties.
+[15] The EQE max of 25.1% was obtained in deep-blue 
+PhOLEDs, and the EQE can keep above 20% at 2500  cd m−2, 
+showing small efficiency roll-off. Two soluble PO-based hosts, 
+CDPO and mCPDPO, were also designed for solution processes 
+OLED by the integration of PO moiety with 9-phenylcarbazole 
+and mCP through meta-substitution.[16] Both hosts showed 
+similar ET (>2.80 eV) due to the suppressed π -conjugation by PO 
+entity, but the mCPDPO presented enhanced thermal stability and charge carrier transport. Consequently, the mCPDPO-
+based device blue TADF OLEDs doped with 2,3,4,5,6-penta(9H-
+carbazol-9-yl)benzonitrile (5CzCN) exhibited EQE
+max of 15.4%.
+For the second strategy, it usually varies the numbers of 
+PO moiety and p-type unit, the species of p-type unit and the 
+linker to optimize the bipolar transport characteristics of host 
+and improve the performance of the device. The linker can be nonconjugated unit like fluorene, triphenylamine, tetraphe-nylsilane, etc. or the other high E
+T units. Shu and co-workers 
+designed a bipolar transport host PCF by appending PO groups and a carbazole onto a fluorene linker.
+[17] On account 
+of the sp3-hybridized C-9 atom of fluorene breaking conju-
+gated linkage between functional groups, high E T of 2.75  eV 
+was obtained. Compared with their previous reported unipolar 
+9-(9-phenylcarbazol-3-yl)-9-phenylfluorene (CF) which was a 
+PO-free counterpart,[18] the introduction of the PO moieties 
+significantly enhanced the amorphous stability and lowered 
+Figure 1. The group commonly used to construct the high triplet energy bipolar host, their HOMO, LUMO, E S, and E T were calculated using the 
+B3LYP/6-31G(d) method.
+Adv. Funct. Mater. 2021, 31, 2008332
+ 16163028, 2021, 12, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/adfm.202008332 by Peking University Health, Wiley Online Library on [01/01/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.afm-journal.de www.advancedsciencenews.com2008332 (4 of 41) © 2020 Wiley-VCH GmbH
+the LUMO energy level. Importantly, sterically bulky and hin-
+dered structure of PCF inhibited the aggregation of dopant emitters bis((4,6-difluorophenyl)-pyridine) iridium(III) pico-
+linate (FIrpic). The blue electrophosphorescent device doped 
+with FIrpic exhibited EQE
+max of 14.8%, which was higher than 
+those of the CF-based device (EQE max: 11.8%). Afterward, Chou 
+and co-workers replaced carbazole of PCF with triphenylamine which has shallow HOMO energy level to design POAPF 
+host.
+[19] Its T g was decreased to 129  °C relative to PCF, however, 
+ET still maintained at 2.75 eV. EQE max of the three-layer device 
+using FIrpic as dopant was increased to 20.6%. Thanks to its 
+wonderful bipolar characteristic, even the simplified device 
+structure with no electron-transporting layer obtained EQE of 
+17 .2%.
+Based on fluorene as a linker, Xu and co-workers also pre-
+pared a series of PO-based bipolar transport host materials 
+(9CzFSPO, 9CzFDPESPO, and 9CzFDPEPO). The spatial effect 
+was investigated on optoelectronic properties and EL perfor -
+mance by regulating the distance between PO and carbazole.[20] 
+It was found that the incorporation of diphenylene groups in fluorene linker elongated the D–A distance and suppressed 
+intramolecular electronic coupling, but have a little impact on 
+optical properties of single-molecular, like E
+T. Due to suppressed 
+spatial effect, 9CzFDPESPO presented best performance with EQE
+max of 22.5% and 16.7% in PhOLEDs doped with Firpic 
+and TADF OLEDs doped with 10,10’-(sulfonylbis(4,1-phe-nylene))bis(9,9-dimethyl-9,10-dihydroacridine) (DMAC-DPS),  
+respectively.
+A spiro PO-based host material, POSTF, was also reported. 
+Specially, a p-type unit triphenylamine was placed in vertical configuration relative to fluorene, PO was appended on the tri-
+phenylamine/fluorene hybrid.
+[21] The POSTF presented high E T 
+of 2.80  eV and bipolar property. The sky-blue blue PhOLEDs 
+doped with FIrpic and fac-tris[(2,6-diisopropylphenyl)-2-
+phenyl1H′-imidazo[e]]iridium(III) (fac-Ir(iprpmi) 3) achieved 
+EQE max of 26.8% and 25.3%, respectively. Moreover, the FIrpic-
+based devices showed very small EQE roll-off by maintaining 
+high EQE of 25.6% at 1000  cd m−2. Recently, Poriel and co-
+workers modified POSTF with an additional phosphine oxide group and synthesized SPA-F(POPh
+2)2 host.[22] They used the 
+host to construct single-layer blue PhOLEDs, achieving EQE max 
+of 17 .6%.
+Other than fluorene linker, PO can also connect carbazole 
+through a tetraphenylsilane with nonconjugated tetrahedral geometry. Five wide-bandgap PO-based materials (CSPO, pDCSPO, DCSPO, pTCSPO, TCSPO) were developed by var -
+ying the ratios of PO and carbazole units.
+[23] It was found that 
+the number and linking fashion of carbazole units had an effect on energy levels and charge transport properties. The DCSPO 
+and TCSPO with dimer and trimer type carbazoles, respectively, 
+showed shallow HOMO energy level and red-shifted emission. Device evaluation of the host in the blue PhOLEDs doped with FIrpic phosphor showed that the DCSPO with coupling of the 
+PO and carbazole dimer presented balanced carrier injection 
+and transport properties. Accordingly, the DCSPO realized the best EQE
+max of 27 .5% by optimizing the hole- and electron-
+transporting layers. Similarly, Wang and co-workers synthe-sized a series of bipolar hosts by modifying a nonconjugated 
+triphenylamine linker with different the ratios of peripheral PO and carbazole units.
+[24] The E T of the hosts was not affected by 
+the ratios of the carbazole and PO units, but a better charge 
+balance was attained when the ratio of PO to carbazole was 1:2. 
+The DCzPOTA hosted blue PhOLEDs with a FIrpic phosphor 
+achieved EQE max of 16.9%.
+The 2,2′-dimethylbiphenyl with high E T was also used as a 
+linker to link PO and carbazole. The corresponding PO-based host was m-CBPPO.
+[13] Two methyl units in linker increased 
+the twist angle of the biphenyl group and decreased the cou-pling of PO and carbazole, accounting for high E
+T of 3.02 eV. 
+Moreover, the hole and electron mobilities of m-CBPPO were all at 10
+−6 cm2 V−1 s−1 order of magnitude, showing balanced 
+charge transportation. The [[5-(1,1-dimethylethyl)-3-phenyl-1H-imidazo[4,5b]pyrazin-1-yl-2(3H )-ylidene]-1,2-phenylene]bis[[6-
+(1,1dimethylethyl)-3-phenyl-1H -imidazo[4,5-b]pyrazin-1-yl-2(3H )
+ylidene]-1,2-phenylene]iridium (Ir(cb)
+3) doped PhOLEDs with 
+the m-CBPPO host achieved an EQE max of 24.8% with CIE 
+coordinate of (0.136, 0.138). Additionally, balanced charge car -
+rier transportation property resulted in extremely low efficiency  
+roll-off by maintaining high EQE of 22.2% at 1000 cd m−2.
+For the third strategy, PO unit combines with another 
+n-type group and work as secondary n-type group to enhance 
+electronic injection and transport. However, to assure a high 
+ET value of the host, the other n-type groups need to possess 
+a weak electron-withdrawing nature to prevent the forma-tion of strong intermolecular charge transfer (ICT). Li and 
+co-workers modified weak n-type group pyridine with PO unit 
+and designed two novel PO-based bipolar hosts m-PyPOmCP 
+and p-PyPOmCP.
+[25] On account of the unique combination 
+of PO and pyridine, the LUMO levels of hosts were deepened while the HOMO levels of hosts were unchanged. Due to large 
+π-conjugation, p-PyPOmCP showed slightly lower E
+T (2.78 eV) 
+than m-PyPOmCP (2.86  eV). Therefore, by using FIrpic as 
+a dopant, the m-PyPOmCP hosted blue PhOLEDs realized EQE
+max of 25.3%, which was higher than p-PyPOmCP-based 
+device (EQE max of 19.1%). The same design strategy was also 
+adapted to develop m-POPyCz, and p-POPyCz hosts through 
+further modulation of the p-type units, substitution position 
+and steric effect.[26]
+Dibenzothiophene (DBT) and dibenzofuran with weak elec-
+tron-withdrawing nature can also combines with PO for con-
+structing the bipolar PO-based hosts. Certainly, they can also 
+be viewed as a linker because of their high E T. Two high triplet 
+energy hosts (DBT2 and DBT3) were developed by the inte-
+gration of PO and dibenzothiophene.[27] It was found that the 
+ternary host DBT2 showed balanced holes and electrons trans-port. Accordingly, the DBT2-based device exhibited EQE
+max of 
+20.2% when it was used as the host for bis((3,5-difluoro-4-cy-anophenyl)pyridine) iridium picolinate (FCNIrpic) phosphores-
+cent dopant.
+Recently, Xu and co-workers modified dibenzofuran with 
+PO and designed four ambipolar transport host materials 
+(9CzFDBFSPO, 9CzFDBFDPO, 9PhCzFDBFSPO, 9PhCzFD-
+BFDPO).
+[28] The exciton binding energy (E b) and molecular 
+polarity of hosts were tuned by varying the donor and the num-
+bers of PO units. It was found small E b of host accompanied by 
+strong D–A interactions, which had the advantage in improving DET form host to the dopants through charge migration. As a 
+result, in PhOLEDs doped with FIrpic and TADF OLEDs doped 
+Adv. Funct. Mater. 2021, 31, 2008332
+ 16163028, 2021, 12, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/adfm.202008332 by Peking University Health, Wiley Online Library on [01/01/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.afm-journal.de www.advancedsciencenews.com2008332 (5 of 41) © 2020 Wiley-VCH GmbH
+with DMAC-DPS, it was found efficiencies of devices showed 
+reverse proportion to the E b of those hosts. 9CzFDBFDPO per -
+formed the best device efficiency among all these hosts, pre-senting EQE
+max of 23.3% and 20.2% in blue PhOLEDs and 
+TADF OLEDs, respectively.
+For the last strategy, embedding PO into p-type units can 
+improve ET and carrier transport performance of host effec-
+tively due to nonconjugated skeleton and electron trans-port properties of PO unit. Chou and Cheng inserted a PO 
+moiety between two carbazoles and developed host BCPO.
+[29] 
+The bipolar transport host BCPO showed high triplet energy 
+(ET = 3.01  eV) because PO effectively blocked the electronic 
+communication between the two N-phenyl carbazole groups. Blue PhOLEDs doped with FIrpic and iridium(III)bis(4’,6’-
+difluorophenylpyridinato)tetrakis(1-pyrazolyl)borate (FIr6) 
+phosphors exhibited EQE
+max of 23.5% and 19.8%, respectively. 
+Based on same strategy, the other three PO-based bipolar hosts (2DCPO, 3DCPO, and 4DCPO) were also reported.
+[30] 3DCPO 
+exhibited a higher E T than the other two. In the blue PhOLEDs 
+doped with FCNIrpic, 3DCPO achieved EQE max of 18.8%.[30b]
+As discussed above, the PO moiety was used as the n-type 
+group to enhance electron transport and nonconjugated π-linker to improve E
+T of the bipolar transport host in com-
+bination with various p-type groups like carbazole and triph-enylamine. In particular, the PO moiety was better than any other n-type group to secure high E
+T while improving the 
+electron transport properties due to the tetrahedral geometry. Therefore, the PO derived bipolar hosts were effective to har -
+vest the triplet excitons of the phosphors and TADF emitters, resulting in high EQE in blue OLEDs. However, the PO-based bipolar hosts have been known to undergo a fatal chemical deg-radation originating from the weak C P single bond,
+[31] which 
+resulted in decreased operation lifetime of OLEDs with the PO derived hosts. The chemical structures, photophysical proper -
+ties, and device characteristics of PO-based bipolar transport host are displayed in Figure  2 and Table  1.
+2.1.2. Cyano-Based Bipolar Host
+CN is a widely used electron withdrawing unit to induce elec-
+tron deficiency and enhance the electron transport character when it is introduced in organic molecules. Moreover, it has 
+large bond dissociation energy (BDE) values, which is beneficial 
+to enhance stability of host materials with little degradation of the triplet energy by extended conjugation. In the design of the bipolar hosts, the CN unit was introduced in several different ways. One of the most common approaches was to modify elec-tron rich carbazole with one CN unit or two CN units to make 
+the carbazole ring electron deficient. Another method was to 
+substitute the CN unit to the π-linker connecting electron rich carbazole units with other aromatics. Simultaneous modifica-tion of the carbazole and π-linker with CN unit by combining 
+the first and second approaches was also reported. The other method is to design the electron deficient aromatic acceptor by adding the CN unit to the various aromatic moieties like dibenzothiophene.
+The carbazole with substitution of CN unit shows moderate 
+electron deficient nature. Generally, CN unit is modified at 3- or 6-positions of carbazole due to high activity of that posi-tions. And the cyanocarbazole (CN modified at 3-position of carbazole) combined with other p-type and aromatic groups through different linking modes to afford bipolar host. Wong 
+and co-workers reported a well-known bipolar host, mCPCN, 
+that incorporates one cyano group onto 3-position of carba-zole of mCP.
+[32] The introduction of the CN group significantly 
+improved the balance of hole–electron injection and trans-port, while maintaining the high E
+T of mCP. Blue PhOLEDs 
+achieved EQE max of 26.4% using mCPCN as the host material 
+and FIrpic as the triplet emitter. In another report, nicotinoni-trile was introduced in mCP to afford 5-(9-(3-(9H-carbazol-9-yl)
+phenyl)-9H-carbazol-3-yl)nicotinonitrile (3-PyCNmCP).
+[33] How -
+ever, the E T of the 3-PyCNmCP hosts was reduced from 3.03 eV 
+of mCPCN to 2.76  eV, respectively, due to strong electron 
+deficiency of the nicotinonitrile compared to CN. The 3-PyC-
+NmCP were used as the hosts for green phosphorescent tris[2-
+phenylpyridinato-C2,N] iridium(III) (Ir(ppy) 3), and the device 
+obtained EQE max of 18.4%.
+The cyanocarbazole unit combined with p-type carbazole 
+through ortho and meta linkage, providing o-CzCN (1) and 
+m-CzCN (1).[34] To reduce the number of weak C N bonds in 
+the main backbone unit, the cyanocarbazole was connected via 3-position rather than the 9-position of carbazole. It revealed 
+that the distorted molecular configuration in o-CzCN(1) with ortho linkage mode reduced degree of conjugation, thereby increasing E
+T by 0.02  eV compared to m-CzCN(1) with meta 
+linkage mode. However, the distorted backbone structure of o-CzCN(1) hampered hole and electron transport due to diffi-
+cult orbital overlap between molecules. In blue TADF OLEDs 
+based on 5CzCN as dopant, o-CzCN(1) and m-CzCN(1) showed EQE
+max of 16.4% and 15.0%, respectively, which was superior 
+to that of 3,3-di(9H-carbazol-9-yl)biphenyl (mCBP). How-ever, the m-CzCN(1)-based device showed longer lifetime than 
+mCBP- and o-CzCN(1)-based devices because of good electron injection, broad recombination zone and chemical bond sta-bilization effect. In the blue PhOLEDs doped with tris(2-(1-(2,4diisopropyldibenzo[b,d]furan-3-yl)-1H -imidazol-2-yl)phenyl)
+iridium (Ir(dbi)
+3) phosphor, the EQE followed the same trend 
+obtained in the TADF devices, but the lifetimes of o-CzCN(1) and m-CzCN(1) devices were shorter than that of the mCBP 
+device. It was interpreted by narrow emission zone because Ir(dbi)
+3 was a hole-trapping dopant and o-CzCN(1) and m-
+CzCN(1) facilitated electron injection and transport compared to mCBP. Further, the lifetime was greatly extended relative to 
+that of single mCBP by mixing m-CzCN with a hole-transport-
+type host 9-(dibenzo[b,d]thiophen-2-yl)-9′-phenyl-9H,9′H-3,3′-
+bicarbazole (DBTBCz). Therefore, this wok highlighted sig-
+nificance of molecular engineering and device engineering for efficient and long lifetime blue PhOLEDs and TADF OLEDs.
+One or two carbazole/cyanocarbazole units were connected 
+at the C2 and C4 positions of cyanocarbazole, affording a series of host materials (4CzCzCN, 4CzCNCzCN, 24CzCzCN and 24CzCNCzCN).
+[35] The substituent at C3 and C4 positions of 
+carbazole reduced the extension of π-conjugation between the p-type unit at C4 and the central carbazole, which ensured high 
+E
+T above 2.80  eV for all hosts. However, the introduction of 
+additional donor at the C2 position of cyanocarbazole decreased 
+the ETs of 24CzCzCN and 24CzCNCzCN. The 4CzCNCzCN 
+Adv. Funct. Mater. 2021, 31, 2008332
+ 16163028, 2021, 12, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/adfm.202008332 by Peking University Health, Wiley Online Library on [01/01/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.afm-journal.de www.advancedsciencenews.com2008332 (6 of 41) © 2020 Wiley-VCH GmbH
+Figure 2. The molecular structure of phosphine oxide-based bipolar host.
+Adv. Funct. Mater. 2021, 31, 2008332
+ 16163028, 2021, 12, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/adfm.202008332 by Peking University Health, Wiley Online Library on [01/01/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+www.afm-journal.de www.advancedsciencenews.com2008332 (7 of 41) © 2020 Wiley-VCH GmbH
+Table  1. Summary of photophysical and EL parameters of the phosphine oxide-based bipolar host.
+Host Dopant Tda) [°C]/T gb) [°C]/E Tc)  
+[eV]Vond)  
+[V]EQEe) [%]/CE [cd A−1]/PE  
+[lm W−1]EQEf) [%]/CE [cd A−1]/PE  
+[lm W−1]CIE [x, y] Ref.
+PPO1 FCNIr –/74/3.02 – 17.1/20.5/14.3 –/–/– (0.14, 0.16) [14]
+PPO2 FCNIr –/123/3.02 – 18.4/21.1/16.6 –/–/– (0.14, 0.15)
+mCPPO1 FCNIrpic –/–/3.00 – 25.1/–/29.8 23.1/28.9/15.1 (0.14, 0.18) [15]
+CDPO 5CzCN 455/89/2.84 4.9 13.2/31.6/18.1 –/–/– (0.20, 0.38) [16]
+mCPDPO 5CzCN 505/133/2.86 5.6 15.4/35.3/17.0 –/–/– (0.19, 0.36)
+PCF FIrpic 444/147/2.75 2.6 14.8/30.8/26.2 13.0/26.9/19.6 (0.13, 0.35) [17]
+POAPF FIrpic 466/129/2.75 2.5 20.6/35.4/36.7 18.8/32.3/24.3 (0.13, 0.27) [19]
+9CzFSPO FIrpic 449/141/3.0 3.5 16.9/33.8/30.3 14.5/29.1/12.1 (0.15, 0.30) [20]
+DMAC-DPS 3.5 12.2/21.4/19.2 8.9/15.6/6.5 (0.16, 0.23)
+9CzFDPESPO FIrpic 511/191/3.0 3.5 22.5/45.0/40.4 20.5/41.0/17.4 (0.15, 0.30)
+DMAC-DPS 3.5 16.7/31.3/28.1 11.0/20.7/8.1 (0.16, 0.23)
+9CzFDPEPO FIrpic 474/211/3.0 3.5 15.7/31.4/28.2 14.4/28.9/12.1 (0.15, 0.30)
+DMAC-DPS 3.5 13.2/25.1/22.4 8.3/15.8/6.7 (0.16, 0.23)
+POSTF FIrpic 356/119/2.80 4.1 26.8/53.9/50.5 25.6/51.9/39.5 (0.14, 0.33) [21]
+Fac-Ir(iprpmi) 3 3.9 25.3/58.8/62.9 23.1/54.1/42.7 –
+SPA-F(POPh 2)2 FIrpic 474/143/2.76 2.5 17.6/37.8/37.1 –/–/– – [22]
+CSPO FIrpic 420/110/3.02 3.4 9.1/19.6/9.1 7.0/14.8/4.3 – [23]
+pDCSPO FIrpic 433/124/3.02 3.6 7.6/16.1/7.7 6.1/13.0/3.7 –
+DCSPO FIrpic 420/140/2.97 6.0 27.5/49.4/20.5 –/–/– (0.15, 0.28)
+pTSCPO FIrpic 529/173/3.02 4.0 5.5/12.0/5.1 4.6/10.1/2.8 –
+TSCPO FIrpic 512/184/2.89 3.6 10.0/22.3/9.4 8.7/19.4/5.6 –
+CzDPOTA FIrpic 476/122/2.86 3.1 14.1/27.4/24.1 11.9/–/– (0.14, 0.32) [24]
+DCzPOTA FIrpic 471/148/2.84 2.7 16.9/33.0/36.9 14.8/–/– (0.14, 0.32)
+m-CBPPO Ir(cb) 3 315/101/3.02 3.2 24.8/32.3/28.9 22.2/27.9/15.5 (0.13, 0.16) [13]
+m-PyPOmCP FIrpic 461/123/2.86 3.5 25.3/55.6/43.6 13.8/30.4/– (0.15, 0.38) [25]
+p-PyPOmCP FIrpic 442/130/2.78 3.5 19.1/47.4/37.2 16.7/35.4/– (0.18, 0.42)
+m-POPyCz FIrpic 485/145/2.96 3 27.0/51.9/46.5 23.6/44.0/– (0.14, 0.31) [26]
+p-POPyCz FIrpic 498/156/2.94 3 23.4/50.4/45.2 18.7/40.7/– (0.15, 0.38)
+DBT2 FCNIrpic –/115/2.92 – 20.2/28.9/28.9 17.9/–/– (0.14, 0.21) [27]
+DBT3 FCNIrpic –/100/2.96 – 19.0/29.9/17.8 16.0/–/– (0.14, 0.25)
+9CzFDBFSPO FIrpic 528/130/3.01 3.0 22.1/44.2/46.3 20.8/41.5/19.9 (0.16, 0.31) [28]
+DMAC-DPS 3.0 16.7/28.2/29.6 12.9/21.7/11.2 (0.17, 0.21)
+9CzFDBFDPO FIrpic 535/130/3.01 3.0 23.3/46.6/48.7 21.4/42.9/21.4 (0.16, 0.31)
+DMAC-DPS 3.0 20.2/34.2/35.8 14.5/24.6/11.8 (0.18, 0.22)
+9PhCzFDBFSPO FIrpic 545/130/2.87 3.0 19.2/38.5/40.3 18.0/36.2/17.7 (0.15, 0.30)
+DMAC-DPS 3.0 13.4/21.3/22.3 8.4/13.4/5.6 (0.16, 0.19)
+9PhCzFDBFDPO FIrpic 558/130/2.87 3.0 21.0/42.0/43.9 19.5/39.1/17.6 (0.15, 0.31)
+DMAC-DPS 3.0 15.6/24.8/26.0 10.1/16.1/6.2 (0.16, 0.20)
+BCPO FIrpic –/–/3.01 2.8 23.5/45.1/40.6 19.4/–/– (0.13, 0.30) [29]
+FIr6 3.0 19.8/36.8/33.1 –/–/– (0.14, 0.25)
+2DCPO FIrpic –/122/2.90 3.5 9.5/–/– 9.5/–/– – [30a]
+4DCPO FIrpic –/168/2.90 3.5 15.0/–/– 15.0/–/– –
+3DCPO FCNIrpic –/133/3.01 – 18.8/22.6/18.1 13.9/–/– (0.14, 0.18) [30b]
+a)Decomposition temperature (5% weight loss) of host; b)Glass-transition temperature of host; c)Triplet T 1 energy of host; d)Turn-on voltage; e)Maximum value of 
+EQE/current efficiency/power efficiency; f)EQE/current efficiency/power efficiency at 1000 cd m−2.
+Adv. Funct. Mater. 2021, 31, 2008332
+ 16163028, 2021, 12, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/adfm.202008332 by Peking University Health, Wiley Online Library on [01/01/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+

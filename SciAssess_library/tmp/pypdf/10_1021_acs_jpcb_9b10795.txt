@@ -1,0 +1,1010 @@
+Molecular Structure, Chemical Exchange, and Conductivity
+Mechanism of High Concentration LiTFSI Electrolytes
+Susith R. Galle Kankanamge and Daniel G. Kuroda *
+Cite This: J. Phys. Chem. B 2020, 124, 1965 −1977 Read Online
+ACCESS Metrics & More Article Recommendations *sıSupporting Information
+ABSTRACT: High concentration lithium electrolytes have been
+found to be good candidates for high energy density and highvoltage lithium batteries. Recent studies have shown that limitingthe free solvent molecules in the electrolytes prevents thedegradation of the battery electrodes. However, the molecularlevel knowledge of the structure and dynamics of such anelectrolyte system is limited, especially for electrolytes based ontypical organic carbonates. In this article, the interactions andmotions involved in lithium bis(tri ﬂuoromethanesulfonyl)imide in
+carbonyl-containing solvents are investigated using linear and time-resolved vibrational spectroscopies and computational methods.Our results suggest that the overall structure and the speciation ofthe three high concentration electrolytes are similar. However, the cyclic carbonate-based electrolyte presents an additionalinteraction as a result of dimer formation. Time-resolved studies reveal similar and fast dynamics for the structural motions of solventmolecules in electrolytes composed of linear molecules, while the electrolyte made of cyclic solvent molecules shows slowerstructural changes as a result of the dimer formation. Additionally, a picosecond time scale process is observed and assigned to the
+coordination and decoordination of solvent molecules from a lithium-ion solvation shell. This process of solvent exchange is found
+to be directly correlated to the making and breaking of structures between the lithium-ion and the anion and, consequently, to theconduction mechanism. Overall, our data show that the molecular structure of the solvent does not signi ﬁcantly a ﬀect the speciation
+and distribution of the lithium-ion solvation shells. However, the presence of dimerization between solvent molecules of twoneighboring lithium-ions appears to produce a microscopic ordering that it is manifested macroscopically in properties of theelectrolyte, such as its viscosity.
+■INTRODUCTION
+The use of lithium-ion (Li-ion) batteries has gained wide-spread application in several ﬁelds including automobile and
+energy storage grids due to the high capacity and e ﬃciency of
+this energy storage technology.1−3However, a battery having
+high energy density, high voltage, and fast charging rate is yetto be developed. New concepts and modi ﬁcations to the
+chemistry of lithium-ion batteries have been introduced toenhance their performance.
+4−7In particular, there has been a
+wave of new developments focused on the electrolyte.8−16The
+electrolyte is one of the main components in a typicalelectrochemical cell because it is the medium where the chargetransport between the electrodes occurs. Moreover, in Li-ionbatteries, the electrolyte is responsible for forming theprotective interface between the electrolyte and anode.
+17−21
+Thus, changes on the electrolyte can signi ﬁcantly a ﬀect the
+properties and performance of the overall battery. Recentstudies have shown the feasibility of using high concentrationelectrolytes for the development of high voltage and highenergy density Li-ion batteries.
+8−10,22−24
+The concentration of the lithium salt in a conventional Li-
+ion battery is typically ∼1 M and is primarily dictated by itsconductivity.25While increasing the salt concentration
+decreases the overall conductivity of the electrolyte, a high
+concentration electrolyte has been shown to possess a better
+thermal stability than its low concentration counterpart, whichis an advantage from a safety perspective.
+8,26Currently, in
+commercial Li-ion batteries, solid electrolyte interphase (SEI)
+is formed by the decomposition of solvent molecules during
+theﬁrst few cycles to prevent the degradation of the
+electrodes.17−21In particular, it was found that the formation
+of a stable SEI on the cathode prevents the degradation of the
+electrodes at high voltage, which occurs due to the presence of
+excess free solvent molecules in the ∼1 M electrolyte.26−29
+This particular problem is avoided in a high concentration
+electrolyte because of its limited amount of free solvent
+Received: November 18, 2019
+Revised: January 13, 2020
+Published: February 18, 2020
+Article pubs.acs.org/JPCB
+© 2020 American Chemical Society
+1965https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −1977
+This is an open access article published under a Creative Commons Attribution (CC-BY)
+License, which permits unrestricted use, distribution and reproduction in any medium,
+provided the author and source are cited.
+Downloaded via SHANGHAI JIAO TONG UNIV on May 27, 2025 at 07:16:43 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+molecules prevents the deterioration of the electrodes.8,9,13,26
+In addition, the large concentration of anions in the high
+concentration electrolytes contributes to the formation of astable SEI.10,26
+High concentration electrolytes are simply made by
+dissolving lithium salts in high dielectric solvents.8,9Using
+this recipe, many studies have demonstrated that the molecularcharacteristics of the anion and solvent are critical for makingthe electrolytes because they signi ﬁcantly a ﬀect the electrolyte
+properties such as conductivity and electrochemical stabil-ity.
+8,10On the anion side, it is now known that multidentate
+anions with large charge delocalization are needed.25Two
+anions that possess all the aforementioned properties are
+bis(tri ﬂuoromethanesulfonyl)imide (TFSI−)a n db i s -
+(ﬂuorosulfonyl)imide (FSI−). On the solvent side, di ﬀerent
+solvents have been used for this purpose, and some examplesare water,30acetonitrile,22dimethylcarbonate,8and dimethoxy-
+ethane.9So far, it has been di ﬃcult to predict the macroscopic
+properties of the electrolyte in terms of its constituents largelydue to the lack of a microscopic map detailing thearrangements and interactions occurring in these systems.
+The structure and interactions of the molecular components
+(i.e., solvent, lithium salt ions) in high concentrationelectrolytes composed of organic solvents have been hardlyinvestigated experimentally
+31−33and computationally.34Hen-
+derson and co-workers derived the structure and interaction ofTFSI
+−and Li+in concentrated electrolytes by analyzing the
+crystal structure of solvates as a function of the solvent
+molecular structure.35−40These studies revealed the existence
+of two TFSI−conformations (cisoid [C1] and transoid [C2]),
+which only di ﬀer by the relative positions of the −CF3
+groups.41Moreover, it was found out that the type of the
+anion conformation governs the coordination with the lithiumcenter.41For example, the transoid conformation is observed
+for solvent-separated ion pairs, while cisoid conformation isfound when TFSI
+−is directly coordinated to Li+.41Whereas
+TFSI−coordinates to Li+in diﬀerent ways depending on the
+structure formed (i.e., solvent-separated ion pairs [SSIP],
+contact ion pairs [CIP], and aggregates [AGG]), the solventcoordination to the cation always occurs via the carbonyloxygen for carbonyl-containing solvents.
+40Therefore, it has
+been deduced that the interactions observed in solvates shouldbe maintained in high concentration electrolytes.33,35,42
+However, the chemical structure of the liquid electrolytes
+might be signi ﬁcantly di ﬀerent from that of the solid solvate
+due to the higher number of degrees of freedom in the liquid.Moreover, Watanabe and co-workers previously demonstrated
+that the structure of the high concentration electrolyte
+resembles more an ionic liquid than a traditional highconcentration solution.
+42,43Interestingly, while a few studies
+have been conducted to explore experimentally the structureparameters in high concentration electrolytes, none of themprovided direct insights into the structure and dynamics ofhigh concentration electrolytes.
+In this work, we investigated the structure and dynamics of
+high concentration electrolytes compose of LiTFSI salt andone-carbonyl-containing solvents (MP, DMC, or BC)(Scheme 1 ) using IR spectroscopic and theoretical methods.
+Our experimental e ﬀorts focused on the carbonyl stretch of the
+solvents because it is a good reporter of both the structure anddynamics.
+37,44−50Moreover, the use of time-resolved 2DIR
+spectroscopy allowed us to obtain direct information about thediﬀerent molecular processes in picosecond time scaleoccurring in the di ﬀerent electrolytes.51In addition, the
+experimental observations were complemented with DFTcalculations and classical molecular dynamics simulations tointerpret and corroborate our experimental ﬁndings.
+■METHODOLOGY
+Sample Preparation. Lithium bis-
+(triﬂuoromethylsulfonyl)imide (LiTFSI, LiN(SO2)2(CF3)2,
+>98%) was obtained from Alfa Aesar and dried at 130 °C
+for 24 h before use. Methyl propionate (MP, C4H8O2, >99%)
+and dimethyl carbonate (DMC, C3H6O3, 99%) were obtained
+from Acros Organics, and 1,2-butylene carbonate (BC,C
+5H8O3, 98%) was obtained from TCI Chemicals. All solvents
+were dried with 1 −2 mm molecular sieves for 24 h prior to use.
+Solutions of LiTFSI in each solvent at 1:1.5, 1:2, and 1:3Li
++:solvent molar ratios were prepared by simply mixing the
+components inside a N 2-ﬁlled glovebox at room temperature.
+After preparation, all the samples contained less than 150 ppmof water.
+The cell (Harrick Scienti ﬁc) for the FTIR experiments
+consisted of the sample sandwich between a pair of 2 mmcalcium ﬂuoride windows without a spacer. For the 2DIR
+experiments, the sample cell consisted of the sample between aCaF
+2convex lens (focal length 1 m and path length >500 nm)
+and a 2 mm regular window. Detailed information on the lenssample cell can be found in ref 44.
+Linear IR Spectroscopy. Fourier transform infrared
+(FTIR) experiments were performed using a Bruker Tensor27 spectrometer with 0.5 cm
+−1resolution and liquid nitrogen-
+cooled narrow band MCT detector. All samples weremeasured in transmission mode. Each FTIR spectrum wasrecorded as an average of 40 individual scans at 25 °C.
+Two-Dimensional IR Spectroscopy. Two dimensional
+infrared experiments were performed using a similar setup thatwas previously described in the literature.
+52Brieﬂy, Ti:sapphire
+ampli ﬁer (Spectra Physics Mai Tai and Spit ﬁre) with a 5 kHz
+repletion rate was coupled to an optical parametric ampli ﬁer
+(Spectra Physics, 800C) and a di ﬀerence frequency generation
+crystal (AgGaS2) to produce ∼60 fs broadband infrared pulses.
+The generated pulses were split into three identical pulses ( k1,
+k2, and k3) and later focused on the sample with a boxcar
+conﬁguration.51The time intervals, τ(time between the ﬁrst
+pulse and the second pulse), Tw(time between the second and
+the third pulse), and t(time between the third pulse and the
+photon echo), were controlled with four computer-controlledtranslational stages (PI Micos). The generated photoecho with
+pulses with parallel polarization ( ⟨XXXX ⟩) in the phase-
+matching direction ( −k
+1+k2+k3) was heterodyned with a
+fourth pulse (local oscillator) and later dispersed by a Triaxmonochromator. Finally, the nonlinear signal and localoscillator were detected with a liquid nitrogen-cooled 64element MCT array detector (Infrared Systems Develop-ments). Here, 2D IR data were collected by scanning τtimeScheme 1. Chemical Structure of (a) Methyl Propionate
+(MP), (b) Dimethylcarbonate (DMC), (c) 1,2-Butylenecarbonate (BC), (d) LithiumBis(tri ﬂuoromethanesulfonyl)imide (LiTFSI), and (e)
+Lithium Bis( ﬂuorosulfonyl)imide (LiFSI)The Journal of Physical Chemistry B pubs.acs.org/JPCB Article
+https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −19771966
+
+from−3 ps to +3 ps in increments of 5 fs for each waiting time
+in order to collect both the rephasing and nonrephasing databy switching the time ordering.
+51Signals were collected for
+waiting times from 0 to 6 ps in steps of 0.5 ps with anadditional measurement at 250 fs. In all the measurements, thelocal oscillator always preceded the photon echo signal by ∼0.5
+ps. The time domain signal, collected as a function of ( τ,T,λ
+t)
+via a monochromator-array detection, is transformed into the
+2DIR spectra ( ωτ,T,ωt) by means of Fourier transforms. A
+detailed explanation of the Fourier analysis has been describedelsewhere.
+53
+Ionic Conductivity and Viscosity Measurements. The
+ionic conductivity of the electrolytes was measured using a YSI3200 conductivity meter combined with YSI 3250 cell probe.
+The temperature of the solutions was recorded with the
+integrated temperature probe of the cell probe. The viscosity ofthe solutions was measured using a Brook ﬁeld DV-II+pro
+viscometer.
+Density Functional Theory Calculations. Density func-
+tional theory (DFT) calculations were performed using theGaussian 09 software, and the 6-311++G **basis set was used
+at the B3LYP level of theory.
+54One lithium-ion with one
+TFSI-ion and one lithium-ion with two TFSI-ions were
+geometrically optimized separately for three di ﬀerent solvents,
+DMC, MP, and BC, where the number of solvent moleculesinteracting with the lithium center was selected from 1 to 2. AllDFT computations present in the main text were performed inthe gas phase. The vibrational frequencies of each system werecalculated, and no imaginary frequencies were observedindicating that the system was in a minimum of energy.
+Molecular Dynamics Simulations. Classical molecular
+dynamics (MD) simulations were performed using SANDERmodule of the AMBER 16 program package.
+55Simulations
+were only performed on the cyclic carbonate-based electrolytesince the other two molecules have conformational isomerswhich required a more precise description of the system. TheBC and LiTFSI were modeled using the general AMBER forceﬁeld (GAFF), and a charge scaling factor of 0.8 was used to
+correct the overestimate of e lectrostatic point charge.
+56
+Moreover, the nonbonding parameters of the lithium-ion
+were modi ﬁed according to the values presented in ref 57.
+Packmol software package was used to build the electrolytesystem in a cubic box of 30 ×30×30 Å with the LiTFSI to
+BC ratio of 1:2. Periodic boundary conditions were imposed in
+the simulation. Particle mesh Ewald methodology was used todescribe the long range electrostatic interaction with the cuto ﬀ
+of 12 Å. The SHAKE algorithm was used to constrain thebonds involving hydrogen. In the simulation, the system wasinitially energy-minimized for 200 steps using the steepestdescent method followed by 300 steps of conjugated gradientmethod. After the minimization, the system was equilibrated at500 K in an isothermal −isobaric ensemble (NPT) for 5 ns
+with a time step of 2 fs. The system was cooled down withanother NPT run at 300 K for 3 ns. The Langevin thermostatwas used in both NPT runs. The density of the system wasused to check that the system has reached equilibrium. Finally,the system was equilibrated in canonical ensemble (NVT) for1 ns with a time step of 2 fs before performing the production
+run at the microcanonical ensemble (NVE). The production
+run was recorded for 10 ns in 100 fs steps.■RESULTS
+The characterization of the solvation of LiTFSI at high
+concentrations in di ﬀerent solvents (i.e., MP, DMC, and BC)
+wasﬁrst performed using linear IR spectroscopy. These
+experiments focused on the carbonyl stretch of the solventmolecules located in the 1700 −1820 cm
+−1region of the IR
+spectrum. The IR spectra of LiTFSI in MP ( Figure 1 )a sa
+function of the Li+:solvent ratio show two main bands centered
+at∼1714 and ∼1741 cm−1, where the band located at higher
+frequency decreases as the salt concentration increases. Thehigh frequency band is assigned to the free carbonyl stretchmode while the low frequency band is assigned to thecoordinated carbonyl stretch mode, which is in agreement withprevious assignments.
+44,45,47,58,59The di ﬀerence spectra, using
+the 1:3 ratio spectrum as a reference, shows a third bandgrowing between the two main bands as the Li
++concentration
+increases. Simultaneously, two negative peaks appear on eitherside of the positive peak. While the negative peak at highfrequency is caused by a decrease of free carbonyl band, thenegative peak at low frequency is likely the product of afrequency shift and bandwidth change in the coordinated peak
+possibly due to a change in the dielectric constant of the
+solution
+60and/or changes in the dynamics of the solution with
+concentration.44The three proposed bands in the FTIR
+spectrum are also in agreement with the second derivative ofthe spectrum (see the Supporting Information ). A similar
+pattern is observed for LiTFSI in the other two solvents(Figure 1 ) where the coordinated and free bands are located atFigure 1. FTIR spectra of LiTFSI in (a) MP, (c) DMC, and (e) BC
+at Li+:solvent ratio of 1:3 (black), 1:2 (blue), and 1:1.5 (red). (b),
+(d), and (f) Di ﬀerence spectra with respect to the 1:3 ratio mixture
+for MP, DMC, and BC solvent, respectively. Arrows mark the
+positions of the less visible peaks as discussed in the text.The Journal of Physical Chemistry B pubs.acs.org/JPCB Article
+https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −19771967
+
+∼1724 and ∼1756 cm−1in DMC and at ∼1777 and ∼1814
+cm−1in BC. These observed changes in the FTIR spectra with
+salt concentration follow the trends previously seen for the
+carbonyl stretch of BC and DMC.44However, the intensity of
+the higher frequency peak and the separation between twoobserved peaks di ﬀer for DMC and BC when compared to
+MP. Overall, the frequency separation between the peaks
+follows the trend Δν(BC) > Δν(DMC) > Δν(MP). In
+addition, the di ﬀerence spectra of both DMC and BC solutions
+show the growth of a band in between the low and highfrequency bands in close similarity to that of the MPelectrolytes. However, the spectra di ﬀer signi ﬁcantly in the
+width of the carbonyl stretch, which is clearly broader for BC
+than for the other two solvents. Finally, the spectra of the BC
+electrolyte show an extra peak, which rises with increasing saltconcentration and appears on the lower frequency side of themain band ( ∼1731 cm
+−1).
+The molecular structure and dynamics of the high
+concentration electrolytes were also investigated by means of2DIR spectroscopy. Figure 2 shows the 2DIR spectra collected
+at diﬀerent waiting times ( T
+w) for the 1:2 molar ratio solutions.
+The 2DIR spectrum for the MP electrolyte at Tw= 0 ps shows
+a pair of peaks along the diagonal line where the red contoured
+peak (positive) [at ωτ,ωt=∼1713,∼1710] arises from the
+transitions between the ground and ﬁrst excited vibrational
+states ( v=0↔1), while the blue contoured peak (negative)
+[atωτ,ωt=∼1713,∼1693] appears due to the transitionbetween ﬁrst and second excited vibrational states ( v=1→2).
+The blue peak is downshifted by ∼17 cm−1with respect to the
+red peak due to the anharmonicity of the carbonyl stretch
+potential and is in agreement with previous studies.44As in the
+IR spectra ( Figure 1 ), the coordinated and free carbonyl bands
+for MP and BC are not resolved in the 2DIR spectra for any ofthe studied waiting times. In contrast, the DMC spectrum at
+T
+w= 0 ps shows the same two peaks observed in the FTIR
+spectra ( Figure 1 ).
+The Twevolution of the 2DIR spectra ( Figure 2 ) suggests
+that the carbonyl stretch modes experience signi ﬁcant changes
+with time in all samples. Initially, at Tw= 0 ps, all samples have
+peaks elongated along the diagonal line, but as Twprogresses
+the shape of the peaks becomes more upright manifesting thespectral di ﬀusion process.
+51However, not all the electrolytes
+show the same time evolution. For example, the peaks at Tw=
+6 ps remain fairly elongated for the BC electrolyte compared to
+MP and DMC electrolytes. Furthermore, a substantialdiﬀerence is observed in T
+wdependence of 2DIR spectra
+due to the growth of o ﬀ-diagonal features (i.e., cross peaks). In
+the MP electrolyte, the presence and growth of cross peaks at[ω
+τ,ωt=∼1713,∼1741] and [ ωτ,ωt=∼1741,∼1713] are
+only evident at longer waiting times, while for the DMC
+electrolyte, a cross peak appears at Tw= 0 ps at [ ωτ,ωt=
+∼1736, ∼1748] indicating the presence of vibrationally
+coupled transitions between the symmetric and asymmetricmodes of Li(TFSI)
+2(DMC) 2.44−46,61In addition, the 2DIRFigure 2. 2DIR spectra of LiTFSI in MP, DMC, and BC of 1:2 Li+:solvent ratio at di ﬀerent waiting times. The positions of the cross peaks are
+marked in black circles (chemical exchange) and blue circles (vibrational coupling).The Journal of Physical Chemistry B pubs.acs.org/JPCB Article
+https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −19771968
+
+spectra of the DMC electrolyte show the appearance and
+growth of additional cross peaks at [ ωτ,ωt=∼1724,∼1756]
+and [ ωτ,ωt=∼1756, ∼1724] with waiting time, which is
+similar to the 2DIR spectral evolution observed for the MPelectrolyte. In the case of the BC electrolytes, the 2DIRspectrum at T
+w= 0 ps shows a cross peak between the lower
+part of the main band and the isolated lower frequency band,but it does not appear to show changes in intensity with T
+w.
+Additionally, the 2DIR spectra of the BC solution presentsthree other cross peaks at [ ω
+τ,ωt=∼1777,∼1814], [ ωτ,ωt=
+∼1814,∼1777], and [ ωτ,ωt=∼1757,∼1777], which grow
+with the waiting time.
+■DISCUSSION
+It has been previously shown that the preferred coordinationnumber for Li
++is four.17,44,49,62−74It is also known that in
+dilute organic-based electrolytes, Li+exists as free ions, solvent-
+separated ion pairs, contact ion pairs, and aggregates,46,75,76but
+the number of solvent molecules and Li+ionic speciation
+directly depends on the availability of solvents in theelectrolyte system. In the case of high concertation electrolytes,the ratio of solvent molecules to Li
++is lower than four; and it is
+expected that Li+will not be fully solvated by four solvent
+molecules. In addition, it has been previously demonstrated
+that high concentration lithium salt solutions in organicsolvents do not tend to form nanoheterogeneous structures.77
+Therefore, it is expected that this solution will be morehomogeneous at the microscopic level, where Li
++forms
+extended aggregates with the anion, and the solvent moleculeswill interact with Li
++to ful ﬁll its coordination number offour.26,63,78This structure is reminiscent of that previously
+seen in lithium solvates.36−38,41Thus, the formation of lithium
+centers with one or two solvent molecules in its solvation shellis likely to occur in large proportion in solutions with 1:2 molarratio, while lithium centers containing more than two solventmolecules should have low occurrences. On the anion, thelimited availability of solvent molecules at 1:2 molar ratioforces TFSI
+−to adopt both bidentate and monodentate
+coordinations with Li+and to coordinate more than lithium
+center to ful ﬁll the Li+coordination number of four, as
+previously seen in the crystal structure of LiTFSI and ethylenecarbonate solvates.
+26Thus, it is reasonable to assume that the
+FTIR spectra should have the spectral signature correspondingto the di ﬀerent coordinating species ( Scheme 2 ): Li-
+(TFSI)
+1(Solvent)2,L i ( T F S I )2(Solvent), and Li-
+(TFSI)2(Solvent)2.
+The FTIR spectra as a function of concentration ( Figure 1 )
+show the rise and disappearance of di ﬀerent bands. In
+particular, all the solvents show more than one band at theratio of [Li
++:solvent] = 1:1.5. However, the presence of
+multiple bands could arise from the strong vibrational couplingbetween carbonyl stretches of two solvent moleculescoordinating the same lithium center, such as in the case ofLi(TFSI)
+1(Solvent) 2and Li(TFSI) 2(Solvent) 2, which split the
+transition in two.58This splitting is a consequence of having
+two strongly coupled and degenerated transitions. Thevibrational Hamiltonian of vibrationally coupled carbonylstretches is represented byScheme 2. (a) Li(TFSI) 1(Solvent) 2, (b) Li(TFSI) 2(Solvent), and (c) Li(TFSI) 2(Solvent) 2
+Figure 3. DFT frequency calculations of MP (left), DMC (middle), and BC (right) with di ﬀerent geometries. The top panels represent the
+frequencies of the coupled transitions of two carbonates which are coordinated to LiTFSI complex. The middle plots correspond to the geometryof a single carbonate coordinated to Li(TFSI)
+2complex. The bottom panels show the coupling of two carbonates which are coordinated to
+Li(TFSI)2complex. For BC, coupled frequencies of the two carbonates with opposing dipole direction are calculated (brown dashed lines). The
+frequency of the free solvent molecule is denoted with □in each plot.The Journal of Physical Chemistry B pubs.acs.org/JPCB Article
+https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −19771969
+
+Htt
+tt() ()
+() ()a
+b10
+10ωδ ω β
+βω δ ω̂=+
++Ä
+ÇÅÅÅÅÅÅÅÅÅÅÅÅÉ
+ÖÑÑÑÑÑÑÑÑÑÑÑÑ
+(1)
+where ω10is the frequency of the two carbonyl stretches
+coordinating Li+in the site representation, and β(t) and δωj(t)
+are the coupling constant and the frequency ﬂuctuation of the
+jth site, respectively. For this vibrational Hamiltonian, the
+frequencies of the mixed states are given by
+tt tt t 2 () () ( () () ) 4 ()
+2ab ab
+1022
+ωω δ ωδ ω δ ωδ ω β=++± − +
+±
+(2)
+where ω±represent the frequencies of the symmetric (+) and
+asymmetric ( −) stretches. In the case of small frequency
+ﬂuctuations, the solution reduces to
+t()10 ωω β=± | |± (3)
+which demonstrates the splitting of the two degenerate
+transitions.
+The presence of more than one peak in the FTIR band
+cannot be simply assigned to di ﬀerent species. To disentangle
+the IR carbonyl signatures, the stretching frequencies for thepossible solvation shells of Li
++were computed using DFT. As
+predicted, the calculated vibrational transitions ( Figure 3 )
+show that the solvation shells containing two solvent molecules(i.e., Li(TFSI)
+1(Solvent)2and Li(TFSI)2(Solvent)2) have two
+well-separated transitions in the carbonyl stretch region due tothe vibrational coupling. Interestingly, the transition dipolemagnitudes of carbonyl stretches are not equal for Li-(TFSI)
+2(Solvent)2of the di ﬀerent solvents. For example, the
+DMC and MP structures show a di ﬀerence in the transition
+dipole magnitude for the two carbonyl vibrational modes,while in the BC species, dipoles are almost equal. Moreover,the computations demonstrate that the number and coordina-
+tion of TFSI
+−in the Li+solvation shell de ﬁne the overall
+central frequency of the carbonyl stretch transitions ( Figure 3 ).
+This last result is expected since the additional TFSI−lowers
+the overall charge density of the lithium-ion and diminishes itsinﬂuence over the carbonyl groups. Finally, the separation
+between the transitions corresponding to the solvation shellcontaining two solvent molecules (i.e., structures of the form
+Li(TFSI)
+x(Solvent) 2) appears to be governed by the chemical
+structure of the solvent. It is important to note that similartrends in vibrational frequency positions and intensities areobserved when a polarizable dielectric medium is used (see theSupporting Information ).
+The computed DFT frequency separations and transition
+dipole magnitudes for the carbonyl stretch transitions in thediﬀerent Li
++−solvent complexes appear to explain the overall
+carbonyl stretch line shape and its concentration dependence.First, the frequency separations between Li(TFSI)
+2(Solvent) 2
+and Li(TFSI) 1(Solvent) 2justify the bandwidth of the carbonyl
+stretch bands because of the similarity between the frequencyseparation and the experimental line width trends (i.e.,Δν(BC) > Δν(DMC) ≈Δν(MP)). Second, the computations
+predict that the carbonyl band of Li(TFSI)
+2(Solvent)1should
+be located in between the free and the Li(TFSI)1(Solvent)2
+species. The peak corresponding to the Li(TFSI)2(Solvent)1is
+deﬁnitely seen in all samples as a growing peak when the
+Li+:solvent ratio is increased from 1:3 to 1:1.5. Third, the
+position of the Li(TFSI) 1(Solvent) 2carbonyl band is predicted
+to have the lowest frequency position of the three species. Theposition of this species explains why the maxima location of thecarbonyl band remains unaltered for the investigatedLi
++:solvent ratio since Li(TFSI) 1(Solvent) 2is the most likely
+species to be formed at 1:3 to 1:1.5 ratios. Finally, the peak at
+the highest frequency, which decreases when the Li+
+concentration is increased, corresponds to “free ”solvent
+molecules. While it sounds counterintuitive to propose thepresence of free solvent molecules in such high concentratedsolution, the molecular interactions in these solutions arestrongly dictated by the ion −ion
+43and weakly constrained by
+ion−solvent interactions.43In this particular case, the existence
+of free solvent molecules evidence the presence of intermediatestates in which a solvent molecule di ﬀuses in and out from a
+lithium center, as it hops between di ﬀerent Li
++centers. This
+band assignment is in agreement with the observation of a fast
+coordination/decoordination of solvent molecules in thesehigh concentration electrolytes (see below).
+The Li
++solvation shell deduced from the FTIR and DFT
+computations is also in agreement with the MD simulation.Figure 4. Radial distribution function, g(r), and the integrated g(r) obtained from MD simulations for (a) Li −OTFSI, (b) Li −NTFSI, (c) Li −Ocarbonyl ,
+and (d) Li −Li.The Journal of Physical Chemistry B pubs.acs.org/JPCB Article
+https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −19771970
+
+The integrated g(r) for the Li+−O(TFSI) is ∼3.4 at 3.55 Å
+(Figure 4 ), indicating that on average more than one TFSI−
+coordinates with a lithium center. In other words, TFSI−has
+both bidentate and monodentate coordination with Li+. The
+bidentate coordination of TFSI−to Li+results in a TFSI−
+conformation where its nitrogen atom points away from thelithium center. As a result, the nitrogen atom is positionedcloser to a di ﬀerent lithium center ( Figure 4 ). The g(r)o fL i−
+N(TFSI) con ﬁrms the bidentate arrangement through the
+presence of two peaks at 4.45 and 2.85 Å, where the latteraccounts for the low probability of ﬁnding the nitrogen atom
+pointing away from one lithium center ( Figure 4 ). The
+complete coordination structure of Li
++is derived from the g(r)
+of Li−O(carbonyl) ( Figure 4 ). The integrated g(r) shows that
+on average 2.5 BC molecules coordinate each Li+. Note that
+the coordination number of BC exceeds the Li+:solvent molar
+ratio of the system due to the sharing of BC molecules betweendiﬀerent lithium centers ( Figure 4 ). Thus, the Li
++solvation
+shell arrangement derived from the MD simulations agreeswith the presence of the previously proposed species; i.e.,Li(TFSI)
+1(Solvent) 2,L i ( T F S I ) 2(Solvent), and Li-
+(TFSI) 2(Solvent) 2.
+Another important feature observed in the FTIR spectra
+(Figure 1 ) as well as 2DIR spectra ( Figure 2 ) is the low
+frequency band in the BC sample. This band rises when the Li+
+concentration is increased. This lowest frequency band in theBC carbonyl spectrum was previously observed in Li
++solutions
+of BC and was attributed to the formation of ion pairs andaggregates.44However, the solution of Li+with TFSI−as the
+counterion at 1:2 molar ratio of Li+:solvent also shows this
+band ( Figure 1 ). Therefore, the peak appearing at the lower
+frequency side of the carbonyl band is not likely to arise fromthe carbonyl groups interacting with a single Li
++, but from
+carbonyl groups of two di ﬀerent and adjacent Li+centers
+forming a dimer ( Scheme 3 ). The dimer formation by BC
+carbonate molecules in the solvation shell of Li+is not new
+since it has been previously observed in a LiTFSI:EC solvate26
+and predicted theoretically in another cyclic carbonate,propylene carbonate.79In the solvate structure, two EC
+molecules coordinating two di ﬀerent lithium centers are
+observed to be an arrangement where both EC moleculesare almost parallel to each other but with their dipoles are
+pointing in opposite directions.26This type of structure was
+predicted to have a stabilization energy of ∼20 kJ/mol.79The
+DFT-calculated frequencies of the dimeric BC structure(dashed lines Figure 3 ) are in agreement with the assignment
+of the low frequency band in the FTIR spectra. Therefore, it isproposed that the dimeric BC structures between two di ﬀerent
+Li
++a r et h ec a u s eo ft h el o wf r e q u e n c yb a n di nh i g hconcentration BC electrolytes. In addition, the high transition
+dipole predicted for the dimer transition and the small area ofthe dimmer band observed experimentally demonstrate thesmall occurrence of such a structure in the BC electrolyte. Theassignment of this low frequency band to a dimer is alsoconsistent with the 2DIR spectra where a cross peak betweenthis band and the main carbonyl band of BC at T
+w=0p s
+(Figure 2 at [ωτ,ωt=∼1732,∼1767]) is observed. This cross
+peak arises from the vibrational coupling between the highintensity dimer transition and the other two carbonyl groupssolvating Li
++which do not form the dimer ( Scheme 3 ).
+The presence of the BC dimer between di ﬀerent Li+should
+impose a microscopic ordering to the solution that shouldmanifest macroscopically. Indeed, the viscosity of the BCsolutions exhibits the microscopic ordering at the macroscopic
+level since the electrolyte shows a viscosity more than six times
+larger than that of the MP and DMC electrolytes ( Table 1 ).
+The di ﬀerence between the viscosities of the electrolytes is due
+to the lack of dimerization in DMC or MP caused by theabsence of strictly planar structures in these two linearmolecules.
+80,81While one can propose that the di ﬀerence in
+the viscosity is due to the interaction potential between thesolvent molecule and Li
++, DFT computations predict similar
+Li+- - - s o l v e n te n e r g e t i c sf o ra l lt h es o l v e n t s( Figure 5 ).
+Furthermore, a nonlinear change in viscosity is observed forelectrolytes made of a mixture of BC and DMC, while theviscosity changes linearly for electrolytes made of DMC andMP (see the Supporting Information ). The nonlinear behavior
+of the viscosity in the BC −DMC electrolyte evidences the
+nonideal behavior of the BC −DMC solution due to the
+existence of the BC −BC dimer interaction, which is not
+present in the DMC −MP electrolyte. In terms of nonideal
+solutions, the nonlinear viscosity is a result of the excess freeenergy caused by the di ﬀerence in the interaction potential
+between BC −BC, DMC −DMC, and DMC −BC.
+The results showed so far reveal that ionic and molecular
+species coordinate simultaneously the di ﬀerent lithium centers
+in high concentration electrolytes. In addition, the ordering inthe molecular structure appears to extend beyond a single Li
++
+due to the bridging of TFSI−and dimer formation only in the
+case of BC. The dynamics of the molecular componentsaround the lithium center are investigated via 2DIR spectros-copy. In particular, the motions of the solvent molecules arederived from temporal dependence of decorrelation betweenpump and probe frequencies of the carbonyl stretch in the
+2DIR spectra, which is computed by measuring the nodal
+slope.
+82This decorrelation metric is usually assigned to the
+motions of the environment.51However, the carbonyl
+frequencies in coordinated band do not provide directinformation on the molecular motions bound to Li
++because
+the strong coupling gives rise to mixed states ( eq 2).44Thus,
+the decorrelation of the mixed state frequencies does not haveScheme 3. Proposed Structure of the BC Dimera
+aBroad black lines represent the coordination of Li+with either
+solvent molecules or anions.Table 1. Measured Conductivity and Viscosity of LiTFSI in
+Diﬀerent Solvents at 1:2 Salt:Solvent Ratioa
+conductivity (mS ·
+cm−1)viscosity
+(cP)viscosity −conductivity
+product
+MP 2.3 21.6 49.7
+DMC 1.2 53.7 64.9
+BC 0.2 323 64.6
+aAll the solutions are measured at 25 °C.The Journal of Physical Chemistry B pubs.acs.org/JPCB Article
+https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −19771971
+
+a direct correspondence with individual carbonyl frequency
+ﬂuctuations, and the FFCF dynamics represent a change in the
+geometrical structure of the carbonyl groups, i.e., the relative
+angle or the distance between carbonyl groups.44
+The temporal evolution of the slope for the carbonyl band of
+the three solutions are shown in Figure 6 . The slope dynamics
+show a decay with waiting time for all the samples and are wellmodeled with a single exponential decay of the form f(t)=y
+0+
+Ae−t/τ, where τis the characteristic time of exponential decay.
+In this model, the exponential decay and the o ﬀset ( y0)
+represent two dynamical processes with fast and slow
+dynamics, respectively. The modeling parameters ( Table 2 )
+evidence that MP and DMC have fast decorrelation dynamicswith a similar time scale of ∼3 ps, but the amplitude of the
+slow dynamic component is larger for MP. In contrast, thedynamics for the fast component of the BC electrolyte presentan almost linear decay to zero exposing the very slow motionsshown by the BC molecules. In all samples, the secondcomponent (o ﬀset) of the FFCF dynamics is assigned to the
+interchange between possible arrangements of di ﬀerent Li
++
+solvation shells. The assignment of slow motions to di ﬀerent
+solvation shell structures explains the large o ﬀset seen for MP
+and DMC ( Table 2 ) since both molecules have a large number
+of conformers from their mobile alkyl chains. In addition, theconformational changes in MP and DMC perturb their
+molecular dipole directions
+83creating a large number of
+diﬀerent solvent coordination angles or, equivalently, tran-sitions. In contrast, the rigid structure of the cyclic carbonate
+and the formation of dimers signi ﬁcantly restrict the changes in
+the dipole direction and structure deformation, respectively. As
+a result, BC electrolytes present an overall slow dynamics with
+a negligible slow component.
+The 2DIR spectra also reveal the presence of cross peaks
+(Figure 2 ). While intraband cross peaks originate from
+vibrational coupling between two or more vibrationalmodes,
+84the cross peaks between vibrational transitions
+corresponding to di ﬀerent chemical species are caused by
+chemical exchange.85In particular, the cross peak between the
+main carbonyl band and the high frequency band is proposed
+to arise from solvent molecules coordinating and decoordinat-ing from the lithium center. Note that this mechanism is notsimilar to that proposed by Cho and co-workers
+75because
+these concentrated solutions are dominated by ion −ion
+interactions rather than by ion −dipole interactions, as
+demonstrated by the Watanabe group.43The dominating
+ion−ion interactions in the high concentration electrolyte
+allow us to postulate that the molecular mechanism behind thecoordination and decoordination of solvent molecules from Li
++
+is a consequence of the change in the Li+−TFSI−interaction.
+In particular, the variation in the ion −ion interaction is likely
+to arise from conformational changes of a nearby TFSI−since
+it has been previously shown that the energetics of the
+conformational change of TFSI−are low and thermally
+allowed.86−88In other words, the conformational changes ofFigure 5. Potential energy scan as a function of the distance between the lithium cation and carbonyl carbon of each solvent: (a) MP, (b) DMC,
+and (c) BC. The insets represent the Boltzmann distribution in each system.
+Figure 6. Inverse slope (normalized at 250 fs) of the coordinated carbonyl stretch (a) and the cross peak growth (b) of electrolytes made of MP
+(blue), DMC (black), and BC (green) at 1:2 molar ratio. The exponential ﬁttings are represented with red lines.
+Table 2. Calculated Characteristic Time of the Slope and the Cross Peak Growth
+slopeacross peak growth
+A τ(ps) y0 B τc(ps) z0
+MP 0.50 ±0.02 2.8 ±0.5 0.59 ±0.03 0.26 ±0.07 9 ±3 0.27 ±0.07
+DMC 0.62 ±0.03 3.0 ±0.4 0.45 ±0.03 0.12 ±0.01 3 ±1 0.15 ±0.01
+BC 1.04 ±0.01 17.3 ±0.7 − 0.12 ±0.01 5 ±1 0.13 ±0.02
+aDynamics was validated using integrated photon echo shift (see the Supporting Information ).The Journal of Physical Chemistry B pubs.acs.org/JPCB Article
+https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −19771972
+
+a TFSI−are likely to vary the total coordination number of a
+neighboring lithium center, and as a result, a solvent molecule
+is expelled from the Li+solvation shell to reestablish the
+coordination number of four. However, the expelled or “free ”
+solvent molecule will “rapidly ”establish a new interaction with
+the same or another Li+due to the close proximity among
+lithium centers in the high concentration electrolyte ( Figure
+4). Hence, the existence of cross peaks between coordinated
+and free carbonyl bands evidences the formation and
+disappearance of transient states where the solvent molecule
+is temporally located in between lithium centers.
+The proposed mechanism for the cross peaks observed in
+the 2DIR spectra is validated with the MD simulation. In this
+mechanism, the hypothesis in which coordination of TFSI−
+aﬀects the number of solvent molecules interacting with the
+lithium center is ﬁrst tested. To this end, the correlation
+between the number of oxygen atoms from BC carbonyl and
+TFSI−sulfone groups is derived from the MD simulations. The
+results show that the numbers of BC oxygen atoms and TFSI−
+ion are inversely correlated (see the Supporting Information )
+with a correlation number of 0.73 indicating a strong
+correlation.89The observed correlation between the number
+of species coordinating Li+demonstrates that the decoordina-
+tion of one BC molecule from the lithium center is in fact
+related to the changes in the coordination of TFSI−. Thus, a
+mechanism is proposed consisting of a TFSI−coordinating Li+
+rearranging to coordinate a di ﬀerent Li+and triggering the
+expulsion of the solvent molecule ( Scheme 4 ).
+In accordance with the proposed coordination and
+decoordination model, the intensity of the cross peaks growsas a function of waiting time ( Figure 6 ). Modeling of the cross
+peak growth with an exponential function reveals that the
+dynamics of the carbonyl coordination and decoordination
+process are similar for the three solvent molecules ( Table 2 ).
+However, it is apparent that MP has a larger time constant thanthe other two carbonates. To understand the di ﬀerence in the
+dynamics, the potential energy between Li
++and a solvent
+molecule was calculated via DFT computations. Note thatthese calculations only consider a solvent molecule and a Li
++
+because according to the mechanism the solvent exchangeoccurs from the same intermediate state (i.e., Li-(TFSI)
+2(Solvent) 2), which is the same for all the samples.The potential energy surfaces of the C O···Li+coordinate for
+all the solvents show a similar potential barrier ( Figure 5 )
+indicating that the energetics are not responsible for thediﬀerence in the dynamics. However, the C O···Li
++potential
+surface reveals that the minimum of the well is less concave for
+MP than for the other two solvents ( Figure 5 ). In terms of
+Kramer ’s theory, the result demonstrates that MP will have a
+higher probability of remaining in the well or, equivalently,slow dynamics.90These theoretical calculations also establish
+that the trend of the chemical exchange dynamics is de ﬁned
+exclusively by the interaction potential between Li+and the
+carbonyl group of the solvent molecule.
+The dynamics of the solvent coordination and decoordina-
+tion process were also derived from the MD simulation. TheMD simulations reveal that there is a large variety of solvation
+shell structures as seen in the histogram of BC carbonyl oxygen
+atoms in the solvation shell of Li
++(Figure 7 ). Hence, the
+chemical exchange rate is obtained from the residence time,
+which is de ﬁned as the time that a solvent molecule resides
+close to a lithium center.91In this case, a solvent molecule is
+considered to be residing with a Li+if the oxygen of the
+carbonyl group is within 3.15 Å of Li+. The autocorrelation
+function of the residence time ( R(t)) of all the BC molecules
+in the trajectory was calculated as ⟨R(t)R(0)⟩. The correlation
+function ( Figure 7 ) shows a temporal dependence that is well
+modeled with three exponential decays of the form f(t)=
+A1e−t/τ1+A2e−t/τ2+A3e−t/τ3, where Aiandτicorrespond to the
+amplitude and the characteristic time of the ith dynamical
+component, respectively. The characteristic times of the
+autocorrelation, as estimates of the time scale for the chemicalexchange process, reveal components with time constants of
+∼10 ps,∼200 ps, and ∼1 ns (see the Supporting Information ).
+While the fast correlation decay con ﬁrms that the coordination
+and decoordination of solvent molecules from the lithium
+center form a thermally allowed process with a picosecond
+time constant, the slow decays of the autocorrelation are likelyto arise from the low probability of exchanging both solvent
+molecules simultaneously in agreement with the proposed
+mechanism ( Scheme 4 ). This result further supports our
+hypothesis for the chemical exchange being the mechanism for
+the observed cross peaks between the coordinated and freepeak of the carbonyl bands. In addition, the derived timeScheme 4. Molecular Mechanism Giving Rise to the Change in the Coordination of Li+
+Figure 7. (a) Autocorrelation function (black squares) and modeling (red line) of the residence time of O −BC at the cuto ﬀvalue of 3.15 Å from
+the lithium center and (b) the histogram of number of oxygen residing within the cuto ﬀvalue.The Journal of Physical Chemistry B pubs.acs.org/JPCB Article
+https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −19771973
+
+constant for the chemical exchange dynamics is in reasonable
+agreement with the experimental one.
+The coordination and decoordination of the solvent
+molecule are consequences of the change in the coordinationof TFSI
+−with the lithium center. This mechanism is expected
+to be the same molecular mechanism that will enable chargetransport through the high concentration electrolyte and waspreviously postulated by the Watanabe group.
+78,92,93In
+particular, it has been proposed that the exchange of thesolvent/anion from the lithium centers in a solvent/anion-bridged-structured electrolyte results in a hopping-based(nonvehicular) conduction mechanism in lithium bis-(ﬂuorosulfonyl)amide (LiTFS)-based electrolytes.
+78,93Hence,
+we propose that the same type of ionic conduction mechanismexists for the high concentration electrolytes studied here. This
+proposed conduction mechanism is supported by the high
+conductivity exhibited by all the electrolytes ( Table 1 ) since a
+high conductivity is not expected via a vehicular typeconduction mechanism in electrolytes dominated by ion −ion
+interactions.
+94In the case of the three investigated electrolytes,
+the conductivity of the cyclic carbonate-based electrolyteappears to be lower than that of its linear analogues. However,the viscosity-weighted conductivities ( Table 1 ) show similar
+values, indicating all electrolytes should have the same numberof charge carriers.
+94Furthermore, it is observed that the MP
+electrolyte has the lower viscosity-weighted conductivity andthe slower chemical exchange dynamics, while DMC and BChave the faster exchange dynamics and the higher viscosity-weighted conductivities. The observed correlation betweenconductivity and chemical exchange rate arises from the closerelationship between the number of TFSI
+−and solvent
+molecules coordinating the same Li+, as previously demon-
+strated. In other words, the coordination and decoordinationof solvent molecules directly track the change in the TFSI
+−
+coordination type and number to a lithium center. Thus, theexchange of solvent molecules from Li
++solvation shell directly
+follows the making and breaking of ionic structures in the highconcentration electrolyte, or equivalent, and its conductivity;giving that the change of the TFSI
+−coordination to Li+is the
+molecular process most related to the conductivity.
+■CONCLUSION
+The structural interactions and the motions of three di ﬀerent
+high concentration electrolytes were investigated. The linearvibrational spectra and DFT calculations suggested that theanions and solvent molecules present a similar coordinationwith the lithium center in the three electrolytes. Theexperiments also reveal the presence of multiple anionscoordinating with the lithium centers, which creates short-range-ordered clusters in all the electrolytes. The presence ofadditional interaction in cyclic carbonate-based electrolyte isalso demonstrated. This interaction results in the formation ofBC dimers from molecules coordinated to di ﬀerent Li
++,
+and gives rise to an additional structural ordering in the BCelectrolyte, which is directly seen in its viscosity. Ourexperiments also reveal that the process of coordination and
+decoordination of solvent molecules from lithium centers is
+directly related to the coordination between the anion and thecation. However, the characteristic time of the chemicalexchange process is found to be governed by the chemicalnature of the solvent molecules. Overall, our experimentsreveal the connection between the molecular characteristic ofthe electrolyte components and indicate that small changes inthe solvent −solvent interaction potential have drastic e ﬀects
+on the macroscopic properties of the electrolytes, such as itsviscosity.
+■ASSOCIATED CONTENT
+*sıSupporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acs.jpcb.9b10795 .
+Second derivative of all FTIR spectra (Figure S1),
+additional 2DIR spectra (Figure S2), DFT frequencycalculations in di ﬀerent polarizable mediums (Figure
+S3), carbonyl stretch frequency as a function of Li −O
+distance (Figure S4); number of coordinated oxygen ofBC vs TFSI ion (Figure S5); viscosity of the 1:2Li
++:solvent in BC/DMC mixture and MP/DMC mixture
+(Figure S6); DFT frequencies and intensities of di ﬀerent
+geometries in di ﬀerent solvents (Table S1); character-
+istic times obtained from photon echo peak shift method
+(Table S2); characteristic times obtained from auto-correlation of residence time (Table S3); force ﬁeld
+validation and cuto ﬀdistance explanation ( PDF)
+■AUTHOR INFORMATION
+Corresponding Author
+Daniel G. Kuroda −Department of Chemistry, Louisiana State
+University, Baton Rouge, Louisiana 70803, United States;
+orcid.org/0000-0002-4752-7024 ; Phone: (+1) 225-578-
+1780; Email: dkuroda@lsu.edu
+Author
+Susith R. Galle Kankanamge −Department of Chemistry,
+Louisiana State University, Baton Rouge, Louisiana 70803,United States
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acs.jpcb.9b10795
+Notes
+The authors declare no competing ﬁnancial interest.■ACKNOWLEDGMENTS
+The authors acknowledge ﬁnancial support from the National
+Science Foundation (CHE- 1751735) and the LSU ChemistryDepartment. The authors also acknowledge the High Perform-
+ance Computing Center at Louisiana State University and the
+Louisiana Optical Network Initiative (LONI) for computertime.
+■REFERENCES
+(1) Amine, K.; Kanno, R.; Tzeng, Y. H. Rechargeable lithium
+batteries and beyond: Progress, challenges, and future directions. MRS
+Bull. 2014 ,39(5), 395 −405.
+(2) Etacheri, V.; Marom, R.; Elazari, R.; Salitra, G.; Aurbach, D.
+Challenges in the development of advanced li-ion batteries: A review.
+Energy Environ. Sci. 2011 ,4(9), 3243 −3262.
+(3) Goodenough, J. B.; Kim, Y. Challenges for rechargeable li
+batteries. Chem. Mater. 2010 ,22(3), 587 −603.
+(4) Xu, K. Electrolytes and interphases in li-ion batteries and
+beyond. Chem. Rev. 2014 ,114(23), 11503 −11618.
+(5) Johnson, L.; Li, C. M.; Liu, Z.; Chen, Y. H.; Freunberger, S. A.;
+Ashok, P. C.; Praveen, B. B.; Dholakia, K.; Tarascon, J. M.; Bruce, P.
+G. The role of lio2 solubility in o-2 reduction in aprotic solvents and
+its consequences for li-o-2 batteries. Nat. Chem. 2014 ,6(12), 1091 −
+1099.The Journal of Physical Chemistry B pubs.acs.org/JPCB Article
+https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −19771974
+
+(6) Gauthier, M.; Carney, T. J.; Grimaud, A.; Giordano, L.; Pour, N.;
+Chang, H. H.; Fenning, D. P.; Lux, S. F.; Paschos, O.; Bauer, C.; et al.
+Electrode-electrolyte interface in li-ion batteries: Current under-standing and new insights. J. Phys. Chem. Lett. 2015 ,6(22), 4653 −
+4672.
+(7) Nitta, N.; Wu, F. X.; Lee, J. T.; Yushin, G. Li-ion battery
+materials: Present and future. Mater. Today 2015 ,18(5), 252 −264.
+(8) Wang, J. H.; Yamada, Y.; Sodeyama, K.; Chiang, C. H.;
+Tateyama, Y.; Yamada, A. Superconcentrated electrolytes for a high-voltage lithium-ion battery. Nat. Commun. 2016 ,7,DOI: 10.1038/
+ncomms12032 .
+(9) Yamada, Y.; Yaegashi, M.; Abe, T.; Yamada, A. A super-
+concentrated ether electrolyte for fast-charging li-ion batteries. Chem.
+Commun. 2013 ,49(95), 11194 −11196.
+(10) Suo, L. M.; Hu, Y. S.; Li, H.; Armand, M.; Chen, L. Q. A new
+class of solvent-in-salt electrolyte for high-energy rechargeable
+metallic lithium batteries. Nat. Commun. 2013 ,4,DOI: 10.1038/
+ncomms2513 .
+(11) Liang, H. Y.; Li, H.; Wang, Z. X.; Wu, F.; Chen, L. Q.; Huang,
+X. J. New binary room-temperature molten salt electrolyte based on
+urea and litfsi. J. Phys. Chem. B 2001 ,105(41), 9966 −9969.
+(12) Chen, R. J.; Wu, F.; Li, L.; Qiu, X.; Chen, L. Q.; Chen, S. The
+structure-activity relationship studies of binary room temperaturecomplex electrolytes based on litfsi and organic compounds withacylamino group. Vib. Spectrosc. 2007 ,44(2), 297 −307.
+(13) Jeong, S. K.; Seo, H. Y.; Kim, D. H.; Han, H. K.; Kim, J. G.;
+Lee, Y. B.; Iriyama, Y.; Abe, T.; Ogumi, Z. Suppression of dendriticlithium formation by using concentrated electrolyte solutions.Electrochem. Commun. 2008 ,10(4), 635 −638.
+(14) Ma, Q.; Qi, X. G.; Tong, B.; Zheng, Y. H.; Feng, W. F.; Nie, J.;
+Hu, Y. S.; Li, H.; Huang, X. J.; Chen, L. Q.; et al. Novel li[(cf3so2)(n-c4f9so2)n]-based polymer electrolytes for solid-state lithium batterieswith superior electrochemical performance. ACS Appl. Mater.
+Interfaces 2016 ,8(43), 29705 −29712.
+(15) Liu, M.; Zhou, D.; He, Y. B.; Fu, Y. Z.; Qin, X. Y.; Miao, C.;
+Du, H. D.; Li, B. H.; Yang, Q. H.; Lin, Z. Q.; et al. Novel gel polymerelectrolyte for high-performance lithium-sulfur batteries. Nano Energy
+2016 ,22, 278−289.
+(16) Miao, R. R.; Yang, J.; Xu, Z. X.; Wang, J. L.; Nuli, Y.; Sun, L. M.
+A new ether-based electrolyte for dendrite-free lithium-metal based
+rechargeable batteries. Sci. Rep. 2016
+,6,DOI: 10.1038/srep21771 .
+(17) Nie, M. Y.; Abraham, D. P.; Seo, D. M.; Chen, Y. J.; Bose, A.;
+Lucht, B. L. Role of solution structure in solid electrolyte lnterphaseformation on graphite with lipf6 in propylene carbonate. J. Phys.
+Chem. C 2013 ,117(48), 25381 −25389.
+(18) Yoon, T.; Chapman, N.; Seo, D. M.; Lucht, B. L. Lithium salt
+effects on silicon electrode performance and solid electrolyteinterphase (sei) structure, role of solution structure on sei formation.J. Electrochem. Soc. 2017 ,164(9), A2082 −A2088.
+(19) Niehoff, P.; Passerini, S.; Winter, M. Interface investigations of
+a commercial lithium ion battery graphite anode material by sputterdepth profile x-ray photoelectron spectroscopy. Langmuir 2013 ,29
+(19), 5806 −5816.
+(20) Xu, K.; von Cresce, A. Interfacing electrolytes with electrodes in
+li ion batteries. J. Mater. Chem. 2011 ,21(27), 9849 −9864.
+(21) Verma, P.; Maire, P.; Novak, P. A review of the features and
+analyses of the solid electrolyte interphase in li-ion batteries.Electrochim. Acta 2010 ,55(22), 6332 −6341.
+(22) Yamada, Y.; Furukawa, K.; Sodeyama, K.; Kikuchi, K.; Yaegashi,
+M.; Tateyama, Y.; Yamada, A. Unusual stability of acetonitrile-basedsuperconcentrated electrolytes for fast-charging lithium-ion batteries.J. Am. Chem. Soc. 2014 ,136(13), 5039 −5046.
+(23) Wang, D. Y.; Burns, J. C.; Dahn, J. R. A systematic study of the
+concentration of lithium hexafluorophosphate (lipf6) as a salt forlicoo2/graphite pouch cells. J. Electrochem. Soc. 2014 ,161 (9),
+A1278−A1283.
+( 2 4 )L u n d g r e n ,H . ;S c h e e r s ,J . ;B e h m ,M . ;L i n d b e r g h ,G .
+Characterization of the mass-transport phenomena in a super-concentrated litfsi:Acetonitrile electrolyte. J. Electrochem. Soc. 2015 ,
+162(7), A1334 −A1340.
+(25) Maeda, S.; Kameda, Y.; Amo, Y.; Usuki, T.; Ikeda, K.; Otomo,
+T.; Yanagisawa, M.; Seki, S.; Arai, N.; Watanabe, H.; et al. Local
+structure of li+ in concentrated ethylene carbonate solutions studied
+by low-frequency raman scattering and neutron diffraction with li-6/
+li-7 isotopic substitution methods. J. Phys. Chem. B 2017 ,121(48),
+10979−10987.
+(26) McOwen, D. W.; Seo, D. M.; Borodin, O.; Vatamanu, J.; Boyle,
+P. D.; Henderson, W. A. Concentrated electrolytes: Decrypting
+electrolyte properties and reassessing al corrosion mechanisms. Energy
+Environ. Sci. 2014 ,7(1), 416 −426.
+(27) Yang, L.; Ravdel, B.; Lucht, B. L. Electrolyte reactions with the
+surface of high voltage lini0.5mn1.5o4 cathodes for lithium-ion
+batteries. Electrochem. Solid-State Lett. 2010 ,13(8), A95 −A97.
+(28) MacNeil, D. D.; Lu, Z. H.; Chen, Z. H.; Dahn, J. R. A
+comparison of the electrode/electrolyte reaction at elevated temper-
+atures for various li-ion battery cathodes. J. Power Sources 2002 ,108
+(1−2), 8−14.
+( 2 9 )H u ,L .B . ;Z h a n g ,Z .C . ;A m i n e ,K .E l e c t r o c h e m i c a l
+investigation of carbonate-base d electrolytes for high voltage
+lithium-ion cells. J. Power Sources 2013 ,236, 175−180.
+(30) Suo, L. M.; Borodin, O.; Gao, T.; Olguin, M.; Ho, J.; Fan, X. L.;
+Luo, C.; Wang, C. S.; Xu, K. ″Water-in-salt ″electrolyte enables high-
+voltage aqueous lithium-ion chemistries. Science 2015 ,350 (6263),
+938−943.
+(31) Brouillette, D.; Irish, D. E.; Taylor, N. J.; Perron, G.;
+Odziemkowski, M.; Desnoyers, J. E. Stable solvates in solution of
+lithium bis(trifluoromethylsulfone)imide in glymes and other aprotic
+solvents: Phase diagrams, crystallography and raman spectroscopy.
+Phys. Chem. Chem. Phys. 2002 ,4(24), 6063 −6071.
+(32) Sogawa, M.; Sawayama, S.; Han, J.; Satou, C.; Ohara, K.;
+Matsugami, M.; Mimura, H.; Morita, M.; Fujii, K. Role of solvent size
+in ordered ionic structure formation in concentrated electrolytes for
+lithium-ion batteries. J. Phys. Chem. C 2019 ,123(14), 8699 −8708.
+(33) Han, S. D.; Borodin, O.; Seo, D. M.; Zhou, Z. B.; Henderson,
+W. A. Electrolyte solvation and ionic association v. Acetonitrile-
+lithium bis(fluorosulfonyl)imide (lifsi) mixtures. J. Electrochem. Soc.
+2014 ,161(14), A2042 −A2053.
+(34) Mynam, M.; Ravikumar, B.; Rai, B. Molecular dynamics study
+of propylene carbonate based concentrated electrolyte solutions for
+lithium ion batteries. J. Mol. Liq. 2019 ,278,9 7−104.
+(35) Henderson, W. A.; Brooks, N. R.; Brennessel, W. W.; Young, V.
+G. Liclo4 electrolyte solvate structures. J. Phys. Chem. A 2004 ,108
+(1), 225 −229.
+(36) Han, S. D.; Allen, J. L.; Jonsson, E.; Johansson, P.; McOwen, D.
+W.; Boyle, P. D.; Henderson, W. A. Solvate structures and
+computational/spectroscopic characterization of lithium difluoro-(oxalato)borate (lidfob) electrolytes. J. Phys. Chem. C 2013 ,117
+(11), 5521 −5531.
+(37) Han, S. D.; Yun, S. H.; Borodin, O.; Seo, D. M.; Sommer, R. D.;
+Young, V. G.; Henderson, W. A. Solvate structures and computa-tional/spectroscopic characterization of lipf6 electrolytes. J. Phys.
+Chem. C 2015 ,119(16), 8492 −8500.
+(38) Seo, D. M.; Boyle, P. D.; Allen, J. L.; Han, S. D.; Jonsson, E.;
+Johansson, P.; Henderson, W. A. Solvate structures and computa-
+tional/spectroscopic characterization of libf4 electrolytes. J. Phys.
+Chem. C 2014 ,118(32), 18377 −18386.
+(39) Afroz, T.; Seo, D. M.; Han, S. D.; Boyle, P. D.; Henderson, W.
+A. Structural interactions within lithium salt solvates: Acyclic
+carbonates and esters. J. Phys. Chem. C 2015 ,119(13), 7022 −7027.
+(40) Seo, D. M.; Afroz, T.; Allen, J. L.; Boyle, P. D.; Trulove, P. C.;
+De Long, H. C.; Henderson, W. A. Structural interactions within
+lithium salt solvates: Cyclic carbonates and esters. J. Phys. Chem. C
+2014 ,118(45), 25884 −25889.
+(41) Seo, D. M.; Boyle, P. D.; Sommer, R. D.; Daubert, J. S.;
+Borodin, O.; Henderson, W. A. Solvate structures and spectroscopic
+characterization of litfsi electrolytes. J. Phys. Chem. B 2014 ,118(47),
+13601−13608.The Journal of Physical Chemistry B pubs.acs.org/JPCB Article
+https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −19771975
+
+(42) Ueno, K.; Tatara, R.; Tsuzuki, S.; Saito, S.; Doi, H.; Yoshida,
+K.; Mandai, T.; Matsugami, M.; Umebayashi, Y.; Dokko, K.; et al. Li+
+solvation in glyme-li salt solvate ionic liquids. Phys. Chem. Chem. Phys.
+2015 ,17(12), 8248 −8257.
+(43) Ueno, K.; Yoshida, K.; Tsuchiya, M.; Tachikawa, N.; Dokko,
+K.; Watanabe, M. Glyme-lithium salt equimolar molten mixtures:
+Concentrated solutions or solvate ionic liquids? J. Phys. Chem. B 2012 ,
+116(36), 11323 −11331.
+(44) Fulfer, K. D.; Kuroda, D. G. Solvation structure and dynamics
+of the lithium ion in organic carbonate-based electrolytes: A time-
+dependent infrared spectroscopy study. J. Phys. Chem. C 2016 ,120
+(42), 24011 −24022.
+(45) Fulfer, K. D.; Kuroda, D. G. A comparison of the solvation
+structure and dynamics of the lithium ion in linear organic carbonates
+with different alkyl chain lengths. Phys. Chem. Chem. Phys. 2017 ,19
+(36), 25140 −25150.
+(46) Fulfer, K. D.; Kuroda, D. G. Ion speciation of lithium
+hexafluorophosphate in dimethyl carbonate solutions: An infrared
+spectroscopy study. Phys. Chem. Chem. Phys. 2018 ,20(35), 22710 −
+22718.
+(47) Seo, D. M.; Reininger, S.; Kutcher, M.; Redmond, K.; Euler, W.
+B.; Lucht, B. L. Role of mixed solvation and ion pairing in the solution
+structure of lithium ion battery electrolytes. J. Phys. Chem. C 2015 ,
+119(25), 14038 −14046.
+(48) Takeuchi, M.; Matubayasi, N.; Kameda, Y.; Minofar, B.;
+Ishiguro, S.; Umebayashi, Y. Free-energy and structural analysis of ion
+solvation and contact ion-pair formation of li+ with bf4- and pf6- in
+water and carbonate solvents. J. Phys. Chem. B 2012 ,116(22), 6476 −
+6487.
+(49) Bogle, X.; Vazquez, R.; Greenbaum, S.; Cresce, A. V.; Xu, K.
+Understanding li+-solvent interaction in nonaqueous carbonate
+electrolytes with o-17 nmr. J. Phys. Chem. Lett. 2013 ,4(10),
+1664−1668.
+(50) Burba, C. M.; Frech, R. Spectroscopic measurements of ionic
+association in solutions of lipf6. J. Phys. Chem. B 2005 ,109 (31),
+15161−15164.
+(51) Hamm, P.; Zanni, M. Concepts and methods of 2D infrared
+spectroscopy ; Cambridge University Press: Cambridge, 2011.
+(52) Galle Kankanamge, S. R.; Kuroda, D. G. Molecular structure
+and ultrafast dynamics of sodium thiocyanate ion pairs formed in
+glymes of different lengths. Phys. Chem. Chem. Phys. 2019 ,21(2),
+833−841.
+(53) Kim, Y. S.; Wang, J. P.; Hochstrasser, R. M. Two-dimensional
+infrared spectroscopy of the alanine dipeptide in aqueous solution. J.
+Phys. Chem. B 2005 ,109(15), 7511 −7521.
+(54) Frisch, M. J.; Trucks, G. W.; Schlegel, H. B.; Scuseria, G. E.;
+Robb, M. A.; Cheeseman, J. R.; Scalmani, G.; Barone, V.; Mennucci,
+B.; Petersson, G. A.; et al. Gaussian 09 , revision b.01; Gaussian Inc.:
+Wallingford, CT, 2009.
+(55) Case, D. A.; Betz, R. M.; Cerutti, D. S.; Cheatham, T. E., III;
+Duke, R. E.; Giese, T.; Gohlke, H.; Goetz, A. W.; Homeyer, N.; et al.
+Amber 2016 ; University of California: San Francisco, CA, 2016.
+(56) Sprenger, K. G.; Jaeger, V. W.; Pfaendtner, J. The general
+amber force field (gaff) can accurately predict thermodynamic and
+transport properties of many ionic liquids. J. Phys. Chem. B 2015 ,119
+(18), 5882 −5895.
+(57) Kumar, N.; Seminario, J. M. Lithium-ion model behavior in an
+ethylene carbonate electrolyte using molecular dynamics. J. Phys.
+Chem. C 2016 ,120(30), 16322 −16332.
+(58) Barthel, J.; Buchner, R.; Wismeth, E. Ftir spectroscopy of ion
+solvation of liclo4 and liscn in acetonitrile, benzonitrile, and propylene
+carbonate. J. Solution Chem. 2000 ,29(10), 937 −954.
+(59) Aroca, R.; Nazri, R.; Nazri, G. A.; Camargo, A. J.; Trsic, M.
+Vibrational spectra and ion-pair properties of lithium hexafluor-
+ophosphate in ethylene carbonate based mixed-solvent systems for
+lithium batteries. J. Solution Chem. 2000 ,29(10), 1047 −1060.
+(60) Amunson, K. E.; Kubelka, J. On the temperature dependence of
+amide i frequencies of peptides in solution. J. Phys. Chem. B 2007 ,111
+(33), 9993 −9998.(61) Rushing, J. C.; Leonik, F. M.; Kuroda, D. G. Effect of solvation
+shell structure and composition on ion pair formation: The case studyof litdi in organic carbonates. J. Phys. Chem. C 2019 ,123 (41),
+25102−25112.
+(62) Bhatt, M. D.; Cho, M.; Cho, K. Interaction of li+ ions with
+ethylene carbonate (ec): Density functional theory calculations. Appl.
+Surf. Sci. 2010 ,257(5), 1463 −1468.
+(63) Ding, W. H.; Lei, X. L.; Ouyang, C. Y. Coordination of lithium
+ion with ethylene carbonate electrolyte solvent: A computationalstudy. Int. J. Quantum Chem. 2016 ,
+116(2), 97 −102.
+(64) Li, T.; Balbuena, P. B. Theoretical studies of lithium
+perchlorate in ethylene carbonate, propylene carbonate, and theirmixtures. J. Electrochem. Soc. 1999 ,146(10), 3613 −3622.
+(65) Hyodo, S. A.; Okabayashi, K. Raman intensity study of local-
+structure in non-aqueous electrolyte-solutions 0.2. Cation solventinteraction in mixed-solvent systems and selective solvation. Electro-
+chim. Acta 1989 ,34(11), 1557 −1561.
+(66) Doucey, L.; Revault, M.; Lautie, A.; Chausse, A.; Messina, R. A
+study of the li/li+ couple in dmc and pc solvents - part 1:Characterization of liasf6/dmc and liasf6/pc solutions. Electrochim.
+Acta 1999 ,44(14), 2371 −2377.
+(67) Kameda, Y.; Umebayashi, Y.; Takeuchi, M.; Wahab, M. A.;
+Fukuda, S.; Ishiguro, S. I.; Sasaki, M.; Amo, Y.; Usuki, T. Solvationstructure of li+ in concentrated lipf6-propylene carbonate solutions. J.
+Phys. Chem. B 2007 ,111(22), 6104 −6109.
+(68) Morita, M.; Asai, Y.; Yoshimoto, N.; Ishikawa, M. A raman
+spectroscopic study of organic electrolyte solutions based on binarysolvent systems of ethylene carbonate with low viscosity solventswhich dissolve different lithium salts. J. Chem. Soc., Faraday Trans.
+1998 ,94(23), 3451 −3456.
+(69) Zhang, X. L.; Kuroda, D. G. An ab initio molecular dynamics
+study of the solvation structure and ultrafast dynamics of lithium saltsin organic carbonates: A comparison between linear and cycliccarbonates. J. Chem. Phys. 2019 ,150(18), 184501.
+(70) Tasaki, K.; Goldberg, A.; Liang, J.-J.; Winter, M. New insight
+into electrochemical differences in cycling behaviors of a lithium-ionbattery cell between the ethylene carbonate- and propylene carbonate-based electrolytes. MRS Proceedings 2011 ,1313 , mrsf10.
+(71) Yuan, K. J.; Bian, H. T.; Shen, Y. N.; Jiang, B.; Li, J. B.; Zhang,
+Y. F.; Chen, H. L.; Zheng, J. R. Coordination number of li+ innonaqueous electrolyte solutions determined by molecular rotationalmeasurements. J. Phys. Chem. B 2014 ,118(13), 3689 −3695.
+(72) Borodin, O.; Smith, G. D. Litfsi structure and transport in
+ethylene carbonate from molecular dynamics simulations. J. Phys.
+Chem. B 2006 ,110(10), 4971 −4977.
+(73) Borodin, O.; Smith, G. D. Quantum chemistry and molecular
+dynamics simulation study of dimethyl carbonate: Ethylene carbonateelectrolytes doped with lipf6. J. Phys. Chem. B 2009 ,113(6), 1763 −
+1776.
+(74) Ong, M. T.; Verners, O.; Draeger, E. W.; van Duin, A. C. T.;
+Lordi, V.; Pask, J. E. Lithium ion solvation and diffusion in bulkorganic electrolytes from first-principles and classical reactivemolecular dynamics. J. Phys. Chem. B 2015 ,119(4), 1535
+−1545.
+(75) Lee, K. K.; Park, K.; Lee, H. C.; Noh, Y. H.; Kossowska, D.;
+Kwak, K.; Cho, M. Ultrafast ﬂuxional exchange dynamics in
+electrolyte solvation sheath of lithium ion battery. Nat. Commun.
+2017 ,8,DOI: 10.1038/ncomms14658 .
+(76) Jiang, B.; Ponnuchamy, V.; Shen, Y. N.; Yang, X. M.; Yuan, K.
+J.; Vetere, V.; Mossa, S.; Skarmoutsos, I.; Zhang, Y. F.; Zheng, J. R.The anion effect on li+ ion coordination structure in ethylenecarbonate solutions. J. Phys. Chem. Lett. 2016 ,7(18), 3554 −3559.
+(77) Borodin, O.; Suo, L. M.; Gobet, M.; Ren, X. M.; Wang, F.;
+Faraone, A.; Peng, J.; Olguin, M.; Schroeder, M.; Ding, M. S.; et al.Liquid structure with nano-heterogeneity promotes cationic transportin concentrated electrolytes. ACS Nano 2017 ,11(10), 10462 −10471.
+(78) Kondou, S.; Thomas, M. L.; Mandai, T.; Ueno, K.; Dokko, K.;
+Watanabe, M. Ionic transport i n highly concentrated lithium
+bis(fluorosulfonyl)amide electrolytes with keto ester solvents:The Journal of Physical Chemistry B pubs.acs.org/JPCB Article
+https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −19771976
+
+Structural implications for ion hopping conduction in liquid
+electrolytes. Phys. Chem. Chem. Phys. 2019 ,21(9), 5097 −5105.
+(79) Tagawa, A.; Numata, T.; Shikata, T. Anti-parallel dimer and
+tetramer formation of propylene carbonate. AIP Adv. 2017 ,7(9),
+095103.
+(80) Bohets, H.; van der Veken, B. J. On the conformational
+behavior of dimethyl carbonate. Phys. Chem. Chem. Phys. 1999 ,1(8),
+1817−1826.
+(81) Gontrani, L.; Russina, O.; Marincola, F. C.; Caminiti, R. An
+energy dispersive x-ray scattering and molecular dynamics study ofliquid dimethyl carbonate. J. Chem. Phys. 2009 ,131(24), 244503.
+(82) Kwac, K.; Cho, M. H. Molecular dynamics simulation study of
+n-methylacetamide in water. Ii. Two-dimensional infrared pump-probe spectra. J. Chem. Phys. 2003 ,119(4), 2256 −2263.
+(83) Kar, B. P.; Ramanathan, N.; Sundararajan, K.; Viswanathan, K.
+S. Conformations of dimethyl carbonate and its complexes with water:
+A matrix isolation infrared and ab initio study. J. Mol. Struct. 2012 ,
+1024 ,8 4−93.
+(84) Golonzka, O.; Khalil, M.; Demirdoven, N.; Tokmakoff, A.
+Coupling and orientation between anharmonic vibrations charac-
+terized with two-dimensional infrared vibrational echo spectroscopy.
+J. Chem. Phys. 2001 ,115(23), 10814 −10828.
+(85) Kim, Y. S.; Hochstrasser, R. M. Chemical exchange 2d ir of
+hydrogen-bond making and breaking. Proc. Natl. Acad. Sci. U. S. A.
+2005 ,102(32), 11185 −11190.
+(86) Herstedt, M.; Smirnov, M.; Johansson, P.; Chami, M.; Grondin,
+J.; Servant, L.; Lassegues, J. C. Spectroscopic characterization of the
+conformational states of the bis (trifluoromethanesulfonyl)imideanion (tfsi-). J. Raman Spectrosc. 2005 ,36(8), 762 −770.
+(87) Johansson, P.; Gejji, S. P.; Tegenfeldt, J.; Lindgren, J. The imide
+ion: Potential energy surface and geometries. Electrochim. Acta 1998 ,
+43(10−11), 1375 −1379.
+(88) Lassegues, J. C.; Grondin, J.; Aupetit, C.; Johansson, P.
+Spectroscopic identification of the lithium ion transporting species in
+litfsi-doped ionic liquids. J. Phys. Chem. A 2009 ,113(1), 305
+−314.
+(89) Taylor, R. Interpretation of the correlation-coefficient - a basic
+review. J. Diagn. Med. Sonog. 1990 ,6(1), 35 −39.
+(90) Hanggi, P.; Talkner, P.; Borkovec, M. Reaction-rate theory - 50
+years after kramers. Rev. Mod. Phys. 1990 ,62(2), 251 −341.
+(91) Laage, D.; Hynes, J. T. On the residence time for water in a
+solute hydration shell: Application to aqueous halide solutions. J. Phys.
+Chem. B 2008 ,112(26), 7697 −7701.
+(92) Dokko, K.; Watanabe, D.; Ugata, Y.; Thomas, M. L.; Tsuzuki,
+S.; Shinoda, W.; Hashimoto, K. ;U e n o ,K . ;U m e b a y a s h i ,Y . ;
+Watanabe, M. Direct evidence for li ion hopping conduction in
+highly concentrated sulfolane-based liquid electrolytes. J. Phys. Chem.
+B2018 ,122(47), 10736 −10745.
+(93) Ugata, Y.; Thomas, M. L.; Mandai, T.; Ueno, K.; Dokko, K.;
+Watanabe, M. Li-ion hopping conduction in highly concentrated
+lithium bis(fluorosulfonyl)amide/dinitrile liquid electrolytes. Phys.
+Chem. Chem. Phys. 2019 ,21(19), 9759 −9768.
+(94) Kankanamge, S. R. G.; Li, K.; Fulfer, K. D.; Du, P.; Jorn, R.;
+Kumar, R.; Kuroda, D. G. Mechanism behind the unusually high
+conductivities of high concentrated sodium ion glyme-based electro-lytes. J. Phys. Chem. C 2018 ,122(44), 25237 −25246.The Journal of Physical Chemistry B pubs.acs.org/JPCB Article
+https://dx.doi.org/10.1021/acs.jpcb.9b10795
+J. Phys. Chem. B 2020, 124, 1965 −19771977
+

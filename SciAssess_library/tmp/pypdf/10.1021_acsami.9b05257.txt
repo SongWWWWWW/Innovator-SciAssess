@@ -1,0 +1,766 @@
+Long-Term Stable Lithium Metal Anode in Highly Concentrated
+Sulfolane-Based Electrolytes with Ultra ﬁne Porous Polyimide
+Separator
+Yuta Maeyoshi, *,†Dong Ding,†Masaaki Kubota,†Hiroshi Ueda,‡Koji Abe,§Kiyoshi Kanamura,†,‡,∥
+and Hidetoshi Abe *,†
+†ABRI Co., Ltd., Building P-302, Tokyo Metropolitan University, 1-1 Minami-Ohsawa, Hachioji, Tokyo 192-0397, Japan
+‡3DOM Inc., 3-9 Moriya-cho, Kanagawa-ku, Yokohama, Kanagawa 221-0022, Japan
+§Division of Energy Materials Chemistry, Research Center for Advanced Science and Innovation, Organization for Research
+Initiatives, Yamaguchi University, 2-16-1 Tokiwadai, Ube, Yamaguchi 755-8611, Japan
+∥Department of Applied Chemistry for Environment, Graduate School of Urban Environmental Sciences, Tokyo Metropolitan
+University, 1-1 Minami-Ohsawa, Hachioji, Tokyo 192-0397, Japan
+*SSupporting Information
+ABSTRACT: Highly concentrated solutions composed of lithium bis( ﬂuorosulfonyl)imide (LiFSI) and sulfolane (SL) are
+promising liquid electrolytes for lithium metal batteries because of their high anodic stability, low ﬂammability, and high
+compatibility with lithium metal anodes. However, it is still challenging to obtain the stable lithium metal anodes in theconcentrated electrolytes due to their poor wettability to the conventional polyole ﬁn separators. Here, we report that the highly
+concentrated 1:2.5 LiFSI/SL electrolyte coupled with a three-dimensionally ordered macroporous polyimide (3DOM PI)
+separator enables the stable lithium plating/stripping cycling with an average Coulombic e ﬃciency of ca. 98% for over 400
+cycles at 1.0 mA cm
+−2. The 3DOM PI separator shows good electrolyte wettability and large electrolyte uptake due to its high
+porosity and polar constituent of the imide structure, allowing superior cycling performance in the highly concentrated solution,compared with the polyole ﬁn separators. Electrochemical and spectroscopic analyses reveal that the superior cycling stability in
+the concentrated electrolyte is attributed to the formation of highly stable and Li
++ion conductive solid electrolyte interphase
+(SEI) layer derived from FSI−anions, which reduces the side reactions of SL with lithium metal, prevents the growth of lithium
+dendrites, and suppresses the increase in cell impedance over long-term cycling. Our ﬁndings demonstrate that polar and porous
+separators could e ﬀectively improve the a ﬃnity to the concentrated electrolytes and allow the formation of the anion-derived
+SEI layer by increasing the salt concentration of the electrolytes, achieving the long-term stable lithium metal anode.
+KEYWORDS: lithium metal anode, sulfolane, lithium bis( ﬂuorosulfonyl)imide, highly concentrated electrolytes,
+three-dimensionally ordered macroporous polyimide separator, solid electrolyte interphase
+1. INTRODUCTION
+Rechargeable batteries play an important role in power
+leveling, e ﬃcient utilization of clean energy, and electri ﬁcation
+of mobility, which should suppress the consumption of ﬁnite
+resources and greenhouse gas emissions. The growing demandfor energy density has stimulated the development of lithiummetal rechargeable batteries coupled with high-voltage/high-capacity cathodes.
+1−4Lithium metal is considered as the ultimate anode material
+for rechargeable batteries because it has the highest theoreticalspeciﬁc capacity (3860 mAh g
+−1) and the lowest electro-
+chemical potential ( −3.04 V versus standard hydrogen
+electrode) among all possible candidates.5However, dendritic
+Received: March 28, 2019
+Accepted: June 27, 2019
+Published: June 27, 2019Research Article
+www.acsami.org Cite This: ACS Appl. Mater. Interfaces 2019, 11, 25833 −25843
+© 2019 American Chemical Society 25833 DOI: 10.1021/acsami.9b05257
+ACS Appl. Mater. Interfaces 2019, 11, 25833 −25843
+Downloaded via TIANJIN UNIV on April 24, 2024 at 05:13:57 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+lithium metal growth and low Coulombic e ﬃciency during
+lithium plating/stripping hinder the practical applications ofthe lithium metal anode in rechargeable batteries. Signi ﬁcant
+side reactions between the electrolyte and the lithium metalanode form an unstable solid electrolyte interphase (SEI) withinhomogeneous morphology and composition, which induces
+a nonuniform Li
++ionﬂux, resulting in uneven plating and
+dendritic lithium metal deposition.6The dendritic lithium
+metal can break the unstable SEI and cause the electrolytedecomposition to form a new SEI. Repeated lithium plating/stripping accelerates the break and repair of SEI, which leads tolow Coulombic e ﬃciency, accumulated SEI layers, and
+increased interfacial resistance, thereby deteriorating theperformance of the lithium metal anode. The dendritic lithiummetal growth possibly results in the short circuit and thermal
+runaway of cells. Therefore, the design of electrolyte forming a
+stable and uniform SEI is crucial to ensure high Coulombiceﬃciency, long cycle life, and safety of rechargeable lithium
+metal batteries.
+In recent years, highly concentrated liquid electrolytes with
+lithium salt concentrations of over ca. 3 mol dm
+−3have
+attracted great attention due to their unique physicochemical
+and electrochemical properties.7,8Increasing salt concentration
+enhances interactions between Li+cations and anions/solvents,
+forming a three-dimensional solution structure. The solutionstructure triggers the downward shift of the anion ’s lowest
+unoccupied molecular orbital (LUMO). Thus, the anions arereduced more preferentially than the solvents, forming a stableand uniform SEI.
+7−9Due to this concept, highly stable lithium
+plating/stripping cycling has been achieved using the
+concentrated electrolytes of lithium bis( ﬂuorosulfonyl)imide
+(LiFSI) in various solvents, e.g., 1,2-dimethoxyethane,10
+ethylene carbonate (EC):dimethyl carbonate (DMC),11
+ﬂuoroethylene carbonate,12and sulfolane (SL).13Among the
+reported electrolytes, SL is a promising solvent for high energylithium metal batteries because of its high anodic stability andlowﬂammability.
+14−17Furthermore, highly concentrated SL-
+based electrolytes containing LiFSI enables Li+ion hopping
+conduction which suppresses concentration polarization inlithium batteries.18Ren et al. have demonstrated that a LiFSI/
+SL solution with a salt-to-solvent molar ratio of 1:3 shows high
+Coulombic e ﬃciency of ca. 98% and stable cycling of the
+lithium metal anode.13However, the electrolyte solution with
+molar ratios of SL/LiFSI < 3 has not been investigated yet. Inaddition, the e ﬀect of the salt concentration on long-term
+cyclability of the lithium metal anode is still unclear. Hence, wehave attempted to further increase the salt concentration ofLiFSI/SL solution to improve the stability of the lithium metalanode.
+The concentrated LiFSI/SL electrolytes have much higher
+viscosity and thus show poor wettability to conventionalpolyole ﬁn separators,
+13which hinders lithium plating/stripping
+in cells. We have developed an ultra ﬁne porous polyimide (PI)
+membrane with a similar structure to inverse opal previ-ously.19−21The inverse-opal structure is the so-called three-
+dimensionally ordered macroporous (3DOM) structure
+illustrated in Figure S1a . Here, we have de ﬁned the membrane
+as the 3DOM PI separator, though the macroporous structureis slightly random, as can be seen in Figure S1b,c . We have
+already reported that the 3DOM PI separator has the highelectrolyte wettability to conv entional liquid electrolytes
+composed of LiPF
+6and carbonates, owing to its high porosity
+of ca. 70% and the relatively polar constituent of the imidestructure.19Furthermore, the uniform distribution of pores in a
+quasi-hexagonal close-packed arrangement of the 3DOM PIseparator provides uniform current distribution during lithiumplating/stripping processes, resulting in the suppression of thedendritic lithium metal growth.
+21Therefore, we have expected
+that the 3DOM PI separator stabilizes lithium plating/stripping cycling even in the further concentrated LiFSI/SLelectrolytes with higher viscosity.
+Here, we report long-term stable lithium plating/stripping
+cycling in the highly concentrated 1:2.5 LiFSI/SL electrolyteusing the 3DOM PI separator. The 3DOM PI separatorimproves the electrolyte wettability and electrolyte uptake, andallows the superior cycling performance in the highly
+concentrated solution, compared with the conventionalpolyole ﬁn separators. The 1:2.5 LiFSI/SL solution shows
+higher average Coulombic e ﬃciency of 98% over long-term
+cycling, relative to the solutions with lower salt concentrations.The mechanism of the enhanced stability in the highlyconcentrated electrolyte was investigated by electrochemicaland spectroscopic analyses. Finally, we demonstrated the stablecharge/discharge cycling of the lithium metal battery withLiFePO
+4using the 3DOM PI separator and 1:2.5 LiFSI/SL, in
+comparison with a conventional 1.0 mol dm−3LiPF 6/
+EC:DMC electrolyte.
+2. EXPERIMENTAL SECTION
+2.1. Materials. LiFSI, SL, and 1.0 mol dm−3LiPF 6/EC:DMC (1:1
+by volume) were purchased from Kishida Chemical Co., Ltd. These
+reagents were lithium battery grade and used as-received. Electrolytesolutions were prepared by dissolving the appropriate amount of
+LiFSI into SL by stirring at 50 °C in an Ar- ﬁlled glove box.
+The 3DOM PI separator was prepared by a colloidal crystal
+template method according to our previous report.19−21An opal
+structure composed of mono-dispersed silica particles (NIPPONSHOKUBAI Co., Ltd.) was used as the template. The vacancy of the
+template was ﬁlled with N,N-dimethylacetamide solution containing
+polyamic acid (JFE Chemical Corporation). And then it was heated at320 °C to convert polyamic acid to PI. The 3DOM PI membrane
+with the inverse-opal structure was obtained by eliminating the
+template with 10 wt % HF aqueous solution.
+LiFePO
+4and LiNi0.5Co0.2Mn0.3(NCM523) electrodes were
+supplied by The Furukawa Battery Co., Ltd. The electrodes werepunched into disks (14 mm in diameter) and dried at 100 °C under
+vacuum overnight before cell assembly. The mass loading of the active
+material and the cathode areal capacity were ca. 10.35 mg cm
+−2and
+1.76 mAh cm−2for LiFePO 4, and ca. 14.72 mg cm−2and 2.36 mAh
+cm−2for NCM523, respectively. Li (300 or 600 μm in thickness) and
+Li/Cu (20/10 μm in thickness) foils were purchased from Honjo
+Metal Co. Cu foil (18 μm in thickness) was purchased from Hohsen
+Corp.
+2.2. Electrochemical Measurements. Linear sweep voltamme-
+try was performed by an automatic polarization system (HSV-110,
+Hokuto Denko Co.) at a scan rate of 1 mV s−1in a three-electrode
+cell with a platinum disk (3 mm in diameter) as a working electrode
+and Li foils as reference and counter electrodes at room temperature.
+Cu|Li, Li |Li, LiFePO4|Li, and NCM523 |Li cells were assembled in a
+2032-type coin cell in the glove box. The 3DOM PI membrane was
+used as a separator. The surfactant-coated PP separator was alsoemployed in Cu |Li cell with the 1:2.5 LiFSI/SL solution to investigate
+the eﬀects of separators on lithium plating/stripping stability. The
+thickness of Li foils for Cu |Li and Li |Li cells was 600 and 300 μm,
+respectively. Li/Cu foils (20/10 μm in thickness) were used as anodes
+for LiFePO
+4|Li and NCM523 |Li cells. The volume of electrolyte in
+Cu|Li and Li |Li or LiFePO4|Li and NCM523 |Li cells were 80 or 140
+μL, respectively, to fully wet the separators and the electrodes.
+Lithium plating/stripping cycling of Cu |Li and Li |Li cells was
+conducted with a charge/discharge unit (HJ1001SD8, Hokuto DenkoACS Applied Materials & Interfaces Research Article
+DOI: 10.1021/acsami.9b05257
+ACS Appl. Mater. Interfaces 2019, 11, 25833 −2584325834
+
+Co.) at a current density of 1.0 mA cm−2at 30 °C. The e ﬀective area
+of Cu and Li foils for lithium plating/stripping was 1.77 cm2(15 mm
+in diameter). For Cu |Li cell, 0.5 mAh cm−2of lithium was deposited
+on Cu foil and then stripped until the potential reached 1.0 V vs Li/
+Li+during each cycle. Coulombic e ﬃciency of lithium plating/
+stripping was calculated by dividing the amount of lithium stripped by
+the amount of lithium deposited on the Cu foil. For Li |Li cell, the
+lithium plating/stripping capacity was 0.5 mAh cm−2.
+Galvanostatic charge/discharge tests of LiFePO 4|Li and NCM523 |
+Li cells were carried out by the charge/discharge unit at 30 °C.
+Charge and discharge were performed at the same C rate. The cycling
+tests were conducted at 0.5C rate after an initial one cycle at 0.1C rate
+and then four cycles at 0.2C rate in a voltage range of 2.5 −3.8 V for
+LiFePO 4and 2.7 −4.3 V for NCM523. The 1C rate corresponds to
+170 and 160 mA g−1based on the weight of LiFePO4and NCM523,
+respectively. The theoretical capacity ratios of LiFePO4/Li and
+NCM523/Li were ca. 1:2.34 and 1:1.75, respectively.
+The internal resistance of Li |Li and LiFePO4|Li cells during cycling
+was measured by electrochemical impedance spectroscopy (EIS) with
+an AC modulation amplitude of ±5 mV in a frequency range from 1
+MHz to 0.01 Hz (SI 1287 and 1255B, Solartron Analytical) at 30 °C.
+2.3. Characterization. The ionic conductivity of the electrolyte
+solutions was measured by the EIS with an AC modulation amplitude
+of±5 mV in a frequency range from 100 kHz to 1 Hz using a
+symmetric cell with two platinized platinum electrodes at 30 °C. The
+viscosity was determined using a viscometer (TVE-35, Toki Sangyo
+Co., Ltd.) at 30 °C. The liquid phase stability of the electrolyte
+solutions was evaluated using a di ﬀerential scanning calorimeter
+(DSC, DSC-60, Shimadzu Co.). The samples were sealed inaluminum pans in the glove box. The sample pans were cooled to
+−100°C and then heated to 100 °C at a rate of 10 °C min
+−1under a
+nitrogen atmosphere. The melting points were determined from theonset temperatures of the heating thermograms.
+The surface and cross-section of the 3DOM PI separator were
+observed by a scanning electron microscope (SEM, JSM-7500F, JEOL
+Ltd.). Electrolyte wettability of polypropylene (PP), surfactant-coated
+PP and 3DOM PI separators was evaluated by observing how 1:2.5LiFSI/SL electrolyte droplets spread on the separators at room
+temperature. The electrolyte uptake of the separators was determined
+using the following equation
+WW W electrolyte uptake (%) ( )/ 100fi i =− ×
+where Wiand Wfare the weights of the separators before and after
+soaking in the 1:2.5 LiFSI/SL solution for 2 h at room temperature.The thickness of all of the separators was about 25 μm. The functional
+groups on the surface of the separators were studied by Fourier
+transform infrared (FT-IR) spectroscopy (FT/IR-6100, JASCO Co.)with an attenuated total re ﬂectance method at room temperature.
+The morphologies of the lithium metal deposition were observed
+by an SEM (JSM-6490A, JEOL Ltd.). A total of 1.0 mAh cm
+−2of
+lithium was deposited on the Cu foil in the Cu |Li cells, and then the
+cells were disassembled in the glove box. The Cu foils plated with thelithium metal were washed with DMC to remove the residual
+electrolyte components and then dried under vacuum. The samples
+were transferred to the SEM chamber using a transfer vessel withoutexposure to air.
+The solution structure of the electrolyte solutions was studied by
+Raman spectroscopy with a 532 nm laser (NRS-1000, JASCO Co.) at
+room temperature. The solutions were enclosed in a glass tube in the
+glove box to avoid exposure to air. All spectra were the average of 32scans collected at a resolution of 2.7 cm
+−1.The SEI layers on the cycled Li foils were studied by X-ray
+photoelectron spectroscopy (XPS) using a PHI 5000 VersaProbe II
+(ULVAC-PHI, Inc.) with an Al K αX-ray source. The Cu |Li cells after
+50 cycles of lithium plating/stripping were disassembled in the glove
+box. The obtained Li foils were washed with DMC to remove theresidual electrolyte components and then dried under vacuum. The
+samples were transferred to the XPS chamber using a transfer vessel
+without exposure to air. The binding energy of each spectrum wascalibrated using the standard energy of the C 1s peak of amorphous
+carbon at 285.0 eV. Curve ﬁtting of spectra was performed with Voigt
+function (i.e., Gaussian −Lorentzian function) after Shirley-type
+background subtraction.
+The morphologies of the cycled stainless steel (SS316L) coin cell
+cases were observed by the SEM (JSM-6490A, JEOL Ltd.). The
+NCM523 |Li cells after 30 cycles of the charge/discharge tests were
+disassembled in the glove box. The obtained stainless steel coin cellcases were washed with DMC to remove the residual electrolyte
+components and then dried under vacuum.
+3. RESULTS AND DISCUSSION
+3.1. Physicochemical Properties and Anodic Stability
+of Electrolyte. We prepared three concentrations of LiFSI/SL
+electrolytes with salt-to-solvent molar ratios of 1:10.3, 1:3.0,and 1:2.5. All LiFSI/SL electrolytes were liquid at roomtemperature. Their ionic conductivity and viscosity are listed inTable 1 . Even at a high salt-to-solvent molar ratio of 1:2.5, the
+electrolyte exhibited acceptable ionic conductivity of 1.71 mScm
+−1despite a high viscosity (154 mPa s) associated with the
+solvent and increased salt concentration. Melting points of themixtures were estimated from DSC thermograms ( Figure S2 )
+and presented in Table 1 . The 1:10.3 LiFSI/SL electrolyte
+showed lower melting points of −5.3°C compared with pure
+SL (27.5 °C).18As the salt-to-solvent molar ratio increased to
+1:3.0 and 1:2.5, the melting points of the mixtures decreased to−8.0 and −13.6 °C, enhancing liquid phase stability at low
+temperatures.
+The anodic stability of LiFSI/SL solutions and the
+conventional 1.0 mol dm
+−3LiPF 6/EC:DMC electrolyte was
+evaluated by linear sweep voltammetry. As shown in Figure S3 ,
+the conventional electrolyte showed anodic decompositionabove 4.0 V vs Li/Li
++, whereas all LiFSI/SL electrolytes
+remained stable due to intrinsic high anodic stability ofSL.14−17Although low anodic current was observed at ca. 4.2
+V vs Li/Li+for 1:10.3 LiFSI/SL, the concentrated LiFSI/SL
+solutions with salt-to-solvent molar ratios of 1:3.0 and 1:2.5exhibited remarkably high anodic stability above 5 V vs Li/Li
++,
+in agreement with the recent report by Alvarado et al.16In the
+report, both experiments and quantum chemistry calculationsdemonstrated that increasing salt concentration promotescomplex/aggregate formation of Li
++cations and FSI−anions
+with Li+-coordinated SL, which slows the decomposition of SL
+and leads to polymerization under oxidative conditions. Thiseﬀect should contribute to the signi ﬁcant anodic stability of the
+concentrated LiFSI/SL solutions.
+3.2. Aﬃnity between Electrolyte and Separator. We
+employed a polar 3DOM PI separator with high porosity toensure good electrolyte wettability and stable lithium plating/Table 1. Ionic Conductivity, Viscosity, and Melting Points of LiFSI/SL Solutions
+electrolyte ionic conductivitya/mS cm−1viscositya/mPa s melting point/ °C
+1:10.3 LiFSI/SL 3.04 23.1 −5.3
+1:3.0 LiFSI/SL 1.95 113 −8.0
+1:2.5 LiFSI/SL 1.71 154 −13.6
+aConductivity and viscosity were measured at 30 °C.ACS Applied Materials & Interfaces Research Article
+DOI: 10.1021/acsami.9b05257
+ACS Appl. Mater. Interfaces 2019, 11, 25833 −2584325835
+
+stripping behavior in the concentrated LiFSI/SL solutions. The
+concentrated electrolytes have higher viscosity and poorwettability to nonpolar polyole ﬁn separators with low porosity,
+which may result in high overpotential and unstable lithium
+plating/stripping behavior. Separators with better electrolytewettability should resolve this issue. Figure 1 a shows the
+photograph of electrolyte wettability to the three kinds of
+separators. The 1:2.5 LiFSI/SL solution with high viscosity(154 mPa s) can easily spread over the 3DOM PI separator,whereas the droplets with apparent contact angles remained onPP and surfactant-coated PP separators. Furthermore, the
+3DOM PI separator a ﬀorded a much larger electrolyte uptake
+of 584% relative to that of PP (3%) and surfactant-coated PP
+(96%) separators, as shown in Figure 1 b. The superior
+electrolyte wettability and uptake of the 3DOM PI separatorare due to not only its high porosity of ca. 70% but also the
+polar constituent of the imide structure.
+19Unlike the
+conventional separators based on nonpolar PP, the FT-IRspectrum of the 3DOM PI separator exhibited strong andsharp absorption peaks at 1775, 1720, 1380, and 725 cm
+−1
+Figure 1. (a) Photograph of electrolyte wetting behavior and (b) electrolyte uptake of PP, surfactant-coated PP, and 3DOM PI separators at room
+temperature. A 1:2.5 LiFSI/SL solution was used as an electrolyte solution.
+Figure 2. Voltage versus capacity of lithium plating/stripping in Cu |Li cells using LiFSI/SL solutions with salt-to-solvent molar ratios of (a) 1:10.3,
+(b) 1:3.0, and (c) 1:2.5. (d) Coulombic e ﬃciency versus cycle number of the cells using di ﬀerent concentrations of LiFSI/SL solutions. A current
+density and a deposition capacity are 1.0 mA cm−2and 0.5 mAh cm−2, respectively. SEM images of morphologies of lithium metal deposited on Cu
+foils in LiFSI/SL solutions with salt-to-solvent molar ratios of (e) 1:10.3, (f) 1:3.0, and (g) 1:2.5 at a current density of 1.0 mA cm−2and a
+deposition capacity of 1.0 mAh cm−2. The electrochemical measurements were performed at 30 °C.ACS Applied Materials & Interfaces Research Article
+DOI: 10.1021/acsami.9b05257
+ACS Appl. Mater. Interfaces 2019, 11, 25833 −2584325836
+
+related to C O symmetric stretching, C O asymmetric
+stretching, C −N stretching, and C O bending, respectively
+(Figure S4 ).19These polar functional groups have a strong
+aﬃnity with the concentrated electrolyte solution consisting of
+the polar solvents, Li+ions, and FSI−anions and thus give the
+3DOM PI separator abilities to absorb and retain the
+electrolyte. The outstanding a ﬃnity between the 3DOM PI
+separator and the concentrated LiFSI/SL solution certainlyenables long-term stable lithium plating/stripping cycling.
+3.3. Lithium Plating/Stripping Stability and Deposi-
+tion Morphology. Long-term lithium plating/stripping
+stability in di ﬀerent salt concentrations of the LiFSI/SL
+solutions was investigated using Cu |Li cells combined with the
+3DOM PI separator, as shown in Figure 2 . It can be seen that
+Coulombic e ﬃciency and cycle life were enhanced with
+increasing salt concentration. Figure 2 a−c displays voltage
+versus capacity of lithium plating/stripping in Cu |Li cells using
+diﬀerent LiFSI/SL solutions. The Coulombic e ﬃciency during
+cycling is compared in Figure 2 d. In dilute electrolyte (1:10.3
+LiFSI/SL), Coulombic e ﬃciency was only 68.4% at the 1st
+cycle, and never reached 80%, indicating signi ﬁcant side
+reactions between the electrolyte and the lithium metal. The
+overpotential between lithium plating/stripping greatly in-
+creased with the cycle number, resulting in the rapid drop ofCoulombic e ﬃciency within 50 cycles, probably owing to the
+fast accumulation of the side reaction products on the lithiummetal surface. In contrast, as the salt-to-solvent molar ratio ofthe electrolyte increased to 1:3.0 and 1:2.5, Coulombiceﬃciency at the 1st cycle markedly improved to 86.1 and
+93.2%. The Coulombic e ﬃciency for both electrolytes reached
+ca. 98% within 100 cycles and remained stable for over 250
+cycles. The increase in the overpotential during cycling wasalso suppressed with increasing salt concentration. Theseresults suggest that a more stable SEI layer is formed in theelectrolyte with a higher salt concentration, which limits theside reactions. As a result, 1:2.5 LiFSI/SL showed the highercycling stability with the average Coulombic e ﬃciency of
+98.0% over 440 cycles, compared with those of 1:3.0 LiFSI/SL
+(97.3% over 370 cycles) and 1:10.3 LiFSI/SL (68.2% over 50
+cycles). However, even the concentrated electrolytes resultedin random voltage oscillations and sudden decrease inCoulombic e ﬃciency after long-term cycling, as shown in
+Figures S5 and2d, which can be attributed to a short circuit or
+the high-impedance-related cell failure.
+10
+The morphologies of lithium metal deposited on Cu foils in
+the di ﬀerent LiFSI/SL solutions were observed by the SEM, as
+displayed in Figure 2 e−g. In the dilute electrolyte, the
+deposited lithium metal had irregular structures containingFigure 3. (a) Voltage versus cycle number of lithium plating/stripping in Li |Li cells using LiFSI/SL solutions with salt-to-solvent molar ratios of
+1:10.3, 1:3.0, and 1:2.5. A current density and a deposition capacity are 1.0 mA cm−2and 0.5 mAh cm−2, respectively. (b −d) Magni ﬁed views of a.
+(e) Electrolyte resistance ( Re) and (f) interfacial resistance of lithium metal ( Rint) versus cycle number of lithium plating/stripping in Li |Li cells
+using di ﬀerent concentrations of LiFSI/SL solutions. The values were obtained by ﬁtting the EIS spectra ( Figure S8 ) to the equivalent circuit
+model ( Figure S9 ). The electrochemical measurements were performed at 30 °C.ACS Applied Materials & Interfaces Research Article
+DOI: 10.1021/acsami.9b05257
+ACS Appl. Mater. Interfaces 2019, 11, 25833 −2584325837
+
+needle-like dendrites with a width of a few hundred
+nanometers ( Figure 2 e). The lithium dendrites increase the
+surface area of the lithium metal anodes, which accelerates the
+side reactions between the electrolyte and lithium metal,resulting in the poor cyclability ( Figure 2 a,d). Furthermore,
+the growth of the dendritic lithium metal can penetrate into
+the porous separators, leading to the short circuit in thebatteries.
+11By contrast, round-shaped lithium depositions with
+a grain size of ca. 5 μm were formed in the concentrated
+LiFSI/SL with salt-to-solvent molar ratios of 1:3.0 and 1:2.5(Figure 2 f,g). Interestingly, the grain sizes of lithium
+depositions increased with increasing salt concentration. The
+large lithium depositions reduce the surface area of the lithiummetal and minimize the side reactions, leading to long cycle life
+(Figure 2 c,d). Moreover, the round-shaped structures restrict
+their ability to penetrate into the porous separators andimprove the safety of the batteries.
+10Such bene ﬁcial
+morphology of lithium metal deposition is attributed to the
+uniform and high concentration of Li+ionﬂux and/or the high
+Li+ion conductive and stable SEI layer in the concentrated
+electrolyte.7
+Eﬀects of separators on lithium plating/stripping stability
+were also investigated using Cu |Li cells with 1:2.5 LiFSI/SL
+solution. As expected, the 3DOM PI separator showed
+superior lithium plating/stripping cycling compared with the
+surfactant-coated PP separator. As shown in Figure S6a , when
+the surfactant-coated PP separator was used, overpotential
+between lithium plating and stripping was ca. 120 mV, which
+was much higher than that of the 3DOM PI separator (ca. 40mV in Figure 2 c), due to its poor electrolyte wettability and
+small electrolyte uptake, as mentioned above. The high
+overpotential promotes the undesirable side reactions betweenthe electrolyte and lithium metal, resulting in the lower average
+Coulombic e ﬃciency of 96.1% over 190 cycles as shown in
+Figure S6b , in comparison with that of 3DOM PI (98.0% over
+440 cycles in Figure 2 d). The Coulombic e ﬃciency of the cell
+using the surfactant-coated PP separator ﬂuctuated after ca.
+200th cycle ( Figure S6b ), which may suggest dead lithium
+formation.
+22Furthermore, the morphologies of the deposited
+lithium metal in 1:2.5 LiFSI/SL solution di ﬀer depending on
+the separators. In contrast to the large lithium particles for the3DOM PI separator ( Figure 2 g), the surfactant-coated PP
+separator formed smaller lithium deposition with a random
+structure as shown in Figure S7 . The decrease in the particle
+size of the lithium depositions would be attributed to the
+nonuniform pore structure and the nonpolar constituent of the
+surfactant-coated PP separator, which hinders the uniform Li
++
+ionﬂux. It has been reported that the ordered macroporousstructure of the 3DOM PI separator a ﬀords uniform current
+distribution.21In addition, the polar functional groups of the
+3DOM PI separator can adsorb considerable Li+ions within
+the porous structure, reducing the concentration polarizationand overcoming the di ﬀusion-limited current, which provides
+evenly distributed Li
++ionﬂux as reported previously.23,24The
+uniform Li+ionﬂux leads to the dendrite-free lithium metal
+deposition. From the above results, the 3DOM PI separator is
+essential to attain long-term stable lithium plating/stripping in
+the concentrated electrolyte.
+3.4. Internal Resistance Changes during Lithium
+Plating/Stripping. To study the detailed internal resistance
+changes in the LiFSI/SL electrolytes, we performed lithium
+plating/stripping tests of Li |Li cells coupled with EIS. Voltage
+proﬁles of the cells with di ﬀerent concentrations of LiFSI/SL
+solutions are shown in Figure 3 a−d. The increase in the
+overpotential for lithium plating and stripping processes wassuppressed with increasing salt concentration, in accordance
+with the results in Cu |Li cells ( Figure 2 a−c). The internal
+resistance of the Li |Li cells was measured by EIS after 10, 100,
+300, and 500 lithium plating/stripping cycles, as exhibited in
+Figure S8 . In the spectra, an intersection of a semi-circle with
+the real axis at high frequency is assigned to the bulkelectrolyte resistance ( R
+e); a depressed semi-circle in middle-
+and high-frequency regions corresponds to the sum of the SEI
+resistance ( RSEI) and the charge-transfer resistance of the
+lithium metal ( Rct).25−27Here, the sum of RSEIand Rctare
+interpreted as the interfacial resistance of lithium metal ( Rint).
+Reand Rintvalues were obtained by ﬁtting the EIS spectra to
+the equivalent circuit model as shown in Figure S9 and plotted
+versus cycle number of lithium plating/stripping in Figure 3 e,f.
+In the dilute electrolyte, ReandRintrapidly increased after 100
+cycles, which is attributed to the serious consumption of the
+electrolyte and the fast growth of the SEI layer. It is considered
+that the increased Rintis mostly related to the increase in RSEI
+because the electrolyte is decomposed continuously on the
+lithium metal to grow the SEI layer during lithium plating/
+stripping cycling. Meanwhile, the repetitive cycling certainlyincreases the surface area of the lithium metal and lowers R
+ct.
+In sharp contrast to the dilute electrolyte, both 1:3.0 and 1:2.5
+LiFSI/SL solutions showed much lower Rintduring cycling,
+indicating the highly Li+ion conductive and stable SEI layers
+formed on the surface of lithium metal. However, Rintin 1:3.0
+LiFSI/SL solution increased faster than 1:2.5 LiFSI/SLsolution within 300 cycles, ﬁnally resulting in the huge
+increase in R
+eand Rintby 500 cycles. The 1:2.5 LiFSI/SL
+solution suppressed the increase in Reand Rintthrough
+repetitive lithium plating/stripping, achieving the most stableFigure 4. Raman spectra of LiFSI/SL solutions with various salt-to-solvent molar ratios in (a) 420 −480 cm−1(SO2twist mode of SL molecules)
+and (b) 700 −780 cm−1(S−N stretching mode of FSI−anions) at room temperature.ACS Applied Materials & Interfaces Research Article
+DOI: 10.1021/acsami.9b05257
+ACS Appl. Mater. Interfaces 2019, 11, 25833 −2584325838
+
+cycling. These results demonstrate that the relatively stable SEI
+layer is formed in 1:2.5 LiFSI/SL solution, which prevents the
+side reactions and suppresses the overgrowth of the SEI layer.
+However, even the 1:2.5 LiFSI/SL could not completely avoid
+the side reactions and gradual increase in cell resistance,
+eventually leading to a short circuit of the cell.
+3.5. Solution Structure. Toﬁgure out the mechanism of
+signiﬁcantly enhanced stability of lithium plating/stripping in
+the concentrated electrolyte, the solution structures of the
+electrolytes at various salt concentrations were studied by
+Raman spectroscopy. Figure 4 a shows Raman spectra in the
+spectral range corresponding to the SO 2twist mode of SL
+molecules. The Raman spectra of pure SL exhibited a sharp
+peak of SO 2twist at 443 cm−1related to free SL molecules.28
+When the salt-to-solvent molar ratio increased to 1:3.0, the free
+SL-derived peak was weakened and a new broad peak appeared
+at around 460 cm−1. The broad peak is due to di ﬀerent types
+of SL molecules coordinating to Li+ions such as monodentate
+and bridging types, according to the previous reports.13,16,18,29
+As the concentration increased, the number of free SLmolecules decreased and that of Li+-coordinated SL molecules
+further increased. Raman spectra corresponding to the S −N
+stretching mode of FSI−anions are shown in Figure 4 b. When
+the LiFSI concentration increased, the band of FSI−anions
+gradually shifted to a higher wavenumber, demonstrating the
+intensi ﬁed cation −a n i o na s s o c i a t i o ni nt h ec o n c e n t r a t e d
+electrolyte via the formation of contact ion pairs (a FSI−
+anion coordinating to one Li+ion) and aggregate clusters (a
+FSI−anion coordinating to two or more Li+ions), as observed
+in many studies.9,30−33The unique networking structure of Li+
+cations and FSI−anions with Li+-coordinated SL solvents is
+crucial for the downward shift of the anion ’s LUMO and
+formation of anion-derived SEI.9,31
+3.6. SEI Layer on Lithium Metal. To further elucidate the
+mechanism of the stable interface of lithium metal in the
+concentrated electrolyte, SEI layers on the cycled Li foils were
+studied by XPS. Figure 5 shows the atomic concentration of
+the SEI layers on Li foils after 50 plating/stripping cycles in the
+diﬀerent concentrations of the LiFSI/SL solutions. The C
+content was much higher than the Li content for the diluteFigure 5. (a) Atomic concentration of the SEI layers on Li foils after 50 plating/stripping cycles in LiFSI/SL solutions with salt-to-solvent molar
+ratios of 1:10.3, 1:3.0, and 1:2.5. (b) Magni ﬁedﬁgure for N and F atoms. The values were obtained by the XPS analysis.
+Figure 6. High-resolution F 1s, N 1s, and S 2p spectra of the SEI layers on Li foils after 50 plating/stripping cycles in LiFSI/SL solutions with salt-
+to-solvent molar ratios of 1:10.3, 1:3.0, and 1:2.5. Dots and solid lines denote experimental spectra and ﬁtting curves, respectively.ACS Applied Materials & Interfaces Research Article
+DOI: 10.1021/acsami.9b05257
+ACS Appl. Mater. Interfaces 2019, 11, 25833 −2584325839
+
+electrolyte, suggesting that the surface of Li foil is covered by a
+large amount of the decomposition product of SL. However,
+when the salt-to-solvent molar ratio increased to 1:3.0 and
+1:2.5, the C content greatly decreased accompanied by theincrease of the Li content. Additionally, the N/C and F/C
+ratios were enhanced from 0.04 and 0.07 for dilute electrolyte
+to 0.08 and 0.11 for 1:3.0 LiFSI/SL, eventually reaching 0.14and 0.17 for 1:2.5 LiFSI/SL, respectively. These resultsindicate that increasing salt concentration promotes the
+reduction of LiFSI and the formation of the anion-derived
+SEI layer on lithium metal, suppressing the decomposition ofSL.
+More detailed analysis of the SEI layers was conducted on
+the basis of high-resolution XPS spectra displayed in Figures 6
+andS10−S12. For the F 1s spectra, a higher amount of LiF
+(685 eV) was formed in the 1:2.5 LiFSI/SL solution. It can besaid that LiF is one of the ideal SEI components because it hashigh interfacial energy,
+34wide electrochemical stability
+window,35and good electronic insulation.36The enrichment
+of LiF would be highly bene ﬁcial for the suppression of
+dendritic lithium metal growth and the enhancement of
+lithium plating/stripping stability, as has been explained in
+many studies.11,12,37−40In the N 1s spectrum for the dilute
+electrolyte, only a peak attributable to N −SO xspecies (398.1
+eV) was observed, suggesting the incomplete decomposition of
+LiFSI on lithium metal.13As the salt concentration increased, a
+peak assignable to Li −N species (396.3 eV) increased.41The
+higher amount of the Li −N species is favorable for reducing
+the resistance of the SEI layer because of the high Li+ion
+conductivity of Li 3N( 2−4×10−4Sc m−1).42−44Additionally,
+the S 2p spectra of the SEI layers for 1:3.0 and 1:2.5 LiFSI/SL
+solutions displayed a higher amount of Li2S2and Li2S
+compared with the dilute electrolyte. It has been reportedthat the sulfurized SEI layer containing Li
+2S2/Li2S could
+protect the lithium metal anode to minimize the electrolytedecomposition and suppress lithium dendrite growth, con-
+tributing to longer cycle life and higher Coulombic
+eﬃciency.45,46These results suggest that the stable lithium
+plating/stripping processes are achieved through the highly Li+
+ion conductive and stable SEI layer containing these e ﬀective
+inorganic components (LiF, L3N, and Li2S2/Li2S).
+3.7. Battery Performance of Lithium Metal Battery.
+To investigate charge/discharge behaviors of lithium metal
+battery cells using the LiFSI/SL solutions with salt-to-solvent
+molar ratios of 1:3.0 and 1:2.5, the cells composed of theLiFePO
+4electrode with a high areal capacity (1.76 mAh cm−2)
+and Li/Cu foil (20/10 μm in thickness) were employed (i.e., a
+theoretical capacity ratio of LiFePO 4/Li = ca. 1:2.34). This
+condition provides severe tests for electrolyte because it
+requires higher lithium metal utilization of ca. 30% during each
+cycle, compared with most of the other reports (below15%).
+13,47For comparison, the cells using a conventional 1.0
+mol dm−3LiPF 6/EC:DMC electrolyte were also evaluated. As
+shown in Figure 7 a−c, similar charge/discharge performance
+with a speci ﬁc capacity of ca. 160 mAh g−1were obtained from
+the second cycle of the cells with all electrolytes. However, the
+conventional electrolyte showed a rapid increase in over-
+potential with low Coulombic e ﬃciency and the discharge
+capacity retention of <50% in 50 cycles, as shown in Figure
+7a,d. In sharp contrast, the 1:3.0 and 1:2.5 LiFSI/SL solutions
+exhibited much superior cycling performance ( Figure 7 b−d).
+The 1:2.5 LiFSI/SL presented the best cycling stability withdischarge capacity retention of 92.7% and the average
+Coulombic e ﬃciency of 99.9% after 140 cycles ( Figure 7 d).
+Although the stable cycling was also achieved in the 1:3.0LiFSI/SL, the faster capacity fading was observed after 120
+cycles compared with the 1:2.5 LiFSI/SL. The mechanism of
+the stable cycling performance of the 1:2.5 LiFSI/SL wasinvestigated by EIS exhibited in Figure S13 . In the spectra, an
+intersection of a semi-circle with the real axis at high frequencyFigure 7. Charge/discharge curves for LiFePO4|Li cells using (a) 1.0 mol dm−3LiPF6/EC:DMC (1:1 by volume) and LiFSI/SL solutions with salt-
+to-solvent molar ratios of (b) 1:3.0 and (c) 1:2.5. The curves of 2nd, 10th, 50th, 100th, and 140th cycles are shown. (d) Discharge capacity and
+Coulombic e ﬃciency versus cycle number for the cells. (e) Discharge capacity of the cells at various C rates. Charge and discharge were conducted
+at the same C rate at 30 °C in a voltage range of 2.5 −3.8 V. The cycling tests were conducted at 0.5C rate after an initial one cycle at 0.1C rate and
+then four cycles at 0.2C rate.ACS Applied Materials & Interfaces Research Article
+DOI: 10.1021/acsami.9b05257
+ACS Appl. Mater. Interfaces 2019, 11, 25833 −2584325840
+
+is assigned to the bulk electrolyte resistance ( Re); two semi-
+circles in middle- and high-frequency regions correspond tothe interfacial resistances ( R
+int1and Rint2) of the lithium metal
+anode and LiFePO 4cathode.39,48The spectra were ﬁtted using
+the equivalent circuit model as shown in Figure S14 . The
+obtained values of the resistances are given in Table S1 . The
+signiﬁcant increase in Re(146%) and ( Rint1+Rint2) (862%)
+from 10th to 100th cycle occurred in the conventionalelectrolyte owing to the continuous consumption of theelectrolyte on the lithium metal anode and SEI growth, inagreement with the previous study.
+39The 1:3 LiFSI/SL also
+showed an increase in Re(25.5%) and ( Rint1+Rint2) (1182%)
+from 10th to 140th cycle. In the 1:2.5 LiFSI/SL, Reremained
+almost unchanged, and ( Rint1+Rint2) decreased by 11.6% from
+10th to 140th cycle, possibly due to a more su ﬃcient contact
+between the cathode active material and the electrolyte49as
+well as the reduction of interfacial resistance of lithium metalanode during cycling.24These EIS results reveal that the
+enhanced cycling performance in the 1:2.5 LiFSI/SL solutionis attributed to the highly stable interface of the lithium metalanode.
+Rate capabilities of the LiFePO
+4|Li cells using the conven-
+tional electrolyte and the concentrated LiFSI/SL solutions areshown in Figures 7 e and S15. The 1:3.0 and 1:2.5 LiFSI/SL
+electrolytes exhibited higher rate capabilities compared withthe conventional electrolyte despite their one-order lower ionicconductivity (below 2 mS cm
+−1inTable 1 ) than that of
+commercial electrolytes (ca. 10 mS cm−1). Recently, Dokko et
+al. have demonstrated that Li+ion hopping conduction
+emerges in highly concentrated SL-based electrolytes, whichsuppresses concentration polarization in lithium batteries,leading to improved rate capability compared with conven-tional concentration electrolytes.
+18Therefore, the superior rate
+capabilities of the concentrated LiFSI/SL electrolytes areascribed to the Li
++ion hopping conduction as well as the
+highly Li+ion conductive SEI layer on the lithium metal anode
+as mentioned above.
+We also evaluated charge/discharge tests of the lithium
+metal battery using the NCM523 electrode with higheroperating potential (over 4 V vs Li/Li
++) and higher areal
+capacity (2.36 mAh cm−2) in the conventional electrolyte and
+the concentrated LiFSI/SL solutions. As shown in Figure S16 ,
+the concentrated electrolytes showed unstable charging voltageproﬁles and lower Coulombic e ﬃciency during cycling
+compared with the conventional electrolyte. The SEM imagesof stainless steel (SS316L) coin cell cases after charge/discharge cycling displayed signi ﬁcant pitting in the concen-
+trated electrolytes ( Figure S17 ). Therefore, the unstable
+cycling behavior of the concentrated electrolytes arises from
+the serve corrosion of stainless steel as reported in the previousreport.
+50It is challenging to obtain the stable charge/discharge
+cycling of the NCM523 cathode using the concentrated LiFSI/SL electrolytes in battery cells containing stainless steelcomponents. Al-clad cell components or alternative cellconﬁgurations are needed to avoid stainless steel corrosion-
+induced cell failure.
+47,50
+4. CONCLUSIONS
+A 3DOM PI separator enables stable lithium plating/stripping
+cycling in the highly concentrated 1:2.5 LiFSI/SL solutionwith high viscosity due to its high a ﬃnity to the electrolytes.
+The lithium plating/stripping cycling stability in the LiFSI/SLsolutions improves with increasing salt concentration. Thenetworking structure of Li
++cations and FSI−anions with Li+-
+coordinated SL solvents in the highly concentrated electrolyteis critical to form a stable and conductive SEI layer derivedfrom the anion, which stabilizes lithium metal against the sidereactions with SL and suppresses the dendritic lithium metalgrowth, resulting in the superior lithium plating/strippingstability. This work demonstrates that the combination of thehighly concentrated LiFSI/SL solution and the 3DOM PIseparator is e ﬀective to achieve a long-term stable lithium
+metal anode. The polar and porous separators address thewettability problem of the promising but highly viscous liquidelectrolytes, such as solvated ionic liquids and concentratedelectrolytes, further enhancing the performances of recharge-able batteries.
+■ASSOCIATED CONTENT
+*SSupporting Information
+The Supporting Information is available free of charge on theACS Publications website at DOI: 10.1021/acsami.9b05257 .
+Schematic, SEM images, DSC thermograms, linear
+sweep voltammograms, FT-IR spectra, chemical struc-tures, voltage pro ﬁles and cycling performance of lithium
+plating/stripping, Nyquist plots of EIS measurements,equivalent circuit models, XPS spectra, and charge/discharge curves and cycling performance of lithiummetal batteries ( PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+*E-mail: y-maeyoshi@abri.co.jp (Y.M.).
+*E-mail: h-abe@abri.co.jp (H.A.).
+ORCID
+Yuta Maeyoshi: 0000-0002-4612-8283
+Dong Ding: 0000-0001-7840-648X
+Hidetoshi Abe: 0000-0003-1309-4125
+Notes
+The authors declare no competing ﬁnancial interest.■ACKNOWLEDGMENTS
+This work was supported by The Furukawa Battery Co., Ltd.
+and 3DOM Inc. XPS measurements were carried out at theNational Institute for Materials Science (NIMS) BatteryResearch Platform. We are grateful to Dr Koichi Kajihara,Associate Professor, Tokyo Metropolitan University, for hisexperimental support on viscosity measurements. We alsothank Dr Hirokazu Munakata, Assistant Professor, TokyoMetropolitan University for his advice on ionic conductivitymeasurements and DSC.
+■REFERENCES
+(1) Xu, W.; Wang, J.; Ding, F.; Chen, X.; Nasybulin, E.; Zhang, Y.;
+Zhang, J.-G. Lithium Metal Anodes for Rechargeable Batteries. Energy
+Environ. Sci. 2014 ,7, 513−537.
+(2) Cheng, X. B.; Zhang, R.; Zhao, C. Z.; Zhang, Q. Toward Safe
+Lithium Metal Anode in Rechargeable Batteries: A Review. Chem. Rev.
+2017 ,117, 10403 −10473.
+(3) Lin, D.; Liu, Y.; Cui, Y. Reviving the Lithium Metal Anode for
+High-Energy Batteries. Nat. Nanotechnol. 2017 ,12, 194−206.
+(4) Liu, B.; Zhang, J. G.; Xu, W. Advancing Lithium Metal Batteries.
+Joule 2018 ,2, 833−845.
+(5) Tarascon, J. M.; Armand, M. Issues and Challenges Facing
+Rechargeable Lithium Batteries. Nature 2001 ,414, 359−367.ACS Applied Materials & Interfaces Research Article
+DOI: 10.1021/acsami.9b05257
+ACS Appl. Mater. Interfaces 2019, 11, 25833 −2584325841
+
+(6) Cheng, X. B.; Zhang, R.; Zhao, C. Z.; Wei, F.; Zhang, J. G.;
+Zhang, Q. A Review of Solid Electrolyte Interphases on Lithium
+Metal Anode. Adv. Sci. 2016 ,3, No. 1500213.
+(7) Yamada, Y.; Yamada, A. Review Superconcentrated Electro-
+lytes for Lithium Batteries. J. Electrochem. Soc. 2015 ,162, A2406 −
+A2423.
+(8) Yamada, Y.; Wang, J.; Ko, S.; Watanabe, E.; Yamada, A.
+Advances and Issues in Developing Salt-Concentrated BatteryElectrolytes. Nat. Energy 2019 ,4, 427.
+(9) Yamada, Y.; Furukawa, K.; Sodeyama, K.; Kikuchi, K.; Yaegashi,
+M.; Tateyama, Y.; Yamada, A. Unusual Stability of Acetonitrile-Based
+Superconcentrated Electrolytes for Fast-Charging Lithium-Ion Bat-teries. J. Am. Chem. Soc. 2014 ,136, 5039 −5046.
+(10) Engelhard, M.; Henderson, W. A.; Qian, J.; Borodin, O.; Zhang,
+J.-G.; Bhattacharya, P.; Xu, W. High Rate and Stable Cycling of
+Lithium Metal Anode. Nat. Commun. 2015 ,6, No. 6362.
+(11) Fan, X.; Chen, L.; Ji, X.; Deng, T.; Hou, S.; Chen, J.; Zheng, J.;
+Wang, F.; Jiang, J.; Xu, K.; Wang, C. Highly Fluorinated InterphasesEnable High-Voltage Li-Metal Batteries. Chem 2018 ,4, 174−185.
+(12) Suo, L.; Xue, W.; Gobet, M.; Greenbaum, S. G.; Wang, C.;
+Chen, Y.; Yang, W.; Li, Y.; Li, J. Fluorine-Donating ElectrolytesEnable Highly Reversible 5-V-Class Li Metal Batteries. Proc. Natl.
+Acad. Sci. U.S.A. 2018 ,115, 1156 −1161.
+(13) Ren, X.; Chen, S.; Lee, H.; Mei, D.; Engelhard, M. H.; Burton,
+S. D.; Zhao, W.; Zheng, J.; Li, Q.; Ding, M. S.; Schroeder, M.;
+Alvarado, J.; Xu, K.; Meng, Y. S.; Zhang, J. G.; Xu, W.; et al. LocalizedHigh-Concentration Sulfone Electrolytes for High-Efficiency Lithium-Metal Batteries. Chem 2018 ,4, 1877 −1892.
+(14) Abouimrane, A.; Belharouak, I.; Amine, K. Sulfone-Based
+Electrolytes for High-Voltage Li-Ion Batteries. Electrochem. Commun.
+2009 ,11, 1073 −1076.
+(15) Xu, K. High Anodic Stability of a New Electrolyte Solvent:
+Unsymmetric Noncyclic Aliphatic Sulfone. J. Electrochem. Soc. 1998 ,
+145, L70−L72.
+(16) Alvarado, J.; Schroeder, M. A.; Zhang, M.; Borodin, O.;
+Gobrogge, E.; Olguin, M.; Ding, M. S.; Gobet, M.; Greenbaum, S.;Meng, Y. S.; Xu, K. A Carbonate-Free, Sulfone-Based Electrolyte forHigh-Voltage Li-Ion Batteries. Mater. Today 2018 ,21, 341−353.
+(17) Zhang, T.; Porcher, W.; Paillard, E. Towards Practical Sulfolane
+Based Electrolytes: Choice of Li Salt for Graphite Electrode
+Operation. J. Power Sources 2018 ,395, 212−220.
+(18) Dokko, K.; Watanabe, D.; Ugata, Y.; Thomas, M. L.; Tsuzuki,
+S.; Shinoda, W.; Hashimoto, K. ;U e n o ,K . ;U m e b a y a s h i ,Y . ;
+Watanabe, M. Direct Evidence for Li Ion Hopping Conduction in
+Highly Concentrated Sulfolane-Based Liquid Electrolytes. J. Phys.
+Chem. B 2018 ,122, 10736 −10745.
+(19) Maeyoshi, Y.; Miyamoto, S.; Munakata, H.; Kanamura, K.
+Enhanced Cycle Stability of LiCoPO4 by Using Three-Dimensionally
+Ordered Macroporous Polyimide Separator. J. Power Sources 2017 ,
+350, 103−108.
+(20) Munakata, H.; Yamamoto, D.; Kanamura, K. Three-Dimen-
+sionally Ordered Macroporous Polyimide Composite Membrane withControlled Pore Size for Direct Methanol Fuel Cells. J. Power Sources
+2008 ,178, 596−602.
+(21) Shimizu, Y.; Kanamura, K. Effect of Pore Size in Three
+Dimensionally Ordered Macrop orous Polyimide Separator on
+Lithium Deposition/Dissolution Behavior. J. Electrochem. Soc. 2019 ,
+166, A754 −A761.
+(22) Xie, J.; Liao, L.; Gong, Y.; Li, Y.; Shi, F.; Pei, A.; Sun, J.; Zhang,
+R.; Kong, B.; Subbaraman, R.; Christensen, J.; Cui, Y. Stitching H-BNby Atomic Layer Deposition of LiF as a Stable Interface for LithiumMetal Anode. Sci. Adv. 2017 ,3, No. eaao3170.
+(23) Li, G.; Liu, Z.; Huang, Q.; Gao, Y.; Regula, M.; Wang, D.;
+Chen, L. Q.; Wang, D. Stable Metal Battery Anodes Enabled byPolyethylenimine Sponge Hosts by Way of Electrokinetic Effects. Nat.
+Energy 2018 ,3, 1076 −1083.
+(24) Cheng, X. B.; Hou, T. Z.; Zhang, R.; Peng, H. J.; Zhao, C. Z.;
+Huang, J. Q.; Zhang, Q. Dendrite-Free Lithium Deposition Inducedby Uniformly Distributed Lithium Ions for Efficient Lithium Metal
+Batteries. Adv. Mater. 2016 ,28, 2888 −2895.
+(25) Liu, W.; Lin, D.; Pei, A.; Cui, Y. Stabilizing Lithium Metal
+Anodes by Uniform Li-Ion Flux Distribution in Nanochannel
+Confinement. J. Am. Chem. Soc. 2016 ,138, 15443 −15450.
+(26) Wang, M.; Huai, L.; Hu, G.; Yang, S.; Ren, F.; Wang, S.; Zhang,
+Z.; Chen, Z.; Peng, Z.; Shen, C.; Wang, D. Effect of LiFSI
+Concentrations to Form Thickness- and Modulus-Controlled SEI
+Layers on Lithium Metal Anodes. J. Phys. Chem. C 2018 ,122, 9825 −
+9834.
+(27) Girard, G. M. A.; Hilder, M.; Nucciarone, D.; Whitbread, K.;
+Zavorine, S.; Moser, M.; Forsyth, M.; MacFarlane, D. R.; Howlett, P.
+C. Role of Li Concentration and the SEI Layer in Enabling High
+Performance Li Metal Electrodes Using a Phosphonium Bis-(Fluorosulfonyl)Imide Ionic Liquid. J. Phys. Chem. C 2017 ,121,
+21087 −21095.
+(28) Katon, J. E.; Feairheller, W. R. The Vibrational Spectra and
+Molecular Configuration of Sulfolane. Spectrochim. Acta 1965 ,21,
+199−201.
+(29) Xuan, X.; Wang, J.; Lu, J.; Pei, N.; Mo, Y. Ion Solvation and
+Association in LiClO4/Sulfolane Solution: A Vibrational Spectro-
+scopic and Molecular Orbital Study. Spectrochim. Acta, Part A 2001 ,
+57, 1555 −1560.
+(30) Wang, J.; Yamada, Y.; Sodeyama, K.; Chiang, C. H.; Tateyama,
+Y.; Yamada, A. Superconcentrated Electrolytes for a High-Voltage
+Lithium-Ion Battery. Nat. Commun. 2016 ,7, No. 12032.
+(31) Wang, J.; Yamada, Y.; Sodeyama, K.; Watanabe, E.; Takada, K.;
+Tateyama, Y.; Yamada, A. Fire-Extinguishing Organic Electrolytes for
+Safe Batteries. Nat. Energy 2018 ,3,2 2−29.
+(32) McOwen, D. W.; Seo, D. M.; Borodin, O.; Vatamanu, J.; Boyle,
+P. D.; Henderson, W. A. Concentrated Electrolytes: Decrypting
+Electrolyte Properties and Reassessing Al Corrosion Mechanisms.
+Energy Environ. Sci. 2014 ,7, 416−426.
+(33) Xu, K.; Ho, J.; Luo, C.; Fan, X.; Suo, L.; Gao, T.; Olguin, M.;
+Wang, C.; Borodin, O. “Water-in-Salt ”Electrolyte Enables High-
+Voltage Aqueous Lithium-Ion Chemistries. Science 2015 ,350, 938−
+943.
+(34) Lu, Y.; Tu, Z.; Archer, L. A. Stable Lithium Electrodeposition in
+Liquid and Nanoporous Solid Electrolytes. Nat. Mater. 2014 ,13,
+961−969.
+(35) Miara, L. J.; Kim, J. C.; Ceder, G.; Wang, Y.; Richards, W. D.
+Interface Stability in Solid-State Batteries. Chem. Mater. 2015 ,28,
+266−273.
+(36) Zhang, Q.; Pan, J.; Lu, P.; Liu, Z.; Verbrugge, M. W.; Sheldon,
+B. W.; Cheng, Y. T.; Qi, Y.; Xiao, X. Synergetic Effects of Inorganic
+Components in Solid Electrolyte Interphase on High Cycle Efficiency
+of Lithium Ion Batteries. Nano Lett. 2016 ,
+16, 2011 −2016.
+(37) Kanamura, K. Electrochemical Deposition of Very Smooth
+Lithium Using Nonaqueous Electrolytes Containing HF. J. Electro-
+chem. Soc. 1996 ,143, 2187 −2197.
+(38) Shiraishi, S. Surface Condition Changes in Lithium Metal
+Deposited in Nonaqueous Electrolyte Containing HF by Dissolution-
+Deposition Cycles. J. Electrochem. Soc. 1999 ,146, 1633 −1639.
+(39) Fan, X.; Chen, L.; Borodin, O.; Ji, X.; Chen, J.; Hou, S.; Deng,
+T.; Zheng, J.; Yang, C.; Liou, S. C.; Amine, K.; Xu, K.; Wang, C. Non-
+Flammable Electrolyte Enables Li-Metal Batteries with Aggressive
+Cathode Chemistries. Nat. Nanotechnol. 2018 ,13, 715−722.
+(40) Brown, Z. L.; Jurng, S.; Nguyen, C. C.; Lucht, B. L. Effect of
+Fluoroethylene Carbonate Electrolytes on the Nanostructure of the
+Solid Electrolyte Interphase and Performance of Lithium Metal
+Anodes. ACS Appl. Energy Mater. 2018 ,1, 3057 −3062.
+(41) Olschewski, M.; Gustus, R.; Ho ̈fft, O.; Lahiri, A.; Endres, F.
+Monochromatic X-Ray Photoelectron Spectroscopy Study of Three
+Different Ionic Liquids in Interaction with Lithium-Decorated Copper
+Surfaces. J. Phys. Chem. C 2017 ,121, 2675 −2682.
+(42) Lapp, T.; Skaarup, S.; Hooper, A. Ionic Conductivity of Pure
+and Doped Li3N. Solid State Ionics 1983 ,11,9 7−103.
+(43) Alpen, U. Li3N: A Promising Li Ionic Conductor. J. Solid State
+Chem. 1979 ,29, 379−392.ACS Applied Materials & Interfaces Research Article
+DOI: 10.1021/acsami.9b05257
+ACS Appl. Mater. Interfaces 2019, 11, 25833 −2584325842
+
+(44) Li, Y.; Sun, Y.; Pei, A.; Chen, K.; Vailionis, A.; Li, Y.; Zheng, G.;
+Sun, J.; Cui, Y. Robust Pinhole-Free Li3N Solid Electrolyte Grown
+from Molten Lithium. ACS Cent. Sci. 2018 ,4,9 7−104.
+(45) Li, W.; Yao, H.; Yan, K.; Zheng, G.; Liang, Z.; Chiang, Y. M.;
+Cui, Y. The Synergetic Effect of Lithium Polysulfide and LithiumNitrate to Prevent Lithium Dendrite Growth. Nat. Commun. 2015 ,6,
+No. 7436.
+(46) Cheng, X. B.; Yan, C.; Peng, H. J.; Huang, J. Q.; Yang, S. T.;
+Zhang, Q. Sulfurized Solid Electrolyte Interphases with a Rapid Li+
+Diffusion on Dendrite-Free Li Metal Anodes. Energy Storage Mater.
+2018 ,10, 199−205.
+(47) Chen, S.; Zheng, J.; Mei, D.; Han, K. S.; Engelhard, M. H.;
+Zhao, W.; Xu, W.; Liu, J.; Zhang, J. G. High-Voltage Lithium-MetalBatteries Enabled by Localized High-Concentration Electrolytes. Adv.
+Mater. 2018 , No. 1706102.
+(48) Zheng, J.; Engelhard, M. H.; Mei, D.; Jiao, S.; Polzin, B. J.;
+Zhang, J. G.; Xu, W. Electrolyte Additive Enabled Fast Charging and
+Stable Cycling Lithium Metal Batteries. Nat. Energy 2017 ,2,
+No. 17012.
+(49) Maeyoshi, Y.; Miyamoto, S.; Munakata, H.; Kanamura, K.
+Effect of Conductive Carbon Additives on Electrochemical Perform-
+ance of LiCoPO4. J. Power Sources 2018 ,376,1 8−25.
+(50) Evans, T.; Olson, J.; Bhat, V.; Lee, S. H. Corrosion of Stainless
+Steel Battery Components by Bis(Fluorosulfonyl)Imide Based Ionic
+Liquid Electrolytes. J. Power Sources 2014 ,269, 616−620.ACS Applied Materials & Interfaces Research Article
+DOI: 10.1021/acsami.9b05257
+ACS Appl. Mater. Interfaces 2019, 11, 25833 −2584325843
+

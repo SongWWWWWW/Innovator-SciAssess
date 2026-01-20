@@ -1,0 +1,709 @@
+pubs.acs.org/Macromolecules Published on Web 12/23/2010 r2010 American Chemical Society
+Macromolecules 2011 ,44, 269–277 269
+DOI: 10.1021/ma101878wThieno[3,4- c]pyrrole-4,6-dione-Based Donor -Acceptor Conjugated
+Polymers for Solar Cells
+Xugang Guo,†Hao Xin,‡Felix Sunjoo Kim,‡Arawwawala D. T. Liyanage,†
+Samson A. Jenekhe,*,‡and Mark D. Watson*,†
+†Department of Chemistry, University of Kentucky, Lexington, Kentucky 40506-0055, United States, and
+‡Department of Chemical Engineering and Department of Chemistry, University of Washington, Seattle,
+Washington 98195-1750, United States
+Received August 16, 2010; Revised Manuscript Received November 29, 2010
+ABSTRACT: Three new donor -acceptor conjugated polymers incorporating thieno[3,4- c]pyrrole-4,
+6-dione (TPD) acceptor and dialkoxybithiophene or cyclopentadithiophene units as donor have beensynthesized and explored in bulk heterojunction (BHJ) solar cells and organic field-effect transistors
+(OFETs). The TPD-containing polymers had optical band gaps of 1.50 -1.70 eV and HOMO levels
+of-4.85 to -5.26 eV. The highly electron-rich character of dialkoxybithiophene in P1andP2destabilizes
+their HOMOs which significantly affects the photovoltaic efficiency. However, polymer P3containing
+cyclopentadithiophene donor units results in a deeper HOMO level of -5.26 eV. The field-effect mobility of
+holes varied from 2 /C210-4cm2/(V s) in P2to∼1/C210-2cm2/(V s) in P3-based transistors. BHJ solar cells
+using polymer P1orP2as the electron donor and (6,6)-phenyl-C 71-butyric acid ester (PC 71BM) as the
+electron acceptor exhibit low open circuit voltages ( Voc= 0.40 -0.60 V) and power conversion efficiencies
+below 1.5%. However, BHJ solar cells based on the TPD -cyclopentadithiophene copolymer ( P3) achieved a
+high Vocof∼0.8 V and power conversation efficiency greater than 3%. These results demonstrate the tuning
+of the open circuit voltage and thus the photovoltaic efficiency of BHJ solar cells based on copolymerscontaining thieno[3,4- c]pyrrole-4,6-dione acceptor.
+Introduction
+Organic polymer-based solar cells have great potential as
+alternative clean energy sources due to the low cost of devicefabrication using solution-based processing technology and their
+mechanical flexibility which is compatible with foldable or roll-
+able substrates.
+1-4The performance of polymer solar cells has
+been significantly improved in the past decade through optimi-zation of device structure,
+1interfacial layer engineering,5-7pro-
+cessing condition,8-11and synthesis of new high-performance
+polymer semiconductors.12-17To date, the bulk heterojunc-
+tion (BHJ) device architecture using polymer semiconductors aselectron donors and high-electron-affinity fullerene derivativessuch as [6,6]-phenyl-C
+61-butyric acid methyl ester (PC 61BM) or
+[6,6]-phenyl-C 71-butyric acid methyl ester (PC 71BM) as electron
+acceptors has proven to be the most successful concept in polymersolar cells (PSCs).
+1,18,19Power conversion efficiencies of greater
+than 7% have recently been achieved by using new donor -acceptor
+copolymer semiconductors and optimizing device processing
+conditions.14,20,21
+Although the power conversion efficiency (PCE) of polymer
+solar cells has been significantly improved in the past decade,20
+their performance is still much lower than their inorganiccounterparts, such as silicon, GaAs, CdTe, and CIGS,22which
+prevents the practical applications in large scale. Design and
+synthesis of new polymer semiconductors with appropriate band
+gap and frontier molecular orbitals (FMOs) is one of the key
+approaches to improving the PCE of polymer solar cells.12,13,15
+The target materials should have appropriate band gaps withhigh absorption coefficient to efficiently harvest solar irradiation
+and also have appropriate energy levels of the lowest unoccupied
+molecular orbitals (LUMOs) for efficient exciton dissociation at
+the donor/acceptor interface and deep highest occupied molecu-
+lar orbitals (HOMOs) for achieving high open circuit voltage
+(Voc) and device stability.16,23-25The relatively high HOMO
+energy of P3HT significantly limits the Vocand thus PCE of the
+most studied P3HT/PCBM solar cells.26Furthermore, the donor
+polymers and acceptor fullerenes should segregate to a bicontin-
+uous network with domain widths within twice the exciton
+diffusion length to facilitate the dissociation of excitons at
+donor/acceptor interfaces and to provide efficient pathways for
+the dissociated charges to reach their respective electrodes.
+However, it is challenging to tailor all these features in one single
+polymer component. The development of PBT727demonstrates
+how to synergistically integrate the desired properties to increase
+device performance. PBT7 has a band gap of 1.60 eV which
+enables efficient harvesting of solar irradiation around the region
+with the highest photon flux of the solar spectrum ( ∼700 nm) and
+a low HOMO level of -5.15 eV which facilitates a high Voc
+(0.75 eV). BHJ solar cells based on PTB7/PC 71BM exhibit a PCE
+up to 7.4% after optimizing the film morphology to form a
+nanoscale interpenetrating network.27
+The donor -acceptor (D -A) strategy has been demonstrated
+to be efficient in not only band-gap engineering but also tuning of
+the energy levels of the frontier molecular orbitals (FMOs).28,29
+Among different acceptor units, imide-functionalized arenes arean interesting class of building blocks and are gaining more atten-
+tion due to their solubilizing ability and electronic structures.
+Recently, they have been successfully used as acceptor
+units in the construction of high-performance D -Ap o l y m e r
+semiconductors30for applications in organic fi eld-effect transistors*Corresponding authors. E-mail: jenekhe@u.washington.edu (S.A.J.);
+mdwatson@uky.edu (M.D.W.).
+270 Macromolecules, Vol. 44, No. 2, 2011 Guo et al.(OFETs) and polymer solar cells. Alternating D -A copolymers
+using naphthalene diimide (NDI)31and perylene diimide (PDI)32
+as electron acceptor units have demonstrated high electronmobilities33-35and high-mobility ambipolar charge transport,36
+and all-polymer solar cells using PDI-based polymers as acceptor
+layer showed a promising efficiency of up to 1.5% PCE.37
+Furthermore, D -A copolymers constructed from bithiophene
+imide38and phthalimide39have also demonstrated good hole
+mobilities in OFETs. We have previously demonstrated that
+phthalimide-based D -A copolymer PhBT12 is promising as
+donor component for applications in BHJ solar cells.40We
+concurrently41began studies using thieno[3,4- c]pyrrole-4,6-dione
+(TPD),42,43an obvious next step, as the acceptor unit in D -A
+polymer semiconductors (Figure 1). TPD’s geometry and elec-
+tronic structure make it an intriguing acceptor unit. On the basis
+of comparison of aromatic resonance energy of benzene (1.56 eV)
+and thiophene (1.26 eV), polymers based on TPD should in
+principle have decreased bond-length alternation.17,29Further-
+more, TPD’s geometry should present decreased steric repulsion
+to neighboring backbone units, and potentially attractive sulfur -
+oxygen interactions could assist backbone planarization.44-46
+TPD-based D -A copolymers should, therefore, have smaller
+band gaps than the corresponding phthalimide-based copoly-
+mers and potentially closer intermolecular π-πinteractions for
+efficient charge transport.
+In this paper, we report the synthesis and characterization of
+three new D -A copolymer semiconductors based on TPD and
+their initial applications in BHJ solar cells and organic field-effect
+transistors (OFETs). Partially due to their donor -acceptor
+repeating structure, the new polymers show lower band gaps in
+comparison to that of the most studied P3HT,26which can lead to
+better absorption of solar irradiation. OFETs fabricated from P3
+achieved a hole mobility ( μh)o f8 . 9 /C210-3cm2/(V s) and current
+modulation ( Ion/Ioff)o f1 05. Photovoltaic properties of the new
+polymers were investigated by fabricating BHJ devices using
+these polymers as donor and PC 71BM as acceptor. An average
+power conversion efficiency of 3.06% was achieved for P3with ahigh Vocof∼0.8 V. Because of promising charge transport
+properties of pure P3film and the relatively high VocofP3/
+PC71BM cells, we believe the device performance of polymer P3
+analogues can be further improved by optimizing the side chains
+ofP3as well as device fabrication conditions. While we were
+preparing this report other groups have recently obtained highly
+efficient solar cells (4.2 -6.8% PCE)47-50from a D -Ac o p o l y m e r
+with TPD as acceptor and benzodithiophene as donor. The
+current study adds to this body of work by revealing the effects
+of combining other donors and substituents with the highly
+promising TPD acceptor.
+Results and Discussion
+The new polymers were first characterized by NMR, GPC,
+DSC, electronic absorption spectroscopy, and differential pulse
+voltammetry (DPV). OFET devices were then fabricated to
+investigate the charge transport properties of the polymer thin
+films. XRD and AFM investigations followed to characterize
+and analyze the morphology of thin films. Finally, photovoltaic
+devices were fabricated and tested using polymer/PC 71BM blend
+films by varying the polymer/PC 71BM BHJ blend composition,
+and the morphology of polymer/PC 71BM blend films was in-
+vestigated by AFM to partially explain the observed solar cell
+performance.
+Material Synthesis. All monomers (Supporting Information)
+were prepared by following published procedures,31,43,51,52and
+polymerizations were effected via Stille coupling. After poly-
+merization, the materials were purified via sequential Soxhlet
+extractions to remove oligomers and low molecular weight
+polymers. Polymer molecular weight is an important factor
+that can affect the device performance of OFETs53and solar
+cells.54The electron-deficient TPD monomers are ideal cou-
+pling partner with electron-rich distannylated thiophene mono-
+mers, leading to high number-average molecular weights from
+32 kDa for P1to 55 kDa for P2a n dt o6 4k D af o r P3,a n dt h e
+high isolated yields indicate excellent conversion.
+Resolved1H NMR spectra of polymers P1-P3(Supporting
+Information, Figures S1 -S3) could be obtained only at
+elevated temperature (130 /C176C) due to aggregation. However,
+no13C signals arising from polymer backbones could be
+observed even after 12 h collection at 130 /C176C. Compared to
+our previously reported phthalimide analogue PhBT12 having
+identical side chains and a molecular weight of 207.5 kDa,39
+P1has about 1 order of magnitude lower molecular weight,
+which could be due to its relatively low solubility, resulting in
+Figure 1. Chemical structures of phthalimide (left) and thieno[3,4- c]-
+pyrrole-4,6-dione (right).
+Scheme 1. Synthesis of New TPD-Based Copolymers
+
+Article Macromolecules, Vol. 44, No. 2, 2011 271termination of polymerization at an earlier stage. The lower
+molecular weight and the poor processability of P1can be
+the factors which affect the film morphology and limit the
+carrier mobility in OFET devices.53Replacing the n-dodecyl
+TPD substituent in P1with 2-butyloctyl in P2imparts better
+solubility and processability. Despite the fused-ring struc-
+ture of cyclopentadithiophene (CDT), copolymer P3shows
+decent solubility which can be ascribed to the out-of-plane
+orientation of the alkyl chains on the CDT unit. Polymers P2
+andP3can be dissolved at higher concentrations at lower
+temperature than P1in chlorinated solvents.
+Optical Properties. Absorption spectra were recorded
+from chlorobenzene solution (1 /C210-5M) and thin films
+(Figure 2), and the related data are collected in Table 1. The
+absorption maxima are 675, 680, and 688 nm for as-cast films
+ofP1,P2, and P3, respectively. The thin films of these
+polymers exhibit both an absorption maximum and a
+shoulder, which are similar to the vibronic structures seen
+in regioregular polythiophene spectra.55From solution to thin
+film, no significant differences were observed in the absorp-
+tion spectra for all three polymers, which indicate some
+degree of rigid chain conformation and/or aggregation56,57
+in solution at room temperature. In molecularly dissolvedsolutions, absorption spectra are usually broad and feature-
+less, reflecting random thermal population of rotational
+states. Thermochromism of P1solutions (Figure 2; for P2
+andP3, see Figures S5 and S6) is manifested by blue shifts in
+the absorption profile with increasing temperature. From
+room temperature to 100 /C176C, the absorption maximum of P1
+solution was blue-shifted by 25 nm from 748 to 723 nm. This
+could correspond to increased torsional activity or changes
+in aggregation number.
+The optical band gaps of polymer films calculated from
+absorption edges are 1.50, 1.50, and 1.67 eV for P1,P2, and
+P3, respectively, which are much smaller than the optical
+band gap of P3HT ( ∼1.90 eV),58due to their donor -acceptormakeup.59As predicted, the band gap of P1is smaller than
+that of the analogous phthalimide polymer PhBT12 (1.64 eV)
+with the same donor unit.39The 0.17 eV narrower band gap
+ofP1andP2compared to that of P3is ascribed to the
+stronger electron-donating ca pability of dialkoxybithiophene
+units relative to cyclopentadithiophene units. Although po-
+tentially enhancing absorption of solar energy due to de-
+creased band gap, these stronger donors destabilize HOMO
+energy levels which can limit Vocin PSCs (vide infra).
+Electrochemical Properties. The electrochemical redox
+properties of the polymers were investigated by differential
+pulse voltammetry (DPV).60DPV provides better sensitivity
+and sharper onsets than cyclic voltammetry (CV) by mini-
+mizing the contributions from the charging background
+currents when investigating π-conjugated systems.7The
+polymer thin films were drop-cast onto a platinum button
+electrode from 1 mg/mL chlorobenzene solution and char-
+acterized using a platinum wire as the counter electrode and a
+silver wire as the reference electrode. The estimated poten-
+tials were calibrated using the onset of the Fc/Fcþredox
+couple (referenced as -4.8 eV), and the calculated HOMO
+and LUMO levels are collected in Table 1 (see Figures S7 -S9
+for the corresponding differential pulse voltammograms).
+The high-lying HOMO of P1(-4.85 eV) is due to the
+electron-rich character of the dialkoxybithiophene units.
+Interestingly, although polymers P1andP2have the same
+backbone structure and the same optical band gap, the onsetof oxidation for P2is 0.2 V more positive. This effect might
+be attributed to changes in solid-state ordering, e.g., back-
+bone torsion or π-contacts. A similar change of HOMO
+levels was also observed in other TPD-based polymer semi-
+conductors, when n-octyl chains were replaced with
+branched 3,7-dimethyloctyl chains.49The calculated HOMO
+energy is -5.26 eV for P3, which is about 0.2 eV deeper than
+that of P2and 0.4 eV deeper than P1. The low-lying HOMO
+ofP3is due to the synergetic interaction between the weak
+Figure 2. Absorption spectra of P1,P2,a n d P3in chlorobenzene solution at room temperature (1 /C210-5M) and as thin films (cast from 5 mg/mL
+chlorobenzene solution) (left) and thermochromism of P1solution (1 /C210-5M in chlorobenzene) as a function of solution temperature (right).
+Table 1. Molecular Weight as Well as Optical and Electrochemical Properties of TPD Copolymers
+polymer Mn(kDa) PDI Tm/Tca(/C176C) λmaxabsfilmb(nm) Egoptc(eV) HOMOd(eV) LUMOe(eV)
+P1 32 2.8 676 1.50 -4.85 -3.35
+P2 55 2.0 680 1.50 -5.05 -3.53
+P3 64 4.7 328/305 688 1.67 -5.26 -3.59
+aPeak melting/crystallization point, differential scanning calorimetry (10 /C176C/min).bThin film absorption spectra from film cast from 5 mg/mL
+chlorobenzene solution.cOptical energy gap estimated from the absorption edge of as-cast thin film.dDetermined by differential pulse voltammetry,
+versus Fc/Fcþ.eEstimated from LUMO = HOMO þEgopt.
+272 Macromolecules, Vol. 44, No. 2, 2011 Guo et al.electron donor (cyclopentadithiophene unit) and the strong
+electron acceptor (TPD unit). The estimated differences in
+the HOMO energies of three polymers have important
+implications for OFET and PSC performance. The lower-
+lying HOMO of P3should diminish p-doping by atmo-
+spheric dopants, leading to lower OFET off-currents and
+increase open circuit voltage ( Voc) in solar cells.
+Field-Effect Transistors. Thin films of P1-P3with a
+thickness of 30 -50 nm were deposited onto octyltrichloro-
+silane (OTS8)-modified silicon/silicon dioxide substrates to
+evaluate charge transport properties of these polymers.36,39
+All devices were fabricated by employing the bottom-gate
+bottom-contact configuration, and all the polymers showed
+typical hole-transport properties (Figure S10). Unlike P1
+andP2, a superlinear increase was seen in the output curves
+ofP3(Figure S10). This is likely caused by contact resistance
+between gold electrodes (work function ∼5.1 eV) and the
+deeper HOMO level of P3(-5.26 eV). Among the new
+polymers, P3showed the highest average hole mobility of
+8.9/C210-3cm2/(V s) with an Ion/Ioffratio greater than 105
+(Figure 3). P1andP2exhibited hole mobilities of 7.2 /C210-4
+and 2.0 /C210-4cm2/(V s), respectively (Table 2 and Figure S11),
+which are an order of magnitude lower than that of P3.
+Thermal annealing at temperatures between 110 and 200 /C176C
+did not have a significant effect on the OFET characteristics
+of the polymers (Table 2 and Figure S11). The independence
+of the carrier mobility on annealing temperature is also
+expected as we were unable to detect any thermal transitions
+by DSC within the range of the study (110 -200 /C176C) (Figure S4).
+More or less subtle changes were noted in room-temperature
+thin-film UV/vis absorption spectra after annealing at 180 /C176C
+for 30 min (Figure S12). The low-energy shoulders in the
+spectra for P1and P2become more pronounced after
+annealing, while for P3, fine structure actually decreases.
+Film microstructures and surface morphology were
+investigated by X-ray diffraction (XRD) and atomic force
+microscopy (AFM). It is interesting to compare the X-raydiffraction patterns of films of P1and our previously reported
+phthalimide-based analogue PhBT12.39The film of PhBT12
+shows intermediate and wide-angle diffraction maxima, in-
+dicating lamellar ordering and close π-stacking distance of
+3.6 A˚, while the diffractogram from P1is essentially feature-
+less. In fact, all the TPD-based polymers (thin films on glass)
+reported here do not give rise to any observable Bragg
+reflections (Figure 4) when using a θ-2θgeometry. Further-
+more, the AFM images (Figure 5) of polymer films on the
+transistor surfaces are featureless with rms roughness lower
+than 1 nm; no terrace-like structures or nanofibrillar mor-
+phology was detected, which are frequently seen in highly
+ordered polymer semiconductors.39,61,62Though it will re-
+quire further studies (e.g., grazing-incidence X-ray diffrac-
+tion, GIXD) to confirm, the replacement of benzene in
+phthalimide-based PhBT12 with thiophene in P1may actu-
+ally severely curtail long-range solid-state order, contrary to
+our predictions. This could account for the more than 2
+orders of magnitude lower mobility of P1than that of PhBT12.
+Although XRD and AFM suggest amorphous microstruc-
+tures for polymer P3, a moderate field-effect mobility was
+achieved for this material. The amorphous character of the
+polymer can be beneficial for the reproducibility of device
+performance during the device fabrication.63
+Photovoltaic Devices. Photovoltaic properties of P1,P2,
+andP3were evaluated after fabricating bulk heterojunction
+solar cells using fullerene derivative PC 71BM as acceptor.
+Two sets of solar cells with polymer/PC 71BM composition of
+1:1 and 1:2 (wt:wt) were fabricated. The films have a thick-
+ness of 80 -90 nm, and all the solar cells have an active area of
+9m m2. The device size used in this study is much larger
+than our previously reported PhBT12 solar cells (4 mm2)40
+to minimize overestimation of the photovoltaic perfor-mance and for more consistent comparison among different
+Figure 3. Output and transfer characteristic of P3-based field-effect transistors after annealing the films at 150 /C176C.
+Table 2. Electrical Parameters of OFETs Based on P1 -P3a
+polymer Ta(/C176C)bmobility (cm2/(V s)) Ion/Ioff Vt(V)
+P1 110 5.6 /C210-41025.8
+150 7.2 /C210-41024.7
+200 8.3 /C210-41023.7
+P2 110 2.1 /C210-4103-3.9
+150 2.0 /C210-4103-3.3
+200 1.3 /C210-4103-5.4
+P3 110 8.4 /C210-3105-6.1
+150 8.9 /C210-3105-0.3
+200 7.8 /C210-3105-5.8
+aAverage of six devices measured under inert conditions.bAnnealing
+temperature, 10 min.
+Figure 4. X-ray diffraction (XRD) scans of TPD-based polymer P1-P3
+films on glass substrates after annealing at 150 /C176C.
+Article Macromolecules, Vol. 44, No. 2, 2011 273laboratories. The current density -voltage ( J-V) character-
+istics of the solar cells measured under dark and 100 mW/cm2
+AM1.5 simulated sunlight and the absorption spectra of theblend films measured from the solar cells are shown in Figure 6.
+The photovoltaic parameters of the solar cells are summar-
+ized in Table 3.
+The short-circuit current density ( J
+sc), the open-circuit
+voltage ( Voc), and the fill factor (FF) observed in 1:1 P1:
+PC71BM solar cells are 3.56 mA/cm2, 0.45 V, and 0.49,
+respectively, resulting in an average power conversion effi-
+ciency (PCE) of 0.78%. When the composition of P1:
+PC71BM increased to 1:2, the PCE was improved to 1.44%
+with the Jscgreatly increased to 7.39 mA/cm2and the Vocand
+FFslightly decreased to 0.41 V and 0.48, respectively. It is
+obvious that the more than doubled Jscaccounts for the
+efficiency improvement in the 1:2 solar cells. Comparison of
+the absorption profiles of the pure polymer and the blendssuggests that the enhanced current density in the 1:2 blendscould in part be due to increased light absorption at wave-
+lengths below 620 nm, but nanoscale morphology changes
+may play a more important role. The higher loading of
+fullerene in the 1:2 solar cells may lead to formation of mixed
+polymer/fullerene phases together with more continuous
+fullerene pathways for electron transport.64Solar cells based
+Figure 5. Topographic AFM images of thin films of P1(a),P2(b), and P3(c) after annealing at 200 /C176C. Root-mean-square roughness ( Rq) values are
+0.87, 0.48, and 0.67 nm for P1,P2,a n d P3, respectively.
+Figure 6. J-Vcurves (a, b) and absorption spectra (c, d) of P1,P2,a n d P3/PC 71BM solar cells with a weight ratio of 1:1 (a, c) and 1:2 (b, d). The
+absorption spectra were measured directly from the devices using ITO/PEDOT:PSS substrate as a reference.
+Table 3. Summary of the Photovoltaic Properties of P1, P2, and P3
+Bulk Heterojunction Solar Cellsa
+polymerpolymer:
+PC71BM Jsc(mA/cm2)Voc(V) FF PCE (%)b
+P1 1:1 3.56 0.45 0.49 0.78 (0.90)
+1:2 7.39 0.41 0.48 1.44 (1.54)
+P2 1:1 1.59 0.59 0.54 0.57 (0.64)
+1:2 1.49 0.58 0.58 0.50 (0.61)
+P3 1:1 5.76 0.79 0.39 1.76 (1.78)
+1:2 8.12 0.76 0.50 3.06 (3.15)
+aAverage of four solar cells.bIn parentheses is the peak PCE.
+274 Macromolecules, Vol. 44, No. 2, 2011 Guo et al.on polymer P2show poor photovoltaic performance with a
+power conversion efficiency of only 0.57% and 0.50% for 1:1
+and 1:2 P2:PC 71BM composition. We note that different
+from P1(and P3) all the solar cell parameters in P2devices
+are almost independent of the blend composition. The best
+photovoltaic performance was achieved in P3solar cells. The
+average PCE achieved in the 1:1 P3:PC 71BM solar cells was
+1.76% with the Jsc,Voc, and FF of 5.76 mA/cm2, 0.79 V, and
+0.39, respectively. When the ratio of P3:PC 71BM changed to
+1:2, the average PCE was improved to 3.06%. The peak
+efficiency achieved in P3:PC 71BM (1:2) solar cells was 3.15%
+with Jsc,Voc, and FF of 8.29 mA/cm2, 0.76 V, and 0.50,
+respectively. Different from P1solar cells, in which increas-
+ing fullerene loading only led to improved Jsc, both Jscand
+FF were greatly enhanced in 1:2 P3:PC 71BM solar cells
+relative to 1:1 P3:PC 71BM solar cells (Table 3), indicating
+more balanced charge transport in the 1:2 composition.
+The observed very different photovoltaic properties of P1,
+P2, and P3, as seen in Figure 6 and Table 3, come from the
+variation in Jsc; the highest Jscwas achieved in P3solar cells
+and the lowest in P2solar cells. It is obvious that the
+difference in the Jsccannot be merely explained by the
+different absorption intensity as all the blend films have very
+similar absorption spectra and intensity (Figure 6d). The
+hole mobility of the polymers is one of the reasons for the
+variation in Jsc; the highest photocurrent density was ob-
+served in highest hole mobility P3-based solar cells. How-
+ever, the hole mobility itself cannot explain the very low Jscof
+P2solar cells since the hole mobilities of P2andP1are of the
+same order of magnitude. As already well-known, morphol-
+ogy plays a great role in the efficiency of bulk heterojunction
+polymer solar cells.3,11To better understand the origin of the
+photovoltaic performance difference in the polymer solar
+cells, AFM images were collected (Figure 7). Separated
+toroid-shaped domains with micrometer sizes can be clearly
+seen in the P2:PC 71BM (1:2) film, indicating reduced interfacial
+area for exciton dissociation and a lack of effective percola-
+tion for charge transport in the blend film.65This means onlycharges dissociated near the electrodes can be collected,
+which explains the very low and composition-independent
+photocurrent density. In contrast, nanoscale phase separa-
+tion is observed in both P1:PC 71BM and P3:PC 71BM blend
+films, resulting in higher photocurrent density from better
+exciton dissociation and more efficient charge transport.Compared to P1:PC
+71BM, P3:PC 71BM film shows a clearer
+and more interconnected biphasic nanostructure, account-
+ing for the higher photocurrent density in this film.
+Interestingly, from polymer P1,t oP2, and to P3, the Voc
+of the solar cells increases from 0.45 to 0.59 V and to 0.79 V
+(1:1 polymer/PC 71BM solar cells). The replacement of linear
+side chains in P1by the branched side chains in P2results in
+∼0.2 V increase of Voc, and this enhancement is in good
+agreement with the electrochemically estimated HOMO
+levels (Table 1). Furthermore, replacement of strongly do-
+nating dialkoxybithiophene units in P1with cyclopenta-
+dithiophene units in P3leads to ∼0.4 V increase in Voc,
+also in perfect agreement with electrochemical estimation of
+HOMO energy levels. The stronger electron releasing capability
+of dialkoxybithiophene units destabilizes the HOMOs in
+polymers P1and P2. The variation of the photovoltaic
+properties of these new polymers indicates that strong
+acceptor and weak donor could be ideal partners16,66for
+constructing high-performance donor -acceptor polymers
+with appropriate band gap and frontier molecular orbitals
+for application in BHJ solar cells.67
+Conclusions
+In summary, we have incorporated the electron-deficient unit,
+TPD, into three new donor -acceptor copolymer semiconductors
+for applications in BHJ solar cells and field-effect transistors.
+These donor -acceptor copolymers provide intermediate band
+gaps (1.5 -1.7 eV) with variable HOMO energy levels ( -4.9
+to-5.3 eV) suitable for tuning the photovoltaic properties of
+BHJ solar cells. In marked contrast to phthalimide-based poly-
+mer PhBT12, thin films of all the TPD-based polymers reported
+here do not defract X-rays in a typical θ-2θinstrument or exhibit
+Figure 7. Tapping mode AFM topography (a, b, c) and phase (d, e, f) images of P1/PC 71BM (a, d), P2/PC 71BM (b, e), and P3/PC 71BM (c, f) blend
+films. The dimension is 5 /C25μm for all the images, the height is 30 nm for topography images, and the scale is 30 deg for the phase images. The images
+were generated from the solar cell devices, and the composition of polymer:PC 71BM is 1:2 for all films.
+Article Macromolecules, Vol. 44, No. 2, 2011 275features in AFM images characteristic of long-range order.
+Among these polymers, P3shows the best OFET performance
+with a moderate hole mobility of 0.009 cm2/(V s) and Ion/Ioffratio
+of 105. The best solar cells using P3as donor and PC 71BM as
+acceptor exhibit efficient device performance with a Vocof 0.76 V
+and a PCE greater than 3%. However, the performance of P1-
+andP2-based solar cells was mainly hindered by the high HOMO
+level, poor charge transport properties, and suboptimal film
+morphology. Therefore, the PCEs of the solar cells fabricated
+from P1andP2were lower than 1.5%. Because of the appro-
+priate band gap, low-lying HOMO energy, and high holemobility of P3, we believe that the power conversion efficiency
+ofP3-based BHJ devices can be further improved by optimizing
+the film morphology and device fabrication condition as well as
+by variation in polymer side chains.
+Experimental Section
+Materials and Methods. All reagents were purchased from
+commercial sources and used without further purification unlessotherwise stated. Monomer 5,5
+0-bis(tributylstannyl)-3,30-bis-
+(dodecyloxy)-2,20-bithiophene ( 2) was prepared according to
+published procedures.31Anhydrous dichloromethane was dis-
+tilled from calcium hydride; anhydrous diethyl ether, THF, andtoluene were distilled from Na/K alloy. All manipulations andreactions were carried out under inert atmosphere using stan-
+dard Schlenk line techniques. UV -vis spectra of pure polymer
+solutions and films were recorded on a Cary model 1 UV -vis
+spectrophotometer with accurate temperature control. UV -vis
+absorption spectra of polymer/PC
+71BM blend films were re-
+corded on a Perkin-Elmer model Lambda 900 UV/vis/near-IR
+spectrophotometer. Differential scanning calorimetry (DSC)was performed by using TA model DSC 2920.1H and13C
+NMR spectra were recorded on a Varian INOVA 400 MHz
+spectrometer (purchased under the CRIF Program of the NationalScience Foundation, grant CHE-9974810); chemical shifts werereferenced to residual protio-solvent signals. Relative molecular
+weight determinations were made using a Waters 600E HPLC
+system, driven by Waters Empower software and equipped withtwo linear mixed-bed GPC columns (American Polymer Stan-dards Corp., AM Gel Linear/15) in series. Eluting polymers
+were detected with both refractive index and photodiode array
+detectors. The system was calibrated with 11 narrow PDIpolystyrene samples in the range 580 -2/C210
+6Da with THF
+as eluent at a flow rate of 1 mL/min. D ifferential pulse voltammetry
+(DPV) was performed on BAS 100 B/W electrochemical analy-zer (Bioanalytical Systems, Inc., Lafayette, IN). 0.1 M tetra- n-
+butylammonium hexafluorophosphate in acetonitrile was used
+as supporting electrolyte. A platinum disk working electrode, a
+platinum wire counter electrode, and silver wire referenceelectrode were employed, and Fc/Fc
+þwas used to calibrate all
+measurements. The scan rate was 20 mV/s, and polymer films
+were produced by drop-casting from 1 mg/mL chlorobenzene
+solutions. The supporting electrolyte solution was thoroughlypurged with N
+2before all CV measurements. Film thickness was
+measured on an Alpha-Step 500 profilometer (KLA-Tencor, San
+Jose, CA). AFM images were obtained from OFET and solarcell devices using a Veeco Dimension 3100 in tapping mode withforce modulation etched silicon probe (FESP) tips. Polymer thin
+films for X-ray diffraction (XRD) were prepared by drop-
+casting of solutions on glass microscope slides. XRD data wereobtained using a Bruker-AXS D8 Focus diffractometer with CuKRbeam (40 kV, 40 mA) in θ-2θscans.
+General Procedure for Polymerizations. To an air-free flask
+containing two monomers (0.2 mmol for each) were added amixture of Pd
+2(dba) 3and tri( o-tolyl)phosphine (1:8 molar ratio
+between Pd 2(dba) 3and P( o-tolyl) 3; Pd loading: 0.03 equiv). The
+flask was subjected to three pump/purge cycles with argon
+followed by addition of THF (4 mL) via syringe. The sealedreaction mixture was stirred at 80 /C176C for 24 h. After cooling toroom temperature, the reaction mixture was dripped into 100 mL
+of vigorously stirred methanol (containing 5 mL of 12 N HCl).The precipitated solid was stirred for 4 h and collected by
+centrifugation and decantation. The solid polymers were redis-
+solved and reprecipitated into methanol. After filtration anddrying under reduced pressure, the polymers were subjected tosequential Soxhlet extraction using methanol, acetone, hexane,
+and chloroform as solvents. The final chloroform solution was
+then concentrated to ∼20 mL and precipitated into 100 mL of
+methanol; the solid was collected by centrifugation and dried
+under reduced pressure to give a deeply colored solid.
+P1. This polymer was obtained as blue solid (164 mg, 96%
+yield). M
+n: 32.3 kDa; PDI: 2.77.1H NMR (400 MHz, C 2D2Cl4,
+130 /C176C):δ8.09 (brs, 2H), 4.37 (br, 4H), 3.73 (br, 2H), 2.08 (br,
+4H), 1.36 (m, 56H), 0.97 (m, 9H).
+P2. This polymer was obtained as blue solid (140 mg, 82%
+yield). Mn: 55.3 kDa; PDI: 1.97.1H NMR (400 MHz, C 2D2Cl4,
+130 /C176C):δ8.09 (brs, 2H), 4.39 (br, 4H), 3.77 (br, 2H), 2.09 (br,
+4H), 1.89 (br, 1H), 1.74 (br, 4H), 1.43 (m, 48H), 0.95 (m, 12H).
+P3. This polymer was obtained as deep blue solid (124 mg,
+86% yield). Mn: 64.0 kDa; PDI: 4.70.1H NMR (400 MHz,
+C2D2Cl4, 130 /C176C):δ7.97 (brs, 2H), 3.78 (br, 2H), 2.08 (br, 4H),
+1.82 (br, 2H), 1.36 (m, 42H), 0.93 (m, 9H).
+Fabrication and Characterization of Organic Field-Effect
+Transistors (OFETs ).OFETs were fabricated on silicon sub-
+strates coated with a thermal silicon dioxide top layer (200 nm).
+Gold source-drain electrodes with an adhesive layer of chro-
+mium were patterned by using photolithography and thermalevaporation. Channel widths and lengths were 800 and 40 μm,
+respectively. The SiO
+2surface was cleaned by sequential ultra-
+sonication in acetone and isopropanol and then hydropho-bically modified with a monolayer o f octyltrichlorosilane (OTS8).
+Polymer thin films (30 -50 nm) were deposited by spin-coating
+of polymer solutions (6 -8 mg/mL) in 1,2-dichlorobenzene (ODCB)
+onto substrates. Films were then annealed at 110 -200 /C176C for
+10 min. Transistors were tested by using an HP4145B semicon-ductor parameter analyzer. Transistors were fabricated and
+tested in a nitrogen filled glovebox.
+Solar Cell Fabrication and Characterization. 10 mg/mL polymer
+solutions were prepared by dissolving 15 mg sample in 1.5 mL ofODCB on an 80 /C176C hot plate with stirring and the hot solution was
+filtered through a 0.45 μmG H Pf i l t e ra n ds t o r e di nag l o v e b o xf o r
+use. A PC
+71BM solution (60 mg/mL) was prepared by dissolving
+120 mg of PC 71BM (Nano C, Co., Westwood, MA) in 2 mL of
+ODCB at room temperature with stirring in a glovebox for 2 h. The
+solution was stored in the glovebox until use after passing through
+a0 . 4 5 μm PTFE filter. The blend solution of polymer:PC 71BM
+with a composition of 1:1 or 1:2 (wt:wt) ratio was prepared bymixing 1.2 or 0.6 mL of the 10 mg/mL polymer solution and
+0.20 mL of 60 mg/mL PC
+71BM solution and stirring for 10 min at
+room temperature.
+Solar cells were fabricated by first spin-coating a PEDOT:
+PSS buffer layer on top of ITO-coated glass substrates (10 Ω/0,
+Shanghai B. Tree Tech. Consult Co., Ltd., Shanghai, China) at
+4500 rpm for 40 s and annealed at 150 /C176C for 10 min under
+vacuum. The substrates were transferred to the glovebox (wherethe polymer:PC
+71BM solution was prepared) for the deposition
+of the active layer. The active layer was spin-coated on top of
+PEDOT:PSS layer at 800 rpm for 20 s. P1/PC 71BM and P2/
+PC71BM films were first slowly dried in covered Petri dishes for
+100 min (aging) followed by 10 min thermal annealing on a hot
+plate. P3/PC 71BM films were dried by direct thermal annealing
+at 180 /C176C for 10 min without aging. The substrates were then
+taken out of the glovebox and loaded in a thermal evaporator forthe deposition of the cathode. The cathode, consisting of 1.0 nm
+LiF and 100 nm aluminum layers, was sequentially deposited
+through a shadow mask on top of the active layers after thechamber vacuum reached 8 /C210
+-7Torr. Each substrate contained
+5 pixels with each pixel having an active area of 3 /C23m m2.
+Current -voltage characteristics were measured using an HP4155A
+276 Macromolecules, Vol. 44, No. 2, 2011 Guo et al.semiconductor parameter analyzer (Yokogawa Hewlett-Packard,
+Tokyo). The light intensity of AM 1.5 sunlight from a filtered Xe
+lamp was calibrated by a Si photodiode calibrated at the
+National Renewable Energy Laboratory (NREL). All thecharacterization steps were carried out under ambient labora-tory air.
+Acknowledgment. Work at the University of Kentucky was
+supported by the NSF (CHE-0616759). Work (Excitonic SolarCells) at the University of Washington was supported by the US
+Department of Energy, Office of Basic Energy Sciences, Division
+of Materials Sciences, under Award DE-FG02-07ER46467. Thecharge transport measurements were supported by the NSF
+(DMR-0805259 and DMR-0120967). Part of this work was
+conducted at the University of Washington NanoTech UserFacility, a member of the NSF National Nanotechnology Infra-structure Network (NNIN).
+Supporting Information Available: Details of monomer
+synthesis/characterization;1H NMR spectra, DSC curves, and
+DPV curves of P1-P3; thermochromism of P2andP3in chloro-
+benzene; output plots and transfer plots of devices fabricatedwith P1-P3; charge carrier mobilities of P1-P3as a function of
+annealing temperatures. This material is available free of charge
+via the Internet http://pubs.acs.org.
+References and Notes
+(1) Coakley, K. M.; McGehee, M. D. Chem. Mater. 2004 ,16, 4533.
+(2) G €unes, S.; Neugebauer, H.; Sariciftci, N. S. Chem. Rev. 2007 ,107,
+1324.
+(3) Thompson, B. C.; Fr /C19echet, J. M. J. Angew. Chem., Int. Ed. 2008 ,47,
+58.
+(4) Dennler, G.; Scharber, M. C.; Brabec, C. J. Adv. Mater. 2009 ,21,
+1323.
+(5) Irwin, M. D.; Buchholz, B.; Hains, A. W.; Chang, R. P. H.; Marks,
+T. J. Proc. Natl. Acad. Sci. U.S.A. 2008 ,105, 2783.
+(6) Park, S. H.; Roy, A.; Beaupre, S.; Cho, S.; Coates, N.; Moon, J. S.;
+Moses, D.; Leclerc, M.; Lee, K.; Heeger, A. J. Nat. Photonics 2009 ,
+3, 297.
+(7) Beaujuge, P. M.; Subbiah, J.; Choudhury, K. R.; Ellinger, S.;
+McCarley, T. D.; So, F.; Reynolds, J. R. Chem. Mater. 2010 ,22,
+2093.
+(8) Xin, H.; Kim, F. S.; Jenekhe, S. A. J. Am. Chem. Soc. 2008 ,130,
+5424.
+(9) Peet, J.; Kim, J. Y.; Coates, N. E.; Ma, W.; Moses, D.; Heeger,
+A. J.; Bazan, G. C. Nat. Mater. 2007 ,6, 497.
+(10) Lee, J. K.; Ma, W.; Brabec, C. J.; Yuen, J.; Moon, J. S.; Kim, J. Y.;
+Lee, K.; Bazan, G. C.; Heeger, A. J. J. Am. Chem. Soc. 2008 ,130,
+3619.
+(11) Peet, J.; Heeger, A. J.; Bazan, G. C. Acc. Chem. Res. 2009 ,42, 1700.
+(12) Liang, Y.; Wu, Y.; Feng, D.; Tsai, S.-T.; Son, H.-J.; Li, G.; Yu, L.
+J. Am. Chem. Soc. 2009 ,131, 56.
+(13) Liang, Y.; Feng, D.; Wu, Y.; Tsai, S.-T.; Li, G.; Ray, C.; Yu, L.
+J. Am. Chem. Soc. 2009 ,131, 7792.
+(14) Chen, H.; Hou, J.; Zhang, S.; Liang, Y.; Yang, G.; Yang, Y.; Yu,
+L.; Wu, Y.; Li, G. Nat. Photonics 2009 ,3, 649.
+(15) Hou, J.; Chen, H.-Y.; Zhang, S.; Chen, R.; Yang, Y.; Wu, Y.; Li, G.
+J. Am. Chem. Soc. 2009 ,131, 15586.
+(16) Zheng, Q.; Jung, B. J.; Sun, J.; Katz, H. E. J. Am. Chem. Soc. 2010 ,
+132, 5394.
+(17) Cheng, Y. J.; Yang, S. H.; Hsu, C. S. Chem. Rev. 2009 ,109, 5868.
+(18) Yu, G.; Gao, J.; Hummelen, J. C.; Wudl, F.; Heeger, A. J. Science
+1995 ,270, 1789.
+(19) Halls, J. J. M.; Walsh, C. A.; Greenham, N. C.; Marseglia, E. A.;
+Friend, R. H.; Moratti, S. C.; Holmes, A. B. Nature 1995 ,376, 498.
+(20) Liang, Y.; Yu, L. Acc. Chem. Res. 2010 ,43, 1227.
+(21) Li, C.; Liu, M.; Pschirer, N. G.; Baumgarten, M.; M €ullen, K. Chem.
+Rev. 2010 ,110, 6817.
+(22) Green, M. A.; Emery, K.; Hishikawa, Y.; Warta, W. Prog. Photo-
+voltaics 2010 ,18, 144.
+(23) Ohkita, H.; Cook, S.; Astuti, Y.; Duffy, W.; Tierney, S.; Zhang, W.;
+Heeney, M.; McCulloch, I.; Nelson, J.; Bradley, D. D. C.; Durrant,
+J. R. J. Am. Chem. Soc. 2008 ,130, 3030.(24) Wu, P.-T.; Bull, T.; Kim, F. S.; Luscombe, C. K.; Jenekhe, S. A.
+Macromolecules 2009 ,42, 671.
+(25) Ahmed, E.; Kim, F. S.; Xin, H.; Jenekhe, S. A. Macromolecules
+2009 ,42, 8615.
+(26) Li, G.; Shrotriya, V.; Huang, J.; Yao, Y.; Moriarty, T.; Emery, K.;
+Yang, Y. Nat. Mater. 2005 ,4, 864.
+(27) Liang, Y.; Xu, Z.; Xia, J.; Tsai, S. T.; Wu, Y.; Li, G.; Ray, C.; Yu, L.
+Adv. Mater. 2010 ,22, E135.
+(28) Jenekhe, S. A.; Lu, L.; Alam, M. M. Macromolecules 2001 ,34,
+7315.
+(29) Roncali, J. Chem. Rev. 1997 ,97, 173.
+(30) Sakai, N.; Mareda, J.; Vauthey, E.; Matile, S. Chem. Commun.
+2010 ,46, 4225.
+(31) Guo, X.; Watson, M. D. Org. Lett. 2008 ,10, 5333.
+(32) Zhan, X.; Tan, Z.; Domercq, B.; An, Z.; Zhang, X.; Barlow, S.; Li,
+Y.; Zhu, D.; Kippelen, B.; Marder, S. R. J. Am. Chem. Soc. 2007 ,
+129, 7246.
+(33) Chen, Z.; Zheng, Y.; Yan, H.; Facchetti, A. J. Am. Chem. Soc.
+2009 ,131,8 .
+(34) Yan, H.; Chen, Z.; Zheng, Y.; Newman, C.; Quinn, J. R.; Dotz, F.;
+Kastler, M.; Facchetti, A. Nature 2009 ,457, 679.
+(35) Durban, M. M.; Kazarinoff, P. D.; Luscombe, C. K. Macromole-
+cules 2010 ,43, 6348.
+(36) Kim, F. S.; Guo, X.; Watson, M. D.; Jenekhe, S. A. Adv. Mater.
+2010 ,22, 478.
+(37) Tan, Z.; Zhou, E.; Zhan, X.; Wang, X.; Li, Y.; Barlow, S.; Marder,
+SR . Appl. Phys. Lett. 2008 ,93, 073309.
+(38) Letizia, J. A.; Salata, M. R.; Tribout, C. M.; Facchetti, A.; Ratner,
+M. A.; Marks, T. J. J. Am. Chem. Soc. 2008 ,130, 9679.
+(39) Guo, X.; Kim, F. S.; Jenekhe, S. A.; Watson, M. D. J. Am. Chem.
+Soc. 2009 ,131, 7206.
+(40) Xin, H.; Guo, X.; Kim, F. S.; Ren, G.; Watson, M. D.; Jenekhe,
+S. A. J. Mater. Chem. 2009 ,19, 5303.
+(41) Guo, X. Ph.D. Thesis, University of Kentucky, 2009 .
+(42) Zhang, Q. T.; Tour, J. M. J. Am. Chem. Soc. 1997 ,119, 5065.
+(43) Nielsen, C. B.; Bjornholm, T. Org. Lett. 2004 ,6, 3381.
+(44) Irvin, J. A.; Schwendeman, I.; Lee, Y.; Abboud, K. A.;
+Reynolds, J. R. J. Polym. Sci., Part A: Polym. Chem. 2001 ,39,
+2164.
+(45) Pomerantz, M.; Amarasekara, A. S. Synth. Met. 2003 ,135,
+257.
+(46) Pomerantz, M. Tetrahedron Lett. 2003 ,44, 1563.
+(47) Zou, Y.; Najari, A.; Berrouard, P.; Beaupr /C19e, S.; Badrou, R. A.;
+Tao, Y.; Leclerc, M. J. Am. Chem. Soc. 2010 ,132, 5330.
+(48) Zhang, Y.; Hau, S. K.; Yip, H.-L.; Sun, Y.; Acton, O.; Jen, A. K. Y.
+Chem. Mater. 2010 ,22, 2696.
+(49) Piliego, C.; Holcombe, T. W.; Douglas, J. D.; Woo, C. H.;
+Beaujuge, P. M.; Fr /C19echet, J. M. J. J. Am. Chem. Soc. 2010 ,132,
+7579.
+(50) Zhang, G.; Fu, Y.; Zhang, Q.; Xie, Z. Chem. Commun. 2010 ,46,
+4997.
+(51) Brzezinski, J. Z.; Reynolds, J. R. Synthesis 2002 , 1053.
+(52) Pal, B.; Yen, W. C.; Yang, J. S.; Chao, C. Y.; Hung, Y. C.; Lin,
+S. T.; Chuang, C. H.; Chen, C. W.; Su, W. F. Macromolecules 2008 ,
+41, 6664.
+(53) Kline, R. J.; McGehee, M. D.; Kadnikova, E. N.; Liu, J.; Fr /C19echet,
+J. M. J.; Toney, M. F. Macromolecules 2005 ,38, 3312.
+(54) Ma, W.; Kim, J. Y.; Lee, K.; Heeger, A. J. Macromol. Rapid
+Commun. 2007 ,28, 1776.
+(55) McCullough, R. D.; Williams, S. P. J. Am. Chem. Soc. 1993 ,115,
+11608.
+(56) Kim, J.; Swager, T. M. Nature 2001 ,411, 1030.
+(57) Zhao, X.; Pinto, M. R.; Hardison, L. M.; Mwaura, J.; Muller, J.;
+Jiang, H.; Witker, D.; Kleiman, V. D.; Reynolds, J. R.; Schanze,
+K. S. Macromolecules 2006 ,39, 6355.
+(58) Wu, P.-T.; Xin, H.; Kim, F. S.; Ren, G.; Jenekhe, S. A. Macro-
+molecules 2009 ,42, 8817.
+(59) Zhu, Y.; Champion, R. D.; Jenekhe, S. A. Macromolecules 2006 ,
+39, 8712.
+(60) Wong, W. W. H.; Ma, C.; Pisula, W.; Yan, C.; Feng, X.; Jones,
+D. J.; M €ullen, K.; Janssen, R. A. J.; Bauerle, P.; Holmes, A. B.
+Chem. Mater. 2010 ,22, 457.
+(61) McCulloch, I.; Heeney, M.; Bailey, C.; Genevicius, K.; MacDonald,
+I.; Shkunov, M.; Sparrowe, D.; Tierney, S.; Wagner, R.; Zhang,W. M.; Chabinyc, M. L.; Kline, R. J.; Mcgehee, M. D.; Toney,M. F. Nat. Mater. 2006 ,5, 328.
+(62) Kim, D. H.; Lee, B.-L.; Moon, H.; Kang, H. M.; Jeong, E. J.; Park,
+J.-I.; Han, K.-M.; Lee, S.; Yoo, B. W.; Koo, B. W.; Kim, J. Y.; Lee,
+Article Macromolecules, Vol. 44, No. 2, 2011 277W. H.; Cho, K.; Becerril, H. A.; Bao, Z. J. Am. Chem. Soc. 2009 ,
+131, 6124.
+(63) Choi, T.-L.; Han, K.-M.; Park, J.-I.; Kim, D. H.; Park, J.-M.; Lee,
+S.Macromolecules 2010 ,43, 6045.
+(64) Mayer, A. C.; Toney, M. F.; Scully, S. R.; Rivnay, J.; Brabec, C. J.;
+Scharber, M.; Koppe, M.; Heeney, M.; McCulloch, I.; McGehee,
+M. D. Adv. Funct. Mater. 2009 ,19, 1173.(65) Bull, T. A.; Pingree, L. S. C.; Jenekhe, S. A.; Ginger, D. S.;
+Luscombe, C. K. ACS Nano 2009 ,3, 627.
+(66) Blouin, N.; Michaud, A.; Gendron, D.; Wakim, S.; Blair, E.;
+Neagu-Plesu, R.; Belletete, M.; Durocher, G.; Tao, Y.; Leclerc,M.J. Am. Chem. Soc. 2008 ,130, 732.
+(67) Scharber, M. C.; Wuhlbacher, D.; Koppe, M.; Denk, P.; Waldauf,
+C.; Heeger, A. J.; Brabec, C. L. Adv. Mater. 2006 ,18, 789.

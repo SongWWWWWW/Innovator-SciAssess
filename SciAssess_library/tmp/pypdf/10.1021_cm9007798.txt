@@ -1,0 +1,541 @@
+pubs.acs.org/cm Published on Web 06/29/2009 r2009 American Chemical Society
+3262 Chem. Mater. 2009, 21,3262–3269
+DOI:10.1021/cm9007798Thiophene/Phenylene/Thiophene-Based Low-Bandgap Conjugated
+Polymers for Efficient Near-Infrared Photovoltaic Applications
+Chao-Ying Yu,†Chih-Ping Chen,*,†Shu-Hua Chan†,‡Gue-Wuu Hwang,†and Ching Ting*,†
+†Material and Chemical Laboratories, Industrial Technology Research Institute, Hsiu-Chu 31040, Taiwan,
+ROC, and‡Department of Chemical Engineering, National Tsing Hua University, Hsin-Chu 30013, Taiwan
+Received March 20, 2009. Revised Manuscript Received May 24, 2009
+We have prepared thiophene/phenylene/thiophene (TPT)-based low bandgap conjugated
+polymers exhibiting tunable energy levels and investigated their application in solar cells. By
+incorporating various electron-withdrawing comonomers through Stille coupling reactions, weobtained TPT-based donor/acceptor copolymers having bandgaps ranging from 1.0 to 1.8 eV. We
+compared the absorption spectra, electrochemistry, field effect hole mobility, and photovoltaic
+properties of these low bandgap TPT derivatives with those of poly(3-hexylthiophene) (P3HT). Theabsorption coefficients of the thin films fell in the range from 0.77 /C210
+5to 1.4 /C2105cm-1. These
+materials displayed sufficiently high hole mobilities (>10-3cm2V-1s-1) for efficient charge
+extraction and good fill-factors for organic photovoltaic applications. Electrochemical studiesindicated desirable HOMO/LUMO levels, with a good correlation between the HOMO energy
+levels and the open circuit voltage ( V
+oc) when the polymers were blended with fullerene derivative as
+an electron acceptor. Power conversion efficiencies of up to 4.3% were achieved under AM 1.5Gsimulated solar light (100 mW cm-2). Our findings suggest that TPT derivatives presenting suitable
+electron-withdrawing groups are promising photovoltaic materials.
+1. Introduction
+In the past decade, organic photovoltaics (OPVs) have
+attracted considerable attention because they have shownpromising potential applications as a result of their lowcost, high rates of processing in solution, and flexibility.
+1-3
+The OPVs with processing into large area4-7and
+device stability8of devices were also widely investigated
+toward commercial application. To obtain higher cellefficiencies, it will be necessary to develop new semicon-ducting polymers exhibiting high absorption coefficientsand broader solar absorptions.
+9Extending the energy
+bandgap ( Eg) to 1000 nm will allow 53% of the available
+photons to be absorbed, providing a considerable gain inphotocurrent.
+9From this point of view, there is interest in
+developing low bandgap (LBG) conjugated polymers forlight harvesting up to longer wavelengths. Nevertheless,
+an increase in power conversion efficiency (PCE) does notsolely rely upon an improved current density ;a high
+open circuit voltage ( V
+oc) and a reasonable fill factor (FF)
+are also required. The inefficient performance of LBG
+polymers is often associated with their lower holemobilities, unwanted highest occupied molecular orbital(HOMO)/lowest unoccupied molecular orbital (LUMO)energy levels, or poor solubilities.
+9-11Recently, some
+advanced LBG conjugated polymers have exhibitedPCEs of greater than 4% under AM 1.5G irradiationat 100 mW cm
+-2.12-15Poly[2,6-(4,4-bis-[2-ethylhexyl]-
+4H-cyclopenta[2,1- b;3,4-b]-dithiophene)- alt-4,7-(2,1,3-ben-
+zothiadiazole)] ( PCPDTBT )15and its silole-containing
+derivatives,12which exhibit improved light harvesting in
+the near-infrared (NIR) region, are at present the mostefficient LBG OPV materials, displaying PCEs of 5.5%.Because PCPDTBT absorbs more sunlight in the range
+380-900 nm, the short circuit density ( J
+sc) of its devices
+reaches 16 mA cm-2accompanied with reasonable values
+ofVocand FF. Thus, to maximize the PCE in OPV
+devices, the active layer material must possess several*Corresponding author. E-mail: chihping_chen@itri.org.tw, cting@
+itri.org.tw. Tel: 886-35-913588. Fax: 886-35-827694.
+(1) Gunes, S.; Neugebauer, H. S.; Sariciftci, N. S. Chem. Rev. 2007 ,
+107, 1324.
+(2) Kim, J. Y.; Lee, K.; Coates, N. E.; Moses, D.; Nguyen, T.-Q.;
+Dante, M.; Heeger, A. J. Science 2007 , 317, 222.
+(3) Thompson, B. C.; Fr /C19echet, J. M. J. Angew. Chem., Int. Ed. 2008 , 47,
+58.
+(4) Krebs, F. C.; Jørgensen, M.; Norrman, K.; Hagemann, O.; Alstrup,
+J.; Nielsen, T. D.; Fyenbo, J.; Larsen, K.; Kristensen, J. Sol. Energy
+Mater. Sol. Cells 2009 ,9 3 ,4 2 2 .
+(5) Krebs, F. C. Sol. Energy Mater. Sol. Cells 2009 , 93, 465.
+(6) Blankenburg, L.; Schultheis, K.; Schache, H.; Sensfuss, S.;
+Schr::odner, M. Sol. Energy Mater. Sol. Cells 2009 , 93, 476.
+(7) Niggemanna, M.; Zimmermann, B.; Haschkea, J.; Glatthaar, M.;
+Gombert, A. Thin Solid Films 2008 , 516, 7181.
+(8) Jo ergensen, M.; Norrman, K.; Krebs, F. C. Sol. Energy Mater. Sol.
+Cells 2008 , 92, 686.
+(9) Bundgaard, E.; Krebs, F. C. Sol. Energy Mater. Sol. Cells 2007 , 91,
+954.(10) Bundgaard, E.; Krebs, F. C. Macromolecules 2006 , 39, 2823.
+(11) Bundgaard, E.; Krebs, F. C. Sol. Energy Mater. Sol. Cells 2007 , 91, 1019.
+(12) Hou, J.; Chen, H.-Y.; Zhang, S.; Li, G.; Yang, Y. J. Am. Chem. Soc.
+2008 , 130, 16144.
+(13) Chen, C.-P.; Chan, S.-H.; Chao, T.-C.; Ting, C.; Ko, B.-T. J. Am.
+Chem. Soc. 2008 , 130, 12828.
+(14) Wienk, M. M.; Turbiez, M.; Gilot, J.; Jannsen, R. A. J. Adv. Mater.
+2008 , 20, 2556.
+(15) Peet, J.; Kim, J. Y.; Coates, N. E.; Ma, W. L.; Moses, D.; Heeger,
+A. J.; Bazan, G. C. Nat. Mater. 2007 , 6, 497.
+Article Chem. Mater., Vol. 21, No. 14, 2009 3263factors: superior solar harvesting, desirable HOMO/
+LUMO energy levels for a large Vocwhen blended with
+fullerene derivatives, and high mobilities for effective
+carrier transport to provide a reasonable FF.16
+To design new semiconducting polymers for OPV
+applications, we investigate the behaviors of a series ofthiophene/phenylene/thiophene (TPT) derivatives.
+13,17
+The TPT unit is a superior building block for conjugatedpolymers because of its forced coplanarity. The use oftetrahexylaryl groups, positioned as peripheral substitu-
+ents of the TPT units, tailors the intermolecular interac-
+tions between the polymer chains to provide improvedmorphologies and processability ( S1; Scheme 1). More-
+over, poly(TPT) derivatives possess high field-effect holemobilities (up to 10
+-3cm2V-1s-1); when blended with
+fullerene-based acceptors, they have provided a promis-ing PSC performance of up to 4.3%.
+13In addition, TPT-
+based devices exhibit impressively large values of Voc
+(>0.8 V) and reasonable FFs (>0.5). Our goal in this
+study was to develop new TPT derivatives to extend theabsorption wavelength to the NIR region to providehigher current output. One of the most promising strate-gies to tailor the energy levels of conjugated polymers isvia the donor/acceptor route, in which electron-deficientheterocycles (e.g., benzothiadiazole, quinoxaline, pyra-zine, oxazole) are alternated with aromatic electron-rich
+rings (e.g., phenylene, thiophene, pyrrole) to prepare low-
+bandgap polymers.
+1,9Scheme 1 illustrates how the in-
+corporation of strong electron-withdrawing moieties pro-vides LBG polymers exhibiting a range of optoelectroniccharacteristics. The interaction between the electron-richdonors and electron-deficient acceptors has resulted innew polymers exhibiting bandgaps ranging from 1 to 1.9eV. Thus, we have studied the effects of the acceptor
+strength and structural coplanarity on the optical and
+electrochemical properties, obtained the field-effect car-rier mobility from the thin film transistor (TFT) devices,and correlated it to the polymer structures. These new
+LBG TPT polymers display high-performance PSC char-acteristics, with the PCEs of the PTPTQ -,PTPTBT -, and
+PTPTDPP -based devices reaching 4.2%.
+2. Experimental Section
+Materials and Equipment for Polymer Solar Cells. All
+chemicals were purchased from Aldrich and used as received
+unless otherwise specified.1H NMR (500 MHz) spectra were
+recorded using a Bruker spectrometer. Absorption spectra
+were recorded on a Perkin -Elmer Lambda 950 UV -vis spec-
+trophotometer. The molecular weights of the polymers weremeasured using the GPC method with polystyrene standards.
+The morphologies of the polymer films were analyzed using
+a VEECO DICP-II atomic force microscope operated in thedynamic force mode at ambient temperature and an etchedSi probe operated under a resonant frequency of 131 kHz and
+a spring constant of 11 N m
+-1. CV traces were recorded using
+an Autolab PGSTAT302 operated at a scan rate of 50 mV s-1,
+equipped with Pt electrodes and a Ag/Agþ(0.10 M AgNO 3
+in MeCN) reference electrode in an anhydrous, N 2-saturated
+solution of 0.1 M Bu 4NClO 4in MeCN. Bu 4NClO 4(98%, TCI)
+was recrystallized three times from methanol/water (1:1)
+and then dried at 100 /C176C under reduced pressure. A Pt
+plate coated with a thin polymer film was used as theworking electrode; a Pt wire and a Ag/Ag
+þelectrode were
+used as the counter and reference electrodes, respectively. The
+electrochemical potential was calibrated against Fc/Fcþ.I-V
+curves of the PSC devices were measured using a computer-controlled Keithley 2400 source measurement unit (SMU)
+equipped with a Peccell solar simulator under AM 1.5G
+illumination (100 mW cm
+-2). The illumination intensity was
+calibrated using a standard Si photodiode detector equip-
+ped with a KG-5 filter. The output photocurrent was adjusted
+to match the photocurrent of the Si reference cell to obtaina power density of 100 mW cm
+-2. The efficiency of 3.5% of
+a P3HT/PCBM reference cell measured under illumination
+in our laboratory was verified to be 3.4% under AM1.5Gconditions (100 mW cm
+-2) in National Institute of Advanced
+Industrial Science and Technology (AIST, Japan). After en-
+capsulation, all device measurements were operated in an
+ambient atmosphere at 25 /C176C. Bottom-contact geometry
+was used to fabricate the thin film FETs. A thermal oxide
+layer having a thickness of 120 nm was grown in a furnace on
+an N2þ-type low-resistance wafer, which acted as a common
+gate electrode. Pt metal was used for the source and drain
+electrodes, which were defined using photolithography. The
+devices had a channel width of 1000 μm and a channel
+length of 10 μm. Thin films of polymers were prepared by
+spin-coating a 1.0 wt % CHCl 3oro-DCB solution onto a
+modified SiO 2surface and then drying for 1 h on a hot plate
+at 150 /C176C under vacuum. Electronic measurements were
+performed at room temperature in air by using semiconductor
+parameter analyzer (4156C, Agilent).
+Synthesis. Polymer PTPTQ. Tris(dibenzylideneacetone)di-
+palladium(0) (5.5 mg) and tri( o-tolyl)phosphine (14.6 mg) were
+added to a mixture of 5,8-dibromo-2,3-diphenylquinoxaline
+(110 mg, 0.25 mmol), TPT (266 mg, 0.25 mmol), and 2,5-bis(trimethylstannyl)thiophene (205 mg, 0.5 mmol) in dry chlor-
+obenzene (5 mL). The reaction mixture was purged with N
+2
+and subjected to three freeze/pump/thaw cycle to remove O 2.
+The mixture was heated in a microwave reactor for 30 min.The dark solution was poured into methanol (1 L), and theScheme 1. Structure and Synthesis of the TPT-Based Copoly-
+mers
+(16) Zhu, Z.; Waller, D.; Gaudiana, R.; Morana, M.; Muhlbacher, D.;
+Scharber, M.; Brabec, C. Macromolecules 2007 , 40, 1981.
+(17) Chan, S.-H.; Chen, C.-P.; Chao, T.-C.; Ting, C.; Ko, B.-T.
+Macromolecules 2008 , 41, 5519.
+3264 Chem. Mater., Vol. 21, No. 14, 2009 Yu et al.black precipitate was collected on a membrane filter. The polymer
+was washed for 72 h through Soxhlet extraction with methanol,acetone, and hexane sequentially; the soluble fraction was then
+collected through extraction with CHCl
+3. The extract was concen-
+trated and precipitated into met hanol to yield the polymer as a deep-
+red product (70%). GPC (THF): Mw= 62 400 g mol-1;λmax=
+550 nm.1HN M R( C D C l 3,5 0 0M H z ) : δ7.78-7.71 (br, 2H), 7.23 -
+6.95 (br, 32H), 2.55 (t, 8H), 1.55 (m, 8H), 1.27 (br, 24H), 0.84(t, 12H). Other polymers were prepared in analogous fashion.
+Polymer PTPTBT. Deep-red solid (65%). GPC (THF): M
+w=
+38,600 g mol-1;λmax= 570 nm.1H NMR (CDCl 3, 500 MHz)
+δ:7.85-8.25 (br, 2H), 7.50 -7.00 (br, 24H), 2.56 (t, 8H), 1.65
+(m, 8H), 1.30 (br, 24H), 0.86 (t, 12H).
+Polymer PTPTTP. Dark-green solid (75%). GPC (THF): Mw=
+32,400 g mol-1;λmax=510 nm.1H NMR (CDCl 3, 500 MHz) δ:
+7.60-7.07 (br, 32H), 2.57 (t, 8H), 1.68 (m, 8H), 1.30 (br, 24H),
+0.88 (t, 12H).
+Polymer PTPTDPP. Black solid (72%). GPC (THF): Mw=
+51,900 g mol-1;λmax=706 nm.1H NMR (CDCl 3, 500 MHz) δ:
+8.96 (d, 2H), 7.46 -7.09 (br, 26H), 4.09 (d, 4H), 2.57 (t, 8H), 1.90
+(m, 2H), 1.59 -1.26 (br, 48H), 0.88 (br, 24H).
+Polymer PTPTTQT. Black solid (40%). GPC (THF): Mw=
+36,800 g mol-1;λmax=495 nm.1HN M R( o-C6D4Cl2, 500 MHz) δ:
+9.43 (d, 2H), 7.89 -6.91 (br, 26H), 3.29 (t, 4H), 2.65 (t, 8H), 2.40 (m,
+4H), 164 -1.30 (br, 44H), 0.95 (br, 18H).
+Polymer PTPTTQ. Black solid (57%). GPC (THF): Mw=
+23,300 g mol-1;λmax=490 nm.1HN M R( C D C l 3,5 0 0M H z ) δ:
+9 . 0 9( d ,2 H ) ,7 . 1 0 -7.46 (br, 22H), 3.17 (t, 4H), 2.59 (t, 8H), 2.10
+( m ,4 H ) ,1 6 1 -1.26 (br, 44H), 0.89 -0.76 (br, 18H).
+Photovoltaic Cell Fabrication and Testing. All bulk-hetero-
+junction PV cells were prepared using the following devicefabrication procedure.
+13Glass/indium tin oxide (ITO) sub-
+strates [Sanyo, Japan (8 Ω/0)] were sequentially patterned
+lithographically, cleaned with detergent, ultrasonicated in acet-
+one and isopropyl alcohol, dried on a hot plate at 120 /C176C
+for 5 min, and treated with oxygen plasma for 5 min. Poly(3,4-
+ethylene-dioxythiophene):poly(styrene-sulfonate) (PEDOT:
+PSS, Baytron P-VP AI4083) was passed through a 0.45- μm
+filter prior to being deposited on ITO at a thickness of ca. 30 nm
+through spin-coating at 3000 rpm in air; the sample was then
+dried at 150 /C176C for 30 min inside a glovebox. A blend of 1-(3-
+methoxycarbonyl)propyl-1-phenyl-[6,6]-C 71(PC 71BM) and the
+polymer [3:1 (w/w), 7.5 mg mL-1ino-DCB] was stirred over-
+night in o-DCB, filtered through a 0.2- μm poly(tetrafluoroethy-
+lene) (PTFE) filter, and then spin-coated (500 -1000 rpm, 30 s)
+on top of the PEDOT:PSS layer. The device was completed by
+depositing a 30-nm-thick layer of Ca and a 100-nm-thick layer of
+Al at pressures of less than 10-6torr. The active area of the
+device was 4 mm2. Finally the cell was encapsulated using UV-
+curing glue (Nagase, Japan).
+3. Results and Discussion
+3.1. Synthesis of LBG Conjugated Polymers. Recently,
+we described the synthesis of poly(TPT) derivatives foruse as OPV materials.
+13,17In this present study, we
+adopted the donor/acceptor approach to develop LBGpolymers possessing various bandgap structures. The
+interactions between a strong electron donor (D) and a
+strong electron acceptor (A) lead to increased doublebond character between these units, thereby decreasingthe bandgap of polymers. Therefore, changing the elec-tron-withdrawing moieties allows further tuning of thepolymer’s optoelectronic properties. We used Pd(0)-cat-
+alyzed Stille coupling in chlorobenzene under microwaveheating to synthesize copolymers consisting of thiophene
+(1) and TPT moieties as electron-donating units and a
+variety of electron-accepting moieties (Scheme 1). Wefirst synthesized comonomers displaying a range of elec-tron-withdrawing abilities, namely, 5,8-dibromo-2,3-di-phenylquinoxaline ( Q),
+182,1,3-benzothiadiazole ( BT),
+3,6-bis(5-bromothiophen-2-yl)-2,5-bis(2-ethylhexyl)pyr-rolo[3,4- c]pyrrole-1,4-dione ( DPP),
+14,195,7-dibromo-2,3-
+diphenylthieno[3,4- b]pyrazine ( TP),204,9-bis(5-bromothio-
+phen-2-yl)-6,7-dihexyl[1,2,5]thiadiazolo[3,4- g]quinoxalines
+(TQT),21,22and 4,9-dibromo-6,7-dih exyl[1,2,5]thiadiazolo
+[3,4-g]quinoxalines ( TQ) according to previous reports18-22
+and used them to tune the bandgap of the polymers. Herein,
+we use the descriptor PTPTXXX to identify each of these
+TPT-based conjugated polymers, with the characters XXX
+denoting the electron-withdraw ing moiety. Figure 1 presents
+the1HN M Rs p e c t r ao f PTPTQ ,PTPTDPP ,a n d PTPTTQ .
+The peaks at δ7.6-8.2 ppm in Figure 1a represent the
+resonances of the protons of the Qunit. We assign the
+characteristic signals at δ7.50-7.00 ppm to the resonances
+of protons on the thiophene ring, phenylene ring, and protonson phenyl side groups of the TPT unit. The peak atδ2.55 ppm represents the methylene group attached to the
+phenyl group of the TPT unit. The peaks in the rangeδ1.60-0.88 ppm arise from the tetrahexyl substituents of
+the TPT unit. In the spectrum of PTPTDPP (Figure 1b), we
+assign the peaks at δ8.9, 4.1, and 1.9 ppm to the resonances of
+the protons of the thiophene, methylene, and methine groups,respectively, of the DPP unit. In the spectrum of PTPTTQ
+(Figure 1c), the peaks at δ9.1, 3.2, and 2.1 ppm are the
+resonances of the protons of the thiophene unit adjacent totheTQmoiety and that of the pendent methylene groups
+of the TQunit, respectively. We characterized the weight-
+average molecular weights ( M
+w) and polydispersity indexes
+(PDIs, Mw/Mn) using gel permeation chromatography (GPC)
+with THF as the eluent and polystyrenes as internal standards.All of the polymers were readily soluble in THF, except forPTPTTQT andPTPTTQ , which were only moderately
+soluble after ultrasonicati on at high temperature (70 /C176C).
+Table 1 lists the values of M
+wand PDI of our polymers.
+Each of these materials possessed good thermal stability
+[5% weight-loss temperature ( Td)>410 /C176C] as indicated by
+thermogravimetric analysis (T GA). When investigating the
+thermal behavior of these polym ers using differential scanning
+calorimetry (DSC), we observed no clear thermal transitionsin the temperature range from 40 to 300 /C176C.
+3.2. Optical Properties. We prepared high-quality
+films of PTPTQ ,PTPTBT ,PTPTDPP , and PTPTTP
+through spin-coating of the polymers from chloroform
+(18) Chen, C. T.; Wei, Y.; Lin, J. S.; Moturu, M. V. R. K.; Chao, W. S.;
+Tao, Y. T.; Chien, C. H. J. Am. Chem. Soc. 2006 , 128, 10992.
+(19) Horn, M.; Hepuzer, Y.; Yagci, Y.; Eran, B. B.; Harabagiu, U. C. V.;
+Pinteala, M.; Simionescu, B. C. Eur. Polym. J. 2002 , 38, 2197.
+(20) Shahid, M.; Ashraf, R. S.; Klemm, E.; Sensfuss, S. Macromolecules
+2006 , 39, 7844.
+(21) Kitamura, C.; Tanaka, S.; Yamashita, Y. Chem. Mater. 1996 ,8 ,
+570.
+(22) Uno, T.; Takagi, K.; Tomoeda, M. Chem. Pharm. Bull. 1980 , 28,
+1909.
+Article Chem. Mater., Vol. 21, No. 14, 2009 3265(CHCl 3), THF, or o-dichlorobenzene ( o-DCB) solution;
+although PTPTTQT andPTPTTQ are only moderately
+soluble in CHCl 3, they can be dissolved in o-DCB. There-
+fore, we used DCB as the solvent to obtain optical-quality
+films of each polymer for device characterization. Figure 2
+displays the UV -vis absorption features of the polymer
+films in the solid state, as well as that of P3HT forcomparison; Table 1 summarizes these spectroscopicdata. In the presence of stronger electron-withdrawinggroups, the bandgap ( E
+g) of the poly-(TPT) derivatives
+shifted from 1.8 to 1 eV gradually. Apart from PTPTQ
+andPTPTBT , the materials displayed typical D/A LBG
+polymer characteristics, namely, two absorption bands
+with maxima at visible and NIR regions arising from the
+absorbances of the TPT-rich (larger Egopt) and electron
+withdrawing group-rich (narrower Egopt) structures.
+The values of Egoptvalues determined from the onset
+of absorptions of PTPTQ ,PTPTBT ,PTPTDPP ,Table 1. Molecular Weights, OTFT Mobilities, and Optical and Redox Properties of Various Polymers
+Mw(PDI) Tda(/C176C) λmax RbEgopt(eV) HOMO (eV) LUMO (eV) μh(cm2V-1s-1) on/off
+P3HT 47 000 (2.45) 450 552 1.9 1.9 -5.07 -3.24 6.5 /C210-21.3/C2103
+PTPTQ 62 400 (1.52) 490 550 1.34 1.8 -5.30 -3.37 3.3 /C210-32.4/C2104
+PTPTBT 38 600 (1.74) 514 570 1.4 1.7 -5.3 -3.53 3.4 /C210-35.6/C2106
+PTPTDPP 51 900 (1.82) 414 706 1.29 1.4 -5.25 -3.60 2.7 /C210-31.8/C2104
+PTPTTP 32 400 (1.61) 440 510 1.22 1.2 -5.03 -3.63 1.1 /C210-31.9/C2103
+PTPTTQT 36 800 (2.02) 460 495 1.2 1.2 -5.12 -3.66 8.1 /C210-31.6/C2104
+PTPTTQ 23 300 (1.45) 460 490 0.77 1.0 -5.16 -3.67 1.9 /C210-34.6/C2103
+a5% weight loss.bAbsorption coefficient of the solid thin film at λmax(/C2105cm-1).
+Figure 1.1H NMR spectra of (a) PTPTQ, (b) PTPTDPP, and (c) PTPTTQ.
+3266 Chem. Mater., Vol. 21, No. 14, 2009 Yu et al.PTPTTP ,PTPTTQT , and PTPTTQ were 1.8, 1.7, 1.4,
+1.2, 1.2, and 1.0 eV, respectively. Relative to P3HT, astrong red shift in the absorption edge ;from 650 to
+1240 nm ;was obtained after introducing the TQgroup.
+The smaller values of E
+gof these copolymers, compared
+with those we reported previously, are due to intramole-cular charge transfer (ICT) between the thiophene moi-eties and the Q,BT,DPP,TP, and TQunits. The order of
+the acceptor strength ;Q<BT<DPP <TP<TQ;is
+in agreement with a decreasing trend in the values ofthe optical E
+gfor these alternative copolymers. A
+smaller value of Egshould improve light harvesting
+and, therefore, enhance the photocurrent of the devices.
+Generally, the amount of absorbed light depends notonly on the wavelength at the edge of the absorptionbut also on the intensity of the absorption. As indicatedin Figure 2, the thin films of PTPTQ (1.34 /C210
+5cm-1at
+λmax=ca. 550 nm), PTPTBT (1.40 /C2105cm-1atλmax=
+ca. 570 nm), and PTPTDPP (1.29 /C2105cm-1atλmax=
+ca. 706 nm) display high absorption coefficients (Table 1),
+comparable with that of P3HT film (1.9 /C2105cm-1at
+λmax=ca. 552 nm). The absorption coefficients at λmax
+for PTPTTP ,PTPTTQT , and PTPTTQ are all
+relatively low.
+3.3. Electrochemical Properties. We recorded cyclic
+voltammograms (CVs) using an Autolab PGSTAT302instrument operated at a scan rate of 50 mV s
+-1, while
+equipped with Pt electrodes and a Ag/Agþ(0.10 M of
+AgNO 3in MeCN) reference electrode in an anhydrous,
+N2-saturated solution of 0.1 M tetrabutylammonium
+perchlorate (Bu 4NClO 4) in MeCN. Table 1 and Figure 3
+summarize the CV data of our TPT-based copoly-mers. We calculated the HOMO energy level using theequation
+HOMO ¼-½E
+ox-E1=2ðferrocene Þþ4:8/C138V
+where Eoxis the onset oxidation potential vs SCE. We
+estimated the LUMO energy levels from the values of Ered
+by using the equation
+LUMO ¼-½Ered-E1=2ðferrocene Þþ4:8/C138VNote that because of the change of electrolyte for the CV
+measurements, the HOMO and LUMO energy levels of
+PTPTBT are slightly different from those reported pre-
+viously.13The LUMO energy level of PCBM has been
+reported to have values ranging between -3.7 and -4.3
+eV due to the uncertainties in measurement. In our hands,using the same procedures, we determined the LUMO andHOMO energy levels of PCBM to be -3.94 and -5.93 eV,
+respectively. The corresponding HOMO energy levels ofPTPTQ ,PTPTBT ,PTPTDPP ,PTPTTP ,PTPTTQT ,
+andPTPTTQ are-5.30, -5.30, -5.25, -5.03, -5.12, and
+-5.16 eV, respectively; their LUMO energy levels are -3.37,
+-3.53, -3.60, -3.63, -3.66, and -3.67 eV, respectively.
+From these values, the electrochemical bandgaps ( E
+gec)f o r
+each compound can be determined. The Egecvalues of our
+TPT-based copolymers are syst ematically larger than their
+values of Egopt. Figure 3b presents the resulting energy band
+diagram in relation to the relative energy levels of the
+acceptor (PC 71BM) used in this study and those of P3HT.
+According to band theory, the molecular highest occupiedband, which originates from the molecular orbital hybridi-zation of the energy levels of the donor and the accep-tor moieties, results in D -A systems exhibiting varius values
+ofE
+gand HOMO/LUMO energy levels.23Typically, the
+introduction of electron withdrawing groups reduces Egby
+lowering the LUMO energy levels, and the introduction of
+electron donating groups reduces Egby raising the HOMO
+Figure 2. Absorption spectra of PTPTs and P3HT films.
+Figure 3. (a) Cyclic voltammograms of TPT based copolymers. (b)
+Energy-level diagram showing the HOMO and LUMO energy levels ofPTPTs , P3HT, and PC
+71BM.
+(23) Roncali, J. Chem. Rev. 1997 , 97, 173.
+Article Chem. Mater., Vol. 21, No. 14, 2009 3267energy levels.24In this study, we found that the incorporat-
+ing of electron withdrawing groups not only raised the
+HOMO energy level but also lowered the LUMO becauseof its random copolymer characteristic. LUMO offsetsof the acceptor and donor must be sufficiently largeenough to guarantee energetically efficient charge transferand, therefore, devices exhibiting higher current output.Figure 3b reveals that the LUMO energy levels of ourpolymers are approximately 0.27 -0.57 eV higher than the
+LUMO energy level of PCBM; this range is a reasonable one
+for efficient exciton dissoci ation from polymers. Further-
+more, the open circuit voltage ( V
+oc) can be increased by
+increasing the difference between the HOMO energy levelsof the polymers and the LUMO energy level of PCBM.
+9In
+comparison with P3HT, the extra benefit observed fromlower HOMO levels associated with the PTPTQ ,PTPTBT ,
+andPTPTDPP is higher values of V
+ocin the fabricated
+devices.
+3.4. Determining Hole Mobility from Field Effect
+Transistor Characteristics. Transport properties are im-
+portant factors affecting OPV performance. To diminishphotocurrent loss through recombination, it is generallyacknowledged that a carrier mobility of greater than10
+-3cm2V-1s-1is essential for the donor material.16
+In this study, we determine the field effect carrier mobi-
+lities of our copolymers in thin film field effect transistors
+(FETs).17The source -drain current ( IDS) as a function
+of the source -drain voltage ( VDS) is measured at gate
+voltages ( VG) ranging from 0 to -40 V. Transistor
+behavior was observed when applying a negative VG,
+indicating that the fabricated FETs had p-channelcharacteristics. The field effect hole mobility ( μ) was
+estimated from the saturation regime current of I
+DS,
+using the equation
+ID¼ðW=2LÞC0μðVG-VTÞ2
+where Wis the channel width (1000 μm),Lis the
+channel length (10 μm),C0is the capacitance per unit
+area of the gate dielectric layer (SiO 2, 100 nm; C0=34.5
+nF cm-2), and VTis the threshold voltage. We calculated
+the hole mobilities of copolymers from the trans-port characteristics of the FETs by plotting I
+D1/2with
+respect to VG; Table 1 summarizes the results. Thecalculated hole mobilities of PTPTQ ,PTPTBT ,
+PTPTDPP ,PTPTTP ,PTPTTQT , and PTPTTQ are
+3.3/C210-3,3 . 4 /C210-3,2 . 7 /C210-3,1 . 1 /C210-3,8 . 1 /C210-3,
+and 1.9 /C210-3cm2V-1s-1, respectively. The mobility of
+P3HT is approximately 5.6 /C210-2cm2V-1s-1, and the
+on/off ratio is 1.3 /C2103under the same experimental
+conditions. Although the hole mobilities of our copoly-mers are not as high as that of P3HT, they are within thedesirable range for OPV applications. Their relatively lowmobilities may be due to the lack of regioregularity
+required for good polymer packing. The relatively low
+on/off current ratio of PTPTTP may have resulted from
+it high-lying HOMO energy level, and thus, ambientoxygen doping of the organic semiconductor leads to alarger off-current. Thus, we suspected that the lowHOMO energy levels of other polymers would diminishthe possibility of oxygen doping defects in ambient air,thereby providing for good stability.
+3.5. Photovoltaic Properties. We fabricated photovol-
+taic cells by spin-coating the blends from o-DCB solu-
+tions at various polymer-to-PCBM ratios. The PSCs,which had the layered configuration of glass/ITO/PED-OT:PSS/polymer:PCBM/Ca/Al, were fabricated usingestablished methods.
+13,17The layers of Ca (30 nm) and
+Al (100 nm) were thermally deposited followed byTable 2. Characteristic I-VParameters from Device Testing under
+Standard AM 1.5G Conditions
+Jsc(mA cm-2) Voc(V) FF η(%)c
+P3HTa9.9 0.64 0.62 3.9
+PTPTQb9 0.81 0.57 4.2
+PTPTBTb10.1 0.8 0.53 4.3
+PTPTDPPb10.3 0.75 0.54 4.2
+PTPTTPb1.94 0.51 0.41 0.40
+PTPTTQTb3.6 0.54 0.43 0.84
+PTPTTQb2.57 0.54 0.36 0.50
+aUsing PC 61BM (purchased from Nano-C) as the acceptor (P3HT:
+PC61BM=1:1, w/w).bUsing PC 71BM (purchased from Solenne) as the
+acceptor.cAverage value of PCE calculated from four pixels in the PSC
+device.
+Figure 4. (a) Current density -potential characteristics of TPT-based
+solar cell devices under illumination with AM 1.5G solar simulated light
+(100 mW/cm2). (b) The external quantum efficiency (EQE) spectra of
+devices fabricated with the PTPTs/ PC71BM system.
+(24) Ajayaghosh, A. Chem. Soc. Rev. 2003 , 32, 181.
+3268 Chem. Mater., Vol. 21, No. 14, 2009 Yu et al.encapsulation with a UV-curing glue. The I-Vcharacter-
+istics were measured in air. Th e optimal performance of these
+TPT-based devices occurred when using a 6.6 mg mL-1
+polymer solution in o-DCB, a spin-coating rate of
+800 rpm for 60 s, and a polymer-to-PCBM ratio of1:3 (w/w). All devices were tested without thermal anneal-ing. The thickness of the active layer in our cell was ca.90 nm; it could be controlled by changing both the spin-coating rate and the concentration of the active layersolution. Table 2 summarizes the output characteristics oftheTPT- and P3HT-based devices. The cell performance
+of our P3HT-based device is comparable with that re-
+ported previously when prepared from a 17 mg mL
+-1
+P3HT/PC 61BM (1:1, w/w) solution in DCB. Figure 4a
+displays the I-Vcharacteristics of representative cells
+prepared from various polymer blends with PC 71BM.
+The PTPTQ -,PTPTBT -, and PTPTDPP -based cells
+display the highest AM1.5G PCEs (>4.2%), which arereproducible (10% variation from five individual PSC
+devices). The overall PCEs are slightly higher than that of
+the corresponding P3HT device mainly due to the higherV
+ocof the PTPTQ and PTPTBT based devices by
+approximately 0.16 V, while that of the PTPTDPP device
+was higher by approximately 0.11 V. These higher valuesofV
+ocfor these copolymer devices are consistent with
+their lower HOMO energy levels (Figure 3b). While themost successful LBG OPV materials to date are copoly-
+mers featuring benzothiadiazole as the acceptor,
+12,13,15,25
+the performance of PTPTQ clearly represents among the
+highest reported efficiencies for known quinoxaline-based LBG polymers. When comparing the performanceof our PTPTDPP device with that described in a previous
+report,
+14our present device exhibits a superior value of
+Voc, but slightly lower values of Jscand FF. Figure 4b
+compares the external quantum efficiency (EQE) spectra
+of the devices fabricated using poly(TPT)/PC 71BM ma-
+terials. The spectral responses of the PTPTQ and
+PTPTBT devices reveal significant contributions of the
+EQE at wavelengths between 350 and 700 nm, with themaximum EQE being approximately 56% at 460 nm. ThePTPTDPP -based device however, exhibites even better
+spectral response in the range from 350 to 900 nm, with itsmaximum EQE being approximately 53%. Convolution
+of the spectral responses with the photon flux AM 1.5G
+spectra (100 mW cm
+-2) provides estimates for the values
+ofJscunder irradiation of the PTPTQ -,PTPTBT -, and
+PTPTDPP -based devices of 8.4, 8.8, and 9.3 mA cm-2,
+respectively. Because of a mismatch between the EQElight source and photon flux AM 1.5G, an approximately10% mismatch exists between the convolution and solarsimulator data. The PCEs of the PTPTTP -,PTPTTQT -,
+andPTPTTQT -based devices are significantly lower in
+comparison with those of the others, thereby accountingfor the remarkable decreases in current density and V
+oc.
+The low values of Vocfor the PTPTTP -,PTPTTQT -, and
+PTPTTQT-based devices can be attributed to their higherHOMO energy levels. The I-Vcharacteristics revealed agood correlation between the HOMO energy levels and
+the open circuit voltages ( V
+oc). This result highlights the
+importance of energy levels consideration when designing
+LBG polymers. In terms of absorption, high photocur-
+rents should be obtained from these polymers because oftheir NIR absorptions and better spectral matching withthe solar spectrum. As indicated in Figure 4b, the spectralresponse of the PTPTTQT -based device featured con-
+tributions from the EQE in the wavelength range between350 and 1100 nm, with the maximum EQE being approxi-mately 20% at 460 nm; it was less than 5% in the range
+from 700 to 1100 nm. One reason for the significantly
+lower spectral response is the lower absorption coefficientof these polymers. In addition to desirable absorption andHOMO/LUMO energy levels, the morphology of theblend film also plays an important role. Therefore, weused tapping mode atomic force microscopy (AFM) toinvestigate the surface morphologies of our blend films.As indicated in Figure S1 (Supporting Information),
+PTPTQ, PTPTBT , and PTPTDPP displayed relatively
+low levels of roughness (<0.8 nm) and no significantaggregation, whereas PTPTTP ,PTPTTQT , and
+PTPTTQ feature higher degrees of roughness and is-land-like aggregation. These observations suggest thatmorphological variations may be another reason for thedifferent device performances. Taken together, our re-sults suggest that LBG polymers must simultaneously
+possess high mobility and broad utility of sunlight. In
+addition, desirable HOMO/LUMO energy levels andoptimal morphologies of blend films are required forhigh-performance OPV materials.
+The most successful LBG OPV materials to date are
+copolymers featuring donor -acceptor as design concept,
+including carbazole, TPT, and thiophene based conju-gated polymers.
+13-15,25 -27These classes of LBG materi-
+als are capable of better harvesting the solar flux,
+featuring high hole mobilities (>10-3cm2V-1s-1) and
+potentially increasing Vocdue to their larger IP. Among
+them, PCPDTBT and poly[ N-900-hepta-decanyl-2,7-car-
+bazole- alt-5,5-(40,70-di-2-thienyl-20,10,30-benzothiadia-
+zole) ( PCDTBT ) represent the most efficient examples
+with thiophene and carbazole adopting this design con-cept.
+25,26When comparing the intrinsic properties of our
+PTPTBT with PCPDTBT andPCDTPT that are listed in
+previous literatures, the corresponding bandgaps ofPTPTBT ,PCPDTBT , and PCDTPT are 1.70, 1.45, and
+1.98 eV, respectively; their HOMO energy levels are -5.3,
+-5.3, and -5.5; and their field-effect hole mobilities are
+3.4/C210
+-3,2/C210-2,a n d1 /C210-3cm2V-1s-1. For the
+PCPDTBT based device, an initial efficiency of 3.2% was
+achieved26, and by morphology control using a higher
+boiling point solvent (1,8-octanedithiol) as additive, the
+PCE of the device reached 5.5%, with a Jscof 16.2 mA/
+cm2,aVocof 0.62 V, and a FF of 0.55.15In the initial
+(25) Blouin, N.; Michaud, A.; Leclerc, M. Adv. Mater. 2007 , 19, 2595.(26) M::uhlbacher, D.; Scharber, M.; Morana, M.; Zhu, Z.; Waller, D.;
+Gaudiana, R.; Brabec, C. Adv. Mater. 2006 , 18, 2884.
+(27) Park, S. H.; Roy1, A.; Beaupr /C19e, S.; Cho, S.; Coates, N.; Moon, J. S.;
+Moses, D.; Leclerc, M.; Lee, K.; Heeger, A. J Nature Photonics
+2009 , 3, 297.
+Article Chem. Mater., Vol. 21, No. 14, 2009 3269report of the PCDTBT , Leclerc and colleagues demon-
+strated a device PCE of 3.6%.25A combination of optical
+spacer and morphology controlled protocols, PCE up to
+6.1% with a Jscof 10.6 mA/cm2,aVocof 0.88 V, and a FF
+of 0.66 for PCDTBT , was obtained.27In comparison with
+PCPDTBT -,PCDTPT -, and PTPTBT -based devices,
+PCPDTBT shows significant enhanced photocurrent
+due to its lower bandgap property. Higher mobility ofPCPDTBT allows a thicker active layer (110 nm) to
+harvest more solar spectrum. (Optimal film thicknessesof PCPTPT and PTPTBT in their devices are around
+90 nm.) PCDTBT device shows better V
+ocdue to its
+deeper HOMO level and exhibits the best performanceof the OPV system studied to date. Taken together, fornew synthesized conjugated polymers, the ability to con-trol the morphology and device engineering is critical tofurther optimizing its efficiency.
+4. Conclusion
+We have synthesized soluble TPT-based copoly-
+mers through Stille coupling polymerization. The electro-nic, electrochemical, and optoelectronic properties variedsignificantly with respect to the electron-withdrawingability and backbone planarity of the D -A copolymers.We observed reductions in E
+gupon increasing
+the electron withdrawing strength of the acceptor moi-eties via strong orbital interactions. The copolymers
+exhibited a wide range of optical band gaps (1 -1.8 eV)
+upon varying the nature of the acceptor units. Thefield-effect mobility of holes ranged from 1.1 /C210
+-3
+cm2V-1s-1inPTPTTP to 8.1 /C210-3cm2V-1s-1in
+PTPTTQT . PCEs of higher than 4.2% for photovoltaic
+cells fabricated from PTPTQ ,PTPTBT , and PTPTDPP
+blended with PC 71BM are obtained. It is evident that the
+electronic and optical properties of TPT-based D/A
+copolymers can be manipulated readily through varia-
+tion of the acceptor strength. Our results demonstratethat designing materials with balance in the propertiesof bandgap, the absorption coefficient of the absorp-tion band, and the HOMO/LUMO energy levels is aplausible pathway toward high-performance OPV appli-cation.
+Acknowledgment. We thank the Ministry of Economic
+Affairs, Taiwan, for financial support.
+Supporting Information Available: AFM images (PDF). This
+material is available free of charge via the Internet at http://
+pubs.acs.org.

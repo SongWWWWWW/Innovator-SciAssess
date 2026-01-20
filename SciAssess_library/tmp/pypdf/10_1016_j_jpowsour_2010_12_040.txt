@@ -1,0 +1,607 @@
+Journal of Power Sources 196 (2011) 3623–3632
+Contents lists available at ScienceDirect
+Journal of Power Sources
+journal homepage: www.elsevier.com/locate/jpowsour
+Lithium bis(ﬂuorosulfonyl)imide (LiFSI) as conducting salt for nonaqueous liquid
+electrolytes for lithium-ion batteries: Physicochemical and electrochemicalproperties
+Hong-Bo Hana, Si-Si Zhoub, Dai-Jun Zhanga,d, Shao-Wei Fenga, Li-Fei Lib, Kai Liua,
+Wen-Fang Fenga, Jin Niea,∗, Hong Lib, Xue-Jie Huangb,∗, Michel Armandc,∗∗, Zhi-Bin Zhoua,∗
+aSchool of Chemistry and Chemical Engineering, Huazhong University of Science and Technology, 1037 Luoyu Road, Wuhan 430074, PR China
+bInstitute of Physics, Chinese Academy of Sciences, 3rd South Street, Zhongguancun, Beijing 100080, PR China
+cLaboratoire de Réactivité et de Chimie des Solides (LRCS), CNRS 6007, UPJV, 33 rue St. Leu, 80039 Amiens, France
+dSuzhou Fluolyte Co., Ltd, Yangtze River International Chemical Industrial Park, 7 Guangdong Road, 215634, Zhangjiagang, PR China
+article info
+Article history:
+Received 15 November 2010Accepted 10 December 2010Available online 21 December 2010
+Keywords:Lithium bis(ﬂuorosulfonyl)imideNonaqueous electrolytesAluminum corrosionLithium-ion batteriesabstract
+Lithium bis(ﬂuorosulfonyl)imide (LiFSI) has been studied as conducting salt for lithium-ion batteries,
+in terms of the physicochemical and electrochemical properties of the neat LiFSI salt and its non-aqueous liquid electrolytes. Our pure LiFSI salt shows a melting point at 145
+◦C, and is thermally
+stable up to 200◦C. It exhibits far superior stability towards hydrolysis than LiPF 6. Among the various
+lithium salts studied at the concentration of 1.0 M (= mol dm−3) in a mixture of ethylene carbon-
+ate (EC)/ethyl methyl carbonate (EMC) (3:7, v/v), LiFSI shows the highest conductivity in the orderof LiFSI > LiPF
+6> Li[N(SO 2CF3)2] (LiTFSI) > LiClO 4> LiBF 4. The stability of Al in the high potential region
+(3.0–5.0 V vs. Li+/Li) has been conﬁrmed for high purity LiFSI-based electrolytes using cyclic voltamme-
+try, SEM morphology, and chronoamperometry, whereas Al corrosion indeed occurs in the LiFSI-basedelectrolytes tainted with trace amounts of LiCl (50 ppm). With high purity, LiFSI outperforms LiPF
+6in
+both Li/LiCoO 2and graphite/LiCoO 2cells.
+© 2010 Elsevier B.V. All rights reserved.
+1. Introduction
+Lithium hexaﬂuorophosphate (LiPF 6) is used almost exclusively
+as conducting salt for state-of-the-art lithium-ion (Li-ion) batter-ies[1]. This is mainly attributed to the fact that the solutions
+of LiPF
+6in dipolar aprotic organic solvents, mainly including ali-
+cyclic carbonates (e.g., ethylene- and propylene-carbonate) andlinear carbonates (e.g., dimethyl-, diethyl-, and ethyl-methyl-carbonate), or their mixtures, show high ionic conductivities, goodelectrochemical stability without aluminum (Al) current collectorcorrosion, though its thermal stability becomes problematic above55
+◦C[1]. At relatively high temperatures, LiPF 6is thermally insta-
+ble and decomposes to produce pentaﬂuorophosphorane (PF 5)
+through LiPF 6(s)⇒LiF (s) + PF 5(g)[3–5] , which in turn reacts with
+solvents to generate highly toxic substances [2], or initiates poly-
+merization of solvents [6–8] . Besides the thermal instability, LiPF 6
+∗Corresponding authors. Tel.: +86 27 87 55 94 27; fax: +86 27 87 54 36 32.
+∗∗Corresponding author.
+E-mail addresses: niejin@mail.hust.edu.cn (J. Nie), xjhuang@aphy.iphy.ac.cn (X.-
+J. Huang), michel.armand@u-picardie.fr (M. Armand), zb-zhou@mail.hust.edu.cn
+(Z.-B. Zhou).is extremely moisture sensitive [7–11] . In the carbonate-based
+dipolar aprotic solvents, the poorly solvated PF 6−anion is highly
+reactive towards even weak nucleophiles; trace amounts of water(or alcohols) produce HF [7–11] , which has detrimental effects on
+battery performances and safety. Therefore, new lithium salts withimproved properties are highly desired to improve safety and life-time, especially for large batteries in the automotive industry.
+Over the past two decades, great efforts have been made
+to develop new lithium salts with improved chemical and/orelectrochemical properties. Thus far, numerous weakly coordinat-ing anions have been proposed as possible anion counterpartsof lithium salts for Li-ion batteries, such as those containingnitrogen [12–14] , phosphorus [15–20] , carbon [21], or boron
+[22–32] as central atom, large cluster-based anions [33], and
+aromatic heterocyclics [34,35] . Among these candidates, three
+of them, lithium bis(triﬂuoromethanesulfonly) Li[N(SO
+2CF3)2]
+(LiTFSI) initially suggested by Armand and Kadiri [12] then
+commercialized by 3 M®[13], lithium tris(pentaﬂuoroethyl)-
+triﬂuorophosphate Li[(C 2F5)3PF3] (LiFAP) from Merck®[18,19] , and
+lithium bis(oxalato)borate, Li[B(C 2O4)2] (LiBOB) from Chemetall®
+[25], Xu and Angell [26–28] , have been extensively studied in the
+hope of ﬁnding highly potential replacements for LiPF 6. Neverthe-
+less, none of them as a single salt is superior to LiPF 6when one
+0378-7753/$ – see front matter © 2010 Elsevier B.V. All rights reserved.
+doi:10.1016/j.jpowsour.2010.12.040
+3624 H.-B. Han et al. / Journal of Power Sources 196 (2011) 3623–3632
+considers the overall performances for Li-ion batteries, because
+LiTFSI is corrosive towards Al current collector [13], LiBOB is not
+enough soluble in carbonate solvents [1,28] , and the heavily ﬂuori-
+nated LiFAP may be too expensive and would lead to huge amountsof HF in case of battery ﬁre.
+Very recently, there has been a growing interest in lithium
+bis(ﬂuorosulfonyl)imide Li[N(SO
+2F)2] (LiFSI) as conducting salt and
+its ionic liquids as non-ﬂammable solvents for Li (or Li-ion) batter-ies[36–48] , after the recognition that pure ionic liquid electrolytes
+based on the FSI
+−anion, without any additives other than a lithium
+salt, are not only compatible with Li metal electrode [36] but
+also with graphitized carbon electrode for Li-ion batteries [37–39] ,
+which was not previously seen with ILs based on other anions. LiFSIwas ﬁrst claimed as conducting salt with good anticorrosive prop-erties for Li-ion batteries in 1995 [49]; however, little attention was
+paid to it until recently [50,51] , presumably due to the fact that it is
+rather difﬁcult to prepare this salt with high purity in an unspecial-ized laboratory [52]. Very recently, various effective preparations
+for LiFSI and its derivatives have been reported by two groups[53–56] , and considerable interest in this salt and its ionic liquids
+has been revived. While much work has been focused on under-standing and designing its ionic liquids and gel electrolytes for Li(or Li-ion) batteries [36–47,51,52] , little attention has been paid
+on studying the physicochemical and electrochemical properties ofLiFSI itself, such as phase and thermal behavior, stability towardshydrolysis, and ionic transport behavior, which are fundamentallycrucial for evaluating its applicability for electrolytes.
+Since Al foil currently serves as a cathode current collector in
+today’s commercial Li-ion batteries, it is a prerequisite that anysalt of lithium for Li-ion batteries must be noncorrosive towardsAl[13]. Although LiFSI has been appreciated as conducting salt
+for Li-ion batteries for long times [49], little work has been done
+on its corrosive property towards Al. Only very recently, it hasbeen reported that LiFSI exhibited a corrosive potential as low as3.3 V vs. Li
++/Li towards Al [48], which we suspected was caused by
+the presence of chloride (Cl−) impurities in LiFSI arising from the
+preparative processes, but without further experimental conﬁrma-tion.
+In the present study, we wish to report on the study of the
+key physicochemical properties (phase transition, thermal stabil-ity, pyrolysis behavior, and stability towards hydrolysis) of the neatLiFSI salt, and the important physicochemical and electrochemi-cal properties of its nonaqueous carbonate-based electrolytes (i.e.,ionic conductivity and ion transport behavior, Al corrosion behav-ior, and performances of Li/LiCoO
+2and graphite/LiCoO 2cells) for
+Li-ion batteries. In particular, the behavior of Al in the LiFSI-basedelectrolytes with high purity (Cl
+−and HF < 1 ppm, H 2O < 30 ppm),
+and the impact of Cl−impurities on Al corrosion in the LiFSI-based
+electrolytes were systematically investigated by cyclic voltam-metry, SEM morphology, and chronoamperometry. Some of theproperties of LiFSI were comparatively studied with those of thefour typical salts, LiPF
+6, LiTFSI, LiClO 4, and LiBF 4.
+2. Experimental
+2.1. General remarks
+All the procedures related to the preparation of hygroscopic
+lithium salt, nonaqueous electrolyte solutions, electrochemicalmeasurements, and cell assembly were carried out in an argon-ﬁlled glove box (Mikrouna, H
+2O and O 2< 1 ppm).
+The following chemicals or materials were received as gratis,
+or purchased from various battery material makers: LiPF 6,
+LiBF 4, LiClO 4,C H 3CN, dimethylcarbonate (DMC), ethylene car-
+bonate (EC), and ethyl methyl carbonate (EMC) (battery grade,H2O < 20 ppm, Zhangjiagang Guotai-Huarong, China); lithium
+bis(triﬂuoromethane-sulfonyl)imide (LiTFSI, battery grade, Rho-dia); bromothymol blue and tetra- n-butylammonium hydroxide
+in SeccoSolv
+®methanol (Alfa Aesar); anhydrous LiCl (99.9%, Alfa
+Aesar); Li foil and Li wire (China Energy Lithium Corp., Ltd.); stan-dard graphite anode and LiCoO
+2cathode (Wuhan Lixun Power
+Corp., Ltd.); Al foil (99.99%, 0.5 mm thick, ATL, China); microporouspolymeric separator (Celgard 2325). Toluene was distilled over Naprior to use.
+Instrumental techniques used for characterizing LiFSI were as
+follows:
+19F (376.05 MHz) NMR spectra were recorded on a Bruker
+AV400 spectrometer, and acetone-d 6was used as solvent. Chemi-
+cal shift values are reported in ppm relative to external reference(CCl
+3F). Element analyses (N and S) were performed on an Elemen-
+tar Vario Micro Cube elemental analyzer. The content of impuritiesof F
+−and Cl−present in the prepared LiFSI salt was measured by ion
+chromatography (DIONEX ICS-1000, AS9-HC column). The level ofHF remaining in the prepared LiFSI salt was estimated using a non-aqueous acid–base titration technique with bromothymol blue asindicator and tetra- n-butylammonium hydroxide in methanol as
+titrating reagent [18]. The water content in the prepared LiFSI salt
+was determined by Karl–Fischer titration (Metrohm KF 831).
+The thermal behavior of LiFSI was measured on a
+combined system consisting of differential scanningcalorimetry–thermogravimetry–mass spectrometry (DSC-TG-MS) (a NETSCH STA 449C instrument combined with NETSCH403C Aeolos II quadrupole mass spectrometer). The samples weresealed in an Al crucible in a glove box, through which a pinholewas punched to allow gas escape for MS detection. Argon ﬂow waspurged for 1/2 h to remove the residual air in the test chamberbefore the DSC-TG-MS test. The test temperature increased from 30to 500
+◦C at a rate of 10◦Cm i n−1under argon ﬂow. Synchronically,
+the gaseous products formed during the pyrolysis were monitoredby the on-line mass spectrometer. The temperature in the gasinlet system (transfer line and the furnace) was set at 300
+◦C. The
+system pressure was 2 ×10−5mbar.
+The phase behavior of nonaqueous electrolytes was measured
+on a NETZSCH 200F3 DSC instrument. The samples were hermeti-cally sealed in an Al pan in a glove box, and then heated and cooledat a rate of 10
+◦Cm i n−1in the temperature range of −150◦Ct o2 5◦C
+under nitrogen ﬂow.
+The viscosity ( /DC1) of nonaqueous electrolyte solutions was mea-
+sured on a programmable viscometer (Brookﬁeld, DV-III+) at 25◦C
+in a homemade dry chamber (H 2O < 10 ppm), and the tempera-
+ture was accurately controlled to within ±0.1◦C using a Brookﬁeld
+TC-502 oil bath.
+The surface morphology of Al electrode was examined by SEM
+(Hitachi, S-570).
+The size of anion counterpart of lithium salt used in the present
+work was approximately estimated from its van der Waals volume.Computation was performed using the HyperChem Professional 7program package [57]. The geometry for each anion was fully opti-
+mized at the level of HF/6-31G (d). The van der Waals volume basedon the optimized geometry was calculated, using the van der Waalsradii of atoms adopted by Ue [58].
+2.2. Preparation
+Lithium bis(ﬂuorosulfonyl)imide (LiFSI) was synthesized by a
+metathesis reaction between KFSI and LiBF
+4in DMC in nearly quan-
+titative yield, similar to the preparation of its analogue, lithium(ﬂuorosulfonyl)(pentaﬂuoroethanesulfonyl)imide (LiFPFSI) [56].
+Brieﬂy, bis(ﬂuorosulfonyl)imide (HN(SO
+2F)2) was obtained by ﬂuo-
+rination of bis(chlorosulfonyl)imide (HN(SO 2Cl)2) with SbF 3, which
+was converted to LiFSI by sequentially neutralization with K 2CO3
+in CH 3CN, and exchanged with LiBF 4in DMC. The highly pure,
+H.-B. Han et al. / Journal of Power Sources 196 (2011) 3623–3632 3625
+solvent-free LiFSI was obtained as white, ﬂowing powder after
+recrystallization from DMC/toluene.
+In an argon-ﬁlled glove box (H 2O and O 2< 1 ppm), the elec-
+trolyte solutions were prepared by dissolving the requisite amountof lithium salt in a mixture of EC/EMC (3:7, v/v) in a PFA ﬂask. Thewater content in the resulting electrolyte solutions was less than30 ppm, determined by Karl–Fischer titration method.
+2.3. Hydrolysis
+The stability of LiFSI towards hydrolysis was comparatively
+studied with that of LiPF
+6under controlled conditions. Brieﬂy,
+about 0.3% of water was added to the PFA ﬂask containing 1.0 MLiFSI and LiPF
+6in a mixture of EC/EMC (3:7, v/v) at room tem-
+perature (Glassware must be excluded because of the corrosionnature of HF towards glass), and the PFA ﬂask was well sealedand stored in a dry chamber (H
+2O < 5 ppm) prior to test. The extent
+of hydrolysis was monitored by measuring the water content andHF level in the solutions at predetermined time intervals. Thewater content was determined by Karl Fischer titration, while theHF level was estimated using a nonaqueous acid–base titrationtechnique, as described in literature [18]. Each of the reported
+values for the water content of HF level is the average of threemeasurements.
+2.4. Electrochemical measurements
+The ionic conductivities ( /ESC) of electrolyte solutions were mea-
+sured in a sealed platinum-black disk conductivity cell (cellconstant: 9.96 cm
+−1) using ac impedance technique. The ac
+impedance spectra were recorded on an Autolab PGSTAT302Nimpedance analyzer (Eco Chemie, Netherlands) in the frequencyrange from 10
+−2to 106Hz. The cell was calibrated with 0.1 M
+(= mol dm−3) KCl aqueous solution. The temperature of the cell was
+accurately controlled to within ±0.1◦C using a JULABO F12 oil bath.
+Cyclic voltammetry and chronoamperometry were per-
+formed on an Autolab PGSTAT302N electrochemical workstation(Eco Chemie, Netherland) using a three-electrode cell. Al foil(area = 0.30 cm
+2) was used as working electrode, and Li metal
+served as both counter and reference electrodes in all the mea-surements. The cyclic voltammograms were measured betweenthe open circuit potential (OCP) and 5.0 V vs. Li
++/Li at a scan rate of
+1.0 mV s−1, and the chronoamperometric proﬁle was recorded at a
+constant polarization potential of 4.2 V vs. Li+/Li.
+2.5. Evaluation of Li and Li-ion cell
+2032 coin-type stainless steel Li cells (Li/LiCoO 2) and Li-ion
+cells (graphite anode/LiCoO 2cathode) were assembled using the
+corresponding electrodes, a microporous polymeric separator, and1.0 M lithium salt in a mixture of EC/EMC (3:7, v/v) as electrolytes,respectively. The capacity of Li-ion cell was limited by the cathode,and its speciﬁc capacity was calculated according to the cathodematerials. The performances of the cells were evaluated using acharge–discharge apparatus (Land, CT2001A) in a temperature-controlled dry room (25 ±2
+◦C). All the cells were charged at a
+constant current (CC)–constant voltage (CV) mode, and dischargedat a constant current (CC) mode between 2.75 and 4.2 V. All the cellswere allowed to rest for 20 min in every charge/discharge cycle.
+For rate capability test, the cells were subjected to three
+charge–discharge cycles at a rate of 0.2/0.2 C (1 C corresponding to1.5 mA) for conditioning, and then discharged at 1 C, 1.5 C, and 2 Crates after being charged at a rate of 0.5 C. For cycling test, freshlyprepared cells, after conditioning for three cycles at 0.2/0.2 C rate,were cycled at 0.5/0.2 C charge/discharge rate for 50 cycles.Table 1
+The characterization data of physicochemical properties for the neat lithiumbis(ﬂuorosulfonyl)imide (LiFSI) salt.
+19F NMR (ppm) 51.5
+Appearance White powderMelting point (
+◦C)a135 (taken at onset), 145 (taken at peak)
+Decomposition temperature
+(◦C)b200 (without mass loss), 312 (taken at 5%mass loss), 340 (taken at onset)
+Elemental analysis (%) Calculated (found): N, 7.49 (7.56); S, 34.28
+(34.69)
+Water content (ppm) 80Impurities (ppm) Cl
+−(2.4); F−(0.5); HF (0.1)
+aMeasured by DSC.
+bMeasured by TGA.
+3. Results and discussion
+3.1. Preparation and physicochemical properties of LiFSI
+LiFSI was prepared in nearly quantitative yield by a metathesis
+reaction between high purity KFSI and LiBF 4in DMC. The solvent-
+free LiFSI as white powder was obtained by recrystallisation fromDMC upon addition of toluene, followed by vacuum drying at 50
+◦C.
+The chemical structure and composition of the prepared LiFSI
+salt was conﬁrmed by19F NMR, elemental analysis. The character-
+ization data for the prepared LiFSI salt, and several kinds of traceamounts of impurities (F
+−,C l−, HF, and H 2O) are summarized in
+Table 1 . Especially, the content of impurities of F−,C l−and HF occur-
+ring in the resulting LiFSI salt are lower than 0.5, 3, and 0.1 ppm,respectively, showing that the FSI
+−anion is chemically stable and
+did not undergo decomposition or hydrolysis during the prepa-ration processes. The superior stability of FSI
+−anion was further
+demonstrated by hydrolysis test (see Section 3.2). As seen in Table 1 ,
+the purity of LiFSI prepared in this study is acceptable for electrolyteuse.
+The phase transition, thermal stability and pyrolysis behavior
+of the neat LiFSI salt was investigated by DSC-TG-MS under argonﬂow. The data for the melting point ( T
+m) and decomposition tem-
+perature ( Td) of LiFSI are presented in Table 1 .Fig. 1 displays the
+DSC-TG-MS proﬁles of LiFSI. It shows a melting point at 145◦Ca s
+a sharp endothermic peak with an onset at 135◦C(Fig. 1 a), both
+of which are obviously higher than the respective reported valuesof 132 [48] and 124–128
+◦C[54], indicating that LiFSI prepared in
+this study is of high purity. It is thermally stable up to 200◦C with-
+out mass loss on TGA ( Fig. 1 b) and detectable gaseous products
+on on-line MS ( Fig. 1 c). However, LiFSI starts to decompose above
+200◦C, but shows only ≈3% mass loss from 200 to 300◦C, during
+which SO 2(m/e= 64) is being detected as main gaseous products on
+on-line MS. The rate of decomposition becomes rapid from about330
+◦C, as evidenced by the two consecutive exothermic peaks on
+the DSC trace. The radicals for SO 2(m/e= 64) and NO 2(m/e= 46)
+are instantaneously detected as main signals by on-line MS above300
+◦C(Fig. 1 c). The weight percentage of the residual is about 31%,
+which remains nearly constant to 520◦C, the end of pyrolysis test.
+It is unlikely to be a singly pure LiF solid, as the weight percentageof the residual (31%) on TGA obviously deviates from the stoichio-metric ratio of LiF/LiFSI, and needs to be identiﬁed in future. Allabove results clearly indicate that the thermal stability of LiFSI isobviously higher than that for LiPF
+6(107◦C[5]) measured under
+similar conditions.
+3.2. Hydrolysis
+In order to test the stability of FSI−anion towards hydrolysis in
+dipolar aprotic solvents, about 0.3% water was added to solutions of1.0 M LiFSI in a mixture of EC/EMC (3:7, v/v) at room temperature.For comparison, a solution of 1.0 M LiPF
+6in a mixture of EC/EMC
+3626 H.-B. Han et al. / Journal of Power Sources 196 (2011) 3623–3632
+Fig. 1. DSC-TG-MS traces of the neat lithium bis(ﬂuorosulfonyl)imide (LiFSI) salt.
+(3:7, v/v) was comparatively evaluated under the same conditions.
+Fig. 2 shows the time dependence of the water content and HF level
+in these two solutions, and Fig. 3 displays19F NMR spectra of these
+two solutions after the hydrolysis test. As seen in Fig. 2 , both the
+water content and HF level in the LiFSI-based solutions remainsalmost constant over the whole period of evaluation (22 days). Itis worthwhile noting that the HF level estimated from acid–basetitration remains at an extremely low level (H
++< 20 ppm) at the end
+of the hydrolysis test (at day 22), suggesting that the FSI−anion does
+not hydrolyze during the hydrolysis test. Fig. 3 a shows19FN M R
+spectrum of the LiFSI-based solutions at the end of the hydrolysis
+Fig. 2. Time dependence of the water content and HF level in the 1.0 M LiFSI and
+LiPF 6in a mixture of EC/EMC (3:7, v/v) after addition of 0.3% water.
+Fig. 3.19F NMR spectra of the electrolyte solutions after hydrolysis tests. (a) 1.0 M
+LiFSI in a mixture of EC/EMC (3:7, v/v) + 0.3% water at day 22. (b) 1.0 M LiPF 6in a
+mixture of EC/EMC (3:7, v/v) + 0.3% water at day 9.
+test (at day 22). There is only a single peak at the chemical shift
+value of ıF= 51.3 ppm (i.e., F-SO 2- group of FSI−) observed without
+any other signals. All these results clearly indicate that the FSI−
+anion has a superior stability towards hydrolysis.
+By contrast, in the LiPF 6-based solutions ( Fig. 2 ), the water con-
+tent decreases while the HF level increases rapidly in the ﬁrsttwo days, and the added water has almost been completely con-sumed at day 9. This is essentially caused by the high reactivity ofPF
+6−towards H 2O[10,11] .Fig. 3 b displays19F NMR spectra of the
+LiPF 6-based solutions at the end of the hydrolysis test (day 9). As
+seen in Fig. 3 b, while the typical doublet for PF 6−at the chemical
+shift value of ıF= 72.8 ppm ( JF–P= 707 Hz) is observed, the signals
+for its hydrolysis products are also detected (i.e., at the respec-tive chemical shift values of ı
+F= 75.8 ppm (doublet, JF–P= 908 Hz)
+for PO 3F2−,ıF= 84.4 ppm (doublet, JF–P= 955 Hz) for PO 2FO2−, and
+ıF= 153.2 ppm (broad) for HF). The characterization data for the
+hydrolysis products of PF 6−are consistent with the reported results
+for LiPF 6in propylene carbonate (PC)-DMC-H 2O system [11].
+3.3. Physicochemical properties of nonaqueous electrolyte
+solutions
+For better understanding ionic conduction and transport behav-
+ior of LiFSI in nonaqueous electrolytes, its electrolyte solutions werecomparatively studied with those of the four typical salts, LiPF
+6,
+LiTFSI, LiClO 4, and LiBF 4, at the concentration of 1.0 M in a mix-
+ture of EC/EMC (3:7, v/v), in terms of their speciﬁc conductivities,viscosities, and glass transitions. The data of speciﬁc conductivi-ties and viscosities at 25
+◦C, and glass transition temperatures ( Tg)
+H.-B. Han et al. / Journal of Power Sources 196 (2011) 3623–3632 3627
+Table 2
+Viscosity, ionic conductivity, glass transition temperatures, van der Waals volume of anions, and the parameters for VTF function of 1.0 M lithium sa lt in EC/EMC (3:7, v/v).
+Salt /DC1a(cP) /ESCb(mS cm−1) Vac(Å3) Tgd(K) /ESC(T)=A√
+Te−B/(T−T0)
+T0(K) A(S m−1K1/2) B(K)
+LiFSI 2.96 9.73 95 170 145 2.69 423
+LiPF 6 3.00 9.33 69 193 153 2.86 418
+LiTFSI 3.40 7.57 147 156 151 2.10 408LiClO
+4 2.77 6.26 55 152 137 2.54 509
+LiBF 4 2.23 3.72 49 154 127 1.55 543
+aViscosity at 25◦C.
+bIonic conductivity at 25◦C.
+cvan der Waals volume of anions estimated using the Hyperchem software.
+dGlass transition temperature by DSC.
+measured by DSC for all these electrolyte solutions are presented in
+Table 2 . In addition, to see a possible correlation between the anion
+sizes of lithium salts and ionic conductivities, the values for theanion sizes are also included in Table 2 , which were approximately
+estimated from their van der Waals volumes using the Hyperchem
+®
+software (see Section 2). It has been illustrated by Ue et al. [58] that
+the van der Waals volume is an acceptable measure to estimate ionsize.
+Fig. 4 compares Arrhenius plots of the electrolytes containing
+various lithium salts (1.0 M) in a mixture of EC/EMC (3:7, v/v) in thetemperature range of −20 to 60
+◦C. The speciﬁc conductivities gen-
+erally decrease in the order of LiFSI > LiPF 6> LiTFSI > LiClO 4> LiBF 4
+in the measured temperature range. This trend in conductivitywould be a combinational result of several competing factors thataffect the conductivity including the degree of ionic association,viscosity, and anion size. A high degree of salt dissociation is favor-able for enhancing the concentration of mobile ions, thus improvingconductivity, whereas a high viscosity, and/or large anion sizewould impede ion transport, thus causing low conductivity. Amongthese ﬁve salts studied, LiFSI shows the highest conductivity, whichis essentially attributed to its higher dissociation, a relatively lowviscosity of its solutions, and a medium-range size for FSI
+−(Table 2 ).
+LiPF 6shows a little lower conductivity than LiFSI, though the size of
+PF6−(69˚A3) is smaller than that of FSI−(95˚A3), and the viscosity of
+electrolytes for LiPF 6is comparable with that for LiFSI (i.e., 3.00 cP
+(LiPF 6) vs. 2.96 cP (LiFSI) at 25◦C) (Table 2 ). This may be explained
+by a higher degree of ionic association (or ion-pairing) for LiPF 6,
+which predominates over the anion size and viscosity in determin-ing the conductivity. The impact of degree of ionic association onthe conductivity is more signiﬁcant for the two remaining salts,LiClO
+4and LiBF 4, both of which are much less conductive ( Table 2
+Fig. 4. Arrhenius plots of speciﬁc conductivity of 1.0 M LiFSI, LiPF 6, LiTFSI, LiClO 4,
+and LiBF 4in a mixture of EC/EMC (3:7, v/v).and Fig. 4 ). Although the solutions of both LiClO 4and LiBF 4have
+the lowest viscosities and smallest anion sizes ( Table 2 ), they have
+the lowest transport kinetics of the series. It seems that a higherdegree of ionic association for the latter plays a predominant rolein determining the conductivity [59]. LiTFSI shows a lower con-
+ductivity than LiPF
+6(Table 2 and Fig. 4 ), though the association
+constant for LiTFSI is lower than that for LiPF 6[59]. This would be
+the consequence of higher viscosities for the LiTFSI-based solutionsand a larger anion size (see Table 2 ) for the TFSI
+−anion, which pre-
+vails over its better dissociation. From all above results, we couldconclude that (1) among all the lithium salts reported in literature,LiFSI is one of the most dissociated salts in organic carbonate sol-vents, as indicated by its highest conductivities in the present study,and would also be a good model to guide designing new salts withhigh conductivity in future; and (2) in search of highly conductivelithium salts used for Li-ion batteries, more attention should bepaid to the weakly coordinating anion with a medium-range size,while large anions, despite their weakly coordinating nature, wouldcause a highly viscous electrolyte solutions, thus low conductivitylike [(C
+2F5)3PF3]−(FAP−)[18].
+As seen in Fig. 4 , the temperature dependence of speciﬁc con-
+ductivities in Arrhenius coordinates for all the electrolytes displaysa nonlinear proﬁle in the measured temperature range of −20 to
+60
+◦C, which is also observed in nonaqueous electrolytes in high
+concentration regions [60–62] . Therefore, we correlate the spe-
+ciﬁc conductivities of these electrolyte solutions with the empiricalVogel–Tammann–Fulcher (VTF) equation [63], Eq. (1):
+/ESC(T)=A
+√
+Te−B/(T−T0)(1)
+wherein Aand Bare constants, of which the former is a pre-
+exponential factor proportional to T−1/2, and Bis related to the
+critical free volume for ion transport. T0is the ideal glass transi-
+tion temperature, at which the conﬁgurational entropy of the liquidvanishes [64] or the temperature at which the free volume of the
+liquid disappears [65] and all ﬂuid properties cease to exist, imply-
+ing that the function is nonlinear as Tapproaches T
+0.Fig. 5 shows
+VTF plots of the electrolytes in Table 2 , which was obtained by best
+ﬁtting the experimental values to Eq. (1). Indeed, excellently lin-
+ear relationships (correlation coefﬁcient r2> 99.99%) are obtained
+between the two parameters, ln( /ESCT1/2) and 1/( T−T0), for all the
+electrolytes (see Fig. 5 ), and the values for all the parameters in Eq.
+(1)are summarized in Table 2 . These results suggest that ion trans-
+port in these nonaqueous liquid electrolytes is highly correlatedwith the motion of solvent molecules, and obeys a free-volume,solvent-assisted ionic conduction mechanism [60,61] , because of
+the strong interactions between Li
++cations and solvent molecules,
+as explained in previous reports [60,61] .
+Fig. 6 shows the DSC traces of the electrolytes containing vari-
+ous salts in Table 2 . All the electrolyte solutions are glass-forming
+liquids, and their glass transition temperatures ( Tg) measured by
+DSC are presented in Table 2 . As seen in Table 2 , the values of Tg
+3628 H.-B. Han et al. / Journal of Power Sources 196 (2011) 3623–3632
+Fig. 5. VTF plots of speciﬁc conductivity for 1.0 M LiFSI, LiPF 6, LiTFSI, LiClO 4, and
+LiBF 4in a mixture of EC/EMC (3:7, v/v). The values used in these plots are extracted
+from best ﬁtting of the conductivity-temperature data.
+obtained from the DSC measurements are all higher by a magnitude
+of 20–50◦C than those of the corresponding T0derived from Eq.
+(1), except for that for LiTFSI. This is consistent with the reported
+results, where the values of T0are usually 0.7–0.9 ×Tg[66].I ti s
+noteworthy that both the T0and Tgvalues are lower for LiFSI than
+for LiPF 6, thus the drop in conductivity for LiFSI at low tempera-
+tures would be minimized, portending good rate capabilities forLi-ion batteries in low temperature region. Fig. 4 effectively shows
+that the LiFSI curve for conductivity separates markedly above thatof LiPF
+6at−20◦C.
+Fig. 6. DSC traces on heating for electrolyte solutions of 1.0 M lithium salt in a
+mixture of EC/EMC (3:7, v/v). (a) LiFSI, (b) LiPF 6, (c) LiTFSI, (d) LiClO 4, (e) LiBF 4.
+3.4. Anodic behavior of Al in nonaqueous electrolyte solutions
+In order to investigate Al behavior in the LiFSI-based elec-
+trolytes reliably, the corrosion behavior of Al was ﬁrst studied inthe LiFSI-based electrolytes with high purity (Cl
+−and HF < 1 ppm,
+H2O < 30 ppm), in which the possible effect on Al corrosion aris-
+ing from the impurities of Cl−,H+and H 2O could be negligible.
+Then, the impact of Cl−on Al corrosion was investigated by addition
+of trace amounts of anhydrous LiCl (50 ppm) into the highly pure
+Fig. 7. Cyclic voltammograms for Al foil in electrolytes of 1.0 M lithium salt in a mixture of EC/EMC (3:7, v/v). Scan rate: 1.0 mV s−1; (a) LiFSI (0.45 ppm Cl−), (b) LiTFSI, (c)
+LiPF 6and (d) LiFSI (50 ppm LiCl).
+H.-B. Han et al. / Journal of Power Sources 196 (2011) 3623–3632 3629
+Fig. 8. SEM images of Al electrode after the potential cycling in electrolytes of 1.0 M lithium salt in a mixture of EC/EMC (3:7, v/v). Before the measurement, t he sample was
+well rinsed by DMC in the glove box, and then dried at room temperature under vacuum for 12 h. (a) LiFSI (0.45 ppm Cl−), (b) LiTFSI, (c) LiPF 6and (d) LiFSI + 50 ppm LiCl.
+LiFSI-based electrolytes. For comparison, the corrosion behaviors
+of Al in the corresponding LiTFSI- and LiPF 6-based solutions were
+also examined under the same experimental conditions.
+Fig. 7 compares the cyclic voltammograms of Al electrode in
+1.0 M LiFSI, LiPF 6, LiTFSI, and LiFSI containing 50 ppm LiCl in a mix-
+ture of EC/EMC (3:7, v/v), in the ﬁrst few consecutive scans. In theLiFSI-based solutions with high purity ( Fig. 7 a), the responses of
+current to potential scan ( I–V) show a hysteresis loop initiated at
+about 3.7 V vs. Li
++/Li, with a small peak current (0.0052 mA cm−2)
+at about 4.35 V at the reverse cathodic scan of the ﬁrst cycle. Withfurther cycling, the initiation potentials of the hysteresis loop movesigniﬁcantly to more anodic side, while the peak currents sharplydecrease. In particular, no signiﬁcant anodic current is detected upto 4.5 V at the 5th cycle ( Fig. 7 a). These results strongly suggest that
+no severe corrosion occurred on the surface of Al, and Al passivationwould be achieved in the LiFSI-based electrolytes with high purity.
+Quite different behavior is seen in Fig. 7 b for Al in the LiTFSI-
+based solutions, in comparison with that in Fig. 7 a for LiFSI. A
+large hysteresis loop (note vertical scale differences between Fig. 7 a
+and b) initiated around 3.7 V vs. Li
++/Li is observed for every cycle,
+which is indicative of Al corrosion [13,67,68] . The initiation poten-
+tial (3.7 V vs. Li+/Li) of the hysteresis in Fig. 7 b is consistent with the
+values reported in literature [13,67–69] . As seen in Fig. 7 b, the huge
+anodic currents, which are larger by 1–2 orders of magnitude thanthose observed in the LiFSI-based solutions (see Fig. 7 a and b), do
+not decrease with cycling. Similar phenomena for LiTFSI were alsoobserved in previous study [68]. This clearly indicates that Al corro-sion indeed occurred in the high potential region, and became more
+and more serious with cycling in the LiTFSI-based electrolytes.
+Fig. 7 c shows the cyclic voltammograms of Al in the LiPF
+6-based
+electrolytes. The anodic current is a little higher than that obtainedin the LiFSI-based solutions (see Figs. 7 a and c). Notably, the cur-
+rents are lower for the reverse cathodic scan than those for theupward anodic scan (in contrast to Figs. 7 a and b), and become
+smaller in the subsequent cycles. This is the typical characteristicof forming passive layer on the surface of Al, which conforms to theresults in previous reports [67,70] .
+Fig. 7 d displays the cyclic voltammograms of Al in the elec-
+trolytes of 1.0 M LiFSI in a mixture of EC/EMC (3:7, v/v) afteraddition of 50 ppm LiCl. The signiﬁcant impact of Cl
+−on Al cor-
+rosion is immediately manifested, when we compare the currentresponses in Fig. 7 d with those in Fig. 7 a. Upon addition of 50 ppm
+LiCl into the LiFSI-based electrolytes, much larger hysteresis loopsinitiated around 3.7 V vs. Li
++/Li, accompanying large anodic cur-
+rents, are observed for each cycle. These phenomena are quitesimilar to those observed in Fig. 7 b for the corrosive LiTFSI salt
+[68], and also concur with the results reported in literature [48],
+where the Cl
+−impurities were suspected to have occurred in the
+prepared LiFSI salt. All these experimental evidences clearly indi-cate that serious Al corrosion did occur, due to the occurrence oftrace amounts of Cl
+−in the LiFSI-based electrolytes. It is worth-
+while noting that the protective potential of Al for LiFSI (i.e., theinitiated point of the hysteresis loop in cyclic voltammogram inFigs. 7 a and d) obtained in this study is 3.7 V vs. Li
++/Li, which is
+3630 H.-B. Han et al. / Journal of Power Sources 196 (2011) 3623–3632
+Fig. 9. Chronoamperometry proﬁle of Al foil electrode obtained at 4.2 V vs. Li+/Li in
+electrolytes of 1.0 M LiFSI in a mixture of EC/EMC (3:7, v/v).
+obviously higher than that 3.3 V vs. Li+/Li reported in recent liter-
+ature [48]. This discrepancy would be partially attributed to some
+other unknown impurities, beside the Cl−ions, present in the LiFSI
+salt used in previous report [48], an hypothesis which is supported
+by the lower value of melting point (132◦C[48] vs.145◦C in this
+study, both taken at the peak of DSC trace) reported in previouswork. Therefore, when one considers LiFSI to be used for Li-ionbatteries, trace amounts of deleterious impurities towards Al, suchas Cl
+−and H 2O, must be strictly excluded from it.
+Fig. 8 displays the SEM images of the corresponding Al foil after
+above cyclic voltammetry tests (see Fig. 7 ). As can be seen in Fig. 8 ,
+the surfaces of Al in both the LiFSI- and LiPF 6-based electrolytes are
+very smooth without any corrosion after several cycles, whereasserious corrosion on the surface of Al has been observed for theelectrolytes of LiTFSI and LiFSI containing 50 ppm LiCl, as indicatedby the large pitting-corrosion holes ( Fig. 7 c) and roughness ( Fig. 7 d)
+occurring on the surface of Al.
+To further approve the good compatibility of Al with LiFSI,
+potentiostatic experiment was conducted on Al electrode in theLiFSI-based electrolytes. Fig. 9 shows the chronoamperometric pro-
+ﬁle recorded at the constant polarization potential of 4.2 V vs.Li
++/Li. The anodic currents decrease sharply at the ﬁrst 2000 s, and
+gradually decrease further in the subsequent 6000 s, and ﬁnallyremain almost constant at an extremely low level of current.The chronoamperometric responses for LiFSI are quite similar tothose observed for the reported noncorrosive imide salts, suchas Li[N(SO
+2C2F5)2] (LiBETI) and Li[N(SO 2CF3)(SO 2C4F9)][13]. This
+indicates that both Al and the LiFSI-based electrolytes are sta-ble at the potential of 4.2 V vs. Li
++/Li, which is pivotal for LiFSI
+used as conducting salt for 4 V class Li-ion batteries. All the aboveresults obtained from the experiments of cyclic voltammetry, SEMmorphology, and chronoamperometry suggest that 1) LiFSI is notan “aggressive” salt towards Al, and the passivation of Al couldbe achieved in the LiFSI-based electrolyte solutions, and 2) traceamounts of Cl
+−, even at the level of 50 ppm, in the LiFSI-based
+electrolytes, would cause serious Al corrosion.
+3.5. LiFSI as electrolyte salt for Li and Li-ion cells
+As the LiFSI salt prepared in this study is of high purity and does
+not corrode Al, as demonstrated above (see Section 3.4), it is further
+used for battery test. The performances of LiFSI as conducting saltfor Li and Li-ion batteries were evaluated, and were comparativelystudied with those of the corresponding LiPF
+6, using 2032 coin-type
+Li/LiCoO 2half-cells and graphite/LiCoO 2full Li-ion cells, at room
+temperature.
+Fig. 10. Discharge capacities and columbic efﬁciencies of Li/LiCoO 2half-cell vs. cycle
+number using 1.0 M LiFSI and LiPF 6in a mixture of EC/EMC (3:7, v/v). Charge rate:
+0.2 C (1st–3rd cycle), 0.5 C (4–6th); discharge rate: 0.2 C (1st–3rd cycle), 1 C (4th),1.5 C (5th), 2 C (6th).
+Fig. 10 shows the discharge capacities and columbic efﬁcien-
+cies (CEs) of Li/LiCoO 2half-cells using LiFSI and LiPF 6in the
+ﬁrst few cycles at different discharge rates. The correspondingcharge/discharge proﬁles for the LiFSI-based cell are presented inFig. 11 . The columbic efﬁciency for the LiFSI-based cell at the ﬁrst
+cycle is 97.3%, which is slightly higher than that 96.6% for the LiPF
+6-
+based one, and both of the cells nearly reach 100% efﬁciency at thesecond cycle, suggesting that stable electrolyte/electrode interfacehas been achieved in both the LiFSI- and LiPF
+6-based electrolytes.
+Fig. 11. Charge/discharge proﬁles of Li/LiCoO 2half-cell using 1.0 M LiFSI in a mixture
+of EC/EMC (3:7, v/v). Charge rate: 0.5 C; discharge rate: 0.2 C (1st–3rd cycle), 1 C (4th),1.5 C (5th), 2 C (6th).
+H.-B. Han et al. / Journal of Power Sources 196 (2011) 3623–3632 3631
+Fig. 12. Discharge capacities of graphite/LiCoO 2Li-ion cells using 1.0 M LiFSI and
+LiPF 6in a mixture of EC/EMC (3:7, v/v) at different discharge rates after being charged
+at 0.5 C.
+As seen in Fig. 10 , the discharge capacities for both the LiFSI- and
+LiPF 6-based cells are comparable, close to the theoretical capacity
+( 1 3 8mA hg−1) in the ﬁrst three cycles. The capacities fade with
+the increase of discharge current (the 4th–6th cycles), and theLiFSI-based cell shows a slightly better rate capability than theLiPF
+6-based one at the rates above 1.5 C, likely due to the better
+conductivities for the LiFSI-based electrolytes. This is consistentwith the results of the Li/LiFePO
+4cells using 1 M LiFSI and LiPF 6
+in EC/diethyl carbonate (DEC) [39].
+Fig. 13. Speciﬁc capacity and capacity fade vs. cycle number for graphite/LiCoO 2
+Li-ion cells using 1.0 M LiFSI and LiPF 6in a mixture of EC/EMC (3:7, v/v).
+Charge/discharge rate 0.5/0.2 C.Fig. 12 shows the discharge capacities of the graphite/LiCoO 2
+Li-ion cells using LiFSI and LiPF 6, respectively, at various dis-
+charge rates, after conditioning. At all discharge rates, the dischargecapacities of the LiFSI-based cell are all higher than those of theLiPF
+6-based one, which could be attributed to the higher conduc-
+tivities of the LiFSI-based electrolytes, and lower resistance of theSEI layer formed in the LiFSI-based electrolytes [39].
+Fig. 13 compares the cycling performances (capacity vs. cycle
+number) of the cells using LiFSI and LiPF
+6, respectively. Although
+both of the cells exhibit an almost equivalent capacity at the ﬁrstcycle, the LiFSI-based cell sustains more stable discharge capacitiesthan the LiPF
+6-based one upon cycling. The total capacity-fading
+rate at the 50th cycle for the LiFSI-based cell is 7%, while that for theLiPF
+6-based one is 15%. These results indicate that LiFSI can afford
+a better cycling performance than LiPF 6for 4 V class Li-ion cells,
+which would be attributable to more stable properties for LiFSI,including higher thermal stability and less sensitivity to moisture(see Table 1 andFigs. 1–3 ).
+4. Conclusions
+Lithium bis(ﬂuorosulfonyl)imide Li[N(SO
+2F)2] (LiFSI) with high
+purity has been prepared and characterized. The neat LiFSI saltshows a melting point at 145
+◦C, and is thermally stable up to
+200◦C without mass loss. LiFSI shows much better stability towards
+hydrolysis and higher conductivities than LiPF 6in organic car-
+bonate solvents, due to its better chemical stability and higherdissociation, and a medium-range anion size for FSI
+−. The liquid
+carbonate electrolytes made from LiFSI do not corrode Al in thehigh potential region of 3–5 V vs. Li
++/Li, and the passivation of Al
+can be achieved at 4.2 V vs. Li+/Li; however, Al corrosion can be
+induced when trace amounts of LiCl (50 ppm) are added into theelectrolytes. Under the same conditions, the performances of boththe Li/LiCoO
+2and graphite/LiCoO 2cells are better for LiFSI than for
+LiPF 6. As both the T0of the VTF law and Tgvalues are lower for
+LiFSI than for LiPF 6, the drop in conductivity at low temperatures
+would be minimized, thus portending good rate capabilities below−20
+◦C. All these promising performances suggest that LiFSI is a
+highly promising electrolyte salt for Li-ion batteries.
+Acknowledgements
+This work was supported by the National Natural Science Foun-
+dation of China (No. 50873041), the National High TechnologyResearch and Development Program of China (No. 2007AA03Z246),and the State Key Laboratory of Materials Processing, Die and MouldTechnology, Huazhong University of Science and Technology.
+References
+[1] K. Xu, Chem. Rev. 104 (2004) 4303.
+[2] A. Hammami, N. Raymond, M. Armand, Nature 424 (2003) 635.[3] C.G. Barlow, Electrochem. Solid-State Lett. 2 (1999) 362.[4] E. Zinigrad, L. Larush-Asraf, J.S. Gnanaraj, M. Sprecher, D. Aurbach, Thermochim.
+Acta 438 (2005) 184.
+[5] H. Yang, G.V. Zhuang, P.N. Ross Jr., J. Power Sources 161 (2006) 573.[6] S.E. Sloop, J.K. Pugh, S. Wang, J.B. Kerr, K. Kinoshita, Electrochem. Solid-State
+Lett. 4 (2001) A42.
+[7] C.L. Campion, W. Li, B.L. Lucht, J. Electrochem. Soc. 152 (2005) A2327.[8] J.S. Gnanaraj, E. Zinigrad, L. Asraf, H.E. Gottlieb, M. Sprecher, M. Schmidt, W.
+Geissler, D. Aurbach, J. Electrochem. Soc. 150 (2003) A1533.
+[9] U. Heider, R. Oesten, M. Jungnitz, J. Power Sources 81 (1999) 119.
+[10] K. Tasaki, K. Kanda, S. Nakamura, M. Ue, J. Electrochem. Soc. 150 (2003) A1628.
+[11] A.V. Plakhotnyk, L. Ernst, R. Schmutzler, J. Fluorine Chem. 126 (2005) 27.[12] M.B. Armand, C.E.M.F. El Kadiri, United States Patent US 4505997 (1985).[13] L.J. Krause, W. Lamanna, J. Summerﬁeld, M. Engle, G. Korba, R. Loch, R. Atana-
+soski, J. Power Sources 68 (1997) 320.
+[14] F. Kita, A. Kawakami, J. Nie, T. Sonoda, H. Kobayashi, J. Power Sources 68 (1997)
+307.
+[15] M. Xu, A. Xiao, W. Li, B.L. Lucht, J. Electrochem. Soc. 157 (2010) A115.
+3632 H.-B. Han et al. / Journal of Power Sources 196 (2011) 3623–3632
+[16] N. Nanbu, K. Tsuchiya, T. Shibazaki, Y. Sasaki, Electrochem. Solid-State Lett. 5
+(2002) A202.
+[17] M. Eberwein, A. Schmid, M. Schmidt, M. Zabel, T. Burgemeister, J. Barthel, W.
+Kunz, H.J. Gores, J. Electrochem. Soc. 150 (2003) A994.
+[18] M. Schmidt, U. Heider, A. Kuehner, R. Oesten, M. Jungnitz, N. Ignatev, P. Sartori,
+J. Power Sources 97–98 (2001) 557.
+[19] J.S. Gnanaraj, M.D. Levi, Y. Gofer, D. Aurbach, M. Schmidt, J. Electrochem. Soc.
+150 (2003) A445.
+[20] F. Kita, H. Sakata, A. Kawakami, H. Kamizori, T. Sonoda, H. Nagashima, N.V.
+Pavlenko, Y.L. Yagupolskii, J. Power Sources 97–98 (2001) 581.
+[21] L.A. Dominey, V.R. Koch, T.J. Blakley, Electrochim. Acta 37 (1992) 1551.[22] J. Barthel, A. Schmid, H.J. Gores, J. Electrochem. Soc. 147 (2000) 21.[23] Y. Sasaki, M. Handa, S. Sekiya, K. Kurashima, K. Usami, J. Power Sources 97–98
+(2001) 561.
+[24] H.S. Lee, X.Q. Yang, X. Sun, J. McBreen, J. Power Sources 97–98 (2001) 566.[25] U. Wietelmann, U. Lischka, M. Wegner, United States Patent US 6506516 (2003).[26] W. Xu, C.A. Angell, Electrochem. Solid-State Lett. 3 (2001) 366.[27] K. Xu, S. Zhang, T.R. Jow, W. Xu, C.A. Angell, Electrochem. Solid-State Lett. 5
+(2002) A26.
+[28] K. Xu, S.S. Zhang, U. Lee, J.L. Allen, T.R. Jow, J. Power Sources 146 (2005) 79.[29] H. Yamaguchi, H. Takahashi, M. Kato, J. Arai, J. Electrochem. Soc. 150 (2003)
+A312.
+[30] T.J. Barbarich, P.F. Driscoll, Electrochem. Solid-State Lett. 6 (2003) A113.
+[31] Z.-B. Zhou, M. Takeda, T. Fujii, M. Ue, J. Electrochem. Soc. 152 (2005) A351.[32] S.S. Zhang, Electrochem. Commun. 8 (2006) 1423.[33] J. Arai, A. Matsuo, T. Fujisaki, K. Ozawa, J. Power Sources 193 (2009) 851.[34] M. Armand, P. Johansson, J. Power Sources 178 (2008) 821.[35] J. Scheers, P. Johansson, P. Szczecinski, W. Wieczorek, M. Armand, P. Jacobsson,
+J. Power Sources 195 (2010) 6081.
+[36] H. Matsumoto, H. Sakaebe, K. Tatsumi, M. Kikuta, E. Ishiko, M. Kono, J. Power
+Sources 160 (2006) 1308.
+[37] M. Ishikawa, T. Sugimoto, M. Kikuta, E. Ishiko, M. Kono, J. Power Sources 162
+(2006) 658.
+[38] T. Sugimoto, M. Kikuta, E. Ishiko, M. Kono, M. Ishikawa, J. Power Sources 183
+(2008) 436.
+[39] A. Guerﬁ, S. Duchesne, Y. Kobayashi, A. Vijh, K. Zaghib, J. Power Sources 175
+(2008) 866.
+[40] S. Seki, Y. Kobayashi, H. Miyashiro, Y. Ohno, Y. Mita, N. Terada, P. Charest, A.
+Guerﬁ, K. Zaghib, J. Phys. Chem. C 11 (2008) 16708.
+[41] K. Kubota, T. Nohira, T. Goto, R. Hagiwara, Electrochem. Commun. 10 (2008)
+1886.
+[42] G.B. Appetecchi, M. Montanino, A. Balducci, S.F. Lux, M. Winter, S. Passerini, J.
+Power Sources 192 (2009) 599.[43] S.F. Lux, M. Schmuck, G.B. Appetecchi, S. Passerini, M. Winter, A. Balducci, J.
+Power Sources 192 (2009) 606.
+[44] A.I. Bhatt, A.S. Best, J. Huang, A.F. Hollenkamp, J. Electrochem. Soc. 157 (2010)
+A66.
+[45] Y. Wang, K. Zaghib, A. Guerﬁ, F.F.C. Bazito, R.M. Torresi, J.R. Dahn, Electrochim.
+Acta 52 (2007) 6346.
+[46] E. Paillard, Q. Zhou, W.A. Henderson, G.B. Appetecchi, M. Montanino, S.
+Passerini, J. Electrochem. Soc. 156 (2009) A891.
+[47] Q. Zhou, W.A. Henderson, G.B. Appetecchi, S. Passerini, J. Phys. Chem. C 114
+(2010) 6201.
+[48] A. Abouimrane, J. Ding, I.J. Davidson, J. Power Sources 189 (2009) 693.[49] C. Michot, M. Armand, J.Y. Sanchez, Y. Choquette, M. Gauthier, United States
+Patent US 5916475 (1999).
+[50] K. Zaghib, P. Charest, A. Guerﬁ, J. Shim, M. Perrier, K. Striebel, J. Power Sources
+134 (2004) 124.
+[51] K. Zaghib, P. Charest, A. Guerﬁ, J. Shim, M. Perrier, K. Striebel, J. Power Sources
+146 (2005) 380.
+[52] C. Michot, Canadian Patent CA 2527802 (2007).[53] M. Beran, J. Prihoda, Z. Anorg. Allg. Chem. 631 (2005) 55.[54] M. Beran, J. Prihoda, Z. Zak, M. Cernik, Polyhedron 25 (2006) 1292.[55] M. Beran, J. Prihoda, J. Taraba, Polyhedron 29 (2010) 1292.[56] H.-B. Han, Y.-X. Zhou, K. Liu, J. Nie, X.-J. Huang, M. Armand, Z.-B. Zhou, Chem.
+Lett. 39 (2010) 472.
+[57] HyperChem
+TMProfessional 7, Hypercube Inc., 1115 NW 4th Street, Gainesville,
+Florida 32601, USA.
+[58] M. Ue, A. Murakami, S. Nakamura, J. Electrochem. Soc. 149 (2002) A1385.[59] M. Ue, S. Mori, J. Electrochem. Soc. 142 (1995) 2577.
+[60] G.Y. Gu, S. Bouvier, C. Wu, R. Laura, M. Rzeznik, K.M. Abraham, Electrochim.
+Acta 45 (2000) 3127.
+[61] G.Y. Gu, R. Laura, K.M. Abraham, Electrochem. Solid-State Lett. 2 (1999)
+486.
+[62] M.S. Ding, J. Chem. Eng. Data 49 (2004) 1102.[63] S.I. Smedley, The Interpretation of Ionic Conductivity in Liquids, Plenum, New
+York, 1980.
+[64] G. Adam, J.H. Gibbs, J. Chem. Phys. 43 (1965) 139.[65] M.H. Cohen, D. Turnbull, J. Chem. Phys. 31 (1959) 1164.[66] P.E. Stallworth, J.J. Fontanella, M.C. Wintersgill, C.D. Scheidler, J.J. Immel, S.G.
+Greenbaum, A.S. Gozdz, J. Power Sources 81–82 (1999) 739.
+[67] H. Yang, K. Kwon, T.M. Devine, J.W. Evans, J. Electrochem. Soc. 147 (2000)
+4399.
+[68] X. Wang, E. Yasukawa, S. Mori, Electrochim. Acta 45 (2000) 2677.[69] W.K. Behl, E.J. Plichtar, J. Power Sources 72 (1998) 132.
+[70] X. Zhang, T.M. Devine, J. Electrochem. Soc. 153 (2006) B375.

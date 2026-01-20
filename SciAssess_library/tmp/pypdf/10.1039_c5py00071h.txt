@@ -1,0 +1,650 @@
+Polymer
+Chemistry
+PAPER
+Cite this: DOI: 10.1039/c5py00071h
+Received 18th January 2015,
+Accepted 13th February 2015
+DOI: 10.1039/c5py00071h
+www.rsc.org/polymersOptimization of side chains in alkylthiothiophene-
+substituted benzo[1,2- b:4,5-b’]dithiophene-based
+photovoltaic polymers †
+Shaoqing Zhang,a,bMohammad Afsar Uddin,cWenchao Zhao,bLong Ye,b
+Han Young Woo,*cDelong Liu,bBei Yang,bHuifeng Yao,bYong Cuia,band
+Jianhui Hou*a,b
+Alkyl side chains play critical roles in the molecular design of conjugated polymers for applications in
+bulk-heterojunction (BHJ) polymer solar cells (PSCs). Recently, the introduction of alkylthio substituents
+onto poly(benzo[1,2- b:4,5- b’]dithiophene- alt-thieno[3,4- b]thiophene) (PBDTTT)-based conjugated poly-
+mers has been proved to be an e ﬀective method to improve the photovoltaic properties of the polymers.
+In this contribution, three alkylthiothiophene-substituted benzodithiophene (BDT-TS) based polymers,
+named PBDT-TS1, PBDT-TS2 and PBDT-TS3, were synthesized and applied as donor materials in PSCs. Inthese three polymers, octyl, 2-ethylhexyl and 3,7-dimethyloctyl are used on their BDT units, respectively.
+The polymers were characterized in parallel by absorption spectroscopy, thermogravimetric analysis
+(TGA), electrochemical cyclic voltammetry (CV) and grazing-incidence wide-angle X-ray scattering(GI-WAXS), and also their photovoltaic properties in PSCs were studied and compared. The results reveal
+that the alkyls have little in ﬂuence on absorption spectra and molecular energy levels of the polymers.
+The GI-WAXS results show that PBDT-TS1 has stronger and tighter π–πstacking than the other two poly-
+mers, implying that linear alkyls may reduce steric hindrance than branched alkyl chains in an aggregation
+state. As a consequence of the strong π–πinter-chain packing of PBDT-TS1, an increased short circuit
+current density ( J
+SC) and ﬁll factor (FF) as well as a power conversion e ﬃciency of over 9.5% are achieved
+in single-cell BHJ devices, which are obviously higher than those for devices based on the other two
+polymers. Overall, the results of this work suggest that alkyl side groups play an important role in a ﬀecting
+theπ–πstacking of the conjugated polymers, i.e., the linear octyl has weaker steric hindrance for the
+inter-chain π–πstack than the branched 2-ethylhexyl and 3,7-dimethyloctyl, and for the highly e ﬃcient
+polymer based on the 2-alkylthiothiophene-substituted BDT, PBDT-TS1 has the optimal structure.
+Introduction
+Alkyl side chains play critical roles in the molecular design of
+conjugated polymers for applications in polymer solar cells(PSCs). As is known, unsubstituted conjugated polymers are
+commonly insoluble in most organic solvents due to the high
+rigidity and strong inter-chain π–πinteraction of their back-bones. When bulky alkyls are introduced as the side groups
+onto conjugated polymers, the inter-chain π–πinteraction can
+be weakened and also the polymer –solvent interaction can be
+enhanced, so the solubility of conjugated polymers can beeﬀectively improved. For example, unsubstituted polythio-
+phene is insoluble, while poly(3-hexylthiophene) (P3HT)
+1and
+poly(3-octyl-thiophene) (P3OT)2can be easily dissolved in
+many types of solvents such as chloroform, toluene, chloro-
+benzene etc. Besides solubility, morphological properties of
+conjugated polymers in the aggregation state can also bemodulated by introducing varied alkyls, i.e. the laminar
+packing and π–πstacking distances, aggregation size, crystalli-
+nity and so on, can be tuned by changing the alkyl sidechains. As a result, photovoltaic properties of conjugated poly-
+mers are often sensitive to the change in the alkyls. For
+instance, although the chemical structures of P3HT and P3OTare very similar and also show almost identical properties in
+†Electronic supplementary information (ESI) available:1H NMR spectra of the
+polymers (PBDT-TS1, PBDT-TS2 and PBDT-TS3), the PV certificate report, and2D patterns of GI-WAXS data of the blend films. See DOI: 10.1039/c5py00071haUniversity of Science and Technology Beijing, School of Chemistry and Biology
+Engineering, Beijing 100083, China
+bState Key Laboratory of Polymer Physics and Chemistry, Beijing National Laboratory
+for Molecular Sciences, Institute of Chemistry, Chinese Academy of Sciences, Beijing
+100190, China. E-mail: hjhzlz@iccas.ac.cn; Tel: +86-10-82615900
+cDepartment of Cogno-Mechatronics Engineering, Pusan National University,
+Miryang 627-706, South Korea
+This journal is © The Royal Society of Chemistry 2015 Polym. Chem.
+Published on 25 February 2015. Downloaded by Kansas State University on 26/02/2015 06:41:07. 
+View Article Online
+View Journal
+absorption spectra and molecular energy levels, these two poly-
+mers exhibit much di ﬀerent photovoltaic properties.3There-
+fore, how to optimize the alkyl side chains is deemed to be animportant issue for the molecular design of conjugated poly-
+mers for applications not only in PSCs but also in other types
+of organic electronic devices.
+4–11
+Recently, quite a few interesting studies related to the
+optimization of alkyls in conjugated polymers have been
+reported. For example, for polymers based on PFDTBT12back-
+bones, the polymer substituted by 3,7-dimethyloctyls (BisD-
+MO-PFDTBT)13showed higher hole mobility than the
+2-ethylhexyl-substituted analogue (BisEH-PFDTBT) due to theweaker spacing filling e ﬀect of 3,7-dimethyloctyl than 2-ethyl-
+hexyl, and thus BisDMO-PFDTBT shows better photovoltaic
+performance than BisEH-PFDTBT in PSCs. For the polymersbased on benzo[1,2- b:4,5-b′]dithiophene (BDT) and thieno-[3,4- c]-
+pyrrole-4,6-dione (TPD), named PBDTTPD,
+14,15when the
+alkyls on their TPD units were changed from octyl to heptyl,the power conversion e ﬃciency (PCE) of the corresponding
+PSCs can be improved from 7.5% to 8.5%.
+16For isoindigo
+(IID)-based conjugated polymers for applications in organicfield eﬀect transistors (OFETs), the crystallinity of the polymer
+films and thus their mobilities are also very sensitive to the
+substituting alkyls on their IID units.
+17According to the
+reported study, although the correlations among the substitut-
+ing alkyls, morphologies and electronic properties of the
+varied polymers have been well studied, it is still very hard toget a clear regulation to guide the molecular design of conju-
+gated polymers. Therefore, for varied types of conjugated poly-
+mers, the alkyls have to be carefully optimized case by case.
+Very recently, we reported a polymer based on 2-octylthio-
+thienyl-substituted BDT units, named PBDT-TS1, and the PSCbased on this polymer showed an initial PCE of 9.48%.
+18
+Thereafter, a PCE of 9.87% from internal testing and 10.2%
+from certification was obtained with the treatment of solventvariation.
+19The certified report is provided in ESI (Fig. S1 †).
+Compared to the analogous polymer based on 2-(2-ethylhexyl-
+thio)-thienyl-substituted BDT units reported in the previouswork by Li et al. ,
+20it seems that the polymer PBDT-TS1 showed
+improved photovoltaic properties. However, the correlations
+among the alkyls, morphological and photovoltaic propertiesof this type of polymer have not yet been fully investigated.
+Therefore, it is still of great interest to reveal the influence of
+alkyl side chains on the photovoltaic properties of this type ofpolymer. Herein, as shown in Scheme 1, three polymers
+(PBDT-TS1, PBDT-TS2 and PBDT-TS3) with very similar struc-
+tures were synthesized, and in these polymers, three types ofcommonly used alkyls, including octyl, 2-ethylhexyl and 3,7-
+dimethyloctyl, were introduced as the substituents on their
+BDT units respectively. The polymers were characterized byUV-vis absorption spectroscopy, thermogravimetric analysis
+(TGA), electrochemical cyclic voltammetry (CV), grazing-inci-
+dence wide-angle X-ray scattering (GI-WAXS) etc. The results
+reveal that the alkyls on the BDT units have little influence on
+band gaps and molecular energy levels but strong e ﬀects on
+the inter-chain packing properties of the polymer films. Asobserved in GI-WAXS measurements, PBDT-TS1 shows the
+strongest and also the tightest π–πstacking in this series of
+polymers, which may facilitate inter-chain charge di ﬀusion
+and transport. Moreover, PSCs based on these three polymers
+were fabricated and characterized in parallel, and the photo-
+voltaic results clearly show that devices based on PBDT-TS1exhibit a similar open circuit voltage ( V
+OC) but higher short
+circuit current density ( JSC) and fill factor (FF) than devices
+Scheme 1 Chemical structures and synthesis routes of PBDT-TS1, PBDT-TS2 and PBDT-TS3.Paper Polymer Chemistry
+Polym. Chem. This journal is © The Royal Society of Chemistry 2015
+Published on 25 February 2015. Downloaded by Kansas State University on 26/02/2015 06:41:07. 
+View Article Online
+based on PBDT-TS2 or PBDT-TS3. Therefore, the PCE of
+PBDT-TS1-based devices reached 9.5%, which is obviously
+higher than those of devices based on PBDT-TS2 andPBDT-TS3 respectively. The present work clearly demonstrates
+the correlations among the alkyls, morphological and photo-
+voltaic properties, and PBDT-TS1 is the best one among thistype of polymer.
+Results and discussion
+Synthesis of the polymers
+As shown in Scheme 1, three types of alkyls, including octyl,
+2-ethylhexyl and 3,7-dimethyloctyl, were introduced by using
+2-thiophenethiol and alkyl bromides as the starting materials.The 2-alkylthio-thiophenes were added to BDT units to build
+the so-called two-dimensional conjugated building blocks, and
+then the trimethyltin functional groups were introduced toproduce the BDT-TS monomers as shown in Scheme 1. The
+three polymers were synthesized using Stille coupling reac-
+tions respectively. The corresponding polymers, namedPBDT-TS1, PBDT-TS2 and PBDT-TS3, were prepared using the
+same conditions provided in the Experimental section. The
+polymers PBDT-TS2 and PBDT-TS3 can be easily dissolved inthe commonly used solvents for device fabrication such as
+chloroform, xylenes, chlorobenzene (CB) and o-dichloroben-
+zene (DCB), while PBDT-TS1 shows relatively poor solubility inthese solvents at room temperature ( ca. 20 °C) but good solubi-
+lity in warm solvents (>45 °C), indicating that PBDT-TS1 may
+have a stronger inter-chain interaction in the aggregation statethan the other two polymers. The molecular weights of the
+three polymers were determined by gel permeation chromato-
+graphy (GPC) using trichlorobenzene as the eluent at 150 °C.The resulting number-average molecular weights ( M
+n)o f
+PBDT-TS1, PBDT-TS2 and PBDT-TS3 are 30.1 k(PDI = 3.3), 16.7
+k(PDI = 1.7) and 70.0 k(PDI = 3.12), respectively. The thermal
+stabilities were evaluated by thermogravimetric analysis (TGA)
+(see Fig. 1), and the decomposition onset point of PBDT-TS2 isatca.330 °C, which is about 20 °C lower than the other two
+polymers, indicating that thermal stability of the polymers can
+be slightly a ﬀected either by the di ﬀerence of the molecular
+weight or by the change in the alkyl side groups.
+Optical and electrochemical properties of the polymers
+UV-vis absorption spectra of the polymers in a dilute CB solu-
+tion and solid films are shown in Fig. 2a and 2b, and the
+detailed absorption data are shown in Table 1. In the solutionstate, these three polymers display similar absorption spectra
+in the range from 440 to 790 nm, peaking at ca.700 nm, and
+in detail, PBDT-TS1 shows a slightly broader absorptionshoulder at the long wavelength direction than the other two
+polymers. From the solution state to the solid state, the
+absorption spectra of the polymers are red-shifted, i.e.16 nm,
+13 nm, and 6 nm for PBDT-TS1, PBDT-TS2 and PBDT-TS3,
+respectively, indicating that PBDT-TS1 may have a stronger
+inter-chain π–πstacking e ﬀect than the other two polymers in
+the solid state. Overall, all three films show absorption edges
+atca.800 nm, which corresponds to a band gap of 1.55 eV.
+Obviously, these polymers are ideal absorbers for utilizing sun-light in the visible band.
+CV measurements were conducted to determine the mole-
+cular energy levels of the three polymers by casting thin filmson a glassy carbon electrode, and the highest occupied mole-
+cular orbital (HOMO) and the lowest unoccupied molecular
+orbital (LUMO) levels were estimated according to the onsetpotentials of the p-doping and n-doping processes, respect-
+ively. Fig. 3 shows the CV plots of these three polymers. It is
+very clear that the onset potentials of the p-doping processesof PBDT-TS1, PBDT-TS2 and PBDT-TS3 are all at ca.0.96 V; cal-
+culating via E
+HOMO =−(Eonset
+ox−Eonset
+Fc/Fc+)−4.8 eV, the corres-
+ponding HOMO levels of the three polymers are all at −5.29
+eV. According to the reported studies, when varied alkyls were
+used as the substituted side groups, HOMO levels of the conju-
+gated polymers can be little a ﬀected.7,10These results consist-
+ently imply that the alkyls used in this family of polymers have
+little influence on changing the HOMO levels. Since VOCvalues
+of bulk heterojunction PSCs are directly proportional to theoﬀset between the HOMO level of the electron donor and the
+LUMO level of the electron acceptor, PSCs based on the three
+polymers in this work should possess similar V
+OCvalues.
+GI-WAXS analysis of the polymers
+In this study, GI-WAXS was used to investigate the crystalline
+packing characteristics of three pristine polymers. Fig. 4(a1 –
+a3) show the 2D profiles of thin films of the polymers, and in
+Fig. 4b and c, the out-of-plane and in-plane di ﬀraction profiles
+are provided. As shown in Fig. 4c, a clear (100) peak was
+observed but higher order ( h00) scattering peaks were negli-
+gible for all polymers; in detail, the (100) peak of PBDT-TS1 isstronger than that of PBDT-TS3 but weaker than that of
+PBDT-TS2. In Fig. 4c, the (100) reflection peaks of PBDT-TS1,
+PBDT-TS2 and PBDT-TS3 were measured at 0.23 Å
+−1, 0.25 Å−1
+and 0.23 Å−1, and the corresponding d-spacings were deter-
+mined to be 27.3 Å, 25.1 Å and 27.3 Å, respectively. The results
+Fig. 1 Thermogravimetric analysis plots of three polymers with a
+heating rate of 10 °C min−1under an inert atmosphere.Polymer Chemistry Paper
+This journal is © The Royal Society of Chemistry 2015 Polym. Chem.
+Published on 25 February 2015. Downloaded by Kansas State University on 26/02/2015 06:41:07. 
+View Article Online
+indicate that the laminar packing distances of the polymers
+are mainly determined by the length of the alkyl side-chains
+attached to the BDT core, i.e.the chain length of octyl is
+similar to that of 3,7-dimethyloctyl but longer than 2-ethyl-hexyl. The measured inter-lamellar distance shows good agree-
+ment with the molecular structures with di ﬀerent alkyl side-
+chains. In Fig. 4b, all the polymer films show clear π–πstack-
+ing (010) reflection peaks in the out-of-plane direction, indicat-
+ing a face-on orientation. The (010) reflection peak was
+measured at 1.70 Å
+−1, 1.64 Å−1and 1.65 Å−1for PBDT-TS1,
+PBDT-TS2 and PBDT-TS3, respectively, showing the corres-
+ponding d-spacings of 3.69 Å, 3.83 Å and 3.81 Å, respectively.
+Obviously, among the three polymers, PBDT-TS1 has the stron-
+gest and tightest π–πstacking e ﬀect in films, while PBDT-TS2
+and PBDT-TS3 show larger d-spacing with weaker π–πstacking.Moreover, these polymers adopt a face-on orientation in thin
+films, showing a strong (100) peak in the in-plane directionwith a (010) peak in the out-of-plane direction. According to
+the GI-WAXS results, it can be concluded that the length of the
+alkyl side-chains on BDT significantly influences the (100)d-spacing, and the branched alkyls ( i.e., 2-ethylhexyl and 3,7-
+dimethyloctyl) weaken the π–πinter-chain packing with longer
+π–πdistance. Since the enhanced π–πstacking e ﬀects are
+helpful for improving inter-chain charge transport,
+21–23the
+hole mobilities, μh, of the pristine polymer films were
+measured by the space-charge-limited current (SCLC)method
+24and the mobility data are collected in Table 1. The
+μhof PBDT-TS1, PBDT-TS2 and PBDT-TS3 are 1.09 × 10−2cm2
+Vs−1, 1.62 × 10−2cm2Vs−1and 5.01 × 10−3cm2Vs−1, respect-
+ively. Obviously, the morphological properties and thus the
+higher μhof PBDT-TS1 should be more favorable for achieving
+better photovoltaic performance in PSCs (Table 2).
+Photovoltaic properties and thin film morphology
+PSCs with the device structure of ITO/PEDOT:PSS (30 nm)/
+polymer : PC 71BM/Mg/Al were fabricated and characterized to
+investigate the photovoltaic properties of these polymers. Thedetailed fabrication conditions for making the PSCs based on
+these three polymers are presented in the Experimental
+section. In order to obtain the optimal photovoltaic perform-ance in PSCs, the device fabrication processes were optimized
+in parallel by referring to the reported studies.
+10,11Herein, CB
+was used to prepare solutions of the active layer materials(polymer : PC
+71BM), and the concentration of the solutions for
+the polymers in this work was 10 mg mL−1(polymer/CB).
+Initially, varied D/A ratios (polymer : PC 71BM, wt/wt), 1 : 1,
+1 : 1.5 and 1 : 2, were scanned for each of these three polymers.
+For all three polymers, the optimal D/A ratio is 1 : 1.5, which isTable 1 Summary of optical and electrochemical properties of the three polymers
+Td(°C)λmax(nm)
+soln.λmax(nm)
+film Eopt
+g(eV)HOMO
+(eV)LUMO
+(eV)μhole
+(cm2Vs−1)
+PBDT-TS1 370 700 716 1.60 −5.29 −3.40 1.09 × 10−2
+PBDT-TS2 348 700 713 1.59 −5.29 −3.53 1.62 × 10−2
+PBDT-TS3 367 700 706 1.61 −5.29 −3.49 5.01 × 10−3
+Fig. 3 CV plots of PBDT-TS1, PBDT-TS2, and PBDT-TS3 in thin ﬁlms.
+Fig. 2 UV-vis absorption spectra of three polymers (a) in chlorobenzene and (b) in solid thin ﬁlms.Paper Polymer Chemistry
+Polym. Chem. This journal is © The Royal Society of Chemistry 2015
+Published on 25 February 2015. Downloaded by Kansas State University on 26/02/2015 06:41:07. 
+View Article Online
+consistent with the reported studies for the PBDTTT-series
+polymers.10,11,25,26As is known, for the PBDTTT-series poly-
+mers, when CB or DCB is used as the processing solvent, theuse of 3% 1,8-diiodooctane (DIO) (DIO/CB, v/v) as the solvent
+additive for the spin-coating process is helpful to form favor-
+able morphologies in the blend films of the polymer andPC
+71BM and thus can be used to realize better photovoltaic
+performance in devices. Herein, varied amounts of DIO, 1%,
+3% and 5% (v/v, DIO/CB), were scanned to obtain the optimalratio for the DIO additive, and we found that for all three poly-
+mers, the optimal volume ratio of DIO is 3%, which is the
+same as the reported studies mentioned above. In addition,varied thicknesses of the active layers were scanned by control-
+ling the spin speed for spin-coating, and we found that the
+optimal active layer thicknesses for devices based on thesethree polymers are all in the range 90 –100 nm. Overall, theresults of optimization of the device fabrications reveal that
+the alkyls on the BDT units have little influence on the
+optimal conditions for device fabrication, and PSCs based on
+this series of polymers can be processed using the same con-ditions. Since this part of the results is consistent with the
+reported studies, it is not necessary to make redundant
+discussions.
+The photovoltaic properties of the PSCs fabricated under
+the optimal conditions were characterized. Fig. 5a shows the
+voltage –current density ( J–V) curves of the PSCs based on
+these three polymers under illumination (AM1.5G, 100 mW
+cm
+−2), and the corresponding photovoltaic parameters are
+listed in Table 3. According to the reported studies, the conju-gated polymers with varied alkyls side-chains often show
+diﬀerent V
+OCvalues in devices. For example, for the polymer
+based on BDT and TPD, when the branched alkyls were intro-duced onto their TPD units, the corresponding PSC device
+showed higher V
+OCthan the device based on the linear alkyl-
+substituted analog polymer;9,16for the polymer based on BDT
+and TT units, the branched alkyl-substituted polymer also
+tends to yield higher VOCin the device than the linear alkyl-
+substituted analogues.18,26However, the VOCof the devices
+b a s e do nP B D T - T S 1 ,P B D T - T S 2a n dP B D T - T S 3i s0 . 8 0 7V ,0 . 8 1 3V
+and 0.809 V, respectively, indicating that the alkyls on the
+BDT units in these three polymers have little influence on VOC.
+The device based on PBDT-TS2 shows a similar JSCto the
+device based on PBDT-TS3, while the PBDT-TS1-based device
+shows a JSCof 17.55 mA cm−2, which is higher than the other
+two devices. For FF, the PBDT-TS1-based device shows a
+highest value of 0.672 among these three types of devices.
+Since the PBDT-TS1-based device shows similar VOCand
+Fig. 4 GI-WAXS data of the thin ﬁlms of PBDT-TS1, PBDT-TS2 and PBDT-TS3: (a) 2D patterns, (b) out-of-plane pro ﬁles and (c) in-plane pro ﬁles.
+Table 2 Packing parameters of pristine polymer ﬁlms derived from
+GI-WAXS measurementsa
+Pristine
+polymer
+films PlaneCrystallographic parameters
+Lamellar spacing π–πstack
+q(Å−1)d-Spacing (Å) q(Å−1)d-Spacing (Å)
+PBDT-TS1 In 0.233 27.3 ——
+out —— 1.70 3.69
+PBDT-TS2 In 0.251 25.02 ——
+out —— 1.64 3.83
+PBDT-TS3 In 0.231 27.18 ——
+out —— 1.65 3.81
+aDash represents no di ﬀraction signal.Polymer Chemistry Paper
+This journal is © The Royal Society of Chemistry 2015 Polym. Chem.
+Published on 25 February 2015. Downloaded by Kansas State University on 26/02/2015 06:41:07. 
+View Article Online
+higher JSCand FF among these three types of devices, it shows
+a PCE of 9.52%, which is higher than the other two types of
+devices.
+Moreover, the external quantum e ﬃciencies (EQEs) and
+absorption spectra of the active layers of these three types of
+devices are shown in Fig. 5b and c. Interestingly, although thepure polymer films show very similar absorption edges (see
+Fig. 2b), the polymers : PC
+71BM blends show di ﬀerent absorp-
+tions in the long wavelength region, i.e., the half maximum
+absorption position at long wavelength of the PBDT-TS1:
+PC71BM blend film is 782 nm, while those of the blend filmsof PBDT-TS2:PC 71BM and PBDT-TS3:PC 71BM are at 766 and
+775 nm (see Fig. 5c), respectively. Obviously, the broader
+absorption at the long wavelength region should be helpful to
+obtain better utilization of the sunlight. As a result, the EQEspectrum of the PBDT-TS1-based device is ca.10 nm broader
+than those of the PBDT-TS2-based and PBDT-TS3-based
+devices. In Fig. 5b, it can also be seen that the quantumeﬃciency of PBDT-TS1 is slightly higher than those of the
+other two devices in the whole response range. Since the
+PBDT-TS1-based device shows a higher and broader EQE spec-trum among these three types of devices, it is reasonable to
+realize a higher J
+SCvalue in the PBDT-TS1-based device.
+Morphological properties of the polymer : PC 71BM blends
+Atomic force microscopy (AFM) and transmission electron
+microscopy (TEM) were employed to gain more information
+about the morphologies of the polymer/PC 71BM blends. Fig. 6
+shows the AFM images of the polymer/PC 71BM blend films
+prepared under the optimal conditions for device fabrication.
+As shown in Fig. 6a –c, the surface morphologies of the blends
+show barely coarse appearance with the mean square surfaceTable 3 Photovoltaic properties of PSCs based on the structure of ITO/
+PEDOT:PSS/PBDT-TS x:PC 71BM/Mg/Al under illumination of AM 1.5G
+(100 mW cm−2)
+Polymer/
+PC71BM VOC[V]JSC
+[mA cm−2]F FPCE ave
+[%]Thickness
+[nm]
+PBDT-TS1 0.807 17.55 0.672 9.52 90
+PBDT-TS2 0.813 16.52 0.623 8.37 102
+PBDT-TS3 0.809 16.22 0.560 7.36 94
+Fig. 5 (a) Current density –voltage ( J–V) curves under illumination of AM 1.5G (100 mW cm−2); (b) characteristic external quantum e ﬃciency (EQE)
+spectra of PSCs fabricated from the polymers:PC 71BM blends; (c) absorption spectra of the active layers of the devices.
+Fig. 6 AFM height images (a –c) and phase images (d –f) of polymer/PC 71BM (1 : 1.5 weight ratio) blends cast from chlorobenzene with 3% DIO (v/v)
+as a processing additive.Paper Polymer Chemistry
+Polym. Chem. This journal is © The Royal Society of Chemistry 2015
+Published on 25 February 2015. Downloaded by Kansas State University on 26/02/2015 06:41:07. 
+View Article Online
+roughness ( Rq) of 1.17 nm, 2.04 nm and 0.70 nm for the films
+of PBDT-TS1:PC 71BM, PBDT-TS2:PC 71BM and PBDT-TS3:
+PC71BM, respectively. The phase images of the three films
+show very similar morphologies and the aggregation sizes in
+the blends can be hardly evaluated (see Fig. 6d –f). The TEM
+images of the three types of blends are shown in Fig. 7a –c. It
+seems that all three polymers show good miscibility with
+PC71BM, and no big size aggregation can be observed in the
+TEM images. According to the AFM and TEM measurements,
+it is very hard to get a conclusion for the higher photovoltaic
+performance of the PBDT-TS1:PC 71BM blend. Therefore, the
+GI-WAXS method was used to provide more information about
+the blend films. As discussed above, the pristine polymers
+show weak crystalline structures in GI-WAXS measurements, soafter blending with PC
+71BM, the crystallinities of the films
+become even weaker. As shown in Fig. S2 (see ESI †), only the
+reflection of PC 71BM and the (100) di ﬀraction peaks of the
+polymers can be clearly observed in the 2D-patterns of the
+blend films. For the blend film of PBDT-TS1:PC 71BM, a weak
+(010) reflection can be distinguished, but no (010) reflectioncan be found for the other two blend films. The results
+obtained from the GI-WAXS measurements clearly imply that
+PBDT-TS1 has the most pronounced π–πinter-chain ordering
+in the blended film than the other two polymers.
+Conclusion
+Three conjugated polymers, PBDT-TS1, PBDT-TS2 andPBDT-TS3, based on the 2-alkylthiothiophene-substituted BDT
+and thieno[3,4- b]thiophene (TT) were synthesized and their
+photovoltaic characteristics were characterized. In these threepolymers, octyl, 2-ethylhexyl and 3,7-dimethyloctyl are substi-
+tuted on the BDT unit, respectively. The results reveal that the
+alkyl side-chains have little influence on absorption spectraand molecular energy levels of the polymers. The GI-WAXS
+results show that PBDT-TS1 has the stronger and tighter π–π
+stacking than the other two polymers, implying that the linearalkyls may have weaker steric hindrance than the branched
+alkyls in an aggregation state. Although a stronger π–πstacking
+eﬀect can be observed in the film of PBDT-TS1 than in the
+other two polymer films, the blend of PBDT-TS1:PC
+71BM
+shows a similar film morphology as the blends of PBDT-TS2:PC71BM and PBDT-TS3:PC 71BM in AFM and TEM measure-
+ments. These three types of polymer : PC 71BM blends have
+amorphous morphologies in GI-WAXS measurements, and
+only for the blend of PBDT-TS1:PC 71BM, a weak π–πstacking
+packing reflection can be found. The photovoltaic propertiesof these three polymers were characterized in parallel. We
+found that the optimal device fabrication conditions of these
+three polymers are the same. The PSC based on PBDT-TS1shows a PCE of 9.52%, which is higher than that of the devices
+based on the other two polymers.
+Overall, the results of this work suggest that the alkyl side
+groups play an important role in a ﬀecting the inter-lamellar
+packing and π–πstacking of conjugated polymers, i.e., the
+linear octyl group has weaker steric hindrance for e ﬃcient
+inter-chain π–πstacking, compared to the branched 2-ethyl-
+hexyl and 3,7-dimethyloctyl chains. For the highly e ﬃcient
+polymer based on the 2-alkylthiothiophene-substituted BDTand TT, PBDT-TS1 has the optimal structure. Moreover, this
+work also suggests that a little change in alkyl side groups may
+have a great influence on photovoltaic properties, so theoptimization of alkyl side groups is an essential step for the
+molecular design of conjugated polymers for applications in
+highly e ﬃcient PSCs.
+Experimental section
+Materials
+The TT-EF monomer (see Scheme 1) was obtained from Solar-
+mer Materials Inc. Pd(PPh 3)4was purchased from Frontier
+Chemical Co. Tetrahydrofuran was dried by Na/benzophenoneand distilled prior to use. Poly(3,4-ethylene-dioxy-thiophene):
+poly(styrenesulfonate) (PEDOT:PSS) (Bayer Baytron 4083) was
+filtered through a 0.45 μm filter prior to use. 2-(Octylthio)-
+thiophene, 2-(2-ethylhexylthio)thiophene and 2-(3,7-dimethyl-
+octylthio)thiophene were synthesized by the reported method.
+18
+The other chemicals, solvents and materials were purchased
+and used as received.
+Synthesis
+Synthesis of 4,8-bis(5-(octylthio)thiophen-2-yl)benzo[1,2-
+b:4,5-b′]dithiophene (1). In a 100 mL two-necked round
+Fig. 7 TEM images of (a) PBDT-TS1:PC 71BM, (b) PBDT-TS2:PC 71BM and (c) PBDT-TS3:PC 71BM blend thin ﬁlms.Polymer Chemistry Paper
+This journal is © The Royal Society of Chemistry 2015 Polym. Chem.
+Published on 25 February 2015. Downloaded by Kansas State University on 26/02/2015 06:41:07. 
+View Article Online
+bottom flask, 2-(octylthio)thiophene (4.8 g, 21 mmol) was dis-
+solved in 20 mL of tetrahydrofuran (THF) under an inert
+atmosphere. Then, 9.3 mL of butyllithium (2.5 M) was addedinto the flask dropwise at 0 °C using an ice salt bath, and then
+the reactant was stirred at 50 °C for 20 minutes. Benzo[1,2-
+b:4,5-b′]dithiophene-4,8-dione (1.54 g, 7 mmol) was suspended
+in 10 mL of THF in another flask with argon protection, and
+subsequently, the suspension was transferred into the reaction
+flask in one portion using a syringe. Thereafter, the reactantwas stirred at room temperature for 2 hours. Tin dichloride
+dihydrate (11.07 g, 49 mmol) was dissolved in HCl : H
+2O
+(15 mL : 5 mL) and flushed with argon for 10 minutes. Aftercooling down the reactant to 0 °C, a solution of tin dichloride
+dihydrate was put into the flask, and the reactant was stirred
+at room temperature for 6 hours. The reactant was extracted byusing petroleum ether and washed with water. After removal of
+the solvent by rotary evaporation, the raw product was purified
+by column chromatography (petroleum ether as an eluent) toaﬀord the title compound as a light yellow solid (3.18 g, yield
+70.8%).
+1H NMR (300 MHz, CDCl 3),δ(ppm): 7.62 –7.61 (d, 2H),
+7.49–7.47 (d, 2H), 7.34 –7.33 (d, 2H), 7.23 –7.22 (d, 2H),
+2.95–2.90 (t, 4H), 1.72 –1.70 (m, 4H), 1.54 –1.28 (m, 20H),
+0.90–0.86 (m, 6H).
+Synthesis of 4,8-bis(5-(2-ethylhexylthio)thiophen-2-yl)benzo-
+[1,2-b:4,5-b′]dithiophene (2). This compound was synthesized
+by the same procedure as that for compound 1.
+1H NMR (400 MHz, CDCl 3),δ(ppm): 7.62 –7.61 (d, 2H),
+7.48–7.47 (d, 2H), 7.33 –7.32 (d, 2H), 7.23 –7.22 (d, 2H),
+2.97–2.95 (d, 4H), 1.68 –1.65 (m, 2H), 1.55 –1.33 (m, 16H),
+0.95–0.92 (t, 12H).
+Synthesis of 4,8-bis(5-(3,7-dimethyloctylthio)thiophen-2-yl)-
+benzo[1,2- b:4,5-b′]dithiophene (3). This compound was syn-
+thesized by the same procedure as that for compound 1.
+1H NMR (300 MHz, CDCl 3),δ(ppm): 7.604 (d, 2H),
+7.49–7.47 (d, 2H), 7.34 –7.33 (d, 2H), 7.23 –7.22 (d, 2H),
+2.98–2.90 (m, 4H), 1.56 –1.48 (m, 8H), 1.33 –1.16 (m, 12H),
+0.92–0.90 (d, 6H), 0.87 –0.85 (d, 12H).
+Synthesis of 2,6-bis(trimethylstannyl)-4,8-bis(5-(octylthio)-
+thiophen-2-yl)benzo[1,2- b:4,5-b′]-dithiophene (BDT-TS1). To
+an argon protected solution of compound 1(5.17 g,
+8.05 mmol) in THF (80 mL), a solution of butyllithium in THF(2.5 M, 7.4 mL) was added dropwise at −78 °C using a liquid
+nitrogen –acetone bath. After stirring at −78 °C for 30 minutes,
+trimethyltin chloride (23 mL, 1 M) was added to the reactantand subsequently stirred at room temperature for 20 minutes.
+The solution was quenched with deionized water, and then
+extracted by using petroleum ether. The organic layer was sep-arated and concentrated by rotary evaporation, and the crude
+product was purified by recrystallization viaisopropanol –
+ethanol (1 : 1, v/v). The monomer BDT-TS1 was obtained as a
+light yellow crystalline solid with a yield of 72%.
+BDT-TS1 :
+1H NMR (400 MHz, CDCl 3),δ(ppm): 7.66 (s, 2H),
+7.37–7.36 (d, 2H), 7.24 –7.23 (d, 2H), 2.95 –2.91 (t, 4H),
+1.77–1.70 (m, 4H), 1.49 –1.42 (m, 4H), 1.32 –1.28 (m, 16H),
+0.89–0.86 (t, 6H), 0.48 –0.34 (t, 18H).Calculated for C 40H58S6Sn2: C 49.60%, H 6.03%; found:
+C 49.80%, H 6.02%.
+Synthesis of 2,6-bis(trimethylstannyl)-4,8-bis(5-(2-ethylhexyl-
+thio)thiophen-2-yl)benzo[1,2- b:4,5-b′]-dithiophene (BDT-TS2).
+This compound was synthesized by the same procedure as that
+forBDT-TS1 .
+BDT-TS2 :1H NMR (300 MHz, CDCl 3),δ(ppm): 7.64 (s, 2H),
+7.34–7.33 (d, 2H), 7.23 –7.22 (d, 2H), 2.95 –2.93 (d, 4H),
+1.68–1.64 (m, 2H), 1.54 –1.31(m, 16H), 0.93 –0.90 (m, 12H),
+0.49–0.40 (t, 18H). Calculated for C 40H58S6Sn2: C 49.60%,
+H 6.03%; found: C 49.74%, H 6.02%.
+Synthesis of 2,6-bis(trimethylstannyl)-4,8-bis(5-(3.7-dimethyl-
+octylthio)thiophen-2-yl)benzo[1,2- b:4,5-b′]-dithiophene (BDT-TS3).
+This compound was synthesized by the same procedure as that
+for BDT-TS1.
+BDT-TS3 :1H NMR (400 MHz, acetone), δ(ppm): 7.73 (s,
+2H), 7.46 –7.45 (d, 2H), 7.34 –7.33 (d, 2H), 3.06 –2.82 (m, 4H),
+1.5 (m, 2H), 1.35 –1.31 (m, 18H), 1.20 –1.12 (m, 6H), 0.84 –0.82
+(d, 12H), 0.50 –0.34 (t, 18H).
+Calculated for C 44H66S6Sn2: C 51.57%, H 6.49%; found:
+C 51.81%, H 6.76%.
+Synthesis of the polymers
+In a 50 mL round bottom flask, the BDT-TS1, BDT-TS2 or
+BDT-TS3 monomer (0.53 mmol) and the TT-EF monomer
+(0.2503 g, 0.53 mmol) were dissolved in a mixed solvent of
+toluene (20 mL) and DMF (4 mL). After flushing with argon for5 minutes, 27 mg of Pd(PPh
+3)4was added into the flask, and
+then the mixture was flushed with argon for another
+20 minutes and stirred at 110 °C for 16 hours under an argonatmosphere. Subsequently, the solution was cooled down to
+room temperature and precipitated into 100 mL of methanol.
+The polymer was collected by filtration and subjected toSoxhlet extraction with acetone (12 hours), hexane (12 hours)
+and 150 mL of chloroform successively. After concentrating
+the chloroform solution viarotary evaporation, the polymer
+was precipitated into 100 mL of methanol. The polymer was
+collected by filtration with a yield of 50 –60%.
+PBDT-TS1: Calculated for C
+49H57FO2S8: C 61.72%, H 6.03%;
+found: C 61.91%, H 6.09%.
+PBDT-TS2: Calculated for C 49H57FO2S8: C 61.72%, H 6.03%;
+found: C 62.00%, H 6.09%.
+PBDT-TS3: Calculated for C 53H65FO2S8: C 63.05%, H 6.49%;
+found: C 62.74%, H 6.51%.
+The1H NMR data of the three polymers are provided in ESI
+(Fig. S3 †).
+Fabrication of a regular structure single cell
+Patterned indium tin oxide (ITO)-coated glass with a sheet
+resistance of 10 –15 ohm per square was cleaned by using a sur-
+factant scrub in acetone and then washed with deionizedwater, acetone and isopropanol, successively. After UV-ozone
+cleaning for 15 min, a thin layer ( ∼30 nm) of PEDOT:PSS
+(Bayer Baytron 4083) was spin coated onto the ITO substrateand then dried in an oven at 150 °C for 15 min. The substrates
+were transferred into a nitrogen-filled glove box (<0.1 ppm O
+2Paper Polymer Chemistry
+Polym. Chem. This journal is © The Royal Society of Chemistry 2015
+Published on 25 February 2015. Downloaded by Kansas State University on 26/02/2015 06:41:07. 
+View Article Online
+and H 2O) and then the active layer was then deposited on top of
+the PEDOT:PSS layer by spin-coating from a chlorobenzene solu-
+tion of a certain concentration (10 mg ml−1), with 1,8-diiodooc-
+tane (3% by volume) as the processing additive. Thereafter, a
+small amount of methanol was spin-coated on the blend film at
+4000 rpm for 30 s to remove the residual additives. Finally,20 nm Mg and 80 nm Al layers were successively deposited
+under high vacuum ( ca.2×1 0
+−4Pa) onto the active layer. The
+eﬀective area of the device was measured to be 4 mm2.
+Instruments and measurements
+UV-visible absorption spectroscopy measurements were carried
+out at room temperature using a Hitachi U-3100 UV-vis spectro-
+photometer. Gel permeation chromatography (GPC) was per-formed to provide the molecular weight and the polydispersity
+(PDI) using a mono-dispersed polystyrene as the standard and
+trichlorobenzene as an eluent (at 150 °C). TGA measurementswere carried out on TGA-2050 from TA Instruments, Inc. The
+tapping mode Atom Force Microscopy measurements were
+performed on a Nanoscope V (Vecco) AFM. The CV measure-ments were conducted on a CHI650D Electrochemical Worksta-
+tion with a Pt disk, a Pt plate, and an Ag/Ag
++electrode as
+the working electrode, the counter electrode and the referenceelectrode, respectively, in a 0.1 M tetrabutylammonium hexa-
+fluorophosphate (Bu
+4NPF 6) acetonitrile solution with a scan
+rate of 20 mV s−1. The potential of the Ag/Ag+reference elec-
+trode was internally calibrated using the ferrocene/ferrocenium
+redox couple (Fc/Fc+). The J–Vcurves were measured with
+an Agilent B2912A Precision Source/Measure unit and the PCEsof the resulting polymer solar cells were measured under the
+AM 1.5G spectrum from a solar simulator (100 mW cm
+−2)u s i n g
+a XES-70S1 (SAN-EI Electric Co., Ltd) solar simulator (AAAgrade, 70 mm × 70 mm photo-beam size). The illumination
+intensity (100 mW cm
+−2) was calibrated using a standard
+silicon cell (Enli Technology Ltd), which was verified by theNational Institute of Metrology (NIM). The external quantum
+eﬃciency (EQE) was measured using a Solar Cell Spectral
+Response Measurement System QE-R3011 (Enli Technology Co.,Ltd). The light intensity at each wavelength was calibrated with
+a standard single-crystal Si photovoltaic cell.
+Acknowledgements
+The authors would like to acknowledge financial support from
+the Ministry of Science and Technology of China, NSFC (no.
+91333204, 51173189, 21325419, and 21104088) and the
+National Basic Research Program 973 (2014CB643500).
+References
+1 R. D. McCullough, Adv. Mater. , 1998, 10,1–24.
+2 S. Guillerez and G. Bidan, Synth. Met. , 1998, 93, 123–126.
+3 M. A. Ibrahim, H. K. Roth, M. Schroedner, A. Konkin,
+U. Zhokhavets, G. Gobsch, P. Schar ﬀand S. Sensfuss, Org.
+Electron. , 2005, 6,6 5–77.4 J. Mei and Z. Bao, Chem. Mater. , 2014, 26, 604–615.
+5 A. T. Yiu, P. M. Beaujuge, O. P. Lee, C. H. Woo, M. F. Toney
+and J. M. Frechet, J. Am. Chem. Soc. , 2012, 134, 2180–2185.
+6 I. Osaka, M. Saito, T. Koganezawa and K. Takimiya, Adv.
+Mater. , 2014, 26, 331–338.
+7 J. Min, Y. N. Luponosov, A. Gerl, M. S. Polinskaya,
+S. M. Peregudova, P. V. Dmitryakov, A. V. Bakirov,
+M. A. Shcherbina, S. N. Chvalun, S. Grigorian, N. K. Busies,
+S. A. Ponomarenko, T. Ameri and C. J. Brabec, Adv. Energy
+Mater. , 2014, 4, 1301234.
+8 L. Yang, H. Zhou and W. You, J. Phys. Chem. C , 2010, 114,
+16793–16800.
+9 J. Yuan, Z. Zhai, H. Dong, J. Li, Z. Jiang, Y. Li and W. Ma,
+Adv. Funct. Mater. , 2013, 23, 885–892.
+10 I. Meager, R. S. Ashraf, S. Mollinger, B. C. Schroeder,
+H. Bronstein, D. Beatrup, M. S. Vezie, T. Kirchartz,
+A. Salleo, J. Nelson and I. McCulloch, J. Am. Chem. Soc. ,
+2013, 135, 11537 –11540.
+11 W. Li, K. H. Hendriks, A. Furlan, W. S. C. Roelofs,
+S. C. J. Meskers, M. M. Wienk and R. A. J. Janssen, Adv.
+Mater. , 2014, 26, 1565–1570.
+12 M. Svensson, F. Zhang, S. C. Veenstra, W. J. H. Verhees,
+J. C. Hummelen, J. M. Kroon, O. Inganas and
+M. R. Andersson, Adv. Mater. ,2 0 0 3 , 15(12), 988 –991.
+13 M. H. Chen, J. Hou, Z. Hong, C. Yang, S. Sista, L. M. Chen
+and Y. Yang, Adv. Mater. , 2009, 21,1–5.
+14 Y. Zou, A. Najari, P. Berrouard, S. Beaupre, B. R. Aich,
+Y. Tao and M. Leclerc, J. Am. Chem. Soc. , 2010, 132, 5330–
+5331.
+15 C. Piliego, T. W. Holcombe, J. D. Douglas, C. H. Woo,
+P. M. Beaujuge and J. M. J. Frechet, J. Am. Chem. Soc. , 2010,
+132, 7595–7597.
+16 C. Cabanetos, A. E. Labban, J. A. Bartelt, J. D. Douglas,
+W. R. Mateker, J. M. J. Frechet, M. D. McGehee and
+M. Beaujuge, J. Am. Chem. Soc. , 2013, 135, 4656–4659.
+17 T. Lei, J. H. Dou and J. Pei, Adv. Mater. , 2012, 24, 6457 –
+6461.
+18 L. Ye, S. Zhang, W. Zhao, H. Yao and J. Hou, Chem. Mater. ,
+2014, 26, 3603–3605.
+19 S. Zhang, L. Ye, W. Zhao, B. Yang, Q. Wang and J. Hou,
+Sci. China: Chem. , 2015, 58, 248–256.
+20 C. Cui, W. Y. Wong and Y. Li, Energy Environ. Sci. , 2014, 7,
+2276–2284.
+21 X. L. Feng, V. Marcon, W. Pisula, M. R. Hansen,
+J. Kirkpatrick, F. Grozema, D. Andrienko, K. Kremer andK. Mullen, Nat. Mater. , 2009, 8, 421.
+22 W. Pisula, Z. Tomovic, C. Simpson, M. Kastler, T. Pakula
+and K. Mullen, Chem. Mater. , 2005, 17, 4296.
+23 Y. Huang, X. Guo, F. Liu, L. Huo, Y. Chen, T. P. Russell,
+C. C. Han, Y. Li and J. Hou, Adv. Mater. , 2012, 24, 3383–3389.
+24 G. G. Malliaras, J. R. Salem, P. J. Brock and C. Scott, Phys.
+Rev. B: Condens. Matter , 1998, 58, 13411.
+25 L. Huo, S. Zhang, X. Guo, F. Xu, Y. Li and J. Hou, Angew.
+Chem., Int. Ed. , 2011, 50, 9697–9702.
+26 Y. Liang, Z. Xu, J. Xia, S. T. Tsai, Y. Wu, G. Li, C. Ray and
+L. Yu, Adv. Mater. , 2010, 22
+, E135–E138.Polymer Chemistry Paper
+This journal is © The Royal Society of Chemistry 2015 Polym. Chem.
+Published on 25 February 2015. Downloaded by Kansas State University on 26/02/2015 06:41:07. 
+View Article Online

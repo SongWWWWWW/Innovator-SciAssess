@@ -1,0 +1,600 @@
+DOI: 10.1002/asia.201402019
+Donor–Acceptor-Type Copolymers Based on a Naphtho[1,2-c:5,6-c]bis(1,2,5-
+thiadiazole) Scaffold for High-Efficiency Polymer Solar Cells
+Li-Qian Liu, Gui-Chuan Zhang, Peng Liu, Jie Zhang, Sheng Dong, Ming Wang,
+Yu-Guang Ma, Hin-Lap Yip,* and Fei Huang*[a]
+Introduction
+Over the past decade, polymer solar cells (PSCs) have at-
+tracted extensive attention owing to their light weight, lowcost, and great potential for the fabrication of large-areaflexible devices.
+[1–5]Significant improvements in the power-
+conversion efficiencies (PCEs) of PSCs have been achieved,
+owing to the invention of new donor polymers and to the in-troduction of new interfacial materials and device struc-tures.
+[6–11]Recently, high PCEs of 8–9% for single-junction
+devices[12–14]and 10% for tandem devices[15,16]have been re-
+ported. Nevertheless, to meet the requirements for thelarge-scale commercialization of PSCs, the further develop-ment of high-efficiency solar cell materials is still of great
+importance.
+An ideal donor polymer should possess several character-
+istics, including a narrow bandgap for efficient solar photonharvesting, a low HOMO level to produce a high open-cir-cuit voltage ( V
+oc), good compatibility with [6,6]-phenyl-C61-
+butyric acid methyl ester (PC61BM) or [6,6]-phenyl-C71-buty-
+ric acid methyl ester (PC71BM) for the formation of a bi-continuous network with a large interface area for efficient
+exciton dissociation, and high hole mobility for efficienttransportation of the photogenerated charge carriers.
+[17–19]
+From a material-design standpoint, one feasible designmethod for producing low-bandgap polymers is to constructalternating donor–acceptor (D–A) copolymers, because the
+light-absorption ability and energy levels of a copolymer can
+be readily tuned by controlling the intramolecular chargetransfer from the donor unit to the acceptor unit.
+[20–23]Re-
+cently, we demonstrated that naphtho[1,2-c:5,6-c]bis(1,2,5-thiadiazole) (NT) was very promising as a strong acceptorbuilding block for D–A polymers.
+[13,24–26]Compared with
+2,1,3-benzothiadiazole (BT), NT has an enlarged planar aro-matic structure that contains two fused BT rings, which facil-
+itates stronger interchain packing of the resulting polymers
+and enhances the carrier mobility, which consequently leadsto a high PCE. Several PSCs based on NT have shown ex-cellent photovoltaic performance. For example, a conjugatedpolymer that contained NT and benzodithiophene (BDT),PBDT-DTNT, exhibited a much-improved PCE to 6.0%compared to the analogous polymer with BT as an accept-or.
+[24]By using a conjugated polyelectrolyte interfacial layer
+within an inverted-solar-cell device, the PCE of PBDT-
+DTNT was further enhanced to 8.4%.[13]More recently,
+Osaka et al. reported a series of polymers that containedNT and different donor units; the highest PCE of 8.2% wasachieved with active lays of 300 nm thickness.
+[27–29]
+In addition, the introduction of spacer groups between
+the donor and acceptor units can also effectively tune theAbstract: Four donor–acceptor-type
+low-bandgap conjugated polymersbased on a naphtho[1,2-c:5,6-
+c]bis(1,2,5-thiadiazole) (NT) acceptor
+and different donors bridged by a bi-thiophene spacer have been synthe-sized through Suzuki or Stille polymer-ization reactions. Fluorene (F), carba-zole (Cz), alkylidene fluorene (AF),and benzodithiophene (BDT) were se-lected as the donor units to produce
+a series of new conjugated polymers.
+Owing to the different electron-donat-ing ability of the donor units, theenergy levels, absorption spectra,
+bandgaps, and carrier mobilities of theresulting polymers were systematically
+tuned. Bulk-heterojunction-type poly-
+mer solar cells based on the new poly-mers and [6,6]-phenyl-C
+61-butyric acid
+methyl ester (PC61BM) or [6,6]-phenyl-
+C71-butyric acid methyl ester (PC71BM)were investigated and all of the devices
+exhibited good photovoltaic perfor-mance, with power-conversion efficien-
+cies (PCEs) over 3%. The best device
+performance was achieved by PF-
+C12NT , with an open-circuit voltage
+(V
+oc) of 0.87 V, a short-circuit current
+density ( Jsc) of 12.19 mAcm/C02, a fill
+factor (FF) of 61.36%, and a PCE of6.51% under simulated sunlight(100 mWcm
+/C02,A M1 . 5 G ) .Keywords: donor–acceptor
+systems ·molecular electronics ·
+polymers ·semiconductors ·solar
+cells
+[a] L.-Q. Liu, G.-C. Zhang, P. Liu, Dr. J. Zhang, S. Dong, Dr. M. Wang,
+Y.-G. Ma, Prof. H.-L. Yip, Prof. F. HuangInstitute of Polymer Optoelectronic Materials and Devices
+State Key Laboratory of Luminescent Materials and Devices
+South China University of TechnologyGuangzhou 510640 (P. R. China)E-mail: msfhuang@scut.edu.cn
+msangusyip@scut.edu.cn
+Chem. Asian J. 2014,9, 2104 – 2112
+ /C23 2014 Wiley-VCH Verlag GmbH & Co. KGaA, Weinheim 2104
+FULL PAPER
+
+properties of a polymer to generate high-performance solar
+cells. In most of the previous reports, electron-rich thio-phene was selected as the spacer group, thereby resulting in
+a red-shift of the absorption spectrum of the polymer and,
+hence, improved light-harvesting and device perfor-mance.
+[30–32]Recently, it was found that the bithiophene
+spacer exhibited even better properties than the thiophenespacer.
+[26,33,34]By adding another thiophene moiety into the
+spacer group, the absorption spectrum of the polymer wouldtypically be further red-shifted, owing to the longer conjuga-tion length, which is often favorable for a high short-circuit
+current ( J
+sc).[34]In addition, bithiophene could effectively en-
+hance the absorption coefficient of a conjugated polymerand also the charge-carrier mobility, thus leading to an im-proved PCE. Wang et al. studied a series of D–A copoly-mers that contained different thiophene spacers. On replac-ing the thiophene spacer by a bithiophene spacer, a hugeimprovement in the PCEs from 1.49% to 5.05% was ach-ieved, owing to enhanced charge-carrier mobility.
+[26]Further-
+more, it is also feasible to introduce alkyl side-chains onto
+the bithiophene spacer to improve the solubility of the re-sulting polymers; as a result, high-molecular-weight poly-mers with improved properties can be achieved.
+[34]There-
+fore, a combination of the outstanding properties of the NTunit and the bithiophene spacer may lead to the develop-ment of a new series of promising donor materials for high-performance PSCs.Herein, we report the synthesis and characterization of
+a series of low-bandgap D–A conjugated polymers based onNT and different donor units that are bridged by a bithio-
+phene spacer: poly ACHTUNGTRENNUNG[2,7-(9,9-dioctylfluorene)-alt-3,7-(di(3 ’-do-
+decyl-5-(2,2 ’-bithienyl))-naphtho[1,2-c:5,6-c]bis(1,2,5-thiadia-
+zole))] ( PF-C12NT ), poly[ N-9’-heptadecanyl-2,7-cabazole-
+alt-3,7-(di(3 ’-dodecyl-5-(2,2 ’-bithienyl))-naphtho[1,2- c:5,6-
+c]bis(1,2,5-thiadiazole))] ( PCz-C12NT ), poly[9-(9-hexyltrico-
+san-11-ylidene)-9H-fluorene-alt-3,7-(di(3 ’-dodecyl-5-(2,2 ’-bi-
+thienyl))-naphtho[1,2-c:5,6-c]bis(1,2,5-thiadiazole))] ( PAF-
+C12NT ), and poly ACHTUNGTRENNUNG[4,8-di(2,3-didecylthiophen-5-yl)-2,6-
+benzo[1,2-b:4,5-b ’]dithiophene-alt-3,7-(di(3 ’-dodecyl-5-(2,2 ’-
+bithienyl))-naphtho[1,2-c:5,6-c]bis(1,2,5-thiadiazole))](PBDT-C12NT ; Scheme 1). Fluorene (F),
+[35–36]carbazole
+(Cz),[37–38]alkylidene fluorene (AF),[39,40]and BDT[41–44]were
+selected as the donor units, because they have been shownto endow polymers with good absorption spectra and suita-ble molecular-energy levels. Considering the fact that theNT unit is a comparatively rigid aromatic structure that is
+coplanarized with the polymer backbone, NT-based poly-
+mers may suffer severe solubility issues. Therefore, a dodecylside-chain was introduced into the bithiophene spacer to im-prove the solubility of the resulting polymers in common or-ganic solvents. The PSCs investigated herein adopted an in-verted device geometry because inverted devices typicallydemonstrate better ambient stability compared to conven-tional devices, owing to the avoidance of the corrosive hole-
+Scheme 1. Synthesis of the monomers and the polymers.
+Chem. Asian J. 2014,9, 2104 – 2112 /C23 2014 Wiley-VCH Verlag GmbH & Co. KGaA, Weinheim 2105
+www.chemasianj.org Hin-Lap Yip, Fei Huang et al.
+transport layer of PEDOT:PSS and a low-workfunction
+cathode.[13,14]The photovoltaic properties of devices based
+on the resulting polymers as donors and PC61BM or
+PC71BM as acceptors were investigated. Devices based on
+the synthesized polymers and PCBM-blend films as anactive layer displayed efficient PCEs; the highest efficiencywas achieved for PF-C12NT , with V
+oc=0.87 V, Jsc=
+12.19 mAcm/C02,F F=61.36%, and PCE =6.51%. To the best
+of our knowledge, this result one of the highest PCEsfor PSCs that contain a fluorene segment in the donor poly-mer.
+Results and Discussion
+Synthesis and Characterization
+The synthetic routes to the monomers and polymers are
+shown in Scheme 1. The key NT-based monomer was syn-thesized in a total of five steps. 5-Bromo-3 ’-dodecyl-2,2 ’-bi-
+thiophene ( 1) was prepared by a palladium-catalyzed
+Kumada coupling reaction of 2-bromo-3-dodecylthiophenewith 2,5-dibromothiophene. Then, it was lithiated with n-bu-
+tyllithium, followed by quenching with tributylstannyl chlo-ride to give 5-(tributylstannyl)-3 ’-dodecyl-2,2 ’-bithiophene
+(2). 3,7-(Di(5 ’-bromo-3 ’-dodecyl-5-(2,2 ’-bithienyl))-naph-
+tho[1,2-c:5,6-c]bis(1,2,5-thiadiazole)) ( M1) was synthesized
+in a two-step procedure, which consisted of a Stille coupling
+reaction of 4,9-dibromonaphtho[1,2-c:5,6-c]bis(1,2,5-thiadia-
+zole) ( Br
+2NT) with compound 2and bromination of the re-
+sulting compound ( 3) in THF. The conjugated polymers
+were prepared by Suzuki or Stille polymerization reactionswith [Pd ACHTUNGTRENNUNG(PPh
+3)4] as a catalyst in good yields. The resulting
+polymers were collected in MeOH and purifed by successiveSoxhlet extraction with MeOH, acetone, and n-hexane (24 h
+each) to remove any oligomers and residual catalyst. Then,
+the polymers were dissolved in warm o-dichlorobenzene ( o-
+DCB) and a PTFE filter was used to filter the solution.However, only PF-C12NT was successfully filtered; the
+other polymers were tried without success, probably owingto their poor solubility in common solvents (8.6, 1.6, 6.1,and 3.4 mgmL
+/C01forPF-C12NT ,PAF-C12NT ,PCz-C12NT
+andPBDT-C12NT ino-DCB at room temperature, respec-
+tively). The molecular structures of all of the intermediates
+and monomers were verified by NMR spectroscopy. Themolecular weights of the polymers were evaluated by high-temperature gel-permeation chromatography (GPC) at150
+8C with 1,2,4-trichlorobenzene as the eluent. The
+number-average molecular weights ( Mns) and polydispersity
+indexes (PDIs) of all of the polymers were within the ranges16.6–23.4 kDa and 2.95–3.89, respectively (Table 1). Differ-
+ential scanning calorimetry (DSC) and thermogravimetric
+analysis (TGA; Figure 1) were used to study the thermalproperties of the polymers. No phase transition was ob-served up to 300
+8C for all of the polymers, based on the
+DSC analysis. All of the polymers had decomposition tem-peratures (defined as the temperature at which 5% weight-loss was observed, T
+d) over 400 8C under a nitrogen atmos-phere, as determined by TGA analysis, thus indicating their
+excellent thermal stabilities.
+Optical and Electrochemical Properties
+To investigate the photophysical properties of the polymers,
+UV/Vis absorption spectra of the polymers as solutions in o-
+DCB and as solid films were recorded (Figure 2, Table 2).All of the D–A polymers exhibited two absorption bandsboth in solution and as thin films: short-wavelength peaks,located at about 400–500 nm, which originated from p–p*
+transitions, and long-wavelength peaks, located at about590–670 nm, which could be ascribed to intramolecular
+charge transfer (ICT) between the donor and acceptor units.
+In solution, PAF-C12NT andPBDT-C12NT exhibited clear-
+ly red-shifted ICT absorbance peaks compared to PF-
+C12NT andPCz-C12NT , which could be explained by stron-
+ger ICT interactions between the donor and acceptor unitsinPAF-C12NT andPBDT-C12NT . The absorption maxima
+(l
+max)o f PF-C12NT ,PAF-C12NT ,PCz-C12NT , and PBDT-
+C12NT in solution were 585, 621, 592, and 662 nm, respec-
+tively. In the films, all of the polymers showed a slightly
+bathochromic shift compared with their corresponding spec-tra in solution, thus indicating the presence of intermolecu-lar interactions in the solid state. However, for PAF-C12NT
+andPBDT-C12NT , the similar absorption onsets in the spec-
+tra of the solutions and films indicated that strong packingof the polymers might have already taken place in solution.Table 1. Molecular-weight and polydispersity indices of the polymers.
+Polymer Mn[kDa] Mw[kDa] PDI
+PF-C12NT 23.4 69.3 2.95
+PAF-C12NT 16.6 59.9 3.60
+PCz-C12NT 21.6 84.3 3.89
+PBDT-C12NT 22.3 69.4 3.10
+Figure 1. Thermogravimetric analysis of the polymers.
+Chem. Asian J. 2014,9, 2104 – 2112 /C23 2014 Wiley-VCH Verlag GmbH & Co. KGaA, Weinheim 2106
+www.chemasianj.org Hin-Lap Yip, Fei Huang et al.
+Interestingly, both PF-C12NT and PCz-C12NT showed
+much higher absorption coefficients than the other two poly-mers over the whole visible-light region. This result is bene-ficial because a high absorption coefficient of a conjugatedpolymer means that it can harvest photons more efficientlyand, therefore, achieve a large short-circuit current in PSCs.The optical bandgaps of the polymers were within the range1.51–1.68 eV, as estimated from
+the absorption onset. The UV/Vis absorption spectra showed
+that the optical properties of
+the resultant polymers could beeffectively tuned by simplychanging the electron-donatingability of the donor units in thebackbone.
+Cyclic voltammetry (CV)
+measurements were performed
+to evaluate the electrochemical
+properties and molecular energy levels of the conjugatedpolymers. Graphite, Pt wire, and Ag/AgCl were used as theworking electrode, counter electrode, and reference elec-trode, respectively. All of the measurements were performedin a 0.1 msolution of tetrabutyl ammonium hexafluorophos-
+phate in MeCN at a scan rate of 50 mVs
+/C01under an inert at-
+mosphere. The electrochemical oxidation onset potentials
+(Eox)o f PF-C12NT ,PAF-C12NT ,PCz-C12NT , and PBDT-
+C12NT (referenced to ferrocene/ferrocenium, Fc/Fc+) were
+0.67, 0.60, 0.55, and 0.39 V, respectively, which correspondedto HOMO energy levels of /C05.47,/C05.40,/C05.35, and
+/C05.19 eV, based on the equation HOMO =/C0e ACHTUNGTRENNUNG(E
+ox+4.80)
+(Figure 3). The LUMO energy levels, which were estimatedfrom the reduction potentials of the polymers, were /C03.49,
+/C03.48,/C03.50, and /C03.52 eV, respectively. The HOMO levels
+of the polymers were gradually raised as the electron-donat-
+ing ability of the donor units increased. Because V
+ocis relat-
+ed to the offset between the HOMO levels of the donor ma-terials and the LUMO levels of the acceptor materials, therelatively deep-lying HOMO levels of the resultant poly-mers ensure a high V
+ocin solar-cell devices. Notably, the
+LUMO levels of all of the polymers are approximately
+Figure 2. UV/Vis absorption spectra of the polymers: a) in CH2Cl2;b )a s
+solid films.Table 2. Optical and electrochemical properties of the polymers.
+Copolymer In solution Film EgoptEHOMO ELUMO m
+lmax[nm] lonset[nm] lmax[nm] lonset[nm] [eV] [eV] [eV] [cm2V/C01s/C01]
+PF-C12NT 420,
+585700 430,
+591740 1.68 /C05.47 /C03.49 1.34/C14810/C04
+PAF-C12NT 445,
+621799 445,
+630800 1.55 /C05.40 /C03.48 1.54/C14810/C04
+PCz-C12NT 420,
+592733 438,
+608759 1.63 /C05.35 /C03.50 2.63/C14810/C04
+PBDT-C12NT 505,
+662812 494,
+670821 1.51 /C05.19 /C03.52 2.74/C14810/C05
+Figure 3. Cyclic voltammograms of the polymer films in Bu4NPF6solu-
+tion (0.1 min MeCN); scan rate: 50 mVs/C01.
+Chem. Asian J. 2014,9, 2104 – 2112 /C23 2014 Wiley-VCH Verlag GmbH & Co. KGaA, Weinheim 2107
+www.chemasianj.org Hin-Lap Yip, Fei Huang et al.
+0.3 eV higher than that of the fullerene derivative of the
+PCBM acceptor ( /C03.78 eV, Figure 3), which indicated that
+charge transfer from the polymers to PCBM would be effi-
+cient.
+Photovoltaic Properties
+PSC devices with an inverted structure of ITO/PF3N/C0OX/
+active layer/MoO3/Al were fabricated to investigate the pho-
+tovoltaic properties of the polymers. A thin layer of PF3N/C0
+OX (thickness: about 5 nm) was placed on the top of ITO
+to improve the electron selectivity at the cathode inter-
+face.[45–47]The BHJ photoactive layer was prepared by spin-
+coating a solution of the polymer/PCBM in o-DCB onto the
+top of PF3N/C0OX layer and the devices were tested under
+the AM 1.5G, 100 mWcm/C02illumination, with an active of
+area of 0.16 cm2.T h e J–Vcharacteristics are shown in
+Figure 4; the values of Jsc,Voc, FF, and PCE of the resulting
+PSCs are summarized in Table 3.
+As shown in Table 3, active layers with different polymer/
+PC61BM (p:n) ratios were tested and the optimal p:n ratios
+for these polymers were 1:1.5 for PF-C12NT and PAF-
+C12NT , 1:2 for PCz-C12NT , and 1:1 for PBDT-C12NT .
+Promising photovoltaic properties of all of the polymerswere obtained, with PCEs over 3% in all cases. The V
+oc
+values of the solar cells decreased as the electron-donating
+ability of the donor units increased, consistent with the
+HOMO levels of the polymers. 1,8-Diiodooctane (DIO) was
+employed as a processing additive to further optimize thedevice performance. The J
+scand/or FF values of PSCs based
+onPF-C12NT ,PCz-C12NT andPBDT-C12NT could be ef-
+fectively improved by adding small amounts of DIO, thusleading to increased PCEs. However, for PAF-C12NT , the
+additive had a negative effect on the device performance,
+owing to a dramatically decreased FF, in spite of an increase
+inJ
+sc. When PC71BM was used as an acceptor, an increased
+Jscvalue was observed in all of the solar-cell devices, owing
+to a much stronger absorption of PC71BM in the visible-light
+region. However, in some cases, such as the PAF-C12NT -
+andPBDT-C12NT -based PSCs, the FF values were signifi-
+cantly lower than those in the polymer/PC61BM devices,
+which counterbalanced the absorption advantage of PC71BMand resulted in a poorer PCE. Notably, under the optimized
+conditions, all of the PSCs showed high Jscvalues (above
+10 mAcm/C02), regardless of the
+donor segments, which demon-strated a good photocurrent-generation property of NT-based polymers. Under opti-mized processing conditions,the PCEs of the devices basedon PF-C12NT ,PAF-C12NT ,
+PCz-C12NT and PBDT-C12NT
+were 6.51%, 3.64%, 4.85%,and 5.00%, respectively. Thehigher photovoltaic perfor-mance of the PF-C12NT -based
+device was mainly due toa higher V
+ocvalue, which origi-
+Figure 4. a) J–Vcurves and b) EQE spectra of devices with the configura-
+tion: ITO/PF3N/C0OX/active-layer/MoO3/Al.
+Table 3. Photovoltaic performance of devices measured under simulated light (AM 1.5G, 100 mWcm/C02).
+Active layer (w/w) Weight ratio (p/n) Voc Jsc FF PCE
+Polymer (P) Acceptor (A) [V] ACHTUNGTRENNUNG[mAcm/C02] [%] [%]
+PF-C12NT PC61BM 1:1.5 0.93 7.93 53.20 3.93
+1:1.5 (2% DIO) 0.89 9.59 64.54 5.51
+PC71BM 1:1.5 (2% DIO) 0.87 12.19 61.36 6.51
+PAF-C12NT PC61BM 1:1.5 0.69 8.45 62.46 3.64
+1:1.5 (2% DIO) 0.69 9.12 54.77 3.45
+PC71BM 1:1.5 0.64 10.37 47.52 3.15
+PCz-C12NT PC61BM 1:2 0.82 7.99 46.55 3.05
+PC61BM 1:2 (2% DIO) 0.77 8.85 59.70 4.07
+PC71BM 1:2 (2% DIO) 0.76 11.31 56.41 4.85
+PBDT-C12NT PC61BM 1:1 0.70 10.78 62.44 4.71
+1:1 (2% DIO) 0.68 10.74 68.53 5.00
+PC71BM 1:1 (2% DIO) 0.68 11.74 58.40 4.66
+Chem. Asian J. 2014,9, 2104 – 2112 /C23 2014 Wiley-VCH Verlag GmbH & Co. KGaA, Weinheim 2108
+www.chemasianj.org Hin-Lap Yip, Fei Huang et al.
+nated from the low-lying HOMO energy level ( /C05.47 eV) of
+the polymer. In addition, the good solubility also played animportant role, because it gave rise to a higher M
+nvalue and
+a lower PDI of PF-C12NT . In contrast, the other polymers
+with poorer solubilities were harder to filter, which mayhave resulted in a small fraction of insoluble polymer seg-ments. These insoluble segments may lead to a poor filmmorphology, which adversely affects the V
+ocvalue and,
+therefore, result in a lower PCE. Moreover, the higher ab-sorption coefficient of PF-C12NT also contributes to
+a higher short-circuit current in PSCs. To investigate the in-
+fluence of the surface topographic features of the BHJ
+active films on the device performance, the nanoscale mor-phology of the active layers under the optimal processingconditions were examined by using tapping-mode atomicforce microscopy (AFM, Figure 5). The root-mean-squareroughness of BHJ films of PF-C12NT ,PAF-C12NT ,PCz-
+C12NT , and PBDT-C12NT were 2.6, 1.2, 3.2, and 4.5 nm, re-
+spectively. Although the surfaces of the blend films were
+comparatively rough, no clear large-scale phase separations
+were observed, which indicated that the polymers andPCBM were reasonably mixed.
+To study the spectroscopic responsiveness of the PSCs,
+EQE measurements were recorded (Figure 4). Devicesbased on PF-C12NT showed the best photoresponse over
+a broad range (380–700 nm) and the EQE peak valuereached 70% at about 550 nm. The calculated current densi-
+ties, as obtained by integrating the EQE spectra, were 11.72,
+10.03, 10.78, and 11.26 mAcm
+/C02for PF-C12NT ,PAF-
+C12NT ,PCz-C12NT , and PBDT-C12NT , respectively, in
+good agreement with the Jscvalues as obtained from the
+PSC devices.
+Mobility
+The charge-transport properties of the donor polymer in
+a BHJ film are an important factor in determining the effi-ciency of the PSC. To evaluate the hole mobility of the re-sultant polymers, their corresponding hole-only devices withthe configuration ITO/poly(3,4-ethylenedioxythiophene):p-oly-(styrenesulfonate) (PEDOT:PSS)/active-layer/MoO
+3/Al
+were fabricated and the hole mobilities were obtained byusing the space charge limited current (SCLC) model, in
+which the active layers were prepared under the optimaldevice conditions (see above). The mobilities were deter-
+mined by fitting the dark currents to the model of a single-
+carrier SCLC, according to the equation J=(9/8) e
+0ermh((V2)/
+(d3)), where Jis the current, mhis the zero-field mobility, e0
+is the permittivity of free space, eris the relative permittivity
+of the material, dis the thickness of the polymer layer, and
+Vis the effective voltage. The effective voltage was obtained
+by subtracting the built-in voltage ( Vbi) and the voltage drop
+(Vs) from the series resistance of the substrate from the ap-
+plied voltage ( Vappl), according to V=Vappl/C0Vbi/C0Vs. The mo-
+bilities were extracted by modeling the dark currents in theSCLC region and calculated from the slope of the J
+1/2–V
+curves (Figure 6). The hole mobilities of PF-C12NT ,PAF-
+C12NT , and PCz-C12NT , as extracted by using the SCLC
+model, were 1.34/C14810/C04, 1.54/C14810/C04, and 2.63/C148
+10/C04cm2V/C01s/C01, respectively, whereas PBDT-C12NT exhibit-
+ed a slightly lower hole mobility of 2.74/C14810/C05cm2V/C01s/C01.
+Nevertheless, these results indicated that the differences be-
+tween the Jscand FF values for different PSCs were not seri-
+ously affected by the hole mobilities of the polymers.
+Figure 5. AFM height images of the active layers under optimal conditions: a) PF-C12NT ;b )PAF-C12NT ;c )PCz-C12NT ; and d) PBDT-C12NT . All
+images are 5 mm/C1485 mm.
+Figure 6. J1/2–Vcharacteristics of devices with the configuration: ITO/PE-
+DOT:PSS/active-layer/MoO3/Al. The solid lines represent the fit curves.
+Chem. Asian J. 2014,9, 2104 – 2112 /C23 2014 Wiley-VCH Verlag GmbH & Co. KGaA, Weinheim 2109
+www.chemasianj.org Hin-Lap Yip, Fei Huang et al.
+Conclusions
+Four new low-bandgap polymers based on a naphtho[1,2-
+c:5,6-c]bis(1,2,5-thiadiazole) scaffold and different donor
+units bridged by a bithiophene spacer were synthesized.Owing to the difference in the electron-donating ability ofthe donor units, the energy levels, absorption spectra,bandgaps, and carrier mobilities of the resulting polymerswere systematically tuned. Under optimized conditions, highJ
+scvalues (above 10 mAcm/C02) were observed in PSCs based
+on all of the different polymers, which indicated efficient
+photocurrent generation from the NT-based polymers. The
+best devices were based on the active layer of PF-C12NT
+mixed with PC71BM in a 1:1.5 ratio, which yielded a Voc
+value of 0.87 V, a Jscvalue of 12.19 mAcm/C02, a FF value of
+61.36%, and a high PCE of 6.51% under simulated sunlight.Other polymers also showed good photovoltaic properties,with PCE values of 3.64%, 4.85%, and 5.00% for the corre-sponding devices with PAF-C12NT ,PCz-C12NT , and
+PBDT-C12NT , respectively. These results demonstrate that
+NT-based polymers are promising donor materials for high-performance solar cells.
+Experimental Section
+Materials
+Naphtho[1,2-c:5,6-c]bis(1,2,5-thiadiazole),[24]2,7-bis(4,4,5,5-tetramethyl-
+1,3,2-dioxaborolan-2-yl)-9,9-dioctylfluorene ( 4),[48]2,7-bis-(4 ’,4’,5’,5’-tetra-
+methyl-1 ’,3’,2’-dioxaborolan-2 ’-yl)-N-9’’-heptadecanylcarbazole ( 5),[49]2,7-
+di(4,4,5,5-tetramethyl-1,3,2-dioxaborolan-2-yl)-9-(9-hexyltricosan-11-yli-dene)-9H-fluorene ( 6),
+[39]and 2,6-bis(trimethyltin)-4,8-di(2,3-didecylthio-
+phen-5-yl)-benzo[1,2-b:4,5-b ’]dithiophene ( 7)[24]were prepared according
+to literature procedures. All of the chemicals and reagents were pur-chased from commercial sources (Aldrich, Acros, and Alfa Aesar) andused without further purification unless otherwise stated.
+5-Bromo-3 ’-dodecyl-2,2 ’-bithiophene ( 1)
+A solution of 2-bromo-3-dodecyl-thiophene (33.1 g, 100 mmol) in anhy-
+drous THF (50 mL) was added dropwise to a suspension of magnesium
+powder (2.88 g, 120 mmol) in THF (50 mL) under an argon atmosphere.The mixture was heated at reflux for 3 h and then cooled to 0
+8C. The as-
+prepared Grignard reagent was added to a solution of 2,5-dibromothio-
+phene (24.2 g, 100 mmol) and [Pd ACHTUNGTRENNUNG(dppf)Cl2] (2.5 g, dppf =1,1’-bis(diphe-
+nylphosphino)ferrocene) in anhydrous THF (50 mL) and the mixture wasstirred for 2 h at 0
+8C. The reaction mixture was warmed to RT and
+stirred overnight. The mixture was quenched with n-hexane and poured
+into water. Then, it was extracted twice with petroleum ether and the or-
+ganic phase was dried over MgSO4and concentrated under vacuum. The
+crude product was purified by column chromatography on silica gel ( n-
+hexane) to yield the pure product as a colorless oil (13.8 g, 33% yield).
+1H NMR (CDCl3, 300 MHz): d=7.17 (d, J=5.15 Hz, 1H), 7.00 (d, J=
+3.80 Hz, 1H), 6.91(d, J=5.27 Hz, 1H), 6.84 (d, J=3.81 Hz, 1H), 2.69 (t,
+2H), 1.58 (m, 2H), 1.29 (m, 18H), 0.88 ppm (t, 3H);13C NMR (CDCl3,
+300 MHz): d=140.27, 137.78, 130.14, 129.89, 129.54, 126.23, 124.23,
+111.73, 31.93, 30.72, 29.68, 29.65, 29.57, 29.46, 29.43, 29.36, 29.07, 22.70,
+14.13 ppm.
+5-(Tributylstannyl)-3 ’-dodecyl-2,2 ’-bithiophene ( 2)
+nBuLi (1.6 minn-hexane, 22.5 mL, 36 mmol) was added dropwise with
+stirring to a solution of compound 1in anhydrous THF (100 mL) at
+/C0788C and the reaction mixture was held at /C0788C for 15 min under an
+argon atmosphere. Then, a solution of S nBu3Cl (10 mL, 36 mmol) wasadded in one portion and the reaction mixture was stirred for 30 min at
+/C0788C. Subsequently, the mixture was warmed to RT and stirred for 6 h.
+Then, it was poured into water, washed with a saturated aqueous solution
+of brine, and extracted twice with petroleum ether. The organic phasewas dried over anhydrous MgSO
+4and concentrated under vacuum to
+yield a colorless oil, which was used directly in the next step without fur-
+ther purification.1H NMR (CDCl3, 300 MHz): d=7.23 (d, J=3.36 Hz,
+1H), 7.13 (d, J=5.19 Hz, 1H), 7.10 (d, J=3.36 Hz, 1H), 6.91 (d, J=
+5.19 Hz, 1H), 2.75 (t, 2H), 1.84 (m, 2H), 0.85–1.75 ppm (m, 48H).
+3,7-(Di(3 ’-dodecyl-5-(2,2 ’-bithiophenyl)naphtho[1,2-c:5,6-c]bis(1,2,5-
+thiadiazole)) ( 3)
+Compound 2(3.5 g, 5.6 mmol), 3,7-dibromonaphtho[1,2-c:5,6-c]bis(1,2,5-
+thiadiazole) (5.6 g, 14 mmol), and anhydrous DMF (50 mL) were placedin a round-bottomed flask. The mixture was purged with argon for
+15 min. Then, [Pd ACHTUNGTRENNUNG(PPh
+3)4] (300 mg) was added and the solution was
+purged with argon for an additional 15 min. The reaction mixture washeated at 120
+8C and stirred for 8 h. Then, the reaction mixture was
+cooled to RT and precipitated in MeOH. The crude product was collect-
+ed by filtration and purified by column chromatography on silica gel (pe-
+troleum ether/CH2Cl2, 5:1 v:v) to give compound 3as a dark-red solid
+(3.63 g, 28% yield).1H NMR (CDCl3, 300 MHz): d=8.53 (s, 2H), 8.02
+(d,J=3.87 Hz 2H), 7.21 (d, J=5.18 Hz, 2H), 7.08 (d, J=3.88 Hz, 2H),
+6.97 (d, J=5.19 Hz, 2H), 2.85 (t, 4H), 1.69 (m, 4H), 1.24 (m, 36H),
+0.84 ppm (t, 6H);13C NMR (CDCl3, 300 MHz): d=152.95, 151.82,
+140.11, 138.58, 138.12, 130.58, 130.23, 128.82, 126.26, 125.67, 124.19,124.05, 121.25, 31.93, 30.61, 29.75, 29.69, 29.58, 29.39, 22.70, 14.13 ppm.
+3,7-(Di(5 ’-bromo-3 ’-dodecyl-5-(2,2 ’-bithiophenyl)naphtho[1,2-c:5,6-
+c]bis(1,2,5-thiadiazole)) ( M1)
+Compound 3(0.96 g, 1.06 mmol) was added to anhydrous THF (200 mL)
+in a round-bottomed flask. Then, N-bromosuccinimide (NBS, 0.45 g,
+2.55 mmol) was added in one portion and the reaction mixture was
+stirred for 24 h. Then, the mixture was poured into water and the red
+bromide product was precipitated. The crude product was collected byfiltration and purified by recrystallization from THF/ n-hexane to give
+compound M1as a dark-red solid (0.90 g, 80% yield).
+1H NMR (CDCl3,
+300 MHz): d=9.02 (s, 2H), 8.25 (d, J=3.90 Hz, 2H), 7.19 (d, J=3.93 Hz,
+2H), 6.95 (s, 2H), 2.82 (t, 4H), 1.69 (m, 4H), 1.24 (m, 36H), 0.84 ppm (t,6H).
+Synthesis of PF-C12NT
+2,7-Bis(4,4,5,5-tetramethyl-1,3,2-dioxaborolan-2-yl)-9,9-dioctyl fuorene
+(4) (64.2 mg,0.10 mmol), compound M1 (106.7 mg, 0.10 mmol), [Pd-
+ACHTUNGTRENNUNG(PPh
+3)4] (5 mg), toluene (4 mL), and 20% aqueous tetrabutylammonium
+hydroxide (1 mL) were added into a 35 mL reaction vial. The vial waspurged with argon, sealed, and the vial was heated in a microwave reac-
+tor at 120
+8C for 45 min. Then, the reaction mixture was cooled to ambi-
+ent temperature and precipitated with MeOH. The solid was collected byfiltration. After drying in a vacuum oven, the crude product was purifiedby Soxhlet extraction with MeOH, acetone, and n-hexane to remove any
+oligomers and residual catalyst; the resulting material was dissolved in
+warmed o-dichlorobenzene (100 mL). The solution was filtered through
+a PTFE filter, concentrated, and precipitated with MeOH to yield PF-
+C12NT as a dark-green solid (92.5 mg, 70% yield).
+Synthesis of PCz-C12NT
+The polymerization procedure for 2,7-bis-(4 ’,4’,5’,5’-tetramethyl-1 ’,3’,2’-di-
+oxaborolan-2 ’-yl)-N-9’’-heptadecanylcarbazole ( 5, 65.8 mg, 0.10 mmol)
+and compound M1(106.7 mg, 0.10 mmol) was the same as that for PF-
+C12NT. PAF-C12NT was obtained as a dark-green solid (122.2 mg, 91%
+yield).
+Synthesis of PAF-C12NT
+The polymerization procedure for 2,7-di(4,4,5,5-tetramethyl-1,3,2-dioxa-
+borolan-2-yl)-9-(9-hexyltricosan-11-ylidene)-9H-fluorene ( 6, 82.3 mg,
+0.10 mmol) and compound M1(106.7 mg, 0.10 mmol) was the same as
+Chem. Asian J. 2014,9, 2104 – 2112 /C23 2014 Wiley-VCH Verlag GmbH & Co. KGaA, Weinheim 2110
+www.chemasianj.org Hin-Lap Yip, Fei Huang et al.
+that for PF-C12NT , except for the filtering process. PAF-C12NT was ob-
+tained as a dark-green solid (138.5 mg, 92% yield).
+Synthesis of PBDT-C12NT
+2,6-Bis(trimethyltin)-4,8-di(2,3-didecylthiophen-5-yl)-benzo[1,2-b:4,5-
+b’]dithiophen ( 7, 124.1 mg,0.10 mmol), compound M1 (106.7 mg,
+0.10 mmol), [Pd ACHTUNGTRENNUNG(PPh3)4] (5 mg), and toluene (7 mL) were placed in
+a 35 mL reaction vial. The vial was purged with argon, sealed, and
+heated in a microwave reactor at 170 8C for 45 min. Then, the reaction
+mixture was cooled to ambient temperature and precipitated withMeOH. The solid was collected by filtration. After drying in a vacuum
+oven, the crude product was purified by Soxhlet extraction with MeOH,
+acetone, and n-hexane to remove any oligomers and residual catalyst. Fi-
+nally, the polymer PBDT-C12NT was obtained as a black solid (157.3 mg,
+85% yield).
+Instruments and CharacterizationNMR data were collected on a Bruker AVANCE Digital 300 MHz NMR
+workstation. Gel-permeation chromatography (150
+8C in 1,2,4-trichloro-
+benzene) was performed on a Polymer Laboratories PL220 Chromato-
+graph with linear polystyrene as a reference sample. UV/Vis absorption
+spectra were recorded on a HP 8453 spectrophotometer. The solutionsthat were used for the UV/Vis spectroscopic measurements were dis-solved in o-DCB and the films were drop-coated onto a quartz substrate.
+Differential scanning calorimetry measurements were performed on
+a Netzsch DSC 204 under a N
+2flow at heating and cooling rates of
+108Cmin/C01. Thermogravimetric analyses were performed on a Netzsch
+TG 209 under a N2flow at a heating rate of 10 8Cmin/C01. Electrochemical
+cyclic voltammetry was performed on CHI 600D electrochemical work-
+station at a scan rate of 50 mVs/C01. Atomic force microscopy measure-
+ments were performed on a Digita Instrumental DI Multimode Nano-scope IIIa in tapping mode.
+Fabrication and Characterization of Polymer Solar CellsITO glass substrates were used as the cathode in the polymer solar cells.
+The ITO-coated glass substrates were cleaned by sonication in detergent,deionized water, acetone, and 2-propanol and dried in a stream of N
+2.
+Then, the cross-linkable PF3N/C0OX (0.5 mgmL/C01) was spin-cast from
+MeOH/acetic acid (100:1 v/v) onto an ITO substrate to form a thin film
+(thickness: 5 nm) and the cross-linking process was performed by heatingthe half-dried films at 140
+8C for 25 min. Then, the bulk heterojunction
+composite (thickness: 80–100 nm) was spin-coated onto a PF3N/C0OX
+layer from a hot solution in o-DCB of the polymer (5 mgmL/C01) and
+PC61BM or PC71BM. Molybdenum oxide (MoO3, about 10 nm) was ther-
+mally deposited on top of the active layer through a shadow mask in
+a vacuum chamber, with an evaporation rate of 0.1 /C138s/C01under a vacuum
+of about 3/C14810/C04Pa. The effective area of the device was 0.16 cm2, as de-
+termined by the shadow mask that was used during the deposition of theAl electrode. Power-conversion efficiencies (PCEs) were measured under
+an AM 1.5 G XES-40S1 150W AAA Class Solar Simulator. The power of
+the sun simulation was calibrated before the testing by using a standardsilicon solar cell, thus giving a value of 100 mWcm
+/C02during the test. The
+current-density/voltage ( J–V) characteristics were recorded on a Keithley
+2400 Source Measure Unit. The spectroscopic response was measured by
+using a commercial photomodulation spectroscopic setup (Oriel). A cali-brated Si photodiode was used to determine the photosensitivity. The ex-ternal quantum efficiencies of the inverted PSCs were measured by using
+a commercial photomodulation spectroscopic setup (DSR100UV-B), in-
+cluding a xenon lamp, an optical chopper, a monochromator, and a lock-in amplifier that was operated by a PC computer (Zolix Instruments);a calibrated Si photodiode was used as a standard.
+Acknowledgements
+The work was financially supported by the Ministry of Science and Tech-
+nology (2014CB643501), the Natural Science Foundation of China(21125419, 51361165301), the Guangdong Natural Science Foundation
+(S2012030006232), and the Research Fund for the Doctoral Program of
+Higher Education of China (20120172140001).
+[1] G. Yu, J. Gao, J. C. Hummelen, F. Wudl, A. J. Heeger, Science 1995,
+270, 1789–1791.
+[2] L. Dou, J. You, Z. Hong, Z. Xu, G. Li, R. A. Street, Y. Yang, Adv.
+Mater. 2013,25, 6642–6671.
+[3] F. C. Krebs, Sol. Energy Mater. Sol. Cells 2009,93, 394–412.
+[4] G. Dennler, M. C. Scharber, C. J. Brabec, Adv. Mater. 2009,21,
+1323–1338.
+[5] B. C. Thompson, J. M. Frechet, Angew. Chem. Int. Ed. 2008,47,5 8 –
+77;Angew. Chem. 2008,120, 62–82.
+[6] P.-L. T. Boudreault, A. Najari, M. Leclerc, Chem. Mater. 2011,23,
+456–469.
+[7] C. L. Chochos, S. A. Choulis, Prog. Polym. Sci. 2011,36, 1326–1414.
+[8] C. Duan, K. Zhang, C. Zhong, F. Huang, Y. Cao, Chem. Soc. Rev.
+2013,42, 9071–9104.
+[9] J. Y. Kim, K. Lee, N. E. Coates, D. Moses, T.-Q. Nguyen, M. Dante,
+A. J. Heeger, Science 2007,317, 222–225.
+[10] K. Lee, J. Y. Kim, S. H. Park, S. H. Kim, S. Cho, A. J. Heeger, Adv.
+Mater. 2007,19, 2445–2449.
+[11] H.-L. Yip, A. K. Y. Jen, Energy Environ. Sci. 2012,5, 5994.
+[12] Z. He, C. Zhong, X. Huang, W. Y. Wong, H. Wu, L. Chen, S. Su, Y.
+Cao, Adv. Mater. 2011,23, 4636–4643.
+[13] T. Yang, M. Wang, C. Duan, X. Hu, L. Huang, J. Peng, F. Huang, X.
+Gong, Energy Environ. Sci. 2012,5, 8208–8214.
+[14] Z. He, C. Zhong, S. Su, M. Xu, H. Wu, Y. Cao, Nat. Photonics 2012,
+6, 591–595.
+[15] J. You, L. Dou, K. Yoshimura, T. Kato, K. Ohya, T. Moriarty, K.
+Emery, C. C. Chen, J. Gao, G. Li, Y. Yang, Nat. Commun. 2013,4,
+1446–1455.
+[16] L. Dou, J. You, J. Yang, C.-C. Chen, Y. He, S. Murase, T. Moriarty,
+K. Emery, G. Li, Y. Yang, Nat. Photonics 2012,6, 180–185.
+[17] P. M. Beaujuge, J. M. Frechet, J. Am. Chem. Soc. 2011,133, 20009–
+20029.
+[18] S. G/C252nes, H. Neugebauer, N. S. Sariciftci, Chem. Rev. 2007,107,
+1324–1338.
+[19] Y.-J. Cheng, S.-H. Yang, C.-S. Hsu, Chem. Rev. 2009,109, 5868–
+5923.
+[20] X. Zhan, D. Zhu, Polym. Chem. 2010,1, 409–419.
+[21] C. Duan, F. Huang, Y. Cao, J. Mater. Chem. 2012,22, 10416–10434.
+[22] Y. Li, Acc. Chem. Res. 2012,45, 723–733.
+[23] R. L. Uy, S. C. Price, W. You, Macromol. Rapid Commun. 2012,33,
+1162–1177.
+[24] M. Wang, X. Hu, P . Liu, W. Li, X. Gong, F. Huang, Y. Cao, J. Am.
+Chem. Soc. 2011,133, 9638–9641.
+[25] T. Yang, M. Wang, Y. Cao, F. Huang, L. Huang, J. Peng, X. Gong,
+S. Z. D. Cheng, Y. Cao, Adv. Energy Mater. 2012,2, 523–527.
+[26] M. Wang, X. Hu, L. Liu, C. Duan, P. Liu, L. Ying, F. Huang, Y. Cao,
+Macromolecules 2013,46, 3950–3958.
+[27] I. Osaka, M. Shimawaki, H. Mori, I. Doi, E. Miyazaki, T. Koganeza-
+wa, K. Takimiya, J. Am. Chem. Soc. 2012,134, 3498–3507.
+[28] I. Osaka, T. Kakara, N. Takemura, T. Koganezawa, K. Takimiya, J.
+Am. Chem. Soc. 2013,135, 8834–8837.
+[29] I. Osaka, T. Abe, M. Shimawaki, T. Koganezawa, K. Takimiya, ACS
+Macro Lett. 2012,1, 437–440.
+[30] C.-P. Chen, S.-H. Chan, T.-C. Chao, C. Ting, B.-T. Ko, J. Am. Chem.
+Soc. 2008,130, 12828–12833.
+[31] P. M. Beaujuge, W. Pisula, H. N. Tsao, S. Ellinger, K. M/C252llen, J. R.
+Reynolds, J. Am. Chem. Soc. 2009,131, 7514–7515.
+[32] M. M. Wienk, M. Turbiez, J. Gilot, R. A. J. Janssen, Adv. Mater.
+2008,20, 2556–2560.
+[33] D. C. Watters, H. Yi, A. J. Pearson, J. Kingsley, A. Iraqi, D. Lidzey,
+Macromol. Rapid Commun. 2013,34, 1157–1162.
+[34] E. Wang, M. Wang, L. Wang, C. Duan, J. Zhang, W. Cai, C. He, H.
+Wu, Y. Cao, Macromolecules 2009,42, 4410–4415.
+Chem. Asian J. 2014,9, 2104 – 2112 /C23 2014 Wiley-VCH Verlag GmbH & Co. KGaA, Weinheim 2111
+www.chemasianj.org Hin-Lap Yip, Fei Huang et al.
+[35] A. A. B. Alghamdi, D. C. Watters, H. Yi, S. Al-Faifi, M. S. Almeataq,
+D. Coles, J. Kingsley, D. G. Lidzey, A. Iraqi, J. Mater. Chem. A 2013,
+1, 5165–5171.
+[36] X. J. Wang, E. Perzon, F. Oswald, F. Langa, S. Admassie, M. R. An-
+dersson, O. Inganas, Adv. Funct. Mater. 2005,15, 1665–1670.
+[37] S. H. Park, A. Roy, S. Beaupr/C216, S. Cho, N. Coates, J. S. Moon, D.
+Moses, M. Leclerc, K. Lee, A. J. Heeger, Nat. Photonics 2009,3,
+297–302.
+[38] H. Xie, K. Zhang, C. Duan, S. Liu, F. Huang, Y. Cao, Polymer 2012,
+53, 5675–5683.
+[39] J. Liu, H. Choi, J. Y. Kim, C. Bailey, M. Durstock, L. Dai, Adv.
+Mater. 2012,24, 538–542.
+[40] C. Du, C. Li, W. Li, X. Chen, Z. Bo, C. Veit, Z. Ma, U. Wuerfel, H.
+Zhu, W. Hu, F. Zhang, Macromolecules 2011,44, 7617–7624.
+[41] L. Huo, S. Zhang, X. Guo, F. Xu, Y. Li, J. Hou, Angew. Chem. Int.
+Ed.2011,50, 9697–9702; Angew. Chem. 2011,123, 9871–9876.
+[42] Y. Liang, Z. Xu, J. Xia, S. T. Tsai, Y. Wu, G. Li, C. Ray, L. Yu, Adv.
+Mater. 2010,22, E135–138.[43] D. C. Lim, K.-D. Kim, S.-Y. Park, E. M. Hong, H. O. Seo, J. H. Lim,
+K. H. Lee, Y. Jeong, C. Song, E. Lee, Y. D. Kim, S. Cho, Energy En-
+viron. Sci. 2012,5, 9803–9807.
+[44] M. Zhang, Y. Gu, X. Guo, F. Liu, S. Zhang, L. Huo, T. P. Russell, J.
+Hou, Adv. Mater. 2013,25, 4944–4949.
+[45] S. Liu, C. Zhong, J. Zhang, C. Duan, X. Wang, F. Huang, Sci. China
+Chem. 2011,54, 1745–1749.
+[46] C. Zhong, S. Liu, F. Huang, H. Wu, Y. Cao, Chem. Mater. 2011,23,
+4870–4876.
+[47] Y. Dong, X. Hu, C. Duan, P. Liu, S. Liu, L. Lan, D. Chen, L. Ying,
+S. Su, X. Gong, F. Huang, Y. Cao, Adv. Mater. 2013,25, 3683–3688.
+[48] F. Huang, L. Hou, H. Shen, J. Jiang, F. Wang, H. Zhen, Y. Cao, J.
+Mater. Chem. 2005,15, 2499–2507.
+[49] J. Zhang, W. Cai, F. Huang, E. Wang, C. Zhong, S. Liu, M. Wang, C.
+Duan, T. Yang, Y. Cao, Macromolecules 2011,44, 894–901.
+Received: February 8, 2014
+Published online: April 15, 2014
+Chem. Asian J. 2014,9, 2104 – 2112 /C23 2014 Wiley-VCH Verlag GmbH & Co. KGaA, Weinheim 2112
+www.chemasianj.org Hin-Lap Yip, Fei Huang et al.

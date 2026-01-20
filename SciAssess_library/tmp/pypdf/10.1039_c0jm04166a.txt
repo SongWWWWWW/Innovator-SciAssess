@@ -1,0 +1,569 @@
+Synthesis and applications of diﬂuorobenzothiadiazole based conjugated
+polymers for organic photovoltaics †
+Zhao Li, *aJianping Lu,bShing-Chi Tse,bJiayun Zhou,bXiaomei Du,aYe Taoband Jianfu Ding *a
+Received 30th November 2010, Accepted 7th January 2011
+DOI: 10.1039/c0jm04166a
+A new electron deﬁcient building block, diﬂuorobenzothiadiazole (FBT) was designed and synthesized
+for the ﬁrst time. Two low band gap polymers containing this unit or benzothiadiazole (BT) and anelectron rich unit, benzo[1,2-b:4,5-b
+0]dithiophene (BDT) were synthesized by Stille coupling reaction. It
+was found that ﬂuorine substitution signiﬁcantly lowered the energy levels but did not affect the UVabsorption properties of the polymer. Comparatively, the ﬂuorinated polymer showed a higher meltingpoint and a reduced solubility. The electrical and photovoltaic properties of these polymers werestudied by fabricating thin ﬁlm transistors and polymer solar cells. The solar cell based on FBT polymer
+and PC
+71BM gives power conversion efﬁciency up to 3.4% under AM 1.5 G illumination (100 mW
+cm/C02).
+1. Introduction
+Compared with inorganic silicon based solar cells, organic solar
+cells show huge commercial potentials for ﬂexible and large areaapplications, because the devices could be manufactured byexisting low-cost industrial technology, such as ink-jet and roll toroll printing. Another important advantage of organic solar cellsis the diversity of the molecular structures in organic chemistry,where numerous combinations of various building blocks areavailable. So the properties of the resulting materials, such assolubility, charge mobility and energy levels for photovoltaicapplications can be easily tuned.
+1
+Up to now, the most efﬁcient and commonly used architecture
+for the active layer of organic solar cells is the bulk hetero-junction (BHJ) structure of two components:
+2a conducting
+polymer as an electron donor and a fullerene derivative as anelectron acceptor. For the conducting polymers, several crucialproperties are required to achieve a highly efﬁcient solar cell.
+1
+First, it should have a good solubility and can be easily fabricatedinto a thin ﬁlm from solution. Second, the polymer should showhigh absorption toward sun light since fullerene derivatives onlyhas very limited absorption in the solar spectrum. Third, thepolymer should have a good hole mobility, at least comparable
+to the electron mobility of fullerene derivatives, so the separated
+charge carrier can be easily transported to the correspondingelectrodes. Forth, the energy levels of this polymer should matchwith fullerene to facilitate efﬁcient exciton separation and charge
+transfer.
+To satisfy these requirements, people usually build alternating
+copolymers comprised of electron rich and electron deﬁcientunits. On one hand, such a structure can induce intra-chaincharge transfer and dramatically lower the band gap of resultingpolymers. So the polymers often show strong absorption in thevisible region. On the other hand, their highest occupiedmolecular orbital (HOMO) and lowest unoccupied molecular
+orbital (LUMO) energy levels can be easily adjusted by choosing
+different combinations of electron rich and deﬁcient units.Among the vast variety of the developed electron deﬁcientblocks, 2,1,3-benzothiadiazole (BT) has attracted much researchattentions, and has been copolymerized with many electron richunits, such as ﬂuorene,
+34H-cyclopenta[2,1-b;3,4-b0]dithiophene,4
+carbazole,5benzo[1,2-b:4,5-b0]dithiophene (BDT),6dithieno[3,2-
+b:20,30-d]pyrrole,7dithienosilole,8indolo[3,2-b]carbazole,9and
+indenoﬂuorene etc.10High performance solar cell devices with
+power conversion efﬁciency (PCE) over 5% have been reportedby several groups based on these materials.
+4,8,11Furthermore,
+the 5 and 6 positions of BT are available to attach with
+a functional group to modify properties of the ﬁnal polymers.For example, Bo etc. introduced two alkyloxy chains there to
+improve the solubility of the resulting polymers.
+12Yamashita
+etc. fused other electron deﬁcient rings to these positions to
+obtain [1,2,5]thiadiazolo[3,4-g]quinoxaline and benzo[1,2-c;3,4-c
+0]bis[1,2,5]thiadiazole,13which demonstrated very strong elec-
+tron withdrawing capability and resulted in ultra-small bandgap polymers.
+14
+In this work, we attempted to introduce two ﬂuorine atoms
+onto these two positions to produce a new electron deﬁcient unit,
+4,7-di(thien-2-yl)-5,6-diﬂuoro-2,1,3-benzothiadiazole (FBT).
+This unit was then copolymerized with an electron rich BDT unitaInstitute for Chemical Process and Environmental Technology (ICPET),
+National Research Council of Canada (NRC), 1200 Montreal Road,Ottawa, ON, Canada K1A 0R6. E-mail: zhao.li@nrc-cnrc.gc.ca; jianfu.ding@nrc-cnrc.gc.ca
+bInstitute for Microstructural Sciences (IMS), National Research Council
+of Canada (NRC), 1200 Montreal Road, Ottawa, ON, Canada K1A 0R6
+† NRC Publication Number: NRCC 52825.
+3226 | J. Mater. Chem. , 2011, 21, 3226–3233 This journal is ªThe Royal Society of Chemistry 2011Dynamic Article Links C< Journal of
+Materials Chemistry
+Cite this: J. Mater. Chem. , 2011, 21, 3226
+www.rsc.org/materials PAPER
+Downloaded by UNIVERSITY OF SOUTH AUSTRALIA on 01 July 2012
+Published on 27 January 2011 on http://pubs.rsc.org | doi:10.1039/C0JM04166A
+View Online
+ / Journal Homepage
+ / Table of Contents for this issue
+to afford a new copolymer, poly(4,8-di(3-pentyl-unde-
+cyl)benzo[1,2-b:4,5-b0]dithiophene-alt-4,7-bis(4-octyl-2-thienyl)-
+5,6-diﬂuoro-2,1,3-benzothiadiazole) ( P2). For comparison, its
+non-ﬂuorinated counterpart, poly(4,8-di(3-pentyl-undecyl)benzo-
+[1,2-b:4,5-b0]dithiophene-alt-4,7-bis(4-octyl-2-thienyl)-2,1,3-
+benzothiadiazole) ( P1) was also prepared. Their optical,
+electrochemical, thermal properties, and their devices perfor-mance in thin ﬁlm transistors (TFT) and BHJ solar cells havebeen characterized. We demonstrated that the ﬂuorine substitu-tion did not change the UV absorption but pushed down theHOMO energy level, thus improved the environmental stabilityof corresponding polymer. The organic solar cells based on FBTpolymer also showed a higher power conversion efﬁciency (PCE)than BT polymer.
+2. Results and discussion
+2.1. Material design and synthesis
+Fluorinated conjugated polymers show very interesting
+features.15Fluorine atoms can lower both the HOMO and
+LUMO energy levels, so the materials will display a greaterresistance against the degradative oxidation. A lower HOMOenergy level also means a higher open circuit voltage (V
+oc) for
+polymer solar cells since V ocis usually determined by the
+difference between the HOMO of the polymer and the LUMO ofthe fullerene derivative.
+16These features are highly desired in
+polymer materials for photovoltaic applications. Indeed, highV
+ocand very high PCE were obtained by introducing ﬂuorine
+into organic photovoltaic polymers very recently.17
+Based on the well studied BT structure, we designed and
+synthesized ﬂuorinated BT as shown in Scheme 1. This synthesisstarted from nitration of 1,4-dibromo-2,3-diﬂuorobenzene,which was prepared using a reported two-step reaction in a highyield (90%).
+18The crude product can be puriﬁed by column
+chromatograph to give a pure product 1in a moderate yield
+(31%), which was then reacted with 2-tributyl stannyl-4-octylthiophene to give compound 2by palladium catalyzed Stille
+coupling reaction. Two nitro groups on 2were reduced to
+diamine 3using iron powder in acetic acid solution. Heterocycle
+4was prepared in 94% yield by reacting diamine 3with N-thionylaniline and trimethylsilyl chloride in pyridine at 80
+/C14C.19
+Dibromo-monomer 5was obtained by bromination of 4with
+NBS in chloroform using silica gel as catalyst. We introduced
+octyl side chains on each thiophene unit to improve the solubility
+of the resulting polymers.9,20
+Recently, benzo[1,2-b:4,5-b0]dithiophene (BDT) based poly-
+mers have shown very promising properties in organic electronicdevices, especially in polymer solar cells.
+17,21During the prepa-
+ration of this manuscript, You etc. reported a BDT based
+polymer with branched alkyl groups at the 4- and 8- position ofBDT.
+22However, detailed synthetic procedure, especially the
+synthesis of the key starting compound (branched alkyl chainsubstituted acetylene) was not reported. We independentlysynthesized a similar BDT monomer and the procedure is shown
+in Scheme 2. Compound 6was synthesized by a chain extension
+reaction of 1-octyne.
+23It is interesting that two equivalent of n-
+butyl lithium will react with 1-octyne to form a 1,3-dilithiooctyneintermediate, which will then react with 1-bromooctane on themore reactive 3-position to give compound 6after acid treatment
+and puriﬁcation. Alkynylmagnesium chloride was generatedin situ from 6by reacting with isopropylmagnesium chloride. It
+reacted with benzo[1,2-b:4,5-b
+0]dithiophene-4,8-dione at 55/C14C.
+After reduction by SnCl 2in hydrochloride solution, dialkynyl
+substituted intermediate 7was obtained in 66% yield. Hydroge-
+nation converted the alkynyl side chain to alkyl and trimethyl-
+stannyl monomer 9was obtained by reacting 8with n-butyl
+lithium followed with trimethyltin chloride.21It is worth to note
+that this monomer has a very similar structure as another BDTmonomer reported by Yu
+0s group, where a branched alkoxy
+group are used instead.17It has been reported that the replace-
+ment of alkoxy with alkyl group will reduce the electron donatingeffect and lower the HOMO energy level of the resultedpolymers.
+21
+Polymers P1and P2were synthesized viaStille coupling
+reaction as shown in Scheme 3, where BT or FBT were used aselectron deﬁcient units and BDT was used as electron rich unit.
+Both polymers were carefully puriﬁed by extracting with acetone
+Scheme 1 Synthesis of FBT monomer.
+ Scheme 2 Synthesis of BDT monomer.
+This journal is ªThe Royal Society of Chemistry 2011 J. Mater. Chem. , 2011, 21, 3226–3233 | 3227
+Downloaded by UNIVERSITY OF SOUTH AUSTRALIA on 01 July 2012
+Published on 27 January 2011 on http://pubs.rsc.org | doi:10.1039/C0JM04166A
+View Online
+and then hexanes to remove oligmers and other small molecular
+part, and GPC analysis showed high molecular weight polymerswere obtained (Table 1). P1can dissolve in chlorobenzene and
+o-dichlorobenzene at room temperature while P2can only
+dissolve in these solvents at elevated temperature.
+2.2. Optical and electrochemical properties
+The normalized UV-visible absorption spectra of the chloro-
+benzene solution and the thin ﬁlm of polymers P1and P2are
+shown in Fig. 1. Both polymers show very similar absorptionbands in chlorobenzene solution with a major absorption peak at558 nm for P1and 554 nm for P2. This band can be assigned to
+the intra molecular charge transfer interaction between electron
+rich and deﬁcient units. The other band in short-wavelength near
+400 nm can be assigned to 4,7-dithien-2-yl-2,1,3-benzothiadia-zole (DTBT) units, which was often observed in DTBTcontaining conjugated polymers.
+3,5In the solid state, the main
+absorption peak becomes broader and the maximum shiftstoward longer wavelength at 615 nm for P1and 622 nm for P2.
+This large red shift of /C2460 nm from solution to solid state means
+more coplanar structure and stronger inter chain p–pstacking in
+the solid state. It is interesting that a shoulder peak appearednear 680 nm for P1but not for P2.
+The HOMO and LUMO energy levels of these two polymers
+were investigated by cyclic voltammetry (Fig. 2). The onset
+potentials of the ﬁrst oxidation wave of P1and P2appeared at
+0.92 and 1.10 V, corresponding to HOMO energy levels of 5.30and 5.48 eV respectively. As expected, this indicated that theintroduction of two ﬂuorine atoms on the conjugated backbonecan substantially lower the HOMO energy level of the polymer
+by 0.18 eV. This ﬂuorine effect was less signiﬁcant in anotherﬂuorinated polymer where only one ﬂuorine atom was attachedto each repeating unit of the polymer backbone.
+17Since the ﬁrst
+reduction wave of the polymers was hard to determine, theLUMO energy levels were then estimated from the optical bandgap and the relative data were summarized in Table 1. It is
+interesting that the ﬂuorine substitution does not apparently
+change the UV absorption and band gap, but lowers HOMOenergy level. This will lead to an improved V
+ocfor the polymer
+solar cell devices and better environmental stability of thematerial.
+2.3. Thermal properties and X-ray diffraction (XRD)
+The thermal properties of these polymers were studied by
+differential scanning colorimetry (DSC) and thermal gravimetric
+analysis (TGA) (Fig. 3). Both P1and P2showed a broad and
+strong melting peak at 247 and 284
+/C14C respectively, but no
+discernible glass transition. A corresponding crystallization peakwas also observed for both polymers in the cooling scan with thecrystallizing temperature very close to the melting temperature,indicating both polymers have a strong crystallization capability.The thermal decomposition temperatures (2% weight loss) of P1
+and P2are 403
+/C14C and 408/C14C respectively, showing good
+thermal stability for optoelectronic devices.
+To characterize the crystal structures of these polymers in thin
+ﬁlm, XRD studies were carried out and the curves are shown in
+Fig. 4. The results indicate a lamellar crystal structure for bothpolymers.
+24A broad peak appeared at 2 qof 6.95/C14and 6.53/C14for
+P1and P2, corresponding to an inter-layer spacing of 14.8 and
+15.7/C23A respectively. P1showed one broad p–pstacking peak at
+Scheme 3 Preparation of conjugated polymers P1andP2.
+Table 1 Polymer characterization
+Mna(kDa) PDIaSoln lmaxbabs (nm) Film lmaxabs (nm) E goptc(eV) E oxonsetd(V) LUMOe(eV) HOMOf(eV)
+P1 16.2 1.58 399, 558 424, 615 1.60 0.92 3.70 5.30
+P2 27.8 2.57 400, 554 424, 622 1.56 1.10 3.92 5.48
+aNumber average molecular weight and polydispersity index (GPC vs.polystyrene standards in chlorobenzene).bSolution absorption in
+chlorobenzene.cOptical energy gap estimated from the onset of UV curve measured in thin ﬁlm.dCV measurements of thin ﬁlms in 0.1 M
+Bu4NPF 6/CH 3CN solution vs.Ag.eEstimated from LUMO ¼HOMO /C0Egopt.fEstimated from HOMO ¼Eoxon+ 4.38 eV.
+Fig. 1 UV absorption spectra of P1and P2in dilute chlorobenzene
+solution ( /C241.0/C210/C05M/C01cm/C01)a t5 0/C14C or as a ﬁlm at RT.
+3228 | J. Mater. Chem. , 2011, 21, 3226–3233 This journal is ªThe Royal Society of Chemistry 2011
+Downloaded by UNIVERSITY OF SOUTH AUSTRALIA on 01 July 2012
+Published on 27 January 2011 on http://pubs.rsc.org | doi:10.1039/C0JM04166A
+View Online
+2qof 25.2/C14(4.1/C23A), while P2showed a broad peak at 23.9/C14(4.32
+/C23A) and a more strong and narrow peak at 28.3/C14, corresponding to
+a very small p–pstacking distance of 3.66 /C23A. We propose that
+there is stronger interchain interaction in the ﬂuorinated polymerP2than in P1,a s P2shows poorer solubility, higher melting
+point and closer stacking distance.
+2.4. Field effect transistor characterization and photovoltaic
+performance
+As the performance of organic optoelectronic materials for
+transistor or photovoltaic applications is closely related to their
+charge carrier mobility, we fabricated bottom-contact organicthin-ﬁlm transistors (OTFT) to measure the ﬁeld-effect mobilityof these polymers. Fig. 5 shows representative I–Vcharacteristics
+of these devices fabricated from P1and P2. Both polymers
+displayed a well-deﬁned saturation region with p-channel
+transport (h
++) mobility of 2.12 /C210/C04cm2/Vs for P1and 4.88 /C2
+10/C05cm2/Vs for P2respectively. To our surprise, P2has a lower
+hole mobility, although it has a higher crystallization capabilitythan P1. We do not have a clear explanation for this phenom-
+enon. It might be related to the orientation of the crystal struc-ture relative to the substrate. In addition, the relative poor ﬁlmquality of polymer P2due to its low solubility may also inﬂuence
+the charge transfer. This issue could be improved by adjustingthe processing conditions such as the solvent, temperature, spinspeed, annealing and so on.
+Polymer solar cells were fabricated from P1orP2and (6,6)-
+phenyl-C
+71-butyric acid methyl ester (PC 71BM) with a general
+device structure of ITO/PEDOT:PSS/Polymer: PC 71BM/LiF/Al.
+Different polymer to fullerene weight ratio, solvents andprocessing temperature are tested to optimize the device perfor-mance. Fig. 6a showed typical current density-voltage (J-V)curves and the devices performance data were summarized inTable 2. Device fabricated from a blend of P1with PC
+71BM at
+1/2 weight ratio gave a V ocof 0.69 V, a short-circuit current
+density (J sc) of 6.15 mA cm/C02, a modest ﬁll factor (FF) of 44.3%
+and a PCE of 1.88%. The device from P2with PC 71BM at 1/1
+weight ratio gives a better result with a similar V ocof 0.69 V,
+a higher J scof 8.89 mA cm/C02and an improved FF of 55.4%. The
+PCE thus reached 3.4%. It should be noted that the best deviceforP1is fabricated from o-dichlorobenzene solution with 2.5%
+DIO as an additive at 70
+/C14C while the blend of P2and PC 71BM
+has to be spin-coated from 1,2,4-trichlorobenzene solution at 90
+/C14C. It is important that different solvents and processing
+temperature should be used to get optimized performance. Wenoted that the devices from P1andP2show similar V
+ocalthough
+there is a big difference between their HOMO energy levels(0.18 eV).
+16This is tentatively explained by the decreased surface
+energy of ﬂuorinated polymer. The lower surface energy of the
+ﬂuorinated polymer enhanced the tendency of the polymer to
+Fig. 2 Cyclic voltammogram of P1and P2ﬁlms coated on a platinum
+electrode in 0.1 M Bu 4NPF 6/CH 3CN solution at RT.
+Fig. 3 (a) DSC and (b) TGA curve of P1andP2with a heating rate of 10
+/C14C min/C01in nitrogen.
+Fig. 4 XRD spectra of P1andP2thin ﬁlms.
+Fig. 5 Output characteristics of p-type OFET devices of P1(a, b) and P2
+(c, d) tested in glove box.
+This journal is ªThe Royal Society of Chemistry 2011 J. Mater. Chem. , 2011, 21, 3226–3233 | 3229
+Downloaded by UNIVERSITY OF SOUTH AUSTRALIA on 01 July 2012
+Published on 27 January 2011 on http://pubs.rsc.org | doi:10.1039/C0JM04166A
+View Online
+migrate to the air/ﬁlm interface during spin coating,25resulting in
+the relative enrichment of the polymer at the top of the activelayer. This kind of structure is not beneﬁcial for charge transportto corresponding electrodes and could lower the V
+ocof the
+devices because of the accumulation of space charge. However,this ﬂuorinated polymer may be used in an inverted structurewhere high concentration of polymer on top layer will beneﬁt.
+25
+As shown in Fig. 6b, external quantum efﬁciency (EQE) curvesof these devices were tested which cover 300 nm to 700 nm range.Devices of P2showed a higher efﬁciency ( /C2445%) than P1
+(/C2430%), and the integrated J
+scfrom EQE data agrees well with
+the data from J-V curves (see Table 2).
+2.5. Atomic force microscopy (AFM) images and stability
+characterization
+We then studied the surface morphological structure of the
+polymer/PC 71BM blend ﬁlm using tapping mode AFM and the
+images are shown in Fig. 7. The phase image of the ﬁlm from P1
+with PC 71BM (Fig. 7c) showed obscure domains without clear
+phase segregation, this may explain the modest FF of 44.3%obtained from this device. However, the ﬁlm from P2and
+PC
+71BM has a more clear structure which shows bright domains
+with the size of /C2420 nm. This domain size is desired for better
+charge separation, and thus agrees with the improved FF of 55%.
+It should be noted that the phase image scale for P2(0–100/C14)i s
+much larger than the one for P1(0–30/C14). The bright spots in
+Fig. 7d can be assigned to the crystalline domains of ﬂuorinatedpolymer P2due to decreased surface energy,
+26and the detection
+of polymer P2on the top layer of the ﬁlm also partially support
+our previous assumption on the accumulation of the ﬂuorinatedpolymer on air/ﬁlm interface.
+Polymer thin ﬁlms ( /C2440 nm) were prepared by spin coating o-
+dichlorobenzene solution on glass substrate and the stability ofthe polymer thin ﬁlms in air was investigated by UV-visspectrum. The absorption spectra of these thin ﬁlms were
+monitored over time while keeping the ﬁlms under ambient
+condition. It was reported that oxygen and water can diffuse intothe active layer of a polymer solar cell and cause photo-oxidativebleaching under ambient condition and continuous illumina-tion.
+27The degree of this oxidative reaction for the donor poly-
+mer is closely related to the position of its HOMO energy level.Fig. 8a showed that the maximum absorption of P1ﬁlm
+decreased by 27% and blue shift from 615 nm to 586 nm afterexposure to air and ambient light for 312 h, meaning dramaticdecreasing of the number of original polymer chains and short-ening of the conjugation length. However, after the same expo-
+sure, the maximum absorption peak of polymer P2only
+decreased by 17% and the position retained at 620 nm. This resultdemonstrates the improved stability of this series of polymer byﬂuorine substitution and agrees well with the lowered HOMOenergy level from CV data.
+3. Conclusions
+A new ﬂuorinated benzothiadiazole monomer, FBT is designedand synthesized. Two alternating conjugated polymers P1and
+P2are prepared based on electron deﬁcient BT or FBT and
+electron rich BDT monomers. The optical, electrochemical andthermal studies of these two polymers show that the ﬂuorinesubstitution will not change the UV absorption, but will signiﬁ-cantly lower the HOMO energy level. However, this does notresult in a higher V
+ocin the polymer solar cell devices. This
+phenomenon is believed to be associated with the enrichment ofP2on the top surface of the active layer due to the low surface
+energy of the polymer as observed by AFM. TFT characteriza-tion shows P2has lower hole mobility, but this drawback may be
+compensated by the better domain structure formed in the device
+with enhanced charge separation and transfer, thus better FF
+and higher PCE are observed from the P2devices. Finally, the
+improved environmental stability of the ﬂuorinated polymer is
+Fig. 6 (a) J-V curve of P1:PC 71BM (weight ratio 1 : 2) and P2:PC 71BM
+(weight ratio 1 : 1) BHJ solar cells under illumination of AM 1.5G, 100mW cm
+/C02, (b) EQE spectra of these BHJ solar cells.
+Table 2 Summary of device performance
+RatioaSolvent J scd(mA cm/C02)V oc(V) FF (%) PCEd(%)
+P1 1 : 2 DCBb6.15 (5.89) 0.69 44.3 1.88 (1.80)
+P2 1 : 1 TCBc8.89 (8.83) 0.69 55.4 3.40 (3.38)
+aPolymer/PC 71BM weight raio.bContaining 1.8-diiodooctane (2.5%
+volume ratio) as additives.cTCB ¼1,2,4-trichlorobenzene.dData
+calculated from EQE spectrum are shown in bracket.
+Fig. 7 AFM topography (a, b) and phase (c, d) images of P1:PC 71BM
+(1 : 2, w/w) (a, c) and P2:PC 71BM (1 : 1, w/w) (b, d) ﬁlms. The scan size of
+the image is 1 mm/C21mm.
+3230 | J. Mater. Chem. , 2011, 21, 3226–3233 This journal is ªThe Royal Society of Chemistry 2011
+Downloaded by UNIVERSITY OF SOUTH AUSTRALIA on 01 July 2012
+Published on 27 January 2011 on http://pubs.rsc.org | doi:10.1039/C0JM04166A
+View Online
+conﬁrmed by the UV study of polymer thin ﬁlms which are aged
+in air under ambient light.
+4. Experimental
+4.1. General characterization methods
+NMR spectra were recorded in CDCl 3oro-dichlorobenzene-d 4
+using a Varian Unity Inova spectrometer at a resonance
+frequency of 399.96 MHz for1H, 376.29 MHz for19F, and 100.58
+MHz for13C.1H and19F NMR spectra were obtained using a 5
+mm indirect detection probe. A 5 mm broadband probe was usedfor acquiring
+13C NMR spectra. CFCl 3was used as an internal
+standard (0 ppm) for the19F NMR measurements. Gel perme-
+ation chromatography (GPC) (Waters Breeze HPLC system with1525 Binary HPLC Pump and 2414 Differential Refractometer)was used for measuring the molecular weight and polydispersityindex at 40
+/C14C. Chlorobenzene was used as eluent and
+commercial polystyrenes were used as standard. UV-vis spectra
+were measured using a Varian Cary 5000 Spectrometer. The
+differential scanning calorimetry (DSC) analysis was performedunder a nitrogen atmosphere (50 mL min
+/C01) using a TA Instru-
+ments DSC 2920 at a heating rate of 10/C14C min/C01, calibrated with
+the melting transition of indium. The thermal gravimetric anal-ysis (TGA) was performed using a TA Instruments TGA 2950 ata heating rate of 10
+/C14C min/C01under a nitrogen atmosphere (60
+mL min/C01). MS data were obtained using a Prince capillary
+electrophoresis system coupled to an API3000 mass spectrometerviaa microspray interface. A sheath solution of 1 mL min
+/C01
+2-propanol/methanol (2 : 1) was used, with 30 mM ammonium
+acetate dichloromethane–methanol (3 : 1) as the running buffer.
+Cyclic voltammetry (CV) measurements were carried out underargon in a three-electrode cell using 0.1 M Bu
+4NPF 6inanhydrous CH 3CN as the supporting electrolyte. The polymers
+were coated on the platinum-working electrode. The CV curveswere recorded referenced to an Ag quasi-reference electrode,
+which was calibrated using a ferrocene/ferrocenium (Fc/Fc
++)
+redox couple (4.8 eV below the vacuum level) as an externalstandard. The E
+1/2of the Fc/Fc+redox couple was found to be
+0.42 V vs.the Ag quasi-reference electrode. Therefore, the
+HOMO energy level of the copolymers can be estimated using theempirical equation E
+HOMO ¼Eoxon+ 4.38 eV, where E oxonstands
+for the onset potentials for oxidation relative to the Ag quasi-reference electrode. X-ray diffraction (XRD) spectrum wasobtained with a Bruker AXS D8 Advance instrument with CoKa
+1radiation ( l¼1.789 /C23A).
+4.2. Synthesis
+Materials. 1,4-dibromo-2,3-diﬂuorobenzene,184,7-bis(5-bromo-
+4-dioctyl-2-thienyl)-2,1,3-benzothiadiazole,9and benzo [1,2-
+b:4,5-b0] dithiophene-4,8-dione28were synthesized according to
+literature.
+1,4-Dibromo-2,3-diﬂuoro-5,6-dinitrobenzene (1). Fuming nitric
+acid (100 mL, 90%) was added slowly to 100 mL of concentrated
+sulfuric acid solution at 5/C14C in an ice water bath. Then 1,4-
+dibromo-2,3-diﬂuorobenzene (20 g, 74 mmol) was added dropwise. After stirring at room temperature (RT) for 4 h, the solu-tion was stirred at 67
+/C14C for 14 h. The resulting mixture was
+poured into 1400 mL of ice water and the formed yellowprecipitate was collected by ﬁltration. Then the crude productwas puriﬁed by column chromatography on silica gel withhexanes/dichloromethane (4/1 to 3/1 volume ratio). The thirdfraction provided 8.3 g white solid (yield 31%) as product,
+19F
+NMR (CDCl 3)d:/C0114.3 (s, 2F);13C NMR (CDCl 3)d: 151.2 (d),
+148.6 (d), 141.4, 105.7. Mp 121.2/C14C. HRMS EI calcd for
+C6Br2F2N2O4359.81929, found 359.81862.
+1,4-Bis(4-octyl-2-thienyl)-2,3-diﬂuoro-5,6-dinitrobenzene (2).
+Compound 1(0.362 g, 1.00 mmol), 2-tributylstannyl-4-octylth-
+iophene (0.970 g, 2.20 mmol) and dichlorobis-(triphenylphosphine) palladium (0.028 g, 0.040 mmol) were putin a ﬂask, which was purged with argon under vacuum for threetimes before 12 mL of dry THF was added. The solution wasreﬂuxed under argon for 54 h. Then the solvent was removed andthe residue was puriﬁed by column chromatograph with hexanes/dichloromethane (4/1 volume ratio) to give 0.35 g yellow powder
+(Yield: 60%).
+1H NMR (CDCl 3)d: 7.20 (d, 2H), 7.03 (d, 2H), 2.62
+(t, 4H), 1.61 (m, 4H), 1.28 (t, 20H), 0.88 (t, 6H);19F NMR
+(CDCl 3)d:/C0126.6;13C NMR (CDCl 3)d: 150.2 (d), 147.6 (d),
+144.3, 139.3, 131.8, 125.1, 124.7, 119.8, 31.8, 30.3, 30.2, 29.4,29.2, 29.1, 22.7, 14.1. MS ( m/z): observed: 593.2, calculated:
+593.2 for [M /C0H]
++.
+1,4-Bis(4-octyl-2-thienyl)-2,3-diﬂuoro-5,6-diaminobenzene (3).
+To a mixture of compound 2(0.35 g, 0.59 mmol) and iron
+powder (0.40 g, 7.1 mmol) was added with acetic acid (12 mL).The mixture was stirred at 45
+/C14C for 4 h before poured into 25 mL
+of cold 5% NaOH solution. The solution was extracted with
+ether and the organic phase was washed with 5% NaHCO 3
+solution for 5 times. After dried over MgSO 4, the solvent was
+Fig. 8 Change of the UV absorption spectra of thin ﬁlms of P1(a) and
+P2(b) with time in ambient conditions.
+This journal is ªThe Royal Society of Chemistry 2011 J. Mater. Chem. , 2011, 21, 3226–3233 | 3231
+Downloaded by UNIVERSITY OF SOUTH AUSTRALIA on 01 July 2012
+Published on 27 January 2011 on http://pubs.rsc.org | doi:10.1039/C0JM04166A
+View Online
+removed and the product was puriﬁed by column chromato-
+graph with 2/3 hexanes/dichloromethane to give pale solid (yield:73%).
+1H NMR (CDCl 3)d: 7.07 (d, 2H), 6.98 (d, 2H), 3.62
+(s, 4H), 2.64 (t, 4H), 1.65 (m, 4H), 1.32 (m, 20H), 0.88 (t, 6H);19F
+NMR (CDCl 3)d:/C0150.3;13C NMR (CDCl 3)d: 143.8, 143.4 (d),
+141.0 (d), 131.1, 130.3, 129.3, 121.8, 111.2, 31.9, 30.5, 30.4, 29.4,29.3, 29.2, 22.7, 14.1. MS ( m/z): observed: 532.9, calculated:
+533.2 for [M /C0H]
++.
+5,6-Diﬂuoro-4,7-bis(4- octyl-2-thienyl)-2,1,3-benzothiadiazole
+(4). To a solution of compound 3(2.13 g, 4.0 mmol) in dry
+pyridine (40 mL), N-thionylaniline (0.90 g, 8.0 mmol) and tri-methylsilyl chloride (0.91 g, 7.2 mmol) were added under argon.Then the solution was stirred at 80
+/C14C for 16 h before was poured
+into ice water, the resulted solid was ﬁltered and washed with
+ethanol to give 2.1 g yellow solid (yield: 94%).1H NMR (CDCl 3)
+d: 8.11 (d, 2H), 7.20 (d, 2H), 2.71 (t, 4H), 1.68 (m, 4H), 1.32
+(m, 20H), 0.88 (t, 6H);19F NMR (CDCl 3)d:/C0128.7;13C NMR
+(CDCl 3)d: 151.0 (d), 148.9, 148.5 (d), 132.2, 131.2, 123.9, 111.7,
+31.9, 30.6, 30.5, 29.4, 29.3, 29.2, 22.7, 14.1. Mp 94.4/C14C. MS
+(m/z): observed: 560.9, calculated: 561.2 for [M /C0H]+.
+4,7-Bis(5-bromo-4-octyl-2-th ienyl)-5,6-diﬂuoro-2,1,3-benzo-
+thiadiazole (5). Compound 4(1.88 g, 3.35 mmol) and NBS (1.19
+g, 6.70 mmol) were dissolved in 70 mL chloroform before 0.17 g
+silica gel was added. After stirring at RT for 3.5 h, the solvent
+was removed and residue was puriﬁed by column chromatographwith hexanes/chloroform (1/1 volume ratio) to give 2.37 g yellowsolid (yield: 98%).
+1H NMR (CDCl 3)d: 7.96 (s, 2H), 2.65 (t, 4H),
+1.66 (m, 4H), 1.32 (m, 20H), 0.87 (t, 6H);19F NMR (CDCl 3)d:
+/C0128.6;13C NMR (CDCl 3)d: 151.0 (d), 148.4, 148.2 (d), 142.6,
+131.7, 131.2, 114.4, 111.0, 31.9, 29.8, 29.6, 29.4, 29.3, 22.7, 14.1.Mp 96.4
+/C14C. MS ( m/z): observed: 718.6, calculated: 718.0 for [M
+/C0H]+.
+3-Pentyl undec-1-yne (6). In a 500 mL ﬂask purged with argon,
+dry hexane (150 mL) and 1-octyne (16.5 g, 0.15 mol) was added.
+Then n-BuLi (2.5M in hexane, 132 mL, 0.33 mol) was dropwiseadded in a dry ice/acetone bath. After stirring at /C078
+/C14C for 30
+min, the solution was warmed up to /C042/C14C using an acetonitrile/
+dry ice bath for 1 h. Freshly distilled 1-bromooctane (29.0 g, 0.15mol) was added and the mixture was allowed to slowly warm upto RT overnight. HCl (6 M, 150 mL) was slowly added in an icewater bath. The organic phase was separated and washed withwater, dried over MgSO
+4. The product was puriﬁed by vacuum
+distillation to give slightly yellowish oil (15 g, yield: 45%).1H
+NMR (CDCl 3)d: 2.30 (m, 1H), 2.03 (d, 2H), 1.2–1.5 (m, 22H),
+0.9 (m, 6H). HRMS EI calcd for C 16H34226.2661, found
+226.2650 (M + 4H).
+4,8-Di(3-pentylundecyn)benzo[1,2-b:4,5-b0]dithiophene (7). To
+a solution of compound 6(3.5 g, 13.6 mmol) in THF (4 mL),
+isopropylmagnesium chloride (2 M in THF, 5.1 mL, 12.0 mmol)was dropwise added. The solution was stirred for 90 min at 55
+/C14C
+before benzo [1,2-b:4,5-b0] dithiophene-4,8-dione (0.5 g, 2.27
+mmol) was added. After 60 min, SnCl 2solution (3.5 g in 8 mL
+10% HCl) was slowly added. The solution was stirred for another60 min at 65
+/C14C before was poured into water and extracted with
+hexane. The product was puriﬁed by column chromatograph togive white powder (0.94 g, yield: 66%).1H NMR (CDCl 3)d: 7.55
+(d, 2H), 7.48 (d, 2H), 2.74 (m, 2H), 1.2–1.8 (m, 44H), 0.9(m, 12H).
+4,8-Di(3-pentylundecyl)benzo[1,2-b:4,5-b
+0]dithiophene (8).
+Compound 7(2.0 g, 3.17 mmol) and Pd/C (0.44 g) was added into
+a 250 mL ﬂask. After purge with argon, dry THF (80 mL) wasadded. The mixture was purged with H
+2at a speed of 5 mL min/C01
+for 16 h. The product was puriﬁed by column chromatograph
+with 2% dichloromethane in hexanes to give white solid product(1.62 g, yield: 80%).
+1H NMR (CDCl 3)d: 7.44 (s, 4H), 3.12
+(m, 4H), 1.73 (m, 4H), 1.5 (m, 2H), 1.2–1.4 (m, 44H), 0.9(m, 12H).
+1,5-Bis(trimethylstannyl)-4,8-di (3-pentylundecyl)benzo-[1,2-
+b:4,5-b
+0]dithiophene (9). Compound 8(3.1 g, 4.8 mmol) was
+dissolved in dry THF (45 mL) in an argon purged ﬂask. Thesolution was cooled to /C078
+/C14C before n-BuLi (2.5 M in THF, 4.7
+mL, 11.7 mmol) was added dropwise. After stirring at /C078/C14C for
+30 min, the temperature of the solution was raised to RT for 30min. Then the solution was cooled to /C078
+/C14C again and trime-
+thyltin chloride (1 M in hexane, 13.6 mL, 13.6 mmol) was added.The solution was allowed to warm to RT overnight before addedwith hexane and washed with water. The product was puriﬁed byrecrystallization in 2-propanol to get white needles (3.3 g, yield:
+71%).
+1H NMR (CDCl 3)d: 7.48 (s, 2H), 3.14 (m, 4H), 1.75
+(m, 4H), 1.50 (m, 2H), 1.2–1.4 (m, 44H), 0.88 (m, 12H).13C NMR
+(Acetone-d 6)d: 206.0, 142.3, 141.5, 137.8, 130.5, 128.3, 38.3, 34.4,
+33.6, 33.1, 32.7, 30.9, 30.8, 30.6, 30.2, 27.6, 27.3, 23.5, 23.4, 14.5,14.4,/C08.3. Mp 42.5
+/C14C.
+General procedure for Stille reaction. The BT monomer,
+4,7-bis(5-bromo-4-dioctyl-2-thienyl)-2,1,3-benzothiadiazole (0.205g, 0.300 mmol) or monomer 5(0.216 g, 0.300 mmol) and
+compound 9 (0.289 g, 0.300 mmol) were added into a 25 mL ﬂaskequipped with a condenser. The system was purged with argon
+before Pd(PPh
+3)4(0.028 g, 0.040 mmol) was added in a dry box.
+Toluene (8 mL) was added and the solution was reﬂuxed for 48 h.The polymer solution was precipitated into methanol, and theobtained powder was Soxhlet extracted with acetone and thenhexanes to remove oligmers and small molecular part. Then theproduct was collected with toluene to give deep purple shiningﬁlm. P1(0.20 g, yield: 57%).
+1H NMR (1,2-dichlorobenzene-d 4,
+60/C14C)d: 8.26 (s, 2H), 7.81 (s, 2H), 7.79 (s, 2H), 3.30 (br, 4H), 3.15
+(br, 4H), 1.96, (br, 8H), 1.2–1.8 (br, 66H), 0.90 (br, 18H). GPCanalysis: M
+n¼16200 g mol/C01,M w¼25600 g mol/C01, PDI ¼1.58.
+P2(0.13 g, yield: 36%).1H NMR (1,2-dichlorobenzene-d 4,6 0/C14C)
+d: 8.41 (s, 2H), 7.82 (s, 2H), 3.32 (br, 4H) 3.17 (br, 4H), 1.96
+(br, 8H), 1.2–1.8 (br, 66H), 0.90 (br, 18H);19F NMR ( o-DCB-d 4,
+60/C14C)d:/C0127.8. GPC analysis: M n¼27800 g mol/C01,M w¼
+71400 g mol/C01, PDI ¼2.57.
+4.3. Device fabrication and testing
+Bottom-contact thin ﬁlm transistors were fabricated by spin-
+coating P1and P2ino-dichlorobenzene solution at 60/C14Co n
+a heavily doped n-Si wafer with an overlayer of SiO 2(230 nm, Ci
+¼15 nF/cm2). Then gold source and drain electrodes were
+sputtered on the substrate prior to the deposition of polymer
+3232 | J. Mater. Chem. , 2011, 21, 3226–3233 This journal is ªThe Royal Society of Chemistry 2011
+Downloaded by UNIVERSITY OF SOUTH AUSTRALIA on 01 July 2012
+Published on 27 January 2011 on http://pubs.rsc.org | doi:10.1039/C0JM04166A
+View Online
+ﬁlm. The transistor channel length and width are 20 mm and 10
+mm, respectively. The current–voltage (J-V) characteristics weremeasured with a computer-controlled semiconductor parameter
+analyzer (HP4145A) in a N
+2glove box. The hole mobility was
+deduced from the saturation regime of the J-V characteristics.
+Polymer solar cells were fabricated with a general structure of
+ITO/PEDOT:PSS/Polymer:PC 71BM/LiF/Al. Patterned ITO
+glass substrates were cleaned with detergent before sonicated inCMOS grade acetone and isopropanol for 15 min. The organicresidue was further removed by treating with UV-ozone for 10min. Then a thin layer of PEDOT:PSS (Clevios P, H. C. Starck,45 nm) was spin-coated and dried for 1 h at 120
+/C14C. Polymer P1
+orP2and PC 71BM (ADS) (1 : 2 weight ratio) were dissolved in
+o-dichlorobenzene containing 2.5% (v/v) diiodooctane or 1,2,4-
+trichlorobenzene at 80/C14C to form a mixture solution. The
+solution was ﬁltered and spin-coated on the top of PEDOT:PSSlayer. The border of the PEDOT:PSS layer and active layer wasmechanically removed before 1.0 nm of LiF and 100 nm Al layerwere thermally evaporated through a shadow mask at a pressureof 5/C210
+/C07mbar in a Boc Edwards Auto 500 System. The active
+area is 49 mm2.
+The current–voltage (J-V) characteristics were measured with
+a Keithley 2400 digital source meter under simulated air mass(AM) 1.5 solar irradiation of 100 mW cm
+/C02(Sciencetech Inc.,
+SF150). The light intensity was calibrated with a power meter
+(Gentec Solo PE Laser Power & Energy Meter). The external
+quantum efﬁciency (EQE) was performed using a Jobin-YvonTriax 180 spectrometer, a Jobin-Yvon xenon light source,a Merlin lock-in ampliﬁer, a calibrated Si UV detector, and anSR 570 low noise current ampliﬁer.
+Notes and references
+1 B. C. Thompson and J. M. J. Fr /C19echet, Angew. Chem., Int. Ed. , 2008,
+47, 58; G. D. Dennler, M. C. Scharber and C. J. Brabec, Adv. Mater. ,
+2009, 21, 1323; Y.-J. Cheng, S.-H. Yang and C.-S. Hsu, Chem. Rev. ,
+2009, 109, 5868; S. G €unes, H. Neugebauer and N. S. Sariciftci, Chem.
+Rev., 2007, 107, 1324.
+2 G. Yu, J. Gao, J. C. Hummelen, F. Wudl and A. J. Heeger, Science ,
+1995, 270, 1789; J. J. M. Halls, C. A. Walsh, N. C. Greenham,
+E. A. Marseglia, R. H. Friend, S. C. Moratti and A. B. Holmes,Nature , 1995, 376, 498.
+3 M. Svensson, F. Zhang, S. C. Veenstra, W. J. H. Verhees,
+J. C. Hummelen, J. M. Kroon, O. Ingan €as and M. R. Andersson,
+Adv. Mater. , 2003, 15, 988; M.-H. Chen, J. Hou, Z. Hong, G. Yang,
+S. Sista, L.-M. Chen and Y. Yang, Adv. Mater. , 2009, 21, 4238.
+4D . M €uhlbacher, M. Scharber, M. Morana, Z. Zhu, D. Waller,
+R. Gaudiana and C. Brabec, Adv. Mater. , 2006, 18, 2884;
+R. C. Cofﬁn, J. Peet, J. Rogers and G. C. Bazan, Nat. Chem. ,2 0 0 9 , 1, 657.5 N. Blouin, A. Michaud and M. Leclerc, Adv. Mater. , 2007, 19, 2295;
+N. Blouin, A. Michaud, D. Gendron, S. Wakim, E. Blair, R. Neagu-Plesu, M. Bellet ^ete, G. Durocher, Y. Tao and M. Leclerc, J. Am.
+Chem. Soc. , 2008, 130, 732.
+6 J. Hou, M.-H. Park, S. Zhang, Y. Yao, L.-M. Chen, J.-H. Li and
+Y. Yang, Macromolecules , 2008, 41, 6012.
+7 E. Zhou, M. Nakamura, T. Nishizawa, Y. Zhang, Q. Wei, K. Tajima,
+C. Yang and K. Hashimoto, Macromolecules , 2008, 41, 8302.
+8 J. Hou, H.-Y. Chen, S. Zhang, G. Li and Y. Yang, J. Am. Chem. Soc. ,
+2008, 130, 16144.
+9 J. Lu, F. Liang, N. Drolet, J. Ding, Y. Tao and R. Movileanu, Chem.
+Commun. , 2008, 5315.
+10 Q. Zheng, B. J. Sun, J. Jung and H. E. Katz, J. Am. Chem. Soc. , 2010,
+132, 5394.
+11 S. H. Park, A. Roy, S. Beaupre, S. Cho, N. Coates, J. S. Moon,
+D. Moses, M. Leclerc, K. Lee and A. J. Heeger, Nat. Photonics ,
+2009, 3, 297.
+12 R. Qin, W. Li, C. Li, C. Du, C. Veit, H.-F. Schleiermacher,
+M. Andersson, Z. Bo, Z. Liu, O. Ingan €as, U. Wuerfel and
+F. Zhang, J. Am. Chem. Soc. , 2009, 131, 14612.
+13 C. Kitamura, S. Tanaka and Y. Yamashita, Chem. Mater. , 1996, 8,
+570.
+14 E. Bundgaard and F. C. Krebs, Macromolecules , 2006, 39, 2823;
+A. P. Zoombelt, M. Fonrodona, M. M. Wienk, A. B. Sieval,
+J. C. Hummelen and R. A. J. Janssen, Org. Lett. , 2009, 11, 903.
+15 F. Babudri, G. M. Farinola, F. Naso and R. Ragni, Chem. Commun. ,
+2007, 1003.
+16 M. C. Scharber, D. M €uhlbacher, M. Koppe, P. Denk, C. Waldauf,
+A. J. Heeger and C. J. Brabec, Adv. Mater. , 2006, 18, 789.
+17 Y. Liang, D. Feng, Y. Wu, S.-T. Tsai, G. Li, C. Ray and L. Yu, J. Am.
+Chem. Soc. , 2009, 131, 7792; H.-Y. Chen, J. Hou, S. Zhang, Y. Liang,
+G. Yang, Y. Yang, L. Yu, Y. Wu and G. Li, Nat. Photonics , 2009, 3,
+650.
+18 J. P. Dunn, T. R. Elworthy, D. Stefanidis and Z. K. Sweeney, WO
+010545 A1, 2006.
+19 Y. Yamashita, K. Ono, M. Tomura and S. Tanaka, Tetrahedron ,
+1997, 53, 10169.
+20 Z. Li, J. Ding, N. Song, J. Lu and Y. Tao, J. Am. Chem. Soc. , 2010,
+132, 13160.
+21 H. Pan, Y. Li, Y. Wu, P. Liu, B. S. Ong, S. Zhu and G. Xu, J. Am.
+Chem. Soc. , 2007, 129, 4112; H. Pan, Y. Li, Y. Wu, P. Liu,
+B. S. Ong, S. Zhu and G. Xu, Chem. Mater. , 2006, 18, 3237;
+J. Hou, H.-Y. Chen, S. Zhang, R. I. Chen, Y. Yang, Y. Wu and
+G. Li, J. Am. Chem. Soc. , 2009, 131, 15586.
+22 S. C. Price, A. C. Stuart and W. You, Macromolecules , 2010, 43,
+4609.
+23 S. Bhanu and F. Scheinmann, J. Chem. Soc., Perkin Trans. 1 , 1979,
+1218.
+24 C. Piliego, T. W. Holcombe, J. D. Douglas, C. H. Woo,
+P. M. Beaujuge and J. M. J. Fr /C19echet, J. Am. Chem. Soc. , 2009, 132,
+7595.
+25 J. S. Kim, Y. Lee, J. H. Lee, J. H. Park, J. K. Kim and K. Cho, Adv.
+Mater. , 2010, 22, 1355.
+26 L.-M. Chen, Z. Hong, G. Li and Y. Yang, Adv. Mater. , 2009, 21,
+1434.
+27 M. Jørgensen, K. Norrman and F. C. Krebs, Sol. Energy Mater. Sol.
+Cells , 2008, 92, 686.
+28 P. Beinilirig and G. Ko bmehl, Chem. Ber. , 1986, 119, 3198.
+This journal is ªThe Royal Society of Chemistry 2011 J. Mater. Chem. , 2011, 21, 3226–3233 | 3233
+Downloaded by UNIVERSITY OF SOUTH AUSTRALIA on 01 July 2012
+Published on 27 January 2011 on http://pubs.rsc.org | doi:10.1039/C0JM04166A
+View Online

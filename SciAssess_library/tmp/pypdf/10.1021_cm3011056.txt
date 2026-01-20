@@ -1,0 +1,504 @@
+Enhanced and Tunable Open-Circuit Voltage using Dialkylthio
+Benzo[1,2-b:4,5-b ′]dithiophene in Polymer Solar Cells
+Doyun Lee, Emir Hubijar, Grace Jones D. Kalaw, and John P. Ferraris *
+Department of Chemistry and The Alan G. MacDiarmid Nanotech institute, The University of Texas at Dallas, 800 West Campbell
+Road, Richardson, Texas 75080-3021, United States
+*SSupporting Information
+ABSTRACT: In this study, we explore the e ﬀect of the dialkoxy and dithioalkoxy side chains on the benzo [1,2-b:4,5-
+b′]dithiophene (BDT) unit by comparing the O-BDT homopolymer (O-PBDT), S-BDT homopolymer (S-PBDT), and S-BDT-
+alt-O-BDT copolymer (SO-PBDT) by computational calculations and experimental results. The polymers were prepared by Pd-catalyzed Stille coupling. Additionally, hole mobility and ﬁlm morphology were studied by fabricating organic ﬁeld eﬀect
+transistors (OFETs) and using TappingMode AFM, respectively. The photovoltaic properties of the polymers were measuredfrom fabricated PSC devices. The replacement of the alkoxy ( −OR) groups with thioalkoxy ( −SR) groups lowered the HOMO
+energy level of the conjugated polymers from 5.31 to 5.41 eV, and consequently enhanced V
+oc, while still preserving the excellent
+properties o ﬀered by the BDT-based polymers. Especially, high Vocof 0.99 V was achieved from S-PBDT polymer based PSC
+with up to 4.0% of PCE, which is one of the highest e ﬃciencies reported from a homopolymer-based PSC without thermal/
+solvent annealing or incorporated additives.
+KEYWORDS: S-BDT, S-PBDT, dithioalkoxy benzodithiophene
+■INTRODUCTION
+Polymer-based solar cells (PSCs) have attracted considerable
+attention as a promising long-term solution for clean, renewableenergy due to advantages including simple and low costfabrication, ﬂexibility and lightweight.
+1−13Bulk heterojunction
+solar cells (BHSCs), with an active layer comprising aninterpenetrating network of conjugated polymers and fullerenederivatives, have been extensively studied and display thehighest e ﬃciencies to date in PSCs. The conducting polymers
+in these devices operate as an electron donor while thefullerene derivatives act as an electron acceptor.
+4,7,12,14 −21The
+most common polymer used as a donor material in PSCs ispoly (3-hexylthiophene) (P3HT),19,22−28which has a ﬀorded
+power conversion e ﬃciencies (PCE) up to ∼5% when
+combined with a soluble fullerene derivative, (6,6)-phenylC
+61-butyric acid methyl ester (PCBM), as the acceptor.8,25
+Nevertheless, even though P3HT-based PSCs have shownpromising results, it has proven di ﬃcult to further improve the
+eﬃciency of P3HT-based PSCs. This is primarily due to its
+intrinsic limited absorption in the solar spectrum (energy bandgap of 1.9 eV) and the relatively small energy di ﬀerence
+between its highest occupied molecular orbital (HOMO) and
+the lowest unoccupied molecular orbital (LUMO) of PCBM.Both factors combine to limit the overall performance in termsof the short-circuit current ( J
+sc) and open-circuit voltage
+Voc.25,29−33The power conversion e ﬃciency (PCE) in PSCs isdeﬁned as the ratio of power out (Pout) to power in (Pin) and is
+directly related with product of the ﬁll factor, FF, the short-
+circuit current density, Jsc, and the open-circuit voltage, Voc.
+Hence, to obtain high performance polymer solar cells, it isimperative to design new electron-donating polymer materialsthat possess (1) strong and broad absorption to harvest moresunlight, (2) high charge mobilities, and (3) low-lying HOMOenergy levels, while keeping the band gap between 1.2 and 1.9eV.
+1,31,32,34,35In recent years, numerous p-type, low-band gap
+polymers that harvest more light by ﬁne-tuning their absorption
+properties to better match the solar spectrum have beenreported. These polymers typically employ a donor −acceptor
+(D−A) approach with alternating electron-rich and electron-
+deﬁcient moieties along their backbone.1,32,36 −39The band gaps
+of these donor −acceptor p-type polymers can be easily tuned
+by controlling intramolecular charge transfer (ICT) betweenthe donor and acceptor moieties.32,34,40 −45A common feature
+of many of these e ﬃcient low band gap donor −acceptor type
+conjugated polymers in PSCs is the employment of the benzo
+[1,2-b: 4,5-b ′] dithiophene (BDT) unit.33,35,46 −60This family of
+polymers based on BDT, speci ﬁcally dialkoxy substituted
+moieties, attracted our interest because of their exceptional
+Received: April 9, 2012
+Revised: June 1, 2012
+Published: June 2, 2012Article
+pubs.acs.org/cm
+© 2012 American Chemical Society 2534 dx.doi.org/10.1021/cm3011056 |Chem. Mater. 2012, 24, 2534 −2540
+Downloaded via SHANGHAI JIAO TONG UNIV on May 27, 2025 at 07:52:18 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+performance as a common unit in PSCs that can achieve PCEs
+up to ∼8%.41,47,52,53Since BDT has a symmetrical and large
+planar conjugated structure that provides for easier π−π
+stacking, it was expected to have a relatively high hole
+mobility.38,49,61,62Indeed, it is been reported that BDT-
+thiophene based polymers achieved a hole mobility of 0.25cm
+2V−1s−1, which is among the highest values for the polymer-
+based organic ﬁeld eﬀect transistors (OFETs).49,61,62Never-
+theless, even though some dialkoxy-substituted BDT based
+polymers exhibit PCEs up to 7.73%, the majority of them have
+relatively high HOMO levels (in the range of −4.90 to −5.22
+eV), leading to open-circuit voltage ( Voc) values ranging from
+0.56 to 0.76 V.46,49,52,63Although, these Vocvalues are higher
+than for P3HT polymers, there is still signi ﬁcant room for
+improvement, which could a ﬀord even higher e ﬃciencies in
+PSCs. Since the Vocis directly proportional to the di ﬀerence
+between the HOMO energy level of the electron donor and theLUMO energy level of the electron acceptor, it is important toﬁnd ways to lower the HOMO level of the electron
+donor.
+34,42,43
+Recently, we reported64theﬁrst synthesis of a novel
+dithioalkoxy-substituted benzo [1,2-b:4,5-b ′]dithiophene
+(BDT) based donor −acceptor conjugated polymers, which
+would operate as an electron donor unit in BHSCs, and thehomopolymer of dithioalkoxy-BDT (S-PBDT) was successfully
+synthesized via a Pd catalyzed Stille coupling reaction and fully
+characterized including promising preliminary photovoltaicperformance. The highest PCE of up to 2.75% was achievedusing the polymer and PCBM blend. The most encouragingresult from the previous work was that V
+ocof the devices
+reached up to 0.99 V, resulting from the deeper HOMO level
+of the polymer with Jscof 5.45 mA/cm2and FF of 0.51.
+Although the dialkoxy BDT based homopolymer wasreported,49photovoltaic performance of the homopolymer
+has not been reported due to its poor solubility. It encouraged
+us to investigate the e ﬀect of side chain on BDTs, dithioalkoxy-
+BDT (S-BDT) and dialkoxy-BDT (O-BDT), and how it relatedto the HOMO and LUMO levels of the polymers and to theV
+ocin PSC application. In this report, we explore the e ﬀect of
+the dialkoxy and dithioalkoxy side chains on the BDT unit bycomparing the O-BDT homopolymer (O-PBDT), S-BDThomopolymer (S-PBDT) and S-BDT- alt-O-BDT copolymer
+(SO-PBDT) by computational calculations and experimentalresults. The polymers were all prepared by Pd-catalyzed Stillecoupling reactions shown in Scheme 1. Additionally, holemobility and ﬁlm morphology were studied by fabricating
+organic ﬁeld eﬀect transistors (OFETs) and using Tapping-
+Mode AFM, respectively. The photovoltaic properties of thepolymers were measured from fabricated PSC devices. Thereplacement of the alkoxy ( −OR) groups with thioalkoxy
+(−SR) groups lowered the HOMO energy level of the
+conjugated polymers, and consequently enhanced V
+oc, while
+still preserving the excellent properties o ﬀered by the BDT-
+based polymers.
+■RESULTS AND DISCUSSION
+Synthesis of the Polymers. The synthesis routes of the
+polymers are presented in Scheme 1. 2,6-dibromo-4,8-bis(2-ethylhexyloxy) benzo [1,2-b:4,5-b ′] dithiophene (1) and 2,6-
+bis(trimethylstannyl)-4,8-bis(2-ethylhexyltoxy) benzo [1,2-b:4,5-b ′] dithiophene (2) were synthesized as reported,
+49and
+the detailed synthesis of 2,6-dibromo-4,8-bis(2-ethylhexylthio)benzo [1,2-b:4,5-b ′] dithiophene (3), and 2,6-bis-
+(trimethylstannyl)-4,8-bis(2-ethylhexylthio) benzo [1,2-b:4,5-b′] dithiophene (4) were reported in our recent work.
+64The
+homopolymers were prepared via a Pd-catalyzed Stille-couplingreaction between dibromo-monomers (1 and 3) and distannyl-monomers (2 and 4), and the SO-PBDT alternating copolymerwas prepared by reacting the monomers 2 and 3 shown inScheme 1. A detailed synthesis procedure and yield for thepolymers are stated in Experimental Section. The molecularweight and polydispersity index (PDI) of the polymersmeasured by GPC were Mn = 10.9K and PDI = 2.96 fromO-PBDT polymer, Mn = 9.3K and PDI = 2.98 from SO-PBDTpolymer and Mn = 16.1K and PDI = 3.81 from S-PBDT
+polymer. Despite repeated polymerization attempts using
+diﬀerent reaction conditions in which reaction time and the
+amount of catalyst were varied, these are highest the molecularweight polymers that we could obtain for these polymers withthe ethylhexyl substituent.
+Thermal Stability. Thermal gravimetric analysis (TGA) of
+the polymers shown in Figure 1 revealed a 5% weight loss forScheme 1. Synthesis Route of O-PBDT, S-PBDT, and SO-PBDT Polymers
+Chemistry of Materials Article
+dx.doi.org/10.1021/cm3011056 |Chem. Mater. 2012, 24, 2534 −2540 2535
+
+all polymers at ∼295 °C. This degradation was also reported for
+similar BDT-based polymers and is acceptable for organicelectronic device applications.
+Optical and Electrochemical Properties. The optical
+absorption spectra of the polymers in chloroform and as ﬁlms
+using UV −vis spectroscopy are shown in Figure 2a and b. The
+polymers showed similar absorption pro ﬁles with two major
+peaks with slightly di ﬀerent absorption maxima, which could be
+attributed to π−π*transitions in the polymer backbone. The
+summary of the absorption spectra is listed in Table 1.
+Interestingly, the absorption onset of S-PBDT was observed at
+600 nm, which is red-shifted ∼40 nm from that of O-PBDT
+(560 nm),. Consequently, the optical band gaps of thepolymers estimated from the absorption onset were 2.07 eV(S-PBDT) and 2.21 eV (O-PBDT), respectively. This resultwas con ﬁrmed from the electrochemical study using cyclic
+voltammetry shown in Figure 3. The HOMO and LUMOlevels of the polymers were estimated from the point where thecurrent signal of oxidation and reduction potential start todeviate from the baseline. It is clearly seen on the cyclicvoltamogram that the HOMO levels were decreased uponreplacing the alkoxy group on O-PBDT (5.31 eV) to lesselectron-donating thioalkoxy group on S-PBDT (5.41 eV). Thedecreased or deeper HOMO levels could be expected to a ﬀord
+increased V
+ocin PSC application because the Vocis directlyrelated with the di ﬀerence between the HOMO of electron
+donor, conjugated polymer, and the LUMO of electron
+acceptor, fullerene derivatives. Since Vocis one of main
+contributors in estimating the PCE, S-PBDT polymer is
+expected to yield higher e ﬃciency among the polymers in
+PSCs application. Furthermore, the LUMO of the polymerswere similarly changed along with the HOMO levels, indicating
+that the lowered LUMO level of S-PBDT will have a smaller
+diﬀerence with the LUMO of electron acceptor (PCBM), and
+thus, the excited electrons could be e ﬃciently transferred with
+less energy loss. Finally, the electrochemical band gap was
+narrower from S-PBDT (2.15 eV) compared with O-PBDT
+(2.37 eV) due to the greater decrease of the LUMO level (2.94eV from O-PBDT and 3.26 eV from S-PBDT). Moreover, the
+HOMO and LUMO energy levels of SO-PBDT were placed
+between those of O-PBDT and S-PBDT polymers and means
+that tunable HOMO and LUMO levels are possible by
+managing the ratio between O-BDT and S-BDT units in thepolymer backbone.
+DFT Calculation. To predict the electronic properties and
+energy levels, theoretical calculations were performed by using
+the density functional theory (DFT) with the B3LYP/6-31G *
+basis set using Spartan (Wave function Inc.). Calculations were
+performed on tetramers as simpli ﬁed models. The frontier
+molecular orbitals and optimized molecular geometries of all
+polymers are illustrated in Figure 4. According to these model
+calculations, both the HOMO and LUMO levels could be
+lowered by replacing oxygen (HOMO = 5.11 eV) with sulfur
+(HOMO = 5.39 eV). The calculated HOMO levels of thetetramers are close to the experimental values. However, the
+calculated LUMO levels of the tetramers are much higher than
+that of the experimental values of the polymers, indicating that
+the LUMO levels are more sensitive to chain length in the
+model compounds. Since we are primarily interested in theHOMO level in the polymer, DFT calculations for the shorter
+models are still informative. The trend of the HOMO and the
+LUMO levels re ﬂected the experimental results where S-PBDT
+polymer has the deepest HOMO level, O-PBDT polymer has
+the highest HOMO level with the HOMO level of SO-PBDT
+polymer placing between the S-PBDT and O-PBDT polymers.
+Therefore, all the results above indicate that the polymers willexhibit di ﬀerent V
+ocwhen used in PSC devices and the Voc
+could be varied by controlling the amount of the two
+components (O-BDT and S-BDT).
+Figure 1. TGA plot of the polymers with a heating rate of 10 °C/min
+under inert atmosphere.
+Figure 2. UV−visible absorption spectra of PBDT polymers (a) in chloroform and (b) as ﬁlms.Chemistry of Materials Article
+dx.doi.org/10.1021/cm3011056 |Chem. Mater. 2012, 24, 2534 −2540 2536
+
+Photovoltaic Properties. Photovoltaic properties of the
+polymer were investigated in solar cell device structures ofITO/PEDOT:PSS(30 nm)/active layer/Ca(10 nm)/Al(100
+nm). Figure 5 shows the J−Vcurves of the PSCs under AM 1.5
+G illumination with 100 mW/cm
+2and the results are
+summarized in Table 2.
+The results shown in Table 2 and Figure 5 are the highest
+performance from each polymer and detailed data are includedin the Supporting Information. The highest PCE was obtainedfrom the device of S-PBDT: PCBM (1:1 ratio by weight)blend, and the PCE reaching up to 4.0%. It is worth noting thatthe PCE of 4.0% is one of the highest e ﬃciencies attained for
+homopolymer-based PSCs without any other common treat-ment such as thermal annealing or addition of additives. Thephotovoltaic result revealed that deeper HOMO levels of thepolymers enhanced the V
+ocof the devices from 0.83 to 0.99 V,
+which is about a 20% increase. Also, the Vocfrom SO-PBDT
+based device (0.91 V) placed in the middle of O-PBDT (0.83V) and S-PBDT (0.99 V). The ﬁnal PCE from S-PBDT based
+devices, however, was greater than 100% higher than the PCEfrom O-PBDT based devices. This large di ﬀerence was further
+investigated by looking into several factors, including the e ﬀectof polymer solubility. The S-PBDT polymer was readily soluble
+in THF, chloroform, chlorobenzene, and o-dichlorobenzene at
+ambient temperature without heating. However, the O-PBDTpolymer required heating (>50 °C) in any of the organic
+solvents listed above, and it was only partially soluble at roomtemperature. Although the SO-PBDT polymer also requiredheating, once it dissolved, it stayed in solution. We repeatedpolymerization for the polymers but we could not furtherimprove solubility of the polymers. As a result, in thepreparation of the polymer: PCBM blend, the O-PBDTpolymer blend solution was stirred at 70 °C for overnight
+while the S-PBDT: PCBM blend was mixed at roomtemperature for overnight using a mechanical shaker. Anotherfactor is the e ﬀect that the lowered LUMO level of S-PBDT on
+the PCE. Scharber et al. reported that the lower LUMO levelsTable 1. Optical and Electrochemical Properties of the Polymers
+polymer λmax(nm) Egopt(eV) Eox(V) Ered(V) HOMO (eV) LUMO (eV) Egec(eV)
+O-PBDT 483 523 2.21 0.60 −1.77 −5.31 −2.94 2.37
+SO-PBDT 502 539 2.03 0.65 −1.60 −5.36 −3.11 2.25
+S-PBDT 505 544 2.07 0.70 −1.45 −5.41 −3.26 2.15
+Figure 3. Cyclic voltammogram of O-PBDT, SO-PBDT, and S-PBDT
+polymer ﬁlms (cyclic voltammogram were o ﬀset along y-axis).
+Figure 4. HOMO and LUMO wave functions of the tetramers using the density functional theory (DFT) with the B3LYP/6-31G *basis set.
+Figure 5. Current density versus voltage ( J−V) curves measured under
+simulated 100 mW/cm2a.m. 1.5G illumination.
+Table 2. Solar Cell Results of the Devices Prepared from the
+Polymers with PCBM (1:1 ratio by weight) in o-
+Dichlorobenzene
+thickness (nm) Voc(V) Jsc(mA/cm2) FF PCE (%)
+O-PBDT 55 0.83 4.18 0.45 1.56
+SO-PBDT 65 0.91 4.40 0.43 1.73S-PBDT 50 0.99 7.66 0.53 4.00Chemistry of Materials Article
+dx.doi.org/10.1021/cm3011056 |Chem. Mater. 2012, 24, 2534 −2540 2537
+
+of the polymers, while maintaining the band gap, enhanced the
+PCE as long as the energy di ﬀerence between the conjugated
+polymer electron donor, and the fullerene derivative electronacceptor,, is greater than 0.3 eV.
+34A third factor contributing to
+the higher PCE is the surface morphology of spun-castpolymer:PCBM blend ﬁlms. TappingMode AFM shown in
+Figure 6 revealed di ﬀerences in the surface morphologies of the
+homopolymers.
+The height images (Figure 6a, b, c) of the polymers revealed
+that O-PBDT/PCBM blend ﬁlm (Figure 6a) showed a higher
+surface roughness than the S-PBDT/PCBM blend ﬁlm (Figure
+6c). This indicates that greater aggregation may have occurredon the O-PBDT/PCBM ﬁlm (Figure 6a) possibly due to the
+limited solubility of the O-PBDT polymer. In addition, thephase images con ﬁrm the observations from the height images
+such that the O-PBDT/PCBM ﬁlm (Figure 6d) have larger
+domains compared with those in the S-PBDT/PCBM ﬁlm
+(Figure 6f).
+Another possible factor for the observed PCE increase may
+be the polymer ’s optical properties, such as broadness of its
+absorption spectrum or its absorption coe ﬃcient.
+To explore the absorption coe ﬃcients of these polymers,
+various thicknesses of polymer ﬁlms were prepared by spin-
+casting and the absorption of these ﬁlms were measured over
+the range of 300 to 800 nm. Figure 7 displays the absorptioncoeﬃcient of O-PBDT (55 nm) and S-PBDT (45 nm) polymer
+ﬁlm with similar thickness. The thickness dependent UV −vis
+absorption spectra of the two polymers are presented in theSupporting Information. The absorption pro ﬁle of the polymers
+were almost identical but the absorption coe ﬃcient of S-PBDT
+polymer reached up to 2.20 ×10
+5cm−1at its absorption
+maximum, while that of the O-PBDT polymer only reached upto 1.67 ×10
+5cm−1. This indicates that the S-PBDT polymer
+not only covers a somewhat broader range of the spectrum but
+also possesses a higher absorption coe ﬃcient, which con-
+sequently could lead to enhanced Jsc. Finally, we studied the
+hole mobility of the polymers by fabricating bottom-gatebottom-contact organic ﬁeld e ﬀect transistor (OFET) and
+details are presented in the Supporting Information. The holemobility of 1.3 ×10
+−5(cm2/(V s)) was obtained from S-PBDT
+polymer while the mobility of 1.1 ×10−6(cm2/(V s)) wasobtained from O-PBDT, which is an order of magnitude lower
+than the one from S-PBDT. It can be ascribed that the poorersolubility of O-PBDT than S-PBDT played an important rolefor polymer ﬁlm formation and their morphologies. Also, the
+lower molecular weight of O-PBDT may contribute to thelower hole mobility because of shorter length of conjugatedpolymer backbone. Here, the low hole mobility of S-PBDT mayalso be due to its low molecular weight. In addition, thepolymers exhibited comparable hole mobilities with polymersreported in the literature, which were measured via spacecharge limited current (SCLC).
+56,65
+■CONCLUSION
+In this research, the thioalkoxy-BDT (S-BDT) basedhomopolymer (S-PBDT), O-PBDT and SO-PBDT alternatingpolymers were prepared, and the optical, electrochemical andphotovoltaic properties were compared. The S-BDT unit wasdesigned and synthesized as a replacement of O-BDT unitbecause the promising O-BDT based donor −acceptor low band
+gap polymers holds the world record of 7.73% e ﬃciency in PSC
+area. Even with superior J
+scand FF, its Vocreached only up to
+0.76 V due to its higher HOMO level. The synthesizedpolymers herein displayed V
+ocof 0.99, 0.91, and 0.83 V for S-
+PBDT, SO-PBDT, and O-PBDT polymers, respectively. Theseresults can be attributed to the poorer electron-donatingproperties of the thioalkoxy group in S-BDT than the alkoxygroup in O-BDT, which led to the decreased HOMO andLUMO energy levels of the polymers. Also, we studiedsolubility, absorption coe ﬃcient, ﬁlm morphology, and hole
+mobility of the polymers. The S-PBDT based PSC presented anenhanced PCE of up to 4.0% with 7.66 mA/cm
+2ofJscand 0.53
+of FF. This PCE is one of the highest e ﬃciencies reported from
+a homopolymer-based PSC without thermal/solvent annealingor incorporated additives. This result suggests that the S-BDTunit could be a promising replacement of O-BDT in the O-
+BDT based low band gap donor −acceptor poly-
+mers.
+47−49,52−55,57,58,60,66Likewise, this paper reports that Voc
+in PSCs can be tuned by controlling of the O-BDT/S-BDT
+ratio in copolymers. To extend our study, we will introducelonger alkyl side chains on the BDT unit such as hexyl-decyl orbutyl-octyl group to enhance the solubility of polymers thatmay currently limit the performance of our polymers.
+Figure 6. Height and phase AFM images (2 μm×2μm) of O-PBDT/
+PCBM (1:1) blend ﬁlm as-cast (a, d), SO-PBDT/PCBM (1:1) blend
+ﬁlm as-cast (b, e), S-PBDT/PCBM (1:1) blend ﬁlm as-cast (c, f).
+Panels a, b, and c are height images and panels d, e, and f are phase
+images (scale bar height =10.0 nm and phase =20.0 °).
+Figure 7. UV−vis absorption spectra of thin ﬁlm of O-PBDT (55 nm)
+and S-PBT (45 nm) spin-coated from chloroform.Chemistry of Materials Article
+dx.doi.org/10.1021/cm3011056 |Chem. Mater. 2012, 24, 2534 −2540 2538
+
+■EXPERIMENTAL SECTION
+Materials. All chemicals were purchased from commercial sources
+(Sigma-Aldrich, Acros, Fisher-Scienti ﬁc) and used without further
+puriﬁcation unless otherwise stated. Tetrahydrofuran (THF) and
+acetonitrile were dried using an MBraun SP Series solvent puri ﬁcation
+system and their water contents (<20 ppm) were determined with a
+Karl Fischer titrator (Denver Instruments, Model 270).
+Characterization.1H spectra were recorded with on a JEOL FX-
+270 MHz NMR spectrometer using CDCl3solvent with TMS as the
+internal standard. Molecular weights and molecular weight distribu-tions of polymers were obtained using the Triple detector gelpermeation chromatography (GPC) system (module TDA320,
+Viscotek) equipped with two ViscoGEL columns (I-MBHMW 3078,
+Viscotek) using THF as the eluting solvent at a ﬂow rate of 1 mL/min
+at 40 °C. Thermal stability of the polymers were measured with
+thermogravimetric analysis (Perkin-Elmer Pyris 1 TGA) under inertgas atmosphere with a heating rate of 10 °C/min. The optical
+absorption spectra of the polymer were recorded by Perkin-ElmerLambda 900 UV −vis−NIR Spectrophotometer. Tapping Mode
+Atomic Force Microscopy (TMAFM) studies were conducted on a
+VEECO dimension 5000 scanning probe microscope with Nanoscope7.30 software. AFM images were obtained using MPP-12100 tip(Veeco instruments Inc.).
+Cyclic voltamograms (CV) were obtained under inert gas
+atmosphere using a standard three-electrode cell connected to anEG&G Princeton Applied Research Potentiostat/Galvanostat 273A
+with PowerSuite software. The solution of 0.1 M tetrabutylammonium
+hexaﬂuorophophate (Bu
+4NPF6) in dry acetonitrile (AN) was used as
+the electrolyte. The counter electrode was carbon felt wrapped in Ptmesh and the reference electrode was silver wire in 0.01 M Ag/Ag
++
+(0.1 M Bu4NPF6/AN). The polymer ﬁlm was drop cast from a
+chloroform solution onto the Pt disk working electrode and CVmeasurements of the polymer were recorded using a constant scan rate
+of 100 mV/s. The ionization potential, HOMO level, and the electron
+aﬃnity, LUMO level of the polymers were estimated from the onset
+oxidation and reduction potentials with ferrocene/ferrocinium (Fc/Fc
++) as an internal reference, assuming the energy level of Fc/Fc+is
+4.8 eV below the vacuum level.67−69
+=− +
+=− +E
+EHOMO ( 4.71) (eV); LUM O
+( 4.71) (eV)onsetox
+onsetred
+Device Fabrication. The polymers and PCBM were codissolved
+ino-dichlorobenzene in the weight ratios of 1:1 and 1:2. The total
+concentration of the blend solution of polymer and PCBM was 20 −30
+mg/mL depending on their optimal thicknesses. The polymer solarcells were fabricated by spin-casting of the polymer active layersandwiched between a transparent indium tin oxide (ITO) anode and
+an aluminum cathode. Before fabrication of device, the ITO-coated
+glass substrates (about 15 Ω/□with >85% light transmission) were
+patterned by photolithography and cleaned in ultrasonic bath inacetone, toluene, methanol, acetone and isopropyl alcohol sequentiallyand UV-ozone treated for 20 min.
+Polyethylenedioxythiophene/polystyrenesulphonate (PEDOT/PSS,
+H.C. Starck) was spin-coated onto the patterned ITO substrate (21 ×
+21 mm
+2) at 3000 rpm for 40 s to create a ca. 30 nm thick layer. The
+substrate was dried at 150 °C for 10 min in a N2ﬁlled glovebox. The
+active layer was spun cast at various spin rates onto the ITO/PEDOT:PSS substrate without further special treatments. Calcium (10 nm)and aluminum (100 nm) layers were then sequentially depositedunder high vacuum (<10
+−6Torr). The active area (9 mm2) of device
+was de ﬁned by a shadow mask. The thickness of the ﬁlms were
+measured using an Ambios XP-1 stylus pro ﬁlometer.
+Current −Voltage Measurements. Photovoltaic parameters were
+measured in a N2ﬁlled glovebox. The current density −voltage ( J-V)
+curves were measured with a Keithley 2400 source-measurement unitand a Spectra Physics 91160 solar simulator ﬁtted with Oriel AM 1.5G
+ﬁlter. An NREL calibrated silicon solar cell ﬁtted with a KG-5 ﬁlter(Newport M465440) was used to calibrate the solar simulator to 100
+mW/cm
+2AM 1.5G illumination.
+General Synthetic Procedure of S-PBDT, O-PBDT, and SO-
+PBDT by Stille Reaction. The polymers were prepared by a similar
+procedure. Dibromo compound (0.204 mmol), bis(trimethyltin)
+compound (0.204 mmol), and 15 mL anhydrous toluene wereadded into 100 mL three-necked round-bottom ﬂask under inert
+atmosphere and stirred for 20 min. Pd(PPh
+3)4catalyst (7 mg) was
+added into the reaction mixture and ﬂushed with nitrogen for another
+20 min. The reaction temperature was increased slowly to 115 °C and
+stirred for overnight under inert gas atmosphere. The reaction solution
+was cooled to room temperature and precipitated by pouring into 300
+mL of methanol. The suspension was ﬁltered through a Soxhlet
+thimble, and then extracted with methanol and further with hexane for24 h each. The residue was then extracted into chloroform. The
+polymer was recovered as solid from the chloroform fraction by rotary
+evaporation and the solid was dried under vacuum for overnight. Theyield,
+1H NMR, and molecular weight of polymers by GPC are as
+follows: S-PBDT. Yield: 74%.1H NMR (270 MHz, CDCl3,M e4Si):δ
+(ppm): 7.65 (br, 2H), 2.95 (m, 4H), 1.60 −1.10 (m, 18H), 0.85 (m,
+12H). Mn= 16.1 K, Mw= 61.6 K, PDI = 3.81. O-PBDT. Yield: 50%.
+1H NMR (270 MHz, CDCl3,M e4Si):δ(ppm): 7.65 (br, 2H), 4.22
+(m, 4H), 1.60 −1.10 (m, 18H), 0.85 (m, 12H). Mn= 10.9 K, Mw= 32.3
+K, PDI = 2.96. SO-PBDT. Yield: 45%.1H NMR (270 MHz, CDCl3,
+Me4Si):δ(ppm): 7.65 (br, 2H), 4.22 (m, 2H), 2.95 (m, 2H), 1.60 −
+1.10 (m, 18H), 0.85 (m, 12H). Mn= 9.3 K, Mw= 27.8 K, PDI = 2.98.
+■ASSOCIATED CONTENT
+*SSupporting Information
+UV−vis absorption spectra of the polymer by various thickness,
+photoluminescence spectra, EQE, solar cell parameters andOFET fabrication and results included. This material isavailable free of charge via the Internet at http://pubs.acs.org.
+■AUTHOR INFORMATION
+Corresponding Author
+*Tel: 972-883-2905. Fax: 972-883-2925. E-mail: ferraris@
+utdallas.edu.
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+We thank the CONTACT program (AFOSR/Rice U) for
+ﬁnancial support of this research.
+■REFERENCES
+(1) Boudreault, P.-L. T.; Najari, A.; Leclerc, M. Chem. Mater. 2011 ,
+23, 456.
+(2) Brabec, C. J.; Dyakonov, V.; Scherf, U. Organic Photovoltaics:
+Materials, Device Physics, And Manufacturing Technologies ; Wiley-VCH:
+Weinheim,Germany, 2008.
+(3) Brabec, C. J.; Sariciftci, N. S.; Hummelen, J. C. Adv. Funct. Mater.
+2001 ,11, 15.
+(4) Cheng, Y. J.; Yang, S. H.; Hsu, C. S. Chem. Rev. 2009 ,109, 5868.
+(5) Coakley, K. M.; McGehee, M. D. Chem. Mater. 2004 ,16, 4533.
+(6) Gunes, S.; Neugebauer, H.; Sariciftci, N. S. Chem. Rev. 2007 ,107,
+1324.
+(7) Hoppea, H.; Sariciftci, N. S. J. Mater. Res. 2004 ,19, 1925.
+(8) Park, S. H.; Roy, A.; Beaupre ́, S.; Cho, S.; Coates, N.; Moon, J. S.;
+Moses, D.; Leclerc, M.; Lee, K.; Heeger, A. J. Nat. Photonics 2009 ,3,
+297.
+(9) Sariciftci, N. S.; Smilowitz, L.; Heeger, A. J.; Wudl, F. Science
+1992 ,258, 1474.
+(10) Conjugated Polymers: Theory, Synthesis, Properties, and Character-
+ization , 3rd ed.; Terje A. Skotheim, J. R., Ed.; Taylor and Francis
+Group, LLC: Boca Raton, FL, USA, 2007.Chemistry of Materials Article
+dx.doi.org/10.1021/cm3011056 |Chem. Mater. 2012, 24, 2534 −2540 2539
+
+(11) Conjugated Polymers: Processing and Applications , 3rd ed.; Terje
+A. Skotheim, J. R., Ed.; Taylor and Francis group: Boca Raton, FL,
+USA, 2007.
+(12) Thompson, B. C.; Fre ́chet, J. M. J. Angew. Chem., Int. Ed. 2008 ,
+47, 58.
+(13) Yu, G.; Gao, J.; Hummelen, J. C.; Wudl, F.; Heeger, A. J. Science
+1995 ,270, 1789.
+(14) Chen, J.; Cao, Y. Acc. Chem. Res. 2009 ,42, 1709.
+(15) Dennler, G.; Scharber, M. C.; Brabec, C. J. Adv. Mater. 2009 ,21,
+1323.
+(16) He, Y.; Chen, H. Y.; Hou, J.; Li, Y. J. Am. Chem. Soc. 2010 ,132,
+1377.
+(17) He, Y.; Li, Y. Phys. Chem. Chem. Phys. 2011 ,13, 1970.
+(18) Kazukauskas, V.; Arlauskas, A.; Pranaitis, M.; Glatthaar, M.;
+Hinsch, A. J. Nanosci. Nanotechnol. 2010 ,10, 1376.
+(19) Li, Y.; Zou, Y. Adv. Mater. 2008 ,20, 2952.
+(20) Maturova, K.; van, B. S. S.; Wienk, M. M.; Janssen, R. A. J.;
+Kemerink, M. Nano Lett 2009 ,9, 3032.
+(21) Winder, C.; Sariciftci, N. S. J. Mater. Chem. 2004 ,14, 1077.
+(22) Brunetti, F. G.; Kumar, R.; Wudl, F. J. Mater. Chem. 2010 ,20,
+2934.
+(23) Helgesen, M.; Søndergaard, R.; Krebs, F. C. J. Mater. Chem.
+2009 ,20, 36.
+(24) Heremans, P.; Cheyns, D.; Rand, B. P. Acc. Chem. Res. 2009 ,42,
+1740.
+(25) Li, G.; Shrotriya, V.; Huang, J.; Yao, Y.; Moriarty, T.; Emery, K.;
+Yang, Y. Nat. Mater. 2005 ,4, 864.
+(26) McCullough, R. D. Adv. Mater. 1998 ,10, 93.
+(27) Reyes-Reyes, M.; Kim, K.; Carroll, D. L. Appl. Phys. Lett. 2005 ,
+87, 083506.
+(28) Roncali, J. Chem. Rev. 1992 ,92, 711.
+(29) Beaupre ́, S.; Boudreault, P.-L. T.; Leclerc, M. Adv. Mater. 2010 ,
+22, E6.
+(30) Hundt, N.; Palaniappan, K.; Servello, J.; Dei, D. K.; Stefan, M.
+C.; Biewer, M. C. Org. Lett. 2009 ,11, 4422.
+(31) Peet, J.; Senatore, M. L.; Heeger, A. J.; Bazan, G. C. Adv. Mater.
+2009 ,21, 1521.
+(32) Zhou, E.; Wei, Q.; Yamakawa, S.; Zhang, Y.; Tajima, K.; Yang,
+C.; Hashimoto, K. Macromolecules 2009 ,43, 821.
+(33) Huo, L.; Hou, J.; Chen, H. Y.; Zhang, S.; Jiang, Y.; Chen, T. L.;
+Yang, Y. Macromolecules 2009 ,42, 6564.
+(34) Scharber, M. C.; Mu ̈hlbacher, D.; Koppe, M.; Denk, P.;
+Waldauf, C.; Heeger, A. J.; Brabec, C. J. Adv. Mater. 2006 ,18, 789.
+(35) Sista, P.; Nguyen, H.; Murphy, J. W.; Hao, J.; Dei, D. K.;
+Palaniappan, K.; Servello, J.; Kularatne, R. S.; Gnade, B. E.; Xue, B.;Dastoor, P. C.; Biewer, M. C.; Stefan, M. C. Macromolecules 2010 ,43,
+8063.
+(36) Duan, C.; Chen, K.-S.; Huang, F.; Yip, H.-L.; Liu, S.; Zhang, J.;
+Jen, A. K. Y.; Cao, Y. Chem. Mater. 2010 ,22, 6444.
+(37) Huang, Y.; Huo, L.; Zhang, S.; Guo, X.; Han, C. C.; Li, Y.; Hou,
+J.Chem. Commun. 2011 ,47, 8904.
+(38) Huo, L.; Hou, J. Polymer Chemistry 2011 ,2, 2453.
+(39) Zhou, H.; Yang, L.; Stoneking, S.; You, W. ACS Appl. Mater.
+Interfaces 2010 ,2, 1377.
+(40) Van Mullekom, H. A. M.; Vekemans, J.; Havinga, E. E.; Meijer,
+E. W. Materials Science and Engineering: R: Reports 2001 ,32,1 .
+( 4 1 )Y u a n ,M . - C . ;C h i u ,M . - Y . ;C h i a n g ,C . - M . ;W e i ,K . - H .
+Macromolecules 2010 ,43, 6270.
+(42) Gadisa, A.; Svensson, M.; Andersson, M. R.; Ingana ̈s, O. Appl.
+Phys. Lett. 2004 ,84, 1609.
+(43) Bre ́das, J.-L.; Beljonne, D.; Coropceanu, V.; Cornil, J. Chem. Rev.
+2004 ,104, 4971.
+(44) Zhu, Y.; Champion, R. D.; Jenekhe, S. A. Macromolecules 2006 ,
+39, 8712.
+(45) Subramaniyan, S.; Xin, H.; Kim, F. S.; Jenekhe, S. A.
+Macromolecules 2011 ,44, 6245.
+(46) Chen, H. Y.; Hou, J.; Zhang, S.; Liang, Y.; Yang, G.; Yang, Y.;
+Yu, L.; Wu, Y.; Li, G. Nat. Photonics 2009 ,3, 649.(47) Hou, J.; Chen, H. Y.; Zhang, S.; Chen, R. I.; Yang, Y.; Wu, Y.; Li,
+G.J. Am. Chem. Soc. 2009 ,131, 15586.
+(48) Hou, J.; Chen, H. Y.; Zhang, S.; Yang, Y. J. Phys. Chem. C 2009 ,
+113, 21202.
+(49) Hou, J.; Park, M. H.; Zhang, S.; Yao, Y.; Chen, L. M.; Li, J. H.;
+Yang, Y. Macromolecules 2008 ,41, 6012.
+(50) Huo, L.; Hou, J.; Zhang, S.; Chen, H.-Y.; Yang, Y. Angew. Chem.,
+Int. Ed. 2010 ,49, 1500.
+(51) Kanimozhi, C.; Balraju, P.; Sharma, G. D.; Patil, S. J. Phys. Chem.
+B2010 ,114, 3095.
+(52) Liang, Y.; Feng, D.; Wu, Y.; Tsai, S.-T.; Li, G.; Ray, C.; Yu, L. J.
+Am. Chem. Soc. 2009 ,131, 7792.
+(53) Liang, Y.; Xu, Z.; Xia, J.; Tsai, S. T.; Wu, Y.; Li, G.; Ray, C.; Yu,
+L.Adv. Mater. 2010 ,22, E135.
+(54) Liang, Y.; Yu, L. Acc. Chem. Res. 2010 ,43, 1227.
+(55) Piliego, C.; Holcombe, T. W.; Douglas, J. D.; Woo, C. H.;
+Beaujuge, P. M.; Fre ́chet, J. M. J. J. Am. Chem. Soc. 2010 ,132, 7595.
+(56) Price, S. C.; Stuart, A. C.; Yang, L.; Zhou, H.; You, W. J. Am.
+Chem. Soc. 2011 ,133, 4625.
+(57) Zhang, G.; Fu, Y.; Zhang, Q.; Xie, Z. Chem. Commun. 2010 ,46,
+4997.
+(58) Zhang, Y.; Hau, S. K.; Yip, H.-L.; Sun, Y.; Acton, O.; Jen, A. K.
+Y.Chem. Mater. 2010 ,22, 2696.
+(59) Zhou, H.; Yang, L.; Stuart, A. C.; Price, S. C.; Liu, S.; You, W.
+Angew. Chem., Int. Ed. 2011 ,50, 2995.
+(60) Zou, Y.; Najari, A.; Berrouard, P.; Beaupre ́, S.; Re ́da Aïch, B.;
+Tao, Y.; Leclerc, M. J. Am. Chem. Soc. 2010 ,132, 5330.
+(61) Pan, H.; Li, Y.; Wu, Y.; Liu, P.; Ong, B. S.; Zhu, S.; Xu, G. J. Am.
+Chem. Soc. 2007 ,129, 4112.
+(62) Shiraishi, K.; Yamamoto, T. Synth. Met. 2002 ,130, 139.
+(63) Liang, Y.; Wu, Y.; Feng, D.; Tsai, S.-T.; Son, H.-J.; Li, G.; Yu, L.
+J. Am. Chem. Soc. 2008 ,131, 56.
+(64) Lee, D.; Stone, S. W.; Ferraris, J. P. Chem. Commun. 2011 ,47,
+10987.
+(65) Price, S. C.; Stuart, A. C.; You, W. Macromolecules 2010 ,43,
+4609.
+(66) Son, H. J.; He, F.; Carsten, B.; Yu, L. J. Mater. Chem. 2011 ,133,
+1885.
+(67) Johansson, T.; Mammo, W.; Svensson, M.; Andersson, M. R.;
+Ingan, O. J. Mater. Chem. 2003 ,13, 1316.
+(68) Guay, J.; Diaz, A. F.; Bergeron, J. Y.; Leclerc, M. J. Electroanal.
+Chem. 1993 ,361, 85.
+(69) Li, Y.; Cao, Y.; Gao, J.; Wang, D.; Yu, G.; Heeger, A. J. Synth.
+Met. 1999 ,99, 243.Chemistry of Materials Article
+dx.doi.org/10.1021/cm3011056 |Chem. Mater. 2012, 24, 2534 −2540 2540
+

@@ -1,0 +1,664 @@
+Implication of Fluorine Atom on Electronic Properties, Ordering
+Structures, and Photovoltaic Performance in Naphthobisthiadiazole-
+Based Semiconducting Polymers
+Kazuaki Kawashima,†,‡Tomohiro Fukuhara,§Yousuke Suda,∥Yasuhito Suzuki,‡Tomoyuki Koganezawa,#
+Hiroyuki Yoshida,∥,⊥Hideo Ohkita, *,§Itaru Osaka, *,‡and Kazuo Takimiya†,‡
+†Department of Applied Chemistry, Graduate School of Engineering, Hiroshima University, 1-4-1 Kagamiyama, Higashi-Hiroshima,
+Hiroshima 739-8527, Japan
+‡RIKEN Center for Emergent Matter Science (CEMS), 2-1 Hirosawa, Wako, Saitama 351-0198, Japan
+§Department of Polymer Chemistry, Graduate School of Engineering, Kyoto University, Katsura, Kyoto 615-8510, Japan
+∥Graduate School of Advanced Integration Science and⊥Molecular Chirality Research Center, Chiba University, 1-33 Yayoi-cho,
+Inage-ku, Chiba 263-8522, Japan
+#Japan Synchrotron Radiation Research Institute (JASRI), 1-1-1 Kouto, Sayo-cho, Sayo-gun, Hyogo 679-5198, Japan
+*SSupporting Information
+ABSTRACT: The development of semiconducting polymers is imper-
+ative to improve the performance of polymer-based solar cells (PSCs). Inthis study, new semiconducting polymers based on naphtho[1,2- c:5,6-
+c′]bis[1,2,5]thiadiazole (NTz), PNTz4TF2 and PNTz4TF4, having 3,3 ′-
+diﬂuoro-2,2 ′-bithiophene and 3,3 ′,4,4′-tetraﬂuoro-2,2 ′-bithiophene, re-
+spectively, are designed and synthesized. These polymers possess adeeper HOMO energy level than their counterpart, PNTz4T, whichresults in higher open-circuit voltages in solar cells. This concequentlyreduces the photon energy loss that is one of the most important issuessurrounding PSCs. The PNTz4TF4 cell exhibits up to 6.5% powerconversion e ﬃciency (PCE), whereas the PNTz4TF2 cell demonstrates
+outstanding device performance with as high as 10.5% PCE, which is quitehigh for PSCs. We further discuss the performances of the PSCs based onthese polymers by correlating the charge generation and recombination dynamics with the polymer structure and orderingstructure. We believe that the results provide new insights into the design of semiconducting polymers and that there is still muchroom for improvement of PSC e ﬃciency.
+■INTRODUCTION
+Polymer solar cells (PSCs), in which the active layer typically
+consists of semiconducting polymers and fullerene derivatives
+as p-type (hole-transporting or electron donor) and n-type
+(electron-transporting or electron acceptor) materials, respec-
+tively, have attracted considerable attention because of their
+solution-processability, which enables low-cost and low-
+environmental-impact production.1−3PSCs are also light-
+weight, ﬂexible, and semitransparent, potentially di ﬀerentiating
+them from inorganic-based solar cells.4−7A vast number of
+performance improvement studies have been conducted over
+the past decades, which have resulted in power conversion
+eﬃciencies (PCEs) beyond 10% in single-junction cells.8−10
+One of the most important approaches toward PCE
+improvement is the development of new semiconducting
+polymers, typically donor −acceptor (D −A) polymers wherein
+electron-rich (donor; D) and electron-de ﬁcient (acceptor; A)
+units are combined.11−14A narrow optical band gap ( Eg) and a
+deep highest occupied molecular orbital (HOMO) energy level(EH) are required for maximizing the short-circuit current
+density ( JSC) and the open-circuit voltage ( VOC), and thus
+PCE.15It is also desirable that the polymers have high charge
+carrier mobility, and thus a highly crystalline structure and a
+favorable backbone orientation, namely, the “face-on ”motif
+where the polymer backbones lie ﬂat on the substrate.16,17Such
+ordering structures allow use of thick active layers, which is
+beneﬁcial for light harvesting and process control.18
+A prime example of the high-performance polymer systems is
+naphtho[1,2- c:5,6-c′]bis[1,2,5]thiadiazole (NTz)-based poly-
+mers, wherein NTz acts as the A unit.9,19−24Of particular
+interest among the NTz-based polymers is the quaterthio-
+phene−NTz polymer (PNTz4T) that we have previously
+developed ( Figure 1 ).20PNTz4T possesses a narrow Egof 1.56
+eV and an EHof−5.14 eV and forms a relatively highly
+crystalline structure and face-on orientation in blend ﬁlms with
+Received: May 26, 2016
+Published: July 22, 2016Article
+pubs.acs.org/JACS
+© 2016 American Chemical Society 10265 DOI: 10.1021/jacs.6b05418
+J. Am. Chem. Soc. 2016, 138, 10265 −10275
+[6,6]-phenyl-C 61-butyric acid methyl ester (PC 61BM) or [6,6]-
+phenyl-C71-butyric acid methyl ester (PC71BM). As a result,
+PNTz4T demonstrates PCE as high as 10.1%, particularly withan inverted cell architecture.
+9Although the PNTz4T cell
+exhibits high JSC’s of around 19 mA cm−2, which is high for
+PSCs, VOCis limited to 0.71 −0.74 V due to the moderately
+deep EHand the large photon energy loss ( Eloss=Eg−eVOC)o f
+0.82−0.85 eV, which is typical of PSCs.25These results have
+motivated us to further pursue the development of newPNTz4T-related polymers with reduced E
+loss, i.e., with similarly
+narrow Eg’s and deeper EH’s.Recently, it has been reported that the ﬂuorine atom is a
+powerful functional group for semiconducting polymers.26−32
+Given its strong electron-withdrawing nature, the introduction
+ofﬂuorine into the polymer backbone can deepen EHwhile
+minimally changing Eg, resulting in the enhancement of VOC.I t
+is also believed that the ﬂuorine atom o ﬀers noncovalent
+attractive interactions between the hydrogen or sulfur atoms
+(F···Ho rF ···S), which may contribute to enhancing the
+coplanarity of the polymer backbone and therefore thecrystallinity. All these features are expected to improve PSCperformance.
+Figure 1. Chemical structures of the polymers based on NTz studied in this work.
+Scheme 1. Synthesis of the Fluorinated Bithiophene Monomers and Polymers
+Journal of the American Chemical Society Article
+DOI: 10.1021/jacs.6b05418
+J. Am. Chem. Soc. 2016, 138, 10265 −1027510266
+In this work, we synthesized two new NTz-based polymers
+by introducing two and four ﬂuorine atoms on the bithiophene
+moiety of PNTz4T and called them PNTz4TF2 andPNTz4TF4, respectively. Th eP N T z 4 T F 4c e l le x h i b i t e d
+moderate PCE of up to 6.5%, whereas the PNTz4TF2 cellyielded PCE as high as 10.5%. We also investigated the e ﬀects
+of the ﬂuorine substitution on the electronic structure, ordering
+structure, photovoltaic properties, and charge generation andrecombination dynamics.
+■RESULTS
+Synthesis and Thermal Properties of the Polymers.
+The key to accessing the designed polymers is the synthesis ofﬂuorinated bithiophene compounds ( Scheme 1 ). 5,5 ′-Bis-
+(trimethylstannyl)-3,3 ′-diﬂuoro-2,2 ′-bithiophene ( 4), the
+monomer of PNTz4TF2, was synthesized with a methodsimilar to that published during our study.
+29As for the
+synthesis of 5,5 ′-bis(tributylstannyl)-3,3 ′,4,4′-tetraﬂuoro-2,2 ′-
+bithiophene ( 11),ﬁrst, the α-positions of 3,4-dibromothio-
+phene ( 5) were protected with the triisopropylsilyl (TIPS)
+group by lithiation using diisopropylamide (LDA) followed bytreatment with chlorotriisopropylsilane to give 6in nearly
+quantitative yield. Then, 6was di ﬂuorinated to give 7by
+repeating ﬁve times the lithiation with n-BuLi and the following
+treatment with N-ﬂuorobenzenesulfonimide
+33in one-pot with a
+reasonably high yield of 88%. 7was monoiodinated ( 8) with
+iodine monochloride (ICl), and then 8was dimerized ( 9) via
+lithiation with n-BuLi followed by the oxidative coupling with
+copper(II) chloride (CuCl2).9was desilylated with tetrabuty-
+lammonium ﬂuoride (TBAF) to give 10, which was then
+stannylated via lithiation with LDA and treatment with
+tributyltin chloride to a ﬀord 11. Note that although the
+stannylation of 11was also successful with trimethyltin chloridethe trimethyltin moiety was easily cleaved o ﬀfrom the resulting
+compound under ambient conditions.
+Theﬂuorinated monomers ( 4and 11) were polymerized
+with 5,10-bis(5-bromo-4-(2-decyltetradecyl)thiophen-2-yl)-
+naphtho[1,2- c:5,6-c′]bis[1,2,5]thiadiazole ( NTz2TBr2) via the
+Stille coupling reaction assisted by microwave heating to givePNTz4TF2 and PNTz4TF4, respectively. The number-average
+molecular weight ( M
+n) and the weight-average molecular
+weight ( Mw) were evaluated by high-temperature gel-
+permeation chromatography (GPC) using o-dichlorobenzene
+(DCB) as the eluent at 140 °C.MnandMwwere 66.5 and 1520
+kDa with a polydispersity index (PDI) of 22.9 for PNTz4TF2,
+and 15.8 and 34.1 kDa with a PDI of 2.16 for PNTz4TF4,respectively ( Table 1 ). PNTz4T was also synthesized with
+NTz2TBr
+2and 5,5 ′-bis(trimethylstannyl)-2,2 ′-bithiophene ( Mn
+= 52.9 kDa, Mw= 114 kDa, and PDI = 2.16).20The solubility of
+the polymers decreased as the number of ﬂuorine atoms
+increased. Because of the very low solubility, only a portion of
+the PNTz4TF4 solution in DCB with the typical concentration
+for the GPC measurement (0.67 g L−1;5×10−4mol L−1) was
+able to pass through a PTFE ﬁlter, which is technically required
+prior to measurement. This is most likely the reason for the low
+Mnof PNTz4TF4. The large PDI of 22.9 for PNTz4TF2
+originates from the bimodally distributed GPC chromatogram(Figure S1 ), probably owing to the artifact from the strong
+aggregation tendency of the polymer. Such a phenomenon is
+sometimes seen in D −A polymers.34Thus, the large PDI for
+PNTz4TF2 may not be the real value.
+Thermal properties of the polymers were evaluated by
+diﬀerential scanning calorimetry (DSC) ( Figure S2a ) and
+thermogravimetry (TG) ( Figure S2b ). The DSC curve of
+PNTz4T showed a melting point ( Tm) at 321 °C in the heating
+process (302 °C in the cooling process), whereas that of
+PNTz4TF2 and PNTz4TF4 showed no transition peaks belowTable 1. Polymerization Results
+polymer Mn(kDa)aMw(kDa)aPDIaDPncTm(°C, heating/cooling)dTd5(°C)e
+PNTz4T 52.9 114 2.16 42.5 321/302 439
+PNTz4TF2 66.5 1520 22.9 52.0 432PNTz4TF4 15.8
+b34.1b2.16 12.0 411
+aDetermined by GPC using polystyrene standard and DCB as the eluent at 140 °C.bResults with a fraction of the polymer solution after passing
+through a PTFE ﬁlter.cBased on the repeating unit.dMelting point determined by DSC measurements at the scan rate of 10 °C min−1.e5% weight
+loss temperature.
+Figure 2. Chemical structure (a), optimized molecular structure (b), and geometry of HOMO and LUMO (c) for the dimer model compounds of
+the polymers. Calculations were carried out by the DFT method at the B3LYP/6-31G(d) level. Methyl groups were used as the side chains to
+simplify the calculation.Journal of the American Chemical Society Article
+DOI: 10.1021/jacs.6b05418
+J. Am. Chem. Soc. 2016, 138, 10265 −1027510267
+350 °C. The DSC results suggest that the rigidity of the
+polymer backbone increases with the introduction of ﬂuorine
+substituents. The 5% weight loss temperatures ( Td5)
+determined by TG analysis were 439, 432, and 411 °C for
+PNTz4T, PNTz4TF2, and PNTz4TF4, respectively. Theseresults suggest that all the polymers had good thermal stability.
+Computation and Electronic Properties of the
+Polymers. Figure 2 a shows the model compounds for the
+polymers (dimers of the repeat units), and Figure 2b depicts
+the geometry-optimized structures by using the DFT method atthe B3LYP/6-31g(d) level. It is obvious that the increase ofﬂuorine substitution on the bithiophene moiety enhanced the
+coplanarity of the backbone as reported in other polymersystems.
+26−32This well explains the low solubilities of
+PNTz4TF2 and PNTz4TF4 compared to that of PNTz4T.
+We also simply calculated the energy variation by changing the
+dihedral angle between the central two thiophenes (PNTz4T),ﬂuorothiophenes (PNTz4TF2), and di ﬂuorothiophenes
+(PNTz4TF4), whereas the other linkages are ﬁxed ( Figure
+S3). The rotation barrier from the most stable anti arrangement
+toward the syn arrangement was higher for PNTz4TF2 andPNTz4TF4 than that for PNTz4T, implying that there are F ···S
+attractive interactions.
+The E
+Hvalues of the polymers were evaluated by
+photoemission yield spectroscopy (PYS) measurements in airusing the thin ﬁlms ( Figure 3 a).E
+Hwas determined from the
+onset in the photoemission yield spectra ( Table 2 ).EH’so f
+PNTz4TF2 and PNTz4TF4 were −5.32 and −5.46 eV,
+respectively, which were deeper than that of PNTz4T ( −5.15
+eV) by 0.17 and 0.31 eV. The lowest unoccupied molecularorbital (LUMO) energy level ( E
+L) was evaluated by low-energy
+inverse photoemission spectroscopy (LEIPS)35,36measure-ments using the polymer thin ﬁlms ( Figure 3 b).EL’so f
+PNTz4TF2 and PNTz4TF4 were −3.18 and −3.30 eV,
+respectively, which were also deeper than that of PNTz4T(−3.12 eV) by 0.06 and 0.18 eV. These results agree well with
+E
+H’s and EL’s evaluated by cyclic voltammetry (CV) measure-
+ments ( Table 2 ), which were calculated using the redox onset
+potentials ( Figure S4 and Table S1 ). Although EL’s were
+slightly deeper when evaluated by CV, the tendency was almostthe same. Note that because t he energetic parameters
+determined by the CV measurements which are carried outin solution are often a ﬀected by the solvent, supporting
+electrolyte, and electrodes,
+37the parameters determined by the
+PYS and LEIPS measurements should be more reliable andclosely correlated with the photovoltaic properties. It shouldalso be mentioned that the electronic e ﬀect of the ﬂuorine atom
+was larger on E
+Hthan on ELin this system. Figure 2 c shows the
+molecular orbitals computed for the model compounds, thedimer of the repeat unit with the methyl groups on thiophenesneighboring NTz, by the DFT method at the B3LYP/6-31g(d)level. LUMOs are localized on the NTz moieties, whereasHOMOs are localized on the quaterthiophene moieties. It is,thus, reasonable that the ﬂuorine atoms substituted on the
+quaterthiophene moieties preferentially stabilize HOMOresulting in the greater downward shift of the E
+Hthan that of
+theEL.
+The UV −vis absorption spectra of the polymers were
+measured in chlorobenzene (CB) solution ( Figure 4 a) and in
+thinﬁlm (Figure 4 b). In both PNTz4TF2 and PNTz4TF4, the
+absorption range and the spectral shape obtained by measure-ments in solution were similar to those obtained bymeasurements in ﬁlm as in the case of PNTz4T, suggesting
+that they partly aggregate even in solution. This is most likelyascribed to the strong intermolecular interaction. We alsomeasured the absorption spectra at di ﬀerent temperature (20 −
+100 °C) ( Figure S5 ). While the spectrum of PNTz4T was
+Figure 3. Photoemission yield spectra (a) and low-energy inverse
+photoemission spectra (b) of the polymer thin ﬁlms.
+Table 2. Physicochemical Properties of the Polymers
+EH(eV)aEL(eV)bλmax(nm)c
+polymer PYS CV LEIPS CV solution ﬁlm Eg(eV)d
+PNTz4T −5.15 −5.14 −3.12 −3.46 718 721 1.56
+PNTz4TF2 −5.32 −5.38 −3.18 −3.53 699 697 1.60
+PNTz4TF4 −5.46 −5.49 −3.30 −3.56 691 688 1.62
+aHOMO energy levels evaluated by photoemission yield spectroscopy (PYS) in air and by cyclic voltammetry (CV).bLUMO energy levels
+evaluated by low-energy inverse photoemission spectroscopy (LEIPS) and by CV.cAbsorption maximum.dOptical bandgap calculated from the
+absorption onset ( λedge)(Eg= 1240/ λedge).
+Figure 4. UV−vis absorption spectra of the polymers in
+chlorobenzene solution (a) and in thin ﬁlm (b).Journal of the American Chemical Society Article
+DOI: 10.1021/jacs.6b05418
+J. Am. Chem. Soc. 2016, 138, 10265 −1027510268
+largely blue-shifted with increasing temperature, implying the
+disaggregation, that of PNTz4TF2 was slightly blue-shifted, andthat of PNTz4TF4 was not blue-shifted. This indicates thatPNTz4TF2 and PNTz4TF4 each have a stronger aggregationtendency than PNTz4T, which is attributable to more coplanar
+backbones predicted by the computation. In the thin ﬁlm,
+PNTz4TF2 and PNTz4TF4 gave rise to λ
+maxat 697 and 688
+nm, which were bathochromically shifted by 24 and 33 nmrelative to PNTz4T ( λ
+max= 721 nm), respectively. Eg’so f
+PNTz4TF2 and PNTz4TF4 were calculated to be 1.60 and1.62 eV from the absorption edge ( λ
+edge= 774 and 765 nm),
+respectively, and were slightly wider than that of PNTz4T ( Eg=
+1.56 eV, λedge= 793 nm). This is consistent with their EHand
+ELvalues; the shift of EHis greater than that of ELwith the
+introduction of ﬂuorine.
+Photovoltaic Properties. The photovoltaic properties of
+the polymers were investigated by using inverted solar cellswith the indium tin oxide (ITO)/ZnO/(polymer/PC
+71BM)/
+MoO x/Ag structure. The active layer was spin-coated from the
+blend solution in DCB for the PNTz4T and PNTz4TF2systems and CB/1,2,4-trichlorobenzene (1:1 v/v) for thePNTz4TF4 system. Owing to the low solubility of thepolymers at room temperature, the blend solution was heated
+to 100 −160°C and directly spin-coated on the substrate that
+was also preheated at the same temperature. The optimalpolymer to PC
+71BM weight ratio (p/n ratio) was 1:2 for all the
+polymers.
+Figure 5 a,b depict the current density −voltage ( J−V) curves
+and the external quantum e ﬃciency (EQE) spectra of the best
+cells, respectively, and Table 3 summarizes the photovoltaic
+parameters. As expected from the deeper EH, the cells based on
+PNTz4TF2 and PNTz4TF4 exhibited higher VOC’s of 0.82 and
+0.93 V, respectively, than the PNTz4T cell. Consequently, thephoton energy loss ( E
+loss), deﬁned by Eg−eVOC, was reduced
+to 0.78 and 0.69 eV for PNTz4TF2 and PNTz4TF4 cells,respectively, from 0.85 eV for the PNTz4T cell. Interestingly,the PNTz4TF2 cell exhibited a J
+SCsimilar to that of the
+PNTz4T cell despite the fact that the range of the spectralresponse for the former was narrower than that of the latter asseen in the EQE spectra, re ﬂecting their E
+g’s. This is due to the
+high EQE of the PNTz4TF2 cell ( ∼80% in the polymer λmax
+region) compared to that of the PNTz4T cell ( ∼75%). Overall,
+although the ﬁll factor (FF) was lower than that of the PNTz4T
+cells, the PNTz4TF2 cell exhibited up to a PCE of 10.5% ( JSC=
+Figure 5. J−Vcurves (a) and EQE spectra (b) of polymer/PC71BM cells with the p/n weight ratio of 1:2. Thickness dependence of JSC(c), FF (d),
+and PCE (e) of polymer/PC71BM solar cells.
+Table 3. Photovoltaic Parameters of Polymer/PC 71BM (1:2 wt/wt) Solar Cells
+polymer thickness (nm)aJSC(mA cm−2) VOC(V) FF PCE max[PCE ave] (%)bEloss(eV)c
+PNTz4T 290 19.4 0.71 0.73 10.1 [9.8 ±0.21] 0.85
+PNTz4TF2 230 19.3 0.82 0.67 10.5 [10.1 ±0.25] 0.78
+PNTz4TF4 120 10.5 0.93 0.66 6.5 [5.9 ±0.41] 0.69
+aThickness of the active layer.bPCEmax: maximum power conversion e ﬃciency, PCEave: average power conversion e ﬃciency with standard deviation
+for more than 20 devices.cPhoton energy loss de ﬁned by Eg−eVOC.Journal of the American Chemical Society Article
+DOI: 10.1021/jacs.6b05418
+J. Am. Chem. Soc. 2016, 138, 10265 −1027510269
+19.3 mA cm−2,VOC= 0.82 V, FF = 0.67), which is quite high
+for single-junction solar cells. VOCof the PNTz4TF4 cells was
+the highest among the polymers studied herein, whereas JSC
+was signi ﬁcantly low (10.5 mA cm−2), in good agreement with
+the low EQE of ∼50%, resulting in the limited PCE of 6.5%.
+Figures 5 c−e depict the dependence of JSC, FF, and PCE on
+the active layer thickness ( L), respectively. JSCof the
+PNTz4TF2 cell increased as the thickness increased, re ﬂecting
+the increased volume of the light-absorbing layer, and was
+maximum at 230 nm ( Figure 5 c). This behavior was similar to
+that of the PNTz4T cell, though the optimum thickness for thePNTz4TF2 cell was smaller than that for the PNTz4T cell (290nm). J
+SCof the PNTz4TF4 cell reached a maximum at a much
+smaller thickness and signi ﬁcantly decreased beyond 170 nm.
+In all the polymer cells, FF decreased as the thickness increased,
+which is quite natural considering that the carriers aretransported over longer distances through the electrodes.However, the decrease of FF became more signi ﬁcant with
+increasing ﬂuorine substitution ( Figure 5 d). In addition,
+although FFs of the best cells for PNTz4TF2 (0.67) and
+PNTz4TF4 (0.66) were similar, these values were obtained
+with di ﬀerent active layer thicknesses of 230 and 120 nm,
+respectively. It is clear that FF of the PNTz4TF2 cell wassigniﬁcantly higher at similar thickness than that of the
+PNTz4TF4 cell. Overall, the optimal active layer thicknessesproviding the highest PCEs were 290, 230, and 120 nm forPNTz4T, PNTz4TF2, and PNTz4TF4 cells, respectively
+(Figure 5 e).
+Charge Transport Properties of Blend Films. The
+charge transport properties of the polymer/PCBM ﬁlms in the
+direction normal to the substrate plane were evaluated with
+hole-only devices (ITO/PEDOT:PSS/(polymer/PC
+71BM)/
+MoO x/Ag), where the p/n ratio was 1:2 ( Figure S7a ). Hole
+mobility was calculated by using the space-charge-limitedcurrent (SCLC) model. Whereas hole mobilities of the
+PNTz4T and PNTz4TF2 systems were 3.4 ×10
+−3and 1.5 ×
+10−3cm2V−1s−1, respectively, that of the PNTz4TF4 system
+was 1.8 ×10−4cm2V−1s−1, which is 1 order of magnitude
+lower ( Table 4 ). Hole mobilities of the PNTz4T and
+PNTz4TF2 systems are comparable to or greater than thosereported for typical high-e ﬃciency polymer systems. To
+conﬁrm the balance of charge carrier transport between hole
+and electron,
+38we also fabricated electron-only devices using
+polymer/PC71BM blend ﬁlms (ITO/ZnO/(polymer/
+PC71BM)/LiF/Al) with the p/n ratio of 1:2. The electron
+mobilities of all the polymer systems were of the order of 10−3
+cm2V−1s−1: 1.1 ×10−3, 2.1×10−3, and 1.5 ×10−3cm2V−1s−1
+for the PNTz4T, PNTz4TF2, and PNTz4TF4 systems,
+respectively ( Figure S7b ). Thus, whereas the hole and electron
+transport for the PNTz4T and PNTz4F2 systems is balanced,
+that for the PNTz4TF4 system is imbalanced. This imbalanceTable 4. Charge Carrier Mobilities and Parameters for the Ordering Structures
+mobility (cm2V−1s−1)alamellar π−πstacking
+polymer hole electron dl(Å) [ qxy(Å−1)]bdπ(Å) [ qz(Å−1)]cfwhm (Å−1)dLC(Å)eAxy/Azf
+PNTz4T 3.4 ×10−31.1×10−324.7 [0.25] 3.53 [1.78] 0.23 27 0.81
+PNTz4TF2 1.5 ×10−32.1×10−324.7 [0.25] 3.49 [1.80] 0.22 29 0.62
+PNTz4TF4 1.8 ×10−41.5×10−324.7 [0.25] 3.46 [1.82] 0.41 15 0.36 (random)
+aHole and electron mobilities evaluated with hole- and electron-only devices, respectively, using the polymer/PC71BM blend ﬁlms.bd-Spacing
+corresponds to the lamellar structure of the face-on crystallite, (100) along the qxyaxis.cd-Spacing corresponds to the π−πstacking of the face-on
+crystallites, (010) along the ∼qzaxis.dFull width at half-maximum for the (010) peak along the ∼qzaxis.eCoherence length estimated from the
+Scherrer ’s equation ( LC=2π/fwhm) for the π−πstacking of the face-on crystallite.fThe ratio of face-on to edge-on orientation determined by the
+poleﬁgure analysis, where Axyand Azcorrespond to the face-on and edge-on fractions.
+Figure 6. 2D GIXD patterns of the polymer neat ﬁlms (a −c) and the polymer/PC71BM blend ﬁlms (d −f): (a) PNTz4T, (b) PNTz4TF2, (c)
+PNTz4TF4, (d) PNTz4T/PC 71BM, (e) PNTz4TF2/PC 71BM, and (f) PNTz4TF4/PC 71BM. Cross-sectional pro ﬁles of the polymer neat ﬁlms (g
+and h) and the polymer/PC71BM blend ﬁlms (i and j) cut from the 2D GIXD patterns: (g and i) pro ﬁles along the ∼qzaxis (out-of-plane) and (h
+and j) pro ﬁles along the qxyaxis (in-plane).Journal of the American Chemical Society Article
+DOI: 10.1021/jacs.6b05418
+J. Am. Chem. Soc. 2016, 138, 10265 −1027510270
+would be one of the reasons for the low FF and the di ﬃculty of
+using the thick active layer, and the limited PCE.
+Ordering Structure of the Polymers. The molecular
+packing and the nanostructural order of the polymers in theactive layer were investigated by 2D grazing incidence X-ray
+diﬀraction (2D GIXD) studies of the polymer neat ﬁlm (Figure
+6a−c,g−h) and polymer/PC
+71BM (p/n ratio = 1:2) blend ﬁlm
+(Figure 6 d−f,i−j) fabricated on the ZnO/ITO substrate.39In
+the polymer neat ﬁlm, PNTz4T and PNTz4TF2 showed
+lamellar di ﬀractions, ( h00), along the quasi- qz(∼qz) axis
+(ca.0.25 Å−1) and the π−πstacking di ﬀraction, (010), along the
+qxyaxis (around 1.8 Å−1), indicative of the predominant edge-
+on orientation. However, both the lamellar and π−πstacking
+diﬀractions for PNTz4TF4 appeared as arc, suggesting the
+randomly oriented polymer crystallite. In the blend ﬁlm, both
+PNTz4T and PNTz4TF2 exhibited lamellar di ﬀractions on
+both the qxyandqzaxes and the π−πstacking di ﬀraction on the
+qzaxis. This indicates that these polymers predominantly orient
+in the face-on manner, in contrast to the polymer neat ﬁlm. The
+π−πstacking distances ( dπ) for PNTz4T and PNTz4TF2 were
+calculated to be 3.53 and 3.49 Å, respectively, which were
+almost the same as that in the polymer neat ﬁlms. In
+PNTz4TF4, both the lamellar and π−πstacking di ﬀractions
+were observed as a ring, indicating that the crystallites were
+rather randomly oriented similarly to the neat ﬁlm. Never-theless, dπof PNTz4TF4 was 3.46 Å, which was comparable to
+those of PNTz4T and PNTz4TF2.
+The orientation was further studied quantitatively through
+the pole ﬁgure analysis using the 2D GIXD pattern of the blend
+ﬁlms.9,39,40Figure 7 shows the pole ﬁgures extracted from the
+lamellar di ﬀraction of the polymers, (100). We de ﬁned the
+areas integrated with polar angle χranges of 0 −45°and 135 −
+180°(Axy) and 55 −125°(Az) as those corresponding to the
+fractions of face-on and edge-on crystallites, respectively, and
+the ratio of AxytoAz(Axy/Az) was calculated as a ﬁgure for the
+face-on to edge-on ratio. We note that Axy/Azmay not show the
+actual face-on to edge-on ratio. Axy/Azfor PNTz4TF2 was 0.62,
+which was lower than that for PNTz4T, namely, 0.81. Thismeans that the population of the face-on crystallite is smaller in
+PNTz4TF2 than in PNTz4T. Although A
+xy/Azfor PNTz4TF4
+was 0.36, indicative of the higher edge-on ratio than PNTz4Tand PNTz4TF4, we assume that again the orientation of
+PNTz4TF4 is rather random.
+Polymer crystallinity in the blend ﬁlms was also evaluated.
+The coherence length ( L
+C) of the π−πstacking structures in
+the face-on crystallite was estimated from the Scherrer ’s
+equation, LC=2π/fwhm, where fwhm is the full width at
+half-maximum of the di ﬀraction peak ( Figure S10 ).41,42The LC
+value for PNTz4TF2 (29 Å) was similar to that for PNTz4T
+(27 Å), whereas that for PNTz4TF4 (15 Å) was approximately
+Figure 7. (a) Close-ups of the 2D GIXD patterns of the polymer/PC 71BM blend ﬁlms around the lamellar di ﬀraction. The di ﬀraction in the area
+shown by the dotted line was collected and plotted as a function of polar angle ( χ). (b) Pole ﬁgure plots extracted from the lamellar di ﬀraction in the
+blend ﬁlms. χranges shown in light orange and light green correspond to the edge-on ( Az) and face-on ( Axy) crystallites, respectively.
+Figure 8. Normalized PL spectra. (a) PNTz4T neat and PNTz4T/PC 71BM blend ﬁlms excited at 630 nm. (b) PNTz4TF2 neat and PNTz4TF2/
+PC71BM blend ﬁlms excited at 700 nm. (c) PNTz4TF4 neat and PNTz4TF4/PC71BM blend ﬁlms excited at 690 nm.Journal of the American Chemical Society Article
+DOI: 10.1021/jacs.6b05418
+J. Am. Chem. Soc. 2016, 138, 10265 −1027510271
+half those for PNTz4T and PNTz4TF2 ( Table 4 ), despite the
+fact that PNTz4TF4 is expected to have the most coplanarbackbone among the three polymers according to thecomputation ( Figure 2 ). This could have originated in the
+high aggregation nature and thus the low solubility ofPNTz4TF4. It is speculated that due to the low solubility,the polymer chains of PNTz4TF4 deposit quickly from thesolution, which prevents the polymer chains and the crystallitesbeing ordered, thereby resulting in the low crystallinity andrandom orientation. PNTz4T and PNTz4TF2, which havehigher solubility than PNTz4TF4, would have su ﬃcient time
+for self-ordering, thereby a ﬀording higher crystallinity. These
+diﬀerences in orientation and crystallinity among the polymers
+are well-correlated with the charge carrier mobility andphotovoltaic properties.
+Charge Generation Dynamics Study. To discuss charge
+generation dynamics in the polymer/PC
+71BM blend ﬁlms, we
+measured photoluminescence (PL) and transient absorptionspectra. Figure 8 a−c displays the PL spectra of PNTz4T,
+PNTz4TF2, and PNTz4TF4 neat and polymer/PC
+71BM blend
+ﬁlms. All the polymer neat ﬁlms exhibited large PL bands at
+around 800 nm. However, the blend ﬁlms had signi ﬁcantly
+quenched PL spectra: The quenching e ﬃciency was estimated
+to be as high as >95% (PNTz4T/PC 71BM), 92% (PNTz4TF2/
+PC71BM), and 90% (PNTz4TF4/PC 71BM). Such high PL
+quenching indicates that most of the polymer excitons areeﬃciently quenched to give polymer polarons before radiatively
+deactivating to the ground state in all the blend systems. Figure
+9shows the time evolution of the polaron bands observed for
+the blend ﬁlms by transient absorption spectroscopy. In all
+cases, the polaron signals increased with a time constant ofslightly less than 10 ps, which is the same as the decay constantof the polymer singlet exciton signals. These time constants aremore than 1 order of magnitude shorter than that of thepolymer singlet exciton in the polymer neat ﬁlms, consistent
+with the highly e ﬃcient PL quenching mentioned above. At a
+later time stage, the polaron signals decayed with a timeconstant of a few hundred picoseconds for all the blend
+systems. This decay dynamics was independent of the
+excitation intensity and hence was ascribed to geminaterecombination. From the constant fraction at 3000 ps, whichis ascribed to dissociated free charges, the charge dissociationeﬃciency ( η
+CD) was estimated to be ∼80% for PNTz4T/
+PC71BM and PNTz4TF2/PC 71BM and ∼50% for PNTz4TF4/
+PC71BM blend ﬁlms.Bimolecular Recombination Dynamics Study. We next
+focused on bimolecular recombination dynamics on themicrosecond time scale. The charge carrier density ( n) and
+the charge carrier lifetime ( τ
+n) were evaluated by transient
+photovoltage (TPV) and transient photocurrent (TPC)measurements of the solar cells based on these polymers.43,44
+Figure 10 a displays the dependence of the small perturbation
+lifetime ( τΔn)o n VOCobtained from the TPV measurement
+under di ﬀerent bias light intensities (from ∼0.1 to 1.0 sun). In
+all cases, τΔndecreased exponentially with increasing VOCand
+hence was ﬁtted by τΔn=τΔn0exp(−βVOC) with parameter β=
+17, 19, and 22 V−1for the PNTz4T, PNTz4TF2, and
+PNTz4TF4 systems, respectively. Figure 10 b displays the
+dependence of nonVOCobtained from the TPC measurement
+under di ﬀerent bias light intensities (from ∼0.1 to 1.0 sun). As
+shown in the ﬁgure, charge carrier density nincreased
+exponentially with increasing VOC, which was ﬁtted by n=n0
+exp(γVOC) with parameter γ= 9.1, 14, and 10 V−1for the
+PNTz4T, PNTz4TF2, and PNTz4TF4 systems, respectively.The charge carrier density nat 1 sun was thus estimated to be
+2.1×10
+16(PNTz4T/PC 71BM), 1.6 ×1016(PNTz4TF2/
+PC71BM), and 1.9 ×1016cm−3(PNTz4TF4/PC 71BM). As
+reported previously,43,44the charge carrier lifetime τnis given
+byτn=( 1+ λ)τΔnwith λ=β/γ. Consequently, as shown in
+Figure 10 c, the carrier-density dependence of τnis described by
+a power law equation ( τn=τ0n−λ). Thus, τnat 1 sun was
+estimated to be 6.3, 3.0, and 5.6 μs for the PNTz4T,
+PNTz4TF2, and PNTz4TF4 systems, respectively.
+On the basis of the TPV/TPC measurements, the e ﬀective
+bimolecular recombination coe ﬃcient ( krec) is given by krec=1 /
+nτn.43−45Under the 1 sun illumination condition, as
+summarized in Table 5 ,krecis 7.5 ×10−12cm3s−1for the
+PNTz4T system, which is smaller than 2.1 ×10−11and 9.3 ×
+10−12cm3s−1estimated for the PNTz4TF2 and the PNTz4TF4
+cells, respectively. On the other hand, the Langevinrecombination rate is given by k
+L=qμ/ε0ε, where qis the
+elementary charge, μis the slower charge carrier mobility,46ε0
+is the vacuum permittivity, and εis the dielectric constant.
+Here, μwas evaluated by the SCLC method and εwas assumed
+to be 3.5. Thus, kL’s were calculated to be 5.8 ×10−10, 7.9 ×
+10−10, and 9.4 ×10−11cm3s−1for the PNTz4T, PNTz4TF2,
+and PNTz4TF4 systems, respectively, as listed in Table 5 .A sa
+result, the Langevin reduction factor ( ζ=krec/kL) is as low as
+0.01 for PNTz4T/PC71BM and 0.03 for PNTz4TF2/PC71BM
+and as high as 0.1 for PNTz4TF4/PC71BM. These results
+suggest that the bimolecular recombination is e ﬀectively
+reduced in the PNTz4T and PNTz4TF2 systems, whereas itis considered to be a Langevin recombination in PNTz4TF4/
+PC
+71BM blend ﬁlms.■DISCUSSION
+We discuss herein the rationale for the device performance of
+the solar cells. As shown above, polymers with more ﬂuorine
+atoms attached have higher VOC’s. This is ascribed to the
+deeper EH’s of the polymers. In contrast, JSCis similar between
+the PNTz4T and PNTz4TF2 cells, whereas it is the lowest in
+the PNTz4TF4 cell. This tendency is consistent with the EQE
+spectra. As mentioned before, exciton quenching and polarongeneration are su ﬃciently e ﬃcient for all the cells. In other
+words, the driving force is adequate for the photoinducedcharge transfer at the interface even for the PNTz4TF4/PC
+71BM with the smallest LUMO −LUMO o ﬀset energy.
+Instead, the di ﬀerence in JSCand EQE is ascribed mainly to the
+Figure 9. Normalized transient absorption of polaron signals observed
+for polymer/PC 71BM blend ﬁlms excited at 630 nm.Journal of the American Chemical Society Article
+DOI: 10.1021/jacs.6b05418
+J. Am. Chem. Soc. 2016, 138, 10265 −1027510272
+diﬀerence in ηCD: It is as high as ∼80% for the PNTz4T and
+PNTz4TF2 cells but as low as ∼50% for the PNTz4TF4 cell.
+We speculate that such a di ﬀerence in ηCDoriginates from the
+diﬀerence in crystallinity of the materials.47,48In the PNTz4T
+and PNTz4TF2 systems that have higher crystallinity than thePNTz4TF4 system the generated holes and electrons canquickly di ﬀuse away from the polymer/PC
+71BM interface
+preventing the geminate recombination.
+With respect to the FF and its dependence on thickness, it is
+likely that the charge carrier mobility and the bimolecularrecombination play crucial roles. The low hole mobility, theimbalanced hole and electron transport, and the increasedbimolecular recombination in the PNTz4TF4 cell relative tothe PNTz4T and PNTz4TF2 cells are clear evidence of the lowFF and its signi ﬁcant drop in thicker active layers.
+49These
+diﬀerences are most likely due to the di ﬀerence in crystallinity
+and backbone orientation. Whereas PNTz4T and PNTz4TF2had crystalline structures with the face-on orientation, which
+are favorable for charge transport, PNTz4TF4 was charac-
+terized by low crystallinity and a random backbone orientation.
+The fact that PNTz4TF2 cell had a lower FF than the
+PNTz4T cell in particular at the thick active layer can beexplained by the lower mobility and increased bimolecularrecombination, which is likely due to the decreased fraction ofthe face-on crystallite in the blend ﬁlm for PNTz4TF2 relativeto PNTz4T, though the di ﬀerences are small. To further
+conﬁrm the e ﬀect of bimolecular recombination, we calculated
+the bimolecular recombination current density, J
+BR, which is
+given by JBR=−qLn/τn. As reported previously,50photocurrent
+density J(V) can be expressed as J(V)=JGEN(V)+JBR(n,V)
+where JGEN(V) is the free charge generation current density
+(the details are available in Supporting Information ). As shown
+inFigure 11 , the J−Vcurves can be reproduced by this
+equation with charge carrier parameters obtained from TPV/
+TPC measurements. This ﬁnding indicates that the bimolecular
+recombination loss is indeed less in the PNTz4T cell, as showninFigure 11 b, consistent with the reduced recombination with
+a smaller ζthan in the PNTz4TF2 cell.
+■CONCLUSIONS
+We have synthesized two novel NTz-based polymers with
+ﬂuorinated bithiophene units, namely, PNTz4TF2 and
+PNTz4TF4. The ﬂuorination preferentially stabilized the
+HOMO of the polymers, resulting in deeper EH’s, slightly
+deeper EL’s, and slightly wider Eg’s for PNTz4TF2 and
+PNTz4TF4 relative to those of a non ﬂuorinated polymer,
+PNTz4T. As expected from the deep EH’s,VOC’s of the
+PNTz4TF2 and PNTz4TF4 cells were improved to 0.82 and
+0.93 V, respectively, relative to that of the PNTz4T cell (0.71
+V). As a result, the Eloss’s of the PNTz4TF2 and PNTz4TF4
+cells were reduced to 0.78 and 0.69 eV, respectively, from thatof the PNTz4T cell (0.82 eV). Compared with the PNTz4Tcell, the PNTz4TF4 cell exhibited ∼6.5% PCE and lower J
+SC
+and FF, whereas the PNTz4TF2 cell had an ∼10.5% PCE with
+similar JSCand lower FF. The PCE of the PNTz4TF2 cell is
+higher than that of the PNTz4T cell ( ∼10.1%) and is
+signiﬁcantly high for single-junction PSCs. The charge
+generation study revealed that charge dissociation is thedominant factor for the di ﬀerence in J
+SCamong these cells.
+Figure 10. TPV and TPC analyses of polymer/PC71BM solar cells: (a) small perturbation lifetime ( τΔn) extracted from TPV measurements as a
+function of VOC. (b) Charge density ( n) extracted from TPC measurements as a function of VOC. (c) Charge carrier lifetime ( τn) determined from
+TPV and TPC measurements as a function of n. (d) Langevin reduction factor ( ζ=krec/kL) as a function of n.
+Table 5. Bimolecular Recombination Parameters of the Cells
+polymer krec(cm3s−1)akL(cm3s−1)bζc
+PNTz4T 7.5 ×10−125.8×10−100.01
+PNTz4TF2 2.1 ×10−117.9×10−100.03
+PNTz4TF4 9.3 ×10−129.4×10−110.1
+aBimolecular recombination rate constant.bBimolecular recombina-
+tion rate constant determined by the Langevin recombination model.
+cLangevin reduction factor ( ζ=krec/kL).Journal of the American Chemical Society Article
+DOI: 10.1021/jacs.6b05418
+J. Am. Chem. Soc. 2016, 138, 10265 −1027510273
+The bimolecular recombination study demonstrated that
+recombination increased as the number of ﬂuorine atoms was
+increased, and this was likely the cause of the lower FF of thePNTz4TF2 and PNTz4TF4 cells relative to that of thePNTz4T cell. These behaviors were well-correlated with thediﬀerence in crystallinity and backbone orientation investigated
+by 2D GIXD measurements: Crystallinity was particularly lowin PNTz4TF4, and the ratio of the face-on orientation was
+reduced in PNTz4TF2 and PNTz4TF4 compared to that in
+PNTz4T. However, it should be mentioned that the poorordering structures in the ﬂuorinated polymers likely originate
+in their low solubility, probably owing to the enhancedbackbone coplanarity as predicted by the computation. Thus,we believe that by tuning the solubility and optimizing thefabrication process, the photovoltaic performance of the solarcells based on PNTz4TF2 and PNTz4TF4 would be furtherincreased. These results demonstrate that there is still room forimprovement of the e ﬃciency of PSCs.
+■ASSOCIATED CONTENT
+*SSupporting Information
+The Supporting Information is available free of charge on the
+ACS Publications website at DOI: 10.1021/jacs.6b05418 .
+Detailed experimental procedures and characterization of
+monomers and polymers, as well as additional ﬁgures and
+tables ( PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+*ohkita@photo.polym.kyoto-u.ac.jp
+*itaru.osaka@riken.jpNotes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+This work was supported by KAKENHI (16H04196 and
+26288007) from Japan Society for the Promotion of Science,and the Advanced Low Carbon Technology Research andDevelopment (ALCA) Program from Japan Science andTechnology Agency. Elemental analysis and high-resolutionmass spectrometry were carried out at the Materials Character-ization Support Unit of RIKEN, Advanced Technology SupportDivision. 2D GIXD experiments were performed at BL46XU ofSPring-8 with the approval of the Japan Synchrotron RadiationResearch Institute (Proposals 2014B1915 and 2015B1904).The authors thank Dr. M. Abe of Nippon Kayaku Co., Ltd., forthe TG analysis.
+■REFERENCES
+(1) Brabec, C.; Scherf, U.; Dyakonov, V. Organic photovoltaics:
+Materials, Device Physics, and Manufacturing Technologies , 2nd ed.;
+Wiley-VCH: Weinheim, Germany, 2014.
+(2) Günes, S.; Neugebauer, H.; Sariciftci, N. S. Chem. Rev. 2007 ,107,
+1324.
+(3) Brabec, C. J.; Gowrisanker, S.; Halls, J. J. M.; Laird, D.; Jia, S.;
+Williams, S. P. Adv. Mater. 2010 ,22, 3839.
+(4) Li, G.; Zhu, R.; Yang, Y. Nat. Photonics 2012 ,6, 153.
+(5) Kaltenbrunner, M.; White, M. S.; G łowacki, E. D.; Sekitani, T.;
+Someya, T.; Sariciftci, N. S.; Bauer, S. Nat. Commun. 2012 ,3, 770.
+(6) Chen, C.-C.; Dou, L.; Zhu, R.; Chung, C.-H.; Song, T.-B.; Zheng,
+Y. B.; Hawks, S.; Li, G.; Weiss, P. S.; Yang, Y. ACS Nano 2012 ,6, 7185.
+(7) Betancur, R.; Romero-Gomez, P.; Martinez-Otero, A.; Elias, X.;
+Maymo, M.; Martorell, J. Nat. Photonics 2013 ,7, 995.
+(8) Liu, Y.; Zhao, J.; Li, Z.; Mu, C.; Ma, W.; Hu, H.; Jiang, K.; Lin,
+H.; Ade, H.; Yan, H. Nat. Commun. 2014 ,5, 5293.
+(9) Vohra, V.; Kawashima, K.; Kakara, T.; Koganezawa, T.; Osaka, I.;
+Takimiya, K.; Murata, H. Nat. Photonics 2015 ,9, 403.
+(10) Zhao, W.; Qian, D.; Zhang, S.; Li, S.; Ingana ̈s, O.; Gao, F.; Hou,
+J.Adv. Mater. 2016 ,28, 4734.
+(11) Mu ̈hlbacher, D.; Scharber, M.; Morana, M.; Zhu, Z.; Waller, D.;
+Gaudiana, R.; Brabec, C. Adv. Mater. 2006 ,18, 2884.
+(12) Boudreault, P.-L. T.; Najari, A.; Leclerc, M. Chem. Mater. 2011 ,
+23, 456.
+(13) Facchetti, A. Chem. Mater. 2011 ,23, 733.
+(14) Beaujuge, P. M.; Fre ́chet, J. M. J. J. Am. Chem. Soc. 2011 ,133,
+20009.
+(15) Thompson, B. C.; Fre ́chet, J. M. J. Angew. Chem., Int. Ed. 2008 ,
+47, 58.
+(16) Piliego, C.; Holcombe, T. W.; Douglas, J. D.; Woo, C. H.;
+Beaujuge, P. M.; Fre ́chet, J. M. J. J. Am. Chem. Soc. 2010 ,132, 7595.
+(17) Osaka, I.; Takimiya, K. Polymer 2015 ,59, A1.
+(18) Osaka, I.; Saito, M.; Koganezawa, T.; Takimiya, K. Adv. Mater.
+2014 ,26, 331.
+(19) Wang, M.; Hu, X.; Liu, P.; Li, W.; Gong, X.; Huang, F.; Cao, Y.
+J. Am. Chem. Soc. 2011 ,133, 9638.
+(20) Osaka, I.; Shimawaki, M.; Mori, H.; Doi, I.; Miyazaki, E.;
+Koganezawa, T.; Takimiya, K. J. Am. Chem. Soc. 2012 ,134, 3498.
+(21) Osaka, I.; Abe, T.; Shimawaki, M.; Koganezawa, T.; Takimiya, K.
+ACS Macro Lett. 2012 ,1, 437.
+(22) Yang, T.; Wang, M.; Duan, C.; Hu, X.; Huang, L.; Peng, J.;
+Huang, F.; Gong, X. Energy Environ. Sci. 2012 ,5, 8208.
+(23) Osaka, I.; Kakara, T.; Takemura, N.; Koganezawa, T.; Takimiya,
+K.J. Am. Chem. Soc. 2013 ,135, 8834.
+(24) Kawashima, K.; Miyazaki, E.; Shimawaki, M.; Inoue, Y.; Mori,
+H.; Takemura, N.; Osaka, I.; Takimiya, K. Polym. Chem. 2013 ,4, 5224.
+(25) Kawashima, K.; Tamai, Y.; Ohkita, H.; Osaka, I.; Takimiya, K.
+Nat. Commun. 2015 ,6, 10085.
+Figure 11. Comparison of the measured and calculated J−Vcurves (a)
+and bimolecular recombination current ( JBR) plotted against bias
+voltage (b) of the solar cells based on PNTz4T and PNTz4TF2.Journal of the American Chemical Society Article
+DOI: 10.1021/jacs.6b05418
+J. Am. Chem. Soc. 2016, 138, 10265 −1027510274
+(26) Zhou, H.; Yang, L.; Stuart, A. C.; Price, S. C.; Liu, S.; You, W.
+Angew. Chem., Int. Ed. 2011 ,50, 2995.
+(27) Price, S. C.; Stuart, A. C.; Yang, L.; Zhou, H.; You, W. J. Am.
+Chem. Soc. 2011 ,133, 4625.
+(28) Stuart, A. C.; Tumbleston, J. R.; Zhou, H.; Li, W.; Liu, S.; Ade,
+H.; You, W. J. Am. Chem. Soc. 2013 ,135, 1806.
+(29) Jo, J. W.; Jung, J. W.; Wang, H.-W.; Kim, P.; Russell, T. P.; Jo,
+W. H. Chem. Mater. 2014 ,26, 4214.
+(30) Liang, Y.; Feng, D.; Wu, Y.; Tsai, S. T.; Li, G.; Ray, C.; Yu, L. J.
+Am. Chem. Soc. 2009 ,131, 7792.
+(31) Gao, Y.; Zhang, X.; Tian, H.; Zhang, J.; Yan, D.; Geng, Y.;
+Wang, F. Adv. Mater. 2015 ,27, 6753.
+(32) Fei, Z.; Boufflet, P.; Wood, S.; Wade, J.; Moriarty, J.; Gann, E.;
+Ratcliff, E. L.; McNeill, C. R.; Sirringhaus, H.; Kim, J.-S.; Heeney, M. J.
+Am. Chem. Soc. 2015 ,137, 6866.
+(33) Sakamoto, Y.; Komatsu, S.; Suzuki, T. J. Am. Chem. Soc. 2001 ,
+123, 4643.
+(34) Kawabata, K.; Osaka, I.; Nakano, M.; Takemura, N.;
+Koganezawa, T.; Takimiya, K. Adv. Electron. Mater. 2015 ,1, 1500039.
+(35) Yoshida, H. Chem. Phys. Lett. 2012 ,539−540, 180.
+(36) Yoshida, H. J. Electron Spectrosc. Relat. Phenom. 2015 ,204, 116.
+(37) D'Andrade, B. W.; Datta, S.; Forrest, S. R.; Djurovich, P.;
+Polikarpov, E.; Thompson, M. E. Org. Electron. 2005 ,6, 11.
+(38) Melzer, C.; Koop, E. J.; Mihailetchi, V. D.; Blom, P. W. M. Adv.
+Funct. Mater. 2004 ,14, 865.
+(39) Rivnay, J.; Mannsfeld, S. C. B.; Miller, C. E.; Salleo, A.; Toney,
+M. F. Chem. Rev. 2012 ,112, 5488.
+(40) Duong, D. T.; Toney, M. F.; Salleo, A. Phys. Rev. B: Condens.
+Matter Mater. Phys. 2012 ,86, 205205.
+(41) Rogers, J. T.; Schmidt, K.; Toney, M. F.; Kramer, E. J.; Bazan, G.
+C.Adv. Mater. 2011 ,23, 2284.
+(42) Roe, R. J. Methods of X-ray and Neutron Scattering in Polymer
+Science ; Oxford University Press: New York, 2000.
+(43) Maurano, A.; Shuttle, C. G.; Hamilton, R.; Ballantyne, A. M.;
+Nelson, J.; Zhang, W.; Heeney, M.; Durrant, J. R. J. Phys. Chem. C
+2011 ,115, 5947.
+(44) Credgington, D.; Durrant, J. R. J. Phys. Chem. Lett. 2012 ,3,
+1465.
+(45) Hawks, S. A.; Deledalle, F.; Yao, J.; Rebois, D. G.; Li, G.;
+Nelson, J.; Yang, Y.; Kirchartz, T.; Durrant, J. R. Adv. Energy Mater.
+2013 ,3, 1201.
+(46) Koster, L. J. A.; Mihailetchi, V. D.; Blom, P. W. M. Appl. Phys.
+Lett. 2006 ,88, 052104.
+(47) Tamai, Y.; Tsuda, K.; Ohkita, H.; Benten, H.; Ito, S. Phys. Chem.
+Chem. Phys. 2014 ,16, 20338.
+(48) Ohkita, H.; Tamai, Y.; Benten, H.; Ito, S. IEEE J. Sel. Top.
+Quantum Electron. 2016 ,22, 4100612.
+(49) Qi, B.; Wang, J. Phys. Chem. Chem. Phys. 2013 ,15, 8972.
+(50) Dibb, G. F. A.; Jamieson, F. C.; Maurano, A.; Nelson, J.;
+Durrant, J. R. J. Phys. Chem. Lett. 2013 ,4, 803.Journal of the American Chemical Society Article
+DOI: 10.1021/jacs.6b05418
+J. Am. Chem. Soc. 2016, 138, 10265 −1027510275

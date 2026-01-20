@@ -1,0 +1,900 @@
+Article
+Localized High-Concentration Sulfone
+Electrolytes for High-Efﬁciency Lithium-MetalBatteries
+High-voltage batteries with Li-metal anodes can offer desirable high energy
+densities. Despite their excellent oxidative stability, sulfones have various
+limitations to be useful in Li-metal batteries, in particular their instability with Li
+metal. Here, we achieved a high Li Coulombic efﬁciency of nearly 99% in a sulfone-based localized high-concentration electrolyte (LHCE) with the addition of a non-solvating co-solvent. In addition, this co-solvent is highly beneﬁcial for realizingstable battery cycling up to 4.9 V.
+Xiaodi Ren, Shuru Chen,
+Hongkyung Lee, ..., Jun Liu,Ji-Guang Zhang, Wu Xu
+jiguang.zhang@pnnl.gov (J.-G.Z.)
+wu.xu@pnnl.gov (W.X.)
+HIGHLIGHTS
+Favorable electrolyte properties
+and solvation structures insulfone-based LHCE
+Improved Li-metal Coulombic
+efﬁciency in LHCE over HCE
+Good Al protection for stable
+high-voltage battery cycling inLHCE
+Ren et al., Chem 4, 1877–1892
+August 9, 2018 ª2018 Elsevier Inc.
+https://doi.org/10.1016/j.chempr.2018.05.002
+
+Article
+Localized High-Concentration Sulfone
+Electrolytes for High-EfﬁciencyLithium-Metal Batteries
+Xiaodi Ren,1Shuru Chen,1Hongkyung Lee,1Donghai Mei,2Mark H. Engelhard,3Sarah D. Burton,3
+Wengao Zhao,1,4Jianming Zheng,1Qiuyan Li,1Michael S. Ding,5Marshall Schroeder,5
+Judith Alvarado,5,6Kang Xu,5Y. Shirley Meng,6Jun Liu,1Ji-Guang Zhang,1,*and Wu Xu1,7,*
+SUMMARY
+To enable next-generation high-energy-density lithium (Li)-metal batteries
+(LMBs), an electrolyte that has simulta neous high Li-metal Coulombic efﬁciency
+(CE) and high anodic stability on cathod es is of signiﬁcant importance. Sulfones
+are known for strong resistance against oxidation, yet their application in LMBsis restricted because of their poor compati bility with Li-metal anodes, high vis-
+cosity, and poor wettability. Here, we demonstrate that a high Li CE over 98%
+can be achieved in concentrated sulfone-based electrolytes. Furthermore, theviscosity and wettability issues of sulfo nes are resolved by the addition of a ﬂuo-
+rinated ether, 1,1,2,2-tetraﬂuoroethyl-2,2,3,3-tetraﬂuoropropyl ether, to form
+a localized high-concentration electro lyte (LHCE), which not only provides
+further improvement in Li CE (98.8%) but also remains anodically stable with
+high-voltage cathodes, suppresses Al corrosion, and enables LMBs to operatein a wide temperature range. As a result, signiﬁcantly improved cycling perfor-
+mance of LMBs has been realized with sulfone-based LHCE.
+INTRODUCTION
+With the surging demands for higher energy density batteries for portable electronicdevices, electric vehicles, stationary energy storage, or large-scale grid implementa-tions, the state-of-the-art lithium (Li) -ion batteries (LIBs) with a graphite anode
+(372 mAh g
+/C01theoretical speciﬁc capacity) and a l ithium transition metal oxide cath-
+ode (LiCoO 2,L i M n 2O4,L i N i xMn yCo1/C0x/C0yO2, etc.) fall short of expectations.1,2In or-
+der to increase the battery energy density , great attention has been paid to anodes
+and cathodes of larger electrochemical potential gaps to maximize the battery oper-ation voltages as well as higher speciﬁc capacities. On the anode side, Li metal hasb e e nr e v i v e da sa ni d e a la n o d em a t e r i a li nt h ep a s tf e wy e a r sb e c a u s eo fi t sh i g htheoretical speciﬁc capacity (3,862 mAh g
+/C01) combined with one of the lowest stan-
+dard electrochemical potentials ( /C03.040 V).3,4However, there are enormous chal-
+lenges in implementing Li-metal anodes, among which dendritic Li growth andlow Li Coulombic efﬁciency (CE) are the most severe. Highly porous and dendritic
+Li deposition morphology due to the uncontrollable excessive side reactions
+between Li metal and electrolyte not only results in poor Li utilization and limitedcycle life but also imposes serious safety th reats because of the p otential dendrite
+penetration through the separator. On the cathode side, the development ofhigh-voltage (e.g., 5-V class) and high-capacity cathodes has attracted a lot of atten-tion.
+5,6Apart from the discovery of new cathode materials of either higher voltage or
+of higher nickel content that are more catalytic, the most urgent task is to developThe Bigger Picture
+For high-voltage rechargeablelithium (Li)-metal batteries (LMBs),
+electrolytes with good stabilities
+on both the highly oxidativecathodes and the highly reductiveLi-metal anodes are urgentlydesired. Sulfones have excellentoxidative stability, yet their highviscosity, poor wettability, and, inparticular, incompatibility with Li
+anodes greatly hinder their
+applications in LMBs. Here, wedemonstrate that a high LiCoulombic efﬁciency (CE) of98.2% during repeated Li platingand stripping cycles can berealized in concentrated lithiumbis(ﬂuorosulfonyl)imide (LiFSI)-
+tetramethylene sulfone
+electrolyte. More importantly, thelocalized high-concentrationelectrolyte, formed by the dilutionof the high-concentrationelectrolyte with a non-solvatingﬂuorinated ether, 1,1,2,2-tetraﬂuoroethyl-2,2,3,3-
+tetraﬂuoropropyl ether, solves the
+viscosity and wettability issues,further improves Li CE (98.8%),and improves the high-voltage(4.9 V) performance of LMBs witheffective Al protection.
+Chem 4, 1877–1892, August 9, 2018 ª2018 Elsevier Inc. 1877
+electrolytes that have high anodic stabilit y (>5.0 V) so that the desired cathode elec-
+trochemical processes can be supported rev ersibly, given that the carbonate sol-
+vents tend to decompose oxidatively beyond 4.5 V.7,8Among the promising sol-
+vents reported, sulfones stood out with particular stability against oxidation.9Xu
+and Angell10found that ethyl methyl sulfone (EMS) is stable up to 5.8 V even by a
+conservative evaluation. Seel and Dahn11used EMS as the electrolyte solvent to
+enable PF 6/C0anion intercalation into graphene layers at 5.6 V. Good stability of sul-
+fone electrolytes on the high-voltage LiNi 0.5Mn 1.5O4(LNMO) cathode has also been
+demonstrated.12,13In addition, sulfones have high dielectric constant and low ﬂam-
+mability, both of which are desirable for battery applications.14,15However, sulfone-
+based electrolytes received limited research attention because they also have highmelting points (typically above room temperature, except tetramethylene sulfone[TMS, or sulfolane], at 27
+/C14C), high viscosity, poor wettability toward electrodes
+and separators, and inability to form stable solid electrolyte interface (SEI) layers
+on graphite anodes.16For Li-metal batteries (LMBs), the side reactions of sulfones
+with Li metal are also problematic because of the high oxidation state of sulfur(S
+6+) and the highly reductive nature of Li. Stable and efﬁcient cycling of Li-metal an-
+odes in sulfone-based electroly tes has not been reported so far.
+I nt h el a s t5y e a r s ,al o to fp r o g r e s sh a sb e e nm a d ei ns t a b i l i z i n gL i - m e t a la n o d e sw i t h
+concentrated electrolyte systems.17–19Increasing the salt-to-solvent molar ratio not
+only greatly reduces the amount of free solvent molecules and their chance of inter-
+acting with Li metal but also dramatically alters the interphasial chemistry on the Li
+surface. In a previous study, a high Li CE ov er 99% was achieved in the concentrated
+electrolytes of lithium bis(ﬂuorosulfonyl)imide (LiFSI) in 1,2-dimethoxyethane(DME).
+18However, its practical application would still be difﬁcult because of the
+ubiquitous issues associated with high-concentration electrolytes (HCEs), includingthe poor process capability in present cell manufacturing due to the high viscosity,
+20
+the poor wettability to separators and thic k electrodes, the poor cell performances
+under low temperatures because of reduced ionic conductivities and increased
+liquidus line, and the high cost. In particular, the ether-based electrolytes are unable
+to withstand high-voltage cathode materials, thus limiting their wide applicability.These issues, with the exception of stabilit y against high-voltage cathodes, would
+be even more problematic for sulfone-based electrolytes, which typically presenthigher viscosity and melting points above room temperature. Several attemptswere made to solve these issues of HCEs by adding co-solvents.
+21–25Hydroﬂuor-
+oether co-solvents have been added to conc entrated lithium bis(triﬂuoromethane-
+sulfonyl)imide (LiTFSI) in glymes or concentrated LiBF 4-propylene carbonate to
+reduce the electrolyte viscosity. It was ind icated that hydroﬂuoroethers do not break
+the solvation structures in HCEs, thus maintaining the low polysulﬁde solubility22or
+the high anodic stability of HCEs.23More recently, our group have reported the
+introduction of a partially ﬂuorinated ethe r, bis(2,2,2-triﬂuoroethyl) ether (BTFE),
+as a diluent to the HCEs of NaFSI in DME or LiFSI in dimethyl carbonate (DMC), whichshow improved performances on sodium-metal batteries or LMBs.
+26,27The obtained
+diluted electrolytes, although at lower app arent salt concentrations, seemed to have
+maintained all the desired properties for b attery performance. Nevertheless, impor-
+tant questions remain regarding whether it is possible to stabilize Li-metal anodes
+with reactive sulfone molecules and which diluent is the best for concentrated sul-fone electrolytes.
+Here, we demonstrate that e xcellent Li stability can be realized in concentrated
+LiFSI-TMS electrolytes. More important ly, a non-solvating ﬂuorinated ether,
+1,1,2,2-tetraﬂuoroethyl-2,2,3,3-tetraﬂuoropropyl ether (TTE), was found to be the1Energy and Environment Directorate, Paciﬁc
+Northwest National Laboratory, Richland, WA99354, USA
+2Physical and Computational Sciences
+Directorate, Paciﬁc Northwest National
+Laboratory, Richland, WA 99354, USA
+3Environmental Molecular Sciences Laboratory,
+Paciﬁc Northwest National Laboratory, Richland,WA 99354, USA
+4School of Energy Research, Xiamen University,
+Xiamen, Fujian 361102, China
+5Sensor and Electron Devices Directorate, US
+Army Research Laboratory, Adelphi, MD 20783,USA
+6Department of NanoEngineering, Sustainable
+Power & Energy Center, University of California,
+San Diego, La Jolla, CA 92093, USA
+7Lead Contact
+*Correspondence:
+jiguang.zhang@pnnl.gov (J.-G.Z.),
+wu.xu@pnnl.gov (W.X.)
+https://doi.org/10.1016/j.chempr.2018.05.002
+1878 Chem 4, 1877–1892, August 9, 2018
+best diluent, because it induced the formation of a stable, localized high-concentra-
+tion electrolyte (LHCE). Not only does this sulfone-based LHCE have lower viscos-ities and higher ionic conductivities at l ower temperatures as well as better wetta-
+bility than the high-concentration sulf one electrolyte, thus enabling battery
+operation to sub-zero conditions ( /C010
+/C14C), but it also improves the efﬁciency of
+Li-metal anodes by suppressing their side reactions with TMS solvent molecules.Beyond that, better cycling stability of high-voltage (4.9 V) LMBs with LNMO cath-
+o d e sc a nb er e a l i z e dw i t he f f e c t i v ep r o t e ction of Al current collector induced by
+the TTE diluent.
+RESULTS AND DISCUSSION
+Solvation Structure and Physical Properties
+The effect of TTE addition on the electrolyte solvation structure was studied by natural
+abundance17O-nuclear magnetic resonance (NMR) ( Figure 1 A). When the LiFSI/TMS
+molar ratio increases from 1:16 to 1:8 and then to 1:3, the17O signal of sulfonyl oxygen
+atoms in FSI/C0anion gradually shifts from 172.4 to 171.8 and then to 170.1 ppm. This is
+most likely due to the increased ion-dipole interactions between Li+and O atoms in
+FSI/C0when the LiFSI concentration increases.28The17O signal of sulfonyl oxygen atoms
+in TMS also moves from 164.9 to 162.6 ppm, and even lower chemical shifts, indicatingthat the amount of TMS molecules coordinated with Li
++is increasing. Nevertheless,
+when the LiFSI concentration is too high, Li+cannot be fully solvated by TMS
+molecules, and entry of FSI/C0into the Li+solvation sheath becomes inevitable, forming
+a variety of solvation/complex structures (e.g., contact ion pairs and cation-anionaggregates).
+17In the HCE (LiFSI-3TMS), a very broad signal in the chemical shift range
+Figure 1. Experimental and Theoretical Studies of Electrolyte Solvation Structures
+(A) Natural abundance17O-NMR spectra of different solvents and electrolytes collected at 60/C14C( 3 3 3K ) .
+(B, D, and F) AIMD simulation snapshots of (B) dilute electrolyte (LiFSI-8T MS), (D) HCE electrolyte (LiFSI-3TMS ), and (F) LHCE electrolyte (LiFSI-3 TMS-
+3TTE) at 303 K.(C, E, and G) Radial distribution functions g(r)o fL i - O
+FSI,L i - O TMS,a n dL i - O TTEpairs calculated from AIMD simulati on trajectories at 303 K in (C) dilute
+electrolyte, (E) HCE electrolyte, and (G) LHCE electrolyte.
+Chem 4, 1877–1892, August 9, 2018 1879
+from 138.0 to 158.0 ppm appears for the oxygen atoms in TMS, which is tentatively
+ﬁtted into a series of peaks to reﬂect different Li+solvation structures. When a non-
+solvating solvent TTE was added as a diluent, neither sulfonyl oxygen atoms in TMSand FSI
+/C0shift back to the same positions as those in the low-concentration electrolytes
+(LiFSI-16TMS and LiFSI-8TMS). In contrast, the oxygen atoms in FSI/C0show a further up-
+ﬁeld shift to 170.1 from 168.1 ppm, and the signal of oxygen atoms in TMS at 156.7
+ppm becomes much sharper. Because TTE is well miscible with TMS but has minimal
+interaction with either Li+or FSI/C0(supported by theoretical results; Figure S1 ), it is likely
+that the TTE addition only separates large ion clusters in the HCE electrolyte while notdisturbing the strong interactions between Li
++and FSI/C0. As a result, a heterogeneous
+electrolyte structure is likely to occur in the LHCE (LiFSI-3TMS-3TTE), with regions ofconcentrated electrolyte surrounded by TTE molecules, similar to the LHCEs ofLiFSI-(DMC)
+m-(BTFE) n.
+To understand the effect of the second electrolyte solvent TTE on the microscopic
+structures of LiFSI/TMS mixtures, three sal t/solvent mixtures, i.e., two binary LiFSI/
+TMS mixtures (5LiFSI + 40TMS; 10LiFSI + 30TMS) and one ternary LiFSI/TMS/TTE(6LiFSI + 18TMS + 18TTE) mixture, were investigated by ab initio molecular dy-
+namics (AIMD) simulations. The initial structure of each liquid salt/solvent mixturesystem was set up by randomly placing the numbers of LiFSI, TMS, and TTE mole-cules on the basis of experimental densiti es and molar ratios (concentration). The
+size of the simulation system is 20 320320 A˚. These initial structures were ﬁrst
+relaxed by a home-made classic molecular dynamics simulation method with the
+ﬂexible force ﬁeld.
+29,30Upon quasi-equilibration of the system, a total of 15 ps
+AIMD simulation was carried out for each mixture system. The snapshots of the threesalt/solvent mixture systems fr om AIMD summations are shown in Figures 1 B, 1D,
+and 1F. They clearly demonstrate that all LiFSI salt molecules are closely coordinatedwith TMS instead of TTE. The last 5 ps AIMD simulation trajectories were used tocalculate the radial distribution functions of Li-O
+TMS and Li-O TTEpairs. A sharp
+peak of the Li-O TMSpair is identiﬁed at 1.95 A ˚for all three systems studied ( Figures
+1C, 1E, and 1G), indicating that all LiFSI salts are surrounded by TMS solvent mole-
+cules as the ﬁrst coordination shell. This is due to the strong attractive interaction be-tween TMS and LiFSI. Meanwhile TTE molecules are found to be barely coordinatedwith Li
++in the ternary mixture system ( Figure 1 G). This clearly indicates that the local-
+ized high concentration of LiFSI/TMS pairs indeed exists, independent of the con-centration of the second solvent TTE molecules.
+The effects of the TTE diluent on the physical properties of the concentrated TMS
+electrolyte were studied by measuring the electrolytes’ viscosity and ionic conduc-
+tivity at different temperatures. As shown in Figure 2 A, the HCE (LiFSI-3TMS) shows
+a high viscosity of 99.5 cP at 25
+/C14C. The electrostatic interactions are signiﬁcantly
+increased compared with those of the conventional electrolytes at 1 M concentrationbecause of the ion pairs and ion clusters in the electrolyte. The viscosity further in-creases when the temperature decreases, to 213 cP at 10
+/C14Ca n d7 7 5c Pa t0/C14C,
+both being much higher than that of the dilute electrolyte (LiFSI-8TMS). As indicatedby differential scanning calorimetry (DSC) measurements ( Table S1 ), both the
+liquidus point (28.2
+/C14C) and the precipitation point ( /C017.3/C14C) of the LiFSI-3TMS elec-
+trolyte are much higher than those of the LiFSI-8TMS electrolyte: /C07.0/C14Ca n d
+/C041.4/C14C, respectively. In contrast, the LHCE (LiFSI-3TMS-3TTE) has a liquidus point
+of/C035.3/C14C and a glass transition temperature of /C0113.4/C14C without a precipitation in
+cooling under conditions favorable to the precipitation. In addition, the viscosity oft h eL H C Ei so n l y1 4 . 1c Pa t2 5
+/C14Ca n d5 1 . 2c Pa t /C010/C14C with the addition of TTE
+diluent, signiﬁcantly lower than that of t he concentrated LiFSI -3TMS electrolyte.
+1880 Chem 4, 1877–1892, August 9, 2018
+Simultaneously, the ionic conductivity of the LiFSI-3TMS-3TTE is improved over a
+wide temperature range, whereas the LiF SI-3TMS electrolyte shows an apparent
+conductivity drop below 0/C14C(Figure 2 B). According to the molar concentration,
+the viscosity, and the ionic conductivity data listed in Table S2 , the Walden plot
+was made for the four electrolytes studied in this work ( Figure S2 ). It was found
+that stronger ion associations exist in the electrolyte with increasing salt concentra-tion, especially after TTE dilution. This agrees with the
+17O-NMR chemical shifts of
+FSI/C0anions observed above and may have implications for electrolyte reactivity.
+The poor wettability of sulfone-based electrolytes is also resolved with the presence
+of TTE. As shown in Figure 2 C, neither LiFSI-8TMS nor LiFSI-3TMS electrolytes can
+effectively wet the polyethylene (PE) separ ator, whereas the TTE diluted electrolyte
+can easily spread over and soak the PE separator. Similar good wettability should beexpected on both cathode and anode surfaces. With the enhanced ionic
+Figure 2. Physcial Properties and Low-Temperature Performances of Sulfone-Based Electrolytes
+(A and B) Viscosity (A) and ionic conductivity (B) of sulfone-based electrolytes under different
+temperatures.(C) Wettability tests of sulfone electrolytes on polyethylene (PE) separator.
+(D) Comparison of discharge rate c apabilities in HCE and LHCE at different temperatures (same
+charge rate at C/3 after twoformation cycles at C/10 rate).
+Chem 4, 1877–1892, August 9, 2018 1881
+conductivity and wettability as well as the reduced viscosity, the LHCE of LiFSI-
+3TMS-3TTE demonstrates better rate capabilities in Li jjLiNi 1/3Mn 1/3Co1/3O2
+(LijjNMC) cells at different temperatures. As demonstrated in Figure 2 D, although
+the cell using the HCE fails to operate at 0/C14C, the LHCE can still retain a large fraction
+of cell capacities at 1 C (1.5 mA cm/C02) or 2 C rates under 0/C14Co re v e n /C010/C14C. These
+results prove that the localized concentrated sulfone electrolyte can signiﬁcantly
+improve its feasibility for practical applications.
+Li-Metal Deposition Morphology and CE Measurement
+The morphologies of the deposited Li metal were examined by the scanning electron
+microscopy (SEM) technique. The deposited Li ﬁlm in the LiFSI-8TMS electrolyte shows
+an irregular growth and a highly porous structure with an average thickness around38mm(Figures 3 A and 3B). The Li CE of the ﬁrst cycle is only /C2483.0% ( Figure S3 ), which
+indicates excessive side reactions occurring between the low-concentration TMSelectrolyte and Li metal. Apparently larger Li particles (2–8 mm) were deposited in
+the concentrated LiFSI-3TMS electrolyte, and the Li CE in the ﬁrst cycle was improvedto/C2493.1%. Although this trend of particle size increase is similar to what was observed
+previously in the 4 M LiFSI/DME electrolyte,
+18the thickness of the deposited Li ﬁlm is
+even higher (42 mm), and in the ﬁrst cycle the Li CE is much lower in the concentrated
+sulfone electrolyte, suggesting a higher reactivity of TMS toward Li metal than DME.Interestingly, even larger Li particles in the order of 10 mm are formed in the LHCE
+and a much denser Li ﬁlm 16 mm thick is obtained. The dense Li ﬁlm with large particles
+has a reduced surface area and thus less tendency to react with the electrolyte. As aresult, the ﬁrst-cycle Li CE in the LHCE is greatly improved to 97.3%.
+The Li-metal CE over long-term cycling can be studied by a repeated deposition and
+stripping method using the bare copper (Cu) foil as the substrate. As shown in our
+previous study, the Cu surface needs to be fully passivated before a stable Li CEc a nb eo b s e r v e d .
+31Therefore, a Li ﬁlm with an areal capacity of 5 mAh cm/C02was ﬁrst
+deposited and then fully stripped. In the following cycles, 1 mAh cm/C02of Li metal
+was deposited and stripped to a cutoff voltage of 1 V. The same current density of0.5 mA cm
+/C02was used throughout the cycling. The Li CE is the ratio of the stripped
+capacity to the deposited capacity. In Figure 4 A, the Li CEs from cycling in different
+Figure 3. SEM Images of Li Deposition Morphologies in Different Sulfone Electrolytes
+Dilute (A and B), HCE (C and D), and LHCE (E and F); both top-view (A, C, and E) and cross-section
+(B, D, and F) images are shown.
+1882 Chem 4, 1877–1892, August 9, 2018
+electrolytes are compared. The Li CE in the dilute LiFSI-8TMS electrolyte shows a
+rapid drop to just /C2450% in the ﬁrst 20 cycles and the voltage gap between Li plating
+and stripping apparently increases ( Figure 4 B) as a result of a hike in cell impedance.
+This is in agreement with the porous and dendritic Li growth observed in Figure 3 A
+and supports the fast accumulation of side re action products between this electro-
+lyte and Li metal. In the concentrated LiFSI-3TMS electrolyte, the Li-metal cycling CEis dramatically increased to /C2498.2% and remains stable for over 150 cycles ( Fig-
+ure 4 A ) .T h ev o l t a g ep r o ﬁ l e sa r ea l s om u c hm o r es t a b l ew i t hs m a l l e rh y s t e r e s i s
+over the process ( Figure 4 C). This indicates that higher salt concentration effectively
+suppresses the side reactions between Li metal and TMS molecules. Despite thelower apparent salt concentration, the LHCE shows an even higher Li-metal CE, aver-
+aging over 98.8%, which remains more s table over the cycling. Meanwhile, the
+Li plating and stripping processes also show negligible polarization increase ( Fig-
+ure 4 D) compared with those of the concentrated electrolyte ( Figure 4 C). These re-
+sults along with the cycling tests of symmetric Li jjLi cells ( Figure S4 ) prove the
+remarkable enhancement of Li-metal stability brought about by the LHCE.
+The choice of ﬂuorinated ethers as the diluent is also critical for obtaining a stable
+LHCE with a heterogeneous solvation stru cture. Although most ﬂuorinated ethers
+are miscible with the pure TMS solvent, several (e.g., ethyl 1,1,2,3,3,3-hexaﬂuoro-propyl ether, and perﬂuorobutyl ethyl pentyl ether) are found to be immisciblewith the concentrated sulfone electrolyte (LiFSI-3TMS). It is likely that the
+Figure 4. Li-Metal Cycling Behavior in Li jjCu Cells
+(A) Li-metal CEs with cycling in different electrolytes measured in Li jjCu cells by repeated plating and stripping processes.
+(B–D) Voltage proﬁles of Li plating and s tripping processes at selected cycles in different sulfone electrolytes: (B) dilute, (C) HCE, and (D) LHCE.
+Chem 4, 1877–1892, August 9, 2018 1883
+complexation of TMS molecules with the LiFSI salt has greatly changed its interac-
+tions with ﬂuorinated ethers. Although BTFE has a good miscibility with concen-trated DME- or DMC-based electrolytes
+26,27, it only has a limited miscibility with
+the concentrated TMS electrolyte. As shown in Figure S5 , although the electrolyte
+containing LiFSI-3TMS-2BTFE is homogeneous, further dilution to LiFSI-3TMS-3BTFE causes clear phase separation. The differences might lie in the dielectric con-
+stants of different solvents. The dielectric constant can be an indicator of the polarity
+of a molecule. Both DME ( Ɛ=7 . 2 )a n dD M C( Ɛ= 3.09) have close polarities with BTFE
+(whose dielectric constant is likely smaller than that of diethyl ether [ Ɛ=4 . 3 3 ]a c c o r d -
+ing to Hougham et al.,
+32who reported that symmetric ﬂuorine substitution for
+hydrogen decreases the dielectric constant of the parent molecule), but TMS hasam u c hl a r g e rd i e l e c t r i cc o n s t a n t( Ɛ= 42). It is likely that BTFE molecules have
+poor afﬁnity to the LiFSI-TMS solvation outer sheath (presumably TMS molecules)in the LHCE, thus the interactions betwe en the nearby LiFSI-TMS solvation com-
+plexes still dominate. On the other hand, T TE molecules, which have a higher dielec-
+tric constant ( Ɛ= 6.4) than BTFE, could have stronger interactions with the LiFSI-TMS
+solvation complexes to enable a stable heterogeneous electrolyte structure. Wehave not found phase separations in the LiFSI-TMS-TTE system. Furthermore,because of the continuous solvation/de-solvation processes taking place at theanode/electrolyte and the cathode/electrolyte interfaces during battery cycling,the ability of the diluent to maintain a stable electrolyte structure under dynamicconditions is critical for achieving desired battery performance. Compared with
+the dilution by TTE, the BTFE diluti ons show apparently lower Li CEs ( /C2498.1% for ﬁrst
+80 cycles), faster polarization increase, and shorter cycle life in Li jjCu cells ( Figure S6 ).
+The insights on how solvent/diluent interact ions affect Li-metal stability could pro-
+vide important guidance for the future development of LHCEs.
+Battery Cycling Performance with a Limited Li Anode
+The excellent Li utilization in the LHCE can b e further proved by cycling a limited
+amount of Li (50 mm thickness) with a moderately high loading NMC cathode
+(1.5 mAh cm
+/C02). In a conventional organic carbonate electrolyte used in LIBs, which
+has a composition of 1 M LiPF 6in ethylene carbonate (EC) and ethyl methyl carbon-
+a t e( E M C )( 3 : 7b yv o l . )w i t h2w t%v i n y l e n ec a r b o n a t e( V C ) ,s u c hac e l lc a nj u s tb ecycled for about 50 cycles bef o r eas u d d e nf a i l u r eo c c u r s( Figure 5 A ) .T h i si sd u e
+to the severe reactions between Li metal and carbonate molecules and the depletionof both electrolyte and Li metal, as shown by the apparently increased cell polariza-tion from voltage proﬁles ( Figure S7 ). An even earlier cell capacity drop (less than
+40 cycles) is seen in the dilute LiFSI-8TMS electrolyte, which indicates the higher
+reactivity between Li metal and sulfone. Nevertheless, signiﬁcantly improved cycling
+stability over 300 cycles can be realized in both HCE (LiFSI-3TMS) and LHCE (LiFSI-3TMS-3TTE), which further proves the high Li CEs in these two electrolytes. Whenthe cycled Li anodes were replaced with fresh Li metal after 300 cycles, neither ofthe cells showed capacity recoveries ( Figure S8 ). It suggests that the observed
+gradual capacity fading should be attributed to the NMC cathode and that the an-odes with limited amounts of Li metal are st ill functioning normally. Further analysis
+of the cycled NMC cathodes by X-ray diffraction (XRD) ( Figure S9 ) shows the appear-
+ance of a lithiated spinel phase, Li
+2Mn 2O4. In addition, serious cracking of the sec-
+ondary particles after 300 cycles was observed by SEM characterization ( Figure S10 ),
+especially in the LiFSI-3TMS electrolyte. T he exact reason for the cathode structural
+damage is still unclear and is beyond the scope of this work; however, it is likely dueto the side reactions between the highly active cathode surface and the sulfone mol-ecules, even though the average cell CEs are above 99.8% in both HCE and LHCE(Figure S11 ).
+1884 Chem 4, 1877–1892, August 9, 2018
+Nevertheless, a signiﬁcant difference was seen between the Li anodes cycled in the
+HCE and the LHCE. After 300 cycles in the HCE, the anode surface layer cracked and
+easily detached from the bulk Li anode when we were trying to prepare the cross-section sample for SEM analysis, exposing the Cu foil substrate underneath withbarely any Li metal left ( Figure 5 B, the optical image). Further SEM characterizations
+indicate the total surface layer thickness is /C24207mm( 1 8 0+2 7 mm, including the re-
+sidual layer on the Cu substrate; Figures 5 C and 5D), which is over four times higher
+than that of the pristine Li anode (50 mm). In contrast, the cross-section SEM image of
+the Li anode in the LHCE reveals a residual Li layer /C2414–24 mm thick even after 300
+cycles ( Figure 5 E). The dense anode afte r long-term cycling ( /C2470mmo na v e r a g e )
+suggests that Li-metal side reactions are remarkably suppresse d and very efﬁcient
+Li-metal CE is achieved in the sulfone-based LHCE.
+Mechanisms of Enhanced L i-Metal Anode Stability
+In order to further understand the high Li C E obtained, especially in the LHCE, X-ray
+photoelectron spectroscopy (XPS) equipped with argon ion sputtering was used to
+Figure 5. Li-Metal Cycling Behavior in Li jjNMC Cells
+(A) Comparison of cycling performances of Li jjNMC cells using a 50- mm-thick Li anode and different
+electrolytes.
+(B–D) The Li anode cycled in the HCE for 300 cycles: optical image (B), the cross-section SEM imageof the top SEI layer (C), and the residual SEI layer on Cu foil (D).(E) The cross-section SEM image of the Li anode cycled in the LHCE for 300 cycles.
+Chem 4, 1877–1892, August 9, 2018 1885
+characterize the composition distribution of different elements in the Li SEI layers.
+The SEI layers were accumulated on Cu foils after ten plating and stripping cycles indifferent electrolytes (details in the Experimental Procedures ). Remarkable differ-
+ences in the elemental distributions in the Li SEI layers can be found for these threesulfone-based electrolytes ( Figure 6 ). There are apparent enrichments of Li and C in
+the dilute electrolyte, implying a higher tendency of the side reactions between Limetal and the electrolyte during the SEI formation process and the follow-upcycling, especially the reactions with TMS s olvent molecules. In addition, the F ratio
+is much lower than those in the HCE and the LHCE, indicating the Li metal reactions
+with LiFSI salt are preferred over the TMS solvent in concentrated electrolyteswhere the salt/solvent ratio is high. The elemental distribution features seen inthe HCE and the LHCE are similar, which supports the belief that the addition ofTTE co-solvent maintains the solvation structures in the LHCE as in the HCE. Inter-estingly, the C ratio is decreased with TTE addition, which is likely because of thefurther minimized side reactions between Li metal with the TMS molecules. AsTTE is found to be much more inert toward Li than TMS ( Figure S12 ), the decrease
+of TMS concentration with TTE dilution is be neﬁcial for eliminating side reactions
+with Li metal.
+The stability of various electrolyte components on Li metal can also be veriﬁed by
+density functional theory (DFT) calculations. The Li anode surface was representedby the Li(100) surface, which is the most st able among the three low-index surface
+structures, i.e., (100), (110), and (111) crystallographic planes.
+33,34The periodic
+Li(100) surface has a p(4 34) super cell with seven atomic Li layers. The optimized
+structures of TMS, TTE, LiFSI, and LiFSI/TMS and LiFSI/TTE pairs on the Li(100) sur-
+face are shown in Figure S13 . Bader charge analysis35was performed to obtain the
+possible charge transfer between the electrolyte solvents and the salt species uponadsorption. DFT-calculated adsorption energies and Bader charges of each speciesare summarized in Table S3 . Compared with TMS, LiFSI, and the LiFSI/TMS pair, the
+interaction between TTE and the Li surface is weak, suggesting that the TTE mole-cule is nearly inert and is barely reduce d. However, TMS and the LiFSI/TMS pair
+are slightly reduced by obtaining the fractional charges of /C00.22 and /C00.40 jej,
+respectively. This implies that both are possibly reduced and lead to interphasial in-
+gredients originating from them. Comparing the projected densities of state of thethree sulfone electrolytes on the Li surface ( Figure S14 ), it is revealed that the lowest
+unoccupied molecular orbital (LUMO) ener gy level lies in the TM Ss o l v e n tm o l e c u l e
+in the dilute electrolyte, whereas in the H CE, the LUMO shifts to both LiFSI and TMS.
+This is consistent with the lower C ratio and higher F ratio detected in the HCE than inthe dilute electrolyte. Furthermore, t he LUMO energy level in the LHCE shifts to
+Figure 6. Variations of Elemental Distributions in the Li SEI Layers at Different Depths by XPS
+Dilute (A), HCE (B), and LHCE (C). Li SEI layers were prepared on Cu substrate after ten plating andstripping cycles.
+1886 Chem 4, 1877–1892, August 9, 2018
+LiFSI, explaining the better inhibition of TMS decomposition and the interphase
+dominated by the reduction products from LiFSI.
+The detailed formation mechanism of the interphase on Li was further studied by
+high-resolution XPS analysis. In the C 1s spectrum for the dilute electrolyte ( Fig-
+ure 7 A), after the top SEI layer (mainly containing C–C/C–H and C–S species) was
+removed by sputtering, a peak at /C24282.5 eV was detected, which can be ascribed
+to lithium carbides36and is likely from the reduction of TMS by Li metal. On the con-
+trary, no carbides were detected in the HCE and the LHCE, supporting the suppres-sion of solvent decomposition with a high salt/solvent ratio. The higher amount ofLiF in the SEI layer also suggests the preferred reaction of LiFSI with Li in those
+two electrolytes ( Figures 6 and S15). The N 1s spectra ( Figure 7 B) further reveal
+the difference of LiFSI reac tions with Li in these three electrolytes. The N 1s peak
+at/C24398.1 eV is most likely from N–SO
+xspecies generated by incomplete decompo-
+sition of FSI/C0anions, and the peak at 396.3 eV is attributed to Li-N species.37
+Although the N–SO xspecies are dominant in the dilute electrolyte, the reactions be-
+tween LiFSI and Li are much more complete in the concentrated electrolytes, espe-
+cially in the LHCE, as indicated by the higher ratio of Li xN observed in the inner SEI
+Figure 7. XPS Analysis of the SEI Compositions on Li-Metal Anodes
+C 1s (A) and N 1s (B) spectra of the SEI layers on Cu substrates at different sputtering depths afterten plating and stripping cycles in the three sulfone-based electrolytes.
+Chem 4, 1877–1892, August 9, 2018 1887
+layer. This also agrees with the higher react ivity of LiFSI on Li from DFT calculations.
+The enrichment of Li xN, possibly Li 3N, whose Li+ionic conductivity is one of the high-
+est among various SEI components ( /C242310/C04to 4310/C04Sc m/C01),38is highly bene-
+ﬁcial for reducing the resistance of the SEI layer. As a result, uniform Li plating andstripping processes can be achieved through the highly conductive and uniformSEI layer, thus decreasing the si de reactions at the interface.
+Effective Al Protection in LHCE
+To study the high-voltage stability of the sulfone-based LHCE, LMBs with an LNMO
+cathode (2–3 mg cm
+/C02active material loading) were assembled and cycled with a
+high charge cutoff voltage at 4.9 V. As shown in Figure 8 A, in the HCE electrolyte
+(2.75 m in molality), althou gh the discharge capacity does not show obvious decay
+Figure 8. Electrochemical Behavior of Sulfone-Based Electrolyte in High-Voltage Li jjLNMO Cells
+(A) Discharge capacities and cell CEs of Li jjLNMO cells in the HCE and the LHCE.
+(B) Voltage proﬁles in the HCE.
+(C) Voltage proﬁles in the LHCE (3.2–4.9 V; 1 C charge and discharge).(D and E) SEM images of Al foils after tests in the HCE (D) and the LHCE (E).
+1888 Chem 4, 1877–1892, August 9, 2018
+over cycling, unstable charging voltage proﬁles are observed after /C2430 cycles above
+4.83 V ( Figure 8 B). In the meantime, the average cell CE drops to below 70% after 40
+cycles. Nevertheless, a stable cycling perfo rmance at 1 C charge/discharge rates can
+be realized in the LHCE with no voltage ﬂuctuations ( Figure 8 C) and the average cell
+CE is kept over 99% after stabilization. The voltage ﬂuctuations and low cell CE arelikely caused by Al corrosion in the concentrated sulfone electrolyte. Pitting on the Al
+surface is observed after it is held at 5 V in the HCE (60
+/C14C, 7 days) ( Figure 8 D), which
+was reported very recently.39In contrast, the corrosion current on Al is largely dimin-
+ished in the LHCE ( Figure S16 ), and there are negligible changes on Al foil afterward
+(Figure 8 E). Further XPS analysis ( Figure S17 ) of the Al foils indicates that TTE mole-
+cules are involved in the formation of the protection layer on Al, which effectivelysuppresses further electrolyte decomposition and Al corrosion. This result provesthat the addition of TTE diluent is beneﬁcial under high voltages, and this sulfone-based LHCE is promising for high-voltage Li-metal battery applications.
+Conclusions
+We have demonstrated that stable and high-efﬁciency Li-metal cycling can be real-
+ized in sulfone-based electrolytes with the use of high salt concentrations in LiFSI-
+TMS electrolytes. More importantly, the formation of a stable LHCE with the additionof a non-solvating ﬂuorinated ether (TTE) effectively addresses the high viscosity and
+poor wettability issues of the sulfone-b ased HCE. Experimental and theoretical
+studies show that TTE addition not only maintains the desired unique propertiesof the concentrated electrolytes but also further enhances the Li anode cycling efﬁ-
+ciency, so that a very limited consumption of Li-metal anode was observed even after300 cycles in Li jjNMC cells. This sulfone-based LHCE signiﬁcantly suppresses the
+decomposition of electrolyte on the Li anode and promotes the generation of ahighly conductive SEI layer to enable high-efﬁciency Li-metal cycling. Furthermore,the LHCE solves the Al corrosion issue of concentrated LiFSI-sulfone electrolytes un-
+der high voltages, thus enabling stable cycling of Li jjLNMO batteries at 4.9 V. This
+study paves the way for not only stabilizing sulfone-based electrolytes with Li-metalanode or other high-capacity anode materi als but also enhancing battery perfor-
+mance under high-voltage conditions.
+EXPERIMENTAL PROCEDURES
+Materials
+Battery-grade LiPF 6, EC, EMC, and VC were used as received from BASF Battery Ma-
+terials (Independence, OH, United States ). TMS was purchased from Sigma-Aldrich
+and further puriﬁed by distillation twice be fore being stored with molecular sieves to
+remove residual water (>99.9% purity esti mated after puriﬁcation). LiFSI (99%) was
+obtained from Nippon Shokubai and dried at 120/C14C overnight before use. TTE
+(99%, Synquest Laboratories) was also dried with molecular sieves. The LNMO ma-
+terial was synthesized as reported previously with a cooling rate of 5/C14Cm i n/C01.40The
+NMC and LNMO cathodes were prepared by slurry coating at the Advanced BatteryFacility at Paciﬁc Northwest National Laboratory (PNNL) and dried at 120
+/C14Cu n d e r
+vacuum before cell fabrication. The area of the NMC and LNMO cathode diskswas 1.27 cm
+2, and the material loading was about 1.5 mAh cm/C02for NMC and about
+0.35 mAh cm/C02for LNMO.
+Electrochemical Tests
+Li CE was measured in Li jjCu cells, in which a piece of Cu foil (15 mmt h i c k ,2 . 1 1c m2,
+All Foils), a separator, and a Li chip (250 mmt h i c k ,1 . 5 6c m2,M T IC o r p o r a t i o n )w e r e
+sandwiched together in a CR2032 coin cell a nd crimped inside an argon-ﬁlled glove-
+box. A surfactant-coated separator (3501, Celgard) was used in cells with LiFSI-8TMS
+Chem 4, 1877–1892, August 9, 2018 1889
+and LiFSI-3TMS electrolytes for better wettability; otherwise, a conventional PE
+separator was used. The SEI layers on Cu foils in Li jjCu cells were obtained by repeat-
+edly depositing 1 mAh cm/C02of Li ﬁlm and then fully stripping Li to 1 V for ten cycles
+(current density: 0.5 mA cm/C02). For Li jjLi or Li jjNMC cells, the Cu foil was replaced by
+a Li chip or a piece of NMC cathode. The cycling performances of Li jjNMC cells with
+different electrolytes were evaluated within a voltage window of 2.7–4.3 V; the ﬁrst
+two cycles were at a C/10 rate and then at C/3 for charge and discharge processes,
+where 1 C corresponded to a current density of 1.5 mA cm/C02.7 5mL of electrolyte was
+a d d e di ne a c hc o i nc e l lf o rc o m p a r i s o n .
+Characterizations
+Electrolyte viscosity measurements were carried out with a Brookﬁeld DV2+ Pro
+Viscometer, which was equipped with a circulating bath for temperature control.Electrolyte conductivities were tested on a Bio-Logic MCS 10 fully integrated multi-
+channel conductivity spectroscopy. The
+17O liquid state NMR spectra of the electro-
+lytes were recorded on a 500 MHz Varian NMR Inova spectrometer with a Nalorac5 mm dual-broadband probe tuned to 67.76 MHz. The 1d pulse sequence usedincorporated a 15 ms9 0
+/C14radiofrequency pulse, 50 ms acquisition time, and 0 .2 s
+recycle delay. All spectra were taken at 60/C14C, and 2,000 or 15,000 scans were
+collected on each sample. A differential scanning calorimeter (model DSC 2920,TA Instruments) was used to measure the liquidus points (thermodynamic upper limitof solid range) and the precipitation points (kinetic lower limit of liquid range) of the
+electrolytes.
+For post analysis, tested coin cells were disassembled inside the glovebox to harvest
+the Cu substrates, Li foils, or NMC cathodes. These electrodes were thoroughlyrinsed by fresh anhydrous DMC solvent to remove residual electrolytes and vacuumdried for further characterizations. SEM images were collected on an FEI HeliosFE-SEM with an accelerating voltage of 5 kV, and the energy-dispersive X-ray(EDX) spectra were obtained with a voltage of 15 kV. XPS analysis was performed
+on a Physical Electronic Quantera scanning X-ray microprobe with a focused mono-
+chromatic Al K aX-ray source. An Ar ion source was used for depth proﬁling at a 45
+/C14
+incident angle with 2 kV acceleration voltage. In order to avoid the interference from
+ambient atmosphere, samples were sealed in airtight containers before being trans-ferred to the SEM and XPS instruments for analysis.
+Theoretical Calculations
+First-principles DFT and AIMD simulations were used to characterize the coordina-
+tion in the studied sulfone-based electro lytes. All calculations were performed
+with the Vienna Ab Initio Simulation Package.
+41–43Electron-ion interactions were
+described by the projector-augmented wa ve pseudopotentials with the cutoff
+energy of 400 eV.44,45The exchange-correlation functional was represented by
+the Perdew-Burke-Ernzerhof generalized gradient approximation.46The ex-
+change-correlation functional with a Gau ssian smearing width term of 0.05 eV was
+used in the calculations of electrolytes and LiFSI salt interacting with Li-metal anodesurface systems. The Monkhorst-Pack k-point mesh grid scheme (4 3431) was used
+to obtain the optimized Li anode surface and the adsorption of electrolyte and salt
+molecules in the ground state. The convergence criteria for electronic self-consistentiteration and ionic relaxation were set to 1 310
+/C06and 1310/C04eV, respectively.
+AIMD simulations of salt/solvent mixtures were performed in the canonical (NVT[number, volume, temperature]) ensemble at 303 K. The constant temperature ofAIMD simulation systems was controlled via the Nose thermostat method with aNose mass parameter of 0.5. The time step of 0.5 fs was used in all AIMD simulations.
+1890 Chem 4, 1877–1892, August 9, 2018
+A Monkhorst-Pack k-point mesh grid scheme (2 3232) was used in AIMD simula-
+tions. The total AIMD simulation time for each salt/solvent system was 15 ps. TheAIMD trajectory of the ﬁnal 5 ps was used to obtain radial distribution functions ofLi-O pairs.
+SUPPLEMENTAL INFORMATION
+Supplemental Information includes 17 ﬁgures and 3 tables and can be found with
+this article online at https://doi.org/10.1016/j.chempr.2018.05.002 .
+ACKNOWLEDGMENTS
+This work was supported by the Assistant Secretary for Energy Efﬁciency and Renew-
+able Energy of the US Department of Energy (DOE) Vehicle Technologies Ofﬁcethrough the Advanced Battery Materials Research program (Battery500 Consortium)under contract no. DE-AC02-05CH11231. The SEM, EDX, XRD, XPS, and computa-tional calculations were conducted in the William R. Wiley Environ mental Molecular
+Sciences Laboratory, a national scientiﬁc user facility sponsored by the DOE Ofﬁce
+of Biological and Environmental Research and located at the Paciﬁc Northwest Na-
+tional Laboratory (PNNL). The PNNL is operated by Battelle for the DOE under con-tract no. DE-AC05-76RLO1830. The salt LiFSI was provided by Dr. Kazuhiko Murataof Nippon Shokubai Co., Ltd.
+AUTHOR CONTRIBUTIONS
+W.X., X.R., and J.-G.Z. proposed the research. W.X. and X.R. designed the experi-ments. X.R. performed the electrochemical measurements and conducted theSEM and EDX observations with help from S .C. and H.L. D.M. performed molecular
+dynamics simulations. M.H.E. performed XPS measurements. S.D.B. conducted the
+NMR measurements. W.Z. helped with XRD analysis. J.Z. synthesized the LNMO ma-terial. Q.L. prepared the NMC electrodes. M.S.D. carried out the DSC tests. M.S. andJ.A. puriﬁed TMS solvent. All authors disc ussed the results. X.R. and W.X. prepared
+the manuscript with revisions by K.X., Y .S.M, J.L., and J.-G.Z. All authors gave
+approval to the ﬁnal version of the manuscript.
+DECLARATION OF INTERESTS
+The authors declare no competing ﬁnancial interests.
+R e c e i v e d :F e b r u a r y6 ,2 0 1 8
+Revised: April 22, 2018Accepted: May 3, 2018Published: June 14, 2018
+REFERENCES AND NOTES
+1.Manthiram, A. (2017). An outlook on lithium ion
+battery technology. ACS Cent. Sci. 3, 1063–
+1069 .
+2.Goodenough, J.B., and Park, K.S. (2013). The
+Li-ion rechargeable battery: a perspective.
+J. Am. Chem. Soc. 135, 1167–1176 .
+3.Cheng, X.B., Zhang, R., Zhao, C.Z., and Zhang,
+Q. (2017). Toward safe lithium metal anode in
+rechargeable batteries: a review. Chem. Rev.
+117, 10403–10473 .
+4.Xu, W., Wang, J., Ding, F., Chen, X., Nasybulin,
+E., Zhang, Y., and Zhang, J.-G. (2014). Lithiummetal anodes for rechargeable batteries.
+Energy Environ. Sci. 7, 513–537 .
+5.Whittingham, M.S. (2014). Ultimate limits to
+intercalation reactions for lithium batteries.
+Chem. Rev. 114, 11414–11443 .
+6.Kraytsberg, A., and Ein-Eli, Y. (2012). Higher,
+stronger, better .a review of 5 volt cathode
+materials for advanced lithium-ion batteries.
+Adv. Energy Mater. 2, 922–939 .
+7.Xu, K. (2014). Electrolytes and interphases in Li-
+ion batteries and beyond. Chem. Rev. 114,
+11503–11618 .8.Zhang, Z., Hu, L., Wu, H., Weng, W., Koh, M.,
+Redfern, P.C., Curtiss, L.A., and Amine, K.(2013). Fluorinated electrolytes for 5 V lithium-
+ion battery chemistry. Energy Environ. Sci. 6,
+1806–1810 .
+9.Shao, N., Sun, X.G., Dai, S., and Jiang, D.E.
+(2011). Electrochemical windows of sulfone-based electrolytes for high-voltage Li-ion
+batteries. J. Phys. Chem. B 115, 12120–12125 .
+10.Xu, K., and Angell, C.A. (1998). High anodic
+stability of a new electrolyte solvent:
+unsymmetric noncyclic aliphatic sulfone.J. Electrochem. Soc. 145, L70–L72 .
+Chem 4, 1877–1892, August 9, 2018 1891
+11.Seel, J.A., and Dahn, J.R. (2000).
+Electrochemical intercalation of PF 6into
+graphite. J. Electrochem. Soc. 147, 892–898 .
+12.Xue, L., Ueno, K., Lee, S.-Y., and Angell, C.A.
+(2014). Enhanced performance of sulfone-
+based electrolytes at lithium ion battery
+electrodes, including the LiNi 0.5Mn 1.5O4high
+voltage cathode. J. Power Sources 262,
+123–128 .
+13.Xue, L., Lee, S.-Y., Zhao, Z., and Angell, C.A.
+(2015). Sulfone-carbonate ternary electrolyte
+with further increased capacity retention and
+burn resistance for high voltage lithium ion
+batteries. J. Power Sources 295, 190–196 .
+14.Xu, K., and Angell, C.A. (2002). Sulfone-based
+electrolytes for lithium-ion batteries.J. Electrochem. Soc. 149, A920–A926 .
+15.Abouimrane, A., Belharouak, I., and Amine, K.
+(2009). Sulfone-based electrolytes for high-
+voltage Li-ion batteries. Electrochem.
+Commun. 11, 1073–1076 .
+16.Xu, K. (2004). Nonaqueous liquid electrolytes
+for lithium-based rechargeable batteries.
+Chem. Rev. 104, 4303–4418 .
+17.Yamada, Y., and Yamada, A. (2015). Review—
+superconcentrated electrolytes for lithiumbatteries. J. Electrochem. Soc. 162, A2406–
+A2423 .
+18.Qian, J., Henderson, W.A., Xu, W.,
+Bhattacharya, P., Engelhard, M., Borodin, O.,
+and Zhang, J.G. (2015). High rate and stable
+cycling of lithium metal anode. Nat. Commun.
+6, 6362 .
+19.Fan, X., Chen, L., Ji, X., Deng, T., Hou, S., Chen,
+J., Zheng, J., Wang, F., Jiang, J., Xu, K., andWang, C. (2018). Highly ﬂuorinated interphases
+enable high-voltage Li-metal batteries. Chem
+4, 174–185 .
+20.Ding, M.S., von Cresce, A., and Xu, K. (2017).
+Conductivity, viscosity, and their correlation of
+a super-concentrated aqueous electrolyte.
+J. Phys. Chem. C 121, 2149–2153 .
+21.Wang, H., Matsui, M., Kuwata, H., Sonoki, H.,
+Matsuda, Y., Shang, X., Takeda, Y., Yamamoto,O., and Imanishi, N. (2017). A reversible
+dendrite-free high-areal-capacity lithium metal
+electrode. Nat. Commun. 8, 15106 .
+22.Dokko, K., Tachikawa, N., Yamauchi, K.,
+Tsuchiya, M., Yamazaki, A., Takashima, E., Park,
+J.W., Ueno, K., Seki, S., Serizawa, N., and
+Watanabe, M. (2013). Solvate ionic liquid
+electrolyte for Li-S batteries. J. Electrochem.Soc. 160, A1304–A1310 .
+23.Doi, T., Shimizu, Y., Hashinokuchi, M., and
+Inaba, M. (2017). Dilution of highlyconcentrated LiBF
+4/propylene carbonate
+electrolyte solution with ﬂuoroalkyl ethers for
+5-V LiNi 0.5Mn 1.5O4positive electrodes.
+J. Electrochem. Soc. 164, A6412–A6416 .
+24.Moon, H., Mandai, T., Tatara, R., Ueno, K.,
+Yamazaki, A., Yoshida, K., Seki, S., Dokko, K.,and Watanabe, M. (2015). Solvent activity in
+electrolyte solutions controls electrochemical
+reactions in Li-ion and Li-sulfur batteries.
+J. Phys. Chem. C 119, 3957–3970 .
+25.Ueno, K., Murai, J., Moon, H., Dokko, K., and
+Watanabe, M. (2017). A design approach to
+lithium-ion battery electrolyte based on diluted
+solvate ionic liquids. J. Electrochem. Soc. 164,
+A6088–A6094 .
+26.Zheng, J., Chen, S., Zhao, W., Song, J.,
+Engelhard, M.H., and Zhang, J.-G. (2018).
+Extremely stable sodium metal batteriesenabled by localized high-concentration
+electrolytes. ACS Energy Lett. 3, 315–321 .
+27. Chen, S., Zheng, J., Mei, D., Han, K.S.,
+Engelhard, M.H., Zhao, W., Xu, W., Liu, J., and
+Zhang, J.G. (2018). High-voltage lithium-metalbatteries enabled by localized high-
+concentration electrolytes. Adv. Mater. https://
+doi.org/10.1002/adma.201706102 .
+28.Wan, C., Hu, M.Y., Borodin, O., Qian, J., Qin, Z.,
+Zhang, J.-G., and Hu, J.Z. (2016). Natural
+abundance
+17O,6Li NMR and molecular
+modeling studies of the solvation structures oflithium bis(ﬂuorosulfonyl)imide/1,2-
+dimethoxyethane liquid electrolytes. J. Power
+Sources 307, 231–243 .
+29.Han, S.D., Borodin, O., Seo, D.M., Zhou, Z.B.,
+and Henderson, W.A. (2014). Electrolytesolvation and ionic association V. Acetonitrile-
+lithium bis(ﬂuorosulfonyl)imide (LiFSI) mixtures.
+J. Electrochem. Soc. 161, A2042–A2053 .
+30.Soetens, J.C., Millot, C., and Maigret, B. (1998).
+Molecular dynamics simulation of Li(+)BF
+4(-) in
+ethylene carbonate, propylene carbonate, and
+dimethyl carbonate solvents. J. Phys. Chem. A102, 1055–1061 .
+31.Adams, B.D., Zheng, J., Ren, X., Xu, W., and
+Zhang, J.-G. (2017). Accurate determination of
+coulombic efﬁciency for lithium metal anodes
+and lithium metal batteries. Adv. Energy Mater.
+8, 1702097 .
+32.Hougham, G., Tesoro, G., Viehbeck, A., and
+Chapple-Sokol, J.D. (1994). Polarization effects
+of ﬂuorine on the relative permittivity in
+polyimides. Macromolecules 27, 5964–5971 .
+33.Camacho-Forero, L.E., Smith, T.W., Bertolini,
+S., and Balbuena, P.B. (2015). Reactivity at thelithium-metal anode surface of lithium-sulfur
+batteries. J. Phys. Chem. C 119, 26828–26839 .34.Doll, K., Harrison, N.M., and Saunders, V.R.
+(1999). A density functional study of lithium bulk
+and surfaces. J. Phys. Condens. Matter 11,
+5007–5019 .
+35.Henkelman, G., Arnaldsson, A., and Jonsson,
+H. (2006). A fast and robust algorithm for Bader
+decomposition of charge density. Comput.
+Mater. Sci. 36, 354–360 .
+36.Aurbach, D., Gamolsky, K., Markovsky, B.,
+Gofer, Y., Schmidt, M., and Heider, U. (2002).
+On the use of vinylene carbonate (VC) as anadditive to electrolyte solutions for Li-ion
+batteries. Electrochim. Acta 47, 1423–1439 .
+37.Olschewski, M., Gustus, R., Ho ¨fft, O., Lahiri, A.,
+and Endres, F. (2017). Monochromatic X-ray
+photoelectron spectroscopy study of three
+different ionic liquids in interaction withlithium-decorated copper surfaces. J. Phys.
+Chem. C 121, 2675–2682 .
+38.Lapp, T. (1983). Ionic conductivity of pure and
+doped Li
+3N. Solid State Ionics 11, 97–103 .
+39. Alvarado, J., Schroeder, M.A., Zhang, M.,
+Borodin, O., Gobrogge, E., Olguin, M., Ding,
+M.S., Gobet, M., Greenbaum, S., Meng, Y.S.,
+and Xu, K. (2018). A carbonate-free, sulfone-
+based electrolyte for high-voltage Li-ion
+batteries. Mater. Today. https://doi.org/10.
+1016/j.mattod.2018.02.005 .
+40.Zheng, J., Xiao, J., Nie, Z., and Zhang, J.G.
+(2013). Lattice Mn3+behaviors in Li 4Ti5O12/
+LiNi 0.5Mn 1.5O4full cells. J. Electrochem. Soc.
+160, A1264–A1268 .
+41.Kresse, G., and Furthmuller, J. (1996). Efﬁcient
+iterative schemes for ab initio total-energycalculations using a plane-wave basis set. Phys.
+Rev. B 54, 11169–11186 .
+42.Kresse, G., and Hafner, J. (1993). Ab initio
+molecular-dynamics for liquid-metals. Phys.Rev. B 47, 558–561 .
+43.Kresse, G., and Hafner, J. (1994). Ab initio
+molecular dynamics simulation of the liquid-
+metal amorphous-semiconductor transition in
+germanium. Phys. Rev. B 49, 14251–14269 .
+44.Blochl, P.E. (1994). Projector augmented-wave
+method. Phys. Rev. B 50, 17953–17979 .
+45.Kresse, G., and Joubert, D. (1999). From
+ultrasoft pseudopotentials to the projector
+augmented wave method. Phys. Rev. B 59,
+1758–1775 .
+46.Perdew, J.P., Burke, K., and Ernzerhof, M.
+(1996). Generalized gradient approximation
+made simple. Phys. Rev. Lett. 77, 3865–3868 .
+1892 Chem 4, 1877–1892, August 9, 2018
+Chem, Volume 4
+Supplemental Information
+Localized High-Concentration Sulfone
+Electrolytes for High-Ef ﬁciency
+Lithium-Metal Batteries
+Xiaodi Ren, Shuru Chen, Hongkyung Lee, Donghai Mei, Mark H. Engelhard, Sarah D.
+Burton, Wengao Zhao, Jianming Zheng, Qiuyan Li, Michael S. Ding, MarshallSchroeder, Judith Alvarado, Kang Xu, Y. Shirley Meng, Jun Liu, Ji-Guang Zhang, and Wu
+Xu
+ 
+Figure S1. Optimized structures of TMS and TTE solvent molecules, LiFSI salt, and LiFSI -TMS, 
+LiFSI -TTE solvent salt pairs.  
+ 
+Figure S1 shows the optimized geometries of TMS, TTE, LiFSI, and pairs of LiFSI /TMS 
+and LiFSI /TTE  in vacuum using VASP. Only Γ -centered k -point mesh was used for above 
+calculations. Similar results were also obtained using the Gaussian 09 package with PBE and the 
+6-311++G(p,d) basis set.1 It is found that LiFSI salt is preferentially coordinated with TMS via the 
+Li-OTMS bond. The Li -OTMS bond length is 1.87 Å, which is the same as the Li -OFSI bond length 
+(1.87 Å ), while the Li -OTTE bond length is relative longer, as of 2.08 Å. This is also reflected by 
+the stronger interaction between LiFSI and TMS than the interaction b etween LiFS I and TTE. The 
+calculated interaction energy between LiFSI and TMS is -84.6 kJ·mol-1, while the interaction 
+between LiFSI and TTE is only -45.1 kJ·mol-1. 
+
+Table S1 . Liquidus and precipitation  points of different sulfone electrolytes  by DSC  
+ 
+Electrolyte  Liquidus point  Precipitation point  
+Dilute ( LiFSI -8TMS ) -7 oC -41.4 oC 
+HCE ( LiFSI -3TMS ) 28.2 oC -17.3 oC 
+LHCE ( LiFSI -3TMS -
+3TTE ) -35.3 oC -113.4 oC 
+ 
+ 
+ 
+ 
+  
+Table S2.  The molar concentration, viscosity and conductivity data of the studied electrolytes  
+ 
+Electrolytes  Molarity 
+(mol L-1) Viscosity (cP)  Conductivity (mS cm-1) 
+1 M LiPF 6 in 
+EC/EMC + 2% VC  1.0 3.83 (25oC), 7.02 (10oC), 
+9.87 (0oC), 13.2 ( -10oC) 8.31 (25oC), 5.86 (10oC),   
+4.42 (0oC), 3.14 ( -10oC) 
+LiFSI -8TMS  1.18 36.7 (25oC), 60.6 (10oC), 
+101.3 (0oC), 142.6 ( -10oC) 2.93 (25oC), 1.84 (10oC),   
+1.28 (0oC), 0.84 ( -10oC) 
+LiFSI -3TMS  2.62 99.5 (25oC), 213 (10oC),   
+775 (0oC) 1.74 (25oC), 0.94 (10oC),     
+0.57 (0oC) 
+LiFSI -3TMS -3TTE  1.20 14.1 (25oC), 26.5 (10oC), 
+36.1 (0oC), 51.2 ( -10oC) 2.03 (25oC), 1.36 (10oC),   
+0.97 (0oC), 0.66 ( -10oC) 
+ 
+  
+ 
+Figure S2.  Walden plots for the four  electrolytes  studied in this work . 
+ 
+With the increase of the LiFSI/TMS mole ratio (i.e. the salt concentration), apparently 
+stronger ion associations are observed, where the deviation at 0 C for LiFSI -3TMS is possibly 
+related to salt precipitation at this temperature because the LiFSI -3TMS electrolyte has the liquidus 
+point at 28.2 C an d the precipitation point of -17.3C according to the DSC measurement. 
+Interestingly, even stronger ion associations are noticed in the LHCE (LiFSI -3TMS -3TTE). This 
+could be explained by the unique heterogeneous electrolyte structure where LiFSI -TMS solvat ion 
+complexes are separated by non -solvating fluorinated ether TTE molecules. Without the 
+electrostatic interactions with other ions as in the concentrated electrolyte, Li+ cations and FSI- 
+anions are likely to show stronger bindings with each other, thus stronger ion associations.  
+ 
+ 
+
+ 
+Figure S3. First cycle voltage profile s of Li plating/stripping in different sulfone electrolytes  at a 
+current density of 0.5 mA cm-2 and an area  capacity of  1 mAh cm-2. 
+ 
+  
+
+ 
+Figure S4. (A) Voltage profiles of symmetric Li||Li cell s cycling in different sulfone electrolytes. 
+(B-D) The enlarged voltage profiles at different stages.  
+ 
+The cycling stability of Li metal in the three studied sulfone -based electrolytes can also be 
+evidenced by the evolutions of the cell voltage polarization in symmetric Li||Li cells during cycling. 
+As indicated in Figure S4, the voltage profile evolutions in different electrolytes show significant 
+difference s. Because of the high reactivity between Li metal and TMS molecules, the cell 
+polarizatio n in the dilute  electrolyte (LiFSI -8TMS ) shows a fast increase and a sudden failure due 
+to the similar issues of Li metal corrosion and electrolyte depletion. In contrast, the cell voltage 
+profiles in the HCE  (LiFSI -3TMS) and the LHCE  (LiFSI -3TMS -3TTE) have greatly improved 
+stability and minim al polarization increases over 300 h without short -circuiting. This is in 
+
+consistent with the previous results of high Li CE measured in Li||Cu cells, which means the 
+accumulation of side reaction  products is greatly reduced in these two electrolytes. In addition, 
+this effect is more apparent in the LHCE . The initial voltage gap of the cell using the LHCE  is 
+smaller than th at in the HCE  because of its higher ionic conductivity. T he difference becom es 
+much more apparent with cycling , further supporting the minimized side reaction products built -
+up in the LHCE . Another feature of the LHCE  is the very similar shape of the voltage profiles, 
+implying the Li plating/stripping behavior is highly consistent  over the long-term cycling. In 
+contrast, the voltage profiles in the HCE  change into arches after cycling . In previous studies, this 
+“arching” behavior has been shown to be related to the Li+ mass -transport issue due to the growth 
+of the porous SEI layer. This proves the denser Li growth and more compact SEI layer formed in 
+the LHCE  is beneficial for protecting Li metal and maintaining the cell polarization on Li metal 
+anode.  
+  
+ 
+Figure S5.  Appearance of the mixtures of concentrated LiFSI -3TMS electrolyte with BTFE at 
+different dilution ratios.  A clear phase separation is observed for the more diluted electrolyte.  
+ 
+  
+
+ 
+Figure S6.  Tests of the Li||Cu cells with BTFE -diluted concentrated sulfone electrolytes. ( A) Li 
+plating/stripping voltage profiles in the LiFSI -3TMS -1BTFE electrolyte. ( B) Li plating/stripping 
+voltage profiles in the LiFSI -3TMS -2BTFE electrolyte. ( C) The comparison  of Li CE with cycling 
+in the two electrolytes.  
+ 
+ 
+ 
+
+ 
+ 
+Figure S7. Voltage profiles of Li||NMC cells with 50 µm thick Li in different electrolytes: ( A) 1 
+M LiPF 6 in EC/EMC (3:7  by vol. ) with 2 wt% VC, ( B) LiFSI -8TMS, ( C) LiFSI -3TMS, ( D) LiFSI -
+3TMS -3TTE . 
+  
+
+ 
+ 
+Figure S8. Voltage profiles of Li||NMC cell s with new Li anodes and cycled NMC cathodes (300 
+cycles) in ( A) LiFSI -3TMS electrolyte and ( B) LiFSI -3TMS -3TTE electrolyte.  
+ 
+ 
+  
+
+ 
+ 
+Figure S9. (A) XRD patterns of the pristine NMC cathode and the cathodes after 300 cycles in the  
+HCE  and the LHCE . (B-D) Enlarged patterns in different regions.  (New XRD peaks evolved after 
+cycling are marked by dotted lines, which are assigned to the new Li 2Mn 2O4 phase (JCPDF No. 
+38-0299))  
+
+ 
+ 
+Figure S10. SEM images of the pristine NMC cathode ( A, B) and the cathodes after 300 cycles in 
+the HCE  (C, D) and the LHCE  (E, F). 
+ 
+
+ 
+ 
+Figure S11. Coulombic efficiencies of Li||NMC cells in different electrolytes.  
+  
+
+ 
+Figure S12. Photos of pristine Li foils ( A) and Li foils treated  in TTE or TMS ( B). SEM images  
+(C, D) and EDX spectra ( E, F) of the Li foils treated in TTE  and TMS.  
+ 
+Li foils were first mechanically cleaned to remove the initial surface layer and then kept in 
+pure TTE or TMS solvent for 1 week under 50oC. After this treatment , the Li foil in TTE is still 
+shinny with no apparent roughness change on the Li surface. The EDX spectrum of this Li also 
+indicates a thin surface layer was generated from the reaction between Li metal and TTE. In 
+contrast, the Li foil treated in  TMS shows darker color and the SEM image reveals a much rougher 
+surface. The surface layer is also much thicker, as indicated by the strong intensities of signals in 
+EDX.  
+
+ 
+Figure S13. Adsorption of solvent molecules (TMS and TTE), salt (LiFSI) and the salt-solvent 
+pairs (LiFSI -TMS ) on the Li(100) anode surface. The upper and lower images are the top and the 
+side view structures.  
+  
+
+Table S3. DFT calculated adsorption energies and Bader charges of TMS, TTE, and LiF SI on 
+the Li(100) anode surface  
+ 
+Solvent/ salt  Adsorption energy (kJ·mol-1)  Bader charge (|e|)  
+TMS   -80.8  -0.22 
+TTE  -10.2  -0.10 
+LiFSI   -87.4  -1.97 
+LiFSI -TMS   -88.5  -1.38 
+LiFSI -TTE  -81.5  -1.45 
+LiFSI+3TMS   -301.5   -2.94 
+LiFSI+8TMS   -535.2   -4.34 
+LiFSI+3TMS+3TTE   -464.5   -4.96 
+ 
+  
+ 
+ 
+Figure S14. Projected density of states (PDOS) of LiFSI -8TMS  (dilute , A), LiFSI -3TMS  (HCE , 
+B), and LiFSI -3TMS -3TTE  (LHCE , C) on the Li(100) anode surface.  
+ 
+ 
+  
+
+ 
+Figure S15. F 1s (A) and S 2p (B) XPS spectra of the Li SEI layers formed in different sulfone -
+based  electrolytes (sputtering depth=0 nm).  
+  
+
+ 
+Figure S16.  Chronoamperometry in the HCE and the LHCE at 5 V on an Al foil in Li||Al coin 
+cells under 60 C. 
+ 
+ 
+  
+
+ 
+Figure S17.  The C 1s  (A, B) , N 1s  (C, D) , O 1s  (E, F), and F 1s (G, H) XPS spectra of Al foils  
+after held at 5 V for 7 days in the HCE and the LHCE at 60oC. 
+ 
+In the HCE electrolyte, the species on the Al foil are mostly derived from the TMS solvent 
+and the LiFSI salt, as indicated by the C -SO x, C-S, NO x, SO x and fluoride signals (Figure S17). 
+Although similar signals are also found on the Al foil surface tested in the LHCE electrolyte, 
+apparently stronger C 1s (likely more C -C/C-H, C -O and C=O species) and fluoride (F 1s) signals 
+as well as a new C -F signal ( F 1s) were observed, which implies the involvement of TTE in the 
+passivation layer formation. At the same time, a higher ratio of N -SO x/NO x signals in the N 1s 
+spectra was seen with the addition of TTE, which also indicates the oxidative decomposition of 
+LiFSI was inhibited.   
+ 
+ 
+ 
+  
+
+Reference  
+1. Frisch, M.J.T., G. W.; Schlegel, H. B.; Scuseria, G. E.;, Robb, M.A.C., J. R.; Scalmani, G.; Barone, 
+V.; Mennucci, & B.; Petersson, G.A. et al. Gaussian 09; Gaussian, Inc.: Wallingford, CT.  (2009).  
+ 

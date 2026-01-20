@@ -1,0 +1,715 @@
+UNCORRECTED PROOF1Q2Comprehensive study on the impact of the cation alkyl side chain length
+2on the solubility of water in ionic liquids
+3Q3Kiki A. Kurniaa,C a t a r i n aM . S . S .N e v e sa, Mara G. Freirea,L u í sM . N . B . F .S a n t o sb, João A.P. Coutinhoa,⁎
+4aDepartamento de Química, CICECO, Universidade de Aveiro, 3810-193 Aveiro, Portugal
+5bCentro de Investigação em Química, Departamento de Química e Bioquímica, Faculdade de Ciências da Universidade do Porto, R. Campo Alegre 687, P-4169 -007 Porto, Portugal
+abstract 6 article info
+7 Article history:
+8 Received 13 January 2015
+9 Received in revised form 20 March 2015
+10 Accepted 23 March 2015
+11 Available online xxxx
+12 Keywords:
+13 Water solubility
+14 Ionic liquid
+15 Imidazolium-based
+16 Trend shift
+17 Symmetry
+18 Asymmetry
+19 COSMO-RS
+20 Ab initio21 A comprehensive study on the phase behaviour of two sets of ionic liquids (ILs) and their interactions with water
+22 is here presented through combining experimental and theoretical approaches. The impact of the alkyl side chain
+23 length and the cation symmetry on the water solubility in the asymmetric [C N−1C1im][NTf 2] and symmetric
+24 [CN−1CN−1im][NTf 2] series of ILs ( Nup to 22), from 288.15 K to 318.15 K and at atmospheric pressure, was
+25 studied. The experimental data reveal that the solubility of water in ILs with an asymmetric cation is higher
+26 than in those with the symmetric isomer. Several trend shifts on the water solubility as a function of the alkyl
+27 side chain length were identi ﬁed, namely at [C 6C1im][NTf 2] for asymmetric ILs and at [C 4C4im][NTf 2]a n d
+28 [C7C7im][NTf 2] for the symmetric ILs. To complement the experimental data and to further investigate the
+29 molecular-level mechanisms behind the dissolution process, density functional theory calculations, using the
+30 Conductor-like Screening Model for Real Solvents (COSMO-RS) and the electrostatic potential-derived CHelpG,
+31 were performed. The COSMO-RS model is able to qualitatively predict water solubility as a function of tempera-
+32 ture and alkyl chain lengths of both symmetric and asymmetric cations. Furthermore, the model is also capable to
+33 predict the somewhat higher water solubility in the asymmetric cation, as well as the trend shift as a function of
+34 alkyl chain lengths experimentally observed. Both COSMO-RS and the electrostatic potential-derived CHelpG
+35 show that the interactions of water and the IL cation take place on the IL polar region, namely on the aromatic
+36 head and adjacent methylene groups Q4 that explains the differences in water solubility observed for cations with
+37 different chain lengths. Furthermore, the CHelpG calculations for the isolated cations in the gas phase indicates
+38 that the trend shift of water solubility as a function of alkyl chain lengths and the difference of water solubility
+39 in symmetric may also result from the partial positive charge distribution/contribution of the cation.
+40 © 2015 Published by Elsevier B.V.
+4142
+4344
+45 1. Introduction
+46 Ionic liquids (ILs) are low melting temperature organic salts which
+47 due to their ionic nature present outstanding properties that contribut-
+48 ed to their common epithet as “green solvents ”[1]. As a result, ILs have
+49 known increasing interest from both academia and industry as replace-
+50 ments for toxic and volatile organic solvents that are currently used in
+51 diverse industrial processes [2]. One of the most attractive features of
+52 ILs results from the possibility of tuning their properties by an appropri-
+53 ate selection of cation and anion, making of them “designer solvents ”
+54 [3]. A large amount of experimental and theoretical contributions in
+55 the IL ﬁeld has been reported in the last decade, and led researchers to
+56 an era where general theories need to be developed to systematically
+57 explain and predict the IL phase behaviour based on their interactions
+58 with other species, rather than just studying individual ILs and isolated
+59 mixtures. A uni ﬁed understanding allows researchers to systematically
+60 design ILs for target applications. A main point that needs to be61 highlighted in order to design ILs is to make a link between the funda-
+62 mental properties, such as electronic and molecular structure, and spe-
+63 ciﬁc macromolecular physical and chemical properties.
+64 The study of ILs in our research group has been focused on this direc-
+65 tion by combining both experimental and computational approaches.
+66 This work represents an extension of our contribution towards the un-
+67 derstanding of the relationship between the hydrophobic IL chemical
+68 structures and their impact on their mutual solubilities with water
+69 [4–12]. Here, we focus on hydrophobic ILs, which are promising media
+70 for liquid –liquid extractions from aqueous solutions [13–15]. The effects
+71 of various IL structural characteristics, namely the IL anion nature [4,5],
+72 cation head group [4,6,7] , cation alkyl side chain length [8], structural/
+73 positional isomers [9,10] ,a n d ﬂuorinated moieties [11], on their phase
+74 behaviour with water have been previously reported. From these
+75 works [4–12], and in terms of IL –water interactions, the IL structural
+76 features can be summarized as follows: ( i) the anion plays a dominant
+77 role, that is, the higher the hydrogen bond basicity of the anion the
+78 more intense its interaction with water [4,5,9] ; and ( ii) the cation
+79 head and the cation alkyl side chain length have a signi ﬁcant although
+80 minor contribution [4,6,8,10,12] . In addition, all these systems showedJournal of Molecular Liquids xxx (2015) xxx –xxx
+⁎Corresponding author.
+E-mail address: jcoutinho@ua.pt (J.A.P. Coutinho).MOLLIQ-04737; No of Pages 8
+http://dx.doi.org/10.1016/j.molliq.2015.03.040
+0167-7322/© 2015 Published by Elsevier B.V.
+Contents lists available at ScienceDirect
+Journal of Molecular Liquids
+journal homepage: www.elsevier.com/locate/molliq
+Please cite this article as: K.A. Kurnia, et al., Comprehensive study on the impact of the cation alkyl side chain length on the solubility of water in
+ionic liquids, J. Mol. Liq. (2015), http://dx.doi.org/10.1016/j.molliq.2015.03.040
+UNCORRECTED PROOF81 an upper critical solution temperature (UCST) behaviour, in which the
+82 UCST increases with the cation alkyl side chain length [4–12].H o w e v e r ,
+83 it should be noted that some IL –water mixtures present lower critical
+84 solution temperature (LCST) behaviour [16,17] .
+85 Although the contributions by us [4–12]and others [16–22]provid-
+86 ed considerable information regarding the structural variation of ILs and
+87 its impact on their mutual solubilities with water, it is still a chal-
+88 lenge to understand these ionic compounds at the molecular level.
+89 Herein, we investigated the solubility of water in a set of asymmetric
+90 [CN−1C1im][NTf 2] and symmetric [C N−1CN−1im][NTf 2] ILs ( Nup to
+91 22), from 288.15 K to 318.15 K and at atmospheric pressure, aiming at
+92 addressing the impact of the cation alkyl chain length and the cation
+93 symmetry on this property. The symmetry of the cation provides a dif-
+94 ferent structural organization which can be used to tune the physical
+95 properties of IL [23–30]and, ultimately, contribute to better design of
+96 ILs for a given task. To complement the experimental data, additional
+97 quantum chemical density functional theory (DFT) calculations were
+98 carried out, viacomputational simulations, namely by the COnductor-
+99 like Screening Model for Real Systems (COSMO-RS) [31] and electro-
+100 static potential-derived CHelpG [32]. Theoretical calculations can
+101 compensate some shortcomings of the experiments and provide infor-
+102 mation on the relationship between the IL electronic/chemical struc-
+103 tures and their mutual solubilities with water. In this way, the
+104 investigations based on the electronic level provide a more direct un-
+105 derstanding on the intra- and intermolecular interactions.
+106 2. Materials and methods
+107 2.1. Chemicals and apparatus
+108 The water solubility, from (288.15 to 318.15) K and at
+109 atmospheric pressure, was measured in nine ILs with the
+110 common bis(tri ﬂuoromethylsulfonyl)imide anion, [NTf 2]−,c o m -
+111 bined with the following cations: 1-methyl-3-nonylimidazolium,
+112 [C9C1im][NTf 2]; 1-decyl-3-methylimidazolium, [C 10C1im][NTf 2]; 1-
+113 methyl-3-undecylimidazolium, [C 11C1im][NTf 2]; 1,3-dihexylimidazolium,
+114 [C6C6im][NTf 2]; 1,3-diheptylimidazolium, [C 7C7im][NTf 2]; 1,3-
+115 dioctylimidazolium, [C 8C8im][NTf 2]; 1,3-dinonylimidazolium,
+116 [C9C9im][NTf 2]; 1,3-didecylimidazolium, [C 10C10im][NTf 2]; and 1,3-
+117 diundecylimidazolium, [C 11C11im][NTf 2]. The general chemical struc-
+118 tures of the studied ILs are given in Fig. 1 . All of the ILs were purchased
+119 from Iolitec with a purity level N99 wt.%. Prior to the measurements, the
+120 ILs were carefully degassed and dried to remove small traces of impuri-
+121 ties, by subjecting them to vacuum (0.1 Pa), at a moderate temperature
+122 (313.15 K) and under constant stirring for at least 48 h. After this proce-
+123 dure, the purity of each IL was further con ﬁrmed by1H,13Ca n d19FN M R
+124 spectroscopy (Bruker Avance 300 MHz NMR spectrometer) using the
+125 d6-DMSO solvent and tetramethylsilane as the internal standard. The
+126 water content of the dried ILs, as well as in IL-rich phase samples, was
+127 determined by a Metrohm 831 Karl Fisher (KF) coulometer, using the128 analyte Hydranal® —Coulomat AG from Riedel-de Haën. Throughout
+129 the experiments, ultrapure water (double distilled, passed by a reverse
+130 osmosis system, and further treated with a Q6 MiliQ plus 185 water puri ﬁ-
+131 cation equipment) was used. It presents a resistivity of 18.2 M Ωcm, a
+132 total organic carbon smaller than 5 μg·dm−3and is free of particles
+133 N0.22μm.
+134 2.2. Water solubility in ILs
+135 All experiments to determine the solubility of water in the diverse
+136 ILs were conducted using the analytical method reported in our previ-
+137 ous studies [4–6,8–12].B r i e ﬂy, samples of IL –water binary mixtures
+138 are placed in tightly-closed glass vials with a septum cap. The samples
+139 are then vigorously stirred and allowed to settle and equilibrate inside
+140 an aluminium block, specially designed for the purpose and able to
+141 maintain the temperature of interest, for at least 72 h. This period of
+142 time proved to be enough to guarantee a complete separation of the
+143 two phases, as well as their mutual saturation [9]. The aluminium
+144 block is further placed in an isolated air bath capable of maintaining
+145 the temperature within ±0.01 K. The temperature control is achieved
+146 with a PID temperature controller driven by a calibrated Pt100 (class
+147 1/10) temperature sensor inserted in the aluminium block. A Julabo
+148 (model F25-HD) refrigerated bath and circulator is used as the cooling
+149 source.
+150 The water content in the IL-rich phase was determined by Karl Fish-
+151 er (KF) titration, using a Metrohm 831 coulometer. In this method, the
+152 IL-rich phase is sampled at each temperature from the equilibrium
+153 vials, using a glass syringe kept dry and at the same temperature of
+154 the measurements, and directly injected in the KF coulometric titrator.
+155 The quanti ﬁcation was performed gravimetrically within ±10−4g.
+156 For each sample and at a speci ﬁc temperature, at least ﬁve individual
+157 measurements were carried out, allowing the determination of an aver-
+158 age solubility value as well as the associated standard deviation.
+159 2.3. COSMO-RS
+160 COSMO-RS is a well-known predictive method developed by Klamt
+161 and co-workers [31,33] able to provide the thermodynamic properties
+162 and equilibrium of pure ﬂuids and mixtures. It uses a statistical thermo-
+163 dynamic approach based on the results of unimolecular quantum chem-
+164 ical calculations. The detailed theory regarding COSMO-RS can be found
+165 in the original work of Klamt [31]. The advantage of using COSMO-RS is
+166 that the model not only can predict the properties of pure ILs and the
+167 phase behaviour of binary mixtures containing ILs, but also can give in-
+168 dications on the underlying molecular-level mechanisms [34,35] .
+169 The standard procedure of COSMO-RS calculations employed in this
+170 work consisted essentially in two major steps. First, the continuum sol-
+171 vation COSMO calculations of electronic density and molecular geome-
+172 try of isolated water, cation, and anion were performed with the
+173 TURBOMOLE 6.1 program package on the density functional theory
+174 (DFT) level, utilizing the BP functional B88-P86 with a triple- ζvalence
+175 polarized basis set (TZVP) and the resolution of identity standard (RI)
+176 approximation [36]. All the optimized structures were con ﬁrmed to be
+177 minima on potential energy surface viavibrational frequency analysis.
+178 The absence of imaginary or negative frequencies indicated that the
+179 structure is a global minimum [37]. Second, the estimation of
+180 the phase diagrams of binary mixtures of ILs and water was per-
+181 formed with the COSMO thermX program using the parameter ﬁle
+182 BP_TZVP_C20_0111 (COSMOlogic GmbH & Co. KG, Leverkusen,
+183 Germany) [38]. It should be highlighted that in a previous work [6],
+184 we have demonstrated the capability of several COSMO-RS parameter-
+185 izations to estimate phase diagrams for binary mixtures involving ILs
+186 and it was found that the parameter ﬁle BP_TZVP_C20_0111 gives pre-
+187 dictive results more closer to the experimental data. Hence, the param-
+188 eterﬁle BP_TZVP_C20_0111 was used in this work. In all calculations,
+189 the ILs were always treated as isolated ions at the quantum chemical
+Fig. 1. Chemical structure of the imidazolium-based ILs investigated, where Ncorresponds
+to the total number of carbons in the two alkyl side chains of the cation.2 K.A. Kurnia et al. / Journal of Molecular Liquids xxx (2015) xxx –xxx
+Please cite this article as: K.A. Kurnia, et al., Comprehensive study on the impact of the cation alkyl side chain length on the solubility of water in
+ionic liquids, J. Mol. Liq. (2015), http://dx.doi.org/10.1016/j.molliq.2015.03.040
+UNCORRECTED PROOF190 level. Moreover, in a previous work [39], the best predictions of the ex-
+191 perimental data were obtained with the lowest energy conformations
+192 or with the global minimum for both cation and anion. Thus, in this
+193 work, the lowest energy conformations of all the species involved
+194 were used in the COSMO-RS calculations.
+195 2.4. Partial charge and charge delocalization
+196 The optimized geometries of isolated water, IL cation and IL anion in
+197 the gas phase obtained with TURBOMOLE 6.1 were used as starting
+198 structures and were further optimized using the TZVP basis set and
+199 non-local BP exchange/correlation functional as implemented in Gauss-
+200 ian 03 Rev D.02 [40]. The optimized geometry having the lowest energy
+201 and with the absence of imaginary or negative frequencies [37],w a s
+202 used as the global minimum for the subsequent calculations. Thereafter,
+203 on the obtained minima, atomic charges of the isolated cation compos-
+204 ing the studied ILs were retrieved by electrostatic surface potential
+205 (ESP) ﬁts, using the CHelpG algorithm [32]to the electron densities ob-
+206 tained at the BP_TZVP level of theory.
+207 3. Results and discussion
+208 The novel experimental solubility of water in the investigated ILs,
+209 and at temperatures from 288.15 K to 318.15 K, are reported in
+210 Table 1 . Those in the water-rich phase were not measurable with the
+211 approach commonly used [8,10] since the saturation solubility data
+212 were not reproducible that might be attributed due to micelle formation
+213 by long alkyl chain compounds. In addition, the solubility of water in
+214 [C10C10im][NTf 2] and [C 11C11im][NTf 2] was determined in a narrower
+215 temperature range since these compounds are solid below 308.15 K.
+216 From the results presented in Table 1 it is concluded that the water-
+217 saturated IL-rich phase has a signi ﬁcant concentration of water, for all
+218 ILs investigated, and in the order of 10−1(mole fraction). This shows
+219 that, despite the “hydrophobic ”nature commonly attributed to [NTf 2]-
+220 based ILs, they are actually quite hygroscopic. In addition, the solubility
+221 of water in the IL increases with temperature —an indicative of UCST
+222 behaviour.
+223 The data in the form of T–x(temperature versus mole fraction of
+224 water) phase diagrams for each binary system investigated are depicted
+225 inFig. 2 . Both experimental results and COSMO-RS predictions are pre-
+226 sented. At the IL-rich phase, the shape of the equilibrium curve is similar
+227 in all the investigated systems. In addition, the curve shifts closer to the
+228 origin, i.e.the water solubility in ILs decreases, as the IL cation alkyl
+229 chain length increases. This trend is indeed common to other ILs,
+230 e.g., for imidazolium-based ILs composed of different anions, such
+231 as hexa ﬂuorophosphate, [PF 6]−[4];a n dt e t r a ﬂuoroborate, [BF 4]−
+232 [18,19] . In addition, the set of ILs investigated also allows comparing
+233 the water solubility in two isomers with the same total number of
+234 carbon atoms at the two aliphatic moieties: [C 6C6im][NTf 2]a n d
+235 [C11C1im][NTf 2]. It is here shown that water is more soluble in236 [C11C1im][NTf 2] (the asymmetric IL), in agreement with our previous
+237 results [10].
+238 Fig. 2 shows that the COSMO-RS model overestimates the mole frac-
+239 tion solubility of water in the studied ILs. Better agreement with the ex-
+240 perimental data is obtained for the more “hydrophobic ”ILs,i.e.,f o rt h o s e
+241 with longer alkyl side chains. This might result from an overestimation
+242 by the model of the hydrogen bond strength between water and the ILs
+243 [34,41] . Nevertheless, it should be highlighted that the COSMO-RS
+244 model is able to describe the decreasing saturation values of the solubil-
+245 ity of water in ILs, and the increase of immiscibility gap, with increasing
+246 alkyl chain lengths experimentally observed. COSMO-RS is also able to
+247 predict higher solubility of water in the asymmetric ILs than its symmet-
+248 ric isomer. Furthermore, the dependence on temperature of the water
+249 solubility is also well-described by COSMO-RS, which means that the
+250 enthalpies of solution at the IL-rich phase are adequately predicted by
+251 the model. The main source of deviations between the predictions and
+252 the experimental data must thus rely on entropic effects inadequately
+253 described by the model.
+254 Although it was not possible to experimentally determine the solu-
+255 bility of the investigated ILs in water, as mentioned previously, and
+256 based on the previous COSMO-RS satisfactory predictions, we can
+257 state that the solubility of these ILs in water varies between
+258 2.33 × 10−5for [C 6C6im][NTf 2]t o8 . 0 1×1 0−8for [C 11C11im][NTf 2]( i n
+259 mole fraction) at 298.15 K ( cf. Table S1 in the Supporting information
+260 for detail prediction values). Therefore, the solubility of water in all
+261 the investigated ILs is several orders of magnitude higher than the solu-
+262 bility of ILs in water.
+263 Assuming that in the temperature studied the molar enthalpy of so-
+264 lution of water in each IL can be considered temperature independent it
+t1:1 Table 1
+t1:2 Experimental mole fraction solubility of water ( xw) in ILs as a function of temperature and at 0.1 MPa along with the respective standard deviation, σ.
+t1:3 T/K 288.15 293.15 298.15 303.15 308.15 313.15 318.15
+t1:4 (xw±σ)
+t1:5 [C6C6im][NTf 2] 0.1233 ± 0.0003 0.1364 ± 0.0005 0.1489 ± 0.0004 0.1599 ± 0.0004 0.1708 ± 0.0006 0.1846 ± 0.0005 0.1929 ± 0.0007
+t1:6 [C7C7im][NTf 2] 0.1141 ± 0.0002 0.1247 ± 0.0004 0.1365 ± 0.0004 0.1484 ± 0.0003 0.1610 ± 0.0006 0.1727 ± 0.0005 0.1831 ± 0.0005
+t1:7 [C8C8im][NTf 2] 0.1046 ± 0.0003 0.1134 ± 0.0003 0.1246 ± 0.0002 0.1354 ± 0.0005 0.1527 ± 0.0005 0.1663 ± 0.0003 0.1769 ± 0.0002
+t1:8 [C9C9im][NTf 2] 0.0915 ± 0.0004 0.1016 ± 0.0004 0.1128 ± 0.0003 0.1257 ± 0.0004 0.1409 ± 0.0005 0.1551 ± 0.0006 0.1696 ± 0.0006
+t1:9 [C10C10im][NTf 2] 0.1337 ± 0.0005 0.1447 ± 0.0006 0.1532 ± 0.0006
+t1:10 [C11C11im][NTf 2] 0.1248 ± 0.0006 0.1343 ± 0.0006 0.1450 ± 0.0004
+t1:11 [C9C1im][NTf 2] 0.1542 ± 0.0003 0.1622 ± 0.0004 0.1736 ± 0.0003 0.1825 ± 0.0005 0.1946 ± 0.0005 0.2078 ± 0.0004 0.2148 ± 0.0004
+t1:12 [C10C1im][NTf 2] 0.1472 ± 0.0006 0.1545 ± 0.0005 0.1645 ± 0.0005 0.1754 ± 0.0006 0.1878 ± 0.0004 0.1992 ± 0.0004 0.2099 ± 0.0005
+t1:13 [C11C1im][NTf 2] 0.1383 ± 0.0005 0.1471 ± 0.0006 0.1567 ± 0.0006 0.1652 ± 0.0004 0.1761 ± 0.0004 0.1908 ± 0.0004 0.2026 ± 0.0005
+Fig. 2. Water solubility in ILs at several temperatures. Symbols: ( ,), [C 6C6im][NTf 2];
+(,), [C 7C7im][NTf 2]; ( ,), [C 8C8im][NTf 2]; ( ,), [C 9C9im][NTf 2]; ( ,),
+[C10C10im][NTf 2]; (+,\), [C 11C11im][NTf 2]; ( , ), [C 9C1im][NTf 2]; ( , ),
+[C10C1im][NTf 2]; and ( , ), [C 11C1im][NTf 2]. The symbols and lines represent experi-
+mental data and COSMO-RS predictions, respectively.3 K.A. Kurnia et al. / Journal of Molecular Liquids xxx (2015) xxx –xxx
+Please cite this article as: K.A. Kurnia, et al., Comprehensive study on the impact of the cation alkyl side chain length on the solubility of water in
+ionic liquids, J. Mol. Liq. (2015), http://dx.doi.org/10.1016/j.molliq.2015.03.040
+UNCORRECTED PROOF265 is possible to use Eq. (1)to correlate the experimental water solubility
+266 data:
+lnxw¼AþB
+T=Kð1Þ
+268268 where xwis the mole fraction solubility of water in each IL, Tis the abso-
+lute temperature, and AandBare correlation constants. The correlation
+269 constants obtained from the ﬁtting are presented in Table 2 . The good
+270 description of the experimental data by Eq. (1)is shown in Fig. S1 in
+271 the Supporting information. A maximum relative deviation from the ex-
+272 perimental mole fraction data of 0.8% was observed. Due to the limited
+273 number of data points, Eq. (1)was not applied to the binary systems
+274 containing [C 10C10im][NTf 2]a n d[ C 11C11im][NTf 2](cf.Table 1 ).
+275 It should be remarked that the solubility of water in all the studied
+276 ILs is well above what could be considered in ﬁnite dilution, and thus,
+277 without the activity coef ﬁcient of water, the associated molar thermo-
+278 dynamic functions of solution cannot be derived. Nonetheless, based
+279 on the slope obtained using Eq. (1)(cf.Table 2 ), which re ﬂects the tem-
+280 perature dependence of the water solubility, some general remarks can
+281 be made. The dependence of the water solubility with temperature
+282 (shown in the Fig. S1 in Supporting information) is very similar to that
+283 obtained for the [C N−1C1im][NTf 2]o r[ C N/2CN/2im][NTf 2] with shorter
+284 alkyl side chains ( Nb10)[8,10] . This similarity indicates that the cation
+285 alkyl side chain has a minor impact on the enthalpic interactions related
+286 with the water dissolution in ILs. In other word, the interaction of IL and
+287 water mostly occurs in the polar region of the respective ILs, in this case
+288 is the imidazolium head ring. Furthermore, the signi ﬁcantly more nega-
+289 tiveBvalues are indication of weaker (more positive) enthalpic of solva-
+290 tion in the symmetric series of ILs that re ﬂects the balance between the
+291 change in the interaction and cavitation enthalpic contribution.
+292 With a set of ILs with the same anion and cation head group, it is pos-
+293 sible to investigate the origin of the differences in the water solubility
+294 resulting from the IL hydrophobicity induced by the increase of the
+295 alkyl chain length. To accomplish a more comprehensive study on this
+296 matter, the results obtained here were combined with those of our pre-
+297 vious works [8,10] and are depicted in Fig. 3 .A ta ﬁxed temperature
+298 (308.15 K), there is a decrease on the mole fraction solubility of water
+299 in ILs with the increase of the alkyl chain length for both symmetric
+300 and asymmetric series of ILs. Similar trends were observed at other tem-
+301 peratures as shown in Figs. S2 –S3 in the Supporting information. Fig. 3
+302 clearly shows that for the set of studied ILs, various regions and trend
+303 shifts can be observed as a function of the cation alkyl chain length, as
+304 previously remarked for various thermophysical properties [23–30].
+305 Theﬁrst region, here called “Region A ”, consists of the series of short
+306 alkyl chain length ILs with Nb6, and where the decrease (slope) on
+307 the mole fraction solubility of water is higher than that observed in “Re-
+308 gion B ”. With the exception of [C 1C1im][NTf 2], both asymmetric and
+309 symmetric ILs in “Region A ”, display an average decrement of water sol-
+310 ubility of 0.024 mole-fraction permethylene group ( –CH2–) addition at
+311 the cation. It should be mentioned that the higher capability of
+312 [C1C1im][NTf 2] to dissolve a large amount of water (and being an outsid-
+313 er) might be explained by the change in the distribution and higher314 charge density of the cation, resulting from the sharp change in the in-
+315 ductive effect due to the change of the alkyl moieties by a “–CH3”
+316 group in the imidazolium ring [26].
+317 In“Region B ”,s t a r t i n ga t[ C 6C1im][NTf 2]o r[ C 4C4im][NTf 2], the mole
+318 fraction solubility of water shows a weaker dependence on the alkyl
+319 side chain length, with an average decrement on the mole fraction sol-
+320 ubility of water of 0.008 for the symmetric and 0.011 for the asymmetric
+321 ILsperaddition of –CH2. Lastly, symmetric ILs with long alkyl chains,
+322 starting with [C 7C7im][NTf 2]i n“Region C ”, show a very small decrement
+323 of 0.005 in the mole fraction solubility of water permethylene group.
+324 These results reveal that there are one trend shift in the mole fraction
+325 solubility of water observed at [C 6C1im][NTf 2] for the asymmetric series
+326 and two trend shifts at [C 4C4im][NTf 2]a n d[ C 7C7im][NTf 2] for the sym-
+327 metric ILs. These changes in the monotonically behaviour are related
+328 with the structural organization of the liquid above a critical alkyl
+329 chain length (CAL) and that is particularly emphasized by the cation
+330 structural isomerism with a higher symmetry ([C N/2CN/2im][NTf 2] se-
+331 ries) [23]. The change of the ionic liquid nanostructuration due to the
+332 change of alkyl chain length and structural isomerism has an impact
+333 in the solvation potential (cavitation and interaction). The higher de-
+334 pendence of the water solubility in the short alkyl chain length region
+335 “Region A ”agrees with the preferential location (solvation) of the
+336 water molecules in the IL polar region in where the modi ﬁcation of
+337 the polar network and charge distribution is strongly affected by the
+338 alkyl chain size until the critical alkyl chain length (CAL). Above the
+339 CAL, “Region B ”and “Region C ”the decrease of the solubility is
+340 smoothed in agreement with minor change in charge distribution in
+341 the polar network region and the coexisting polar and nonpolar do-
+342 mains with a progressive bulkier nonpolar domains that can form a
+343 bicontinuous mesoscopic phase with a small change of the charge distri-
+344 bution associated with the more separate strands of the polar network.
+345 In this regard, in “Region B ”and“Region C ”, increasing alkyl chain length
+346 of symmetric and asymmetric ILs, only lead to slight change of charge
+347 distribution on their respective imidazolium ring (as will be discussed
+348 in the following subsection), and consequently, indication to slight dif-
+349 ference of water solubility as observed experimentally.
+350 As mentioned before, similar trends were observed for the
+351 thermophysical properties of ILs, such as viscosity [23,24] , surface ten-
+352 sion [25], vapour pressures [26,27] and heat capacities [28] among
+353 others [29,30] . Although those studies focused on the physical proper-
+354 ties of pure ILs with symmetric and asymmetric alkyl side chains, the
+355 two basic conclusions might also be extended to the water solubility
+356 on these series of ILs that are: ( i) ILs are highly structured ﬂuids with
+357 high-charge density areas permeated by low-charge density regions
+358 (the alkyl side chain); and ( ii) the topology of the nonpolar domains ist2:1 Table 2
+t2:2 Parameters for the correlation of the water solubility using Eq. (1)along with the corre-
+t2:3 sponding standard deviation ( σ) and the relative deviation from the ﬁtting of the experi-
+t2:4 mental solubility data.
+t2:5 IL ( A±σ)( B±σ)/K Relative deviation
+t2:6 [C6C6im][NTf 2] 2.67 ± 0.15 −1368 ± 45 0.01
+t2:7 [C7C7im][NTf 2] 2.92 ± 0.09 −1466 ± 27 0.01
+t2:8 [C8C8im][NTf 2] 3.51 ± 0.16 −1666 ± 49 0.01
+t2:9 [C9C9im][NTf 2] 4.24 ± 0.07 −1912 ± 21 0.01
+t2:10 [C9C1im][NTf 2] 1.77 ± 0.09 −1051 ± 28 0.01
+t2:11 [C10C1im][NTf 2] 1.95 ± 0.09 −1116 ± 26 0.01
+t2:12 [C11C1im][NTf 2] 2.06 ± 0.12 −1165 ± 37 0.01
+Fig. 3. Solubility of water in ILs, xw,a tT= 308.15 K and p= 0.1 MPa, as a function of the
+total number of carbon atoms at the alkyl chains, N:() symmetric ILs and ( ) asymmetric
+ILs. The lines are only presented to facilitate the reading and to better follow the trend
+shifts.4 K.A. Kurnia et al. / Journal of Molecular Liquids xxx (2015) xxx –xxx
+Please cite this article as: K.A. Kurnia, et al., Comprehensive study on the impact of the cation alkyl side chain length on the solubility of water in
+ionic liquids, J. Mol. Liq. (2015), http://dx.doi.org/10.1016/j.molliq.2015.03.040
+UNCORRECTED PROOF359 strongly dependent on the relative volumes occupied by the polar and
+360 nonpolar moieties. Q7 Which means that, the interaction of water and ILs
+361 may take place on the high-charge density part of IL, that is the
+362 imidazolium ring. The steric hindrance stemming from the two alkyl
+363 side chains connected to the symmetric cations tends to separate the
+364 stacked imidazolium rings more than in the case of asymmetric cations.
+365 This may explain the slightly lower water solubility observed in the
+366 symmetric cations. Thus, aiming at a deeper understanding of the
+367 trend shifts observed in the IL –water phase behaviour, we performed
+368 additional quantum chemical calculations —discussed below.
+369 3.1. COSMO-RS, partial charge, and charge delocalization
+370 The interactions between IL ions and water molecules are closely re-
+371 lated and derived from their electronic structure. A very powerful theo-
+372 retical quantum chemical method, namely DFT, provides direct access to
+373 the electronic structures of a desired molecule. Therefore, in order to
+374 gather a detailed understanding on the impact of the cation alkyl
+375 chain length and further IL interactions with water, some systematic
+376 COSMO-RS and electrostatic potential-derived CHelpG studies were
+377 performed.
+378 Concerning the COSMO-RS predictions, it was shown above that the
+379 model is able to predict saturation curves similar to those experimental-
+380 ly determined. In addition, despite its overestimation on the water sol-
+381 ubility in ILs ( cf.Fig. 2 ), the model is able to describe the decrease on the
+382 water solubility with the increase of the cation alkyl chain length and is
+383 even able to predict a higher water solubility in [C 11C1im][NTf 2] than in
+384 its symmetric isomer, [C 6C6im][NTf 2]. Remarkably, COSMO-RS also pre-
+385 dicts the trend shifts observed experimentally on the water solubility as
+386 a function of the total number of carbons at the cation alkyl side chains
+387 (cf. Fig. S4 in the Supporting information).
+388 The satisfactory predictions obtained with COSMO-RS prompt us to
+389 further use this model, along with CHelpG analysis, to further delve
+390 into the mechanisms behind the water solvation in ILs. It should be
+391 mentioned, at this point, that a detailed discussion on the geometry
+392 and total energy of different conformers is beyond the scope of the
+393 present work. Here, we are restricted to the aspect directly related to
+394 the experimental ﬁndings. These results are discussed in terms of
+395 sigma pro ﬁles and potential, and atomic σ-moment (produced by
+396 COSMO-RS) and CHelpG charge distribution (calculated using Gaussian
+397 03 Revision D.02). The coordinates, σ-moments, and CHelpG charges for
+398 all atoms are given in Tables S2 to Sx in the Supporting information. Ad-
+399 ditional details on the sigma pro ﬁle and potential, atomic σ-moment,
+400 and CHelpG charge distribution can be found in the literature [31,40] .
+401 The sigma pro ﬁle and potential of water are given in Fig. S5 in the
+402 Supporting information, whereas the sigma pro ﬁle and potential of
+403 the IL cations and anions are given in Fig. 4 . The key feature of the
+404 sigma pro ﬁle is that when the screening charge density goes beyond
+405 ±1.0 e·nm−2, the molecule is able to interact viahydrogen-bonding.
+406 The higher the charge density, the stronger IS the HB acceptor (+) or
+407 HB donor ( −) characteristics of a given ﬂuid. The sigma pro ﬁle of
+408 water ( cf. Fig. S5a) ranges from (2.2 to −1.9) e·nm−2. The peak at
+409 1.8 e·nm−2is assigned to the oxygen atom that acts as a hydrogen
+410 bond acceptor (HB_acc3 = 5.693), while the peak at −1.6 e·nm−2con-
+411 ﬁrms its capability to act as a hydrogen bond donor (HB_don3 H 2O=
+412 3.850). The electrostatic potentials of water, [C 11C1im]+,[ C 6C6im]+,
+413 and [NTf 2]−are mapped in the isosurface as depicted in Fig. 5 , where
+414 red and blue colours represent the negative and positive regions,
+415 respectively.
+416 With the CHelpG electrostatic potential-derived charges determined
+417 for water ( cf.Fig. 5 a) it is further con ﬁrmed that the most electronega-
+418 tive regions are near the oxygen atom ( −0.790) whereas the most elec-
+419 tropositive ones are near the two hydrogen atoms (+0.395). Therefore,
+420 both the COSMO-RS and CHelpG charge distribution results are in
+421 agreement and essentially display the same quantum chemical infor-
+422 mation results.423 In the studied set of ILs, having the same cation head core and anion,
+424 the differences in the water solubility values can be attributed to the
+425 cation alkyl chain length and these differences are here analysed. In ad-
+426 dition, during the COSMO-RS and CHelpG calculations, we always used
+427 isolated IL ions that allow us to study their individual interactions with
+428 water molecules. The sigma pro ﬁles of the ILs indicate that the IL ions
+429 are either hydrogen bond donors or acceptors. For example, the sigma
+430 proﬁle of [NTf 2]−anion ranges from ( −0.4 to 1.5) e·nm−2,w i t h
+431 peaks at 0.2 and 1.1 e·nm−2, and in which the latter peak indicates its
+432 ability to act as a weak HB-acceptor (HB_acc3 [NTf 2]−= 2.292). It
+433 should be remarked that according to the σ-moment, the HB_acc3 of
+434 [NTf 2]−arises from the central nitrogen and the four sulfonyl oxygen
+435 atoms ( cf. Table S3 in the Supporting information). This evidence is fur-
+436 ther supported by the electrostatic potential surface ( cf.Fig. 5 d), where
+437 most regions in the ion are nearly neutral with the exception of the re-
+438 gions around the nitrogen and oxygen atoms. With respect to the
+439 CHelpG analysis, the partial atomic charge at the central nitrogen
+440 (−0.626) and the four oxygen (averaged charges = −0.500) atoms
+441 are negatives, while the negative charges on the ﬂuorine atoms are
+442 not signi ﬁcant. Therefore, the four oxygen atoms and the central nitro-
+443 gen atoms are the main regions of [NTf 2]−to interact viahydrogen
+444 bonding. These regions that possess negative electrostatic potential
+445 values are also those that mainly interact with the IL cation [6,42] .
+446 The sigma pro ﬁles for the IL cations range from ( −1.6 to 0.6)
+447 e·nm−2and are similar to each other. Two peaks are observed for the
+448 cation: ( i)t h e ﬁrst peak falls within the non-polar region and its inten-
+449 sity increases with the increase of the alkyl chain length; and ( ii) the
+450 second peak, shoulder-alike and near the cut-off, at −0.8 e·nm−2(for
+451 the asymmetric cations) and −0.9 e·nm−2(for the symmetric cations),
+452 supports the weak hydrogen-bond donor ability of the studied IL
+Fig. 4. Sigma pro ﬁle (a) and potential (b) of IL cations and anions estimated using COSMO-
+RS at the BP_TZVP level.5 K.A. Kurnia et al. / Journal of Molecular Liquids xxx (2015) xxx –xxx
+Please cite this article as: K.A. Kurnia, et al., Comprehensive study on the impact of the cation alkyl side chain length on the solubility of water in
+ionic liquids, J. Mol. Liq. (2015), http://dx.doi.org/10.1016/j.molliq.2015.03.040
+UNCORRECTED PROOF453 cations. It is, however, interesting to note that, although having different
+454 alkyl chain lengths, the set of the studied asymmetric cations present
+455 identical peaks intensities at −0.8 e·nm−2(cf. circled region in
+456 Fig. 4 a) whereas the symmetric cations present identical peaks centred
+457 at−0.9 e·nm−2. Furthermore, the asymmetric cation presents peaks
+458 with slightly higher intensity ( cf. circled region in Fig. 4 a) indicating
+459 their somewhat higher ability to hydrogen bond with water, and conse-
+460 quently higher solubility of water on them compare to the symmetric
+461 cation, as observed experimentally. This indication is further supported
+462 by the electrostatic potential surfaces of [C 11C1im]+and [C 6C6im]+,a s
+463 depicted in Fig. 5 b and c, respectively (the other cations are not
+464 shown since they are similar).
+465 The electrostatic potential of the cation is nearly neutral or weakly
+466 positive around the imidazolium ring. The CHelpG analysis shows that
+467 the double bond between C4and C5atoms ( cf.Fig. 6 for the atomic label-
+468 ling) and the other four electrons on the two N atoms are delocalized
+469 around the N 1–C2–N3group. Based on our calculations, the higher pos-
+470 itive charges in H α,2support its more acidic character when compared
+471 to H α,4and H α,5. This theoretical calculation is also supported by exper-
+472 imental data [43,44] . Furthermore, from the atomic σ-moment, it is ev-
+473 ident that most of the positive charge of the cation is located within the
+474 imidazolium ring at the hydrogen atoms of the ionic headgroup (la-
+475 belled as H αinFig. 6 ).
+476 Experimental and theoretical studies have already shown that the
+477 main interactions which rule the solvation of water in ILs occur mainly478 between the IL anion and water [6,9,11,34,45 –48]. From the above
+479 COSMO-RS and quantum chemical analyses, speci ﬁc interactions be-
+480 tween the IL ions and water exist between: ( i) the [NTf 2]−with the hy-
+481 drogen atoms of water; and ( ii) the IL cation with the oxygen atoms of
+482 water. Since the studied ILs share the same cation head group and
+483 anion, the interaction strength with the water molecule might be deter-
+484 mined by the effects derived from the different alkyl chain sizes in the IL
+485 structuration and charge distribution. Water is “solvated ”preferentially
+486 in the polar regions and the amount of water soluble in the IL depends
+487 mainly in how the solvation potential of water in the IL polar network
+488 is Q8 affected by the change of the partial charge distribution [9]. For the
+489 asymmetric cation, the partial charges of H αdecrease considerably
+490 from N=2t o N= 6, then reaches plateau up to N= 12. The partial pos-
+491 itive charges of the symmetric cations also display a signi ﬁcant increase
+492 up to N= 6 and then reaches a plateau until N= 22. Remarkably, this
+493 trend shift on the partial positive charges of the cation is similar to
+494 that veri ﬁed in the water solubility of the studied ILs remarkably follow
+495 the same trend to that veri ﬁed in the water solubility. This suggests that
+496 in“Region A ”, the positive charge distribution/contribution of cation
+497 dominates their interaction with water. Meanwhile, in “Region B ”
+498 (and “Region C ”for the symmetric series), the positive charge distribu-
+499 tion/contribution is similar (also further supported the peak on their
+500 sigma pro ﬁle displayed in Fig. 4 ) leading to somehow similar
+501 hydrogen-bond ability explaining thus the change in slope of the de-
+502 crease of solubility of water in ILs with the increasing cation chain
+Fig. 6. Q1 Labelled structure of the imidazolium cation —similar to that used by Cremer et al. [49]. The most acidic hydrogen atom is attached to the C 2carbon atom labelled as H α,2.C a r b o n
+atoms attached to the ring (C 2,C4, and C 5) are labelled as “ring region ”. Carbon atoms attached to the ionic headgroup (C 2,C4,C5,C6and C 7) are labelled as “polar region ”.
+Fig. 5. Partial electrostatic potential-derived CHelpG charges distribution for optimized structures: (a) water, (b) [C 11C1im]+,( c )[ C 6C6im]+, and (d) [NTf 2]−retrieved at the BP_TZVP level
+of theory. Complete pictures are given in the Supporting information.6 K.A. Kurnia et al. / Journal of Molecular Liquids xxx (2015) xxx –xxx
+Please cite this article as: K.A. Kurnia, et al., Comprehensive study on the impact of the cation alkyl side chain length on the solubility of water in
+ionic liquids, J. Mol. Liq. (2015), http://dx.doi.org/10.1016/j.molliq.2015.03.040
+UNCORRECTED PROOF503 length. The further decrease of water solubility with increasing alkyl
+504 chain lengths might result of less “free”space to accommodate water
+505 molecules around the “polar region ”.
+506 The differences in the water solubility in the symmetric and
+507 asymmetric series of ILs can also be explained in the light of the
+508 partial positive charge distribution on their polar region. For
+509 example, the slightly higher water solubility in the asymmetric
+510 [C7C1im][NTf 2], [C 9C1im][NTf 2]a n d[ C 11C1im][NTf 2] when compared
+511 to its symmetric isomer, [C 4C4im][NTf 2], [C 5C5im][NTf 2]a n d
+512 [C6C6im][NTf 2], respectively, results from the higher partial positive
+513 charge distribution on their respective cation. In this way, the symmet-
+514 ric cation contains a smaller amount H αwhen Q9 compared to the asym-
+515 metric isomer. Furthermore, as previously mentioned, COSMO-RS
+516 results reveal that the asymmetric cation presents a shoulder-like
+517 peak with a slightly higher intensity when compared to the symmetric
+518 one ( cf.Fig. 4 c), and indicative of the higher capability of the former cat-
+519 ion to serve as a hydrogen bond donor. It is argued that the lesser partial
+520 positive charge distribution of the symmetric cation, along with more
+521 bulky structures at two alkyl chains makes uneasy access to the high-
+522 charged region of symmetric cation, and consequently leading to low
+523 water solubility in the symmetric ILs.
+524 4. Conclusions
+525 In this comprehensive study through combining experimental and
+526 theoretical approaches, the water solubility in two series of asymmetric
+527 and symmetric ILs was investigated, aiming at understanding the
+528 impact of alkyl chain lengths and cation symmetry. In both series, the
+529 increase in temperature leads to increase of water solubility. The solu-
+530 bility of water decreases with increasing the cation alkyl side chain
+531 length for both asymmetric and symmetric ILs. Furthermore, one and
+532 two trend shifts, for the symmetric and asymmetric series of ILs, respec-
+533 tively, were observed on the water solubility as a function of the cation
+534 alkyl chain length.
+535 COSMO-RS and electrostatic potential-derived CHelpG calculations
+536 were additionally used to gather a more complete scenario on the solva-
+537 tion of water in ILs. In regard to COSMO-RS, the model is able to qualita-
+538 tively predict the impact of alkyl chain lengths and temperature
+539 towards water solubility on the set of studied ILs. Furthermore,
+540 COSMO-RS is also able to predict slightly higher water solubility in
+541 asymmetric cation and, remarkably, the trend shift of water solubility
+542 as a function of alkyl chain length as veri ﬁed experimentally. The
+543 CHelpG calculation reveals that the observed trend shift might be
+544 related to the partial positive charge distribution of cation polar region.
+545 Furthermore, the difference of water solubility in symmetric and asym-
+546 metric isomer might also be addressed as the consequences of partial
+547 positive charge distribution/contribution of the respective cation.
+548 Acknowledgement
+549 This work was ﬁnanced by national funding from the Q10 Fundação para
+550 a Ciência e a Tecnologia (FCT, Portugal), European Union, QREN, FEDER
+551 and COMPETE by the projects PEST-C/CTM/LA0011/2013 and PTDC/
+552 ACC-AMB/119172/2010. C.M.S.S. Neves and K.A. Kurnia also thank FCT
+553 for the doctoral SFRH/BD/70641/2010 and postdoctoral grants SFRH/
+554 BPD/88101/2012, respectively. M.G. Freire acknowledges the European
+555 Research Council (ERC) for the Grant ERC-2013-StG-337753.
+556 Appendix A. Supplementary data
+557 Supplementary ﬁgures and tables as described in the text. This ma-
+558 terial is available free of charge viathe Internet at http://pubs.acs.org .
+559 Supplementary data associated with this article can be found, in the on-
+560 line version, at http://dx.doi.org/10.1016/j.molliq.2015.03.040 .561 References
+562 [1] P. Wasserscheid, T. Welton, Ionic Liquids in Synthesis, 2nd ed., vol. 1, Federal Repub-
+563 lic of Germany: WILEY-VCH Verlag GmbH & Co. KGaA, Darmstadt, 2009.
+564 [2] N.V. Plechkova, K.R. Seddon, Ionic Liquids Uncoiled —Critical Expert Overviews, A
+565 John Wiley & Sons, Inc., Publication, 2013.
+566 [3] R.D. Rogers, Nature 447 (2007) 917 –918.
+567 [4] M.G. Freire, C.M.S.S. Neves, P.J. Carvalho, R.L. Gardas, A.M. Fernandes, I.M. Marrucho,
+568 L.M.N.B.F. Santos, J.A.P. Coutinho, J. Phys. Chem. B 111 (2007) 13082 –13089.
+569 [5] M.G. Freire, P.J. Carvalho, R.L. Gardas, L.M.N.B.F. Santos, I.M. Marrucho, J.A.P.
+570 Coutinho, J. Chem. Eng. Data 53 (2008) 2378 –2382.
+571 [6] K.A. Kurnia, T.E. Sintra, C.M.S.S. Neves, K. Shimizu, J.N. Canongia Lopes, F. Goncalves,
+572 S.P.M. Ventura, M.G. Freire, L.M.N.B.F. Santos, J.A.P. Coutinho, Phys. Chem. Chem.
+573 Phys. 16 (2014) 19952 –19963.
+574 [7] K.A. Kurnia, M.V. Quental, L.B. Santos, M.G. Freire, J.A.P. Coutinho, Phys. Chem. Chem.
+575 Phys. 17 (2015) 4569 –4577.
+576 [8] M.G. Freire, P.J. Carvalho, R.L. Gardas, I.M. Marrucho, L.M.N.B.F. Santos, J.A.P.
+577 Coutinho, J. Phys. Chem. B 112 (2008) 1604 –1610.
+578 [9] M.G. Freire, C.M.S.S. Neves, K. Shimizu, C.E.S. Bernardes, I.M. Marrucho, J.A.P.
+579 Coutinho, J.N. Canongia Lopes, L.P.N. Rebelo, J. Phys. Chem. B 114 (2010)
+580 15925 –15934.
+581 [10] M.A.R. Martins, C.M.S.S. Neves, K.A. Kurnia, L. Andreia, L.M.N.B.F. Santos, M.G. Freire,
+582 S.P. Pinho, J.A.P. Coutinho, Fluid Phase Equilib. 375 (2014) 161 –167.
+583 [11] C.M.S.S. Neves, K.A. Kurnia, K. Shimizu, I.M. Marrucho, L.P.N. Rebelo, J.A.P. Coutinho,
+584 M.G. Freire, J.N. Canongia Lopes, Phys. Chem. Chem. Phys. 16 (2014) 21340 –21348.
+585 [12] M.A.R. Martins, C.M.S.S. Neves, K.A. Kurnia, L.M.N.B.F. Santos, M.G. Freire, S.P. Pinho,
+586 J.A.P. Coutinho, Fluid Phase Equilib. 381 (2014) 28 –35.
+587 [13] A. Chapeaux, L.D. Simoni, T.S. Ronan, M.A. Stadtherr, J.F. Brennecke, Green Chem. 10
+588 (2008) 1301 –1306.
+589 [14] A.G. Fadeev, M.M. Meagher, Chem. Commun. (2001) 295 –296.
+590 [15] L.D. Simoni, A. Chapeaux, J.F. Brennecke, M.A. Stadtherr, Comput. Chem. Eng. 34
+591 (2010) 1406 –1412.
+592 [16] Y. Kohno, H. Ohno, Chem. Commun. 48 (2012) 7119 –7130.
+593 [17] K. Fukumoto, H. Ohno, Angew. Chem. Int. Ed. 46 (2007) 1852 –1855.
+594 [18] F.M. Maia, O. Rodríguez, E.A. Macedo, Fluid Phase Equilib. 296 (2010) 184 –191.
+595 [19] F.M. Maia, O. Rodríguez, E.A. Macedo, J. Chem. Thermodyn. 48 (2012) 221 –228.
+596 [20] F.M. Maia, O. Rodríguez, E.A. Macedo, Ind. Eng. Chem. Res. 51 (2012) 8061 –8068.
+597 [21] T. Zhou, L. Chen, Y. Ye, Z. Qi, H. Freund, K. Sundmacher, Ind. Eng. Chem. Res. 51
+598 (2012) 6256 –6264.
+599 [22] M.G. Freire, L.M.N.B.F. Santos, A.M. Fernandes, J.A.P. Coutinho, I.M. Marrucho, Fluid
+600 Phase Equilib. 261 (2007) 449 –454.
+601 [23] M.A.A. Rocha, C.M.S.S. Neves, M.G. Freire, O. Russina, A. Triolo, J.A.P. Coutinho,
+602 L.M.N.B.F. Santos, J. Phys. Chem. B 117 (2013) 10889 –10897.
+603 [24] M.A.A. Rocha, F.M.S. Ribeiro, A.I.M.C.L. Ferreira, J.A.P. Coutinho, L.M.N.B.F. Santos, J.
+604 Mol. Liq. 188 (2013) 196 –202.
+605 [25] H.F.D. Almeida, M.G. Freire, A.M. Fernandes, J.A. Lopes-Da-Silva, P. Morgado, K.
+606 Shimizu, E.J.M. Filipe, J.N. Canongia Lopes, L.M.N.B.F. Santos, J.A.P. Coutinho,
+607 Langmuir 30 (2014) 6408 –6418.
+608 [26] M.A.A. Rocha, C.F.R.A.C. Lima, L.R. Gomes, B. Schröder, J.A.P. Coutinho, I.M. Marrucho,
+609 J.M.S.S. Esperança, L.P.N. Rebelo, K. Shimizu, J.N.C. Lopes, L.M.N.B.F. Santos, J. Phys.
+610 Chem. B 115 (2011) 10919 –10926.
+611 [27] M.A.A. Rocha, J.A.P. Coutinho, L.M.N.B.F. Santos, J. Chem. Phys. 141 (2014).
+612 [28] M.A.A. Rocha, M. Bastos, J.A.P. Coutinho, L.M.N.B.F. Santos, J. Chem. Thermodyn. 53
+613 (2012) 140 –143.
+614 [29] M.A.A. Rocha, J.A.P. Coutinho, L.M.N.B.F. Santos, J. Phys. Chem. B 116 (2012)
+615 10922 –10927.
+616 [30] M.A.A. Rocha, J.A.P. Coutinho, L.M.N.B.F. Santos, J. Chem. Phys. 139 (2013).
+617 [31] A. Klamt, COSMO-RS From Quantum Chemistry to Fluid Phase Thermodynamics and
+618 Drug Design, Elsevier, Amsterdam, The Netherlands, 2005.
+619 [32] C.M. Breneman, K.B. Wiberg, J. Comput. Chem. 11 (1990) 361 –373.
+620 [33] A. Klamt, F. Eckert, Fluid Phase Equilib. 172 (2000) 43 –72.
+621 [34] K.A. Kurnia, J.A.P. Coutinho, Ind. Eng. Chem. Res. 52 (2013) 13862 –13874.
+622 [35] J.F.B. Pereira, K.A. Kurnia, O.A. Cojocaru, G. Gurau, L.P.N. Rebelo, R.D. Rogers, M.G.
+623 Freire, J.A.P. Coutinho, Phys. Chem. Chem. Phys. 16 (2014) 5723 –5731.
+624 [36] Q12 University of Karlsruhe, Forschungszentrum Karlsruhe GmbH, TURBOMOLE V6.1
+625 2009, 1989 –2007, 25 GmbH, Since 2007available from http://www.turbomole.com .
+626 [37] J.B. Foresma, A. Frisch, Exploring Chemistry With Electronic Structure Methods, 2nd
+627 ed. Gaussian Inc., Pittsburgh, 1996.
+628 [38] F. Eckert, A. Klamt, COSMOtherm Version C2.1 Release 01.08, COSMOlogic GmbH &
+629 Co. KG, Leverkusen, Germany, 2006.
+630 [39] M.G. Freire, S.P.M. Ventura, L.M.N.B.F. Santos, I.M. Marrucho, J.A.P. Coutinho, Fluid
+631 Phase Equilib. 268 (2008) 74 –84.
+632 [40] Q13 M.J. Frisch, G.W. Trucks, H.B. Schlegel, G.E. Scuseria, M.A. Robb, J.R. Cheeseman, G.
+633 Scalmani, J.A. Montgomery Jr., T. Vreven, K.N. Kudin, J.C. Burant, J.M. Millam, S.S.
+634 Iyengar, J. Tomasi, V. Barone, B. Mennucci, M. Cossi, G. Scalmani, N. Rega, G.A.
+635 Petersson, H. Nakatsuji, M. Hada, M. Ehara, K. Toyota, R. Fukuda, J. Hasegawa, M.
+636 Ishida, T. Nakajima, Y. Honda, O. Kitao, H. Nakai, M. Klene, X. Li, J.E. Knox, H.P.
+637 Hratchian, J.B. Cross, V. Bakken, C. Adamo, J. Jaramillo, R. Gomperts, R.E.
+638 Stratmann, O. Yazyev, A.J. Austin, R. Cammi, C. Pomelli, J.W. Ochterski, P.Y. Ayala,
+639 K. Morokuma, G.A. Voth, P. Salvador, J.J. Dannenberg, V.G. Zakrzewski, S. Dapprich,
+640 A.D. Daniels, M.C. Strain, O. Farkas, D.K. Malick, A.D. Rabuck, K. Raghavachari, J.B.
+641 Foresman, J.V. Ortiz, Q. Cui, A.G. Baboul, S. Clifford, J. Cioslowski, B.B. Stefanov, G.
+642 Liu, A. Liashenko, P. Piskorz, I. Komaromi, R.L. Martin, D.J. Fox, T. Keith, M.A. Al-
+643 Laham, C.Y. Peng, A. Nanayakkara, M. Challacombe, P.M.W. Gill, W. Johnson, W.
+644 Chen, M.W. Wong, C. Gonzalez, J.A. Pople, Gaussian 03, Revision D.02, 2004.
+645 (Wallingford, CT).7 K.A. Kurnia et al. / Journal of Molecular Liquids xxx (2015) xxx –xxx
+Please cite this article as: K.A. Kurnia, et al., Comprehensive study on the impact of the cation alkyl side chain length on the solubility of water in
+ionic liquids, J. Mol. Liq. (2015), http://dx.doi.org/10.1016/j.molliq.2015.03.040
+UNCORRECTED PROOF646 [41] C.-M. Hsieh, S.I. Sandler, S.-T. Lin, Fluid Phase Equilib. 297 (2010) 90 –97.
+647 [42] E. Androulaki, N. Vergadou, J. Ramos, I.G. Economou, Mol. Phys. 110 (2012)
+648 1139 –1152.
+649 [43] L. Crowhurst, P.R. Mawdsley, J.M. Perez-Arlandis, P.A. Salter, T. Welton, Phys. Chem.
+650 Chem. Phys. 5 (2003) 2790 –2794.
+651 [44] J.L. Anderson, J. Ding, T. Welton, D.W. Armstrong, J. Am. Chem. Soc. 124 (2002)
+652 14247 –14254.
+653 [45] K.A. Kurnia, S.P. Pinho, J.A.P. Coutinho, Ind. Eng. Chem. Res. 53 (2014) 12466 –12475.654 [46] K. Dong, S. Zhang, D. Wang, X. Yao, J. Phys. Chem. A 110 (2006) 9775 –9782.
+655 [47] P.A. Hunt, I.R. Gould, J. Phys. Chem. A 110 (2006) 2269 –2282.
+656 [48] M. Bühl, A. Chaumont, R. Schurhammer, G. Wipff, J. Phys. Chem. B 109 (2005)
+657 18591 –18599.
+658 [49] T. Cremer, C. Kolbeck, K.R.J. Lovelock, N. Paape, R. Wölfel, P.S. Schulz, P.
+659 Wasserscheid, H. Weber, J. Thar, B. Kirchner, F. Maier, H.-P. Steinrück, Chem. Eur.
+J. 16 (2010) 9018 –9033.8 K.A. Kurnia et al. / Journal of Molecular Liquids xxx (2015) xxx –xxx
+Please cite this article as: K.A. Kurnia, et al., Comprehensive study on the impact of the cation alkyl side chain length on the solubility of water in
+ionic liquids, J. Mol. Liq. (2015), http://dx.doi.org/10.1016/j.molliq.2015.03.040

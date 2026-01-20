@@ -1,0 +1,845 @@
+Journal of The
+Electrochemical Society
+      
+OPEN ACCESS
+Electrolyte Solvation and Ionic Association: V.
+Acetonitrile-Lithium Bis(fluorosulfonyl)imide (LiFSI)
+Mixtures
+To cite this article: Sang-Don Han et al 2014 J. Electrochem. Soc.  161 A2042 
+ 
+View the article online  for updates and enhancements. You may also like 
+Electrolytes Based on Mixed Ionic Liquid- 
+Carbonate Solvents for Silicon Anodes in 
+Li-Ion Batteries 
+Daniel Tevik Rogstad, Johan Hamonnet 
+and Ann Mari Svensson -
+Application of the  N-propyl-N-methyl- 
+pyrrolidinium Bis(fluorosulfonyl)imide RTIL 
+Containing Lithium Bis(fluorosulfonyl)imide 
+in Ionic Liquid Based Lithium Batteries 
+Anand I. Bhatt, Adam S. Best, Junhua 
+Huang et al. -
+Instability of lithium bis(fluorosulfonyl)imide 
+(LiFSI)–potassium bis(fluorosulfonyl)imide 
+(KFSI) system with LiCoO 2 at high voltage 
+Shu Zhang,  , Wen-Jun Li et al. -
+ 
+This content was downloaded from IP address 218.193.185.84 on 27/05/2025 at 08:28
+A2042 Journal of The Electrochemical Society ,161(14) A2042-A2053 (2014)
+Electrolyte Solvation and Ionic Association
+V . Acetonitrile-Lithium Bis(ﬂuorosulfonyl)imide (LiFSI) Mixtures
+Sang-Don Han,a,∗Oleg Borodin,b,zDaniel M. Seo,aZhi-Bin Zhou,c
+and Wesley A. Hendersona,d,∗∗,z
+aIonic Liquids & Electrolytes for Energy Technologies (ILEET) Laboratory, Department of Chemical & Biomolecular
+Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA
+bElectrochemistry Branch, Sensor & Electron Devices Directorate, U.S. Army Research Laboratory, Adelphi,
+Maryland 20783, USA
+cHuazhong University of Science and Technology, Wuhan 430074, People’s Republic of China
+dElectrochemical Materials & Systems Group, Energy & Environment Directorate, Paciﬁc Northwest National
+Laboratory (PNNL), Richland, Washington 99352, USA
+Electrolytes with the salt lithium bis(ﬂuorosulfonyl)imide (LiFSI) have been evaluated relative to comparable electrolytes with otherlithium salts. Acetonitrile (AN) has been used as a model electrolyte solvent due to the simplicity of its solvation interactions (the
+AN molecule has only a single electron lone-pair for Li
++cation coordination). The information obtained from the thermal phase
+behavior, solvation/ionic association interactions, quantum chemical (QC) calculations and molecular dynamics (MD) simulations(with an APPLE&P many-body polarizable force ﬁeld for the LiFSI salt) of the (AN)
+n-LiFSI mixtures provides detailed insight into
+the coordination interactions of the FSI−anions and the wide variability noted in the electrolyte transport properties (i.e., viscosity
+and ionic conductivity).© The Author(s) 2014. Published by ECS. This is an open access article distributed under the terms of the Creative CommonsAttribution 4.0 License (CC BY , http://creativecommons.org/licenses/by/4.0/ ), which permits unrestricted reuse of the work in any
+medium, provided the original work is properly cited. [DOI: 10.1149/2.0101414jes ] All rights reserved.
+Manuscript submitted August 4, 2014; revised manuscript received September 8, 2014. Published September 30, 2014.
+Lithium bis(ﬂuorosulfonyl)imide (LiFSI or LiN(SO 2F)2)—
+sometimes also call lithium bis(ﬂuorosulfonyl)amide (LiFSA)—hasattracted tremendous interest in recent years as a potential candidatefor the replacement of LiPF
+6as a primary salt for lithium battery
+electrolytes. The LiFSI salt:
+was ﬁrst reported in a patent application in 1995 which indicated amethod for its synthesis.
+1Its use in research studies, however, has been
+restricted until quite recently due to the limited availability and highcost of this salt. A limited number of publications have been reportedabout the use of the FSI
+−anion for electrolytes in recent years,2–55but
+many of these have focused on FSI−-based ionic liquids instead of the
+LiFSI salt. Recent papers, however, indicate that battery electrolyteswith LiFSI have very promising properties—i.e., a relatively highthermal and hydrolytic stability (relative to LiPF
+6), a high conductivity
+(comparable to electrolytes with LiPF 6) and a wide liquidus range.2–18
+One key concern originated from reports which indicated that the use
+of the LiFSI salt in electrolytes results in severe corrosion of thebattery Al current collector at high potentials.
+3,15It has recently been
+demonstrated, however, that this was likely due to chloride impuritiesin the salt (from the synthesis procedures) rather than the LiFSI saltitself.
+12
+To fully capitalize upon the use of LiFSI as an alternative lithium
+salt for advanced lithium batteries, it is necessary to understand the be-havior of this salt in bulk electrolyte solutions. The preceding work inthis series of publications has scrutinized the relationship between thesolution structure and transport properties of electrolytes in detail.
+56–59
+The present study extends this focus to acetonitrile-based (AN) n-LiFSI
+electrolytes to better understand the characteristics of this relatively
+∗Electrochemical Society Student Member.
+∗∗Electrochemical Society Active Member.
+zE-mail: Wesley.Henderson@pnnl.gov ;oleg.a.borodin.civ@mail.milnew electrolyte salt. Of particular interest are the recent reports which
+noted that highly concentrated (AN) n-LiTFSI and -FSI electrolytes
+have a high electrochemical stability to reduction at negative poten-tials (in sharp contrast to more dilute solutions with nitrile solvents)which allows for the rapid and reversible charging/discharging ofgraphitic electrodes.
+5,60
+Experimental
+Materials.— Anhydrous AN (Sigma-Aldrich, 99.8%) and LiFSI
+(Suzhou Fluolyte Co., Ltd., >99.5%) were used as-received. Appro-
+priate ratios of LiFSI and AN were mixed together in hermetically-sealed glass vials and heated/stirred on a hot plate to form homoge-neous solutions. The exact temperature varied depending upon the saltconcentration (a higher temperature was used for more concentratedsamples). All materials were handled in a N
+2-ﬁlled inert atmosphere
+glove box ( <5 ppm H 2Oa n d <10 ppm O 2). The water content of the
+mixtures was veriﬁed to be <30 ppm using a Mettler Toledo DL39
+Karl Fischer coulometer. The compositions of the mixtures/solvatesare described using the following notations: (1- x) solvent-( x) LiX,
+(solvent)
+n-LiX and (solvent) n:LiX for discussions focusing on the salt
+mole fraction, mole ratio of AN/Li and speciﬁc crystalline solvates,respectively.
+Thermal characterization.— A TA Instruments Q2000 differen-
+tial scanning calorimeter with liquid N
+2cooling was used for the
+DSC measurements. The instrument was calibrated with cyclohexane(solid-solid phase transition at −87.06
+◦C,Tmat 6.54◦C) and indium
+(Tmat 156.60◦C). Two or three drops ( ∼8-15 mg) of the samples were
+added to Al sample pans and hermetically-sealed in the glove box. Inmany cases, it was necessary to cycle and repeatedly anneal the sam-ple pans at subambient temperature to ensure complete crystallizationof the samples. Once the samples were crystallized, the pans werecooled to −150
+◦C and then heated (5◦Cm i n−1) to fully melt the sam-
+ples. Peak temperature values were recorded from the ﬁnal heatingthermograms and these data was used to construct the reported phasediagrams (thermal cycling DSC data not shown for the crystallizationprocedures).
+Raman measurements.— A Horiba Jobin-Yvon LabRAM HR VIS
+high-resolution confocal Raman microscope was used to collectRaman vibrational spectra using a 632 nm
+−1He-Ne laser as the
+Journal of The Electrochemical Society ,161(14) A2042-A2053 (2014) A2043
+exciting source, a 3600 groove/mm grating ( <1c m−1resolution) and
+a hermetically-sealed Linkam heating/cooling stage for temperaturecontrol. The instrument was calibrated with a two point calibrationof the Raman laser line at 0.0 nm and a monocrystalline Si wafer at520.7 cm
+−1. Samples were added to a machined depression cut into an
+Al plate and covered with a vacuum grease-sealed glass cover slide.The Al plate with the sample was then added to a Linkam stage in theglove box before transferring the stage to the spectrometer. Spectrawere typically collected with a 50x long-working distance microscopeobjective using a 10–70 s exposure time and 10–20 accumulations.Raman spectra were evaluated with LabSpec software.
+Density/viscosity measurements.— An Anton Paar SVM 3000
+Stabinger viscometer was used for the viscosity and density measure-ments. The instrument was calibrated at three different temperatures(20
+◦C, 60◦C and 100◦C) using Cannon viscosity and density reference
+standard oils: APS3 (3.689 mPa s−1/0.8150 g cm−3), APN7.5 (9.995
+mPa s−1/0.8159 g cm−3), APN26 (50.02 mPa s−1/0.8209 g cm−3)a n d
+APN415 (1105 mPa s−1/0.8456 g cm−3) (values at 20◦C ) .T oi m p r o v e
+the accuracy of the measurements in the very low viscosity range,an ultra low viscosity adjustment was also performed with n-heptane
+(0.412 mPa s
+−1/0.6838 g cm−3),n-octane (0.545 mPa s−1/0.7027 g
+cm−3),n-nonane (0.708 mPa s−1/0.7177 g cm−3)a n d n-decane (0.906
+mPa s−1/0.7301 g cm−3) (values at 20◦C). After the instrument cali-
+bration, the sample measurements were conducted in 10◦C steps from
+0◦Ct o6 0◦C with a 1◦Cm i n−1heating rate. The measurements were
+conducted in triplicate for each sample. During each measurementperiod, a reference sample—(AN)
+n-LiPF 6(n=30)—was also tested
+to further validate the experiments. Approximately 2.6 mL of samplewas injected into the instrument with care taken to prevent exposureof the samples to water from ambient air prior to and during the mea-surements. The instrument was cleaned before and after each set ofmeasurements with ethyl acetate and isopropyl alcohol, and ﬂushedwith N
+2gas (>99.99%, water concentration 2–5 ppm). The moisture
+content of the samples was tested before and after each measurementto ensure the absence of water contamination.
+Conductivity measurements.— A Biologic VMP3 potentio-
+stat/galvanostat/EIS analyzer was used for the ionic conductivity ( κ)
+measurements using AMEL Instruments two electrode cells with Ptelectrodes. The cells were assembled inside the glove box and trans-ferred into a Binder MK53 environmental chamber for testing. Cellconstants were calculated for each cell with a 11.67 mS cm
+−1aque-
+ous KCl standard at 25◦C (Sigma-Aldrich). Each experiment was
+performed from 1 MHz to 20 Hz with a 10 mV AC perturbation. Con-
+ductivity values were measured in 10◦C steps from 100◦Ct o−40◦C
+with the samples equilibrated at each temperature in the environmen-tal chamber for approximately 60 min prior to the measurements.For each sample composition, at least three measurements were madewith a fresh sample used after each analysis. Each set of measurements(16 conductivity cells) contained one reference sample—either (AN)
+n-
+LiPF 6or (AN) n-LiTFSI (n =20)—for validation. Molar concentration
+C(mol dm−3) values were calculated from the concentration m(mol-
+salt kg−1-solution) and density ρ(g cm−3) of each solution. These
+values were then used to calculate the molar conductivity values by/Lambda1=κ/C.
+Quantum chemistry calculations and force ﬁeld
+development/validation.— A many-body polarizable force ﬁeld
+(FF) APPLE&P (Atomistic Polarizable Potential for Liquids, Elec-trolytes, and Polymers) has been used for the molecular dynamics(MD) simulations of the (AN)
+n-LiFSI electrolytes.61APPLE&P
+utilizes an exp-6 form for the description of the non-bondedinteractions, also called a Buckingham potential, in conjunctionwith permanent charges situated on the atomic and off-atomic sitesfor the FSI
+−anion. The many-body polarization interactions are
+represented by the induced isotropic atomic dipoles. The short-rangeinteraction between the induced dipoles is screened using the Tholemethodology with the Thole parameter (a
+T=0.4). Atoms connectedby bonds (1–2) and bends (1–2–3) were excluded from the list of
+the non-bonded interactions. Atoms connected by three or morebonds had full non-bonded interactions with the exception that the1–4 interactions between the permanent charges and induced dipoleswere scaled by 0.8. A detailed discussion of the functional form isprovided elsewhere.
+61
+The FSI−anion portion of the APPLE&P FF was taken from
+previous work on ionic liquids61,62which demonstrated an accurate
+prediction of the thermodynamic, structural and transport propertiesof FSI
+−-based ionic liquids. The FF parameters for the AN solvent and
+the AN/Li+and Li+/FSI−repulsion parameters were adopted from
+previous MD simulations of (AN) n-LiTFSI mixtures.57This FF ver-
+sion was denoted as “e24”. The ability of this FF (e24) to accuratelypredict the (AN)
+n-Li-(FSI) mbinding energies for the complexes with
+n=0, 2, 3 and m =1, 2 has been evaluated via the comparison of the
+molecular mechanics (MM) calculation results employing the devel-
+oped FF with the QC calculation results. This was begun by examining
+two Li-FSI complexes with the Li+cations having bidentate coordi-
+nation by two anion oxygens (Fig. 1aand1b) and two complexes
+with the Li+cations coordinated by one oxygen and one nitrogen
+atom from the anion (Fig. 1cand1d). The FSI−anion is known to
+be ﬂexible with two low-energy C2(trans F-S. . . S-F dihedral angle)
+andC1(cisF-S. . . S-F dihedral angle) conformers.21,43,49Both anion
+conformers were tested by examining Li-(FSI) 2complexes (Fig. 1e–
+1g) in which the Li+cations are coordinated by oxygen atoms from
+two FSI−anions and the anions adopt ( C2,C2), (C1,C2)a n d( C1,C1)
+conformations, respectively. A less stable Li-(FSI) 2complex, shown
+in Fig. 1h, was also considered. In this complex, the two FSI−anions
+adopt C1andC2conformations, but exhibit a mixed binding to the
+Li+cation using three of the oxygen atoms and one nitrogen atom
+of the anions. Two (AN) 2-Li-(FSI) 2complexes were then generated
+(Fig. 1iand1j) to compare the binding energies (Table I) for the an-
+ions coordinated via either single oxygen atoms or two oxygen atomswhen solvation is considered. These complexes suggest that monoden-tate coordination is preferential (Table I). Finally, a (AN)
+3-Li-FSI
+complex was examined. This was created with the Li+cation
+Figure 1. Optimized geometries of the (AN) n-Li-(FSI) mcomplexes from
+G4MP2 calculations for (a)–(h), FF calculations for (i) and (j) and M05-2X calculations for (k). The letter notation corresponds to the data reported in
+Table I(Li-purple, N-blue, O-red, S-yellow, F-light green).
+A2044 Journal of The Electrochemical Society ,161(14) A2042-A2053 (2014)
+Table I. Binding energies and BSSE (in parentheses) for the (AN) n-Li-(FSI) mcomplexes shown in Fig. 1from QC and MM calculations using the
+developed APPLE&P FF (in kcal mol−1).
+Level of QC Calculations Molecular Mechanics
+Complex G4MP2 MP2/Tza,bMP2/Dza,cM05-2x/6-31 +G(d) FF (e24) FF (e49)
+(a) Li-FSI ( C2) −134.9 −134.8 (1.1) −133.3 (1.9) −137.0 (1.4) −138.9 −132.8
+(b) Li-FSI ( C1) −136.7 −136.3 (1.1) −133.5 (1.8) −138.0 (1.2) −138.2 −132.2
+(c) Li-FSI ( C1) −125.8 −126.2 (1.0) −123.9 (1.6) −126.9 (1.5) −126.1 −123.5
+(d) Li-FSI ( C2) −126.7 −127.0 (1.0) −124.6 (1.7) −127.8 (1.5) −121.9 −132.2
+(e) Li-(FSI) 2(C2,C2) −182.0 −181.7 (3.6) −181.0 (6.8) −184.9 (4.0) −180.6 −176.2
+(f) Li-(FSI) 2(C1,C2) −182.9 −182.4 (3.5) −181.0 (6.4) −185.5 (3.8) −180.8 −176.5
+(g) Li-(FSI) 2(C1,C1) −183.9 −183.0 (3.3) −181.1 (6.3) −185.7 (3.6) −180.9 −176.7
+(h) Li-(FSI) 2(C2,C1) −178.3 −174.7 (3.3) −176.3 (6.2) −180.8 (3.6) −173.6 −170.5
+(i) (AN) 2-Li-(FSI) 2(C2,C2)- - −185.9 (11.5) −195.7 (4.4) −191.6 −188.4
+(j) (AN) 2-Li-(FSI) 2(C2,C2)- −187.5 (7.9) −180.9 (16.3) −188.3 (6.5) −189.3 −187.1
+(k) (AN) 3-Li-FSI ( C1) −181.9 -- −182.2 (3.0) −181.4 −179.7
+Average error ( /Delta1)v s .G 4 M P 2
+/Delta1(E-E(G4MP2)) - before BSSE 0.2 2.1 −1.8 1.2 3.7
+/Delta1|(E-E(G4MP2)| - before BSSE 0.4 2.1 1.8 2.5 4.9
+/Delta1(E-E(G4MP2)) - after BSSE 2.5 6.2 0.9
+/Delta1|(E-E(G4MP2)| - after BSSE 2.5 6.2 1.1
+ausing M05-2X/6-31 +G(d) geometries.
+baug-cc-pvTz basis set is denoted as Tz.
+caug-cc-pvDz basis set is denoted as Dz.
+coordinated by two FSI−anion oxygen atoms (bidentate coordina-
+tion) and three AN molecules. Geometry optimization (energy min-imization) of this complex using both QC and MM methods, how-ever, resulted in the conﬁguration where the Li
++cation was instead
+coordinated by only one of the anion oxygen atoms (monodentatecoordination) and all three of the AN molecules (Fig. 1k).
+The QC calculations for these (AN)
+n-Li-(FSI) mcomplexes were
+performed at three levels: G4MP2, DFT and Møller–Plesset secondorder perturbation theory (MP2) (Table I). The G4MP2 calculations
+are the most accurate, but these rapidly become very computationallyexpensive as the number of electrons increases with increasing com-
+plex/cluster size.
+63The MP2 calculations are less expensive than the
+G4MP2 calculations for the larger clusters and often tend to be morereliable than the least computationally expensive DFT M05-2X/6-31+G(d) calculations. As noted above, the binding energies from the
+QC calculations summarized in Table Icorrespond to the geometries
+shown in Fig. 1. The binding energies were calculated relative to
+the isolated ions with the FSI
+−anion adopting the lower energy C2
+conformation. The basis set superposition errors (BSSE) (shown in
+Table Iin parentheses) were calculated using the counterpoise method
+for each complex. The BSSE correction values were not, however,applied to the binding energies, as uncorrected results have been ar-gued to be more accurate than the BSSE corrected energies.
+64The
+results in Table Ialso support this suggestion, as both the MP2/Tz
+and MP2/Dz binding energies before BSSE correction agree betterwith the G4MP2 binding energies than the MP2 results corrected forBSSE.
+In order to quantify the deviations in the binding energies calcu-
+lated using the DFT, MP2 or MM(FF) methods from those calculatedusing G4MP2, the average deviations and the average absolute de-viations were computed (Table I). The MP2/Tz binding energies for
+the (AN)
+n-Li-(FSI) mcomplexes, uncorrected for BSSE, have the best
+agreement with the G4MP2 results, followed by the results from theM05-2X and MP2/Dz calculations. The binding energies calculated atthe MP2/Dz level are systematically lower than the G4MP2 energies,while the M05-2X/6-31 +G(d) energies are systematically higher than
+the G4MP2 energies. If the (AN)
+n-Li-(FSI) mbinding energies are cor-
+rected for BSSE, then the M05-2X/6-31 +G(d) level yielded the best
+agreement with the G4MP2 calculations, followed by MP2/Tz withMP2/Dz showing the worst performance (Table I). These results sug-
+gest that the MP2/Tz binding energies without BSSE are cheaper (ascompared to G4MP2), but the BSSE-corrected M05-2X/6-31 +G(d)
+calculations would be recommended for the investigation of largercomplexes for which the G4MP2 calculations are too computation-ally expensive. The agreement of both of these methods with G4MP2is better than the binding energies from the BSSE-corrected MP2/6-311G**//HF/6-311G** calculations reported,
+21while the ordering of
+the binding energies is the same with the Li-(FSI) m(C1) complexes
+being more stable than the Li-(FSI) m(C2) complexes (Table Iand
+Fig. 1). The MP2/6-311G**//HF/6-311G* BSSE-corrected binding
+energies21tend to be systematically lower (in absolute value) than the
+G4MP2 and MP2/Tz values reported in this work.
+Next, the binding energies from the MM calculations employing
+the APPLE&P FF were compared with the results of the QC calcula-tions for the (AN)
+n-Li-(FSI) m(n=0, 2, 3 and m =1, 2) complexes
+(Table I). The MM optimization using the e24 FF predicted the bind-
+ing energies for the Li-FSI ( C1) complexes (Fig. 1band1c) accurately,
+while the binding energy for the Li-FSI ( C2) complex (Fig. 1a)w a s
+overestimated by 4 kcal mol−1relative to the G4MP2 values (Table I).
+Thus, it is likely that the MD simulations using this FF will overesti-mate the population of the latter complexes—although solvent effectshave not been included in these calculations and these will stronglyinﬂuence the solvates formed. The formation of the Li
++...N ( F S I−)
+coordination bonds in the MM(FF) calculations is energetically muchless favorable, as compared to the Li
++cation coordination by two
+FSI−anion oxygen atoms (Table I), in good agreement with the QC
+results, suggesting that such Li+cation bonding will only occur rarely
+in the MD simulations (neglecting solvent effects). In order to obtainfurther insight into the dependence on the Li-(FSI)
+mbinding energies
+on the (AN) n-LiFSI electrolyte structural and transport properties, a
+second FF denoted as “e49” was also constructed and utilized whichhas a reduced polarizability of the FSI
+−oxygen atoms, thus yield-
+ing weaker Li-(FSI) mbinding energies. Note that the binding energy
+trends for the complexes with the e49 FF differ from those with thee24 FF noted above (Table I).
+Molecular dynamics (MD) simulations.— MD simulations were
+performed on (AN)
+n-LiFSI mixtures using the two APPLE&P FFs
+discussed above. The same MD simulation methodology previouslyemployed for simulations of (AN)
+n-LiX mixtures with other lithium
+salts was used.56,57,59All of the systems were setup initially with sim-
+ulation boxes 60–95 Å in length with the salt and solvent molecules
+Journal of The Electrochemical Society ,161(14) A2042-A2053 (2014) A2045
+Table II. MD simulation data for the (AN) n-LiFSI mixtures at 60◦C (Note: some of the percentages do not sum to 100% due to the rounding off
+of the values).
+AN:Li ratio (n) and FF used
+Property 30 (e24) 20 (e24) 10 (e24) 5 (e24) 2 (e24) 10 (e49) 5 (e49)
+No. solvent in MD box 480 640 640 640 384 640 640
+No. LiFSI in MD box 16 32 64 128 192 64 128
+Concentration (M) from MD 0.58 0.85 1.60 2.84 5.11 1.62 2.87
+Molality (mol kg−1) from MD 0.71 0.99 1.67 2.55 3.72 1.67 2.55
+Simulation run lengtha(ns) 23 (4) 20 (4) 16 (8) 18 (4) 15 (9) 23 (9) 21 (15)
+Simulation box length (Å) 35.87 39.65 40.48 42.14 39.66 40.36 41.99
+Density (MD) (g cm−3) 0.816 0.859 0.957 1.114 1.376 0.966 1.126
+Density (Expt) (g cm−3) 0.817 0.852 0.948 1.096 - 0.948 1.096
+Viscosity (MD) (mPa S) 0.30 0.42 0.67 1.51 13.5 0.72 1.60
+Viscosity (Expt) (mPa S) 0.38 0.46 0.79 1.92 - 0.79 1.92
+Conductivity (MD) (mS cm−1) 61.9 61.5 76.0 59.5 18.8 98.2 84.7
+Conductivity (Expt) (mS cm−1) 49.4 59.9 65.2 49.5 - 65.2 49.5
+Fraction of free Li+(rLi-N>4.80 Å) 0.61 0.53 0.36 0.18 0.02 0.71 0.45
+Fraction of free FSI−(rLi-N*>4.80 Å) 0.60 0.52 0.34 0.15 0.01 0.72 0.46
+Fraction of free AN (r Li–N** >2.40 Å) 0.89 0.83 0.69 0.46 0.15 0.64 0.34
+Li+coordination numbers
+# N** (within 2.40 Å of Li+) 3.40 3.32 3.09 2.69 1.71 3.59 3.32
+# O (within 2.40 Å of Li+) 0.40 0.50 0.74 1.16 2.21 0.19 0.45
+# N* (within 4.80 Å of Li+) 0.43 0.54 0.81 1.29 2.44 0.31 0.66
+Probability of ﬁnding the following number of Li+within the given distance from the N of FSI−
+0L i+within 4.60/4.80 Å of N* (SSIP) 0.64/0.60 0.56/0.52 0.39/0.34 0.19/0.18 0.02/0.01 0.78/0.72 0.55/0.46
+1L i+within 4.60/4.80 Å of N* (CIP) 0.33/0.36 0.40/0.43 0.49/0.51 0.51/0.44 0.21/0.13 0.21/0.26 0.38/0.42
+2L i+within 4.60/4.80 Å of N* (AGG-I) 0.02/0.03 0.04/0.05 0.11/0.14 0.26/0.30 0.43/0.39 0.01/0.02 0.07/0.11
+3L i+within 4.60/4.80 Å of N* (AGG-II) 0.00/0.00 0.00/0.00 0.01/0.01 0.04/0.08 0.28/0.35 0.00/0.00 0.00/0.01
+4L i+within 4.60/4.80 Å of N* (AGG-III) 0.00/0.00 0.00/0.00 0.00/0.00 0.00/0.01 0.06/0.10 0.00/0.00 0.00/0.00
+Li+-N**(AN) residence time (ps) 55.6 62.4 76.9 118.2 384.2 83.4 154.0
+Li+-N*(FSI−) residence time (ps) 109.7 107.7 112.2 178.2 813.9 21.0 47.5
+aNPT equilibration runs are shown in parentheses. *N from FSI−. **N from AN.
+uniformly distributed in the simulation boxes. After running 0.3 ns
+simulations with artiﬁcially increased soft repulsions between thesolvent-solvent, anion-anion and Li
++-Li+at 120◦C, the box sizes
+decreased in size. Following this, NPT (constant number of parti-cles, pressure and temperature) runs were performed at 60
+◦Cf o r
+5–10 ns to ensure that the equilibrium salt dissociation had beenreached (with the box lengths obtained reported in Table II). The ﬁnal
+NVT (constant number of particles, volume and temperature) runswere 15–23 ns long. The compositions of the MD simulation cellsare given in Table II. This table indicates that the boxes contained
+384–640 AN molecules and 16-192 Li
++/FSI−ions yielding AN:Li
+ratios of 30, 20, 10, 5 and 2, respectively, for the simulations using thee24 FF, while two simulations using the e49 FF were run with AN:Liratios of 10 and 5.
+Results and Discussion
+Solvent-lithium salt phase behavior.—Pure AN.— AN is known to
+have a solid-solid phase transition at -56
+◦C prior to the Tmat−46◦C
+(Fig. 2).65–72The low temperature ( βor II) and high temperature ( α
+or I) phases both consist of ordered AN molecules.69The solid-solid
+phase transition corresponds to a 90◦rotation of double slabs of the
+molecules packed in the crystal layers.69
+(AN) n-LiFSI.— DSC heating traces and the corresponding phase
+diagram of the (AN) n-LiFSI mixtures are shown in Fig. 2. The data in-
+dicate that the mixtures form three different crystalline phases consist-ing of 6/1, 4/1 and 2/1 (AN/Li) solvates, respectively. The structures ofthese solvates are not yet known. For the 6/1 phase (i.e., (AN)
+6:LiFSI
+solvate), it is possible that the Li+cations are fully coordinated by six
+AN molecules (octahedral structure) with uncoordinated FSI−anions,but several studies have suggested that it is not energetically favor-
+able (in the gas phase) to coordinate more than four AN moleculesto a Li
++cation.73–79Notably, the SSIP (AN) 6:LiPF 6and (AN) 5:LiPF 6
+crystalline solvate phases consist of Li+cations fully solvated by four
+AN molecules, uncoordinated PF 6−anions and either two or one un-
+coordinated AN molecules (per Li+cation).78,79The 4/1 solvate is
+also likely to be a SSIP phase which may resemble the known struc-tures for the SSIP (AN)
+4:LiClO 480and (AN) 4:LiI81solvates in which
+the Li+cations are coordinated by four AN molecules with unco-
+ordinated anions located between the solvated cations. The structureof the 2/1 solvate may consist of Li
++cations coordinated by two or
+more anion oxygen atoms and two AN molecules, perhaps formingaggregate dimers or polymeric chains. The DSC data suggest that aeutectic is present between the pure crystalline AN solvent and the 6/1phase. For mixtures more concentrated than n =3.5, the T
+mof the 4/1
+solvate decreases and a portion of the samples remains amorphous.There is no crystallization noted for the samples with a concentrationn=2.8–2.5 and 1.50–1.00 despite the repeated cycling of the sam-
+ples at various subambient temperatures. These ‘crystallinity gaps’ (inwhich the samples remain amorphous) can be explained by the factthat the nucleation and growth of ordered crystalline phases is slowed
+or inhibited altogether when the local structure in the amorphous phase
+does not resemble that of the crystalline state or when there is no favor-able way to pack the solvated ions together for a given concentration.
+82
+Small endothermic DSC peaks at approximately −92◦C indicate that
+a solid-solid phase transitions may occur for the 2/1 solvate phasewith the endotherms at approximately 4
+◦C corresponding to the Tm
+for this phase. A small, endothermic peak is also noted near −18◦C
+for the n =2.4 and 2.3 samples. This peak does not appear to con-
+form to a solid-solid phase transition for the 2/1 phase. It may insteadbe due to another phase (e.g., 3/1?) for which the crystallization ki-netics are quite sluggish resulting in the crystallinity gap, but which
+A2046 Journal of The Electrochemical Society ,161(14) A2042-A2053 (2014)
+Figure 2. DSC heating traces (5◦Cm i n−1) and the corresponding phase diagram for (1- x) AN-( x) LiFSI mixtures (“ /Delta1”a n d“ ×” symbols indicate the Tgfor
+partially crystalline and fully amorphous samples, respectively).
+is able to form once a portion of the sample crystallizes as the 2/1
+phase.
+Although the salts LiFSI and LiTFSI (i.e., LiN(SO 2CF3)2)h a v e
+similar chemical structures, differences do exist in the phases formed.In particular, the 2/1 solvate forms in the (AN)
+n-LiFSI mixtures, while
+a 1/1 solvate forms instead in the (AN) n-LiTFSI mixtures (Fig. 2).57
+It is particularly noteworthy that (AN) n-LiPF 6mixtures readily form
+a solvate phase (i.e., (AN) 5:LiPF 6) which melt at a temperature well
+above ambient, thus limiting the practical liquidus range for such elec-trolytes at room temperature.
+57In contrast, the (AN) n-LiFSI mixtures
+form solvate phases which melt below ambient. Thus, remarkably,Fig. 2 and Supporting Information - SI Fig. S2 indicate that liquid(AN)
+n-LiFSI mixtures can be prepared with a concentration >5Ma t
+ambient temperature.
+Raman characterization of AN-Li+cation solvation.— Uncoordi-
+nated AN has an asymmetric C −C(ν4) stretching vibrational band at
+918 cm−1and an asymmetric C ≡N(ν2) stretching vibrational band
+at 2254 cm−1, with the 922 and 2251 cm−1shoulders originating
+from hot bands.83,84When the electron lone-pair on the AN nitro-
+gen atom is coordinated to a Li+cation, these Raman bands shift to
+930 and 2277 cm−1, respectively (Fig. 3).85–87Raman measurements
+were performed for the mixtures with LiFSI at 60◦C—a temperature
+at which the mixtures are homogeneous solutions (or melts) over awide composition range (Fig. 2). From the Raman spectra of the AN
+C−Ca n dC ≡N stretching bands for the (AN)
+n-LiFSI mixtures, plots
+of the peak area for the Li+cation coordinated and uncoordinated
+AN bands (normalized relative to the total peak area) were prepared(Fig. 3). From this information and the molar ratio of AN to LiFSI
+(i.e., c
+AN/cLiFSI), the average solvation number ( N) variation with salt
+concentration for the (AN) n-LiFSI mixtures was determined (Fig. 3)
+(no scaling factors were applied for these calculations)57and compared
+with the solvation number data for other (AN) n-LiX mixtures.57–60
+This comparison (Table III) indicates the following order for increas-
+ing Li+cation solvation (decreasing ionic association) in the liquidphase:
+LiPF 6>LiFSI >LiTFSI ≥LiClO 4>LiBF 4
+The decreasing ionic association tendency for the anions (i.e.,
+anion. . . Li+cation coordination) results in an increase in the solva-
+tion interactions for a ﬁxed Li+cation coordination number (due to
+both solvent and anion coordination). This is readily understandableconsidering the predominant 4-fold coordination of the Li
++cations
+by the AN molecules and/or anions as determined from the knownsolvate crystal structures and MD simulation studies for the (AN)
+n-
+LiX mixtures.56–59,78,79The average solvation numbers for the elec-
+trolytes with LiFSI (and LiTFSI) are noticeably lower than those forthe LiPF
+6electrolytes. One possible explanation for this, as for the
+(AN) n-LiTFSI mixtures, is that the FSI−anions in the (AN) n-LiFSI
+mixtures are able to adopt bidentate coordination to the Li+cations
+(Fig. 1) in some instances due to the ﬂexibility of the anions, which
+may be a factor in reducing the solvation number (if the coordinationnumber remains constant). But the MD simulations also indicate thatthe LiFSI and LiTFSI electrolytes are more associated than those withLiPF
+6.56–58Interestingly, the solvation numbers do not completely cor-
+relate with the (AN) 3-Li-anion binding energies (Table S1), possibly
+indicating that simple cluster calculations are not reliable predictors
+of ionic association and solvation in liquid electrolytes, perhaps dueto the diversity of solvate species which form in the liquid phase.
+Raman characterization of ionic association.— Fig.4ashows the
+FSI
+−anion band variation with concentration for the (AN) n-LiFSI
+mixtures at −80◦C. At this temperature, all of the samples except those
+in the crystallinity gaps are crystalline solids. For the dilute mixtures(n≥4.0), two anion Raman bands are observed at 726 and 720 cm
+−1.
+These bands appear to be correlated with the two different solvatephases—(AN)
+6:LiFSI and (AN) 4:LiFSI or 6/1 and 4/1 AN/LiFSI,
+respectively—as shown in the phase diagram (Fig. 2). As noted
+above, the FSI−anion is known to be ﬂexible with two low-energy
+C2(trans) and C1(cis) conformers.21,43,49These two Raman bands
+may perhaps be attributed to the uncoordinated anions with these
+Journal of The Electrochemical Society ,161(14) A2042-A2053 (2014) A2047
+Figure 3. Raman spectra at 60◦Co ft h eA NC −C (918 cm−1)a n dC ≡N (2254 cm−1) stretching mode bands for the (AN) n-LiFSI mixtures (AN/LiX ratio
+indicated) and Raman spectroscopic analysis at 60◦C of the solvent bands for the uncoordinated and coordinated (to Li+cations) AN in the (AN) n-LiFSI mixtures.
+The calculated Li+cation average solvation number ( N) is shown at the top.
+different conformations in the the crystalline 6/1 and 4/1 solvate
+phases. Note that Fig. 4ais somewhat misleading as, depending upon
+the thermal history of the dilute samples (i.e., the crystallizationprocedure used for the n =20 and 15 compositions), bands may
+be obtained for a speciﬁc sample composition at either 720 or 726cm
+−1. . . or both positions (SI Fig. S1). If these bands are associated
+with different anion conformations (uncoordinated anions) in thedifferent crystalline solvate phases (with fully solvated Li
++cations),
+then this implies that both phases are able to readily crystallize withvariable thermal history, as has been noted for the (AN)
+6:LiPF 6and
+(AN) 5:LiPF 6crystalline phases.57,78,79
+For the n =3.5 and 3.0 mixtures, the DSC data indicate that
+portions of the samples crystallize (as the (AN) 4:LiFSI phase), whilethe remainders of the samples remain amorphous. This is reﬂected
+by the Raman spectra in Fig. 4a. A new Raman band near 735 cm−1
+for the n =3.5 sample, however, suggests that another crystalline
+phase may form—perhaps a 3/1 AN/LiFSI phase with CIP anioncoordination (i.e., anion coordination to a single Li
++cation). Within
+the ﬁrst crystallinity gap (3.0 >n>2.4), the mixtures remain liquid
+(at−80◦C) with broad Raman bands. With a further increase in salt
+concentration, the Raman bands shift to a higher band position of741 cm
+−1due to the crystallization of the more aggregated 2/1 solvate.
+For the n =2.4 mixture, two bands due to the 2/1 (741 cm−1)a n d
+perhaps 4/1 (728 cm−1) solvate phases are evident. For the second
+crystallinity gap (n <1.75), the mixtures show the same trends (broad
+bands) as for the ﬁrst crystallinity gap.
+Table III. Comparison of experimental and computational (from MD simulations) solvation numbers for the (AN) n-LiX mixtures at 60◦C.56,57
+LiFSI LiBF 4
+AN:LiLiPF 6MDLiTFSI LiClO 4MD
+(n) Expt MD Expt FF:e24(e49) Expt MD Expt * MD Expt FF:e33(e49) **
+10 4.35 3.15 3.57 3.09(3.59) 3.39 2.63 3.34 2.80 2.54 1.94(2.59)
+8 4.10 - 3.42 - - - 3.26 - 2.48 -
+6 3.93 - 3.17 - - - 3.09 - 2.36 -
+5 - 2.84 2.98 2.69(3.32) 2.88 2.23 2.94 2.44 2.26 1.67(2.22)4 3.27 - 2.73 - 2.65 - 2.73 - 2.12 -
+*Only the nitrile band was used for the LiClO
+4electrolytes due to anion band overlap with the C–C stretching band for AN.
+**The data for the (AN) n-LiBF 4electrolytes with the e49 FF will be reported in a future publication in this series.
+A2048 Journal of The Electrochemical Society ,161(14) A2042-A2053 (2014)
+Figure 4. FSI−anion band variation with concentration in the (AN) n-LiFSI
+mixtures at (a) −80◦C (see also SI Fig. S1) and (b) 60◦C. The mixtures with
+n=2.8, 2.5, 1.50 and 1.00 are in the crystallinity gap and remain either fully
+amorphous liquids or glassy solids at −80◦C.
+In the case of the liquid phase at 60◦C, the broad overlapping FSI−
+anion bands for the (AN) n-LiFSI mixtures shift consistently to higher
+wavenumber with increasing salt concentration, as shown in Fig. 4b.
+The FSI−anion is able to adopt a wide variety of modes of coordination
+to the Li+cations. This makes the accurate deconvolution of the anion
+bands for the different solvates a signiﬁcant challenge. For the diluteliquid mixtures (n ≥4.0), the anion bands are observed near 720–
+735 cm
+−1, indicating that less aggregated anions (i.e., SSIP and CIP
+solvates) are dominant. For the more concentrated mixtures (n <4.0),
+however, the anion bands shift from 739 cm−1to 752 cm−1, indicating
+that more aggregated anions (i.e., AGG solvates) predominate. Despitethe challenges associated with deconvoluting the anion spectra, it isclear that the extent of ionic association increases systematically as
+the concentration of the salt increases.
+The FSI
+−anion Raman band variation for samples within the
+crystallinity gap are shown in Fig. 5. For the crystalline n =3.5 and
+3.0 (Figs. 5cand5d) mixtures, the Raman band at 735 cm−1appears
+to increase relative to the 729 cm−1band as the temperature increases.
+This may reﬂect the melting of the crystalline phase with the anionswhich produce the 729 cm
+−1band or simply the broadening of this
+band to a greater extent than for the 735 cm−1band with increasing
+temperature. A comparison of the bands at low temperature (i.e.,amorphous solids at −120
+◦C), indicated that the population of anion
+coordination modes for the n =3.0 sample results in a peak near
+737 cm−1with shoulders in the 725–730 and 745–755 cm−1range.
+This latter shoulder grows substantially for the n =2.8 and 2.5 samples
+(Figs. 5eand5f), but a band centered at 738 cm−1still remains
+prominent. It may be that this medley of ionic interactions does not
+resemble the coordination found in the crystalline solvate phases and
+this hinders the nucleation and subsequent growth of the crystallinephases. For the more concentrated n =2.4 mixture (Fig. 5g), however,
+the amount of aggregated anions may be sufﬁcient to induce nucleationof the aggregated 2/1 crystalline solvate phase.
+MD simulations of (AN)
+n-LiFSI mixtures.— MD simulations were
+conducted for the liquid (AN) n-LiFSI mixtures (60◦C) with n =30,
+20, 10 and 5 to complement the experimental work. A summary of thesimulation information is provided in Table II. A comparison of the
+results in Table IIwith those for other (AN)
+n-LiX electrolytes56,57,59
+indicates that electrolytes with LiFSI are more dissociated than those
+with LiClO 4(and LiTFSI), but less dissociated than those with LiPF 6,
+in agreement with the experimental results. Notably, the average sol-vation numbers (the number of nitrogen atoms from AN coordinatedto the Li
++cations) reported in Table IIusing the e24 FF are some-
+what lower than the experimentally determined values (Table III), but
+they are in agreement with the order of the expected ionic associationstrength.
+As the FFs used inherently contain simpliﬁcations of the inter-
+molecular interactions, the sensitivity of the electrolyte propertiesto the Li-FSI binding energy was examined by comparing the MDsimulation results using both the e24 and e49 FFs, as shown inTable II. The e49 FF predicts that the Li-FSI binding energy is ∼2–6
+kcal mol
+−1lower (more positive) than the original e24 APPLE&P FF
+for the solvated (AN) n-Li-(FSI) m(n=2 ,3a n dm =1, 2) complexes
+(Table I). For AGG anion coordination, it predicts a ∼4 kcal mol−1
+lower binding energy (see Table Ifor the Li-(FSI) 2clusters) indicating
+that the AGG solvates will be destabilized more than the CIP solvatesin the e49 FF relative to the original e24 FF.
+The reduction in the Li-FSI binding energy increased the Li
++-
+N(AN) coordination number in the MD simulations by 0.50–0.63
+(for the simulations with n =10 and 5), while correspondingly de-
+creasing the Li+-N(FSI−) coordination number by the same amount
+(Tables IIandIII). Note that the latter value does not, in general,
+refer to Li+cations coordinated by the anion nitrogen atoms, but
+rather to the nitrogen atoms being within a speciﬁed proximity tothe cations due to oxygen coordination to the cations (see SI). Notethat this indicates that the Li
++cation coordination number (due to
+both solvent and anion coordination) remains relatively constant forthe simulations with the different FFs. The modest reduction in theFF binding energy therefore resulted in a signiﬁcant increase in thefraction of free ions (uncoordinated anions and fully solvated Li
++
+cations) (compare SI Figs. S12 and S13) which, along with chang-ing ion dynamics—see below, resulted in a sizeable conductivity in-crease for the (AN)
+n-LiFSI electrolytes simulated using the e49 FF
+(Table II). Interestingly, the increased salt dissociation also resulted
+in an increased calculated viscosity for the e49 vs. e24 FF results,which is consistent with the observed experimental and MD simu-lation trends which have previously indicated that more dissociatedsalts—for (AN)
+n-LiX electrolytes—result in electrolytes with a higher
+viscosity.58,59
+Journal of The Electrochemical Society ,161(14) A2042-A2053 (2014) A2049
+Figure 5. Variable-temperature FSI−anion
+band variation with concentration in the(AN)
+n-LiFSI mixtures with (a) n =8.0, (b)
+n=4.0, (c) n =3.5, (d) n =3.0, (e) n =2.8,
+(f) n=2.5 and (g) n =2.4.
+Examples from the MD simulations of the coordination modes
+found for the FSI−anions to the Li+cations in the solvates are shown
+in Fig. 6. Visual lists of the solvates (and uncoordinated anions) ex-
+tracted from the snapshots of the simulations for the (AN) n-LiFSI
+mixtures (n =30 and 10) are also shown in the SI. These ﬁgures
+provide information about both the solvate species populations (at agiven time) in the different simulations, as well as the varying sol-vate structures. The information from Fig. 6and the SI exemplify the
+following features:(1) as mentioned above, the FSI
+−anion—like TFSI−—is ﬂexi-
+ble with two low-energy C1(cis) and C2(trans) conformers
+(Figs. 6aand6b);21,43,49
+(2) almost all of the Li+cations have 4-fold coordination to the AN
+molecules and/or anions, as is found for the MD simulationsresults for other (AN)
+n-LiX mixtures;56–59
+(3) essentially all of the anion. . . Li+cation coordination occurs
+via coordination bond formation with the FSI−anion sulfonyl
+oxygen atoms instead of the ﬂuorine or nitrogen atoms;
+A2050 Journal of The Electrochemical Society ,161(14) A2042-A2053 (2014)
+Figure 6. Representative Li+cation solvate species extracted from the MD simulations for the (AN) n-LiFSI mixtures (n =30, 20 and 10) at 60◦C (Li-purple,
+N-blue, O-red, S-yellow, F-light green).
+(4) in contrast with semi-spherical anions such as PF 6−,C l O 4−and
+BF4−, bidentate coordination of the FSI−a n i o nt oag i v e nL i+
+cation in the MD simulations is not uncommon (Figs. 6fand
+6k), but less bidentate coordination is found than for the (AN) n-
+LiTFSI mixtures;56–58
+(5) the (AN) n-LiFSI mixtures using the e24 FF have a lower fraction
+of uncoordinated anions than is found for the AN mixtures withLiPF
+6, but the fraction is much higher and somewhat higher,
+respectively, than for the comparable (AN) n-LiClO 4and -LiTFSI
+mixtures.56–58
+Note that the degree to which the MD simulation FFs utilized ac-
+curately depict the interactions within actual (AN) n-LiFSI mixtures
+determines the validity of these points. A comparison of the simula-tions using the e24 and e49 FFs (Table II) demonstrates how sensitive
+the results are to small variations in the FF parameters. Overall, thesimulation results do agree well with the experimental data, but dif-ferences exist. Similar to the mixtures with the other lithium saltsstudied previously,
+56–59the computational solvation numbers for the
+(AN) n-LiFSI mixtures (at 60◦C) are somewhat lower than the exper-
+imental values (Table III), which suggests that the simulations tend
+to overpredict the extent of ionic association within the electrolytes.Considering the inherent errors associated with both the experimen-
+tal and computational analyses, however, the overall trends from the
+MD simulation results and experimental data for the conductivity(Table II) shows good agreement.
+Transport properties of (AN)
+n-LiFSI mixtures.— Table IV(and
+SI Fig. S2) shows the relationship between the AN/Li ratio (n) andmolarity. For reference, a n =17 composition corresponds to a ∼1M
+solution (SI Fig. S2). Density data for the (AN)
+n-LiFSI mixtures with
+varying temperature are provided in SI Figs. S3 and S4.
+The isothermal viscosity values for the (AN) n-LiFSI electrolytes
+at 60◦Ca r es h o w ni nF i g . 7, along with values for the correspond-
+ing mixtures with other lithium salts for comparison.58,59Viscosity
+data for the (AN) n-LiFSI mixtures with varying temperature are also
+provided in SI Fig. S3. Fig. 7indicates that the viscosity values for
+the relatively dilute LiFSI mixtures (n ≥8) are intermediate between
+those for the LiPF 6and LiTFSI mixtures. This is in accord with theevaluation results noted above which indicate that the experimental
+solvation numbers and ionic association interactions of the LiFSI-based electrolytes are intermediate between the values for electrolyteswith LiPF
+6and LiTFSI.57,58
+Fig.8ashows the conductivity data for the (AN) n-LiFSI mixtures
+with varying temperature. The isothermal ionic conductivity valuesfor the (AN)
+n-LiFSI electrolytes at 60◦Ca r es h o w ni nF i g . 8b, along
+with values for the corresponding mixtures with other lithium salts forcomparison.
+58,59The molar conductivity of the mixtures is represented
+in Fig. 9. For the dilute concentrations (n ≥24), the conductivity of the
+LiFSI electrolytes is similar to that of the LiPF 6electrolytes. But as
+the salt concentration increases, the conductivity values of the LiPF 6
+electrolytes (24 >n>10 or within the 0.9–1.7 M range) surpass those
+of the comparable LiFSI electrolytes. For even more concentratedelectrolytes, however, the LiFSI mixtures have a substantially higherconductivity than the LiPF
+6electrolytes (Fig. 8b). It is interesting
+to note that the LiFSI electrolytes have a peak conductivity valuenear n =8, which is not the case for the other lithium salts. For the
+most concentrated mixtures (n =3), the conductivity of the LiFSI
+Table IV . Molarity of (AN) n-LiX mixtures at 60◦C.58
+nL i P F 6 LiFSI LiTFSI LiClO 4 LiBF 4 LiCF 3CO2
+40 0.441 0.436 0.424 0.446 0.444 0.437
+30 0.589 0.576 0.554 0.593 0.590 0.572
+20 0.865 0.845 0.800 0.883 0.879 0.847
+10 1.665 1.586 1.441 1.740 1.705 1.606
+8 - 1.920 1.714 - 2.099 1.964
+6 - 2.426 2.110 - 2.725 2.500
+5 - 2.793 2.388 - 3.203 2.9044 - 3.286 2.746 - 3.877 3.483
+3 - 3.977 3.215 - 4.892 4.305
+*Data for (AN) n-LiPF 6and -LiClO 4(n=8, 6, 5, 4 and 3) electrolytes
+not available (i.e., density values for the LiPF 6and LiClO 4n=3–8
+samples could not be obtained due to crystallization of the solutions inthe instrument).
+58
+Journal of The Electrochemical Society ,161(14) A2042-A2053 (2014) A2051
+Figure 7. Viscosity of variable-concentration (AN) n-LiX mixtures at 60◦C
+(AN/LiX ratio noted in plots). Data for salts other than LiFSI reported forcomparison (error bars shown for multiple measurements).
+58,59
+electrolyte is remarkably higher than the values for the electrolytes
+with the other lithium salts, including LiPF 6(Fig. 8b). These data were
+reproduced with samples prepared from different batches of LiFSI andthe water content of the electrolytes was veriﬁed to be negligible beforeand after the measurements. Conductivity data collected during thesame time period for new samples prepared with the same AN solventand the other lithium salts also gave reproducible results which agreedwith previous measurements (Fig. 8b).
+58
+The density values (g cm−3) of the (AN) n-LiFSI mixtures
+(Table IIand SI Figs. S3 and S4) are slightly higher than the val-
+ues for the corresponding (AN) n-LiPF 6mixtures, but the molar mass
+of LiFSI (187.07 g mol−1) is substantially greater than for LiPF 6
+(151.90 g mol−1). This indicates that there are fewer moles of salt per
+unit volume for the LiFSI electrolytes than for the LiPF 6electrolytes
+(Table IV). If the ions are fully dissociated, then the values for the
+moles of salt per unit volume would be directly proportional to thenumber of charge carriers. For strong electrolytes—with fully disso-ciated monovalent cations ( +) and anions ( −), the conductivity of the
+electrolyte is given by:
+κ=F|z
++|u+C++F|z−|u−C−
+where Fis Faraday’s constant, ziis the charge on the ion, uiis
+the ion mobility and Ciis the concentration of the ion. The lack
+of a direct correlation between the moles of salt per unit volume(Table IV) and the ionic conductivity (Fig. 8), especially for small
+anions such as ClO
+4−and BF 4−for which a high mobility could be
+expected, directly reﬂects the variability in the extent of ionic associ-ation within the electrolytes and the dynamics for solvate formation.With regard to the latter, SI Fig. S5 compares the average residencetimes computed from the MD simulations for the different anions andthe AN solvent in the coordination shells of the Li
++cations. The AN
+Figure 8. Ionic conductivity of the (a) (AN) n-LiFSI mixtures with varying
+temperature (AN/LiX ratio (n) noted in plot) and (b) (AN) n-LiX mixtures with
+varying concentration at 60◦C. Data for salts other than LiFSI are reported for
+comparison.58,59
+solvent molecules exchange relative rapidly, irrespective of the anion
+present, except for the most concentrated mixtures. In contrast, theanions remain in the cation coordination shells for much longer peri-ods of time, but the FSI
+−and PF 6−anions have remarkably similar
+computed residence times which are comparable to the AN solventmolecules. In fact, for the e49 FF simulations with LiFSI, the FSI
+−
+anions have a substantially shorter residence time than for the AN(Table II) due to the weaker anion binding energy.
+The MD simulation results using the e24 FF suggest that the (AN)
+n-
+LiFSI electrolytes (Table II) are more associated than the (AN) n-LiPF 6
+electrolytes,57but the e49 FF results suggest the opposite. The exper-
+imental solvation numbers in Table III, however, indicate that the
+Li+cations in the LiPF 6electrolytes are signiﬁcantly more solvated
+than those in the LiFSI electrolytes. Thus, the MD simulations previ-ously conducted for (AN)
+n-LiPF 6electrolytes likely overpredict the
+ionic association present within the electrolytes.57,58Unfortunately,
+experimental solvation numbers are unavailable (inaccurate) for n >
+10 concentrations due to errors associated with the analysis.56,57The
+similar conductivity values for electrolytes with these two salts for
+A2052 Journal of The Electrochemical Society ,161(14) A2042-A2053 (2014)
+Figure 9. Molar conductivity of the (a) (AN) n-LiX mixtures at 60◦Cf o r
+varying AN/LiX (n) concentrations and (b) (AN) n-LiX (n =20) mixtures with
+varying temperature. Data for salts other than LiFSI reported for comparison
+(error bars shown for multiple measurements).58,59
+dilute (n >20) mixtures may reﬂect that the anions have a similar
+mobility and most of the Li+cations are fully solvated. The differ-
+ences in the moles of salt per unit volume are negligible for the dilutemixtures (Table IV), thus these mixtures may have a similar num-
+ber of charge carriers. As the salt concentration increases (20 ≥n
+≥14), the lower conductivity for the LiFSI electrolytes (relative to
+the LiPF
+6electrolytes) may be due to the growing disparity in the
+moles of salt per unit volume and perhaps a greater extent of ionicassociation resulting in a reduction in both the number of charge car-riers and their mobility. These explanations, however, fail to accountfor the peaking of the conductivity for the LiFSI electrolytes for evenmore concentrated mixtures or why the conductivity remains highrelative to the electrolytes with other salts (Fig. 8b). Unfortunately,
+it was not possible to measure the experimental density of the con-centrated (AN)
+n-LiPF 6electrolytes due to the crystallization of the
+(AN) 5:LiPF 6solvate57in the densitometer tubing during the measure-
+ments. This makes a direct comparison of the concentrated LiPF 6and
+LiFSI electrolytes challenging and the explanation for the differences
+in conductivity elusive.Conclusions
+The phase behavior and solution structure (average solvation num-
+bers and ionic association interactions) of the (AN) n-LiFSI electrolyte
+mixtures have been scrutinized in detail. Lithium salts with both FSI−
+and TFSI−anions show similar phase behavior with AN. The melt-
+ing point of the crystalline solvates formed in the dilute mixtureswith these salts is quite low relative to the LiPF
+6crystalline solvates.
+Thus, in sharp contrast to (AN) n-LiPF 6electrolytes, (AN) n-LiFSI elec-
+trolytes remain liquid at room temperature up to >5 M concentration.
+For these electrolytes, the average AN solvation numbers for the LiFSImixtures are somewhat lower than those with LiPF
+6. Based upon the
+results from the spectroscopic analyses and the transport propertycharacterization, the LiFSI salt is more dissociated than LiTFSI, butless so than for LiPF
+6, when dissolved in AN. QC calculations and MD
+simulations (using an APPLE&P force ﬁeld extended to AN-LiFSIelectrolytes) have been utilized to complement the experimental workto provide signiﬁcant additional insight into the molecular-level be-havior of these electrolytes.
+Supporting Information
+SI ﬁles include data for the density and viscosity of the (AN)
+n-
+LiFSI electrolytes and plots showing the solvate distribution/structuresfrom the MD simulations. Files in .xyz format (text ﬁles) are also pro-vided for the MD simulations. These ﬁles are linked to the electronicversion of this manuscript.
+88
+Acknowledgments
+The authors wish to express their gratitude to the U.S. Depart-
+ment of Energy Batteries for Advanced Transportation Technologies(BATT) Program which fully supported the experimental researchunder Award Number DE-AC02-05-CH11231.
+References
+1. C. Michot, M. Armand, J.-Y . Sanchez, Y . Choquette, and M. Gauthier, Int. Patent
+WO 95/26056, 1995.
+2. K. Zaghib, M. Dontigny, P. Perret, A. Guerﬁ, M. Ramanathan, J. Prakash, A. Mauger,
+and C. M. Julien, J. Power Sources ,248, 1050 (2014).
+3. L. Zhang, L. Chai, L. Zhang, M. Shen, X. Zhang, V . S. Battaglia, T. Stephenson, and
+H. Zheng, Electrochim. Acta ,127, 39 (2014).
+4. Y . Tominaga and K. Yamazaki, Chem. Commun. ,50, 4448 (2014).
+5. Y . Yamada, K. Furukawa, K. Sodeyama, K. Kituchi, M. Yaegashi, Y . Tateyama, and
+A. Yamada, J. Am. Chem. Soc. ,136, 5039 (2014).
+6. B. Philippe, R. Dedryv `ere, M. Gorgoi, H. Rensmo, D. Gonbeau, and K. Edstr ¨om,J.
+Am. Chem. Soc. ,135, 9829 (2013).
+7. J. L. Allen, D. W. McOwen, S. A. Delp, E. T. Fox, J. S. Dickmann, S.-D. Han,
+Z.-B. Zhou, T. R. Jow, and W. A. Henderson, J. Power Sources ,237, 104 (2013).
+8. Y . Liu, S. Zhou, H. Han, H. Li, J. Nie, Z. Zhou, L. Chen, and X. Huang, Electrochim.
+Acta,105, 524 (2013).
+9. G. G. Eshetu, S. Grugeon, G. Gachot, D. Mathiron, M. Armand, and S. Laruelle,
+Electrochim. Acta ,102, 133 (2013).
+10. K. Zaghib, M. Dontigny, A. Guerﬁ, J. Trottier, J. Hamel-Paquet, V . Gariepy,
+K. Galoutov, P. Hovington, A. Mauger, H. Groult, and C. M. Julien, J. Power Sources ,
+216, 192 (2012).
+11. J. Reiter, M. N ´adhern ´a, and R. Dominko, J. Power Sources ,205, 402 (2012).
+12. H.-B. Han, S.-S. Zhou, D.-J. Zhang, S.-W. Feng, L.-F. Li, K. Liu, W.-F. Feng, J. Nie,
+H. Li, X.-J. Huang, M. Armand, and Z.-B. Zhou, J. Power Sources ,196, 3623 (2011).
+13. L. Li, S. Zhou, H. Han, H. Li, J. Nie, M. Armand, Z. Zhou, and X. Huang, J.
+Electrochem. Soc. ,158, A74 (2011).
+14. J. Huang and A. F. Hollenkamp, J. Phys. Chem. C ,114, 21840 (2010).
+15. A. Abouimrane, J. Ding, and I. J. Davidson, J. Power Sources ,189, 693 (2009).
+16. E. Paillard, Q. Zhou, W. A. Henderson, G. B. Appetecchi, M. Montanino, and
+S. Passerini, J. Electrochem. Soc. ,156, A891 (2009).
+17. G. D. Smith, O. Borodin, S. P. Russo, R. J. Rees, and A. F. Hollenkamp, Phys. Chem.
+Chem. Phys. ,11, 9884 (2009).
+18. A. Guerﬁ, M. Dontigny, Y . Kobayashi, A. Vijh, and K. Zaghib, J. Solid State Elec-
+trochem. ,13, 1003 (2009).
+19. H. Zhang, W. Feng, Z. Zhou, and J. Nie, Solid State Ionics ,256, 61 (2014).
+20. R. K ¨uhnel and A. Balducci, J. Power Sources ,249, 163 (2014).
+21. K. Fujii, H. Hamano, H. Doi, X. Song, S. Tsuzuki, K. Hayamizu, S. Seki, Y . Kameda,
+K. Dokko, M. Watanabe, and Y . Umebayashi, J. Phys. Chem. C ,117, 19314 (2013).
+22. M. Yamagata, N. Nishigaki, S. Nishishita, Y . Matsui, T. Sugimoto, M. Kikuta,
+T. Higashizaki, M. Kono, and M. Ishikawa, Electrochim. Acta ,110, 181 (2013).
+Journal of The Electrochemical Society ,161(14) A2042-A2053 (2014) A2053
+23. J. Reiter, E. Paillard, L. Grande, M. Winter, and S. Passerini, Electrochim. Acta ,91,
+101 (2013).
+24. A. Basile, A. F. Hollenkamp, A. I. Bhatt, and A. P. O’Mullane, Electrochem. Com-
+mun. ,27, 69 (2013).
+25. H. Wang, N. Imanishi, A. Hirano, Y . Takeda, and O. Yamamoto, J. Power Sources ,
+219, 22 (2012).
+26. G.-T. Kim, S. S. Jeong, M.-Z. Xue, A. Balducci, M. Winter, S. Passerini,
+F. Alessandrini, and G. B. Appetecchi, J. Power Sources ,199, 239 (2012).
+27. K. Matsumoto and T. Endo, J. Polym. Sci. A Polym. Chem. ,49, 3582 (2011).
+28. M. N ´adhern ´a, J. Reiter, J. Mo ˇskon, and R. Dominko, J. Power Sources ,196, 7700
+(2011).
+29. H.-B. Han, Y .-X. Zhou, K. Liu, J. Nie, X.-J. Huang, M. Armand, and Z.-B. Zhou,
+Chem. Lett. ,39, 472 (2010).
+30. M. Berana, J. P ˇr´ıhoda, and J. Taraba, Polyhedron ,29, 991 (2010).
+31. A. I. Bhatt, A. S. Best, J. Huang, and A. F. Hollenkamp, J. Electrochem. Soc. ,157,
+A66 (2010).
+32. A. S. Best, A. I. Bhatt, and A. F. Hollenkamp, J. Electrochem. Soc. ,157, A903 (2010).
+33. G. H. Lane, P. M. Bayley, B. R. Clare, A. S. Best, D. R. MacFarlane, M. Forsyth, and
+A. F. Hollenkamp, J. Phys. Chem. C ,114, 21775 (2010).
+34. Q. Zhou, W. A. Henderson, G. B. Appetecchi, and S. Passerini, J. Phys. Chem. C ,
+114, 6201 (2010).
+35. A. Lewandowski and I. Acznik, Electrochim. Acta ,56, 211 (2010).
+36. H.-B. Han, K. Liu, S.-W. Feng, S.-S. Zhou, W.-F. Feng, J. Nie, H. Li, X.-J. Huang,
+H. Matsumoto, M. Armand, and Z.-B. Zhou, Electrochim. Acta ,55, 7134 (2010).
+37. H.-B. Han, J. Nie, K. Liu, W.-K. Li, W.-F. Feng, M. Armand, H. Matsumoto, and
+Z.-B. Zhou, Electrochim. Acta ,55, 1221 (2010).
+38. S. F. Lux, M. Schmuck, G. B. Appetecchi, S. Passerini, M. Winter, and A. Balducci,
+J. Power Sources ,192, 606 (2009).
+39. G. B. Appetecchi, M. Montanino, A. Balducci, S. F. Lux, M. Winter, and S. Passerini,
+J. Power Sources ,192, 599 (2009).
+40. T. Sugimoto, Y . Atsumi, M. Kikuta, E. Ishiko, M. Kono, and M. Ishikawa, J. Power
+Sources ,189, 802 (2009).
+41. L. J. Hardwick, J. A. Saint, I. T. Lucas, M. M. Doeff, and R. Kostecki, J. Electrochem.
+Soc.,156, A120 (2009).
+42. J. Saint, A. S. Best, A. F. Hollenkamp, J. Kerr, J.-H. Shin, and M. M. Doeff, J.
+Electrochem. Soc. ,155, A172 (2008).
+43. J. N. C. Lopes, K. Shimizu, A. A. H. P ´adua, Y . Umebayashi, S. Fukuda, K. Fujii, and
+S. Ishiguro, J. Phys. Chem. B ,112, 9449 (2008).
+44. S. Seki, Y . Kobayashi, H. Miyashiro, Y . Ohno, Y . Mita, and N. Terada, J. Phys. Chem.
+C,112, 16708 (2008).
+45. Q. Zhou, W. A. Henderson, G. B. Appetecchi, M. Montanino, and S. Passerini, J.
+Phys. Chem. B ,112, 13577 (2008).
+46. K. Kubota, T. Nohira, T. Goto, and R. Hagiwara, Electrochem. Commun. ,10, 1886
+(2008).
+47. T. Sugimoto, M. Kikuta, E. Ishiko, M. Kono, and M. Ishikawa, J. Power Sources ,
+183, 436 (2008).
+48. A. Guerﬁ, S. Duchesne, Y . Kobayashi, A. Vijh, and K. Zaghib, J. Power Sources ,
+175, 866 (2008).
+49. K. Fujii, S. Seki, S. Fukuda, R. Kanzaki, T. Takamuku, Y . Umebayashi, and
+S. Ishiguro, J. Phys. Chem. B ,111, 12829 (2007).
+50. Y . Wang, K. Zaghib, A. Guerﬁ, F. F. C. Bazito, R. M. Torresi, and J. R. Dahn, Elec-
+trochim. Acta ,52, 6346 (2007).
+51. M. Beran, J. P ˇr´ıhoda, Z. ˇZ´ak, and M. ˇCern´ık,Polyhedron ,25, 1292 (2006).52. M. Ishikawa, T. Sugimoto, M. Kikuta, E. Ishiko, and M. Kono, J. Power Sources ,
+162, 658 (2006).
+53. H. Matsumoto, H. Sakaebe, K. Tatsumi, M. Kikuta, E. Ishiko, and M. Kono, J. Power
+Sources ,160, 1308 (2006).
+54. K. Zaghib, P. Charest, A. Guerﬁ, J. Shim, M. Perrier, and K. Striebel, J. Power
+Sources ,146, 380 (2005).
+55. K. Zaghib, P. Charest, A. Guerﬁ, J. Shim, M. Perrier, and K. Striebel, J. Power
+Sources ,134, 124 (2004).
+56. D. M. Seo, O. Borodin, S.-D. Han, Q. Ly, P. D. Boyle, and W. A. Henderson, J.
+Electrochem. Soc. ,159, A553 (2012).
+57. D. M. Seo, O. Borodin, S.-D. Han, P. D. Boyle, and W. A. Henderson, J. Electrochem.
+Soc.,159, A1489 (2012).
+58. D. M. Seo, O. Borodin, D. Balogh, M. O’Connell, Q. Ly, S.-D. Han, S. Passerini,
+and W. A. Henderson, J. Electrochem. Soc. ,160, A1061 (2013).
+59. S.-D. Han, O. Borodin, J. L. Allen, D. M. Seo, D. W. McOwen, and W. A. Henderson,
+J. Electrochem. Soc. ,160, A2100 (2013).
+60. Y . Yamada, K. Usui, C. H. Chiang, K. Kikuchi, K. Furukawa, and A. Yamada, ACS
+Appl. Mat. Interf. ,6, 10892 (2014).
+61. O. Borodin, J. Phys. Chem. B ,113, 11463 (2009).
+62. O. Borodin, W. Gorecki, G. D. Smith, and M. Armand, J. Phys. Chem. B ,114, 6786
+(2010).
+63. L. A. Curtiss, P. C. Redfern, and K. Raghavachari, WIREs Comput. Mol. Sci. ,1, 810
+(2011).
+64. Ł. M. Mentel and E. J. Baerends, J. Chem. Theory Comput. ,10, 252 (2013).
+65. M. J. Barrow, Acta Crystallogr. ,B37, 2239 (1981).
+66. O. K. Antson, K. J. Tilli, and N. H. Andersen, Acta Crystallogr. ,B43, 296 (1987).
+67. B. H. Torrie and B. M. Powell, Mol. Phys. ,75, 613 (1992).
+68. H. Abramczyk and K. Paradowska-Moszkowska, Chem. Phys. ,265, 177 (2001).
+69. R. Enjalbert and J. Galy, Acta Crystallogr. ,B58, 1005 (2002).
+70. Y . Suzuki, M. Sato, K. Takanohashi, T. Ida, and M. J. Mizuno, J. Phys. Chem. A ,112,
+13481 (2008).
+71. A. Olejniczak and A. Katrusiak, J. Phys. Chem. B ,112, 7183 (2008).
+72. S. Hore, R. Dinnebier, W. Wen, J. Hanson, and J. Maier, Z. Anorg. Allg. Chem. ,635,
+88 (2009).
+73. W. Kunz, J. Barthel, L. Klein, T. Cartailler, P. Turq, and B. Reindl, J. Soln. Chem. ,
+20, 875 (1991).
+74. E. M. Cabaleiro-Lago and M. A. R ´ıos,Chem. Phys. ,254, 11 (2000).
+75. X. Xuan, H. Zhang, J. Wang, and H. Wang, J. Phys. Chem. A ,108, 7513 (2004).
+76. D. Sp ˚angberg and K. Hermansson, Chem. Phys. ,300, 165 (2004).
+77. E. Pasgreta, R. Puchta, A. Zahl, and R. van Eldik, Eur. J. Inorg. Chem. ,2007 , 1815
+(2007).
+78. D. M. Seo, P. D. Boyle, O. Borodin, and W. A. Henderson, RSC Adv. ,2, 8014 (2012).
+79. D. M. Seo, P. D. Boyle, and W. A. Henderson, Acta Crystallogr. ,E67, m1148 (2011).
+80. Y . Yokota, V . G. Young Jr., and J. G. Verkade, Acta Crystallogr. C ,55, 196 (1999).
+81. C. L. Raston, C. R. Whitaker, and A. H. White, Aust. J. Chem. ,42, 201 (1989).
+82. W. A. Henderson, J. Phys. Chem. B ,110, 13177 (2006).
+83. P. Neelakantan, Proc. Indian Acad. Sci. A ,60, 422 (1964).
+84. G. Fini and P. Mirone, Spectrochim. Acta A ,32, 439 (1976).
+85. D. Brouillette, D. E. Irish, N. J. Taylor, G. Perron, M. Odziemkowski, and
+J. E. Desnoyers, Phys. Chem. Chem. Phys. ,4, 6063 (2002).
+86. J. Barthel, R. Buchner, and E. Wismeth, J. Soln. Chem. ,29, 937 (2004).
+87. J. M. Alia, H. G. M. Edwards, and J. Moore, Spectrochim. Acta A ,51, 2039 (1995).
+88. See Supporting Information at http://dx.doi.org/10.1149/2.0101414jes .

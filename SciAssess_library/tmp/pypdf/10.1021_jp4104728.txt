@@ -1,0 +1,912 @@
+Near-Infrared Absorbing Thienoisoindigo-Based Copolymers for
+Organic Photovoltaics
+Marina Ide,†Yoshiko Koizumi,†,‡Akinori Saeki, *,†,§Yuta Izumiya,∥Hideo Ohkita,∥,§Shinzaburo Ito,∥
+and Shu Seki *,†
+†Department of Applied Chemistry, Graduate School of Engineering, Osaka University, 2-1 Yamadaoka, Suita, Osaka 565-0871, Japan
+‡RIKEN Advanced Science Institute, 2-1 Hirosawa, Wako, Saitama 351-0198, Japan
+§PRESTO, Japan Science and Technology Agency (JST), 4-1-8 Honcho Kawaguchi, Saitama 332-0012, Japan
+∥Department of Polymer Chemistry, Graduate School of Engineering, Kyoto University, Katsura, Nishikyo, Kyoto 615-8510, Japan
+*SSupporting Information
+ABSTRACT: We present bulk heterojunction organic photo-
+voltaic (OPV) cells of novel electron accepting moiety,dithienoketopyrrole-based π-conjugated copolymers. An ana-
+log of isoindigo, thus so-called thienoisoindigo, was coupled tobenzodithiophene, cyclopentadithiophene, and ﬂuorene, af-
+fording a low bandgap and an appropriate LUMO level ( −3.8
+eV) for n-type methanofullerene (PCBM). A laser and Xe-ﬂash-time-resolved microwave conductivity was extensively
+applied for guiding the processing conditions (p/n blend ratio,solvent, and thermal anne aling), giving clearly de ﬁned
+optimized parameters. OPV performances are discussed in-depth in conjunction with atomic force microscope, grazingincidence X-ray di ﬀraction, modulation of light intensity, ﬁeld-eﬀect transistor, and femtosecond transient absorption
+spectroscopy. We found that excessively shortened singlet exciton lifetime of polymer (<1 ps) competes with the photocurrentgeneration, which may arise from its near-infrared absorbing nature. The maximized power conversion e ﬃciency was 1.4%, and
+there is still room for boosting the performance by rational design of counter donor unit and solubilizing substituents.
+1. INTRODUCTION
+The development of low-bandgap π-conjugated polymers is
+emerging as one of the indispensable challenges in bulk
+heterojunction (BHJ) organic photovoltaic (OPVs).1−9Broad-
+ening of electronic absorption implemented by incorporatingelectron donor and acceptor units into the polymer backbone isa general strategy to improve the power conversion e ﬃciency
+(PCE)
+10−12because more light from the sun is harvested,
+leading to the enhancement of short-circuit current density(J
+sc).13−20However, raising its highest occupied molecular
+orbitals by narrowing the bandgap of p-type polymer resulted inthe decrease in open circuit voltage ( V
+oc). Besides, the energy
+oﬀset of at least 0.3 eV between the lowest unoccupied
+molecular orbital (LUMO)s of p-type polymer and n-type
+fullerene derivative is empirically required as a sacri ﬁce of
+eﬃcient charge separation.21,22Therefore, the best bandgap
+energy of 1.37 to 1.45 eV for a single cell is inferred byconsidering overlap with the solar spectrum, the energy o ﬀset,
+and trade-o ﬀwith V
+oc. In addition, near-infrared absorbing
+polymer is a crucial prerequisite toward a high-performancetandem cell
+23−26as a complemental photoactive layer of
+ultraviolet and visible-light-absorbing layer such as poly(3-hexylthiophene), P3HT.
+Recently, we,
+27Ashraf et al.,28and Janssen et al.29have
+reported near-infrared absorbing conjugated copolymerscomprising novel electron-accepting unit: 4,4 ′-bis(alkyl)-[6,6 ′-
+bithieno[3,2- b]pyrrolylidene]-5,5 ′(4H,4′H)-dione, the so-
+called dithienoketopyrrole (DTKP) or thienoisoindigo(TIDG). This is an analog of an isoindigo (IDGO) unit,
+30−33
+where its arylenes are replaced by thiophene rings. Notably, this
+alternation brought about a stronger electron-accepting naturealong with the higher planarity than IDGO, a ﬀording
+extensively narrow bandgap (1.0 to 1.6 eV) in conjugationwith typical donor units. The hole mobility assessed by ﬁeld-
+eﬀect transistors (FETs) was on the order of 10
+−4to 10−3cm2
+V−1s−1,27reﬂecting the long-range translational motion of
+holes in the thin interfacial layer parallel to the substrate. Thegeometries of the device in FET and OPV are nearlyorthogonal with each other for the pathway of charge carriersin their active layers. The value of hole mobility derived fromthe face-on orientation of the materials suggests the lower limitof hole mobility in their bulk, demonstrating feasibility to use
+them in OPV.
+34−36
+In this context, we investigated OPV of donor −acceptor
+(push−pull) polymers of DTKP coupled in an alternating
+fashion with benzodithiophene (BDT), cyclopentadithiophene
+Received: March 22, 2013
+Revised: December 6, 2013
+Published: December 9, 2013Article
+pubs.acs.org/JPCC
+© 2013 American Chemical Society 26859 dx.doi.org/10.1021/jp4104728 |J. Phys. Chem. C 2013, 117, 26859 −26870
+(CPDT), and ﬂuorene (FLO), shown in Figure 1a. There is a
+delicate and complicated interplay of the p-type polymers and
+n-type fullerenes in terms of BHJ structure, mobility, and
+lifetime of charge carrier. To gain complementary informationon the e ﬀects of thermal annealing and p/n blend ratio, we
+performed the time-resolved microwave conductivity (TRMC)measurements
+37−39using monochromic light pulse from a
+nanosecond laser40−43or white-light pulse from a Xe ﬂash-
+lamp44as photoexcitation sources. The present technique
+allows for a speedy and robust evaluation of active layer withoutundesired in ﬂuences from electrode contact issues, impurities,
+and degradation of the materials themselves. Furthermore toshed light on the charge-carrier generation mechanism, we
+performed femtosecond transient absorption spectroscopy
+(TAS). The present paper focuses on the relationship amongthe device characterization, TRMC results, and TAS evaluation,in conjunction with active layer surface morphology and bulkstructures.
+2. RESULTS AND DISCUSSION
+2.1. Optical and Electrochemical Properties. The
+optical and electrochemical properties of DTKP-basedcopolymers, P1(BDT), P2(CPDT), and P3(FLO), were
+characterized by electronic absorption and photoelectron yieldspectroscopies (PYS).
+27Despite identical LUMO levels of
+these copolymers ( −3.8 eV), their HOMOs measured by the
+onset of PYS were varied as −4.9 eV for P1,−4.8 eV for P2,
+and−5.4 eV for P3,r eﬂecting the electron-de ﬁcient properties
+of their donor units. The bandgap energies estimated from theelectronic absorption band edges in the ﬁlm states were 1.1, 1.0,
+and 1.6 eV for P1,P2, and P3, respectively. The weight-
+averaged molecular weights of P1,P2, and P3are 87, 15, and
+24×10
+3g mol−1with the polydispersity indices of 5.8
+(bimodal), 1.7, and 2.3.
+Figure 1b shows the normalized electronic absorption spectra
+of the copolymer ﬁlms. Respective polymers have two
+absorption peaks in visible (400 −460 nm) and in near-infrared
+(740−950 nm). These copolymers represent the “push−pull ”eﬀect between the donor and the acceptor (DTKP) units,
+which can be con ﬁrmed by their red-shifted electronic
+absorption compared with those in the homopolymers of thedonor units with carbazole,45CPDT,46and FLO,47respectively.
+The near-infrared absorptions of P1andP2in the ﬁlm state
+were blue-shifted by ∼20 nm in comparison with that in
+chloroform solution (Figure S1 in the Supporting Information),and the relative absorption intensity to visible region wasreduced. In contrast, the electronic absorption spectrum in P3
+in the ﬁlm state is almost identical in the solution. These
+observations indicate that P1and P2form a strong intra-
+moleular charge transfer (ICT) state
+48between the donors and
+DTKP, while P3partially contains π-conjugation in addition to
+ICT character.27This is corroborated by the density functional
+theory calculations27and the presence of distinct vibronic
+feature in electronic absorption spectrum of P3, in contrast
+with its absence in P1andP2. The low-lying HOMO of FLO
+forms weak ICT with DTKP in comparison with the strongICT for BDT and CPDT.
+2.2. Characterization of BDT-DTKP Polymer (P1). Prior
+to OPV device fabrication, laser- ﬂash and Xe- ﬂash TRMC
+experiments were performed to examine the impacts of p/nblend ratio, choice of solvents, and thermal annealing. Figure 2a
+shows p/n blend ratio dependence of the product of
+photoconductivity maxima ( Δσ
+max) and half-lifetime ( τ1/2)i n
+the TRMC transients obtained upon exposure to 500 and 680
+nm nanosecond laser pulses (kinetic traces are displayed inFigure S2 in the Supporting Information). Bene ﬁtting from
+probing vibrational motion of charge carrier by gigahertzelectromagnetic wave, TRMC measurement provides a directobservation of local charge-carrier transport property in thematerials. The larger Δσ
+maxmeans the higher charge-carrier
+Figure 1. (a) Chemical structure of DTKP-based copolymers. R:
+ethylhexyl, R ′;n-octyl. (b) Normalized electronic absorption spectra of
+P1(red), P2(blue), and P3(green) ﬁlms. The values represent the
+peak wavelengths.
+Figure 2. TRMC results of P1:PCBM blend ﬁlms prepared by drop-
+casting CF:CB = 3:1 w/w solutions. (a) Δσmax×τ1/2of laser- ﬂash
+TRMC using 500 (green circles) and 680 nm (blue squares)nanosecond laser as an excitation (left axis) are plotted as a function
+of PCBM content. 100 wt % PCBM represents the pure PCBM. Δσ
+max
+of Xe- ﬂash TRMC using microsecond white light pulse are shown by
+red diamonds (right axis). (b) Thermal annealing e ﬀects on Δσmaxof
+the Xe- ﬂash TRMC. Closed circles, open squares, and closed triangles
+represent nonannealing and annealing at 120 and 160 °C for 10 min,
+respectively.The Journal of Physical Chemistry C Article
+dx.doi.org/10.1021/jp4104728 |J. Phys. Chem. C 2013, 117, 26859 −26870 26860
+mobility and charge-carrier density, while the longer τ1/2
+increases the probability of charge extraction before its
+deactivation, such as charge recombination and trapping.Therefore, the value of Δσ
+max×τ1/2is a good indicator for
+optimization of processing condition, which has been proved tocorrelate with PCE of P3HT: phenyl-C
+61-butyric acid methyl
+ester (PCBM) blends.43P1:PCBM blend ﬁlms were prepared
+by drop-casting from solutions in mixed solvent of chloroform(CF):chlorobenzene (CB) 3:1 in weight fraction (w/w) onto aquartz plate without bu ﬀer layer. The mixing ratio of CB at 25%
+is almost the upper limit of solubility for P1. We examined CF
+solution without CB as well, but it gave seven times lowerΔσ
+max×τ1/2than the CF:CB mixture. For more speci ﬁc
+evaluation of OPV, Xe- ﬂash TRMC experiments using a 10 μs
+width white light pulse (pseudo solar spectrum) from a Xe- ﬂash
+lamp were conducted, where Δσmaxincludes not only the yield
+and local mobility of charge carriers but also their lifetimeunder the lower photoirradiation density.44All of the curves in
+Figure 2a displayed a simple bell-shaped dependence on the p/n blend ratio, the maxima of which located at 60 −75 wt %
+PCBM ( P1:PCBM 1:1.5 to 1:3). The thermal annealing at 120
+and 160 °C for 10 min revealed suppression of the curves, as
+s h o w ni nF i g u r e2 ba n dF i g u r eS 3i nt h eS u p p o r t i n gInformation, indicative of the excessive phase separation orhomogeneous mixing in the BHJ network. Accordingly the bestPCE is expected at p/n 1:2 to 1:3 in P1:PCBM without thermal
+annealing.
+Table 1 summarizes the OPV performances of P1:PCBM
+processed with CF:CB 3:1 mixed solvent. The best PCE of
+0.87% ( J
+sc= 4.75 mA cm−2,Voc= 0.40, FF = 0.46) was obtained
+for a P1:PCBM 1:3 device without thermal annealing.
+P1:PCBM 1:1 and 1:2 blends resulted in the lower PCEs of
+0.17 to 0.44%, and PCEs of 1:1 devices were decreasedprogressively with an increase in annealing temperature (0.17%for nonannealing, 0.16% for 120 °C, and 0.06% for 160 °C).
+Pure CF solutions were also tested, but the CF:CB mixture stillgave nine times better PCE (PCE = 0.10%, p/n 1:3, no anneal).The trend found in these OPV devices is consistent with theTRMC results of Figure 2a,b, iterating its essential feasibility interms of speedy optimization and cross-checking throughoutthe device fabrication.
+2.3. Characterization of CPDT-DTKP Polymer (P2). The
+optoelectronic properties of P2:PCBM blends were inves-
+tigated in the same manner. Pure CB was adopted as a solvent
+because of enough high solubility of P2in CB without CF.
+Figure 3a plots the values of Δσ
+max×τ1/2(laser- ﬂash) or Δσmax
+(Xe-ﬂash) as a function of PCBM content, in which one
+maximum is observable at 60 −67 wt % ( P2:PCBM 1:1.5 to
+1:2); however, the Δσmax×τ1/2at PCBM = 0 wt % is about half
+of the maximum. This is in sharp contrast with P1, whichindicated a drastic enhancement of Δσ
+max×τ1/2with increasingPCBM fraction (Figure 2a). Although the values of Δσmax×
+τ1/2at PCBM = 0 wt % were almost the same for P1andP2,
+the maxima of their PCBM blends are one order superior forP1compared with P2. The moderated increase in P2is simply
+explained by tedious increase in photocarrier generation yieldupon the addition of PCBM because of the nearly constant τ
+1/2
+over the range (Figure S4 in the Supporting Information). The
+higher excitation density in TRMC measurement than that inOPV device characterization with 1 sun seems to be crucial tocontrol the recombination processes between photogeneratedelectrons and holes, giving considerable dependence in theconductivity signals in TRMC measurement with the transitionfrom linear −sublinear dependence on the excitation density.
+49
+However, these copolymers showed almost constant recombi-
+nation rate (Figure S4 in the Supporting Information), stronglysuggesting an unchanged relativity in the conductivity signalsfor the optimization of PCBM concentration. This is suggestiveof an ine ﬀective photocurrent generation in the P2and PCBM
+blend due to, for example, the exciton deactivation byintermolecular charge-transfer state,
+50,51photocurrent leak via
+prompt geminate charge recombination,51,52and deactivation
+of exciton before reaching donor:acceptor interface (details arediscussed later). The thermal annealing at 120 and 160 °C for
+10 min did not present a considerable change in the TRMCresults (Figure 3b and Figure S5 in the SupportingInformation). A weak saddle-like dependence is seen in Figure3b, where 120 °C annealing yielded the lowest Δσ
+max. These
+surveys predict that the best device performance is given at
+P2:PCBM 1:1.5 to 1:2, without thermal annealing or 160 °C
+annealing.
+Table 2 summarizes the OPV performance of P2:PCBM
+processed from CB solutions. The best PCE of 0.23% wasobtained for P2:PCBM 1:2 ( J
+sc= 1.37 mA cm−2,Voc= 0.30, FF
+= 0.55) and 1:1.5 ( Jsc= 1.23 mA cm−2,Voc= 0.31, FF =0.59)Table 1. OPV Performance of P1:PCBM
+p/n
+ratiosolvent
+(w/w) annealPCE
+(%)Voc
+(V)Jsc
+(mA cm−2)F F
+1:3 CF:CB 3:1 0.87 0.40 4.75 0.46
+1:2 CF:CB 3:1 0.44 0.38 3.36 0.35
+1:1 CF:CB 3:1 0.17 0.31 1.52 0.37
+1:1 CF:CB 3:1 120 °C 0.16 0.31 1.36 0.38
+1:1 CF:CB 3:1 160 °C 0.06 0.28 0.66 0.33
+1:3 CF 0.10 0.32 0.73 0.44
+Figure 3. TRMC results of P2:PCBM blend ﬁlms prepared by drop-
+casting CB solutions. (a) Δσmax×τ1/2of laser- ﬂash TRMC using 500
+(green circles) and 680 nm (blue squares) nanosecond laser as an
+excitation (left axis) are plotted as a function of PCBM content. 100
+wt % PCBM represents the pure PCBM. Δσmaxof Xe- ﬂash TRMC
+using microsecond white light pulse are shown by red diamonds (right
+axis). (b) Thermal annealing e ﬀects on Δσmaxof the Xe- ﬂash TRMC.
+Closed circles, open squares, and closed triangles represent non-annealing and annealing at 120 and 160 °C for 10 min, respectively.The Journal of Physical Chemistry C Article
+dx.doi.org/10.1021/jp4104728 |J. Phys. Chem. C 2013, 117, 26859 −26870 26861
+devices without thermal annealing. The annealing process at
+120 and 160 °C has a negative impact to some extent, resulting
+in PCE of 0.12 and 0.19%, respectively. Annealing at 160 °C
+was slightly better than at 120 °C, correlating to TRMC studies.
+P2:PCBM 1:1.5 devices demonstrated an almost similar trend
+(PCE = 0.23, 0.19, and 0.20% for nonannealing, 120, and 160°C, respectively), whereas the thermal annealing became less
+eﬀective. Changing of the p/n blend ratio at P2:PCBM = 1:1
+and 1:3 resulted in the decrease in OPV performances at 0.11
+and 0.16%, respectively. These device data are in good
+correspondence with TRMC results.
+2.4. Characterization of FLO −DTKP Polymer (P3). The
+transient photoconductivity maxima of P3:PCBM blends are
+shown in Figure 4a. In the present case, mixture solution ofCF:CB 1:1.5 w/w was used due to the low solubility of P3. Thehighest TRMC values were observed in the range from 67 to 75wt % PCBM ( P3:PCBM 1:2 to 1:3). Upon thermal annealing
+at 120 and 160 °C, the TRMC transient photoconductivity
+maxima curves were shifted downward, suggesting the decreasein PCE by thermal treatment (Figure 4b and Figure S6 in the
+Supporting Information).
+The OPV devices of P3:PCBM were fabricated by following
+the prescreening through TRMC measurement. The resultantdevice outputs are listed in Table 3. The best performance of
+1.42% ( J
+sc= 4.03 mA cm−2,Voc= 0.73, FF = 0.49) was found
+forP3:PCBM 1:2, which is superior to the other blends, 0.78%
+(P3:PCBM 1:1), 1.17% (1:1.5), and 0.71% (1:2.5). This is in a
+good agreement with the TRMC prediction. However, the
+eﬀect of thermal annealing is contrary to the device
+characterizations, where PCE was raised from 0.56% withoutannealing to 0.75% for 120 °C and 1.42% for 160 °C. The
+TRMC studies were performed on drop-casted thick ﬁlms (ca.
+1μm), while the thin active layer in an OPV device was formed
+by spin-coating. Thus we examined spin-coated P3:PCBM 1:3
+blend ﬁlm (ca. 100 nm) on a PEDOT:PSS layer by Xe- ﬂash
+TRMC; however, the same negative annealing e ﬀect was still
+observed (Figure 5a).
+To elucidate the long-range charge transport property, we
+measured hole mobilities ( μ
+h) of pristine P3ﬁlm by FET
+devices (Figure 5b). The best μhof 1.1 ×10−3cm2V−1s−1was
+obtained for 20 μm channel length ( L) without thermal
+annealing, as previously reported.27It underwent an abrupt
+decrease to 4.1 ×10−4cm2V−1s−1by widening Lto 50 μm.
+FET characteristics failed to appear anymore for L> 100 μm.
+In contrast, the annealed samples at 200 °C exhibited almost
+constant μhof∼5×10−4cm2V−1s−1irrespective of the
+channel length, indicating negligible contact resistance. (Trans-
+fer and output curves are provided in Figure S7 in the
+Supporting Information.)53The signi ﬁcant decrease in μhwith
+an elongation of Lfound for nonannealed ﬁlm suggests that
+intergrain connection is a predominant factor for the long-
+range charge carrier mobility. The intergrain connections ratherthan intragrain crystallinity were most likely facilitated by
+thermal annealing process. This is consistent with the fact that
+X-ray di ﬀraction pattern of pristine P3 ﬁlm did not change even
+after thermal annealing and P3:PCBM blends have apparent
+grain features in the atomic force microscope (AFM) images
+(vide infra). Therefore, the exceptional mismatch betweenTRMC and OPV e ﬃciency found in the annealing e ﬀect would
+be caused by the change in intergrain connection because
+TRMC is more sensitive to local mobility than the long-rangeone.
+2.5. Discussion through P1, P2, and P3. 2.5.1. V
+ocversus
+HOMO, Light Intensity Dependence on J sc, and EQE Spectra.
+To provide more insight into the device performances, wediscuss them with HOMO levels and TRMC results of P1,P2,
+andP3. Figure 6a shows a correlation between V
+ocof PCBM-
+blended BHJ solar cells and HOMO levels of P1−P3along
+with typical p-type polymers, P3HT,54−56poly[ N-9″-hepta-
+decanyl-2,7-carbazole- alt-5,5-(4 ′,7′-di-2-thienyl-2 ′,1′,3′-benzo-Table 2. OPV Performance of P2:PCBM
+p/n ratio solvent anneal PCE (%) Voc(V) Jsc(mA cm−2)F F
+1:2 CB 0.23 0.30 1.37 0.55
+1:2 CB 120 °C 0.12 0.32 1.07 0.49
+1:2 CB 160 °C 0.19 0.30 1.20 0.52
+1:1.5 CB 0.23 0.31 1.23 0.591:1.5 CB 120 °C 0.19 0.32 1.06 0.54
+1:1.5 CB 160 °C 0.20 0.32 1.13 0.55
+1:1 CB 0.11 0.32 0.73 0.47
+1:3 CB 0.16 0.31 0.99 0.53
+Figure 4. TRMC results of P3:PCBM blend ﬁlms prepared by drop-
+casting CF:CB = 1:1.5 w/w solutions. (a) Δσmax×τ1/2of laser- ﬂash
+TRMC using 500 (green circles) and 680 nm (blue squares)nanosecond laser as an excitation (left axis) are plotted as a function
+of PCBM content. 100 wt % PCBM represents the pure PCBM. Δσ
+max
+of Xe- ﬂash TRMC using microsecond white light pulse is shown by
+red diamonds (right axis). (b) Thermal annealing e ﬀects on Δσmaxof
+the Xe- ﬂash TRMC. Closed circles, open squares, and closed triangles
+represent nonannealing and annealing at 120 and 160 °C for 10 min,
+respectively.The Journal of Physical Chemistry C Article
+dx.doi.org/10.1021/jp4104728 |J. Phys. Chem. C 2013, 117, 26859 −26870 26862
+thiadiazole)] (PCDTBT),13poly[2,6-(4,4-bis-(2-ethylhexyl)-
+4H-cyclopenta[2,1- b;3,4- b′]dithiophene)- alt-4,7(2,1,3-benzo-
+thiadiazole)] (PCPDTBT),14,15and poly[4,8-bis-substituted-
+benzo[1,2- b:4,5-b ′]dithiophene-2,6-diyl- alt-4-substituted-
+thieno[3,4 b]thiophene-2,6-diyl] (PTB7).18−20These estab-
+lished and high-e ﬃcient polymers indicate a linear relationship
+between Vocand HOMO; it is well-documented that the
+maximum attainable Vois proportional to the energy di ﬀerence
+between HOMO of p-type material and LUMO of n-typematerial with an empirical o ﬀset energy (0.3 eV) required for
+exciton dissociation.21In contrast, the slope interpolated for
+P1−P3is steeper than that of the previously mentioned
+polymers, despite the fact that Vocis still proportional to
+HOMO levels. The Vocwas 0.61 V for PCPDTBT and 0.40 V
+forP1, although their HOMO levels are identical ( −4.9 eV).
+The extra 0.21 eV loss found in P1is partially assumed as a
+result of nongeminate recombination that is also relating to thedecrease in J
+scand FF.57,58This is supported by the fact that the
+device output of P1(Jsc= 4.75 mA cm−2, FF = 0.46) is much
+lower than the that of the highly e ﬃcient PCPDTBT ( Jsc=1 0−
+16 mA cm−2, FF = 0.43 −0.55). In addition, the laser- ﬂash
+TRMC transients of P1:PCBM blend exhibited a slightly
+shorter half-life time (ca. 0.2 μs, Figure S2 in the Supporting
+Information) than P3HT:PCBM (0.3 to 0.5 μs)43and
+PCPDTBT:PCBM (0.3 μs)44under the same photoexcitation
+density. The current density −voltage curves of the best OPV
+performances in Figure 6b are an intuitive representation of thisdiscussion on the loss. The photocurrent under the reverse bias(<0 V) is still increasing in P1, as evident from the low shunt
+resistance ( R
+sh, 0.38 k Ωcm2). Meanwhile, the increase in
+photocurrent of P3is moderate, accompanying by the higher
+FF (0.49) and Rsh(0.62 k Ωcm2).
+Figure 6c shows the light intensity dependence on Jscof the
+optimized devices. The solid lines are interpolated curvesexpressed by J
+sc=AIα, where Ais a constant, Iis a light
+intensity, and αis an exponent. A unity of αmeans a weaknongeminate recombination.59P1,P2, and P3indicate α=
+0.95, 1.0, and 0.96, respectively, and therefore nongeminaterecombination loss is negligible for P2.A t V=V
+max
+corresponding to the highest power generation point given
+by FF = ( JmaxVmax)/(JscVoc), the ﬁtting by Jmax=AIαresulted in
+αof 0.93 ( P1), 1.0 ( P2), and 0.95 ( P3), where P1andP3were
+further decreased by 0.02 and 0.01 despite the constant andunity αofP2(Figure S8 in the Supporting Information). This
+is suggestive of the involvement of nongeminate recombinationloss, in particular, for P1.
+The external quantum e ﬃciency (EQE) spectra of the
+optimized P1−P3:PCBM devices are shown in Figure 6d −f,Table 3. OPV Performance of P3:PCBM
+p/n ratio solvent (w/w) anneal PCE (%) Voc(V) Jsc(mA cm−2)F F
+1:1 CF:CB 1:1.5 0.57 0.74 2.52 0.30
+1:1 CF:CB 1:1.5 160 °C 0.78 0.75 2.53 0.41
+1:1.5 CF:CB 1:1.5 160 °C 1.17 0.74 3.02 0.52
+1:2 CF:CB 1:1.5 0.56 0.58 2.27 0.431:2 CF:CB 1:1.5 120 °C 0.75 0.69 2.71 0.40
+1:2 CF:CB 1:1.5 160 °C 1.42 0.73 4.03 0.49
+1:2.5 CF:CB 1:1.5 160 °C 0.71 0.73 2.18 0.45
+1:1 CF 3% v/v DIO 0.85 0.70 3.70 0.33
+Figure 5. (a) Thermal annealing e ﬀect on P3:PCBM 1:2 ﬁlm (ca. 100
+nm) spun-coat on PEDOT:PSS layer measured by Xe- ﬂash TRMC.
+(b) Channel length dependence of FET hole mobility of P3. The
+closed circles and open triangles correspond to nonannealed (NA) and
+annealed at 200 °C for 10 min samples, respectively.
+Figure 6. (a) Correlation of Vocwith HOMO levels of the polymers.
+(b)J−Vcurves of the best PCE of the respective polymers. P1(p/n=
+1:3, CF:CB = 3:1, without thermal annealing). P2(p/n = 1:1.5, CB,
+without thermal annealing). P3(p/n = 1:2, CF:CB = 1:1.5, with 160
+°C annealing). (c) Light intensity ( I) dependence on Jsc. The αis an
+exponent of Jsc=AIαﬁtting. (d −f) EQE spectra of the optimized
+devices (solid lines, left axis) superimposed by respective deviceabsorption spectra (dotted lines, right axis). Note that absorption of
+glass/ITO is subtracted but that of PEDOT:PSS is included.The Journal of Physical Chemistry C Article
+dx.doi.org/10.1021/jp4104728 |J. Phys. Chem. C 2013, 117, 26859 −26870 26863
+with the superimposition of their absorption spectra. It should
+be noted that EQE spectra of P1andP3match their electronic
+absorption spectra, while absorption of P2does not e ﬀectively
+contribute to the current generation. The calculated Jscfrom the
+EQE spectrum, JscEQE, is 5.03, 1.18, and 4.00 mA cm−2forP1,
+P2,a n d P3,w h e r e a s Jsc/JscEQEis 0.95, 1.08, and 1.01,
+respectively. P3shows the excellent correspondence between
+Jscand JscEQEwith only 1% di ﬀerence, indicating the precise
+evaluation of the device. The smallest Jsc/JscEQEof 0.95 found
+forP1implies that nongeminate recombination loss may be
+involved because JscEQEis reconstructed from the photo-
+response against respective low-power monochromated light.This is consistent with the previously mentioned light-powerdependence on J
+scand Jmax, and the slightly small slope in
+Figure 6c for P1than that in P3is also supportive of the loss in
+the case of the higher excitation density. The 8% higher Jscthan
+JscEQEobserved for P2is explained by the technical reason that
+the upper limit of our EQE measurement instrument is 1100nm and the photocurrent generation at longer wavelength isnot included in the J
+scEQEcalculation (Figure 6e).
+From the detailed device characterizations, nongeminate
+recombination is negligible for P2, but its contribution to the
+current loss is suggested in the case of P1. The Vocloss is
+relatively high for the DTKP-based polymers compared withthe highly e ﬃcient polymers ever reported. Importantly, the
+electronic absorption of P2polymer in the near-infrared region
+does not e ﬀectively generate photocurrent, the cause of which
+is discussed in the Section 2.5.3.
+2.5.2. Film Morphology and Orientation. Photogenerated
+charge transport in the active layer of BHJ structures is stronglydependent on its nanomorphology resulting from phasesegregation, and the presence of nonhomogeneous ultrathinskin layer was suggested to impact photoresponce of the OPVcsystem,
+60which could not be assessed by surface-topographic
+observation of AFM. The thin- ﬁlm and surface morphology of
+the active layers of P1−P3were examined by two-dimensional
+grazing-incidence X-ray di ﬀraction (2D-GIXRD) and AFM, as
+given Figure 7 and 8. 2D-GIXRD displays images of pristine
+P1,P2, and P3ﬁlms (left panel) and their blends with PCBM
+(right panel) prepared by device-optimized procedure. PristineP1ﬁlm highlights the face-on orientation with π−πstacking
+distance of 3.63 Å and interlamellar distance of 17.0 to 17.9 Å(Figure 7a), re ﬂecting the planar BDT unit and polymer
+backbone of P1.
+27P1:PCBM ﬁlm partially preserves the face-
+on orientation; however, the orientation was converted tobimodal (mixture of face-on and edge-on, Figure 7b). PristineP2ﬁlm shows a bimodal feature consisting of π−πstacking
+distance of 3.82 Å and interlamellar distance of 12.9 Å (Figure
+7c) with weaker di ﬀraction intensities than P1, coincident with
+the side-alkyl chains perpendicular to the CPDT plane thatprevents intermolecular stacking. Mixing with PCBM led toextinction of π−πstacking di ﬀraction peak and decrease in the
+magnitude of interlamellar di ﬀraction (Figure 7d). In contrast
+with P1andP2, a complete edge-on orientation was observed
+forP3with the ﬁrst and second di ﬀraction peaks corresponding
+to the interlamellar distance of 14.4 Å (Figure 7e). Thesituation was same for the PCBM blend, while the peak
+intensity was further decreased (Figure 7f). These polymer
+orientation properties are summarized in Table 4.
+The impact of thermal treatment was investigated by X-ray
+diﬀraction (XRD) for pristine P1,P2, and P3thick ﬁlms
+(Figure S9 in the Supporting Information). P1gave the most
+intense XRD peak at 2 θ= 5.1 °(dspacing of 17 Å),
+Figure 7. 2D-GIXRD images of the pristine polymers (left panel) and
+PCBM blend ﬁlms of the optimized condition (right panel). (a,b) P1,
+(c,d) P2, and (e,f) P3.
+Figure 8. AFM height images (2 ×2μm) of (a,b) P1:PCBM 1:3,
+(c,d) P2:PCBM 1:1.5, and (e,f) P3:PCBM 1:2. (a,c,e) No thermal
+annealing. (b,d,f) Thermal annealing at 160 °C for 10 min.The Journal of Physical Chemistry C Article
+dx.doi.org/10.1021/jp4104728 |J. Phys. Chem. C 2013, 117, 26859 −26870 26864
+corresponding to the intermolecular distance interdigitated by
+the side alkyl chains. The intensity was reduced by 30% upon
+thermal annealing at 160 °C, being in line with the TRMC and
+OPV results. P2andP3indicate weak peaks at 2 θ= 6.7 ( d=1 3
+Å) and 6.0 °(d= 15 Å), respectively. These interlamellar
+distances are consistent with those found in 2D-GIXRD(Figure 7). The thermal annealing did not give a signi ﬁcant
+change in the di ﬀraction spectra for P2andP3, in agreement
+with the TRMC results.
+The highest crystalline nature of P1is also dictated from
+AFM images. Figure 8 displays the AFM topological images ofP1:PCBM 1:3, P2:PCBM 1:1.5, and P3:PCBM 1:2 ﬁlms with
+and without thermal annealing at 160 °C. The corresponding
+phase images are shown in Figure S10 in the Supporting
+Information. P1exhibits the crystalline ﬁber-like structures,
+which become smaller and more miscible after thermalannealing. With respect to P2, no clear phase separation is
+seen regardless of thermal annealing, indicating the formationof BHJ structure at nanometer dimension. Spherical
+aggregations on the 100 nm scale appeared in P3, the size
+and shape of which did not change at all before and afterthermal annealing. It is striking to note that such an aggregationis exactly an inferior example of BHJ, but the highest PCE wasobtained for P3. This excessive phase separation in P3suggests
+the possibility of further improvement in PCE, and thus we
+examined the incorporation of solvent additive of 3% v/v 1,8-diiodeocatne (DIO)
+13−20into CF for P3:PCBM 1:1 device. A
+marginal improvement of PCE from 0.57 to 0.85% was found(Table 3), which is mainly due to the increase in J
+scfrom 2.52
+to 3.70 mA cm−2. The morphology was, however, still far from
+an ideal structure (Figure S11 in the Supporting Information).
+From the AFM and XRD studies, P1was found to possess
+high crystallinity with face-on orientation and nano ﬁber-like
+structure. P2is rather amorphous with bimodal orientation, but
+the BHJ network is likely the most optimized among the threepolymers. P3shows edge-on orientation and large domain
+structure, both of which are apparently disadvantageous for
+OPV performance.
+2.5.3. Transient Absorption Spectroscopy. To gain access
+to spectroscopic and kinetic information on exciton and chargecarriers, we conducted TAS
+61for the pristine and blend ﬁlms.
+The transient absorption (TA) spectra of pristine P1through
+P3ﬁlms upon excitation at 800 ( P1andP2) and 600 nm ( P3)
+are shown in Figure 9a −c. At the end-of-pulse, all of the
+polymers indicate the broad absorption spectra in the infraredregion and bleaching in their steady-state absorption areas.Both TA and bleaching have comparable time evolutions,
+clearly indicative of the existence of sole intermediate. By
+comparing with TA spectra of polymer:PCBM blends (videinfra) and observed short lifetime, we can safely ascribe thisspecies to polymer singlet exciton. Figure 9d presents thekinetic decays of singlet excitons of P1−P3at each absorption
+maximum. Multiexponential analysis gave the average lifetimesof 3.1 ( P1), 0.64 ( P2), and 20 ps ( P3) at room temperature
+(Table 5). In addition to the observed one-order smaller
+exciton lifetime of P3than that of typical conjugated polymers
+(a few hundredths of a picosecond),
+62it is noteworthy that the
+near-infrared absorbing polymers, P1andP2, show extremely
+short exciton lifetimes. The lifetime of the lowest bandgappolymer, P2, is competitive even with the time required for
+exciton di ﬀusion to the donor:acceptor interface.
+The time-evolution of TA spectra of the PCBM blends are
+shown in Figure 10a −c. The same excitation wavelengths with
+Figure 9 were used so that the polymer rather than PCBM is
+selectively excited. The TA spectra of P1andP2at 0 ps are
+identical to those observed in pristine polymers, readilyascribed to singlet exciton; however, the long-lifetimecomponents appears in the blend ﬁlms at >10 ps delay (Figure
+10d). By considering the short singlet lifetime that cannot allowconversion to triplet state and more than 100 −200 nm longer
+wavelength than PCBM radical anion ( λ
+max= 1020 nm, ε=6×Table 4. 2D-GIXRD Summary of P1, P2, and P3
+ﬁlm (p/n ratio) orientation π−πdistance (Å) interlamellar distance (Å)
+P1 face-on 3.63 17.0, 17.9
+P1:PCBM (1:3) bimodal 3.60 16.2, 17.6
+P2 bimodal 3.82 12.9
+P2:PCBM (1:1.5) bimodal (weak) 13.2
+P3 edge-on 14.4
+P3:PCBM (1:2) edge-on (weak) 14.8
+Figure 9. TA spectra of (a) pristine P1,λex= 800 nm; (b) pristine P2,
+λex= 800 nm; and (c) pristine P3,λex= 600 nm. The laser power was
+5μJc m−2pulse−1. The delay times are 0, 1, 10, 100, and 1000 ps
+corresponding from the dark to bright colors. The inset shows the TA
+at 3 ns (bold line). (d) Decay pro ﬁles at the TA maxima of P1(1200
+nm), P2(1300 nm), and P3(1250 nm). They are ascribed to polymer
+singlet exciton.
+Table 5. Lifetime Analysis of Polymer Singlet Exciton
+polymer A1(%) τ1(ps) A2(%) τ2(ps) τave(ps)
+P1 73 1.0 27 8.6 3.1
+P2 100 0.64 0.64P3 55 3.3 45 40 20The Journal of Physical Chemistry C Article
+dx.doi.org/10.1021/jp4104728 |J. Phys. Chem. C 2013, 117, 26859 −26870 26865
+103dm3mol−1cm−1),63we assigned the l ong-lifetime
+absorption to the polymer radical cation. This assignment isin accordance with the increase in TA intensity upon theaddition of PCBM. With respect to P3:PCBM, it contains both
+singlet exciton at 1250 nm and radical cation at 1000 nm evenat 0 ps (Figure 10c), indicating the prompt charge separationwithin the instrument response time. A pronounced spectrumchange from singlet at 1250 nm to radical cation at 1000 nm isclearly observed with the time evolution, iterating chargeseparation from polymer singlet exciton. It is noteworthy thatthe kinetic traces of radical cations (polarons) on P1:PCBM
+and P2:PCBM are overlapped with each other as well as
+identical lifetimes of the charge carriers observed for bothP1:PCBM and P2:PCBM in TRMC measurements. The only
+the di ﬀerences in these systems are the rather shorter lifetimes
+in excitons on P2, as con ﬁrmed in TAS for pristine state, and
+this is the case giving the negligible contribution of the excitonsonP2to the EQE spectrum of P2:PCBM (Figure 6e).
+Figure 11a −c exhibits TAS results using a 400 nm laser that
+excites both polymer and PCBM. The spectral feature andtime-evolution of P3:PCBM are almost identical to those
+induced by exposure at 600 nm (Figure 10c), indicating normalcharge separation from both P3and PCBM singlet excitons.
+The TA spectra of P1:PCBM and P2:PCBM (Figure 11a,b) at
+0 ps are basically similar to the 800 nm excitation (Figure10a,b), and those at 3 ns delay are perfectly identical to the
+radical cations of the polymers (Figure 10a −c). The normalized
+kinetics of polymer:PCBM within 10 ps are presented in Figure11d. The fraction of the fast decay (<2 ps, polymer singletexciton) relative to the tailing component (polymer radicalcation) is reduced because excitation at 400 nm produces bothpolymer and PCBM singlet excitons, which decreases the initialyield of polymer singlet exciton.Notably, rising kinetics from 100 ps to 1 ns were found for
+the 400 nm excitation of P1:PCBM and P2:PCBM (Figure
+12a), which was not observed for the selective polymer
+excitation (Figure 12b). An exponential analysis revealed the
+rise time of 880 and 460 ps for P1andP2, respectively. These
+are reasonable values for the delayed charge formation fromPCBM singlet exciton (the lifetime was reported to be ca. 1ns)
+64,65expressed by
+*+ → +− +PCBM polymer PCBM polymer1(1)
+The faster rise time of P2than P1is presumably due to its
+more homogeneous p/n mixing (Figure 8) that facilitates
+eﬃcient di ﬀusion of PCBM exciton to the p/n interface. The
+charge separation from PCBM singlet exciton is relevant to thephotocurrent generation of the EQE spectra at the PCBMabsorption. This infers that enhancing exciton di ﬀusion length
+and charge-separation e ﬃciency in PCBM domains can
+improve the photocurrent generation e ﬃciency despite the
+Figure 10. TA spectra of (a) P1:PCBM (p/n 1:3), λex= 800 nm, (b)
+P2:PCBM (p/n 1:1.5), λex= 800 nm, and (c) P3:PCBM (p/n 1:2), λex
+= 600 nm. The laser power was 10 μJc m−2pulse−1forP1andP2and
+5μJc m−2pulse−1forP3. The delay times are 0, 1, 10, 100, and 1000
+ps corresponding from the dark to bright colors. The inset shows the
+TA at 3 ns (bold line). (d) Decay pro ﬁles at the TA maxima of P1
+(1200 nm), P2(1300 nm), and P3(1000 nm). They are ascribed to
+polymer singlet exciton (fast decay) and polymer radical cation (longtail).
+Figure 11. TA spectra of (a) P1:PCBM (p/n 1:3), (b) P2:PCBM (p/
+n 1:1.5), and (c) P3:PCBM (p/n 1:2). The λexis 400 nm for all ﬁlms.
+The laser power was 30 μJc m−2pulse−1forP1andP2and 5 μJc m−2
+pulse−1forP3. The delay times are 0, 1, 10, 100, and 1000 ps
+corresponding from the dark to bright colors. The inset shows the TA
+at 3 ns (bold line). (d) Decay pro ﬁles at the TA maxima of P1(1200
+nm), P2(1250 nm), and P3(1000 nm). They are ascribed to polymer
+singlet exciton (fast decay) and polymer radical cation (long tail).
+Figure 12. Normalized kinetics of P1:PCBM (p/n 1:3), P2:PCBM
+(p/n 1:1.5), and P3:PCBM (p/n 1:2) at each absorption maximum.
+(See Figures 10 and 11.) (a) λex= 400 nm and (b) λex= 800 nm for P1
+andP2, 600 nm for P3.The Journal of Physical Chemistry C Article
+dx.doi.org/10.1021/jp4104728 |J. Phys. Chem. C 2013, 117, 26859 −26870 26866
+excessively shortened singlet exciton lifetime of the low
+bandgap polymers.
+In wrapping up Section 2.5, P1demonstrated a highly
+crystalline nature and face-on orientation, giving the highestTRMC signal and J
+sc(4.75 mA cm−2); however, nongeminate
+recombination is supposed to deteriorate Jscand FF (0.46), as
+inferred from light-intensity dependence. This is underlined bythe fact that the boundaries among the crystalline ﬁbers
+impaired the FET hole mobility (0.34 ×10
+−3cm2V−1s−1). The
+bandgap of P2is excessively narrowed to 1.0 eV along with
+shallow HOMO level. TRMC signal was the lowest even in thepresence of high amount of PCBM due to the short singletexciton lifetime (0.64 ps) revealed by TAS, which iscompetitive with charge separation. These properties andoptical window in the visible region led to the lowest V
+oc(0.30
+V) and Jsc(1.37 mA cm−2) despite a relatively high FF (0.55 to
+0.59) and FET hole mobility (5.3 ×10−3cm2V−1s−1).
+Although P3possesses appropriate HOMO −LUMO levels and
+moderate FET hole mobility (1.1 ×10−3cm2V−1s−1), satis ﬁed
+OPV e ﬃciency has not been achieved due to the inferior BHJ
+network and edge-on orientation. An emphasis is given to thefact that LUMO levels of P1−P3are almost constant at −3.8
+eV regardless of the coupled donor units, which is close to theLUMO of ideal polymer ( −3.9 eV) and indicative of the bene ﬁt
+of DTKP. We believe that an appropriate selection of donorunits and solubilizing side chains, which concurrently ensurethe deep HOMO and optimized BHJ network, could enhancethe OPV performance of DTKP-based copolymers.
+3. CONCLUSIONS
+OPV devices were characterized with low-band gap polymersbearing a novel electron accepting moiety, DTKP. Theoptoelectronic properties of blend ﬁlms of P1(DTKP-BDT),
+P2(DTKP-CPDT), and P3(DTKP-FLO) with PCBM were
+investigated by laser and Xe- ﬂash TRMC, which served
+eﬀectively as a prescreening and cross-checking of p/n blend
+ratio, thermal annealing, and solvent choice. The maximizedPCEs of P1,P2, and P3were 0.87, 0.23, and 1.42% at p/n 1:2
+to 1:3, respectively. The highest J
+scwas obtained for P1,
+concomitant with the largest TRMC signal by virtue of face-onorientation and high crystallinity. Rather amorphous-like P2
+had a moderate mixing with PCBM, the highest FET mobility,and the superior FF; however, TRMC and OPV revealed theworst. Along with the lowest V
+oc, the primary cause is the
+extremely short singlet lifetime of the polymer (0.64 ps), whichsuppresses the EQE at the polymer absorption. Interestingly,delayed charge formation from PCBM singlet exciton wasobserved in the TAS studies of P1andP2at 400 nm excitation.
+P3presented balanced J
+sc,Voc, and FF and consequently the
+highest PCE. However, a large phase separation was observedand not fully mitigated by thermal annealing and solventadditive. Despite the unsatis ﬁed PCEs of the novel DTKP-
+based polymers, their LUMO levels are ﬁxed at around −3.8
+eV, which is only 0.1 eV above from the ideal OPV polymer.
+Engineering alkyl side chain or replacing the coupled donorunit could improve the PCE. Thus we anticipate furtherevolution of the DTKP families by rational the design ofcounter donor and solubilizing groups. Importantly, weelucidated that singlet exciton lifetimes of the polymers weresigniﬁcantly short, which might be intimately related to their
+near-infrared absorbing properties and must be considered intheir photocurrent-generation mechanisms.4. EXPERIMENTAL SECTION
+General. Steady-state photoabsorption spectroscopy was
+performed using a Jasco V-570 UV −vis spectrophotometer.
+Molecular weights of polymers were determined using the gelpermeation chromatography (GPC) method with polystyrene
+standards. GPC analysis was p e r f o r m e dw i t hp o l y m e r /
+tetrahydrofuran (THF) (HPLC grade) solution at a ﬂow rate
+of 1 cm
+3min−1at 40 °C on a Hitachi L-2130, L-2455, L-2530
+chromatography instrument with Shodex KF-804L/KF-805L
+(Shodex, Japan) connected to a refractive index detector. PYS
+experiments were carried out by a RIKEN Keiki model AC-2.XRD measurements were done on a Rigaku RINT ultra
+X18SAXS-IP (Cu K α: 1.5418 Å). GIXD experiments were
+conducted at the SPring-8 on the beamline BL19B2 using 12.39keV ( λ= 1 Å) X-ray. The GIXD patterns were recorded with a
+2-D image detector (Pilatus 100K).
+66AFM observations were
+performed by a Seiko Instruments model Nanocute OP and
+Nanonavi II.
+Materials. The polymers were synthesized according to our
+previous reports.27PCBM and solvents were purchased from
+Frontier Carbon and Kishida Chemical, respectively, and usedas received.
+Time-Resolved Microwave Conductivity. A resonance
+cavity was used to obtain a high degree of sensitivity in the
+conductivity measurement. The resonance frequency and
+microwave power were set at ca. 9.1 GHz and 3 mW,respectively, so that the electric ﬁeld of the microwave was
+suﬃciently small to not disturb the motion of charge carriers.
+Nanosecond laser pulse at 500 and 680 nm from an optical
+parametric oscillator (Continuum, Panther) seeded by third-harmonic generation (THG; 355 nm) of a Nd:YAG laser
+(Continuum, Surelite II, 5 −8 ns pulse duration, 10 Hz) or
+microsecond white-light pulse from a Xe ﬂash lamp was used as
+an excitation source. The photoconductivity Δσwas obtained
+byΔP
+r/(APr), where ΔPr,A, and Prare the transient power
+change of re ﬂected microwave from a cavity, the sensitivity
+factor, and the re ﬂected microwave power, respectively. The
+nanosecond laser intensities at 500 and 680 nm were set at 2.5
+mJ cm−2pulse−1((6.4 and 8.7) ×1015photons cm−2pulse−1),
+respectively. The power of the white-light pulse was 0.3 mJcm
+−2pulse−1. The samples were drop-casted on a quartz plate
+from solutions of polymer and PCBM and dried in a vacuum
+oven. After the preparation of thin ﬁlms, the ﬁlms were
+thermally annealed on a hot plate. The TRMC experimentswere performed under an ambient condition at room
+temperature.
+Organic Photovoltaic Cell. A PEDOT:PSS layer was cast
+onto the cleaned ITO layer by spin-coating after passing
+through a 0.45 μmﬁlter. The substrate was annealed on a hot
+plate at 120 °C for 10 min. After the substrate was annealed on
+a hot plate at 180 °C for 10 min, an active layer was cast on top
+of the PEDOT:PSS bu ﬀer layer in a nitrogen glovebox by spin-
+coating after passing through a 0.2 μmﬁlter. The thickness was
+∼100 nm. A cathode consisting of 10 nm Ca and 100 nm Al
+layers was sequentially deposited through a shadow mask on
+top of the active layers by thermal evaporation in a vacuumchamber. The resulting device con ﬁguration was ITO (120 −
+160 nm)/PEDOT:PSS (45 −60 nm)/active layer (ca. 100 nm)/
+Ca (10 nm)/Al (100 nm) with an active area of 7.1 mm
+2.
+Current −voltage ( J−V) curves were measured using a source-
+measure unit (ADCMT, 6241A) under AM 1.5 G solar
+illumination at 100 mW cm−2(1 sun, monitored by a calibratedThe Journal of Physical Chemistry C Article
+dx.doi.org/10.1021/jp4104728 |J. Phys. Chem. C 2013, 117, 26859 −26870 26867
+standard cell, Bunko Keiki SM-250KD) from a 300 W solar
+simulator (SAN-EI, XES-301S). The EQE spectra weremeasured by a Bunko Keiki model BS-520BK equipped witha Keithley model 2401 source meter. The monochromated lightpower was calibrated by a silicon photovoltaic cell, Bunko Keikimodel S1337-1010BQ.
+Field-E ﬀect Transistor. FETs were fabricated in a top-
+contact con ﬁguration on a heavily n-doped Si wafer with 200
+nm thermally grown SiO
+2. (The capacitance per unit area of the
+gate dielectric layer is Ci= 17.3 nF cm−2.) The substrate surface
+was treated with piranha solution for 10 min and subjected tocleaning using ultrasonication in deionized water (twice) andisopropanol (twice). The cleaned substrates were dried thentreated with UV/ozone for 20 min. Thin ﬁlms of the copolymer
+were spin-coated on the treated substrates from chloroform
+solution. On top of the organic ﬁlm,∼50 nm thick gold was
+deposited as source and drain contacts through a shadow mask.The channel width ( W) of drain and source was 3 mm.
+Characteristics of the FET devices were measured in a vacuumchamber at room temperature with a Keithley 4200-SCSsemiconductor analyzer system.
+Transient Absorption Spectroscopy. The pump-and-
+probe femtosecond transient absorption spectroscopy systemconsisted of a transient absorption spectrometer (UltrafastSystems, Helios) and a regenerative ampli ﬁed Ti:sapphire laser
+(Spectra-Physics, Hurricane). The ampli ﬁed Ti:sapphire laser
+provided 800 nm fundamental pulses at a repetition rate of 1kHz with an energy of 0.8 mJ and a pulse width of 100 fs(fwhm), which were split into two optical beams with a beamsplitter to generate pump-and-probe pulses. One fundamentalbeam was converted into pump pulses at 400 nm with asecond-harmonic generator (Spectra-Physics, TP-F) or pumppulses at other wavelengths with an ultrafast optical parametricampli ﬁer (Spectra-Physics, TOPAS). The other fundamental
+beam was converted into white-light continuum pulsesemployed as probe pulses in the wavelength region from 400to 1700 nm. The details of the system have been reported inthe literature.
+61
+■ASSOCIATED CONTENT
+*SSupporting Information
+Electronic absorption spectra in chloroform, kinetic traces ofTRMC photoconductivity, thermal annealing e ﬀects on Δσ
+max
+×τ1/2at 120 and 160 °C measured by laser- ﬂash TRMC
+excited at 500 and 600 nm, half-lifetimes of P1,P2, and P3
+blends with PCBM assessed by laser- ﬂash TRMC at 500 nm
+excitation, FET curves, light intensity dependence on Jmax, XRD
+proﬁle for annealed/nonannealed ﬁlms, and AFM phase
+images. This material is available free of charge via the Internetat http://pubs.acs.org.
+■AUTHOR INFORMATION
+Corresponding Author
+*E-mail: saeki@chem.eng.osaka-u.ac.jp (A.S.), seki@chem.eng.
+osaka-u.ac.jp (S.S.).
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+This work was supported by Photoelectric Conversion
+Research Team at RIKEN directed by Prof. Takuzo Aida, thePrecursory Research for Embryonic Science and Technology(PRESTO) program of the Japan Science and Technology
+Agency (JST), the Japan Society for the Promotion of Science(JSPS) Funding Program for Next-Generation World-LeadingResearches (NEXT Program), and a KAKENHI grant from theMinistry of Education, Culture, Sports, Science and Technol-ogy (MEXT) of Japan. We thank Dr. Tomoyuki Koganezawa atJapan Synchrotron Radiation Research Institute, Japan and Dr.Itaru Osaka at RIKEN, Japan for the 2D-GIXRD experiments(Proposal No. 2013A1634). We thank Prof. Toshiyuki Kidaand Prof. Mitsuru Akashi for the use of XRD instrument.
+■REFERENCES
+(1) Hardin, B. E.; Snaith, H. J.; McGehee, M. D. The Renaissance of
+Dye-Sensitized Solar Cells. Nat. Photonics 2012 ,6, 162−169.
+(2) Li, G.; Zhu, R.; Yang, Y. Polymer Solar Cells. Nat. Photonics 2012 ,
+6, 153−161.
+(3) Mishra, A.; Ba ̈uerle, P. Small Molecule Organic Semiconductors
+on the Move: Promises for Future Solar Energy Technology. Angew.
+Chem., Int. Ed. 2012 ,51, 2020 −2067.
+(4) Son, H. J.; Carsten, B.; Jung, I. H.; Yu, L. Overcoming Efficiency
+Challenges in Organic Solar Ce lls: Rational Dave Conjugated
+Polymers. Energy Environ. Sci. 2012 ,5, 8158 −8170.
+(5) Credgington, D.; Durrant, J. R. Insights from Transient
+Optoelectronic Analyses on the Open-Circuit Voltage of Organic
+Solar Cells. J. Phys. Chem. Lett. 2012 ,3, 1465 −1478.
+(6) Babu, S. S.; Prasanthkumar, S.; Ajayaghosh, A. Self-Assembled
+Gelators for Organic Electronics. Angew. Chem., Int. Ed. 2012 ,51,
+1766−1776.
+(7) Gendron, D.; Leclerc, M. New Conjugated Polymers for Plastic
+Solar Cells. Energy Environ. Sci. 2011 ,4, 1225 −1237.
+(8) Beaujuge, P. M.; Fre ́chet, J. M. J. Molecular Design and Ordering
+Effects in π-Functional Materials for Transistor and Solar Cell
+Applications. J. Am. Chem. Soc. 2011 ,133, 20009 −20029.
+(9) Liang, Y.; Yu, L. A New Class of Semiconducting Polymers for
+Bulk Heterojunction Solar Cells with Exceptionally High Performance.
+Acc. Chem. Res. 2010 ,43, 1227 −1236.
+(10) Kim, D. H.; Ayzner, A. L.; Appleton, A. L.; Schmidt, K.; Mei, J.;
+Toney, M. F.; Bao, Z. Comparison of the Photovoltaic Characteristicsand Nanostructure of Fullerenes Blended with Conjugated Polymers
+with Siloxane-Terminated and Branched Aliphatic Side Chains. Chem.
+Mater. 2013 ,25, 431
+−440.
+(11) Yamamoto, N. A.D.; Lavery, L. L.; Nowacki, B. F.; Grova, I. R.;
+Whiting, G. L.; Krusor, B.; de Azevedo, E. R.; Akcelrud, L.; Arias, A.C.; Roman, L. S. Synthesis and Solar Cell Application of New
+Alternating Donor-Acceptor Copolymers Based on Variable Units of
+Fluorene, Thiophene, and Phenylene. J. Phys. Chem. C 2012 ,116,
+18641 −18648.
+(12) Liu, B.; Chen, X.; Zou, Y.; Xiao, L.; Xu, X.; He, Y.; Li, L.; Li., Y.
+Benzo[1,2- b:4,5-b′]difuran-Based Donor-Acceptor Copolymers for
+Polymer Solar Cells. Macromolecules 2012 ,45, 6898 −6905.
+(13) He, Z.; Zhong, C.; Huang, X.; Wong, W.-Y.; Wu, H.; Chen, L.;
+Su, S.; Cao, Y. Simultaneous Enhancement of Open-Circuit Voltage,
+Short Circuit Current Density, and Fill Factor in Polymer Solar Cells.
+Adv. Mater. 2011 ,23, 4636 −4643.
+(14) Lee, J. K.; Ma, W. L.; Brabec, C. J.; Yuen, J.; Moon, J. S.; Kim, J.
+Y.; Lee, K.; Bazan, G. C.; Heeger, A. J. Processing Additives forImproved Efficiency from Bulk Heterojunction Solar Cells. J. Am.
+Chem. Soc. 2008 ,130, 3619 −3623.
+(15) Peet, J.; Kim, J. Y.; Coates, N. E.; Ma, W. L.; Moses, D.; Heeger,
+A. J.; Bazan, G. C. Efficiency Enhancement in Low-Bandgap Polymer
+Solar Cells by Processing with Alkane Dithiols. Nat. Mater. 2007 ,6,
+497−500.
+(16) Piliego, C.; Holcombe, T. W.; Douglas, J. D.; Woo, C. H.;
+Beaujuge, P. M.; Fre ́chet, J. M. J. Synthetic Control of Structural Order
+in N-Alkylthieno[3,4- c]pyrrole-4,6-dione-Based Polymers for Efficient
+Solar Cells. J. Am. Chem. Soc. 2010 ,132, 7595 −7597.
+(17) Zhang, Y.; Hau, S. K.; Yip, H.-L.; Sun, Y.; Acton, O.; Jen, A. K.-
+Y. Efficient Polymer Solar Cells Based on the Copolymers ofThe Journal of Physical Chemistry C Article
+dx.doi.org/10.1021/jp4104728 |J. Phys. Chem. C 2013, 117, 26859 −26870 26868
+Benzodithiophene and Thienopyrroledione. Chem. Mater. 2010 ,22,
+2696−2698.
+(18) Liang, Y.; Xu, Z.; Xia, J.; Tsai, S.-T.; Wu, Y.; Li, G.; Ray, C.; Yu,
+L. For the Bright Future-Bulk Heterojunction Polymer Solar Cells
+with Power Conversion Efficiency of 7.4%. Adv. Mater. 2010 ,22,
+E135−E138.
+(19) Chen, H. −Y.; Hou, J.; Zhang, S.; Liang, Y.; Yang, G.; Yang, Y.;
+Yu, L.; Wu, Y.; Li, G. Polymer Solar Cells with Enhanced Open-Circuit
+Voltage and Efficiency. Nat. Photonics 2009 ,3, 649−653.
+(20) Chen, W.; Xu, T.; He, F.; Wang, W.; Wang, C.; Strzalka, J.; Liu,
+Y.; Wen, J.; Miller, D. J.; Chen, J.; Hong, K.; Yu, L.; Darling, S. B.
+Hierarchical Nanomorphologies Promote Exciton Dissociation in
+Polymer/Fulluerene Bulk Heterojunction Solar Cells. Nano Lett. 2011 ,
+11, 3707 −3713.
+(21) Scharber, M. C.; Mu ̈hlbacher, D.; Koppe, M.; Denk, P.;
+Waldauf, C.; Heeger, A. J.; Brabec, C. J. Design Rules for Donors in
+Bulk-Heterojunction Solar Cells-Towards 10% Energy-Conversion
+Efficiency. Adv. Mater. 2006 ,18, 789−794.
+(22) Zhou, E.; Wei, Q.; Yamanaka, S.; Zhang, Y.; Tajima, K.; Yang,
+C . ;H a s h i m o t o ,K .D i k e t o p y r r o l opyrrole-Based Semiconducting
+Polymer for Photovoltaic Devi ce with Photocurrent Response
+Wavelengths up to 1.1 μm.Macromolecules 2010 ,43, 821−826.
+(23) Dou, L.; You, J.; Yang, J.; Chen, C. C.; He, Y.; Murase, S.;
+Moriarty, T.; Emery, K.; Li, G.; Yang, Y. Tandem Polymer Solar Cells
+Featuring a Spectrally Matched Low-Bandgap Polymer. Nat. Photonics
+2012 ,6, 180−185.
+(24) Gevaerts, V. S.; Furlan, A.; Wienk, M. M.; Turbiez, M.; Janssen,
+R. A. J. Solution Processed Polymer Tandem Solar Cell Using Efficient
+Small and Wide Bandgap Polymer:Fullerene Blends. Adv. Mater. 2012 ,
+24, 2130 −2134.
+(25) Dou, L.; Gao, J.; Richard, E.; You, J.; Chen, C.-C.; Cha, K. C.;
+He, Y.; Li, G.; Yang, Y. Systematic Investigation of Benzodithiophene-
+and Diketopyrrolopyrrole-Based Low-Bandgap Polymers Designed for
+Single Junction and Tandem Polymer Solar Cells. J. Am. Chem. Soc.
+2012 ,134, 10071 −10079.
+(26) Chou, C.-H.; Kwan, W. L.; Hong, Z.; Chen, L. M.; Yang, Y. A
+Metal-Oxide Interconnection Layer for Polymer Tandem Solar Cells
+with an Inverted Architecture. Adv. Mater. 2011 ,23, 1282 −1286.
+(27) Koizumi, Y.; Ide, M.; Saeki, A.; Vijayakumar, C.; Balan, B.;
+Kawamoto, M.; Seki, S. Thienoisoindigo-Based Low-Band Gap
+Polymers for Organic Electronic Devices. Polym. Chem. 2013 ,4,
+484−494.
+(28) Ashraf, R. S.; Kronemeijer, A. J.; James, D. I.; Sirringhaus, H.;
+McCulloch, I. A New Thiophene Substituted Isoindigo Based
+Copolymer for High Performance Ambipolar Transistors. Chem.
+Commun. 2012 ,48, 3939 −3941.
+(29) Van Pruissen, G. W. P.; Gholamrezaie, F.; Wienk, M. M.;
+Janssen, R. A. J. Synthesis and Properties of Small Band Gap
+Thienoisoindigo Based Conjugated Polymers. J. Mater. Chem. 2012 ,
+22, 20387 −20393.
+(30) Ma, Z.; Wang, E.; Jarvid, M. E.; Henriksson, P.; Ingana ̈s, O.;
+Zhang, F.; Andersson, M. R. Synthesis and Characterization of
+Benzodithiophene-Isoindigo Polymers for Solar Cells. J. Mater. Chem.
+2012 ,22, 2306 −2314.
+(31) Stalder, R.; Grand, C.; Subbiah, J.; So, F.; Reynolds, J. R. An
+Isoindigo and Dithieno[3,2-b:2 ′3′-d]silole Copolymer for Polymer
+Solar Cells. Polym. Chem. 2012 ,3,8 9−92.
+(32) Wang, E.; Ma, Z.; Zhang, Z.; Vandewal, K.; Henriksson, P.;
+Inganäs, O.; Zhang, F.; Andersson, M. R. An Easily Accessible
+Isoindigo-Based Polymer for High-Performance Polymer Solar Cells. J.
+Am. Chem. Soc. 2011 ,133, 14244 −14247.
+(33) Zhang, G.; Fu, Y.; Xie, Z.; Zhang, Q. Synthesis and Photovoltaic
+Properties of New Low Bandgap Isoindigo-Based Conjugated
+Polymers. Macromolecules 2011 ,44, 1414 −1420.
+(34) Ide, M.; Koizumi, Y.; Saeki, A.; Seki, S. Ambipolar Low-bandgap
+Copolymers Consisting of Dithienoketopyrrole for All-Polymer Solar
+Cells. J. Photopolym. Sci. Technol. 2013 ,26, 217−221.
+(35) Chen, M. S.; Niskala, J. R.; Unruh, D. A.; Chu, C. K.; Lee, O. P.;
+Fréchet, J. M. J. Control of Polymer-Packing Orientation in ThinFilms through Synthetic Tailoring of Backbone Coplanarity. Chem.
+Mater. 2013 ,25, 4088 −4096.
+(36) Karakawa, M.; Aso, Y. Near-Infrared Photovoltaic Performance
+of Conjugated Polymers Containing Thienoisoindigo Acceptor Units.Macromol. Chem. Phys. 2013 ,214, 2388 −2397.
+(37) Saeki, A.; Koizumi, Y.; Aida, T.; Seki, S. Comprehensive
+Approach to Intrinsic Charge Carrier Mobility in Conjugated OrganicMolecules, Macromolecules, and Supramolecular Architectures. Acc.
+Chem. Res. 2012 ,45, 1193 −1202.
+(38) Grozema, F. C.; Siebbeles, L. D. A. Charge Mobilities in
+Conjugated Polymers Measured by Pulse Radiolysis Time-Resolved
+Microwave Conductivity: From Single Chains to Solids. J. Phys. Chem.
+Lett. 2011 ,2, 2951 −2958.
+(39) Savenije, T. J.; Kroeze, J. E.; Yang, X.; Loos, J. The Effect of
+Thermal Treatment on the Morphology and Charge Carrier Dynamics
+in a Polythiophene-Fullerene Bulk Heterojunction. Adv. Funct. Mater.
+2005 ,15, 1260 −1266.
+(40) Nardes, A. M.; Ferguson, A. J.; Whitaker, J. B.; Larson, B. W.;
+Larsen, R. E.; Maturova ́, K.; Graf, P. A.; Boltalina, O. V.; Strauss, S. H.;
+Kopidakis, N. Beyond PCBM: Understanding the Photovoltaic
+Performance of Blends of Indene-C
+60Multiadducts with Poly(3-
+hexylthiophene). Adv. Funct. Mater. 2012 ,22, 4115 −4127.
+(41) Zhang, W.; Jin, W.; Fukushima, T.; Saeki, A.; Seki, S.; Aida, T.
+Supramolecular Linear Heterojunction Composed of Graphite-LikeSemiconducting Nanotubular Segments. Science 2011 ,334, 340−343.
+(42) Ferguson, A. J.; Kopidakis, N.; Shaheen, S. E.; Rumbles, G. Dark
+Carriers, Trapping, and Activation Control of Carrier Recombinationin Neat P3HT and P3HT:PCBM. J. Phys. Chem. C 2011 ,115, 23134 −
+23148.
+(43) Saeki, A.; Tsuji, M.; Seki, S. Direct Evaluation of Intrinsic
+Optoelectronic Performance of Organic Photovoltaic Cells withMinimizing Impurity and Degradation Effects. Adv. Energy Mater.
+2011 ,1, 661−669.
+(44) Saeki, A.; Yoshikawa, S.; Tsuji, M.; Koizumi, Y.; Ide, M.;
+Vijayakumar, C.; Seki, S. A Versatile Approach to Organic Photo-
+voltaics Evaluation Using White Light Pulse and MicrowaveConductivity. J. Am. Chem. Soc. 2012 ,134, 19035 −19042.
+(45) Yasutani, Y.; Honsho, Y.; Saeki, A.; Seki, S. Polycarbazoles:
+Relationship between intra- and intermolecular charge carrier
+transports. Synth. Met. 2012 ,162, 1713 −1721.
+(46) Cremer, L. D; Vandeleene, S.; Maesen, M.; Verbiest, T.;
+Koeckelberghs, G. Chiroptical Properties of Cyclopentadithiophene.Macromolecules 2008 ,41, 591−598.
+(47) Scherf, U.; List, E. J. W. Semiconducting Polyfluorenes −
+Towards Reliable Structure −Property Relationships. Adv. Mater.
+2002 ,14, 477−487.
+(48) Cheng, Y.-J.; Yang, S.-H.; Hsu, C.-S. Synthesis of Conjugated
+Polymers for Organic Solar Cell Applications. Chem. Rev. 2009 ,109,
+5868−5923.
+(49) Savenije, T. J; Grzegorczyk, W. J; Heeney, M.; Tierney, S.;
+McCulloch, I.; Siebbeles, L.; D, A. Photoinduced Charge CarrierGeneration in Blends of Poly(Thienothiophene) Derivatives and[6,6]-Phenyl-C61-butyric Acid Methyl Ester: Phase Segregation versus
+Intercalation. J. Phys. Chem. C 2010 ,114, 15116 −15120.
+(50) Nelson, J.; Kwiatkowski, J. J.; Kirkpatrick, J.; Frost, J. M.
+Modeling Charge Transport in Organic Photovoltaic Materials. Acc.
+Chem. Res. 2009
+,42, 1768 −1778.
+(51) Kaake, L. G.; Jasieniak, J. J.; Bakus, R. C., II; Welch, G. C.;
+Moses, D.; Bazan, G. C.; Heeger, A. J. Photoinduced ChargeGeneration in a Molecular Bulk Heterojunction Material. J. Am.
+Chem. Soc. 2012 ,134, 19828 −19838.
+(52) Ohkita, H.; Cook, S.; Astuti, Y.; Duffy, W.; Tierney, S.; Zhang,
+W.; Heeney, M.; McCulloch, I.; Nelson, J.; Bradley, D. D. C.; Durrant,
+J. R. Charge Carrier Formation in Polythiophene/Fullerene BlendFilms Studied by Transient Absorption Spectroscopy. J. Am. Chem.
+Soc.2008 ,130, 3030 −3042.
+(53) Gundlach, D. J.; Zhou, L.; Nichols, J. A.; Jackson, T. N.;
+Necliudov, P. V.; Shur, M. S. An Experimental Study of ContactThe Journal of Physical Chemistry C Article
+dx.doi.org/10.1021/jp4104728 |J. Phys. Chem. C 2013, 117, 26859 −26870 26869
+Effects in Organic Thin Film Transistors. J. Appl. Phys. 2006 ,100
+(024509), 1 −13.
+(54) Kim, J. Y.; Kim, S. H.; Lee, H.-H.; Lee, K.; Ma, W.; Gong, X.;
+H e e g e r ,A .J .N e wA r c h i t e c t u r ef o rH i g h - E f f i c i e n c yP o l y m e r
+Photovoltaic Cells Using Solution-Based Titanium Oxide as anOptical Spacer. Adv. Mater. 2006 ,18, 572−576.
+(55) Tsoi, W. C.; Spencer, S. J.; Yang, L.; Ballantyne, A. M.;
+Nicholson, P. G.; Turnbull, A.; Shard, A. G.; Murphy, C. E.; Bradley,
+D. D. C.; Nelson, J.; Kim, J. S. Effect of Crystallization on the
+Electronic Energy Levels and Thin Film Morphology of P3HT:PCBMBlends. Macromolecules 2011 ,44, 2944 −2952.
+(56) Irwin, M. D; Buchholz, D. B.; Hains, A. W.; Chang, R. P. H.;
+Marks, T. J. P-Type Semiconducting Nickel Oxide as an Efficiency-Enhancing Anode Interfacial Layer in Polymer Bulk-Heterojunction
+Solar Cells. Proc. Natl. Acad. Sci. 2008 ,105, 2783 −2787.
+(57) Mauer, R.; Howard, I. A.; Laquai, F. Effect of Nongeminate
+Recombination on Fill Factor in Polythiophene/Methanofullerene
+Organic Solar Cells. J. Phys. Chem. Lett. 2010 ,1, 3500 −3505.
+(58) Dibb, G. F. A.; Kirchartz, T.; Credgington, D.; Durrant, J. R.;
+Nelson, J. Analysis of the Relationship between Linearity of Corrected
+Photocurrent and the Order of Recombination in Organic Solar Cells.
+J. Phys. Chem. Lett. 2011 ,2, 2407 −2411.
+(59) Koster, L. J. A.; Kemerink, M.; Wienk, M. M.; Maturova ́, K.;
+Janssen, R. A. J. Quantifying Bimolecular Recombination Losses in
+Organic Bulk Heterojunction Solar Cells. Adv. Mater. 2011 ,23, 1670−
+1674.
+(60) Hamadani, B. H.; Jung, S.; Haney, P. M.; Richter, L. J.; Zhitenev,
+N. B. Origin of Nanoscale Variations in Photoresponse of an OrganicSolar Cell. Nano Lett. 2010 ,10, 1611 −1617.
+(61) Guo, J.; Ohkita, H.; Benten, H.; Ito, S. Near-IR Femtosecond
+Transient Absorption Spectroscopy of Ultrafast Polaron and Triplet
+Exciton Formation in Polythiophene Films with Different Regior-
+egularities. J. Am. Chem. Soc. 2009 ,131, 16869 −16880.
+(62) Yamamoto, S.; Ohkita, H.; Benten, H.; Ito, S. Role of Interfacial
+Charge Transfer State in Charge Generation and Recombination in
+Low-Bandgap Polymer Solar Cell. J. Phys. Chem. C 2012 ,116, 14804 −
+14810.
+(63) Yamamoto, S.; Guo, J.; Ohkita, H.; Ito, S. Formation of
+Methanofullerene Cation in Bulk Heterojunction Polymer Solar Cells
+Studied by Transient Absorption Spectroscopy. Adv. Funct. Mater.
+2008 ,18, 2555 −2562.
+(64) Antonietta Loi, M.; Toffanin, S.; Muccini, M.; Forster, M.;
+S c h e r f ,U . ;S c h a r b e r ,M .C h a r g eT r a n s f e rE x c i t o n si nB u l k
+Heterojunctions of a Polyfluorene Copolymer and a Fullerene
+Derivative. Adv. Funct. Mater. 2007 ,17, 2111 −2116.
+(65) Veldman, D.; I ́pek, Ö.; Meskers, S. C. J.; Sweelssen, J.; Koetse,
+M. M.; Veenstra, S. C.; Kroon, J. M.; van Bavel, S. S.; Loos, J.; Janssen,
+R. A. J. Compositional and Electric Field Dependence of the
+Dissociation of Charge Transfer Excitons in Alternating Polyfluorene
+Copolymer/Fullerene Blends. J. Am. Chem. Soc. 2008 ,130, 7721 −
+7735.
+(66) Osaka, I.; Kakara, T.; Takemura, N.; Koganezawa, T.; Takimiya,
+K. Naphthodithiophene −Naphthobisthiadiazole Copolymers for Solar
+Cells: Alkylation Drives the Polymer Backbone Flat and PromotesEfficiency. J. Am. Chem. Soc. 2013 ,135, 8834 −8837.The Journal of Physical Chemistry C Article
+dx.doi.org/10.1021/jp4104728 |J. Phys. Chem. C 2013, 117, 26859 −26870 26870

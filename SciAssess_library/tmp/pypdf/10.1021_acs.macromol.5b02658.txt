@@ -1,0 +1,608 @@
+Naphthodithiophene Diimide-Based Copolymers: Ambipolar
+Semiconductors in Field-E ﬀect Transistors and Electron Acceptors
+with Near-Infrared Response in Polymer Blend Solar Cells
+Kyohei Nakano,†Masahiro Nakano,†Bo Xiao,‡Erjun Zhou, *,‡Kaori Suzuki,†Itaru Osaka,†
+Kazuo Takimiya, *,†and Keisuke Tajima *,†,§
+†RIKEN Center for Emergent Matter Science (CEMS), 2-1 Hirosawa, Wako, Saitama 351-0198, Japan
+‡CAS Key Laboratory of Nanosystem and Hierarchical Fabrication, CAS Center for Excellence in Nanoscience, National Center for
+Nanoscience and Technology, Beijing 100190, P. R. China
+§Precursory Research for Embryonic Science and Technology (PRESTO), Japan Science and Technology Agency, 4-1-8 Honcho,
+Kawaguchi, Saitama 332-0012, Japan
+*SSupporting Information
+ABSTRACT: New π-conjugated copolymers based on naphtho-
+[2,3- b:6,7-b′]dithiophene-4,5,9,10-diimide (NDTI) combined with
+thiophene, thienothiophene, or dithienothiophene units aresynthesized and used in ﬁeld-eﬀect transistors (FETs) and organic
+solar cells (OSCs). The low-lying lowest unoccupied molecularorbital (LUMO) and high-lying highest occupied molecular orbital(HOMO) levels of the polymers contribute to reducing injectionbarriers for both electrons and holes, resulting in ambipolaroperation of FET devices. The charge mobilities were stronglyaﬀected by the molecular orientation of the copolymers, and the
+highest electron mobility of 0.26 cm
+2/(V s) was observed for the
+copolymer with thienothiophene unit with edge-on orientation. Onthe other hand, OSCs with PTB7 as the electron donor polymerand the copolymers as the acceptor showed a broad photoresponse extending to the near-IR region, and the highest powerconversion e ﬃciency of over 3.5% was obtained for the copolymer with dithienothiophene unit that showed the favorable face-on
+orientation in the neat thin ﬁlm, though the e ﬀect of the molecular orientations in OSCs was not as clear as in OFETs owing to
+the lower crystallinity of the mixed ﬁlms.
+■INTRODUCTION
+Developing both hole-conducting (p-type) and electron-
+conducting (n-type) organic semiconducting materials is ofhigh importance for many organic electronic devices, becauseboth types of material are necessary for building comple-mentary logic circuits based on ﬁeld-eﬀect transistors
+(FETs),
+1,2which are basic components of more complicated
+electrical circuits. Replacing conventional n-type fullerenederivatives in organic solar cells (OSCs) provides anopportunity to extend the light absorption range and tunethe energy levels of solar cells to improve the cell perform-
+ance.
+3−7The vigorous search for the better combinations of p-
+type and n-type polymeric materials (typically naphthalenediimide (NDI)-based polymers) has recently led to the highpower conversion e ﬃciency of 7.7%, which is quickly catching
+up with those of OSCs with the fullerene derivatives as n-type
+material.
+4So far, the choice of n-type polymeric materials has
+been limited compared with p-type materials because theelectrons in organic semiconductors are easily trapped byextrinsic species, such as oxygen or water. In addition, theinjection of electrons from metals to the organic compound isdiﬃcult owing to the large energetic barriers. These points,
+however, do not mean that hole conduction is intrinsicallydominant in organic materials. Recently, a number of n-typeorganic materials have emerged
+8,9because of the better
+understanding of electron inj ection and stable electron
+transport in organic materials.10−13
+On the other hand, the molecular properties alone do not
+determine the performance of the organic electronic devices.The structures in either the pristine or the mixed thin ﬁlms
+such as crystallinity, chain orientations, interface structures, andmixing morphology largely a ﬀect the device performance.
+Particularly, the chain orientation of π-conjugated polymers in
+thinﬁlms was proven to be important for both FETs and
+OSCs.
+14In general, edge-on orientation in which the π-plane
+align normal to the substrate could be advantageous for FETapplication,15while face-on orientation with the π-plane align
+parallel to the substrate could be preferred for OSCs.16,17The
+Received: December 8, 2015
+Revised: February 17, 2016Article
+pubs.acs.org/Macromolecules
+© XXXX American Chemical Society A DOI: 10.1021/acs.macromol.5b02658
+Macromolecules XXXX, XXX, XXX −XXX
+relationship between the molecular structures and the
+orientations in thin ﬁlms, however, is not clear yet and must
+be elucidated by a systematic approach with a series of the
+materials. The control of the orientations in the binary mixed
+ﬁlms for both of the polymer chains would be very challenging
+but important to further improve the performance in the
+polymer-blend OSCs.
+Recently, we developed naphtho[2,3- b:6,7-b′]dithiophene-
+4,5,9,10-diimide (NDTI) as an analogue of NDI18−20and
+found that NDTI is a promising building block for n-type, p-
+type, and ambipolar organic semiconductors.21−25The
+combination of electron-rich naphthodithiophene with elec-
+tron-de ﬁcient diimide leads to a narrower energy gap of NDTI
+compared to that of NDI. The planar, rigid structure of NDTI
+with the larger π-system could produce strong intermolecular
+π−πoverlap in the solid state. In addition, the synthesis of
+NDTI is well established, and the vacant α-positions of the
+thiophenes make them easy to connect to various aromatic
+rings through coupling reactions to expand its π-conjugation.21
+These features are quite important because we can tune the
+linearity of the main chain in NDTI polymers by utilizing
+diﬀerent aromatic rings, which could play an important role on
+the molecular orientations26,27and the device performances.28
+In this paper, we synthesized three new NDTI-based
+copolymers (PNDTIs) with thiophene (PNDTI-T), thieno-thiophene (PNDTI-TT), and dithienothiophene units
+(PNDTI-DTT) and used them in FETs and OSCs. The
+combination of the strong electron a ﬃnity of NDTI with the
+electron-rich fused thiophenes induces strong intramolecular
+donor−acceptor (D −A) interactions, resulting in narrow
+energy gaps. This could produce a photoresponse in the
+near-IR region in OSCs. Low-lying LUMO and high-lying
+HOMO levels can contribute to e ﬃcient carrier injection of
+electrons and holes from the electrodes, which could enable
+ambipolar operation in FET devices. Moreover, the thiophene
+units have di ﬀerent connecting angles to the main chain axis,
+which can a ﬀect the molecular orientation in ﬁlms. Systematic
+investigation of the structure in the ﬁlms and the performance
+in FETs and OSCs should elucidate the contribution of
+molecular orientation to the structure −properties relationship
+in organic electronics.
+14Thus, we include the copolymer withbithiophene (PNDTI-BT) from our previous work for
+comparison.■RESULTS AND DISCUSSION
+Figure 1 a shows the chemical structures of the three PNDTIs
+used in this study and our previous PNDTI-BT.22The
+polymers were synthesized by Stille coupling between thedibromo derivative of NDTI and the corresponding bis-(trialkylstannyl) fused thiophene compounds ( Scheme S1 ).
+The molecular weights determined by high-temperature gelpermeation chromatography (HT-GPC) are summarized inTable 1 . The elemental analysis of the polymers matched the
+calculated atomic components within an error of 0.4%,conﬁrming that the polymerization proceeded as expected.
+1H
+NMR spectra were not helpful in determining the chemicalstructure of the polymers because of the severe peak
+broadening arising from the low solubility of the polymers
+(Figures S1 −S3).
+The shapes and the energies of the HOMO and LUMO were
+calculated by density functional theory (DFT) for model units
+containing two repeating units with periodic boundary
+conditions (PBC) ( Figure 1 b). The HOMO of these polymers
+extended along the main chains, whereas the LUMO was partlylocalized at the NDTI unit. The distribution of both HOMO
+and LUMO levels varied depending on the electron donating
+ability of the units attached to the NDTI moiety. That is, theelectron donating properties increased in the order of T < TT <DTT < BT. Consequently, the HOMO and LUMO energiesincreased in the same order.
+Figure 2 shows the absorption spectra of the spin-coated
+copolymer ﬁlms (absorption coe ﬃcient of PNDTI thin ﬁlms
+Figure 1. (a) Chemical structures of PNDTI-T, PNDTI-TT, PNDTI-DTT, and PNDTI-BT and (b) shapes and energies of the LUMO and HOMO
+of the corresponding model compounds calculated by DFT with B3LYP/6-31G(d) basis set and PBC.
+Table 1. Weight Average ( Mw), Number-Average Molecular
+Weight ( Mn), and Mw/Mnof the Synthesized Polymers
+Mn(kDa) Mw(kDa) Mw/Mn
+PNDTI-T 13.8 26.1 1.9
+PNDTI-TT 19.0 48.9 2.6PNDTI-DTT 28.7 68.5 2.4PNDIT-BT
+a27.4 90.4 3.3
+aValues taken from ref 22.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b02658
+Macromolecules XXXX, XXX, XXX −XXXB
+and molar extinction coe ﬃcient of PNDTI solutions are shown
+inFigure S4 ). Owing to the strong electron accepting ability of
+the NDTI unit and the electron donating ability of the fusedthiophene units, the copolymers absorbed light in near-IRregion. Table 2 summarizes the onset of the optical absorption
+(λ
+edge), optical energy gap ( Eg), ionization potential (IP),
+energy of HOMO ( EHOMO ), and LUMO levels ( ELUMO ) of the
+polymers measured by cyclic voltammetry (CV) ( Figure S5 and
+Table S1 ). As the number of thiophene rings in the polymer
+chains increased, the absorption edge shifted to the longerwavelength region owing to extended π-conjugation and the
+stronger electron donating properties. The trend in IP
+determined by photoelectron spectroscopy in air (PESA)agreed well with the DFT calculations. E
+HOMO determined by
+CV using thin ﬁlms showed similar behavior; however, the
+change in ELUMO was smaller than expected from the
+calculations. This may arise from the experimental errorexpected for the onset of CV signals because the reduction
+waves were broad. The LUMO determined by the IP andoptical transitions (IP −E
+g) showed a monotonic change
+similar to the calculations.
+Figure 3 shows 2D grazing incidence X-ray di ﬀraction
+(GIXD) patterns of the PNDTI polymer ﬁlms after thermal
+treatment at 320 °C for 1 h. PNDTI-T and PNDTI-DTT
+showed a strong di ﬀraction peak for π−πstacking at 1.8 Å−1in
+the out-of-plane direction, indicating that the orientation ofthese polymers was face-on to the substrate. In contrast,PNDTI-TT showed strong lamella peaks at 0.25 Å
+−1in the out-
+of-plane direction and its π−πstacking appeared at 1.8 Å−1in
+the in-plane direction, indicating an edge-on orientation to the
+substrate. This di ﬀerence in the orientation may originate from
+the linearity of the polymer main chain. PNDTI-TT has astraight main chain, whereas the main chains of PNDTI-T andPNDTI-DTT are curved owing to the angle of the thiophenerings (29.0 °and 28.4 °, respectively). The straight main chains
+may have stronger intermolecular π−πinteractions and
+interactions of the alkyl chains with the substrates, leading tothe edge-on orientation. This result agrees with the previous
+data for PNDTI-BT with a linear main chain, which also
+showed strong edge-on orientation in the ﬁlms. In contrast, the
+main chain with the curved structure could have the oppositebalance between the intermolecular interactions and theinteraction with the substrates, resulting in the preferred face-on orientation.
+Bottom-gate top-contact FETs were fabricated to evaluate
+theﬁeld-eﬀect mobility of the polymers. All the polymer ﬁlms
+were thermally annealed at 320 °C for 1 h. Figure 4 shows the
+transfer and output characteristics of FETs for n-type and p-
+type operation. All three polymers exhibited ambipolarproperties, which could be caused by the low-lying E
+LUMO
+and high-lying EHOMO forming good electrical contact with the
+Au electrode. The average mobilities and the threshold voltagesfor electron and hole conduction are summarized in Table 3 .
+Our previous results for PNDTI-BT are also presented forcomparison. The electron mobilities of PNDTI-TT and
+PNDTI-BT were higher than the other two polymers; a similar
+trend was observed in the hole transport. These could beattributed to the di ﬀerence in the preferred orientation of the
+polymers: PNDTI-TT and PNDTI-BT have edge-on orienta-tion to the substrate, and because the direction of the chargetransports is lateral to the substrate in FETs, edge-onorientation can be better for the charge transport throughπ−πinteractions and the in-plane orientation of the main
+chain.
+15In contrast, PNDTI-T and PNDTI-DTT have face-on
+orientation, which could have π−πinteractions and good
+Figure 2. Normalized optical absorbance spectra of PNDTIs in thin
+ﬁlms.
+Table 2. Onset of Optical Absorption ( λedge), Optical Energy
+Gap ( Eg) Calculated from λedge, IP Measured by PESA, IP −
+Eg(Optical LUMO level), and Energy of HOMO ( EHOMO )
+and LUMO Levels ( ELUMO ) Calculated from the Redox
+Potential Determined by CV
+λedge
+(nm)Eg
+(eV)IP
+(eV)IP−Eg
+(eV)EHOMO
+(eV)ELUMO
+(eV)
+PNDTI-T 880 1.4 −5.9 −4.5 −5.8 −4.0
+PNDTI-TT 925 1.3 −5.8 −4.5 −5.7 −4.1
+PNDTI-DTT 935 1.3 −5.7 −4.4 −5.6 −4.0
+PNDTI-BTa950 1.3 −5.6 −4.3 −5.6 −4.1
+aValues taken from ref 23.
+Figure 3. 2D GIXD patterns of the pristine thin ﬁlms of (a) PNDTI-T, (b) PNDTI-TT, and (c) PNDTI-DTT. The ﬁlms were annealed at 320 °C
+for 1 h.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b02658
+Macromolecules XXXX, XXX, XXX −XXXC
+transport in the out-of-plane direction, although the presence of
+the insulating alkyl side chain could obstruct the in-planeconduction.
+Because all the PNDTIs showed n-type conduction with
+lower-lying E
+LUMO , they are candidate for the electron acceptors
+in OSCs. The photovoltaic performance of the polymers wastested with conventional and the inverted device con ﬁgurations.
+Figure 5 b shows the current density −voltage ( J−V)character-istics of OSCs based on the mixed bulk heterojunction (BHJ)
+structure with poly({4,8-bis[(2-ethylhexyl)oxy]benzo[1,2- b:4,5-
+b′]dithiophene-2,6-diyl}{3- ﬂuoro-2-[(2-ethylhexyl)oxy-
+carbonyl]thieno[3,4- b]thiophenediyl}) (PTB7)
+29as the elec-
+tron donor and the PNDTIs as the acceptors under simulatedsunlight irradiation (AM1.5, 100 mW/cm
+2). The device
+structure (conventional) was ITO/PEDOT:PSS/active layer/Ca/Al, and the ratio of PTB7 and PNDTIs was 1:1 w/w. The
+Figure 4. Transfer and output characteristics of FETs based on (a) PNDTI-T, (b) PNDTI-TT, and (c) PNDTI-DTT in both p-type and n-type
+operations.
+Table 3. Summary of Preferred Molecular Orientations from 2D GIXD, Average Electron ( μelectron ) and Hole Mobility ( μhole)
+with Standard Deviations in Parentheses, and the Threshold Voltages for n- ( VTHn) and p-Operation ( VTHp)
+orientation μelectron (cm2/(V s)) VTHn(V) μhole(cm2/(V s)) VTHp(V)
+PNDTI-T face-on 3.7 (0.65) ×10−2−6.5 6.4 (1.3) ×10−3−28
+PNDTI-TT edge-on 0.26 (0.02) −0.2 4.6 (0.47) ×10−2−24
+PNDTI-DTT face-on 2.1 (0.52) ×10−3−4.2 3.0 (0.32) ×10−4−1.1
+PNDTI-BTaedge-on 0.27 16 0.10 −34
+aData taken from ref 23.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b02658
+Macromolecules XXXX, XXX, XXX −XXXD
+optimum ﬁlm thickness was around 100 nm, and making the
+ﬁlms thicker decreased the device performance for all the
+polymers (see Table S2 ). The performance of the OSCs
+fabricated under optimized conditions is summarized in Table
+4. Our previous results for PNDTI-BT are also included for
+comparison. Both JSCandVOCwere in the order PNDTI-DTT
+> PNDTI-TT > PNDTI-T. The ﬁll factors (FFs) were similar,
+with relatively low values (0.46 −0.51) for all cells. The higher
+JSCandVOCof the PTB7:PNDTI-DTT cell led to the highest
+power conversion e ﬃciency (PCE) of 3.2%. External quantum
+eﬃciency (EQE) plots of the cells showed that both the PTB7
+and PNDTIs contributed to the photocurrent generation, andthe onset of the spectra matched the absorption onsets of thePNDTIs ( Figure 5 c). PNDTI-DTT showed the highest value
+of the maximum EQE (0.32) among the OSCs with PNDTIs,including PNDTI-BT (0.29).
+The di ﬀerence in V
+OCcan be primarily attributed to the
+diﬀerence in LUMO energy levels in the PNDTIs. The
+tendency of the change in VOChas a good correlation with the
+change in LUMO levels by the DFT calculations amongPNDTIs ( Figure 1 b). On the other hand, E
+LUMO determined by
+CV did not show clear correlations with VOC. The reason for
+this is not clear, but it may be due to relatively largeexperimental errors involved in the CV measurements of thepolymer ﬁlms. The V
+OCof OSCs is described as30,31
+=− qV E nkTJ
+JVln()OC CT00
+ph OC
+where ECTis the energy of the charge transfer (CT) state at the
+donor/acceptor interface, qis the elementary charge, nis the
+diode ideality factor, kis the Boltzmann constant, Tis the
+temperature, J00is the pre-exponential factor for reverse
+saturation current density, and Jph(VOC) is the photogeneration
+rate of the charge density under open circuit conditions.Because E
+CTcan be expressed as the di ﬀerence between ELUMO
+and EHOMO with the correction of the binding energy of the
+charge pairs in the CT state,32the proportional relationship of
+the LUMO levels of the acceptors with ECTcan cause the
+variation in VOC.33We attempted to evaluate ECTdirectly with
+highly sensitive EQE measurements,34,35but we found that the
+extension of the light absorption of the PNDTIs to the near-IR
+made it di ﬃcult to conduct this analysis ( Figure S6 ).
+On the other hand, the possible reasons for the di ﬀerences in
+JSCand the charge generation e ﬃciency among the cells are not
+as straightforward as for VOC.D iﬀerence in the light absorption
+of the cells cannot account for the observed di ﬀerence in JSC
+because the absorption of the BHJ ﬁlms are similar to each
+other ( Figure S7 ). To elucidate the mixing morphology of the
+ﬁlms, atomic force microscopy (AFM) images of BHJ thin ﬁlms
+of PTB7:PNDTI polymers in tapping mode were obtained(Figure 6 ). In all cases, the ﬁlms have uniform smooth surfaces
+with a calculated root-mean-square (RMS) with a height of lessthan 1 nm. No ﬁne structures arising from the phase separation
+of PTB7 and PNDTI were observed. This could be because ofthe amorphous nature of PTB7 and the use of CHCl
+3as the
+solvent, which evaporates fast and prevents the large phaseseparation of the polymers. These results suggest that thediﬀerence in the mixing morphology is not the primary reason
+for the change in EQE, although it is hard to draw a ﬁrm
+conclusion from the AFM results.
+Figure 5. (a) Energy diagrams of PTB7 and PNDTIs. HOMO and
+LUMO levels of PNDTIs are results from PESA and CV, respectively.
+The values of PTB7 is from ref 29. (b) J−Vcurves of OSCs based on
+the mixed bulk heterojunction structure of PTB7 as the electron donorand PNDTIs as the acceptor under simulated sunlight irradiation
+(AM1.5, 100 mW/cm
+2) and (c) external quantum e ﬃciency plots of
+the devices.Table 4. Summary of the Performance of OSCs Based on
+PTB7:PNDTIs under Simulated Sunlight Irradiation(AM1.5, 100 mW/cm
+2) with Standard Deviations in
+Parenthesesa
+PTB7:PNDTIs JSC(mA/cm2) VOC(V) FF PCE (%)
+PNDTI-T 4.8 (0.19) 0.56 (0.0) 0.46 (0.01) 1.2 (0.03)
+PNDTI-TT 6.4 (0.05) 0.62 (0.0) 0.50 (0.02) 2.0 (0.07)PNDTI-DTT 9.6 (0.23) 0.66 (0.0) 0.51 (0.01) 3.2 (0.08)PNDTI-BT
+b8.1 0.66 0.49 2.6
+aThe device structure was ITO/PEDOT:PSS/active layer/Ca/Al.
+Active layers were thermally annealed at 80 °C for 30 min in an N2-
+ﬁlled glovebox.bData taken from ref 22.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b02658
+Macromolecules XXXX, XXX, XXX −XXXE
+The orientation of the polymer chains can strongly a ﬀect the
+charge transport. The PNDTI-DTT and PNDTI-T ﬁlms
+showed low mobility in FETs owing to their preferred face-on orientation to the substrate. Thus, we expect that in a solarcell, in which the carriers ﬂow in the out-of-plane direction,
+PNDTI-DTT and PNDTI-T may show superior performance,assuming that the orientations of the polymers are similar in themixed BHJ. To elucidate the e ﬀect of the molecular orientation
+in OSCs, 2D GIXD of the PTB7:PNDTIs ﬁlms were measured
+without thermal treatment ( Figure S8 ). Compared with the
+pristine thin ﬁlms after annealing, the di ﬀraction peaks were
+weaker although PNDTI-T and PNDTI-TT exhibited theiroriginal preferred orientations (face-on and edge-on, respec-tively) with the in-plane lamellar peaks at 0.25 Å
+−1even in the
+presence of PTB7. The out-of-plane peak at 1.7 Å−1was
+attributed to PTB7 with a face-on orientation, similar to thepristine PTB7 ﬁlms. In contrast, PNDTI-DTT showed low
+crystallinity with low preferred orientation and showed only aweak broad peak in the out-of-plane direction at 1.6 Å
+−1, which
+could be attributed to PTB7. Although AFM observationsshowed a uniform ﬁlm surface, the GIXD results suggest thatPTB7 and PNDTIs formed a phase-separated structure on a
+scale smaller than the detection limit of AFM. However,because of the decrease of the crystallinity upon mixing withPTB7, the e ﬀects of the preferred orientation in PNDTIs are
+still not clear.
+To see the e ﬀects of orientation on the charge transport in
+the out-of-plane direction, space charge limited current(SCLC) was measured on pristine ﬁlms and BHJ ﬁlms of
+PTB7:PNDTIs, and the electron mobility was evaluated byusing the Mott −Gurney law ( Figure S9 andTable S3 ). The
+calculated average mobility of the pristine ﬁlms was in the range
+of 7.6 ×10
+−4−14×10−4cm2/(V s), which may not be a
+signiﬁcant di ﬀerence considering the standard deviations of the
+measurements. However, for the mixed ﬁlms, PTB7:PNDTI-
+DTT exhibited a mobility about 1 order of magnitude higher
+than the other ﬁlms, which was the opposite trend to the
+electron and hole mobilities in the FET measurements. Thismay be attributed to the preferred face-on orientation ofPNDTI-DTT in BHJ ﬁlms, even though direct observation of
+the orientation was di ﬃcult because of the low crystallinity.
+Among the PNDTI devices, the PTB7:PNDTI-DTT devices
+showed the highest performance despite their low crystallinityand unclear preference for face-on orientation in the PNDTI-DTT domain. This suggests that the increase of the crystallinityin the BHJ structure could enhance the performance of OSCsfurther. We optimized the fabrication conditions forPTB7:PNDTI-DTT devices with di ﬀerent annealing temper-
+atures and concentrations of solvent additive ( Table S4 ).
+However, the treatments did not improve the performance ofthis system substantially, and the highest PCE of 3.6% wasachieved for the PTB7:PNDTI-DTT device without thermalannealing or an additive. The performance of the device with aninverted con ﬁguration (ITO/ZnO/active layer/MoO
+x/Ag) was
+similar ( JSCof 10.7 mA/cm2,VOCof 0.67 V, FF of 0.50, and
+PCE 3.6%), and thermal annealing also slightly decreased thedevice performance. Thus, simple thermal annealing to increasethe crystallinity of the polymers was not an appropriate methodfor improving the polymer blend OSCs with PNDTI-DTT.
+■CONCLUSION
+New NDTI-based polymers with di ﬀerent thiophene units were
+synthesized and their use in FETs and OSCs were systemati-cally investigated in relation to the ﬁlm structures. The linear
+polymers with a preferred edge-on orientation in the pristineﬁlms (PNDTI-TT and PNDTI-BT) had a clear advantage in
+FETs with the highest electron mobility of 0.26 cm
+2/(V s). Our
+results demonstrate that the NDTI moiety is a promisingbuilding block for organic semiconductors. In contrast, theeﬀects of the molecular orientation were less clear in OSCs
+because of the lower crystallinity of the polymers in the BHJstructure. The performance of the polymers could be improvedif mixed ﬁlms of PNDTI-DTT derivatives with a highly ordered
+face-on orientation can be fa bricated through chemical
+modiﬁcations of the polymers or the deposition process.
+■EXPERIMENTAL SECTION
+Material Synthesis and Characterizations. All chemicals were
+purchased from Alfa Aesar, Sigma-Aldrich, TCI, or Wako and were
+used without further puri ﬁcation. PTB7 was purchased from 1-
+Material and used without further puri ﬁcation. N,N′-Bis(2-decyl-
+tetradecyl)-2,7-dibromonaphtho[2,3- b:6,7-b′]dithiophene-4,5,9,10-dii-
+mide (monomer 1),212,5-bis(trimethylstannyl)thiophene (monomer
+2),362,5-bis(trimethylstannyl)thieno[3,2- b]thiophene (monomer 3),37
+Figure 6. AFM images of thin ﬁlms of PTB7:PNDTIs with root-mean-
+square (RMS) of the height.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b02658
+Macromolecules XXXX, XXX, XXX −XXXF
+and 2,6-bis(trimethylstannyl)dithieno[3,2- b:2′,3′-d]thiophene (mono-
+mer4)38were synthesized according to literature procedures.
+Poly[N,N ′-bis(2-decyltetradecy l)naphtho[2,3-b:6,7-b ′]-
+dithiophene-4,5,9,10-diimide-2, 7-diyl-alt-thiophene-2,5-diyl]
+(PNDTI-T). Monomer 1(423.3 mg, 0.35 mmol) and monomer 2
+(143.4 mg, 0.35 mmol) were dissolved in dry toluene (15 mL) in a 50mL double-neck round-bottom ﬂask. The reaction vessel was purged
+with N
+2for 30 min to remove O2. Pd(PPh3)4(3%, 12 mg) was added
+to the solution, and the mixture was heated to 110 °C. The solution
+was stirred at 110 °C for 48 h. 2-Tributylstannylthiophene (0.05 mL)
+was added to the reaction, and 2-bromothiophene (0.1 mL) wasintroduced after 4 h. The mixture was stirred for another 4 h tocomplete the end-capping reactions. The mixture was cooled to roomtemperature and poured slowly into MeOH. The precipitate wasﬁltered and washed with MeOH and hexane in a Soxhlet apparatus to
+remove the oligomers and catalyst residue. Finally, the polymer wasextracted with CHCl
+3. The solution was condensed by evaporation
+and precipitated into MeOH, and the polymer was collected asgreenish black powder. Yield: 220 mg (56%). Anal. Calcd for(C
+70H104N2O4S3)n: C, 74.16; H, 9.25; N, 2.47%. Found: C, 74.02; H,
+9.04; N, 2.39%.
+Poly[N,N ′-bis(2-decyltetradecy l)naphtho[2,3-b:6,7-b ′]-
+dithiophene-4,5,9,10-diimide-2,7- diyl-alt-thieno[3,2-b]thiophene-
+2,5-diyl] (PNDTI-TT). A procedure similar to the synthesis of PNDTI-T
+was used with monomer 1(423.3 mg, 0.35 mmol), monomer 3(163.0
+mg, 0.35 mmol), dry toluene (15 mL), and Pd(PPh3)4(3%, 12 mg).
+The polymer was collected as greenish-black powder. Yield: 320 mg(77%). Anal. Calcd for (C
+72H104N2O4S4)n: C, 72.68; H, 8.81; N,
+2.35%. Found: C, 72.39; H, 8.69; N, 2.29%.
+Poly[N,N ′-bis(2-decyltetradecy l)naphtho[2,3-b:6,7-b ′]-
+dithiophene-4,5,9,10-diimide-2, 7-diyl-alt-dithieno[3,2-b:2 ′,3′-d]-
+thiophene-2,6-diyl] (PNDTI-DTT). A procedure similar to the synthesis
+of PNDTI-T was used with monomer 1(302.4 mg, 0.25 mmol),
+monomer 4(130.5 mg, 0.25 mmol), dry toluene (10 mL), and
+Pd(PPh3)4(3%, 9 mg). The polymer was collected as greenish-black
+powder. Yield: 290 mg (94%). Anal. Calcd for (C74H104N2O4S5)n:C ,
+71.34; H, 8.41; N, 2.25%. Found: C, 71.31; H, 8.29; N, 2.22%.
+Molecular weights of the polymers were determined by HT-GPC at
+140 °C with dichlorobenzene as the eluent. Polystyrene standards
+were used. EHOMO and ELUMO were calculated from reduction and
+oxidation onset potentials of the polymer ﬁlms determined by CV.
+Cyclic voltammograms (CVs) were recorded on an electrochemicalanalyzer (612D, ALS) in benzonitrile containing tetrabutylammoniumhexaﬂuorophosphate (Bu
+4NPF6, 0.1 M) as supporting electrolyte at a
+scan rate of 100 mV/s. Counter and working electrodes were made ofPt, and the reference electrode was Ag/AgCl. All the potentials werecalibrated with the standard ferrocene/ferrocenium redox couple (Fc/Fc
++:E1/2= +0.46 V measured under identical conditions). IP was
+determined from the onset of the PESA spectra (AC-2, Riken Keiki).
+Device Fabrication and Measurement of FET. OFET devices
+were fabricated with a top-contact con ﬁguration on heavily doped n+-
+Si (100) wafers with 200 nm thick thermally grown SiO2(Ci= 17.3
+nF/cm2). The SiO2surface was modi ﬁed with a self-assembled
+monolayer of octadecyltrichlorosilane (ODTS) by immersing theclean wafer substrate in 0.1 M ODTS in toluene at 60 °C for 20 min.
+Polymer layers were then spin-coated from warm ( ∼140 °C)
+chlorobenzene solution (4 g/L) at a spinning rate of 6000 rpm for45 s. After annealing the polymer thin ﬁlm at 320 °C under nitrogen,
+Au drain and source electrodes (80 nm thick) were vacuum depositedon the top of the polymer thin ﬁlms through a shadow mask, where
+the drain-source channel length ( L) and width ( W) were 40 μm and
+1.5 mm, respectively. The current −voltage characteristics of the OFET
+devices were measured at room temperature in air with asemiconductor characterization system (4200-SCS, Keithly). Field-eﬀect mobilities were calculated in the saturation regime ( V
+d=Vg=|
+60 V |) of the Idby
+=μ −I WC L V V(/ 2 ) ( )i dg t h2where Ciis the capacitance of the SiO2dielectric, Idis the source −
+drain current, and Vgand Vthare the gate and threshold voltages,
+respectively.
+Device Fabrication and Measurement of Solar Cells. A
+patterned indium tin oxide (ITO)-coated glass substrate was cleanedby sequential ultrasonication in detergent solution, water, 2-propanol,
+and acetone, followed by UV-O
+3treatment. For the conventional
+device, PEDOT:PSS (Clevios AI 4083) was spin-coated onto ITO at
+4000 rpm for 30 s, and the resulting ﬁlm was annealed at 150 °C for 10
+min in an N2-ﬁlled glovebox. The solution of PTB7:PNDTI polymer
+(1:1 w/w) in CHCl 3was successively spin-coated onto the PEDOT
+layer. The Ca (20 nm) and Al electrodes (80 nm) were deposited by
+thermal evaporation under vacuum (10−4Pa) through a metal mask.
+For the inverted con ﬁguration, the ZnO layer was prepared by the
+sol−gel method. Zinc acetate dihydrate (100 mg) was dissolved in
+EtOH (1.6 mL). 2-Aminoethanol (28.4 μL) was added to the solution
+to stabilize the precursor. The solution was spin-coated onto ITO at
+3000 rpm for 30 s in an N2-ﬁlled glovebox. After spin-coating, the
+substrate was annealed at 200 °C for 30 min in air. The resulting ZnO
+layer (about 30 nm) was cleaned by sonication in 2-propanol and
+acetone. A MoO3hole-transporting layer (10 nm) and Ag electrodes
+(100 nm) were deposited by thermal evaporation under high vacuum
+(about 10−4Pa) through a metal mask. The device size was
+determined by the overlapping area between the ITO and the metal
+electrodes (0.2 cm2). The J−Vcharacteristics of the devices were
+measured under simulated solar illumination (AM1.5, 100 mW/cm2)
+from a solar simulator based on a 150 W Xe lamp (PEC-L11, Peccell
+Technologies). The light intensity was calibrated with a standard
+silicon solar cell (BS520, Bunkoh-Keiki). The active area of the deviceswas de ﬁned by using a 0.12 cm
+2metal photo mask. The high
+sensitivity EQE of the devices was measured with monochromatic light
+(SM-250F, Bunkoh-Keiki), the light sources of which were a 500 W
+Xe lamp and 400 W halogen lamp. Incident photointensity was
+calculated by using Si (<1100 nm) and InGaAs (>1100 nm)photodiodes (Hamamatsu Photonics). The photocurrent was
+measured with a lock-in ampli ﬁer (LI5630, NF) under chopped light
+at 85 Hz.
+Other Measurements. Theﬁlm thicknesses of all samples were
+determined with a surface pro ﬁler (DEKTAK 6M, Bruker). Part of the
+thinﬁlms was removed by CHCl
+3, and the height of the resulting edge
+was measured at at least six points and the average was calculated. The
+UV−vis absorption spectra were measured from 300 to 1200 nm (V-
+650, JASCO). AFM images were performed on a scanning probe
+microscope (5400, Agilent Technologies) in tapping mode. SCLC was
+measured with an ITO/ZnO/active layer/Ca/Ag structure, the ITOside of which was used for electron injection. Three samples with
+diﬀerent active layer thicknesses were prepared for each device. The
+resulting current densities were normalized by the cube of the
+thickness, con ﬁrming their agreement in the high electric ﬁeld regime
+in which the Mott −Gurney law can be applied.
+■ASSOCIATED CONTENT
+*SSupporting Information
+The Supporting Information is available free of charge on the
+ACS Publications website at DOI: 10.1021/acs.macro-
+mol.5b02658 .
+Figures S1 −S9, Tables S1 −S4, and Scheme S1 ( PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+*E-mail: keisuke.tajima@riken.jp .
+*E-mail: takimiya@riken.jp .
+*E-mail: zhouej@nanoctr.cn .
+Author Contributions
+K.N. and M.N. contributed equally to this work.
+Notes
+The authors declare no competing ﬁnancial interest.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b02658
+Macromolecules XXXX, XXX, XXX −XXXG
+■ACKNOWLEDGMENTS
+This work was ﬁnancially supported in part by Grants-in-Aid
+for Scienti ﬁc Research (Nos. 26810109 and 15H02196) from
+MEXT, Japan, National Natural Science Foundation of China
+(NSFC, Nos. 51473040, 21504019), and the New Energy and
+Industrial Technology Development Organization (NEDO),
+Japan. Elemental analysis was carried out at the Materials
+Characterization Support Unit in RIKEN, Advanced Technol-
+ogy Support Division. The DFT calculations were performed
+by using HOKUSAI-GreatWave system of Advanced Center for
+Computing and Communication, RIKEN. GIXD experiments
+were performed with the approval of the Japan Synchrotron
+Radiation Research Institute (JASRI; Proposal 2015A1952).
+We thank Dr. Tomoyuki Koganezawa (JASRI) for his support
+with the GIXD measurements.
+■REFERENCES
+(1) Klauk, H.; Zschieschang, U.; Pflaum, J.; Halik, M. Ultralow-Power
+Organic Complementary Circuits. Nature 2007 ,445, 745−748.
+(2) Yan, H.; Chen, Z. H.; Zheng, Y.; Newman, C.; Quinn, J. R.; Dotz,
+F.; Kastler, M.; Facchetti, A. A High-Mobility Electron-TransportingPolymer for Printed Transistors. Nature 2009 ,457, 679−687.
+(3) Kim, T.; Kim, J. H.; Kang, T. E.; Lee, C.; Kang, H.; Shin, M.;
+Wang, C.; Ma, B.; Jeong, U.; Kim, T. S.; Kim, B. J. Flexible, HighlyEfficient All-Polymer Solar Cells. Nat. Commun. 2015 ,6, 8547.
+(4) Hwang, Y. J.; Courtright, B. A.; Ferreira, A. S.; Tolbert, S. H.;
+Jenekhe, S. A. 7.7% Efficient All-Polymer Solar Cells. Adv. Mater. 2015 ,
+27, 4578−4584.
+(5) Facchetti, A. Polymer Donor −Polymer Acceptor (All-Polymer)
+Solar Cells. Mater. Today 2013 ,16, 123−132.
+(6) Zhou, E.; Cong, J.; Hashimoto, K.; Tajima, K. Control of
+Miscibility and Aggregation Via the Material Design and CoatingProcess for High-Performance Polymer Blend Solar Cells. Adv. Mater.
+2013 ,25, 6991−6996.
+(7) Zhou, E.; Cong, J.; Wei, Q.; Tajima, K.; Yang, C.; Hashimoto, K.
+All-Polymer Solar Cells from Perylene Diimide Based Copolymers:Material Design and Phase Separation Control. Angew. Chem., Int. Ed.
+2011 ,50, 2799−2803.
+(8) Facchetti, A. Π-Conjugated Polymers for Organic Electronics and
+Photovoltaic Cell Applications †.Chem. Mater. 2011 ,23, 733−758.
+(9) Wang, C.; Dong, H.; Hu, W.; Liu, Y.; Zhu, D. Semiconducting Pi-
+Conjugated Systems in Field-Effect Transistors: A Material Odyssey ofOrganic Electronics. Chem. Rev. 2012 ,112, 2208−2267.
+(10) Chua, L. L.; Zaumseil, J.; Chang, J. F.; Ou, E. C.; Ho, P. K.;
+Sirringhaus, H.; Friend, R. H. General Observation of N-Type Field-
+Effect Behaviour in Organic Semiconductors. Nature 2005 ,434, 194−
+199.
+(11) Yoon, M. H.; Facchetti, A.; Stern, C. E.; Marks, T. J.
+Fluorocarbon-Modified Organic Semiconductors: Molecular Architec-
+ture, Electronic, and Crystal Structure Tuning of Arene-VersusFluoroarene-Thi ophene Oligomer Thin-Film Properties. J. Am.
+Chem. Soc.
+2006 ,128, 5792−5801.
+(12) Wen, Y.; Liu, Y. Recent Progress in N-Channel Organic Thin-
+Film Transistors. Adv. Mater. 2010 ,22, 1331−1345.
+(13) Natali, D.; Caironi, M. Charge Injection in Solution-Processed
+Organic Field-Effect Transistors: Physics, Models and Characterization
+Methods. Adv. Mater. 2012 ,24, 1357−1387.
+(14) Osaka, I.; Takimiya, K. Backbone Orientation in Semi-
+conducting Polymers. Polymer 2015 ,59,A 1−A15.
+(15) Sirringhaus, H.; Brown, P. J.; Friend, R. H.; Nielsen, M. M.;
+Bechgaard, K.; Langeveld-Voss, B. M. W.; Spiering, A. J. H.; Janssen, R.A. J.; Meijer, E. W.; Herwig, P.; de Leeuw, D. M. Two-Dimensional
+Charge Transport in Self-Organized, High-Mobility Conjugated
+Polymers. Nature 1999 ,401, 685−688.
+(16) Guo, J.; Liang, Y.; Szarko, J.; Lee, B.; Son, H. J.; Rolczynski, B.
+S.; Yu, L.; Chen, L. X. Structure, Dynamics, and Power ConversionEfficiency Correlations in a New Low Bandgap Polymer: Pcbm Solar
+Cell. J. Phys. Chem. B 2010 ,114, 742−748.
+(17) Vohra, V.; Kawashima, K.; Kakara, T.; Koganezawa, T.; Osaka,
+I.; Takimiya, K.; Murata, H. Efficient Inverted Polymer Solar Cells
+Employing Favourable Molecular Orientation. Nature Photon. 2015 ,9,
+403−408.
+(18) Bhosale, S. V.; Jani, C. H.; Langford, S. J. Chemistry of
+Naphthalene Diimides. Chem. Soc. Rev. 2008 ,37, 331−342.
+(19) Wurthner, F.; Stolte, M. Naphthalene and Perylene Diimides for
+Organic Transistors. Chem. Commun. 2011 ,47, 5109−5115.
+(20) Zhan, X.; Facchetti, A.; Barlow, S.; Marks, T. J.; Ratner, M. A.;
+Wasielewski, M. R.; Marder, S. R. Rylene and Related Diimides for
+Organic Electronics. Adv. Mater. 2011 ,23, 268−284.
+(21) Fukutomi, Y.; Nakano, M.; Hu, J.-Y.; Osaka, I.; Takimiya, K.
+Naphthodithiophenediimide (NDTI): Synthesis, Structure, and
+Applications. J. Am. Chem. Soc. 2013 ,
+135, 11445 −11448.
+(22) Zhou, E.; Nakano, M.; Izawa, S.; Cong, J.; Osaka, I.; Takimiya,
+K.; Tajima, K. All-Polymer Solar Cell with High near-Infrared
+Response Based on a Naphthodi thiophene Diimide (NDTI)
+Copolymer. ACS Macro Lett. 2014 ,3, 872−875.
+(23) Nakano, M.; Osaka, I.; Takimiya, K. Naphthodithiophene
+Diimide (NDTI)-Based Semiconducting Copolymers: From Ambipo-
+lar to Unipolar N-Type Polymers. Macromolecules 2015 ,48, 576−584.
+(24) Hu, J.-Y.; Nakano, M.; Osaka, I.; Takimiya, K. Naphthodithio-
+phenediimide (NDTI)-Based Triads for High-Performance Air-Stable,
+Solution-Processed Ambipolar Organic Field-Effect Transistors. J.
+Mater. Chem. C 2015 ,3, 4244−4249.
+(25) Nakano, M.; Osaka, I.; Hashizume, D.; Takimiya, K. α-Modified
+Naphthodithiophene Diimides Molecular Design Strategy for Air-
+Stable N-Channel Organic Semiconductors. Chem. Mater. 2015 ,27,
+6418−6425.
+(26) Chen, M. S.; Niskala, J. R.; Unruh, D. A.; Chu, C. K.; Lee, O. P.;
+Fréchet, J. M. J. Control of Polymer-Packing Orientation in Thin
+Films through Synthetic Tailoring of Backbone Coplanarity. Chem.
+Mater. 2013 ,25, 4088−4096.
+(27) Zhang, X.; Richter, L. J.; DeLongchamp, D. M.; Kline, R. J.;
+Hammond, M. R.; McCulloch, I.; Heeney, M.; Ashraf, R. S.; Smith, J.
+N.; Anthopoulos, T. D.; Schroeder, B.; Geerts, Y. H.; Fischer, D. A.;
+Toney, M. F. Molecular Packing of High-Mobility Diketo Pyrrolo-
+Pyrrole Polymer Semiconductors with Branched Alkyl Side Chains. J.
+Am. Chem. Soc. 2011 ,133, 15073 −15084.
+(28) Lei, T.; Cao, Y.; Zhou, X.; Peng, Y.; Bian, J.; Pei, J. Systematic
+Investigation of Isoindigo-Based Polymeric Field-Effect Transistors:
+Design Strategy and Impact of Polymer Symmetry and BackboneCurvature. Chem. Mater. 2012 ,24, 1762−1770.
+(29) Liang, Y.; Xu, Z.; Xia, J.; Tsai, S. T.; Wu, Y.; Li, G.; Ray, C.; Yu,
+L. For the Bright Future-Bulk Heterojunction Polymer Solar Cells
+with Power Conversion Efficiency of 7.4%. Adv. Mater. 2010 ,22,
+E135−138.
+(30) Potscavage, W. J., Jr.; Sharma, A.; Kippelen, B. Critical Interfaces
+in Organic Solar Cells and Their Influence on the Open-Circuit
+Voltage. Acc. Chem. Res. 2009 ,42, 1758−1767.
+(31) Yamamoto, S.; Orimo, A.; Ohkita, H.; Benten, H.; Ito, S.
+Molecular Understanding of the Open-Circuit Voltage of Polymer:-Fullerene Solar Cells. Adv. Energy Mater. 2012 ,2, 229−237.
+(32) Rand, B. P.; Burk, D. P.; Forrest, S. R. Offset Energies at
+Organic Semiconductor Heterojunctions and Their Influence on the
+Open-Circuit Voltage of Thin-Film Solar Cells. Phys. Rev. B: Condens.
+Matter Mater. Phys. 2007 ,75, 115327.
+(33) Tvingstedt, K.; Vandewal, K.; Gadisa, A.; Zhang, F.; Manca, J.;
+Inganas, O. Electroluminescence from Charge Transfer States in
+Polymer Solar Cells. J. Am. Chem. Soc. 2009 ,131, 11819 −11824.
+(34) Vandewal, K.; Tvingstedt, K.; Gadisa, A.; Inganas, O.; Manca, J.
+V. On the Origin of the Open-Circuit Voltage of Polymer-FullereneSolar Cells. Nature Mater. 2009 ,8, 904−909.
+(35) Vandewal, K.; Tvingstedt, K.; Gadisa, A.; Inganas, O.; Manca, J.
+V. Relating the Open-Circuit Voltage to Interface Molecular Properties
+of Donor:Acceptor Bulk Heterojunction Solar Cells. Phys. Rev. B:
+Condens. Matter Mater. Phys. 2010 ,81, 125204.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b02658
+Macromolecules XXXX, XXX, XXX −XXXH
+(36) Pham Chiem, V.; Macomber, R. S.; Mark, H. B.; Zimmer, H.
+Lithiation Reaction of 2,5-Dibromothiophene. Carbon-13 NMR
+Spectra of 3-Substituted Derivatives. J. Org. Chem. 1984 ,49, 5250−
+5253.
+(37) Sato, M.; Asami, A.; Maruyama, G.; Kosuge, M.; Nakayama, J.;
+Kumakura, S.; Fujihara, T.; Unoura, K. Synthesis and Redox Property
+of the Binuclear Pt(II) Complexes Bridged by Thieno[3,2-b]-
+Thiophenes. J. Organomet. Chem. 2002 ,654,5 6−65.
+(38) Park, J. K.; Kim, C.; Walker, B.; Nguyen, T.-Q.; Seo, J. H.
+Morphology Control of Solution Processable Small Molecule BulkHeterojunction Solar Cells Via Solvent Additives. RSC Adv. 2012 ,2,
+2232−2234.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b02658
+Macromolecules XXXX, XXX, XXX −XXXI

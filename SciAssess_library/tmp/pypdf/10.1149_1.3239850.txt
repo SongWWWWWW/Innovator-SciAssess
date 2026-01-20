@@ -1,0 +1,646 @@
+Solubility of Lithium Salts Formed on the Lithium-Ion Battery
+Negative Electrode Surface in Organic Solvents
+Ken Tasaki,a,*,zAlex Goldberg,bJian-Jie Lian,bMerry Walker,c,d
+Adam Timmons,cand Stephen J. Harrisc,*
+aMitsubishi Chemical USA, Redondo Beach, California 90277, USA
+bAccelrys Software, Incorporated, San Diego, California 92121, USA
+cGeneral Motors Research and Development Center, Warren, Michigan 48090, USA
+dUniversity of Michigan, Ann Arbor, Michigan 48502, USA
+The solubility of lithium salts in dimethyl carbonate /H20849DMC/H20850 found in solid electrolyte interface /H20849SEI/H20850 ﬁlms was determined. The
+salt–DMC solutions evaporated, and the salts were transferred into water for ion conductivity measurements. The salts examined
+included lithium carbonate /H20849Li2CO3/H20850, lithium oxalate /H20851/H20849LiCO2/H208502/H20852, lithium ﬂuoride /H20849LiF/H20850, lithium hydroxide /H20849LiOH/H20850, lithium methyl
+carbonate /H20849LiOCO2CH3/H20850, and lithium ethyl carbonate /H20849LiOCO2C2H5/H20850. The salt molarity in DMC ranged from 9.6
+/H1100310−4mol L−1/H20849LiOCO2CH3/H20850to 9/H1100310−5mol L−1/H20849Li2CO3/H20850in the order of LiOCO2CH3/H11022LiOCO2C2H5/H11022LiOH/H11022LiF
+/H11022/H20849LiCO2/H208502/H11022Li2CO3. X-ray photoelectron spectroscopy measurements on SEI ﬁlms on the surface of the negative electrode
+taken from a commercial battery after soaking in DMC for 1 h suggested that the ﬁlms can dissolve. Separately, the heat ofdissolution of the salts was calculated from computer simulations for the same salts, including lithium oxide /H20849Li
+2O/H20850, lithium
+methoxide /H20849LiOCH3/H20850, and dilithium ethylene glycol dicarbonate /H20851/H20849CH2OCO2Li/H208502:LiEDC/H20852 in both DMC and ethylene carbonate
+/H20849EC/H20850. The results from the computer simulations suggested that the order in which the salt was likely to dissolve in both DMC and
+EC was LiEDC /H11022LiOCO2CH3/H11022LiOH/H11022LiOCO2C2H5/H11022LiOCH3/H11022LiF/H11022/H20849LiCO2/H208502/H11022Li2CO3/H11022Li2O. This order agreed
+with the experiment in DMC within the experimental error. Both experiment and computer simulations showed that the organic
+salts are more likely to dissolve in DMC than the inorganic salts. The calculations also predicted that the salts dissolve more likelyin EC than in DMC in general. Moreover, the results from the study were used to discuss the capacity fading mechanism duringthe storage of lithium-ion batteries.© 2009 The Electrochemical Society. /H20851DOI: 10.1149/1.3239850 /H20852All rights reserved.
+Manuscript submitted May 18, 2009; revised manuscript received July 27, 2009. Published October 9, 2009.
+The solid electrolyte interface /H20849SEI/H20850 ﬁlm formed on the electrode
+in lithium-ion battery cells is believed to be one of the most critical
+factors that determine battery performance, and it has been the sub-ject of intense research efforts in the past.1-35An SEI ﬁlm affects
+battery performance characteristics such as the self-discharge, thecycle life, the safety, the shelf life, and the irreversible capacity. Yet,the nature of the SEI ﬁlm, such as the ﬁlm formation mechanism,composition, and ﬁlm characteristics, is still little understood. In thisreport, we focus on materials that form SEI ﬁlms on the activematerial surface of negative electrodes.
+Among the important battery performance factors, the lifetime of
+lithium-ion batteries is increasingly a matter of concern as the mar-ket introductions of automobiles equipped with lithium-ion batteriesnear. It is believed that SEI ﬁlm characteristics such as their me-chanical and thermodynamics properties govern the lifetime to asigniﬁcant extent.
+1During cycling, the electrode undergoes volume
+expansions and contractions, which may result in fractures of SEIﬁlms. Dissolution of the ﬁlm may expose the electrode surface to theelectrolyte, prompting reactions with the electrolyte that reduce thecell capacity.
+4,34,35It has long been known that lithium-ion batteries
+suffer a capacity loss during storage.2Jean et al. found that the SEI
+ﬁlm formed on carbon-based negative electrodes was not stablewhen stored in contact with electrolytes, promoting self-discharge.3
+Vetter et al. proposed that cell aging stemmed from an increaseddegradation of SEI ﬁlms as the ﬁlm started to break down or todissolve in the electrolyte.
+4Furthermore, Du Pasquier et al. reported
+that a peak identiﬁed as the decomposition of SEI components indifferential scanning calorimetry /H20849DSC/H20850 measurements disappeared
+after rinsing the negative electrode with dimethyl carbonate /H20849DMC/H20850,
+suggesting that they were soluble in DMC.5Safari et al. developed
+an aging model for lithium-ion batteries based on solvent decompo-sitions as the source of capacity fading, simulating various batteryaging proﬁles.
+6Most previous modeling works are also based on
+similar mechanisms: solvent decompositions7,8or continuous SEI
+ﬁlm formations.9Indeed, Geniès et al. observed an increased resis-tance from the SEI after the storage of a cell for 6 weeks.10This
+observation suggests changes in SEI ﬁlm characteristics during stor-
+age. Apparently, capacity fading during aging results, at least in part,from the dissolution of the SEI ﬁlm components in the electrolytefollowed by continuous decomposition reactions of the electrolyte,leading to further SEI ﬁlm formation. Here, we focus on the disso-lution of SEI ﬁlm components, which are largely made of lithiumsalts.
+Recently, Abraham et al. found that when a degraded negative
+cell was disassembled and the negative electrode was rinsed in theDMC, the cell capacity recovered to a point comparable to the ca-pacity measured during the cell’s initial cycles.
+11Likewise, Brous-
+sely et al. reported that negative electrodes dismantled after more
+than 1 year of storage under a charged state at 60°C, but once rinsed
+with water, demonstrated an ability to cycle lithium at the sameinitial speciﬁc capacity and polarization.12These previous ﬁndings
+not only provide important information on the SEI ﬁlm–solvent in-teractions, but may also suggest a method by which the faded ca-pacity of a lithium-ion battery can be recovered. Yet, no detailedstudy of the solubility of the individual SEI components into anelectrolyte solvent has been reported except for a computationalstudy.
+36Previous discussions on SEI ﬁlm dissolutions were based on
+indirect observations such as the changes in peaks of X-ray photo-
+electron spectroscopy /H20849XPS/H20850 or DSC measurements.5,13The objec-
+tive of this study is to examine the solubility of a series of SEI ﬁlmcomponents. The lithium salts studied here included lithium ﬂuoride
+/H20849LiF/H20850, lithium hydroxide /H20849LiOH/H20850, lithium carbonate /H20849Li
+2CO3/H20850,
+lithium oxalate /H20851/H20849LiCO 2/H208502/H20852, lithium methyl carbonate
+/H20849LiOCO 2CH3/H20850, and lithium ethyl carbonate /H20849LiOCO 2C2H5/H20850. Their
+solubility was measured in DMC. Because the characteristics of SEI
+ﬁlms, including their compositions, vary depending on the activematerials and the electrolyte, it is our hope that measurements of thesolubility of individual lithium salts would apply to a wide range ofSEI ﬁlm compositions. Computational tools were used not only tointerpret the experimental data, but also to supplement the data by
+analyzing other salts such as lithium oxide /H20849Li
+2O/H20850, lithium methox-
+ide /H20849LiOCH 3/H20850, and dilithium ethylene glycol dicarbonate
+/H20851/H20849CH2OCO 2Li/H208502, to be referred to as LiEDC /H20852. The heat of dissolu-
+tion for each salt in DMC was calculated by molecular dynamics*Electrochemical Society Active Member.
+zE-mail: ken_tasaki@m-chem.comJournal of The Electrochemical Society, 156 /H2084912/H20850 A1019-A1027 /H208492009/H20850
+0013-4651/2009/156 /H2084912/H20850/A1019/9/$25.00 © The Electrochemical SocietyA1019
+) unless CC License in place (see abstract).  ecsdl.org/site/terms_use  address. Redistribution subject to ECS terms of use (see 130.217.227.3 Downloaded on 2014-06-23 to IP 
+/H20849MD/H20850 simulations and was compared with the experimental results
+from the solubility measurements where possible. The heat of dis-
+solution for each salt in ethylene carbonate /H20849EC/H20850 was also calculated
+for comparison.
+All of the lithium salts studied here have been experimentally
+observed, and the reactions to produce the salts have beenproposed.1,5,14-35The reactions associated with the production of
+lithium salts are summarized below,1,5,14-35where LiPF 6is used as
+the initial lithium salt
+LiPF6→LiF + PF5 /H208511/H20852
+LiPF6+H2O→LiF + POF3+2 H F /H208512/H20852
+/H20849CH2O/H208502C=O+2 L i++2 e−→Li2CO3+C H2=C H2 /H208513/H20852
+Li2CO3+ LiPF6→3LiF + POF3+C O2 /H208514/H20852
+Li2CO3+2 H F→2LiF + CO2+H2O /H208515/H20852
+2CO2+2 L i++2 e−→Li2CO3+C O /H208516/H20852
+H2O+L i++e−→LiOH +1
+2H2 /H208517/H20852
+LiOH + Li++e−→Li2O+1
+2H2 /H208518/H20852
+Li2CO3+P F5→2LiF + POF3+C O2 /H208519/H20852
+ROCO2R+L i++e−→LiOCO2R+1
+2R2 /H2085110/H20852
+2LiOCO2R+H2O→Li2CO3+ 2ROH + CO2 /H2085111/H20852
+ROCO2R+2 L i++2 e−→Li2CO3+R2 /H2085112/H20852
+LiOCO2R+H F→L i F+R O H+C O2 /H2085113/H20852
+ROCO2R+2 L i++2 e−→2LiOR + CO /H2085114/H20852
+2/H20849CH2O/H208502C=O+2 L i++2 e−→ /H20849CH2OCO2Li/H208502+C H2=C H2
+/H2085115/H20852
+/H20849CH2OCO2Li/H208502→Li2CO3+C H2=C H2+C O2+1
+2O2/H2085116/H20852
+Li2CO3→Li2O+C O2 /H2085117/H20852
+O2+4 L i++4 e−→2Li2O /H2085118/H20852
+/H20849CH2OCO2Li/H208502+2 L i++2 e−→ /H20849LiCO2/H208502+/H20849CH2OLi/H208502/H2085119/H20852
+2CH3OCO2Li + 2Li++2 e−→ /H20849LiCO2/H208502+ 2LiOCH3 /H2085120/H20852
+where R is either CH 3or C 2H5; thus, R 2can be either C 2H6or
+C4H10, respectively. As can be seen in the above reactions, some
+lithium salts are products of direct reductions of organic solvents,while the others are decomposition products, often further consum-ing lithium. Some reactions produce water, which can set off addi-tional salt decomposition steps. Many of the above reactions areinterdependent, mostly in equilibrium. This suggests a complex se-ries of cascading reactions at the SEI during storage. We attempt toaddress the role of the salt dissolution in the SEI ﬁlm formationreactions and the SEI ﬁlm components and the compositions as awhole.
+Experimental
+LiF, Li
+2CO3,L i 2C2O4, and LiOH were purchased from Aldrich,
+while LiOCO 2CH3and LiOCO 2C2H5were purchased from Orga-
+nomed /H20849Coventry, RI/H20850, which synthesized them according to the
+procedure of Dedryvère et al.37DMC was purchased from Ferro
+Corp. /H20849Cleveland, OH/H20850. The chemicals were used as received. Ini-
+tially, we attempted to measure the solubility of the salts by dissolv-ing them in DMC and measuring the Li concentration with an in-ductively coupled plasma /H20849ICP/H20850 or with ﬂame ionization. However,
+a weak Ar line that overlapped the Li line in the ICP interfered withthe ICP measurement, while the ﬂame ionization measurementswere not sufﬁciently reproducible. Instead, solubilities of the salts inDMC were determined by measuring ion conductivities using atemperature-compensated Oakton Acorn CON-6 conductivity meterfrom Oakton Instruments /H20849Vernon Hills, IL/H20850. This device is designed
+for water solutions, not DMC solutions, so we followed the follow-ing procedure. All chemical operations were carried out in a glovebox ﬁlled with high quality Ar gas. Excess salt was put in a 10 mLvial that was then ﬁlled with DMC. The vial was sealed, removedfrom the globe box, and shaken for 10 h at ambient temperatureunder ambient pressure to ensure that the salt–DMC solution wassaturated. Shaking the vial was extended to 1 week, but no differ-ence in the ﬁnal results was observed. The vial was transferred backinto the glove box where it was unsealed. The supernatant liquid
+was then drawn through a 2 /H9262m ﬁlter, trapping any undissolved
+salt. The saturated solution that passed through the ﬁlter was left to
+evaporate, leaving behind the salt that had been dissolved. This re-covered salt was then removed from the glove box and dissolved ina measured volume of distilled and deionized water, in which all ofthe salts were highly soluble. The concentration of the salt wasdetermined by measuring the ionic conductivity of the salt aqueoussolution and comparing that result to a set of calibration curves. Thecalibration curves were generated by dissolving a known mass of thesame salt into distilled and deionized water and measuring the re-sulting conductivity. We then successively diluted the salt aqueoussolution by factors of 2 until the conductivity meter reading was
+about 1 /H9262Sc m
+−1, near the lower limit for the meter. We repeated
+three measurements for each salt to present the mean solubility and
+one standard deviation from the mean. The temperature was main-
+tained at 25°C during the measurements. The concentration in water
+was then converted to the original concentration in DMC. Measure-
+ments for Li 2O and LiOCH 3could not be carried out because they
+reacted chemically with water. To examine a possibility that highly
+soluble impurities in the salts could have been responsible for theconductivity signals, separate experiments were run. First, each saltwas presoaked and shaken in excess DMC for about 10 h. Thesupernatant liquid with possible impurities was then discarded, andthe remaining undissolved salt was used for the solubility measure-ments according to the above procedure. The results with and with-out the presoaking procedure agreed to within experimental error.
+XPS is a common tool for the electrode surface chemistry analy-
+sis; yet, the ﬁndings vary among research groups.
+21,26,35,38-41It is
+plausible that ex situ electrode treatments before examination such
+as rinsing with a solvent may have altered the surface characteristicsin some cases. Therefore, we examined negative electrode surfacesbefore and after soaking fo r1hi nD M Ct osearch for this effect. To
+avoid using a laboratory-speciﬁc SEI ﬁlm, we examined negativeelectrodes taken out of a disassembled LM40 laptop battery packmanufactured by LGChem, model LR1865AH without any surfacepretreatment. Details of the material components used in the cell arenot known though we suspect that the artiﬁcial graphite was used forthe negative electrode. After being fully charged, the battery cellwas disassembled in a globe box under Ar atmosphere to extract thenegative electrode. It was carried under argon to a Kratos Axis Ultra
+spectrometer with a monochromatized Al K /H9251radiation /H20849h/H9263
+= 1486 eV/H20850 . The spectrometer was calibrated using the photoemis-
+sion line Ag 3d
+5/2. The core spectra were recorded with a 20 eV
+constant pass energy. No charge neutralization was used. Peak as-
+signments were made according to the previous studies.34We re-
+peated this procedure several times starting from different batteriesand analyzed representative spectra. All measurements were con-ducted at ambient temperature.
+Computational
+The lithium salt examined by computational simulations in-
+cluded, in addition to the salts subjected to the experimental mea-A1020 Journal of The Electrochemical Society ,156 /H2084912/H20850 A1019-A1027 /H208492009/H20850 A1020
+) unless CC License in place (see abstract).  ecsdl.org/site/terms_use  address. Redistribution subject to ECS terms of use (see 130.217.227.3 Downloaded on 2014-06-23 to IP 
+surements mentioned above, Li 2O, LiOCH 3, and LiEDC. Figure 1
+shows the chemical structures of all molecules involved in the cal-
+culations. Figure 2illustrates the thermodynamic cycle used in the
+calculations of the heat of dissolution for each salt in DMC and EC.
+The heat of sublimation /H20849/H9004Hsub/H20850, the heat of solution /H20849/H9004Hsol/H20850, and
+the heat of dissolution /H20849/H9004Hdiss/H20850were obtained from the following
+equations
+/H9004Hsub=/H9004Esub+RT /H2085121/H20852
+/H9004Hsol=/H9004Esol−RT /H2085122/H20852
+/H9004Hdiss=/H9004Hsub+/H9004Hsol /H2085123/H20852
+where /H9004Hsubis the energy required to bring the salt from the con-
+densed phase to the gas phase and /H9004Esolis the energy required to
+transfer the same salt from the gas phase to the organic solvent.42,43
+Both/H9004Esuband/H9004Esolare the potential energies obtained from the
+MD simulations. Rand Tare the gas constant and the absolute
+temperature, respectively. The temperature was 25°C. The volume
+change between the salt solution and the liquid /H20849DMC or EC/H20850 in the
+calculation of the heat of solution was assumed negligible.43
+The heat of dissolution predicted by MD simulations largely de-
+pends on the quality of the force ﬁeld. The force ﬁeld used to cal-culate the potential energy needed for an evaluation of the intra- andintermolecular interactions for individual molecules was COM-PASS, including automatic parameters developed by Accelrys, Inc.,except for the atomic charges.
+44-46The atomic charges were derived
+from density functional theory /H20849DFT/H20850 calculations using the
+Perdew–Burke–Ernzerhof exchange-correlation functional47,48
+through the electrostatic potential ﬁtting. The basis set was thedouble-numerical polarization basis set including one atomic orbital/H20849AO/H20850 for each occupied AO, the second set of valence AOs,
+d-functions for non-hydrogen atoms, and p-functions on hydrogenatoms.
+49The atomic charges thus derived for each salt and solvent
+are shown in Fig. 3. For each salt, 1 ns simulations were run under
+theNPT ensemble, under which the number of atoms, the pressure,
+and the temperature were constant during the simulation, for a cellhaving a side length of roughly 20 Å. The exception was LiEDC,Li O CH3LiF
+Li O HLi O Li
+CO
+OO L i Li(a)
+(b)
+(c)
+(d)
+(e)
+(i)
+(j)OO
+OO L iLi
+(h)CO
+OO Li
+R
+R=CH3,C2H5
+(f)
+(g)OOOO
+OOLi Li
+Figure 1. The chemical structures of all molecules studied: /H20849a/H20850lithium ﬂuo-
+ride, /H20849b/H20850lithium oxide, /H20849c/H20850lithium hydroxide, /H20849d/H20850lithium methoxide, /H20849e/H20850
+lithium carbonate, /H20849f/H20850lithium methyl /H20849R=C H3/H20850or ethyl cabonate /H20849R
+=C2H5/H20850,/H20849g/H20850dilithium ethylene glycol dicarbonate, /H20849h/H20850lithium oxalate, /H20849i/H20850
+DMC, and /H20849j/H20850EC.
+solid+solvent solutiongas + so lvent
+HsubHsol
+Hdiss
+Figure 2. The thermodynamic cycle used for the calculations of the heat of
+sublimation /H20849/H9004Hsub/H20850, the heat of solution /H20849/H9004Hsol/H20850, and the heat of dissolution
+/H20849/H9004Hdiss/H20850.
+Figure 3. /H20849Color online /H20850The atomic
+charges for the salts, not shown for the
+hydrogen atoms, used in computer model-ing. /H20849a/H20850–/H20849j/H20850 show the same molecules as
+those in Fig. 1. The structures displayed
+were taken from the optimized structuresby energy minimization by DFT calcula-tions. See the text for details.A1021 Journal of The Electrochemical Society ,156 /H2084912/H20850 A1019-A1027 /H208492009/H20850 A1021
+) unless CC License in place (see abstract).  ecsdl.org/site/terms_use  address. Redistribution subject to ECS terms of use (see 130.217.227.3 Downloaded on 2014-06-23 to IP 
+which required longer simulations, 2 ns, especially in solid, due to
+its larger molecular size. The average value from several runs wastaken for the potential energy used for the heat calculations. Thelong range interactions, both van der Waals and electrostatic inter-actions, were treated by the Ewald summation.
+50The crystal struc-
+tures were used for the solids when the crystallographic data were
+available. For LiOH,51LiF,52/H20849LiCO 2/H208502,53Li2CO3,54and Li 2O,55the
+crystal structure was used, while amorphous structures were gener-
+ated for the others using the Amorphous Cell software package.46
+Results and Discussion
+Figure 4shows a log–log plot of the calibration curves for each
+salt in water used to determine the salt concentration from the ionconductivity measurements. The average slope for all of the curves
+was 0.95 /H110060.06, which is close to the expected value of 1. The
+observed linear relationship between the logarithm of the ion con-
+ductivity and the logarithm of the salt concentration may be consis-tent with a well-known relationship between the ion conductivityand the concentration
+/H9268=N
+AezCu /H2085124/H20852
+where /H9268is the conductivity of the salt in water, NAis the Avogadro
+number, eis the electron charge, zis the charge number of the salt
+ion, Cis the concentration of the salt, and uis the mobility of the
+salt in water. Assuming that uis constant over a wide range of C,a
+linear relationship with a slope of 1 between log /H9268and log Cis
+expected. The concentration obtained from the curve was then con-verted to the original concentration in DMC.
+Table Isummarizes the results from the solubility measurements
+for the salts in DMC. In the table, the solubility is expressed in
+terms of both ppm /H20849mass/mass/H20850 and molarity M /H20849mol L
+−1/H20850of each
+salt in DMC. It is well accepted that the solubility of a solute in a
+solvent is related to the similarity between their molecular
+structures.56As expected, the two organic salts, LiOCO 2CH3andLiOCO 2C2H5, dissolved more than other salts. The former was more
+soluble than the latter in DMC because of the closer structural simi-
+larity of the former to DMC than the latter. The dilithium salts,
+Li2CO3and /H20849LiCO 2/H208502, were the least soluble among them. The salts
+were likely to dissolve in the order of LiOCO 2CH3
+/H11022LiOCO 2C2H5/H11022LiOH/H11022LiF/H11022/H20849LiCO 2/H208502/H11022Li2CO3in terms
+ofM. Assuming that a salt constitutes 10% of a 50 nm thick SEI
+ﬁlm having a total of 1 cm2of surface area, a somewhat arbitrary
+assumption, the volume of pure DMC required to dissolve Li 2CO3is
+only 77.5 /H9262L. This simple estimate is consistent to the ﬁnding by
+Abraham et al.11and Du Pasquier et al.,5though the individual
+components in the SEI ﬁlm were not reported in their work. Still, the
+above estimate is based on a very rough assumption. Kang et al.57
+and West et al.58suggested that the SEI can also be induced to
+dissolve via an electrochemical process.
+Though the above experiment dealt with the solubility of indi-
+vidual salts separately, the solubility of a full SEI ﬁlm in pure sol-vents can also be observed. Figure 5illustrates the XPS spectra for
+the negative electrode taken from a commercial battery before andafter soaking in the solvents. Given the little information on theactive material for the electrode and the electrolyte used in the bat-tery cell, the discussion is limited to a qualitative interpretation. Thefour core peaks are shown in the ﬁgure: Li 1s, C 1s, F 1s, and O 1s.The peaks taken before /H20849the broken line/H20850 and after soaking in DMC
+/H20849the solid line/H20850 highlight a sharp contrast on the electrode surface
+characteristics. The spectra, in general, exhibit a reduced intensityafter soaking in DMC except for the C 1s spectrum. This observa-tion suggests considerable changes in the electrode surface chemis-try, presumably dissolution of the SEI ﬁlm components into DMC.The spectra for the electrode before soaking conﬁrm the presence oflithium salts such as LiF at 685 eV in the F 1s spectrum and at 56
+eV in the Li 1s spectrum,
+13Li2CO3at 55.5 eV in the Li 1s spectrum
+and at 533 eV in the O 1s spectrum,34and organic salts at around
+531 eV in the O 1s spectrum.34After soaking in DMC, the C 1s peak
+at around 285 eV, due to the graphite carbon, was enhanced, sug-
+gesting that the SEI ﬁlm dissolution exposed the graphite surface.
+The increased peaks both around 290 eV in the C 1s spectrum andaround 687 eV in the F 1s spectrum after soaking may be due to thesalts that resided in the lower SEI layer before soaking and appearedafter the upper SEI layer was removed by dissolution in DMC. The
+former peak position is close to that of Li
+2CO3, while the latter
+resembles that of LiPF 6though it is possible that the peak is due to
+the binder poly/H20849vinylidene diﬂuoride /H20850. These results are consistent
+with the report by Andersson and Edsröm.34Lu et al. attributed the
+change in the negative electrode surface chemistry during storage to
+the decomposition of the original salts except for the lithiumsulfates.38Our intention here is not to quantitatively compare the
+solubility of individual salts with the XPS data but rather to examinethe relevance of our solubility measurements for the individuallithium salts as the SEI ﬁlm components. The electrode examinedhere was soaked in pure DMC; thus, the result does not reﬂect exactconditions in a real cell.
+Table IIlists the heat of dissolution for each salt obtained from
+MD simulations, along with the heat of sublimation and the heat ofsolution in DMC and EC. LiEDC has a large exothermic heat of
+dissolution, while LiOCO
+2CH3shows a moderately exothermic
+heat. Our previous work predicted the heat of dissolution for LiEDC-3.5-3-2.5-2-1.5-1-0.500.511.5
+-3 -2.5 -2 -1.5 -1 -0.5 0 0.5 1 1.log/CID1/CID1
+logC
+Figure 4. The calibration curves used for the determination of the salt con-
+centration in water: LiOH /H20849/H17040/H20850,L i2CO3/H20849/H17034/H20850,L i F/H20849/L50098/H20850, /H20849LiCO2/H208502/H20849/H17005/H20850,
+LiC2H5CO3/H20849/H17039/H20850, and LiCH3CO3/H20849/H12331/H20850. The logarithm of the ion conductivity
+was plotted against the logarithm of the salt concentration for each salt. The
+unit for the conductivity was mS cm−1. The unit for the concentration was
+mg salt per 20 mL water. All the measurements were conducted at 25°C.
+Table I. The solubility of various lithium salts in DMC. The measurements were conducted at
+25°C.
+Li2CO3 /H20849LiCO2/H208502 LiF LiOH LiOCO2C2H5LiOCO2CH3
+ppma6/H1100619 /H1100654 /H1100611 4 /H1100684 7 /H1100697 3 /H1100630
+Mb/H20849mol L−1/H20850/H110031040.9/H110060.2 1.0 /H110060.5 1.7 /H110060.4 6.8 /H110063.6 5.3 /H110061.0 9.6 /H110063.9
+aParts per million in mass/mass.
+bSalt molarity.A1022 Journal of The Electrochemical Society ,156 /H2084912/H20850 A1019-A1027 /H208492009/H20850 A1022
+) unless CC License in place (see abstract).  ecsdl.org/site/terms_use  address. Redistribution subject to ECS terms of use (see 130.217.227.3 Downloaded on 2014-06-23 to IP 
+to be endothermic.36However, the force ﬁeld used in the previous
+work was different from the current one and never compared against
+any experimental data. The heat of dissolution for the rest is eitherexothermic or endothermic, depending on the salt or the solvent.The salts tend to dissolve somewhat more in EC than in DMC, ingeneral, due to the higher polarity of EC than DMC. The order inwhich the heat of dissolution becomes more endothermic in DMCcoincides well with the order of solubility in terms of the molarityobtained from the experiment, at least for those for which the ex-perimental data were obtained. An exception is LiOH, which is pre-
+dicted to be more soluble than LiOCO
+2C2H5though a qualitative
+agreement is still met within the experimental errors, as shown be-
+low.
+Figure 6plots the ratio of the molarity in the natural logarithmic
+scale /H20849ln/H20849M1/Mn/H20850/H20850against the difference in the heat of dissolution
+between the salts divided by RT/H20849−/H20851/H9004Hdiss/H208491/H20850−/H9004Hdiss/H20849n/H20850/H20852/RT/H20850,
+where 1 and n refer to LiOCO 2CH3and any other salt, respectively.
+ln/H20849M1/Mn/H20850is expressed by a bar including the experimental errors
+in the ﬁgure. The relative positions of − /H20851/H9004Hdiss/H208491/H20850
+−/H9004Hdiss/H20849n/H20850/H20852/RTwith the statistical errors shown by the horizontal
+line fall within the experimental errors of the corresponding
+ln/H20849M1/Mn/H20850, demonstrating the relative solubility of the experimental
+data reasonably reproduced by the calculations. Both experimentsand calculations show Li 2CO3as the least soluble salt in DMC. A
+thin ﬁlm of sputtered Li 2CO3has been used as a passivation ﬁlm on
+the negative electrode surface to prevent electrolyte
+decompositions.58
+Crystal structures were not used for all the salts in the simula-
+tions because crystallographic data were available only for LiOH,
+LiF, /H20849LiCO 2/H208502,L i 2CO3, and Li 2O. Instead, amorphous structure
+forms were used for other salts. The effect of not using a crystal
+structure on the heat of dissolution was examined for those salts forwhich the crystal structure is known. For amorphous simulations, toavoid having a system stuck in a shallow potential energy well, thecell was ﬁrst heated to 600 K and then gradually cooled to 298 K;this was followed by a 1–2 ns simulation at the same temperature.
+For LiOH, LiF, /H20849LiCO
+2/H208502,L i 2CO3, and Li 2O, the values of the heat
+of dissolution obtained from such amorphous simulations were 1.24,
+7.45, 8.49, 23.94, and 80.02 kcal mol−1, respectively. The differ-
+ences from those obtained from the crystal simulations ranged from0.14 kcal mol
+−1for LiOH to 37.38 kcal mol−1for Li 2O. Yet, the
+order in the heat of dissolution either in DMC or EC was not altered.
+Some studies have found amorphous regions in SEI ﬁlms.13
+Experimental data for a direct comparison to the calculations are
+limited. Table IIIsummarizes the comparison with the available lit-
+erature values, the heat of vaporization for DMC59and EC,60and3008001300180023002800
+280 282 284 286 288 290 292 294C1s
+02000400060008000100001200014000
+680 685 690 695F1s
+300350400450500550600650700
+50 52 54 56 58 60Li1s
+7001200170022002700320037004200
+525 527 529 531 533 535 537 539O1sFigure 5. /H20849Color online /H20850C 1s, F 1s, Li 1s,
+and O 1s XPS spectra for the negative
+electrode before soaking /H20849the broken line /H20850
+and after soaking /H20849the solid line/H20850 in DMC
+f o r1ha tr o o mt e m perature.
+Table II. The heat of sublimation, the heat of solution, and the heat of dissolution for various lithium salts „kcal mol−1…(obtained as average
+over 1 ns MD simulations at 25°C).
+Li2OaLi2CO3a/H20849LiCO2/H208502aLiFaLiOCH3 LiOHaLiOCO2C2H5 LiOCO2CH3 LiEDC
+In DMC
+/H9004Hsub 98.97 79.57 83.01 62.26 50.47 95.50 52.24 49.02 148.40
+/H9004Hsol /H1100255.72 /H1100266.05 /H1100271.26 /H1100251.74 /H1100245.94 /H1100293.82 /H1100250.44 /H1100252.38 /H11002169.46
+/H9004Hdiss 42.66 12.93 11.16 9.92 3.94 1.10 1.21 /H110023.95 /H1100221.65
+In EC
+/H9004Hsub 98.97 79.57 83.01 62.26 50.47 95.50 52.24 49.02 148.40
+/H9004Hsol /H1100255.59 /H1100258.49 /H1100276.44 /H1100253.81 /H1100252.06 /H1100295.23 /H1100256.63 /H1100253.68 /H11002161.85
+/H9004Hdiss 42.79 20.49 5.98 7.86 /H110022.18 /H110020.313 /H110024.99 /H110025.25 /H1100214.04
+aThe crystal structure was used for the simulations. See Ref. 51-55.A1023 Journal of The Electrochemical Society ,156 /H2084912/H20850 A1019-A1027 /H208492009/H20850 A1023
+) unless CC License in place (see abstract).  ecsdl.org/site/terms_use  address. Redistribution subject to ECS terms of use (see 130.217.227.3 Downloaded on 2014-06-23 to IP 
+also the heat of sublimation for LiF,61all of which are reasonably
+reproduced by the calculations. One can argue that the errors asso-
+ciated with both the heat of sublimation and the heat of solution byour calculations may be canceled out because the heat of dissolution
+is a summation of /H9004H
+suband/H9004Hsol. However, the comparison of
+/H9004Hsubwith the experimental data does not support the claim, at least
+for LiF. Still, the calculations are only meant to be compared to the
+experiments qualitatively because they only give the heat of disso-lution and the entropy is difﬁcult to calculate for the systems stud-ied. We believe, however, that the relative discussion among thesalts studied is still relevant, judging from the plots in Fig. 4.
+Lithium diffusion in each salt solid was also examined using the
+results from computer simulations. The self-diffusion coefﬁcient, D,
+of the lithium ion can be calculated by the following equationD= lim
+t→/H11009/H20855/H20841r/H20849t/H20850−r/H208490/H20850/H208412/H20856
+6t/H2085125/H20852
+where /H20841r/H20849t/H20850−r/H208490/H20850/H208412is the mean-square displacement of the lithium
+ion, with r/H20849t/H20850andr/H208490/H20850being its position at time = tand 0, respec-
+tively, obtained from the trajectory of the simulations. The bracket
+denotes an ensemble average from the simulations. Table IVindi-
+cates the self-diffusion constant for each salt in solid thus obtained.The calculated values vary widely among the salts, with the organicsalts having higher diffusion constants and with the inorganic saltshaving much lower constants in general. The difference largelystems from the amorphous and the crystal structures used for simu-lations. Yet, the values should not be taken as quantitative, given theonly qualitative agreement obtained for the calculations with respectto the solubility data.
+Our results show that the organic lithium salts of an SEI ﬁlm are
+more likely to dissolve in the electrolyte than the inorganic salts
+though the Li
++concentration in the electrolyte affects the solubility
+of the lithium salts as the SEI ﬁlm components in the electrolyte.
+Among the salts, LiEDC has the largest exothermic heat of dissolu-tion. Organic salts can be the majority of the SEI components fromsolvent reductions,
+32LiEDC having been reported as the major com-
+ponent of SEI ﬁlms,14,15,34and their layers are often positioned
+above the inorganic components.62,63Andersson and Edsröm also
+reported based on XPS measurements that LiEDC was removedfrom the electrode surface in a cell stored after 7 days,34without
+identifying the cause.
+Based on our results, combined with previous studies on reac-
+tions of lithium salts and organic solvents, we will speculate as towhat happens to the SEI ﬁlm during storage. The organic lithiumsalts of the SEI ﬁlm may dissolve into the electrolyte in the begin-ning of storage, depending on their solubility. Because the inorganicsalts often form a particulate morphology, as has been reported,
+32,34
+exposing the active negative electrode surface, they promote reduc-tions of the organic solvent along with further consumption oflithium. The exposed surface is prone to the reactions with the elec-trolyte to form more SEI ﬁlms, consuming more lithium.
+4,34,35Be-
+cause the major component, LiEDC, possesses two lithium ions permolecule, its high solubility only accelerates the lithium consump-tion. This process of the organic lithium salts being dissolved intothe electrolyte and their redeposition on the exposed active materialsurface may be repeated as long as there are reactants to be con-sumed and enough kinetic energy is available. Such a process of SEIﬁlm dissolution and redeposition during electrode cycling has beenpreviously discussed.
+13-3 -2 -1 0
+ln(M1/Mn) (experiments)
+/CID1/CID1/CID3/CID3/CID2/CID2Hdiss(1) – /CID2/CID2Hdiss(n)]/RT(calculations)
+Li2CO3
+Li2C2O4
+LiF
+LiOH
+LiOCO2C2H5
+LiOCO2CH3-60 -50 -40 -30 -20 -10 0
+Figure 6. /H20849Color online/H20850 The natural logarithm of M1/Mn,l n /H20849M1/Mn/H20850, the
+lower axis, plotted against − /H20851/H9004Hdiss //H208491/H20850−/H9004Hdiss //H20849n/H20850/H20852/RT, the upper axis, for
+the salts where 1 refers to LiOCO2CH3while nrefers to any other salt. The
+wide bar represents ln /H20849M1/Mn/H20850with the experimental error, while the per-
+pendicular line shows − /H20851/H9004Hdiss //H208491/H20850−/H9004Hdiss //H20849n/H20850/H20852/RT, with the statistical er-
+ror shown by a thin horizontal line.
+Table III. Comparisons of calculations and experimental data. The experimental data are in the parentheses. The temperatures measured and
+calculated for DMC, EC, and LiF were 25, 150, and 25°C, respectively.
+DMC EC LiF
+Heat of vaporization, kcal mol−19.47/H110060.48 /H208499.26a/H20850 12.04/H110060.42 /H2084913.45b/H20850 —
+Heat of sublimation, kcal mol−1— — 62.26 /H2084964.59c/H20850
+aReference 59.
+bReference 60.
+cReference 61.
+Table IV . The self-diffusion coefﬁcient for the lithium salt solid (obtained from mean-square displacements of the lithium ion calculated fromMD simulations performed at 25°C, according to Eq. 25).
+Li
+2OaLi2CO3a/H20849LiCO2/H208502aLiFaLiOCH3 LiOHaLiOCO2C2H5 LiOCO2CH3 LiEDC
+D/H11003107cm2s−11.6/H1100310−59.0/H1100310−44.6/H1100310−33.5/H1100310−51.1 1.3 /H1100310−30.3 0.7 0.8
+aThe crystal structure was used for the simulations. See the text for the references.A1024 Journal of The Electrochemical Society ,156 /H2084912/H20850 A1019-A1027 /H208492009/H20850 A1024
+) unless CC License in place (see abstract).  ecsdl.org/site/terms_use  address. Redistribution subject to ECS terms of use (see 130.217.227.3 Downloaded on 2014-06-23 to IP 
+We also speculate that the new SEI ﬁlm formed during storage
+may be different from that before storage because some of the SEI
+lithium salts studied here can be produced by a decomposition of the
+other salts. For example, Li 2CO3is decomposed to yield Li 2O.19
+Furthermore, Zhuang and Ross proposed that lithium oxalate found
+in an SEI ﬁlm may be formed by a decomposition of lithium alkylcarbonate,20which has been conﬁrmed by another group.21It has
+been proposed that LiEDC can be decomposed into Li 2CO3as
+well.30During storage or cycling, some components studied here
+may become more predominant than others, which makes the solu-bility of an SEI ﬁlm as a whole more complex.
+Figure 7summarizes the reactions comprising some of Eq. 1-20,
+which may occur at the active material surface or in the SEI ﬁlmduring the ﬁrst charge cycle and the subsequent storage. Not allequations are included due to the space limitation. Figure 7is not
+intended to accurately describe the reactions in the SEI ﬁlm. Rather,Fig.7is to illustrate schematically the cascading reactions of lithium
+salts set off by the reduction reactions of the electrolyte while con-suming more lithium ions, going further down the successive reac-
+tions. Most of the cascading lithium salt reactions end at LiF, Li
+2O,
+and /H20849LiCO 2/H208502, with many reactions leading to LiF. LiF crystallites
+have been found on the graphite surface in the LiPF 6electrolyte
+after storage.34In the absence of these decomposition reactions of lithium salts,
+the lithium ions would be simply recycled through the dissolution of
+lithium salts into the electrolyte, and capacity loss would not occurthrough this mechanism. Likewise, without dissolution of the saltsinto the electrolyte, the succession of salt decompositions wouldeventually come to cease, as the availability of reactants becomesless, thus reducing the rate of capacity fading. Yet, the capacity faderate does not decline and may even grow in some cases duringstorage
+8,10though a loss of integrity of the cells is a possibility.12
+Furthermore, the growth of SEI ﬁlms has also been observed by
+XPS, scanning electron microscopy analysis, and othermeans.8,10,34,38We propose that it is the dissolution of some of the
+salts and the subsequent reduction of the electrolyte that drive the
+cascade decomposition reactions to a signiﬁcant degree by supply-ing the reactants for the salt decompositions, consuming lithiumcontinuously, and contributing to more SEI ﬁlm growth.
+During storage, the reduction reactions may produce more or-
+ganic salts under a very low current,
+62which further promotes dis-
+solution into the electrolyte, triggering more reactions with the elec-
+trolyte. It follows that during storage, the SEI ﬁlm undergoes cyclesof dissolution into the electrolyte and formation of the ﬁlm on thegraphite surface through further reactions with the electrolyte. In themeantime, the decomposition reactions from the lithium salts toother salts continue, giving rise to progressively more inorganic
+components such as LiF, Li
+2CO3, and Li 2O, including an organic
+salt such as /H20849LiCO 2/H208502, all of which are less soluble in the organic
+solvents.
+Figure 8illustrates a hypothetical evolution in the SEI ﬁlm com-
+position during storage, showing only a few cycles of dissolution,
+reduction, and decomposition–redeposition of the SEI ﬁlm compo-nents. The organic components should also include the polymericphase, which is a part of the SEI ﬁlm,
+1,34but the discussion of the
+polymer phase is beyond the scope of this paper. As the compositionof the SEI ﬁlm becomes more inorganic, the diffusion of lithiumions through the ﬁlm may be more hindered, as the results in TableIVsuggest. The increased impedance from the SEI during aging has
+been reported.
+10This model, however, is not meant to describe any-
+thing on the ﬁlm thickness, but rather on the ﬁlm composition.
+Because the SEI ﬁlm is likely to be phase-separated between the
+crystal and the amorphous phases and also because it undergoes acontinuous transformation of the compositions through salt dissolu-tions, reductions, and decompositions, the ﬁlm may lack a funda-mental thermodynamic stability. Cohen et al. suggested that SEIcomponents are in a state of dynamic equilibrium with constantchanges in the SEI morphology caused by dynamic dissolution andprecipitation of its constituents.
+64Still, our discussion is entirely
+based on the solubility results of the lithium salts and thereforeshould be taken only as a speculation. Though our model is consis-tent with previous ﬁndings,
+8-10,34,38,64,65further detailed study is
+warranted. Also, the capacity fading mechanism discussed here isEC + DMC
+Li2CO3 LiOCO2Me + LiEDC2Li+
+2e-Li+
+e-dissolution
+(CO2Li)22Li+
+2e-
+LiOCH32e-2Li+
+LiFH2OLiOH
+Li+
+e-
+CO2LiPF6HFdissolution
+PF5Li+
+e-Li2O
+2Li+ 2e-COH2
+POF3CO2O2 CH2CH2CO2
+Figure 7. Reactions associated with the formation of SEI ﬁlms, the decom-
+positions, and the dissolution of the salts, possibly occurring during storage,
+illustrating progressive lithium consumptions by the reactions when LiPF6
+was used as the lithium salt and EC and DMC were used as the organic
+solvents. All the reactions were taken from literatures,1,5,14-35though not all
+of Eq. 1-20 could be included due to the space limitation. Some by-products
+are also not shown for clarity.
+days days
+organic saltsinorgan ics a l t s
+dissolution
+/decompositionssolvent reduction
+/decompositions
+LiEDC, LiOCO2REC, DMC, LiPF6,..Figure 8. /H20849Color online /H20850A hypothetical
+representation of the SEI ﬁlm composi-
+tional change through cycles of dissolu-tions and decompositions of salts and sol-vent reductions during storage. The farright ﬁgure does not necessarily representthe composition at the end of storage. Theouter layer of the SEI ﬁlm on the edgeside of graphite may have the organic
+components, including LiEDC, LiOCO
+2R,
+and some polymeric materials, among oth-
+ers. The inorganic components are shownby particle-like domains, including LiF,
+Li
+2CO3,L i2O, and others. The composi-
+tion of the inorganic salts depends on the
+cell conditions.A1025 Journal of The Electrochemical Society ,156 /H2084912/H20850 A1019-A1027 /H208492009/H20850 A1025
+) unless CC License in place (see abstract).  ecsdl.org/site/terms_use  address. Redistribution subject to ECS terms of use (see 130.217.227.3 Downloaded on 2014-06-23 to IP 
+only based on the SEI characteristics on the anode side. The imped-
+ance of the SEI on the cathode increases during storage.66
+Conclusion
+The solubility of lithium salts, which are well-known individual
+SEI components, has been determined in DMC through ion conduc-tivity measurements. Among the salts studied here, the order in
+which the salt was likely to dissolve was LiOCO
+2CH3
+/H11022LiOCO 2C2H5/H11022LiOH/H11022LiF/H11022/H20849LiCO 2/H208502/H11022Li2CO3. The or-
+ganic salts were more likely to dissolve than the inorganic salts in
+DMC. The heat of dissolution for some more salts in DMC and ECwas also calculated by computer simulations. The predicted heat ofdissolution in DMC and EC became more exothermic in the order of
+LiEDC /H11022LiOCO
+2CH3/H11022LiOH/H11022LiOCO 2C2H5/H11022LiOCH 3
+/H11022LiF/H11022/H20849LiCO 2/H208502/H11022Li2CO3/H11022Li2O. The relative solubility
+among the salts examined by experiments was reproduced by our
+calculations. LiEDC is found to have a particularly large exothermicheat of dissolution in both DMC and EC. Our XPS experiments alsoshowed that the SEI ﬁlm on the negative electrode surface dissolvein pure DMC within a short period of time.
+We speculate that during storage, an SEI ﬁlm undergoes a cycle
+of ﬁlm formation, dissolution, redeposition, and decomposition,which result in a continuing consumption of lithium, thus reducingthe capacity further. This cycle also causes a continuous change inthe ﬁlm compositions during storage, affecting the SEI impedance.Further study is required to examine in detail the correlation be-tween the SEI composition and capacity fading. The measurementsof the solubility at different temperatures will be the subject of ournext report. The combined information from Tables I-III and Fig. 7
+may be instructive to design a stable SEI ﬁlm without a high resis-
+tance against the Li
++transfer. Tables IandIIgive the solubility data
+on lithium salts, which determine the SEI ﬁlm stability during stor-
+age, Fig. 7shows what would possibly remain in the ﬁlm after
+storage, and Table IVprovides the information on the Li+transfer.
+Computer modeling of solubility for such a heterogeneous sys-
+tem as the SEI ﬁlm including organic salts, inorganic salts, andorganic solvents is challenging due to the lack of parameters as wellas experimental data and has been rarely reported. This work at-tempts to model the complex nature of SEI ﬁlm components; yet,the current force ﬁeld may require further improvements because ithas been validated through only a few direct comparisons with ex-perimental data. With an improved force ﬁeld and additional experi-mental data, more reliable predictions are possible, for example, forthe solubility of SEI components at other temperatures.
+10Such pre-
+dictions may lead to a better understanding of battery degradation.
+Acknowledgments
+The authors thank Dr. David Rigby, Dr. Matthew Hat, and Dr.
+George Fitzgerald of Accelrys Software, Incorporated and MariaMilitello and Dr. Ion Halalay of General Motors for their very help-ful comments and advice. We acknowledge the arrangement madeby Professor Ann Marie Sastry of the University of Michigan forMerry Walker’s work at General Motors.
+Mitsubishi Chemical USA assisted in meeting the publication costs of this
+article.
+References
+1. E. Peled, D. Goloditsky, and D. J. Penciner, in Handbook of Battery Materials ,J .
+O. Besenhard, Editor, p. 419, Wiley-VCH, Weinheim /H208491999/H20850.
+2. A. Andersson, K. Edström, and J. O. Thomas, J. Power Sources ,81-82,8/H208491999/H20850.
+3. M. Jean, A. Chausse, and R. Messina, Abstract 146, p. 169, The 192nd Electro-
+chemical Society Meeting Abstracts, Vol. 192, Paris, France, 1997.
+4. J. Vetter, P. Novák, M. R. Wagner, C. Veit, K. C. Moller, J. O. Besenhard, M.
+Winter, M. Wohlfahrt-Mehrens, C. Vogler, and A. Hmmouche, J. Power Sources,
+147, 269 /H208492005/H20850.
+5. A. Du Pasquier, F. Disma, T. Bowmer, A. S. Gozdz, G. Amatucci, and J.-M.
+Tarascon, J. Electrochem. Soc. ,145, 472 /H208491998/H20850.
+6. M. Safari, M. Morcrette, A. Teyssot, and C. Delacourt, J. Electrochem. Soc. ,156,
+A145 /H208492009/H20850.
+7. R. Darling and J. Newman, J. Electrochem. Soc. ,145, 990 /H208491998/H20850.8. R. P. Ramasamy, J. W. Lee, and B. N. Popov, J. Power Sources ,166, 266 /H208492007/H20850.
+9. P. Ramadass, B. S. Haran, P. M. Gomadam, R. White, and B. N. Popov, J. Elec-
+trochem. Soc. ,151, A196 /H208492004/H20850.
+10. S. Geniès, D. Brun-Buisson, Y.-F. Wu, F. Mattera, and J. Merten, Abstract 1280,
+The 214th Electrochemical Society Meeting Abstracts, Vol. 802, Honolulu, 2008.
+11. D. P. Abraham, J. L. Knuth, D. W. Dees, I. Bloom, and J. P. Christophersen, J.
+Power Sources, 170, 465 /H208492007/H20850.
+12. M. Broussely, Ph. Biensan, F. Bonhomme, Ph. Blanchard, S. Herreyre, K. Nechev,
+and R. J. Staniewicz, J. Power Sources, 97–98,1 3/H208492001/H20850.
+13. S. Leroy, F. Blanchard, R. Dedryvère, H. Martinez, B. Carre, D. Lemordant, and D.
+Gonbeau, Surf. Interface Anal. ,37, 773 /H208492005/H20850.
+14. D. Aurbach, Y. Ein-Eli, B. Markovsky, A. Zaban, S. Luski, Y. Carmeli, and H.
+Yamin, J. Electrochem. Soc. ,142, 2882 /H208491995/H20850.
+15. D. Aurbach, M. D. Levi, E. Levi, and A. Schechter, J. Phys. Chem. B ,101, 2195
+/H208491997/H20850.
+16. S. Leroy, F. Blanchard, R. Dedryvère, H. Martinez, B. Carre, D. Lemordant, and D.
+Gonbeau, Electrochim. Acta ,47, 1423 /H208492002/H20850.
+17. A. Augustsson, M. Herstedt, J.-H. Guo, K. Edstrom, G. V. Zhuang, P. N. Ross, Jr.,
+J.-E. Rubensson, and J. Nordgren, Phys. Chem. Chem. Phys. ,6, 4185 /H208492004/H20850.
+18. H. Cheng, C. Zhu, M. Lu, and Y. Yang, J. Power Sources ,173, 531 /H208492007/H20850.
+19. S. S. Zhang, K. Xu, and T. R. Jow, Electrochim. Acta ,51, 1636 /H208492006/H20850.
+20. G. V. Zhuang and P. N. Ross, Electrochem. Solid-State Lett. ,6, A136 /H208492003/H20850.
+21. L. Zhao, I. Watanabe, T. Doi, S. Okada, and J. Yamaki, J. Power Sources ,161,
+1275 /H208492006/H20850.
+22. R. Fong, U. Von Sacken, and J. R. Dahn, J. Electrochem. Soc. ,137, 2009 /H208491990/H20850.
+23. D. Aurbach, B. Markovsky, I. Weissman, E. Levi, and Y. Ein-Eli, Electrochim.
+Acta, 45,6 7/H208491999 /H20850.
+24.
+R. Dedryvère, S. Leroy, H. Martinez, F. Blanchard, D. Lemordant, and D. Gon-
+beau, J. Phys. Chem. B, 110, 12986 /H208492006/H20850.
+25. D. Aurbach, E. Zinigrad, Y. Cohen, and H. Teller, Solid State Ionics ,148, 405
+/H208492002/H20850.
+26. G. V. Zhuang, H. Yang, B. Blizanac, and P. N. Ross, Electrochem. Solid-State Lett. ,
+8, A441 /H208492005/H20850.
+27. R. Naejus, D. Lemordant, R. Coudert, and P. Willimann, J. Fluorine Chem. ,90,8 1
+/H208491998/H20850.
+28. D. Aurbach, A. Zaban, Y. Gofer, Y. Ein-Eli, I. Weissman, O. Chusid, and O.
+Abramson, J. Power Sources, 54,7 6/H208491995/H20850.
+29. Y. Ein-Eli, B. Markovsky, D. Aurbach, Y. Carmeli, H. Yamin, and S. Luski, Elec-
+trochim. Acta ,39, 2559 /H208491994/H20850.
+30. M. N. Richard and J. R. Dahn, J. Electrochem. Soc. ,146, 2068 /H208491999/H20850.
+31. O. /H20849Youngman/H20850 Chusid, E. Ein-Eli, D. Aurbach, M. Babai, and Y. Carmeli, J.
+Power Sources, 43,4 7/H208491993/H20850.
+32. H. Ota, Y. Sakata, A. Inoue, and S. Yamaguchi, J. Electrochem. Soc. ,151, A1659
+/H208492004/H20850.
+33. H. Ota, Y. Sakata, X. Wang, J. Sasahara, and E. Yasikawa, J. Electrochem. Soc. ,
+151, A437 /H208492004/H20850.
+34. A. M. Andersson and K. Edsröm, J. Electrochem. Soc. ,148, A1100 /H208492001/H20850.
+35. K. Xu, S. Zhang, and T. R. Jow, Electrochem. Solid-State Lett. ,6,A 1 1 7/H208492003/H20850.
+36. K. Tasaki, J. Phys. Chem. B, 109, 2920 /H208492005/H20850.
+37. R. Dedryvère, L. Gireaud, S. Grungeon, S. Laruelle, J.-M. Tarascon, and D. Gon-
+beau, J. Phys. Chem. B, 109, 15868 /H208492005/H20850.
+38. M. Lu, H. Cheng, and Y. Yang, Electrochim. Acta ,53, 3539 /H208492008/H20850.
+39. V. Eshkenazi, E. Peled, L. Burstein, and D. Golodnitsky, Solid State Ionics ,170,
+83 /H208492004/H20850.
+40. S. Leroy, H. Martinez, R. Dedryvère, D. Lemordant, and D. Gonbeau, Appl. Surf.
+Sci., 253, 4895 /H208492007/H20850.
+41. S.-B. Lee and S.-I. Pyun, Carbon, 40, 2333 /H208492002/H20850.
+42. C. M. Lousada, S. S. Pinto, J. N. C. Lopes, M. F. M. da Piedade, H. P. Diogo, and
+M. E. M. da Piedade, J. Phys. Chem. A, 112, 2977 /H208492008/H20850.
+43. W. L. Jorgensen, R. C. Binning, Jr., W. L. Jorgensen, and J. D. Madura, J. Am.
+Chem. Soc., 105, 1407 /H208491983/H20850.
+44. H. Sun, J. Phys. Chem. B, 102, 7338 /H208491998 /H20850.
+45.
+B. E. Eichinger, D. Rigby, and J. Stein, Polymer, 43, 599 /H208492002/H20850.
+46. The software package is available from Accelrys, Inc., 10188 Telesis Ct, San Di-
+ego, CA.
+47. J. P. Perdew, K. Burke, and M. Ernzerhof, Phys. Rev. Lett. ,77, 3865 /H208491996/H20850.
+48. J. P. Perdew, K. Burke, and M. Ernzerhof, Phys. Rev. Lett. ,78, 1396 /H208491997/H20850.
+49. S. Sadhukhan, D. Munoz, C. Adamo, and G. E. Scuseria, Chem. Phys. Lett. ,306,
+83 /H208491999/H20850.
+50. P. Ewald, Ann. Phys. (Paris) ,54, 519 /H208491918/H20850.
+51. N. W. Alcock, Acta Crystallogr., Sect. B: Struct. Crystallogr. Cryst. Chem. ,B27,
+168 /H208491971/H20850.
+52. J. Thewlis, Acta Crystallogr. ,8,3 6/H208491955/H20850.
+53. B. F. Pedersen, Acta Chem. Scand. (1947-1973) ,23, 1871 /H208491969/H20850.
+54. Y. Idemoto, J. W. Richardson, N. Koura, S. Kohara, and C.-K. Loong, J. Phys.
+Chem. Solids ,59, 363 /H208491998/H20850.
+55. F. A. Shunk, Consitution of Binary Alloys , 2nd suppl., McGraw-Hill, New York
+/H208491969/H20850.
+56. D. W. Krevelen, Properties of Polymers , 2nd ed., Elsevier, Amterdam /H208491976/H20850 .
+57.
+S.-H. Kang, D. P. Abraham, A. Xiao, and B. L. Lucht, J. Power Sources ,175, 526
+/H208492008/H20850.
+58. W. C. West, J. F. Whitacre, B. V. Ratnakumar, E. Brandon, J. O. Blosiu, and S.
+Surampudi, Jet Propulsion Laboratory Technical Reports Server, Document ID
+20060032390, Jet Propulsion Laboratory, Pasadena, CA /H208492000/H20850.
+59. W. V. Steele, R. D. Chirico, S. E. Knipmeyer, and A. Nguyen, J. Chem. Eng. Data ,
+42, 1008 /H208491997/H20850.
+60. C. S. Hong, R. Wakslak, H. Finston, and V. Fried, J. Chem. Eng. Data, 27, 146A1026 Journal of The Electrochemical Society ,156 /H2084912/H20850 A1019-A1027 /H208492009/H20850 A1026
+) unless CC License in place (see abstract).  ecsdl.org/site/terms_use  address. Redistribution subject to ECS terms of use (see 130.217.227.3 Downloaded on 2014-06-23 to IP 
+/H208491982/H20850.
+61. M. W. Chase, Jr., C. A. Davis, J. R. Downy, Jr., D. J. Frurip, R. A. McDonald, and
+A. N. Syverud, JANAF Thermochemical Tables , 3rd ed., National Bureau of Stan-
+dard, Washington, DC /H208491985/H20850.
+62. H. Ota, T. Sato, H. Suzuki, and T. Usami, J. Power Sources, 97–98, 107 /H208492001/H20850.63. B. L. Lucht, A. Xiao, S.-H. Kang, and D. P. Abraham, Abstract 0729, p. 729, The
+214th Electrochemical Society Meeting Abstracts, Vol. 214, Hawaii, 2008.
+64. Y. S. Cohen, Y. Cohen, and D. Aurbach, J. Phys. Chem. B, 104, 12282 /H208492000/H20850.
+65. L. Larush, E. Zinigrad, Y. Goffer, and D. Aurbach, Langmuir, 23, 12910 /H208492007/H20850.
+66. M.-S. Wu and P.-C. J. Chiang, Electrochim. Acta ,52, 3719 /H208492007/H20850.A1027 Journal of The Electrochemical Society ,156 /H2084912/H20850 A1019-A1027 /H208492009/H20850 A1027
+) unless CC License in place (see abstract).  ecsdl.org/site/terms_use  address. Redistribution subject to ECS terms of use (see 130.217.227.3 Downloaded on 2014-06-23 to IP 

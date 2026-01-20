@@ -1,0 +1,884 @@
+doi:10.1006/jcht.2001.0856
+Available online at http://www.idealibrary.com on
+J. Chem. Thermodynamics 2002, 34, 337–360
+Experimental measurement and modelling of
+KBrsolubilityinwater,methanol,ethanol,andits
+binary mixed solvents at different temperatures
+S. P. Pinhoaand E. A. Macedob
+Laboratory of Separation and Reaction Engineering, Departamento de
+Engenharia Qu ´ımica, Faculdade de Engenharia, Rua Dr Roberto Frias,
+4200 - 465, Porto Portugal
+A simple and accurate apparatus has been designed to measure the solubilities of potas-
+sium bromide by an analytical method. Salt solubility data have been measured in water,
+methanol, ethanol, (water +methanol), (water +ethanol ), and (methanol +ethanol )sol-
+vents in the temperature range between 298.15 K and 353.15 K.
+A new formulation is presented for the calculation of salt solubility in pure and mixed
+solvents as a function of the temperature and solvent composition. This formulation is
+based on the symmetric convention for the normalization of the activity coefﬁcients for
+all species in solution, and makes possible direct access to the solubility product of the
+salt in terms of its thermodynamic properties. The new solubility data measured in this
+work, as well as experimental information from the open literature, are used to estimate
+the interaction parameters of the two models proposed here. One model combines the
+original Universal Quasi Chemical (UNIQUAC) equation with a Pitzer–Debye–H ¨uckel
+expression to take into account the long-range interaction forces; the other model only
+considers the short-range forces through the UNIQUAC equation with linear temperature
+dependent salt/solvent interaction parameters. Both models correlate satisfactorily the
+solubility data, although temperature and electrostatic effects are both very important
+in this type of equilibrium. Finally, some conclusions are drawn concerning the mod-
+els versatility to represent other type of equilibrium data and prediction capabilities.
+c/circlecopyrt2002 Published by Elsevier Science Ltd.
+KEYWORDS: salt; solubility; mixed solvents; UNIQUAC; modelling
+1. Introduction
+Thestudyofphaseequilibriainelectrolytesystemsandmorespeciﬁcallythedetermination
+of salt solubilities are extremely important, either from a scientiﬁc or an industrial point
+of view. Besides the many relevant indications that can be given concerning the liquid
+aAuthor to whom correspondence should be addressed. Escola Superior de Tecnologia e Gest ˜ao, Instituto
+Polit´ecnico de Braganc ¸a, Portugal (E-mail: spinho@ipb.pt).
+bE-mail: eamacedo@fe.up.pt
+0021–9614/02 c/circlecopyrt2002 Published by Elsevier Science Ltd.
+338 S. P. Pinho and E. A. Macedo
+phasestructureanditsthermodynamicproperties,itisalsoveryusefulasasupportforthe
+design and simulation of unit operations such as crystallization, extractive distillation and
+liquid–liquid extraction.(1,2)In fact, the solubility of salts can give important information
+about possible or probable solution structures and have been used along with appropriate
+classicalthermodynamicstheory,todeduceGibbsfreeenergiesoftransferfromareference
+puresolventtomixedsolvents.(3–5)Ontheotherhand,todesignprocessesinordertoﬁnd
+thebestoperationalconditions,thevariablessuchastemperatureandsolventcomposition
+shouldbeincluded.Thesedatatogetherwithotherthermodynamicpropertiesmaybeused
+to provide a methodology to correlate and/or predict salt solubilities.
+Generally, modelling processes with electrolytes is not a routine and easy task, and
+problems that usually arise in the modelling of (solid +liquid )equilibrium (SLE) are
+numerous.(6,7)Besides the different concentration scales and standard states possible to
+adopt, the major restrictive factors to establish an accurate model for SLE calculations
+include the high complexity of physical and chemical phenomena that might occur in
+the liquid phase such as solvation or association,(1)the lack of available and accurate
+data, and the broad range of the salt composition. Therefore, it is not surprising that,
+up to now, only a few studies have been carried out in this area. Lorimer(5)developed
+a method based on the unsymmetric convention for the normalization of the activity
+coefﬁcients, which introduces enormous difﬁculties in the solubility calculations due to
+theGibbsfreeenergyoftransferthatmustbeknown.Alsoduring1993,Chiavone-Filho(8)
+combinedtheUNIQUACequationwithtemperaturedependentwater/ionparameters,with
+a Pitzer–Debye–H ¨uckel (PDH) expression to take into account, respectively, the short and
+long-range interaction forces. Since each system was correlated separately, the results
+were very satisfactory, with deviations between 1.2 and 7.4 per cent. Finally, Kolker and
+de Pablo,(9,10)without using any ternary data, predicted SLE in mixed solvents with a
+non-random two liquid (NRTL) based model, achieving a reasonable agreement with the
+experimental data. The accuracy of the prediction varies from one system to another and
+the effect of temperature on the solubilities is not considered, since the study was only
+carried out at T=298.15 K.
+However, a systematic fundamental study has not been tried in the above mentioned
+studies. Thus, in this work, a simple and accurate apparatus for the measurement of
+salt solubility by an analytical method is presented. The solubility of KBr has been
+measuredinthesolventswater,methanol,ethanol, (water +methanol ),(water +ethanol ),
+and(methanol +ethanol )atdifferenttemperatures.Basedonliteratureandmeasureddata,
+the correlation and prediction capabilities of two models are studied. The solubilities can
+be calculated with an average absolute deviation around 3.6 per cent, achieving very good
+results for the prediction of the KBr solubility in ternary mixed solvents.
+2. Experimental work
+After an extensive literature search based on the compilation books by Stephen and
+Stephen.(11,12)Linke and Seidell,(13,14)and the open literature, it is possible to conclude
+that aqueous electrolyte systems have received considerable attention. However, for
+organic solvent/salt or mixed solvent/salt systems, there is a great lack of experimental
+KBr solubility in several solvents 339
+2.8
+2.62.42.22.01.81.6
+270 280 290 300 310 320 330 340KBr solubility/mass per cent
+T/K
+FIGURE 1. KBr solubility in methanol plotted against temperature: •, Lloyd et al.;(15)
+/squareplus, Germuth.(16)
+information.Forbinarysystems,itispossibletodeterminetheinﬂuenceoftemperatureon
+the solubility, but discrepancies like those shown in ﬁgure 1are usually detected.(15,16)
+Thus, if the solubility of a salt is needed, even for the most common solvents like
+methanol or ethanol, reliable information is usually not available, but luckily some rare
+comprehensive studies like the one by Stenger(17)may be found. Stenger(17)published
+the data for solubility of several salts in methanol at T=298.15 K, and concluded that
+some experimental determinations should be carried out either to check some values or to
+provide new information.
+For mixed solvent systems, the available solubility data are also very scarce and most
+of these were published before 1950. The inﬂuence of temperature on the solubility is
+almost ignored since the majority of the published data are at T=298.15 K. Therefore,
+an experimental programme was implemented to carry out the solubility measurements.
+MATERIALS
+In all experiments, distilled–deionized water was used. All the other chemicals were
+supplied by Merck; the salt KBr, with a mass fraction purity higher than 0.995, and the
+solvents, methanol and ethanol, with a minimum purity of 0.998, were employed with no
+furtherpuriﬁcation.Itshouldbementionedthattoavoidthewatersaltcontamination,salts
+were dried before use at T=393.15 K in a drying oven for a period longer than 2 days.
+340 S. P. Pinho and E. A. Macedo
+976
+4
+5
+8
+3Legend:
+1. Solution and salt
+2. Magnetic bar3. Magnetic stirrer4. Jacket5. Insulation6. Thermometer7. Glass stopper8. Thermostated water entry9. Thermostated water exit
+1
+2
+FIGURE 2. Cell for solubility measurements.
+APPARATUS
+ThejacketedcellfortheequilibriummeasurementsisbasedontheonebyChiavone-Filho
+and Rasmussen.(18)which is appropriate for SLE in electrolyte and non-electrolyte
+systems.Thecellvolumeisabout120cm3withi .d.=5cmandheight =6.5cm,enabling
+large volume samples without dragging solid salt from the bottom. The top of the cell has
+two vertical oriﬁces with diameter equal to 1 cm. One is for the mercury thermometer to
+measurethesolutiontemperatureandtheothertotakethesamples.Thejacketedglasscell
+is shown in ﬁgure 2.
+The solution temperature is determined by a mercury thermometer (Amarell Precision)
+with 0.1 K resolution and calibrated every 4 months, over the temperature range 293 K
+to 363 K with the estimated accuracy ±0.1 K. The heating water to the cell jacket was
+controlledatconstanttemperaturewithin ±0.005Kinathermostatedwaterbathandfedat
+arateof10 dm3·min−1.Thephasemixingwasachievedusingamagneticstirrerataspeed
+around 600 rpm, which ensured that the contact between the solid and liquid phases was
+established, without breaking the crystals, and preventing the formation of micro crystals
+and subsequent supersaturation.
+KBr solubility in several solvents 341
+PROCEDURE
+Desired amounts of each solvent, starting with the less volatile one, were weighed in a
+balloon-ﬂask, using a 0.1 mg precision electronic balance (model A 200 S, Sartorius) to
+prepare approximately 110 g of solvent mixture. The dried salt was quickly introduced to
+the cell with a small excess over the expected solubility limit. Immediately, the cell was
+charged with at least 75 g of the prepared solvent, the magnetic bar introduced, and the
+thermometer placed in one of the top oriﬁces. The cell was then closed and the stoppers
+wrapped with laboratory ﬁlm to prevent solvent evaporation. The solution in the cell was
+heatedanditstemperaturecontrolledbycirculatingthermostatedwaterinthejacketofthe
+cell.
+To avoid the formation of micro crystals, normally the temperature was ﬁrst set slightly
+above that of the equilibrium temperature. A cooling cycle was used for the isotherms
+at 323.15 K and 298.15 K, that is, the temperature was ﬁrst set at T=325.15 K and
+then the solubilities were measured at T=323.15 K, and T=298.15 K. It should be
+noticed that when doing a cooling cycle after the ﬁrst sampling (at T=323.15 K) fresh
+solvent mixture already prepared was added to the cell in order to decrease the amount
+of salt in the solid phase as well as the volume of the vapour phase over the liquid. The
+solubilitiesat T=348.15Kweremeasuredseparatelytoavoidlargesolventcomposition
+changes during the cooling cycle. Stirring lasted for 3 hours at the working temperature.
+The magnetic stirrer was then turned off and the equilibrium saturated solution allowed to
+settle for at least1 /2 hbefore sampling.For eachdetermination, usually3 to 4samples of
+approximately 5 cm3each were withdrawn from the saturated solution using a stainless
+steel heated jacket, where the syringe was ﬁtted, in order to preheat it at the desired
+temperature. The samples of the saturated solution were then inserted into glass vessels
+(25 cm3) with a ground-in glass stopper and immediately weighed.
+The total solvent evaporation was achieved in two stages. Initially, the samples were
+placed on a heating plate, at a temperature lower than the boiling temperature of the most
+volatilecomponent,avoidingthedraggingofsmallparticlesofsalt.Theprocessenhanced
+the formation of salt crystals in the glass vessel, which were then completely dried in a
+drying oven (Memmert) at T=393.15 K. The glass vessels remained in the drying oven
+forperiodslongerthan3days,andthencooledinadrierwithsilicagelforoneday.Finally,
+they were weighed and the process regularly repeated until a constant value was achieved.
+Each experimental data point is an average of at least three different measurements
+obeyingoneofthefollowingcriteria.Ifthesolubilityishigherthan10percentbymass,the
+quotient2 s/solubility ∗100,shouldbelowerthan0.1.Thestandarddeviation( s),withina
+set of different experimentalresults is deﬁned as,
+S=/bracketleftBigg
+1/(n−1)n/summationdisplay
+i=1(xi−x)2/bracketrightBigg1/2
+, (1)
+wherexiis the experimental solubility of sample iandxis the arithmetical mean of n
+experimental results. If the experimental solubility is less than 10 per cent, this criterion
+is difﬁcult to attain and in this case an equivalent criterion is that the standard deviation
+should be lower than 0.005.
+342 S. P. Pinho and E. A. Macedo
+TABLE 1. Solubility (grams of salt
+per 100 grams of saturated solution) of
+KBr in water, methanol, and ethanol at
+different temperatures
+T/K Water Methanol Ethanol
+298.15 40.713 2.063 0.135
+303.15 41.670 2.150
+313.15 43.359 2.324
+323.15 44.932 2.503 0.185
+333.15 46.360 2.672
+343.15 47.725
+348.15 48.349
+353.15 48.961 0.232
+TABLE 2. Solubility of KBr (grams of salt per 100 grams of saturated solution) in
+(water +methanol ), and (methanol +ethanol) solvents. The mixed solvent composition
+is expressed as water (w/primewater)or methanol (w/prime
+methanol)mass fraction on a salt free basis
+Water +methanol Methanol +ethanol
+Salt solubility Salt solubility
+w/primewaterT=298.15 KT=323.15 K w/prime
+methanolT=298.15 KT=323.15 K
+0.1000 3.124 4.258
+0.2000 5.206 7.303 0.2060 0.286 0.369
+0.3000 8.350 11.484
+0.4000 12.291 16.326 0.3999 0.513 0.652
+0.5000 16.662 21.424
+0.6000 21.334 26.506 0.6025 0.892 1.124
+0.7000 26.131 31.435
+0.8000 31.033 36.210 0.8001 1.386 1.721
+0.9000 35.833 40.660
+SOLUBILITY DATA
+Themeasuredsolubilitiesinsinglesolventsystemsarereportedintable 1.Thewater/KBr
+system was studied over the temperature range between 298.15 K and 353.15 K, while
+for methanol/KBr, the maximum temperature was 333.15 K. The ethanol/KBr system
+was studied at three different temperatures (298.15, 323.15, and 348.15) K since the salt
+solubilities are too low and the temperature dependency is not pronounced.
+The measured solubilities of KBr in (water +methanol ), and (methanol +ethanol )
+mixed solvents at T=298.15 K, and T=323.15 K, are given in table 2. Table3
+KBr solubility in several solvents 343
+TABLE 3. Solubility of KBr (grams of salt per 100 grams of
+saturated solution) in (water +ethanol) solvents. The mixed
+solventcompositionisexpressedaswatermassfractiononasalt
+free basis (w/primewater)
+Water +ethanol
+Salt solubility Salt solubility
+w/primewaterT=298.15 KT=323.15 K w/primewaterT=348.15 K
+0.1000 0.734 1.141 0.1000 1.593
+0.2000 2.678 4.010 0.2002 5.430
+0.3000 6.112 8.671 0.3000 11.060
+0.4000 10.374 14.043 0.3997 17.262
+0.5000 14.997 19.542 0.4995 23.317
+0.5999 19.370 24.908 0.6000 29.023
+0.7000 24.574 30.016 0.6992 34.124
+0.8000 29.656 35.015 0.8006 39.238
+0.9000 35.121 39.991 0.9000 43.929
+reports the solubilities of KBr in (water +ethanol )mixed solvents at the temperatures
+(298.15, 323.15, and 348.15) K. The solubility as for the binary systems, is expressed as
+mass per cent, while the solvent composition is expressed as water (w/prime
+water)or methanol
+(w/prime
+methanol)mass fraction on a salt free basis.
+3. Analysis of the data
+The quality of the measured data may be investigated comparing it with literature values
+reported in the compilation books published by Stephen and Stephen.(11,12)Linke and
+Seidell,(13,14)and in the open literature: for the water/KBr system the comparison can be
+easily done. However, for the other systems, data at temperatures different from 298.15 K
+arenotavailablewhichmakesdifﬁcultorevenimpossibletheconfrontationoftheobtained
+experimental results. So, a comparison is only possible for the solubility of KBr in water,
+and in (water +ethanol) mixed solvent at T=298.15 K.
+In ﬁgure 3it is possible to observe the good agreement between the solubility of KBr
+in water obtained in this work and those reported by Linke and Seidell.(13)As shown in
+ﬁgure4,forthesolubilityofKBrin(water +ethanol)at T=298.15Kagoodresemblance
+between the data obtained in this work, and those reported by Delesalle and Heubel(19)is
+observed in all the solvent composition range.
+4. Solid–liquid equilibrium modelling
+The common practice in electrolyte thermodynamics in the use, for the ions, of the
+unsymmetric convention for the normalization of the activity coefﬁcients, which for the
+344 S. P. Pinho and E. A. Macedo
+50
+484644424038
+290 300 310 320 330 340 350 360
+T/KKBr solubility/mass per cent
+FIGURE 3. KBr solubility in water plotted against temperature: •, Linke and Seidell;(13)/squareplus, this
+work.
+0.0 0.2 0.4 0.6 0.8 1.045
+40353025201510
+5
+0
+Water mass fraction (salt free basis)KBr solubility/mass per cent
+FIGURE 4. Plot of KBr solubility in (water +methanol) plotted against mass fraction of water at
+T=298.15 K:•, Delesalle and Heubel;(19)/squareplus, this work.
+KBr solubility in several solvents 345
+representation of (vapour +liquid) equilibrium (VLE) does not introduce any difﬁculties,
+sincetheequilibriumcriteriaonlyinvolvesthesolventspecies.ForSLEcalculations,using
+this unsymmetric convention, a major difﬁculty arises from the fact that the salt standard
+chemical potential in the liquid phase, which depends on the mixed solvent composition,
+should be known. However, no suitable models for that property exist yet and so, to
+overcome that problem, a new formulation based on the symmetric convention for all
+species in solution and in the ionized mole fraction basis(20,21)for the concentration scale
+is presented here.
+The salt solubility product (Ksalt)is deﬁned as
+Ksalt=(Qf±xsalt/v)v. (2)
+In equation ( 2)xsaltis the salt mole fraction on ionized basis, f±the mean ionic rational
+activity coefﬁcient, vthe sum of the anion and cation stoichiometric coefﬁcients, and Qa
+constant related to those coefﬁcients. Thus, the salt solubility calculation is possible if an
+activitycoefﬁcientmodeland Ksaltareavailable.Inordertoobtain Ksalt,athermodynamic
+cycle was idealized between the pure solid and liquid salt phase states which, after some
+assumptions, leads to the following expression:(22)
+Ksalt=exp{/Delta1Hf/R(1/Tf−1/T)+/Delta1cpf/R[Tf/T−1+ln(T/Tf)]}.(3)
+The solubility product is related to some thermodynamic properties of the salt such as
+the melting temperature (Tf), the enthalpy of fusion (/Delta1Hf)atTf, and the change of heat
+capacity (/Delta1Cpf), between the liquid and solid state also at Tf, deﬁned by:
+/Delta1Cpf=Cp(Tf)liquid −Cp(Tf)solid, (4)
+Equation ( 3) has been widely applied for the representation of solid–liquid equilibrium
+of non-electrolyte systems, namely of binary hydrocarbon mixtures,(23)hydrocarbons in
+mixedsolvents,(22,24)andsugarsinpureandmixedsolvents,(25–28)Kolker(29,30)hasbeen
+well succeeded in the calculation of salt solubility in water, using this procedure, but has
+pointed out the high sensitivity on the heat of fusion for the obtained results. Concerning
+the activity coefﬁcient models the two approaches proposed are following presented.
+UNIQUAC +PDH MODEL
+The most widely used models to represent VLE in mixed solvents electrolyte systems
+semi-empirical. Thus, in this work a semi-empirical model based on the assumption that
+the symmetric molar excess Gibbs free energy (GE)of the system on mole fraction basis
+is a linear combination of two terms is proposed:
+GE=GE
+UNIQUAC +GE
+PDH. (5)
+The original UNIQUAC model has been chosen due to the accurate results obtained for
+the description of the short-range forces in non-electrolyte systems,(22,31)as well as for
+the representation of VLE in mixed solvent electrolyte systems.(32–34)Furthermore, it is
+possible to extend it to multicomponent systems or to a group-contribution method.
+To account for the long-range forces a PDH equation is used. Pitzer,(21)and Pitzer and
+Simonson,(35)and Simonson and Pitzer(36)have developed proper equations to calculate
+346 S. P. Pinho and E. A. Macedo
+the activity coefﬁcients of all species in the symmetric convention and ionized basis mole
+fraction scale, as used in this work. Though the published studies concerned only aqueous
+systems, those authors suggest the study with appropriate modiﬁcations of the capabilities
+of this model for mixed solvent systems.
+From equation ( 5), the rational symmetric activity coefﬁcient for any species, ion or
+solvent, can be derived as:
+lnfi=lnfUNIQUAC
+i+lnfPDH
+i. (6)
+The UNIQUAC model(32)calculates the activity coefﬁcient of species i(fUNIQUAC
+i)in
+the mole fraction scale and symmetric convention, according to:
+lnfUNIQUAC
+i=lnfC
+i+lnfR
+i. (7)
+Thecombinatorialterm fC
+i,representingthedifferencesinsizeandshapeofthespecies
+in the system, is the same asin the original equation:
+lnfC
+i=ln(φi/xi)+5qiln(θi/φi)+li−φi/xiNspec/summationdisplay
+j=1xjlj (8)
+where,
+li=5(ri−qi)−(ri−1), (9)
+the volume fraction (φi)and surface area fraction (θi)of component iare calculated with
+the relationships:
+φi=rixi/Nspec/summationdisplay
+j=1rjxj, (10)
+θi=qixi/Nspec/summationdisplay
+j=1qjxj. (11)
+In these equations, Nspecrefers to the total number of species in the solution, and pure
+molecular or ion parameters riandqiare, respectively, measures of molecular van der
+Waals volumes and molecular surface areas. The residual term fR
+i, takes short-range
+molecular energetic interactions into account, and is expressed as:
+lnfR
+i=qi/bracketleftBigg
+1−ln/parenleftBiggNspec/summationdisplay
+j=1θjτji/parenrightBigg
+−Nspec/summationdisplay
+j=1/parenleftBigg
+θiτij/Nspec/summationdisplay
+k=1θkτkj/parenrightBigg/bracketrightBigg
+. (12)
+The parameter τis given by:
+τij=exp(−aij/T), (13)
+whereaijis the UNIQUAC interaction parameter between the species iandj.
+Since the symmetric convention is used for all the components, a conversion is necessary
+when using the UNIQUAC model. In fact, for the salt, as the ion activity coefﬁcients are
+KBr solubility in several solvents 347
+ﬁrst evaluated, the calculation of their activity coefﬁcients in a pure salt system should be
+performed. The conversion can be expressed as:
+lnfi(x,T)=lnfUNIQUAC
+i(x,T)−lnfUNIQUAC
+i(vi/v,T). (14)
+This last equation requires some attention. For an ionic species i, the normalized activity
+coefﬁcient, fi,willbeequaltoonewhen xsaltisunityorintermsofionscompositionwhen
+xiis equal to the ratio vi/v. So, for a multicomponent mixture with a mole fraction vector
+xand temperature T, the ion activity coefﬁcient should be calculated using equation ( 14).
+The PDH contribution presented in equation ( 6) is given as:
+lnfPDH
+i = −z2
+iADH,x{2/bln[(1+bI1/2
+x)/(1+b(I∇
+x)1/2)]+/radicalbig
+Ix(1−Ix/I∇
+x)/(1+bI1/2
+x)},
+(15)
+where,
+ADH,x=(2∗NA)1/2/(24π)(e2/εok)3/2ρ1/2/(εT)3/2=4.4316 ·104ρ1/2/(εT)3/2.(16)
+In equation ( 15) and (16),bis a model parameter related to the closest approach of
+the ions. NAis Avogadro’s number, eis the electronic charge (C), εo, is the vacuum
+permittivity (C2·J−1·m−1),kis the Boltzmann constant (J−1·K−1). Finally, ρandε
+are, respectively, the molar density (mol·m−3)and the dielectric constant of the solvent.
+The ionic strength (Ix)is deﬁned according to:
+Ix=0.5Nion/summationdisplay
+l=iz2
+lxl, (17)
+whereNionis the number of different ionicspecies in solution.
+For electrolytes, like the ones studied in this work, with unitary charge for each ion:
+I∇
+x=z2
+i/2. (18)
+For a solvent m, the charge number is zero andequation ( 15) reduces to
+lnfPDH
+m=ADH,x2I3/2
+x/(1+bI1/2
+x). (19)
+It should be noticed that expressions ( 15) and (19) are obtained by proper differentiation
+of the excess Gibbs energy, GE
+PDH, which in the original paper was developed for single
+solventsystems.SimilarlytoKoh etal.(37)ChenandEvans,(38)andAchard etal.(39)inthis
+work, the differentiation of the parameter ADH,xwhich is solvent composition dependent
+throughthedensityandthedielectricconstantofthesolventhasbeenneglected.Thevalues
+of that parameter are, however, evaluated as a function of the solvent composition. While
+this procedure has some degree of inconsistency, the quality of the results obtained for the
+correlations, predictions andhence industrial applications, support the approach taken.
+The use of this activity coefﬁcient model requires the knowledge of the temperature
+andcompositiondependenceofthePDHparameter ADH,xaccordingtoequation( 16),the
+distanceofclosestapproachparameter b,thestructuralparameters riandqi,ofsolventand
+ions,andﬁnallytheinteractionparametersbetweenthedifferentmoleculesorionspresent
+in the solution.
+348 S. P. Pinho and E. A. Macedo
+Thetemperatureandcompositiondependencyofthe ADH,xparameterisconsideredvia
+equation ( 16), using different methods to estimate the density and the dielectric constant
+of the solvent.
+(A) DENSITY OF THE PURE AND MIXED SOLVENT MIXTURES
+The molar density of the mixed solvent ρmscan be calculated based on the density of its
+constituents pure solvents densities (ρ∗
+m), which may be found on the DIPPR Tables.(40)
+according to the empirical equation:
+ρms=1/Nsolv/summationdisplay
+m=1x/prime
+m/ρ∗
+m, (20)
+wherex/prime
+mis the salt-free mole fraction of solvent min the liquid phase.
+(B) DIELECTRIC CONSTANT OF THE PURE AND MIXED SOLVENT MIXTURES
+The dielectric constant of a solvent mixture εmsis obtained from the pure solvent values
+(εm)given by Maryott and Smith.(41)For a binary mixed solvent mixture, constituted by
+solvents 1 and 2, the Oster’s mixing rule(42)is adopted:
+εms=ε1+ {(ε2−1)(2ε2+1)/(2ε2)−(ε1−1)}ϕ2, (21)
+where ϕ2is the solvent salt free basis volumetric fraction, deﬁned for any solvent m:
+ϕm=xmρms/ρ∗
+m. (22)
+For a mixture with more than two solvents, the dielectric constant of the mixed solvent is
+estimated according to:(34)
+εms=Nsolv/summationdisplay
+m=1εmϕm. (23)
+The parameter bdepends on the short-range model used and on the solvent composition,
+and may be considered as a parameter to estimate during the experimental data ﬁtting.
+However,inthisworkaconstantvalueof14.9wasused.Thisvaluewasalsosetbyseveral
+authors for the study of phase equilibria in aqueous,(29,35)and mixed solvent electrolyte
+systems with the NRTL equation.(38,43)Achardet al.(39)using the Universal Functional
+ActivityCoefﬁcient(UNIFAC)modelbyLarsen etal.(44)havegivenaslightlyhighervalue
+for this parameter (b=17.1). The structural parameters riandqiare the measures of the
+van der Waals volumes and surface areas, respectively. For molecules and organic ions,
+they are usually estimated with the method proposed by Bondi,(45)and for the other ions,
+based on the molecular size of the ions. However, the very small values of the ionic radii
+for the cations lead to qvalues, in the range 0.1–0.5. Sander et al.(32)have concluded that
+valuesofthisorderofmagnitudereducetheﬁttingcapabilitiesoftheUNIQUACequation,
+andtherefore randqcanbetreatedasadjustableparameters.Inordertoreducethenumber
+ofparameterstoestimateinthiswork,theﬁxedvaluesusedbyMacedo etal.(33)andKikic
+etal.(46)with,respectively,theUNIQUACandUNIFACmodelsforVLEinmixedsolvent
+are applied.
+KBr solubility in several solvents 349
+UNIQUAC MODEL
+In order to test the capabilities of the UNIQUAC equation and to perform comparisons
+with the previous model, the use of the UNIQUAC equation alone, considering the salt in
+the molecular form is also suggested. Thus, for this case the rational symmetric activity
+coefﬁcient for any species, salt or solvent, can be deﬁned as
+lnfi=lnfUNIQUAC
+i. (24)
+The equations used to calculate fUNIQUAC
+ialready presented for the UNIQUAC +PDH
+model still hold for this case. The only change is the introduction of a temperature
+dependency for the interaction parameters between the salt (l)and the solvent (m)in
+accordance to:
+alm=ao
+lm+at
+lm(T−298.15), (25)
+and
+aml=ao
+ml+at
+ml(T−298.15), (26)
+wherethesuperscriptsoand trefer,respectively,tothereferenceinteractionparameterand
+to the temperature dependent parameter. This linear temperature dependence is applied
+only if the temperature interval of the available experimental data is at least 50 K. The
+structuralparameters riandqi,ofsolventsandsalts,andﬁnallytheinteractionparameters
+between the different species present in the solution are the only requirements for the
+application of this model. While for the solvents the structural parameters are the same as
+indicated before for the UNIQUAC +PDH model,(33,46)for the salts they were obtained
+from Dahl and Macedo.(47)
+5. Parameter estimation
+To estimate the energy interaction parameters for the two proposed models, a modiﬁed
+Levenberg–Marquardt method(48,49)was used to minimize the following objective func-
+tion (OBJ):
+OBJ =NSLE/summationdisplay
+p=1ωd[(xcalc
+salt,p−xexp
+salt,p)/xexp
+salt,p]2+NVLE/summationdisplay
+p=1ωd[(φcalc
+p−φexp
+p)/φexp
+p]2,(27)
+where calc and exp mean the experimental and calculated values according to the model,
+NSLEandNVLEare, respectively, the total number of experimental SLE and VLE data
+points, φis the osmotic coefﬁcient, ωdis a weighting factor for data set number d, and
+p refers to the experimental point. To calculate the salt solubility using the developed
+methodology, it is useful to rewrite equation ( 2) in a more explicit way:
+xcalc
+salt=vK1/v
+salt/(Qf±). (28)
+From equation ( 28), the salt solubility calculation involves an iterative procedure for
+350 S. P. Pinho and E. A. Macedo
+the system composition, since it depends on the activity coefﬁcients, which in turn are
+composition dependent. To be able to perform the calculations, the KBr thermodynamic
+properties, that must be known, were taken from the JANAF thermochemical tables.(50)
+A reliable database on salt solubility and osmotic coefﬁcient data was built to allow the
+estimation of the relevant energy interaction parameters needed. The solubility data used
+includes the experimental results obtained in this work, as well as those selected from the
+open literature.
+To accept a solubility data set, since there is no consistency test for SLE, different
+procedure can be implemented. In this work, two coherence tests were used. One involves
+a comparison between the accepted binary salt solubility values with those reported for
+mixed solvent sources. The second involves the estimation of the quality of the salt
+solubility isotherms along the solvent composition making a curve ﬁt with an empirical
+equation and analyse the deviations from the curve. For (water +KBr), 26 solubility data
+points, and 118 osmotic coefﬁcients(51,52)data points in the temperature range between
+273.15 K and 373.15 K, covering the concentration range from zero up to saturation,
+were used to estimate the interaction parameters for each model proposed here: four
+parameters ( ao
+water ,KBr,ao
+KBr,water,at
+water ,KBr,at
+KBr,water) for the UNIQUAC model, and for
+theUNIQUAC +PDHmodel,4water/ionparameters( awater ,K+,awater ,Br−,aK+,water,and
+aBr−,water) and 2 cation/anion parameters ( aK+,Br−,aBr−,K+).
+It is important to mention that to ﬁt the data points selected, the weighting factors
+ωdhave been set equal to 1 for salt solubility data, and 0.2 for the osmotic coefﬁcients.
+This was done because the main purpose of this work is the correlation and prediction of
+salt solubility in mixed solvents. Accordingly, for the experimental VLE data used in the
+parameter estimation, for which the number of experimental data points is much higher
+than for the solubilities, a low weight factor was used.
+For the (water +methanol +KBr), 43 solubilities data points were collected and used
+to estimate the parameters ( ao
+methanol ,KBr,ao
+KBr,methanol) for the UNIQUAC model (no
+temperature dependency was introduced, because of the narrow temperature range), and
+for the UNIQUAC +PDH model, 4 methanol/ion parameters ( amethanol ,K+,amethanol ,Br−,
+aK+,methanol,aBr−,methanol). Additionally, the two interaction parameters between the
+solvents water and methanol were also estimated for both models. The other relevant
+parameters to represent the mixed solvent systems involving ethanol were obtained
+regressingthe72datapointscollectedforthe(water +ethanol)and(methanol +ethanol)
+mixedsolvents:besidesthefourinteractionparametersbetweenthesolvents( awater ,ethanol,
+aethanol ,water,amethanol ,ethanol,aethanol ,methanol) needed for both models, 4 interaction
+parameters ( ao
+ethanol ,KBr,ao
+KBr,ethanol,at
+ethanol ,KBr,at
+KBr,ethanol) were also estimated for
+the UNIQUAC model, and 4 ethanol/ion parameters ( aethanol ,K+,aethanol ,Br−,aK+,ethanol,
+aBr−,ethanol) were regressed for the UNIQUAC +PDH model.
+As a matter of convenience, the experimental data for the solubility of KBr in pure
+methanolandethanolwereincluded,respectively,inthe(water +methanol)and(water +
+ethanol) mixed solvents datasets.
+Forsystemsinvolvingorganicsolvents,noexperimentalVLEinformationwasincluded
+in the database, since it turned out during the minimization process that it was difﬁcult to
+represent simultaneously, with high accuracy, both types of data.
+KBr solubility in several solvents 351
+TABLE 4. New interaction parameters ao(K) andatfor the
+UNIQUAC model
+Water Methanol Ethanol KBr
+Water 0.0 1013 134.9 −131.5
+0.7010t
+Methanol −258.7 0.0 −131.6 −113.2
+Ethanol −346.7 57.13 0.0 144.4
+1.878t
+KBr 66.67 1002 104.3 0.0
+−0.2137a−1.038a
+aAccording to equations ( 25), and (26).
+TABLE 5.Newinteractionparameters(K)fortheUNIQUAC +PDH
+model
+Water Methanol Ethanol K+Br−
+Water 0.0 −648.3 −1073 −693.5 −444.1
+Methanol −169.3 0.0 −42.38 −1336 1281
+Ethanol −274.7 −59.68 0.0 −1501 311.4
+K+−355.8 1892 2049 0.0 14.77
+Br−−340.5 −505.6 8568 −1650 0.0
+6. Results and discussion
+The new estimated interaction parameters for the UNIQUAC and the UNIQUAC +PDH
+models are listed, respectively, in tables 4and5.
+The quality of the correlations and a comparison between the performance of the
+proposed models can be madeby calculating the absolute average deviation (AAD)
+AAD =100/NdataNdata/summationdisplay
+p=1|(ycalc
+p−yexp
+p)/yexp
+p|, (29)
+whereyrepresents the thermodynamic property under study, the salt solubility or the
+osmoticcoefﬁcient,and Ndataisthetotalnumberofexperimentalpointsforeachproperty.
+Table6summarizes the AAD values obtained in the correlation of both salt solubility
+and osmotic coefﬁcients with the UNIQUAC and the UNIQUAC +PDH models.
+Concerning the (water +KBr), from the results shown in table 6, it is possible to
+conclude that while the UNIQUAC model is slightly superior in the representation of salt
+352 S. P. Pinho and E. A. Macedo
+TABLE 6. AAD, and number of parameters estimated in the correlation of salt
+solubility, and osmotic coefﬁcients with the UNIQUAC and UNIQUAC +PDH
+models
+UNIQUAC UNIQUAC +PDH
+AAD
+Per centParametersAAD
+Per centParameters
+φ 12.20 2.61
+Water 4 6
+Solubility 2.22 2.60
+Water +methanol 4.03 4 3.02 6
+Water +ethanol 3.55 3.98
+8 8
+Methanol +ethanol 5.06 2.51
+55
+50454035
+30
+270 290 310 330 350 370
+T/KKBr solubility/mass per cent
+FIGURE 5. Solubility of KBr in water plotted against temperature: comparison between the
+experimentaldataandmodelcurves. •,LinkeandSeidell;(13)/squareplus,thiswork:——,UNIQUAC; ······,
+UNIQUAC +PDH.
+solubility, the UNIQUAC +PDH model is much more accurate for the correlation of
+osmotic coefﬁcient data. Despite the fact that two more parameters have been estimated
+for the UNIQUAC +PDH model, it should be pointed out that the temperature inﬂuence
+on the solubility and osmotic coefﬁcients is considered directly in the UNIQUAC model
+through the atparameters, while for the other model the temperature inﬂuence on the
+KBr solubility in several solvents 353
+1.5
+1.41.31.21.1
+1.0
+0.9
+0.8
+0.0 1.0 2.0 3.0 4.0 5.0 6.0
+Molality/mol
+.Kg–1Osmotic coefficient
+FIGURE 6. Correlated and experimental osmotic coefﬁcients in (water +KBr) plotted against
+molality at T=298.15 K:•, Hamer and Wu;(52)——, UNIQUAC; · · · · ··, UNIQUAC +PDH.
+properties is only considered in the change of the solvent density and dielectric constant.
+The good quality for the salt solubility correlation can be observed in ﬁgure 5.
+On the other hand, the importance of a PDH type expression in the representation
+of the electrostatic forces in electrolyte systems is completely shown. For very diluted
+solutionstheseforcesaredominant(22,51)andtheUNIQUAC +PDHmodelcan,asshown
+in ﬁgure6, accurately represent the osmotic coefﬁcients in that concentration region.
+For the mixed solvent systems from table 6, it is possible to conclude that both models
+represent with similar accuracy the salt solubility data, although for (water +methanol)
+and (methanol +ethanol) mixed solvents, the UNIQUAC +PDH model is superior. The
+average accuracy is around 3.9 per cent. In ﬁgure 7for the (water +methanol) mixed
+solvent,theexperimentalsolubilityofKBriscomparedwiththecalculatedvalueswiththe
+models at the two different temperatures studied. The UNIQUAC +PDH model presents
+a more reliable description in all the solvent composition range.
+Showninﬁgure 8isacomparisonbetweentheexperimentalsolubilitiesobtainedinthis
+workandthosecalculatedusingthemodelsforthe(water +ethanol)mixedsolvent.Again,
+bothmodelsrepresentwelltheexperimentalcurves.Thesamenumberofparameterswere
+estimatedforbothmodels.Actually,withoutusinganydirecttemperaturedependency,the
+UNIQUAC +PDH model describes with an accuracy similar to the UNIQUAC model,
+the temperature inﬂuence on the solubility for (water +ethanol) mixed solvent. This is in
+part due to the fact that the PDH term accounts for the electrostatic interactions with the
+correcttemperatureandcompositiondependency.Moreover,itshouldberememberedthat
+to represent the solubility in (water +ethanol), data were correlated simultaneously with
+354 S. P. Pinho and E. A. Macedo
+50
+40302010
+0
+0.0 0.2 0.4 0.6 0.8 1.0
+Water mass fraction (salt free basis)KBr solubility/mass per cent
+FIGURE 7. Solubility of KBr in (water +methanol) plotted against mass fraction of water: •,
+T=298.15 K and /squareplus,T=323.15 K measured in this study; ——, UNIQUAC; · · · · ··, UNIQUAC
++PDH.
+50
+40302010
+0
+0.0 0.2 0.4 0.6 0.8 1.0
+Water mass fraction (salt free basis)KBr solubility/mass per cent
+FIGURE 8. Solubility of KBr in (water +ethanol) plotted against mass fraction of water: •,
+T=298.15 K;/squareplus,T=323.15 K and /squaresolid,T=348.15 K measured in this study; ——, UNIQUAC;
+· · · · ··, UNIQUAC +PDH.
+KBr solubility in several solvents 355
+0.0 0.2 0.4 0.6 0.8 1.03.0
+2.52.01.51.00.50.0
+Methanol mass fraction (salt free basis)KBr solubility/mass per cent
+FIGURE9.SolubilityofKBrin(methanol +ethanol)plottedagainstmassfractionofmethanol: •,
+T=298.15 K and /squareplus,T=323.15 K measured in this study; ——, UNIQUAC; · · · · ··, UNIQUAC
++PDH.
+the experimental results for (methanol +ethanol), and better results were found using the
+UNIQUAC +PDH model as can be seen in ﬁgure 9.
+For the (water +ethanol +KBr), reliable experimental information was found at the
+samesolventcompositionsofthepresentstudy,butattwodifferenttemperatures,303.15K
+and313.15K.(12)Acomparisonofbothmodelsinthedescriptionofthetemperatureeffect
+on the solubility is shown in ﬁgures 10and11, at a ﬁxed solvent composition. The results
+for both models are very satisfactory.
+Absolute comparisons with other approaches are difﬁcult to carry out. None of the
+studies known so far, have performed such a systematic work on the solubility of salts
+in mixed solvents. Thus, a comparison is presented in terms of the number of parameters
+necessary to correlate this type of equilibria, using an empirical modiﬁed Setschenow
+equation of the form
+lnxsalt=λ1+λ2T+(λ3+λ4T)x/prime
+water+(λ5+λ6T)(x/prime
+water)2. (30)
+where λ1, λ2, . . . ,are the empirical parameters to be ﬁtted.
+Using only six parameters in the Setschenow equation, it is possible to represent with
+thedesiredaccuracythesolubilityofKBrinmixedsolvents.Tocomparetheperformances
+of the two proposed models against the Setschenow equation, the solubility data collected
+for (water +ethanol +KBr) were ﬁtted. The resulting expression is:
+lnxsalt= −9.4+8.915·10−3T+(1.732+2.045·10−2T)x/prime
+water+
+(4.712−2.546·10−2T)(x/prime
+water)2. (31)
+356 S. P. Pinho and E. A. Macedo
+45
+40353025
+20
+1510
+290 300 310 320 330 340 350
+T/KW’ (H2O) = 0.9
+W’(H2O) = 0.8
+W’(H2O) = 0.7
+W’(H2O) = 0.6
+W’(H2O) = 0.5KBr solubility/mass per cent
+FIGURE 10. Solubility of KBr in (water +ethanol) plotted against temperature: correlation
+capabilities of the UNIQUAC and UNIQUAC +PDH models. w’(H 2O) is the water mass fraction
+(salt free basis) in the mixed solvent. •, Stephen and Stephen;(12)/squareplus, this work; ——, UNIQUAC;
+· · · · ··, UNIQUAC +PDH.
+20
+1510
+5
+0
+290 300 310 320 330 340 350W’ (H2O) = 0.4
+W’(H2O) = 0.3
+W’(H2O) = 0.2
+W’(H2O) = 0.1
+T/KKBr solubility/mass per cent
+FIGURE 11. Solubility of KBr in (water +ethanol) plotted against temperature: correlation
+capabilities of the UNIQUAC and UNIQUAC +PDH models. w’(H 2O) is the water mass fraction
+(salt free basis) in the mixed solvent. •, Stephen and Stephen;(12)/squareplus, this work; ——, UNIQUAC;
+· · · · ··, UNIQUAC +PDH.
+KBr solubility in several solvents 357
+50
+40302010
+0
+0.0 0.2 0.4 0.6 0.8 1.0
+Water mass fraction (salt free basis)KBr solubility/mass per cent
+FIGURE 12. Solubility of KBr in (water +ethanol) plotted against mass fraction of water: •,
+T=298.15 K;/squareplus,T=323.15 K and /squaresolid,T=348.15 K measured in this study; ——, UNIQUAC;
+· · · · ··, Setschenow equation.
+Theresults,intermsofAAD,fortheUNIQUACmodel,theUNIQUAC +PDHmodel,and
+theSetschenowequationare,respectively,3.6,4.0,and4.7percent.Indeed,theUNIQUAC
+model represents more accurately the salt solubility diagram for the (water +ethanol +
+KBr).
+Figure12presents a comparison between the performances of the UNIQUAC model
+and the Setschenow equation in the calculation of the solubility of KBr in (water +
+ethanol) mixed solvent: the UNIQUAC model gives a more rigorous description of both
+the inﬂuence of the temperature and of the solvent composition on the KBr solubility.
+A stringent test of the proposed models and methodology suggested in this work to
+correlate and predict the salt solubility in mixed solvents, is the study of their capabilities
+for the description of more complex mixtures. In our experimental programme, the
+measurementofthesolubilityofKBrin(water +methanol +ethanol)solventmixturesat
+T=313.15Kwascarriedout.Table 7summarizestheresultsobtainedforthepredictions.
+The deviations between the experimental solubilities and the calculated values with the
+UNIQUACandtheUNIQUAC +PDHmodelsarealsoindicated.Itispossibletoconclude
+thattheaveragedeviation,forbothmodels,isaround3.1percentand,therefore,themodels
+canbeusedwithgoodaccuracyforpredictionpurposes.Thegoodqualityofthepredictions
+are given in ﬁgure 13. The UNIQUAC +PHD model gives a better agreement over the
+whole solvent composition range, as indicated by the average deviations given in table 7.
+358 S. P. Pinho and E. A. Macedo
+50
+403020
+10
+0
+0.0 0.2 0.4 0.6 0.8 1.0
+Water mass fraction (salt free basis)KBr solubility/mass per cent
+FIGURE 13. Solubility of KBr in (water +methanol +ethanol) plotted against mass fraction of
+water at wethanol /wmethanol =1.00:•,T=313.15 K measured in this study; ——, UNIQUAC;
+· · · · ··, UNIQUAC +PDH predictions.
+TABLE 7. Experimental and predicted solubility of KBr (grams of salt per
+100 grams of saturated solution) at T=313.15 K in (water +methanol +
+ethanol) solvents. The mixed solvent composition is expressed as water mass
+fraction in salt free basis (w/primewater), and in the ratio between the ethanol and
+methanol mass fractions
+System composition UNIQUAC UNIQUAC +PDH
+w/primewaterw/prime
+ethanol
+w/prime
+methanolExperimental Calculated Calculated
+solubility solubility Errorasolubility Errora
+0.0000 1.000 0.790 0.772 2.28 0.759 3.92
+0.2000 1.001 4.553 4.382 3.76 4.686 2.92
+0.4000 1.001 13.277 12.236 7.84 13.828 4.15
+0.5993 1.000 23.492 22.711 3.32 24.204 3.03
+0.7998 1.001 33.631 33.673 0.12 33.586 0.13
+Average 3.46 2.83
+aerror (percentage) = |(experimental −calculated)/experimental |*100.
+KBr solubility in several solvents 359
+7. Conclusions
+The simple apparatus designed for the measurement of salt solubilities in mixed solvents
+using an analytical method proved to be very successful. High precision and accurate
+results were obtained and generally the solubilities are reproducible when compared with
+the values reported in the literature.
+A new formulation for the calculation of the solubility of salts in pure and mixed
+solventsispresented.Itinvolvesthesymmetricconventionofnormalizationoftheactivity
+coefﬁcients, for all species, and the mole fraction on an ionized basis. In this way, a
+considerable simpliﬁcation is introduced since the salt solubility product can be evaluated
+in terms of its thermodynamic properties such as the melting temperature, the enthalpy of
+fusion,andthechangeofheatcapacity,betweentheliquidandsolidstate.Twomodelsare
+proposedtocorrelateand/orpredictthesaltsolubilities,theUNIQUAC +PDHmodeland
+the UNIQUAC model with linear temperature dependent parameters between the salt and
+the solvents. Both models correlate satisfactorily and with similar accuracy the solubility
+of salts in mixed solvents, but it is clearly shown that temperature and electrostatic effects
+are both very important in this type of equilibrium calculations. The average deviation
+obtained is around 3.6 per cent.
+When correlation of salt solubility diagram of a speciﬁc system is required, the
+UNIQUAC model is preferred due to the better results obtained and to its simplicity.
+The Setschenow empirical equation, using the same number of parameters as for the two
+proposed models, gives poorer representation of the solubilities of salts in mixed solvents.
+These models and this methodology are a valuable tool for the correlation and prediction
+of salt solubility in mixed solvents.
+REFERENCES
+1.Furter, W. F. Chem. Eng. Comm. 1992, 116, 35–40.
+2.Korin, E.; Soifer, L. J. Chem. Eng. Data 1997, 42, 1251–1253.
+3.Emons, H.-H.; Janneck, E.; Pollmer, K. Z. Anorg. Allg. Chem. 1984, 511, 135–147.
+4.Labban, A. K. S.; Marcus, Y. J. Solution Chem. 1991, 20, 221–232.
+5.Lorimer, J. W. Pure Appl. Chem. 1993, 65, 183–191.
+6.Perkyns, J.; Pettitt, B. M. J. Phys. Chem. 1994, 98, 5147–5151.
+7.Liu, Y.; Watanasiri, S. Chem. Eng. Progress 1999, 95, 25–42.
+8.Chiavone-Filho,O. PhaseBehaviorofAqueousGlycolEtherMixtures:(1)Vapor–LiquidEqui-
+libria(2)SaltSolubility .Ph.D.Thesis,DepartmentofChemicalEngineering,TechnicalUniver-
+sity of Denmark, Lyngby. 1993.
+9.Kolker, A.; de Pablo, J. J. Ind. Eng. Chem. Res. 1996, 35, 228–233.
+10.Kolker, A.; de Pablo, J. J. Ind. Eng. Chem. Res. 1996, 35, 234–240.
+11.Stephen, H.; Stephen, T. Solubilities of Inorganic and Organic Compounds: Binary Systems .
+Pergamon Press: Oxford. 1963.
+12.Stephen, H.; Stephen, T. Solubilities of Inorganic and Organic Compounds: Ternary Systems .
+Pergamon Press: Oxford. 1964.
+13.Linke, W. F.; Seidell, A. Solubilities of Inorganic and Metal-organic Compounds : 4th edition.
+Vol. I. American Chemical Society: Washington. 1958.
+14.Linke, W. F.; Seidell, A. Solubilities of Inorganic and Metal-organic Compounds : 4th edition.
+Vol. II. American Chemical Society: Washington. 1965.
+15.Lloyd, E.; Brown, C. B.; Glynwyn, D.; Bonnell, R.; Jones, W. J. J. Chem. Soc. 1928, 658.
+16.Germuth, F. G. J. Franklin Inst. 1931, 212, 343–349.
+360 S. P. Pinho and E. A. Macedo
+17.Stenger, V. A. J. Chem. Eng. Data 1996, 41, 1111–1113.
+18.Chiavone-Filho, O.; Rasmussen, P. J. Chem. Eng. Data 1993, 38, 367–369.
+19.Delesalle, G.; Heubel, J. J. Bull. Soc. Chim. Fr. 1972, 7, 2626–2631.
+20.Rosen, A. M. Doklady Akademii Nauk SSSR 1979, 249, 135–139.
+21.Pitzer, K. S. J. Am. Chem. Soc. 1980, 102, 2902–2906.
+22.Prausnitz, J. M.; Lichenthaler, R. N.; de Azevedo, E. G. Molecular Thermodynamics of
+Fluid-Phase Equilibria : 3rd edition. Prentice-Hall, Englewood Cliffs: New Jersey. 1998.
+23.Lohmann, J.; Joh, R. J.; Gmehling, J. J. Chem. Eng. Data 1997, 42, 1176–1180.
+24.Zhu, J.-Q.; Yu, Y.-S.; He, C.-H. Fluid Phase Equilib. 1999, 155, 85–94.
+25.Peres, A. M.; Macedo, E. A. Fluid Phase Equilib. 1996, 123, 71–95.
+26.Peres, A. M.; Macedo, E. A. Carbohydr. Res. 1997, 303, 135–151.
+27.Peres, A. M.; Macedo, E. A. Fluid Phase Equilib. 1997, 139, 47–74.
+28.Peres, A. M.; Macedo, E. A. Ind. Eng. Chem. Res. 1997, 36, 2816–2820.
+29.Kolker, A. R. Fluid Phase Equilib. 1992, 74, 109–125.
+30.Kolker, A. R. Fluid Phase Equilib. 1991, 69, 155–169.
+31.Abrams, D. S.; Prausnitz, J. M. AIChE J. 1975, 21, 116–128.
+32.Sander, B.; Fredenslund, Aa.; Rasmussen, P. Chem. Eng. Sci. 1986, 41, 1171–1183.
+33.Macedo, E. A.; Skovborg, P.; Rasmussen, P. Chem. Eng. Sci. 1990, 45, 875–882.
+34.Li, J.; Polka, H.-M.; Gmehling, J. Fluid Phase Equilib. 1994, 94, 89–114.
+35.Pitzer, K. S.; Simonson, J. M. J. Phys. Chem. 1986, 90, 3005–3009.
+36.Simonson, J. M.; Pitzer, K. S. J. Phys. Chem. 1986, 90, 3009–3013.
+37.Koh, D. S. P.; Khoo, K. H.; Chan, C.-Y. J. Sol. Chem. 1985, 14, 635–651.
+38.Chen, C.-C.; Evans, L. B. AIChE J. 1986, 32, 444–454.
+39.Achard, C.; Dussap, C. G.; Gros, J. B. Fluid Phase Equilib. 1994, 98, 71–89.
+40.DIPRTables of Physical and Thermodynamic Properties of Pure Compounds . AIChE: New
+York.1984.
+41.Maryott, A.; Smith, E. R. Tables of Dielectric Constants of Pure Liquids . National Bureau of
+Standards, Circular 514. 1951.
+42.Franks, F. Water, A Comprehensive Treatise . Plenum Press: New York. 1973.
+43.Barata, P. A.; Serrano, M. L. Fluid Phase Equilib. 1997, 141, 247–263.
+44.Larsen, B. L.; Rasmussen, P.; Fredenslund, Aa. Ind. Eng. Chem. Res. 1987, 26, 2274–2286.
+45.Bondi,A. PhysicalPropertiesofMolecularCrystals,Liquids,andGlasses .JohnWiley&Sons:
+New York. 1968.
+46.Kikic, I.; Fermeglia, M.; Rasmussen, P. Chem. Eng. Sci. 1991, 46, 2775–2780.
+47.Dahl, S.; Macedo, E. A. Ind. Eng. Chem. Res. 1992, 31, 1195–1201.
+48.Levenberg, K. Q. Appl. Math. 1944, 2, 164–168.
+49.Marquardt, D. W. J. Soc. Ind. Appl. Math. 1963, 11, 431–435.
+50.Chase,M.W.,Jr;Davies,C.A.;Downey,J.R.,Jr;Frurip,D.J.;McDonald,R.A.;Syverud,A.
+N.J. Phys. Chem. Ref. Data 1985, 14, Suppl. 1.
+51.Robinson, R. A.; Stokes, R. H. Electrolyte Solutions : 2nd edition. Butterworths: London. 1970.
+52.Hamer, W. J.; Wu, Y.-C. J. Phys. Chem. Ref. Data 1972, 1, 1047–1099.
+(Received 11 July 2000; in ﬁnal form 24 April 2001)
+WE-249

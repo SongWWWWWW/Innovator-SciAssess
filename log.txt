@@ -1,0 +1,72 @@
+[2026-01-18 03:11:07,003] [registry.py:257] Loading registry from /mnt/innovator/miniconda3/envs/sciasses/lib/python3.11/site-packages/evals/registry/evals
+[2026-01-18 03:11:07,361] [registry.py:257] Loading registry from /root/.evals/evals
+[2026-01-18 03:11:07,361] [registry.py:257] Loading registry from /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry/evals
+[2026-01-18 03:11:07,549] [_client.py:1025] HTTP Request: GET http://0.0.0.0:23333/v1/models "HTTP/1.1 200 OK"
+[2026-01-18 03:11:07,551] [scieval.py:137] [1;35mRun started: 260118031107NPJJE27F[0m
+[2026-01-18 03:11:09,058] [data.py:90] Fetching /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry/data/CHEM_polymer_property_extraction/samples.jsonl
+[2026-01-18 03:11:09,060] [data.py:90] Fetching /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry/data/CHEM_polymer_property_extraction/samples_cot.jsonl
+[2026-01-18 03:11:09,065] [eval.py:36] Evaluating 109 samples
+[2026-01-18 03:11:09,077] [eval.py:144] Running in threaded mode with 100 threads!
+  0%|          | 0/109 [00:00<?, ?it/s]  0%|          | 0/109 [00:01<?, ?it/s]
+Traceback (most recent call last):
+  File "/mnt/innovator/miniconda3/envs/sciasses/bin/scieval", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Implement/cli/scieval.py", line 166, in main
+    run(args)
+  File "/mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Implement/cli/scieval.py", line 148, in run
+    result = eval.run(recorder)
+             ^^^^^^^^^^^^^^^^^^
+  File "/mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Implement/rag_table_extract.py", line 55, in run
+    self.eval_all_samples(recorder, samples)
+  File "/mnt/innovator/miniconda3/envs/sciasses/lib/python3.11/site-packages/evals/eval.py", line 146, in eval_all_samples
+    idx_and_result = list(tqdm(iter, total=len(work_items), disable=not show_progress))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/innovator/miniconda3/envs/sciasses/lib/python3.11/site-packages/tqdm/std.py", line 1181, in __iter__
+    for obj in iterable:
+  File "/mnt/innovator/miniconda3/envs/sciasses/lib/python3.11/multiprocessing/pool.py", line 873, in next
+    raise value
+  File "/mnt/innovator/miniconda3/envs/sciasses/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/mnt/innovator/miniconda3/envs/sciasses/lib/python3.11/site-packages/evals/eval.py", line 137, in eval_sample
+    return idx, self.eval_sample(sample, rng)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Implement/match_with_func.py", line 70, in eval_sample
+    result = self.completion_fn(
+             ^^^^^^^^^^^^^^^^^^^
+  File "/mnt/innovator/miniconda3/envs/sciasses/lib/python3.11/site-packages/evals/completion_fns/openai.py", line 84, in __call__
+    result = openai_completion_create_retrying(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/innovator/miniconda3/envs/sciasses/lib/python3.11/site-packages/backoff/_sync.py", line 105, in retry
+    ret = target(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/innovator/miniconda3/envs/sciasses/lib/python3.11/site-packages/evals/utils/api_utils.py", line 31, in openai_completion_create_retrying
+    result = client.completions.create(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/innovator/miniconda3/envs/sciasses/lib/python3.11/site-packages/openai/_utils/_utils.py", line 286, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+TypeError: Completions.create() got an unexpected keyword argument 'file_name'
+Going to run the following commands:
+  scieval gpt-4o-text-only polymer_property_extraction.val.csv --registry_path /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry
+  scieval gpt-4o-text-only reaction_mechanism_qa.dev.v0 --registry_path /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry
+  scieval gpt-4o-text-only oled_property_extraction.val.csv --registry_path /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry
+  scieval gpt-4o-text-only reactant_qa.val.json --registry_path /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry
+  scieval gpt-4o-text-only electrolyte_table_qa.dev.v0 --registry_path /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry
+  scieval gpt-4o-text-only solubility_extraction.val.csv --registry_path /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry
+  scieval gpt-4o-text-only mmlu_pro_chemistry.val.v0 --registry_path /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry
+  scieval gpt-4o-text-only polymer_composition_qa.dev.v0 --registry_path /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry
+  scieval gpt-4o-text-only polymer_chart_qa.dev.v0 --registry_path /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry
+[1;32m>>> Running command: scieval gpt-4o-text-only polymer_property_extraction.val.csv --registry_path /mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry (1/9)[0m
+Traceback (most recent call last):
+  File "/mnt/innovator/miniconda3/envs/sciasses/bin/scievalset", line 7, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Implement/cli/scievalset.py", line 74, in main
+    run(cast(OaiEvalSetArguments, args), unknown_args)
+  File "/mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Implement/cli/scievalset.py", line 65, in run
+    subprocess.run(command, stdout=subprocess.PIPE, check=args.exit_on_error)
+  File "/mnt/innovator/miniconda3/envs/sciasses/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['scieval', 'gpt-4o-text-only', 'polymer_property_extraction.val.csv', '--registry_path', '/mnt/innovator/code/wangcong/Evaluation/SciAssess/sciassess/Registry']' returned non-zero exit status 1.

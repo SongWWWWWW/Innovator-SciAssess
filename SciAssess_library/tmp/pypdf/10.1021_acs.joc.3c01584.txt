@@ -1,0 +1,817 @@
+Nickel-Catalyzed O‑Arylation ofPrimaryorSecondary Aliphatic
+Alcohols with(Hetero)aryl Chlorides: AComparison ofNi(I)andNi(II)
+Precatalysts
+Kathleen M.Morrison, Nicholas J.Roberts, Samantha L.Dudra,JosephP.Tassone, MichaelJ.Ferguson,
+ErinR.Johnson,* andMarkStradiotto*
+CiteThis:J.Org.Chem.2024,89,16126−16133
+ ReadOnline
+ACCESS
+ Metrics &More
+ Article Recommendations +sıSupporting Information
+ABSTRACT: Acomparative experimental andcomputational
+studyexaminingtheinterplayoftheancillaryligandstructure
+andNioxidationstateintheNi-catalyzed C(sp2)−Ocross-
+couplingof(hetero)arylchloridesandprimaryorsecondary
+aliphaticalcoholsispresented,focusingonPAd-DalPhos (L1)-,
+CyPAd-DalPhos (L2)-,PAd2-DalPhos (L3)-,andDPPF(L4)-
+ligated[(L)NiCl] n(n=1or2)and(L)Ni(o-tol)Cl precatalysts.
+Both L1and L2werefoundtooutperformtheotherligands
+examined,withthelatterprovingtobesuperioroverall.While
+Ni(II)precatalystsgenerallyoutperformed Ni(I)species,insome
+instancesthecatalyticabilitiesofNi(I)precatalystswerecompetitivewiththoseofNi(II).Density-functional theorycalculations
+indicatethefavorabilityofaNi(0)/Ni(II) catalyticcyclefeaturingturnover-limiting C−ObondreductiveeliminationoveraNi(I)/
+Ni(III)cycleinvolvingturnover-limiting C−Cloxidativeaddition.
+■INTRODUCTION
+Themetal-catalyzed C−Ocross-coupling ofROHnucleo-
+phileswith(hetero)arylelectrophiles, traditionallyinvolving
+palladiumorcoppercatalysis,1offersausefulroutetothealkyl
+(hetero)arylethermotiffoundinbiologicallyactivecom-
+poundssuchasactivepharmaceutical ingredientsthatis
+complementary toalternativesyntheticprotocols(e.g.,
+Mitsunobu,2Williamson,3SNAr,4andothers5).Morerecently,
+thedevelopment ofnickelcatalystsforsuchcross-couplings
+hasreceivedattentioninthepursuitofanexpandedreaction
+scopewithinabase−metalcatalystsystem.6Inthiseffort,two
+parallelapproacheshaveemerged:(a)photochemical,7
+electrochemical,8oralternativeredoxstrategies9operating
+withinNi(I/III)catalyticcycles,10typicallyemployingnitrogen
+donorligands,and(b)theuseofbisphosphine-ligated11
+speciesunderthermalconditions,operatingwithinpresump-
+tiveNi(0/II)cycles.Incontrasttotheaforementioned redox
+strategies,forwhichinexpensiveandabundant(hetero)aryl
+chloridesandphenol-derived electrophiles12haveproventobe
+typicallyunsuitable,thelatterapproachemployingNi(0orII)
+precatalysts,specificallyfeaturingDalPhos-type bisphosphines,
+hasenabledsuchC−Ocross-couplings involvingprimary,13
+secondary,13andtertiaryaliphaticalcohols,14aswellas
+phenols,15includingchallengingchemoselective16reactions
+inwhichC−Ncross-coupling istypicallyfavoredoverC−O
+cross-coupling. Despitethisprogressintermsofthedevelop-
+mentofanewreactionmethodology, littleisknownregarding
+theinfluenceoftheNiprecatalystoxidationstateonthecatalyticperformanceand/ortheoperativecatalyticmanifolds
+traversedinthese(DalPhos)Ni-catalyzed C−Ocross-cou-
+plings.PreviousworkfromourgroupfocusingonC−Ncross-
+couplingsupportsthefeasibilityof(DalPhos)Ni0/IIcatalytic
+intermediates,17inkeepingwithstudiesfromothersregarding
+(bisphosphine)Ni cross-couplings (e.g.,C−N,18C−S,19and
+C−C20).Whilewehaveshownthatundersomecircumstances
+itispossibletoachieveproductiveC−Ncross-coupling
+catalysiscommencing from(DalPhos)NiIspecies,17,21itis
+unclearifturnovercommencesdirectlyfrom(DalPhos)NiIin
+thesescenariosorwhetherredoxevents(e.g.,dis/compro-
+portionation) precedeproductivecatalysis.22,23
+Withtheaimoftakingthefirststepstowardestablishinga
+betterunderstanding ofournewlydevelopedC−Ocross-
+couplingchemistry,weinitiatedastudycomparingthe
+catalyticabilitiesof(bisphosphine)NiIand(bisphosphine)NiII
+precatalysts[Figure1;bisphosphine =DalPhosor1,1′-
+bis(diphenylphosphino)ferrocene (DPPF)],bothtoassess
+theirpracticalutilityandtogainpreliminaryinformation
+regardingtheviabilityofNi(0/II)versusNi(I/III)cycles.
+Special Issue:Next-Generation Cross-Coupling
+Chemistry
+Received:July16,2023
+Revised:November20,2023
+Accepted:November27,2023
+Published:December13,2023
+Article pubs.acs.org/joc
+©2023American Chemical Society
+16126https://doi.org/10.1021/acs.joc.3c01584
+J.Org.Chem.2024,89,16126−16133
+Downloaded via SHANGHAI JIAO TONG UNIV on May 27, 2025 at 06:32:54 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+Herein,wedisclosetheresultsofthiscombinedexperimental
+andcomputational investigationfocusedonaddressingthese
+questionsinthecontextoftypicallychallenging O-arylationsof
+primaryorsecondaryaliphaticalcoholswith(hetero)aryl
+chlorides.Notably,(PAd-DalPhos)NiCl andthenewly
+reported[(CyPAd-DalPhos)NiCl]2provedtobecompetent
+Ni(I)precatalystsforsuchtransformations. Inmodeling
+representative C−Ocross-couplings usingdensity-functional
+theory(DFT)calculations,aNi(0)/Ni(II) catalyticcycle
+featuringturnover-limiting C−Obondreductiveelimination
+wasfoundtobemoreenergeticallyfavorableversusaNi(I)/
+Ni(III)cycleinvolvingturnover-limiting C−Cloxidative
+addition.■RESULTS ANDDISCUSSION
+Indesigningourcomparativecatalyticscreeningexperiments,
+wesoughttoemployboth[(L)NiICl]n(LNiI;n=1or2)and
+(L)NiII(o-tol)Cl(LNiII)precatalystsfeaturingPAd-DalPhos
+(L1),21,24CyPAd-DalPhos (L2),13,24,25PAd2-DalPhos
+(L3),17,26andDPPF(L4),19a,27asarepresentative selection
+ofbisphosphines thathaveprovenutilityinC−Oand/orC−N
+cross-couplings ofarylchlorides(Figure1B).Allbutthe
+CyPAd-DalPhos speciesL2NiIhadbeenreportedpreviously;
+wepreparedthismissingprecatalystasananalyticallypurered-
+brownparamagnetic solidviacomproportionation of(L2)Ni-
+(COD)and(L2)NiCl2,in52%isolatedyield.Thesingle-
+crystalX-raystructureofL2NiIispresentedinFigure2and
+revealsadinuclear[(L2)NiCl]2structurefeaturingbridging
+chlorideligands,asisobservedinthecrystalstructureof
+L3NiI;17conversely,L1NiI21andL4NiI19ahaveeachbeenshown
+toadoptaY-shapedmononuclear structureinthesolidstate.
+WhiletheNi−PdistancesinL2NiIaresimilartothosefoundin
+bothmononuclearL1NiIanddinuclearL3NiIDalPhos
+complexes(∼2.16−2.18 Å),theNi−ClcontactinL1NiI
+[2.1503(6)Å21]issignificantlyshorterthanthoseinL2NiI
+[2.3247(10)and2.3589(9)Å,featuringcrystallographically
+enforceddinuclearity]andL3NiI[2.3204(5)−2.3519(6) Å17].
+Wecommencedourcomparativecatalyticscreeningof
+(bisphosphine)NiIand(bisphosphine)NiIIprecatalystsby
+examiningtheC−Ocross-coupling of6-chloroquinoline (1a)
+and4-methyl-1-pentanol (2a)togive 3a,underconditions[5
+mol%Ni(Figure3)]13similartothosethathadproven
+effectivewhenusingL1NiIIorL2NiII.Highconversion(>90%)
+to3awasachievedbyuseofeitherL1NiIorL1NiII(entry1or
+2,respectively), therebyestablishingtheviabilityofemploying(bisphosphine)NiIprecatalystsinthesethermallypromoted
+C−Ocross-couplings. Undersimilarconditions,precatalysts
+basedonL2orL3offeredmoremodestconversionto3a(46−
+70%,entries3−6),whereasnoconversionwasachievedby
+usingtheDPPF-basedprecatalysts[L4NiIorL4NiII(entry7or
+8,respectively)]. Whiledecreasingtheloadingto1mol%Ni
+resultedinasignificantdecreaseinconversionto3ainthecase
+ofL1NiIorL1NiII[51%or66%(entry9or10,respectively)],
+theeffectwaslesspronouncedinthecaseoftheprecatalysts
+featuring L2orL3(entries11−14).Theindistinguishable
+catalyticperformance ofmononuclearL1NiIanddinuclear
+L2NiIatthe1mol%Niloadinglevelwouldappeartosuggest
+thatthesolid-statedifferencesobservedforthesecomplexes
+maynotcontributeimportantlyintermsofgeneratingactive
+catalyticspeciesinsolution.Despiteourpreviousobservations
+thatC−Ncross-couplings employing(bisphosphine)NiI,II
+precatalystscaninsomecasesbeenhancedbytheaddition
+ofsubstoichiometric amountsofthepresumptivereductant
+PhBPin,21theinclusionofthisadditiveundertheconditions
+usedforentries1−6wasgenerallynotbeneficial(entries15−
+20,respectively). Buildingonourinterestindevelopingcross-
+couplingswherebynucleophilechemoselectivity isachieved,16
+weconductedcompetitionexperimentsundertheconditions
+inFigure3(entries1−8)employing4-methyl-1-pentanol and
+morpholineascontendingnucleophiles[3equiveach(Figure
+S1)].Inallcases,theoxidationstateoftheprecatalysthadno
+influenceontheobservedselectivity,andonlyinthecaseofL4
+wasC−Ncross-coupling preferredoverC−Ocoupling.
+GiventhegenerallyusefulperformancedisplayedbyL1,L2NiI
+orL1,L2NiIIintheinitialcatalyticscreen(Figure3),weoptedto
+employtheseprecatalystsexclusivelyinoursubsequentC−O
+cross-coupling surveyofalternative(hetero)arylchlorides
+(1b−1d)with2-methyl-1-pentanol (2b)togive 3b−3d,
+respectively(Figure4).Notably,L1,L2NiIorL1,L2NiIIproved
+tobecapableofeffectingthetargetedtransformations under
+theconditionsemployedinitially[5mol%Ni,18h(entries
+1−12)],withtwooverarchingtrends.(i)The L2-based
+Figure 1.Ni-catalyzedC−Ocross-coupling enabledbyNi(I)and
+Ni(II)precatalystsstudiedherein.
+Figure 2.Crystallographically determinedstructureofdinuclearL2NiI
+shownwith30%displacement ellipsoids.Hydrogenatomsandthe
+benzenesolvatewereremovedforthesakeofclarity.Selected
+interatomicdistances(angstroms)andangles(degrees):Ni1−Cl1,
+2.3247(10);Ni1−Cl1′,2.3589(9);Ni1−P1,2.1631(10);Ni1−P2,
+2.1738(10);Cl1−Ni1−Cl1′, 90.33(3);Cl1−Ni1−P1, 114.32(4);
+Cl1−Ni1−P2, 127.80(4);Cl1′−Ni1−P1, 136.49(4);Cl1′−Ni1−P2,
+103.15(4);P1−Ni1−P2, 89.63(4);Ni1−Cl1−Ni1′, 89.67(3).TheJournalofOrganicChemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c01584
+J.Org.Chem.2024,89,16126−1613316127
+
+precatalystsprovedtobegenerallysuperiortotheL1variants,
+and(ii)whileL1NiIand/orL2NiIprecatalystsenabled ≥75%
+conversionto3b−3d,thusfurtherestablishingthesynthetic
+utilityofthese(DalPhos)NiIprecatalysts, theydidnot
+outperformL1,L2NiIIinthecross-couplings documented in
+entries1−12.Whilewecannotprovideadefinitiveration-
+alizationregardingthetrendofL2>L1forthesespecific
+reactionpairings,thedatainFigures3and4collectively
+confirmthatL1,L2NiIandL1,L2NiIIrepresentacompetitivesetof
+precatalystsforthesetransformations. Inanexaminationofthe
+formationof3datshorterreactiontimes(1h,entries13−16),
+theyieldsoftheproductwerefoundtobeverysimilartothose
+obtainedat18h,suggestingthat(i)relativeshortreaction
+timesmaybepossiblegenerallyinthischemistryand(ii)
+L1,L2NiIandL1,L2NiIIprecatalystsdonotexhibitmarkedly
+differentproduct-forming time-courseprofiles,asmightbethe
+caseifapronounced(>1h)inductionperiodwasoperational.
+Whilenotbroadlydemonstrated, thehigherconversion
+achievedwhenusingL2NiI[>95% 3b(entry15)]versus
+L2NiII[74% 3b(entry16)]suggeststhattheformershouldbe
+consideredacompetentcompetitortothelatterinsome
+transformations.Tofurtherexploreandcomparethecatalyticbehaviorof
+L1,L2NiIandL1,L2NiII,weturnedourattentiontotheO-
+arylationofthefeedstocksolventsmethanol(2c)and
+isopropanol(2d)with1-chloronaphthalene (1d)togive 3e
+and 3f,respectively(Figure5).Encouragedbythelow
+loadings(1mol%)thatprovedtobefeasibleinsomecross-
+couplingsinvolving 2aand 2b(Figures3and4),weinitially
+attemptedsimilartransformations of2cat80°C;however,
+poorconversionto3e(<10%)wasnotedforallfour
+precatalysts(entries1−4).Whileimprovedconversionwas
+achievedinsomeinstancesat110°C,particularlyinthecase
+ofL1NiII(entry6,60%),negligibleformationof3ewas
+achievedforL1NiI(entry5).Thistrendwasfurther
+emphasizedinreactionsconductedusing2.5mol%Niat
+110°C,inwhichL1NiIcontinuedtoperformpoorly(entry9,
+7%)whereasL1NiII(entry10,>95%),L2NiI(entry11,86%),
+andL2NiII(entry12,93%)offeredhighlevelsofconversionto
+3e.Inturningourattentiontotransformations ofsecondary
+alcohol 2dusing2.5mol%Niat110°Cleadingto3f,we
+foundthatdifferencesinancillaryligationprovedtobemore
+importantthanthecatalystoxidationstate,withL1NiI(entry
+13,8%)andL1NiII(entry14,19%)beingvastlyoutperformed
+byL2NiI(entry15,66%)andL2NiII(entry16,67%).
+Figure 3.ComparisonofNi(I)andNi(II)precatalystsinC−Ocross-
+couplingof4-methyl-1-pentanol and6-chloroquinoline. Reaction
+conditions:6-chloroquinoline (0.12mmol),4-methyl-1-pentanol (2.0
+equiv),toluene(0.12M),andNaOtBu(1.5equiv)for18h
+(unoptimized). Conversiontoproduct(3a)wasestimatedonthe
+basisofcalibratedGCanalysis.n.d.indicatesthat 3awasnot
+detected;negligibledifferencebetweenconversionandyieldwithno
+majorsideproducts.bIsolatedyield.
+Figure 4.ComparisonofNi(I)andNi(II)precatalystsbasedonL1
+andL2inC−Ocross-coupling of2-methyl-1-pentanol and(hetero)-
+arylchlorides.Reactionconditions:ArCl(0.12mmol),2-methyl-1-
+pentanol(2.0equiv),toluene(0.12M),andNaOtBu(1.5equiv)for
+18h(unoptimized). Conversiontoproductestimatedonthebasisof
+calibratedGCanalysis;negligibledifferencebetweenconversionand
+yieldwithnomajorsideproducts.bIsolatedyield.TheJournalofOrganicChemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c01584
+J.Org.Chem.2024,89,16126−1613316128
+
+Collectively,theseresultsinvolving 2cand2dconfirmthatthe
+successofsuchtransformations dependsonacomplex
+interplayoftheancillaryligand,precatalystoxidationstate,
+andreactantstructure,whereby(DalPhos)NiIprecatalystsin
+somecasesofferedusefulreactivity.
+HavingmappedoutthecomparativereactivityofL1,L2NiI
+andL1,L2NiIIprecatalystsinsomerepresentative C−Ocross-
+couplingsofaliphaticalcohols(Figures3-5),weoptedto
+brieflyexplorethereactionscope(Figure6).Allfour
+precatalystscontributedinparttogeneratingthescope
+representedby3a−3h,insyntheticallyusefulisolatedyields
+(57−94%).Thedemonstrated synthesisof3g(63%)and 3h
+(94%)usingL2NiI(3mol%Ni,2h)confirmsthepractical
+utilityofthisnewprecatalyst,wherebythefeasibilityofusing
+alternativehalideandsulfonateelectrophilesintheformation
+of3gwasalsodemonstrated. Moreover,inananalogous
+reactionconductedundersimilarconditions,exceptona6.2
+mmolscale(1.02g)inarylchlorideusingL2NiI(3mol%),
+product 3hwasisolatedin82%yield(1.27g).
+Havingestablishedthecompetenceofboth(DalPhos)NiI
+and(DalPhos)NiIIprecatalystsinchallengingC−Ocross-
+couplingchemistry,wesoughttomodelsuchtransformations
+employing L1orL2byusingDFTcalculations[B3LYP-XDM
+(seetheSupportingInformation forfullcomputational
+details)]toassesstheviabilityofNi(0/II)andNi(I/III)
+catalyticcycles.TheNi(0/II)pathwayforC−Ocross-coupling
+of1aand2aleadingto3afromFigure3wasmodeledinitially
+(Figure7A).Inthismanifold,catalysiscommencesvialigand
+exchangeandC−Cloxidativeadditioninvolving(L)Ni(η2-
+toluene)and 1a,therebyaffordingan(L)Ni(aryl)Clintermediateinaprocessthatwasfoundtobehighlyexergonic
+forboth L1(−30.9kcalmol−1)andL2(−34.1kcalmol−1),in
+keepingwithpastcalculationsfocusingonC−Nbond-forming
+processesinwhichC−Cloxidativeadditionwasfoundtobe
+thermodynamically andkineticallyfavorable.21,28Netreplace-
+Figure 5.ComparisonofNi(I)andNi(II)precatalystsbasedonL1
+and L2inC−Ocross-coupling of1-chloronaphthalene andaliphatic
+alcohols.Reactionconditions:1-chloronaphthalene (0.12mmol),
+alcohol(5.0equiv),toluene(0.12M),andNaOtBu(1.5equiv)for18
+h(unoptimized). Conversiontoproductwasestimatedonthebasisof
+calibratedGCanalysis;negligibledifferencebetweenconversionand
+yieldwithnomajorsideproducts.bIsolatedyield.
+Figure 6.ScopeofC−Ocross-coupling ofaliphaticalcoholswith
+(hetero)arylchlorides.Unlessstated,isolatedyieldsarereportedfrom
+reactionsconductedat110°Cona0.36mmolscale(arylchloride,
+0.12Mintoluene)withNaOtBu(1.5equiv)andalcohol(2.0equiv)
+for18h(unoptimized).aUsing2.5mol%L1NiII.bUsing3mol%L2Ni
+at110°Cfor2h.cGC-calibrated yield.
+Figure 7.Computedligand-dependent energylandscapes(relative
+Gibbsfreeenergiesinkilocaloriespermole)fortheelementarysteps
+involvedinC−Ocross-coupling leadingto3a,involvingNi(0/II)or
+Ni(I/III)pathways.TheJournalofOrganicChemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c01584
+J.Org.Chem.2024,89,16126−1613316129
+
+mentofchlorideforthealkoxidederivedfrom 2aisexergonic
+(L1, −22.1kcalmol−1;L2,−17.2kcalmol−1),affording
+(L)Ni(aryl)(OR) fromwhichproduct-forming C−Obond
+reductiveeliminationoccurs.Whilethecomputedbarriers(L1,
+23.1kcalmol−1;L2,28.3kcalmol−1)andmodestender-
+gonicity(L1,5.2kcalmol−1;L2,3.5kcalmol−1)forthis
+reductiveeliminationprocessreflectthechallengingnatureof
+suchcross-couplings, neitherisinconsistentwiththecatalytic
+turnoverobservedat110°C.Whiletherelativeyieldsobserved
+intheformationof3awhenusing L1[>95%(Figure3,entry
+2)]versus L2[70%(Figure3,entry4)]areconsistentwiththe
+relativecomputedC−Oreductiveeliminationbarriersforthe
+Ni(0/II)cycle(L2>L1),therebysupportingtheviabilityof
+anoperativeNi(0/II)cycle,onecannotruleoutconfounding
+processessuchascatalystdecomposition asalsocontributing
+totherelativereactivityobserved.
+InturningourattentiontomodelinganalternativeNi(I/III)
+pathwayforC−Ocross-coupling leadingto3a(Figure7B),we
+employedmononuclear (L)NiClspeciesforboth L1and L2.
+Anionexchangeofthechlorideforthealkoxidederivedfrom
+2aisexergonic(L1, −16.9kcalmol−1;L2,−21.9kcalmol−1),
+affording(L)Ni(OR). Conversely,rate-limiting oxidative
+additionoftheC−Clbondin1ato(L)Ni(OR)affording
+(L)(RO)Ni(aryl)(Cl) wascomputedtohavebotha
+prohibitivelyhighassociatedactivationbarrier(L1,33.8kcal
+mol−1;L2,33.6kcalmol−1)andamoresignificantextentof
+endergonicity (L1,10.8kcalmol−1;L2,14.2kcalmol−1)versus
+thepresumptiverate-limitingC−Oreductiveeliminationstep
+withintheNi(0/II)pathway(Figure7A).Oxidativeaddition
+of1ato(L)NiClspecieswasfoundtobeevenless
+energetically favorable(uphillby18−24kcalmol−1),in
+keepingwithourstudyofC−Ncross-couplings.21Giventhat
+product-forming C−Oreductiveeliminationfrom(L)(RO)-
+Ni(aryl)(Cl)togive 3awasfoundtobehighlyexergonic(L1,
+−41.8kcalmol−1;L2,−40.2kcalmol−1),itisevidentthatthe
+discreteformationof(L)(RO)Ni(aryl)(Cl) isproblematicand
+suggeststhatasimpleNi(I/III)pathwaysuchasthatmodeled
+inFigure7BisunlikelytobecompetitivewiththeNi(0/II)
+pathwaydepictedinFigure7A.Intheabsenceofdata
+supportinganalternativecross-coupling pathway,our
+computational analysissuggeststhataNi(0/II)pathwayis
+likelyoperativeforthetransformation depictedinFigure3
+and,byanalogy,relatedC−Ocross-couplings. Thisimplies
+that,incasesinwhichproductivecatalysisisobservedbyuse
+ofprecatalystssuchasL1,L2NiI,redoxeventssuchasdis/
+comproportionation thatenabletransitintoaNi(0/II)
+manifoldmayoccurpriortoproductivecatalyticturnover.29
+■CONCLUSION
+Wedemonstrate hereinthatappropriately ligated
+(bisphosphine)NiIprecatalysts,particularlythosefeaturing
+PAd-DalPhos (L1)andCyPAd-DalPhos (L2),arecompetent
+forthetypicallychallengingC−Ocross-coupling ofaliphatic
+alcoholsand(hetero)aryl chlorides,exhibitingcatalytic
+performance thatinsomeinstancesiscompetitivewith
+(bisphosphine)NiIIprecatalysts.WhereasthepresentedDFT
+calculationsestablishthefavorabilityofNi(0)/Ni(II) over
+Ni(I)/Ni(III) catalyticcyclesinsuchtransformations, our
+experimental observationsdemonstratethattheinterplayof
+thechosenancillaryligand,precatalystoxidationstate,and
+reactantstructureallcontributetothesuccessofagivencross-
+coupling.Thissuggeststhatboth(L1/L2)NiIand(L1/L2)NiIIprecatalystsshouldbeconsideredinthecatalystoptimization
+processforagiventargetedC−Ocross-coupling.
+■EXPERIMENTAL SECTION
+Unlessotherwiseindicated,allexperimental procedureswere
+conductedinanitrogen-filled, inert-atmosphere gloveboxusing
+oven-driedglasswareandpurifiedsolvents,withworkupprocedures
+carriedoutonthebenchtopinairusingunpurifiedsolvents.For
+solventsusedwithintheglovebox,thefollowingpurificationmethods
+wereused.Benzeneandtolueneweredeoxygenated byspargingwith
+nitrogengasfollowedbypassagethroughadoublecolumnsolvent
+purificationsystempackedwithaluminaandcopper-Q5reactant;
+deuteratedsolventswerespargedwithnitrogenandstoredover4Å
+molecularsieves.Solventsusedwithinthegloveboxwereroutinely
+storedoveractivated4Åmolecularsieves.(L2)NiCl2wasprepared
+usingliteraturemethods.24,25Allothercommercialsolvents,reagents,
+andmaterialswereusedasreceived.GCdatawereobtainedonan
+instrumentequippedwithanSGEBP-5column(30m,0.25mm
+insidediameter).Automatedflashchromatography wascarriedouton
+aBiotageIsoleraOneautomatedflashpurificationsystemusing25g
+SilicycleSiliaSep(particlesizeof40−63 μm,230−400mesh)silica
+flashcartridges.Thetypicalgradientusedwas6−12−6column
+volumesandaflowrateof10mL/min,unlessotherwiseindicated.
+Manualflashchromatography wascarriedoutonsilicagelusing
+SilicycleSiliaFlash60silica(particlesizeof40−63 μm,230−400
+mesh).All1HNMR(500.1and400.3MHz)and13C{1H}UDEFT
+NMR(125.8and100.7MHz)spectrawererecordedonaBrukerAV
+500or400MHzspectrometer at300Kandreferencedtoresidual
+protiosolventpeaks(1H)ordeuteratedsolventpeaks(13C{1H}).
+Splittingpatternsareindicatedasfollows:br,broad;s,singlet;d,
+doublet;t,triplet;q,quartet;p,pentet;sext,sextet;sept,septet;and
+m,multiplet.Allcouplingconstants(J)arereportedinhertz.Mass
+spectrawereobtainedusingeitheratmospheric-pressure chemical
+ionization(APCI)oriontrapelectrospray ionization(ESI)
+instrumentsoperatinginthepositivemode.
+Synthetic andCatalytic Procedures. Synthesis ofL2NiI.Ina
+nitrogen-filled glovebox,Ni(COD)2(28.2mg,0.102mmol,1.0equiv)
+andL2(50.0mg,0.102mmol,1.0equiv)werecombinedina1dram
+vialwithamagneticstirbar.Benzene(1.3mL)wasadded,andthe
+resultingclear,orangesolutionwasstirredatambienttemperaturefor
+4h.Then,(L2)NiCl 2(63.3mg,0.102mmol,1.0equiv)wasaddedall
+atonceasasolid,affordinganintenselycoloredred-orangesolution.
+Thesolutionwasstirredfor1hatambienttemperature,afterwhich
+timethevolatileswereremovedunderreducedpressure.The
+resultingred-brownsolidwasthenwashedwithcold(−33 °C)
+pentane(5×1mL)anddriedunderreducedpressure,affordingthe
+titlecompoundasared-brownparamagnetic solid(62.1mg,52%).
+Anal.CalcdforC56H84Cl2Ni2O6P4:C,57.71;H,7.27.Found:C,
+57.84;H,7.14.AsinglecrystalsuitableforX-raydiffraction(benzene
+solvateCCDC2261274)wasobtainedviaslowevaporationofa
+solutionofthetitlecompoundinbenzeneatambienttemperatureina
+nitrogen-filled glovebox.
+Procedure fortheCross-Coupling of6-Chloroquinoline and4-
+Methyl-1-pentanol. Inanitrogen-filled glovebox,aprecatalyst(5or1
+mol%),6-chloroquinoline (19.6mg,0.12mmol,1.0equiv),NaOtBu
+(17.3mg,0.18mmol,1.5equiv),4-methyl-1-pentanol (29.2 μL,0.24
+mmol,2.0equiv),andtoluene(1mL,0.12M)wereconsecutively
+addedtoa1dram,screw-capped vial,followedbyamagneticstirbar.
+ThevialwasthensealedwithacapcontainingaPTFEseptum,
+removedfromtheglovebox,andplacedinatemperature-controlled
+aluminumheatingblocksetto110°C.Themixturewasstirredatthis
+temperaturefor18h(unoptimized), afterwhichtimethevialwas
+removedfromtheheatsourceandcooledtoroomtemperature,and
+dodecane(0.12mmol.1.0equiv)wasaddedasaninternalstandard.
+AnaliquotofthereactionmixturewasfilteredthroughashortCelite/
+silicaplugandsubjectedtoGCanalysis.Thereportedyieldswere
+determinedonthebasisofresponse-factor-calibrated GCdatausing
+authenticmaterial.TheJournalofOrganicChemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c01584
+J.Org.Chem.2024,89,16126−1613316130
+
+Procedure fortheCross-Coupling of6-Chloroquinoline and4-
+Methyl-1-pentanol withPhBPin.Reactionswereconductedasper
+GPA,withtheonlydeviationbeingtheadditionofPhBPin(0.018
+mmol,0.15equiv)followingtheadditionofabaseandpriortothe
+additionof4-methyl-1-pentanol.
+Procedure fortheCross-Coupling of(Hetero)aryl Chlorides and
+2-Methyl-1-pentanol. Inanitrogen-filled glovebox,aprecatalyst
+(0.006mmol,5mol%),NaOtBu(17.3mg,0.18mmol,1.5equiv),
+(hetero)arylchloride(0.12mmol,1.0equiv),2-methyl-1-pentanol
+(29.8 μL,0.24mmol,2.0equiv),andtoluene(1mL,0.12M)were
+consecutively addedtoa1dram,screw-capped vial,followedbya
+magneticstirbar.Thevialwasthensealedwithacapcontaininga
+PTFEseptum,removedfromtheglovebox,andplacedina
+temperature-controlled aluminumheatingblocksetto110°C.The
+mixturewasstirredatthistemperaturefor18h(unoptimized) or1h,
+afterwhichtimethevialwasremovedfromtheheatsourceand
+cooledtoroomtemperature,anddodecane(0.12mmol,1.0equiv)
+wasaddedasaninternalstandard.Analiquotofthereactionmixture
+wasfilteredthroughashortCelite/silicaplugandsubjectedtoGC
+analysis.Thereportedyieldsweredeterminedonthebasisof
+response-factor-calibrated GCdatausingauthenticmaterial.
+Procedure fortheCross-Coupling of1-Chloronaphthalene and
+Aliphatic Alcohols.Inanitrogen-filled glovebox,aprecatalyst(0.0012
+mmol,1mol%),NaOtBu(17.3mg,0.18mmol,1.5equiv),1-
+chloronaphthalene (16.3 μL,0.12mmol,1.0equiv),analcohol(5.0
+equiv),andtoluene(1mL,0.12M)wereconsecutively addedtoa1
+dram,screw-capped vial,followedbyamagneticstirbar.Thevialwas
+thensealedwithacapcontainingaPTFEseptum,removedfromthe
+glovebox,andplacedinatemperature-controlled aluminumheating
+blocksetto110or80°C.Themixturewasstirredatthistemperature
+for18h(unoptimized), afterwhichtimethevialwasremovedfrom
+theheatsourceandcooledtoroomtemperature,anddodecane(0.12
+mmol.1.0equiv)wasaddedasaninternalstandard.Analiquotofthe
+reactionmixturewasfilteredthroughashortCelite/silicaplugand
+subjectedtoGCanalysis.Thereportedyieldsweredeterminedonthe
+basisofresponse-factor-calibrated GCdatausingauthenticmaterial.
+Procedure forCompetition Experiments. Inanitrogen-filled
+glovebox,aprecatalyst(0.006mmol,5mol%),NaOtBu(0.18mmol,
+1.5equiv),nucleophiliccouplingpartner1(0.36mmol,3.0equiv),
+nucleophiliccouplingpartner2(0.36mmol,3.0equiv),arylchloride
+(0.12mmol,1.0equiv),andtoluene(0.12M)wereconsecutively
+addedtoa1dram,screw-capped vial,followedbyamagneticstirbar.
+ThevialwasthensealedwithacapcontainingaPTFEseptum,
+removedfromtheglovebox,andplacedinatemperature-controlled
+aluminumheatingblocksetto110°C.Themixturewasstirredatthis
+temperaturefor18h(unoptimized), afterwhichtimethevialwas
+removedfromtheheatsourceandcooledtoroomtemperature,and
+dodecane(0.12mmol.1.0equiv)wasaddedasaninternalstandard.
+AnaliquotofthereactionmixturewasfilteredthroughashortCelite/
+silicaplugandsubjectedtoGCanalysis.Thereportedyieldswere
+determinedonthebasisofresponse-factor-calibrated GCdatausing
+authenticmaterial.
+GeneralProcedure fortheSynthesis andIsolation oftheC−O
+Cross-Coupled Products (GP).Inanitrogen-filled glovebox,aglass
+screw-capped 4dramvialwaschargedwithaprecatalyst(5or3mol
+%),NaOtBu(0.54mmol,1.5equiv),a(hetero)arylelectrophile(0.36
+mmol,1.0equiv),alcohol(0.72mmol,2.0equiv),toluene(0.12M),
+andamagneticstirbar,unlessotherwiseindicated.Thevialwas
+sealedwithacapcontainingaPTFEseptum,removedfromthe
+glovebox,andplacedinatemperature-controlled aluminumheating
+blocksetto110°C.Magneticstirringwasinitiated.Themixturewas
+allowedtostiratthistemperaturefor18h(unoptimized) or2h,after
+whichtimethevialwasremovedfromtheheatingblockandallowed
+tocooltoroomtemperature.Thereactionmixturewasdilutedwith
+EtOAc(15mL)andfilteredthroughaCelite/silicaplug,rinsingthe
+plugwithadditionalEtOAc.Thevolatileswereremovedfromthe
+collectedfiltrateunderreducedpressure,andtheresultingresiduewas
+purifiedviaflashchromatography orautomatedflashchromatography
+onsilicagel,asindicated.Synthesis andCharacterization ofCross-Coupled Products.
+6-[(4-Methylpentyl)oxy]quinoline (3a).GPwasfollowedusingL1NiI
+(10.8mg,0.018mmol),NaOtBu(51.9mg,0.54mmol),6-
+chloroquinoline (58.9mg,0.36mmol),4-methyl-1-pentanol (89.6
+μL,0.72mmol),andtoluene(0.12M,3mL)at110°Cfor18h.After
+automatedflashchromatography (silicagel,0−30%EtOAcin
+hexanes),thetitlecompoundwasobtained(68.3mg,83%)asa
+beigeoil:1HNMR(400.3MHz,CDCl3)δ8.74(d,J=3.0Hz,1H),
+7.99(t,J=8.4Hz,2H),7.37−7.30(m,2H),7.03(apparentd,J=1.9
+Hz,1H),4.04(t,J=6.5Hz,2H),1.85(apparentp,J=6.7Hz,2H),
+1.63(apparentsept,J=6.6Hz,1H),1.40−1.34(m,2H),0.93(d,J=
+6.6Hz,6H);13C{1H}UDEFTNMR(100.7MHz,CDCl3)δ157.4,
+148.0,144.5,134.8,130.9,129.5,122.7,121.4,106.0,68.7,35.3,28.0,
+27.2,22.7.Spectroscopic dataareinagreementwiththosepreviously
+reported.16
+4-[(2-Methylpentyl)oxy[quinaldine (3b).GPwasfollowedusing
+L2NiII(12.1mg,0.018mmol),NaOtBu(51.9mg,0.54mmol),4-
+chloroquinaldine (72.6 μL,0.36mmol),2-methyl-1-pentanol (89.3
+μL,0.72mmol),andtoluene(0.12M,3mL)at110°Cfor18h.After
+automatedflashchromatography (silicagel,0−30%EtOAcin
+hexanes),thetitlecompoundwasobtained(68.1mg,78%)asa
+beigeoil:1HNMR(400.3MHz,CDCl3)δ8.15(dd,J=8.3,0.8Hz,
+1H),7.93(d,J=8.4Hz,1H),7.65−7.61(m,1H),7.43−7.39(m,
+1H),6.58(s,1H),4.01−3.89(m,2H),2.67(s,3H),2.10(oct,J=6.6
+Hz,1H),1.60−1.50(m,1H),1.49−1.27(m,3H),1.10(d,J=6.8Hz,
+3H),0.94(t,J=7.1Hz,3H);13C{1H}UDEFTNMR(125.8MHz,
+CDCl3)δ161.8,160.2,148.9,129.7,128.2,124.7,121.8,120.1,101.1,
+73.3,35.9,32.9,26.0,20.1,17.2,14.4;HRMS-ESI(m/z)calcdfor
+C16H22NO[M+H]+244.1696,found244.1695.
+4-[(2-Methylpentyl)oxy]benzonitrile (3c).GPwasfollowedusing
+L2NiII(12.1mg,0.018mmol),NaOtBu(51.9mg,0.54mmol),4-
+chlorobenzonitrile (49.5mg,0.36mmol),2-methyl-1-pentanol (89.3
+μL,0.72mmol),andtoluene(0.12M,3mL)at110°Cfor18h.After
+automatedflashchromatography (silicagel,0−20%EtOAcin
+hexanes),thetitlecompoundwasobtained(51.0mg,70%)asa
+clearoil:1HNMR(400.3MHz,CDCl3)δ7.56(apparentd,J=8.9
+Hz,2H),6.93(apparentd,J=8.9Hz,2H),3.87−3.74(m,2H),1.96
+(apparentoct,J=6.5Hz,1H),1.50−1.31(m,3H),1.26−1.20(m,
+1H),1.02(d,J=6.8Hz,3H),0.92(t,J=7.2Hz,3H);13C{1H}
+UDEFTNMR(100.7MHz,CDCl3)δ162.7,134.1,119.5,115.3,
+103.7,73.6,35.7,32.9,20.1,17.0,14.4;HRMS-ESI(m/z)calcdfor
+C13H17NNaO[M+Na]+226.1202,found226.1205.
+1-[(2-Methylpentyl)oxy]naphthalene (3d).GPwasfollowedusing
+L2NiII(12.1mg,0.018mmol),NaOtBu(51.9mg,0.54mmol),1-
+chloronaphthalene (49.0 μL,0.36mmol),2-methyl-1-pentanol (89.3
+μL,0.72mmol),andtoluene(0.12M,3mL)at110°Cfor18h.After
+automatedflashchromatography (silicagel,0−20%EtOAcin
+hexanes),thetitlecompoundwasobtained(51.0mg,62%)asa
+clearoil:1HNMR(400.3MHz,CDCl3)δ8.34−8.32(m,1H),7.83−
+7.80(m,1H),7.53−7.47(m,2H),7.44−7.36(m,2H),6.81
+(apparentdd,J=7.4,0.8Hz,1H),4.04−4.01(m,1H),3.95−3.92
+(m,1H),2.14(oct,J=6.2Hz,1H),1.67−1.59(m,1H),1.55−1.33
+(m,3H),1.16(d,J=6.7Hz,3H),0.99(t,J=7.1Hz,3H);13C{1H}
+UDEFTNMR(100.7MHz,CDCl3)δ155.1,134.6,127.6,126.4,
+126.1,125.9,125.2,122.2,120.0,104.6,73.3,36.1,33.2,20.3,17.5,
+14.5;HRMS-ESI(m/z)calcdforC16H20NaO[M+Na]+251.1406,
+found251.1414.
+1-Methoxynaphthalene (3e).GPwasfollowedusingL1NiII(12.1
+mg,0.018mmol),NaOtBu(51.9mg,0.54mmol),1-chloronaph-
+thalene(49.0 μL,0.36mmol),methanol(72.9 μL,1.8mmol),and
+toluene(0.12M,3mL)at110°Cfor18h.Afterautomatedflash
+chromatography (silicagel,0−1%EtOAcinhexanes),thetitle
+compoundwasobtained(40.8mg,72%)asaclearoil:1HNMR
+(400.3MHz,CDCl3)δ8.30−8.28(m,1H),7.83−7.81(m,1H),
+7.53−7.38(m,4H),6.84(d,J=7.4Hz,1H),4.02(s,3H);13C{1H}
+UDEFTNMR(100.7MHz,CDCl3)δ155.6,134.6,127.6,126.5,
+126.0,125.7,125.3,122.1,120.3,103.9,55.6.Spectroscopic dataare
+inagreementwiththosepreviouslyreported.13
+1-Isopropoxynaphthalene (3f).GPwasfollowedusingL2NiII
+(12.1mg,0.018mmol),NaOtBu(51.9mg,0.54mmol),1-TheJournalofOrganicChemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c01584
+J.Org.Chem.2024,89,16126−1613316131
+
+chloronaphthalene (49.0 μL,0.36mmol),isopropanol(137.8 μL,1.8
+mmol),andtoluene(0.12M,3mL)at110 °Cfor18h.After
+automatedflashchromatography (silicagel,hexanes),thetitle
+compoundwasobtained(37.9mg,57%)asaclearoil:1HNMR
+(400.3MHz,CDCl3)δ8.30(d,J=7.8Hz,1H),7.81−7.79(m,1H),
+7.50−7.36(m,4H),6.85(d,J=7.3Hz,1H),4.76(sept,J=6.0Hz,
+1H),1.47(d,J=6.0Hz,6H);13C{1H}UDEFTNMR(100.7MHz,
+CDCl3)δ153.8,134.9,127.6,126.7,126.4,126.0,125.1,122.5,120.0,
+106.4,70.4,22.3.Spectroscopic dataareinagreementwiththose
+previouslyreported.13
+1-Phenethoxynaphthalene (3g).GPwasfollowedusingL2NiI
+(12.1mg,0.018mmol),NaOtBu(51.9mg,0.54mmol),1-
+chloronaphthalene (49.0 μL,0.36mmol),2-phenylethanol (74.5
+μL,0.72mmol),andtoluene(0.12M,3mL)at110°Cfor2h.After
+automatedflashchromatography (silicagel,0−15%EtOAcin
+hexanes),thetitlecompoundwasobtained(56.3mg,63%)asa
+yellowoil:1HNMR(500.1MHz,CDCl3)δ8.31−8.28(m,1H),
+7.82−7.80(m,1H),7.53−7.48(m,2H),7.45−7.34(m,6H),7.30−
+7.27(m,1H),6.82(d,J=7.1Hz,1H),4.38(t,J=6.9Hz,2H),3.28
+(t,J=6.9Hz,2H);13C{1H}UDEFTNMR(125.8MHz,CDCl3)δ
+154.7,138.6,134.6,129.2,129.0,128.7,127.6,126.6,126.5,125.3,
+122.2,120.4,104.8,69.0,36.0;HRMS-ESI(m/z)calcdfor
+C18H16NaO[M+Na]+271.1093,found271.1094.
+6-Phenethoxyquinoxaline (3h).GPwasfollowedusingL2NiI(12.1
+mg,0.018mmol),NaOtBu(51.9mg,0.54mmol),6-chloroquinoxa-
+line(59.3mg,0.36mmol),2-phenylethanol (74.5 μL,0.72mmol),
+andtoluene(0.12M,3mL)at110°Cfor2h.Afterautomatedflash
+chromatography (silicagel,10−50%EtOAcinhexanes),thetitle
+compoundwasobtained(84.5mg,94%)asanoff-whitesolid.Inan
+analogousreactionconductedundersimilarconditionsexceptona
+6.2mmolscale(1.02g)inarylchlorideusingL2NiI(3mol%),
+product 3hwasisolatedin82%yield(1.27g):1HNMR(500.1MHz,
+CDCl3)δ8.73(apparentd,J=1.2Hz,1H),8.67(apparentd,J=1.6
+Hz,1H),7.97(d,J=9.2Hz,1H),7.41(apparentdd,J=9.2,2.7Hz,
+1H),7.37−7.32(m,5H),7.28−7.24(m,1H),4.35(t,J=6.9Hz,
+2H),3.19(t,J=6.9Hz,2H);13C{1H}UDEFTNMR(125.8MHz,
+CDCl3)δ160.0,145.0,144.7,142.5,139.3,137.9,130.5,129.1,128.6,
+126.7,123.8,107.5,69.1,35.5;HRMS-ESI(m/z)calcdfor
+C16H14N2NaO[M+Na]+273.0998,found273.1004.
+■ASSOCIATED CONTENT
+DataAvailability Statement
+Thedataunderlyingthisstudyareavailableinthepublished
+articleanditsSupportingInformation.
++sıSupporting Information
+TheSupportingInformationisavailablefreeofchargeat
+https://pubs.acs.org/doi/10.1021/acs.joc.3c01584.
+Competition experimental data(FigureS1),tablesof
+crystallographic data,and1Hand13C{1H}NMRspectra
+forallnewcompounds(PDF)
+Computational information(ZIP)
+Accession Codes
+CCDC2261274containsthesupplementary crystallographic
+dataforthispaper.Thesedatacanbeobtainedfreeofcharge
+viawww.ccdc.cam.ac.uk/data_request/cif, orbyemailing
+data_request@ccdc.cam.ac.uk, orbycontactingTheCam-
+bridgeCrystallographic DataCentre,12UnionRoad,
+CambridgeCB21EZ,UK;fax:+441223336033.
+■AUTHOR INFORMATION
+Corresponding Authors
+ErinR.Johnson −Department ofChemistry, Dalhousie
+University, Halifax,NovaScotiaB3H4R2,Canada;
+orcid.org/0000-0002-5651-468X; Email:erin.johnson@
+dal.caMarkStradiotto −Department ofChemistry, Dalhousie
+University, Halifax,NovaScotiaB3H4R2,Canada;
+orcid.org/0000-0002-6913-5160;
+Email:mark.stradiotto@dal.ca
+Authors
+KathleenM.Morrison −Department ofChemistry, Dalhousie
+University, Halifax,NovaScotiaB3H4R2,Canada
+NicholasJ.Roberts −Department ofChemistry, Dalhousie
+University, Halifax,NovaScotiaB3H4R2,Canada
+Samantha L.Dudra −Department ofChemistry, Dalhousie
+University, Halifax,NovaScotiaB3H4R2,Canada
+JosephP.Tassone −Department ofChemistry, Dalhousie
+University, Halifax,NovaScotiaB3H4R2,Canada
+MichaelJ.Ferguson −X-rayCrystallography Laboratory,
+Department ofChemistry, University ofAlberta,Edmonton,
+AlbertaT6G2G2,Canada;
+orcid.org/0000-0002-5221-
+4401
+Completecontactinformationisavailableat:
+https://pubs.acs.org/10.1021/acs.joc.3c01584
+Notes
+Theauthorsdeclarethefollowingcompetingfinancial
+interest(s):DalhousieUniversityhasfiledpatentsonthe
+DalPhosancillaryligandsandderivednickelprecatalystsused
+inthiswork,fromwhichroyaltypaymentsmaybederived.
+■ACKNOWLEDGMENTS
+TheauthorsaregratefultotheNSERCofCanada[Discovery
+GrantsforM.S.(RGPIN-2019-04288) andE.R.J.(RGPIN-
+2021-02394), PGS-DforK.M.M.,andUSRAforN.J.R.and
+S.L.D.],theKillamTrusts,andDalhousieUniversityfortheir
+supportofthiswork,aswellasComputeCanadafor
+computational resources.K.M.M.alsoacknowledges receipt
+ofaNovaScotiaGraduateScholarship,andJ.P.T.also
+acknowledges receiptofaVanierCGS(Government of
+Canada).Solvayisthankedforthedonationofphosphatriox-
+aadamantane. TheauthorsalsothankDr.MichaelLumsden
+andMr.XiaoFeng(DalhousieUniversity)fortechnical
+assistanceintheacquisitionofNMRandMSdata.
+■REFERENCES
+(1)(a)Evano,G.;Wang,J.J.;Nitelet,A.Metal-mediated C-Obond
+formingreactionsinnaturalproductsynthesis. Org.Chem.Front.
+2017,4,2480−2499.(b)Stambuli,J.P.TransitionMetal-Catalyzed
+FormationofC-OandC-SBonds.InNewTrendsinCross-Coupling:
+TheoryandApplication;Colacot,T.J.,Ed.;RoyalSocietyof
+Chemistry:Cambridge,U.K.,2014;pp254−275.(c)Enthaler,S.;
+Company,A.Palladium-catalysed hydroxylation andalkoxylation.
+Chem.Soc.Rev. 2011,40,4912−4924.(d)KeerthiKrishnan,K.;
+Ujwaldev,S.M.;Sindhu,K.S.;Anilkumar,G.Recentadvancesinthe
+transitionmetalcatalyzedetherification reactions. Tetrahedron 2016,
+72,7393−7407.(e)Bhunia,S.;Pawar,G.G.;Kumar,S.V.;Jiang,Y.
+W.;Ma,D.W.SelectedCopper-Based ReactionsforC-N,C-O,C-S,
+andC-CBondFormation. Angew.Chem.,Int.Ed.2017,56,16136−
+16179.(f)Hager,A.;Guimond,N.;Grunenberg,L.;Hanisch,C.;
+Steiger,S.;Preuss,A.Palladium-Catalyzed C−OCross-Coupling asa
+Replacement foraMitsunobuReactionintheDevelopment ofan
+AndrogenReceptorAntagonist. Org.ProcessRes.Dev. 2021,25,654−
+660.(g)Young,I.S.;Simmons,E.M.;Fenster,M.D.B.;Zhu,J.J.;
+Katipally,K.R.Palladium-Catalyzed C-OCouplingofaSterically
+HinderedSecondaryAlcoholwithanArylBromideandSignificant
+PurityUpgradeintheAPIStep.Org.ProcessRes.Dev. 2018,22,585−
+594.TheJournalofOrganicChemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c01584
+J.Org.Chem.2024,89,16126−1613316132
+
+(2)Fletcher,S.TheMitsunobureactioninthe21stcentury.Org.
+Chem.Front. 2015,2,739−752.
+(3)Fuhrmann,E.;Talbiersky,J.Synthesisofalkylarylethersby
+catalyticWilliamsonethersynthesiswithweakalkylationagents.Org
+ProcessResDev 2005,9,206−211.
+(4)Henderson,A.S.;Medina,S.;Bower,J.F.;Galan,M.C.
+Nucleophilic AromaticSubstitution(SNAr)asanApproachto
+ChallengingCarbohydrate-Aryl Ethers.Org.Lett. 2015,17,4846−
+4849.
+(5)Zhang,R.;Song,C.Y.;Sui,Z.;Yuan,Y.;Gu,Y.C.;Chen,C.
+RecentAdvancesinCarbon-Nitrogen/Carbon-Oxygen BondFor-
+mationUnderTransition-Metal-Free Conditions. Chem.Rec. 2023,
+23,No.e202300020.
+(6)(a)Hayler,J.D.;Leahy,D.K.;Simmons,E.M.A
+Pharmaceutical IndustryPerspectiveonSustainableMetalCatalysis.
+Organometallics 2019,38,36−46.(b)Chirik,P.J.;Engle,K.M.;
+Simmons,E.M.;Wisniewski,S.R.Collaboration asaKeytoAdvance
+CapabilitiesforEarth-Abundant MetalCatalysis. Org.ProcessRes.Dev.
+2023,27,1160.
+(7)(a)Twilton,J.;Le,C.;Zhang,P.;Shaw,M.H.;Evans,R.W.;
+MacMillan,D.W.C.Themergeroftransitionmetaland
+photocatalysis. Nat.Rev.Chem. 2017,1,0052.(b)Terrett,J.A.;
+Cuthbertson, J.D.;Shurtleff,V.W.;MacMillan,D.W.C.Switching
+onelusiveorganometallic mechanismswithphotoredoxcatalysis.
+Nature 2015,524,330−334.
+(8)Zhang,H.J.;Chen,L.;Oderinde,M.S.;Edwards,J.T.;
+Kawamata,Y.;Baran,P.S.Chemoselective, ScalableNickel-
+Electrocatalytic O-ArylationofAlcohols. Angew.Chem.,Int.Ed.
+2021,60,20700−20705.
+(9)Sun,R.;Qin,Y.Z.;Nocera,D.G.GeneralParadigmin
+PhotoredoxNickel-Catalyzed Cross-Coupling AllowsforLight-Free
+AccesstoReactivity. Angew.Chem.,Int.Ed.2020,59,9527−9533.
+(10)Sun,R.;Qin,Y.;Ruccolo,S.;Schnedermann, C.;Costentin,C.;
+Nocera,D.G.ElucidationofaRedox-Mediated ReactionCyclefor
+Nickel-Catalyzed CrossCoupling. J.Am.Chem.Soc. 2019,141,89−
+93.
+(11)Lavoie,C.M.;Stradiotto,M.Bisphosphines: AProminent
+AncillaryLigandClassforApplicationinNickel-Catalyzed C−N
+Cross-Coupling. ACSCatal. 2018,8,7228−7250.
+(12)(a)Huang,L.B.;Ackerman,L.K.G.;Kang,K.;Parsons,A.M.;
+Weix,D.J.LiCl-Accelerated Multimetallic Cross-Coupling ofAryl
+ChlorideswithArylTriflates. J.Am.Chem.Soc. 2019,141,10978−
+10983.(b)Grushin,V.V.;Alper,H.Transformations ofchloroarenes,
+catalyzedbytransition-metal complexes. Chem.Rev. 1994,94,1047−
+1062.
+(13)MacQueen,P.M.;Tassone,J.P.;Diaz,C.;Stradiotto,M.
+ExploitingAncillaryLigationToEnableNickel-Catalyzed C−O
+Cross-Couplings ofArylElectrophileswithAliphaticAlcohols. J.Am.
+Chem.Soc. 2018,140,5023−5027.
+(14)Morrison,K.M.;McGuire,R.T.;Ferguson,M.J.;Stradiotto,
+M.CgPhen-DalPhos EnablestheNickel-Catalyzed O-Arylationof
+TertiaryAlcoholswith(Hetero)Aryl Electrophiles. ACSCatal. 2021,
+11,10878−10884.
+(15)Bode,N.E.;McGuire,R.T.;Stradiotto,M.Bisphosphine/
+Nickel-Catalyzed C-OCross-Coupling ofPhenolswithChloropyr-
+idineandRelatedElectrophiles. Org.Lett. 2022,24,8986−8989.
+(16)Morrison,K.M.;Yeung,C.S.;Stradiotto,M.Nickel-Catalyzed
+Chemoselective ArylationofAminoAlcohols. Angew.Chem.,Int.Ed.
+2023,62,No.e202300686.
+(17)McGuire,R.T.;Lundrigan,T.;MacMillan,J.W.M.;
+Robertson,K.N.;Yadav,A.A.;Stradiotto,M.MappingDual-Base-
+EnabledNickel-Catalyzed ArylAmidations: Applicationinthe
+Synthesisof4-Quinolones. Angew.Chem.,Int.Ed. 2022,61,
+No.e202200352.
+(18)(a)Ge,S.Z.;Green,R.A.;Hartwig,J.F.ControllingFirst-Row
+Catalysts:AminationofArylandHeteroarylChloridesandBromides
+withPrimaryAliphaticAminesCatalyzedbyaBINAP-Ligated Single-
+ComponentNi(0)Complex. J.Am.Chem.Soc. 2017,139,3300−
+3300.(b)Bismuto,A.;Delcaillau,T.;Muller,P.;Morandi,B.Nickel-CatalyzedAminationofArylThioethers:ACombinedSyntheticand
+MechanisticStudy.ACSCatal. 2020,10,4630−4639.
+(19)(a)Yin,G.;Kalvet,I.;Englert,U.;Schoenebeck, F.
+Fundamental studiesanddevelopment ofnickel-catalyzed trifluor-
+omethylthiolation ofarylchlorides:activecatalyticspeciesandkey
+rolesofligandandtracelessMeCNadditiverevealed. J.Am.Chem.
+Soc. 2015,137,4164−72.(b)Kalvet,I.;Guo,Q.;Tizzard,G.J.;
+Schoenebeck, F.WhenWeakerCanBeTougher:TheRoleof
+OxidationState(I)inP-vsN-Ligand-Derived Ni-Catalyzed
+Trifluoromethylthiolation ofArylHalides. ACSCatal 2017,7,
+2126−2132.
+(20)MohadjerBeromi,M.;Nova,A.;Balcells,D.;Brasacchio,A.M.;
+Brudvig,G.W.;Guard,L.M.;Hazari,N.;Vinyard,D.J.Mechanistic
+StudyofanImprovedNiPrecatalystforSuzuki-Miyaura Reactionsof
+ArylSulfamates:Understanding theRoleofNi(I)Species.J.Am.
+Chem.Soc. 2017,139,922−936.
+(21)Lavoie,C.M.;McDonald,R.;Johnson,E.R.;Stradiotto,M.
+Bisphosphine-Ligated NickelPre-catalysts inC(sp(2))-NCross-
+CouplingsofArylChlorides:AComparison ofNickel(I)and
+Nickel(II). Adv.Synth.Catal. 2017,359,2972−2980.
+(22)Guard,L.M.;MohadjerBeromi,M.;Brudvig,G.W.;Hazari,
+N.;Vinyard,D.J.Comparisonofdppf-Supported NickelPrecatalysts
+fortheSuzuki-Miyaura Reaction:TheObservationandActivityof
+Nickel(I). Angew.Chem.,Int.Ed.2015,54,13352−13356.
+(23)ForanexcellentoverviewpertainingtoNi(I)synthesisand
+catalysis,see:Newman-Stonebraker, S.H.;Raab,T.J.;Roshandel,H.;
+Doyle,A.G.SynthesisofNickel(I)-Bromide Complexesvia
+OxidationandLigandDisplacement: EvaluationofLigandEffects
+onSpeciationandReactivity. J.Am.Chem.Soc. 2023,145,19368−
+19377.
+(24)Lavoie,C.M.;MacQueen,P.M.;Rotta-Loria,N.L.;Sawatzky,
+R.S.;Borzenko,A.;Chisholm,A.J.;Hargreaves,B.K.V.;McDonald,
+R.;Ferguson,M.J.;Stradiotto,M.Challengingnickel-catalysed amine
+arylationsenabledbytailoredancillaryliganddesign.Nat.Commun.
+2016,7,11073.
+(25)Tassone,J.P.;MacQueen,P.M.;Lavoie,C.M.;Ferguson,M.
+J.;McDonald,R.;Stradiotto,M.Nickel-Catalyzed N-Arylationof
+Cyclopropylamine andRelatedAmmoniumSaltswith(Hetero)aryl
+(Pseudo)halides atRoomTemperature. ACSCatal. 2017,7,6048−
+6059.
+(26)Clark,J.S.K.;Ferguson,M.J.;McDonald,R.;Stradiotto,M.
+PAd2-DalPhos EnablestheNickel-Catalyzed C-NCross-Coupling of
+PrimaryHeteroarylamines and(Hetero)arylChlorides. Angew.Chem.,
+Int.Ed.2019,58,6391−6395.
+(27)Park,N.H.;Teverovskiy,G.;Buchwald,S.L.Development of
+anair-stablenickelprecatalystfortheaminationofarylchlorides,
+sulfamates,mesylates,andtriflates.Org.Lett. 2014,16,220−223.
+(28)Simon,C.M.;Dudra,S.L.;McGuire,R.T.;Ferguson,M.J.;
+Johnson,E.R.;Stradiotto,M.Identification ofaNitrenoidReductive
+EliminationPathwayinNickel-Catalyzed C−NCross-Coupling. ACS
+Catal. 2022,12,1475−1480.
+(29)Supportfor(bisphosphine)Ni(I) speciesre-enteringproductive
+Ni(0/II)cross-coupling cycles:Goldfogel,M.J.;Guo,X.;Meléndez
+Matos,J.L.;Gurak,J.A.;Joannou,M.V.;Moffat,W.B.;Simmons,E.
+M.;Wisniewski,S.R.AdvancingBase-MetalCatalysis:Development
+ofaScreeningMethodforNickel-Catalyzed Suzuki−Miyaura
+ReactionsofPharmaceutically RelevantHeterocycles. Org.Process
+Res.Dev. 2022,26,785−794.TheJournalofOrganicChemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c01584
+J.Org.Chem.2024,89,16126−1613316133
+

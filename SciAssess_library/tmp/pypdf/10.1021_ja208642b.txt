@@ -1,0 +1,673 @@
+Published: November 12, 2011
+r2011 American Chemical Society 20468 dx.doi.org/10.1021/ja208642b |J. Am. Chem. Soc. 2011, 133, 20468 –20475
+ARTICLE
+pubs.acs.org/JACSExamining the Effect of the Dipole Moment on Charge Separation
+in Donor /C0Acceptor Polymers for Organic Photovoltaic Applications
+Bridget Carsten,†Jodi M. Szarko,||Hae Jung Son,†Wei Wang,†Luyao Lu,†Feng He,†Brian S. Rolczynski,‡,§,||
+Sylvia J. Lou,‡,||Lin X. Chen,*,‡,§,||and Luping Yu*,†,§
+†Department of Chemistry and the James Franck Institute, The University of Chicago, 929 East 57th Street, Chicago,
+Illinois 60637, United States
+‡Department of Chemistry, and§ANSER Center, Northwestern University, 2145 Sheridan Road, Evanston, Illinois 60208, United States)The Chemical Sciences and Engineering Division, Argonne National Laboratory, 9700 South Cass Avenue, Argonne,
+Illinois 60439, United States
+bSSupporting Information
+’INTRODUCTION
+Organic photovoltaic (OPV) materials represent a highly
+abundant, low-cost alternative to their inorganic counterpartsfor conversion of solar energy into electricity in solar cells.
+Organic materials are ﬂexible and can be easily processed via
+facile, low-cost processing techniques in solution.1,2Despite their
+numerous advantages, however, the ﬁeld of organic photovoltaics
+is still in its early stages. The power conversion e ﬃciency (PCE) of
+organic solar cells with large areas is still much lower than that ofsolar cells using inorganic materi als, which limits their commercial
+viability. It is a consensus that organic materials providing PCE of
+greater than 10% are needed to make them commercially viable.Thus, extensive research e ﬀort is focused on the design of new
+materials with optimized structure and properties, and the develop-
+ment of device preparation conditions to achieve this goal.The conversion process of photons into electric energy in
+OPV devices consists of a series of steps.
+3First, when chromo-
+phores absorb photons possessing energy greater than their bandgaps, an exciton is generated. The exciton then di ﬀuses to the
+donor/acceptor interface where electron transfer to acceptor
+material, typically a fullerene4such as PCBM, may occur to form
+bound electron /C0hole pairs (charge transfer complexes). Charge
+transfer complexes must then be further separated into free
+charge carriers to be transported to cathode and anode to
+generate the current through the device.
+One limitation in organic materials is that the exciton lifetime
+is typically very short; thus the maximum exciton di ﬀusion length
+Received: September 13, 2011ABSTRACT: A new low band gap copolymer PBB3 containing
+[6,60]bi[thieno[3,4- b]thiophenyl]-2,20-dicarboxylic acid bis-
+(2-butyloctyl) ester (BTT) and 4,8-bis(2-butyloctyl)benzo[1,2-
+b:4,5-b0]dithiophene (BDT) units was synthesized and tested
+for solar cell e ﬃciency. PBB3 showed a broad absorbance in the
+near-IR region with a substantially red-shifted (by more than
+100 nm) λmaxat 790 nm as compared to the PTB series of
+polymers, which have been previously reported. The PBB3
+polymer also showed both a favorable energy level match withPCBM (with a LUMO energy level of /C03.29 eV) and a favorable ﬁlm domain morphology as evidenced by TEM images. Despite
+these seemingly optimal parameters, a bulk heterojunction (BHJ) photovoltaic device fabricated from a blend of PBB3 and PC
+71BM
+showed an overall power conversion e ﬃciency (PCE) of only 2.04% under AM 1.5G/100 mW cm/C02. The transient absorption
+spectra of PBB3 showed the absence of cationic and pseudo charge transfer states that were observed previously in the PTB series
+polymers, which were also composed of alternating thienothiophene (TT) and BDT units. We compared the spectral features and
+electronic density distribution of PBB3 with those of PTB2 ,PTB7 , and PTBF2 . While PTB2 andPTB7 have substantial charge
+transfer characteristics and also relatively large local internal dipoles through BDT to TT moieties, PTBF2 andPBB3 have
+minimized internal dipole moments due to the presence of two adjacent TT units (or two opposing ﬂuorine atoms in PTBF2 ) with
+opposite orientations or internal dipoles. PBB3 showed a long-lived excitonic state and the slowest electron transfer dynamics of the
+series of polymers, as well as the fastest recombination rate of the charge-separated (CS) species, indicating that electrons and holes
+are more tightly bound in these species. Consequently, substantially lower degrees of charge separation were observed in both PBB3
+andPTBF2 . These results show that not only the energetics but also the internal dipole moment along the polymer chain may be
+critical in maintaining the pseudocharge transfer characteristics of these systems, which were shown to be partially responsible forthe high PCE device made from the PTB series of low band gap copolymers.
+
+20469 dx.doi.org/10.1021/ja208642b | J. Am. Chem. Soc. 2011, 133, 20468–20475
+Journal of the American Chemical SocietyARTICLEis typically only around 10 nm. Additionally, as Durrant and co-
+workers showed,3,5the process of interfacial charge separation is
+more complex than a simpli ﬁed model assumes, involving
+Coulombically bound electron /C0hole pairs; thus, an adequate
+driving force for charge separation must exist for full separation of
+electron and hole. Similarly, adequate device architecture must
+exist for excitons to di ﬀuse to the donor /C0acceptor interface.
+Finally, the polymer ﬁlms must be thin enough to allow adequate
+charge transfer to electrodes. The concept of the bulk hetero-
+junction solar cell was developed to address many of these issues.Through formation of interpenetrating networks of donor
+(polymer) and acceptor (typical ly fullerene) materials with
+nanoscale phase separation, the donor and acceptor domainsizes could be limited to the approximate exciton di ﬀusion length
+of around 10 nm, and the degree of interfacial interaction
+between donor and acceptor co uld be rendered more opti-
+mal. The BHJ architecture
+1,6/C09has been extensively studied
+in OPV devices, employing a blend of donor polymer and PCBM
+acceptor.
+Development of new polymers has focused on the rational
+design of low band gap polymers.2,10/C013A common strategy in
+lowering the band gap has been to incorporate the “push/C0pull ”
+or“donor /C0acceptor (D /C0A)”concept into the polymer back-
+bone.14This consists of alternating electron-rich with electron-
+deﬁcient comonomers. The result of this is 2-fold. First, the band
+gap is e ﬀectively lowered by matching the LUMO of the donor
+component to near the HOMO of the acceptor component.
+Second, the push /C0pull nature of the alternating electron-rich/
+electron-de ﬁcient units facilitates intrachain charge transfer.15,16
+Previously, our group has reported power conversion e ﬃcien-
+cies (PCEs) close to 8% in photovoltaic devices based on the
+PTB series of polymers containing the thieno[3,4- b]thiophene
+(TT) and benzodithiophene (BDT) monomers.17/C020As our
+previous results indicated,21the incorporation of the electron-
+deﬁcient TT moiety e ﬀectively reduced the polymer band gap. It
+was found that ﬂuorine substitution of the TT component
+lowered both HOMO and LUMO energy levels concomitantly,
+thus maintaining the low band gap while optimizing open circuit
+voltage.22,23In this work, we attempted to further tune the band gap
+closer to 1.5 eV and energy levels of the polymer by introducingthe dimer of thieno[3,4- b]thiophene, [6,60]bi[thieno[3,4- b]thio-
+phenyl]-2,20-dicarboxylic acid bis-(2-butyl-octyl) ester (BTT).
+A new low band gap polymer ( PBB3 ) was thus synthesized
+(Figure 1). We reasoned that the introduction of a second TT
+moiety to the polymer backbone may lower the LUMO energylevel even further, thus further reducing the band gap of thesystem.
+10,15It was found, however, that the introduction of a
+second TT unit as seen in the dimer had a detrimental e ﬀect on
+the PCE, although a host of physical properties of PBB3 were
+seemly optimized. After examining all electronic and morpho-
+logical features of this polymer, we rationalize this e ﬀect based on
+the change in net local dipole moment. Comparison of detailedtransient absorption spectra of this polymer and several pre-
+viously reported systems including PTB2 ,19PTB7 ,17and
+PTBF224(Figure 1) shows that the poor e ﬃciency may be due
+to a higher degree of exciton recombination due to the presenceof a minimized dipole moment. The results from this work on a
+series of low band gap polymers shed some light into the vali-
+dity of the concept of donor /C0acceptor copolymers for solar cell
+applications.
+’RESULTS AND DISCUSSION
+Synthesis of PBB3. ThePBB3 polymer was synthesized via
+the Stille polycondensation method25from the corresponding
+dibromo monomer 4and ditin monomer 5as shown in Scheme 1
+using Pd(PPh 3)4as catalyst in a refluxing mixed solvent system of
+4:1 toluene:DMF.
+Syntheses of compounds 1and5were carried out as pre-
+viously reported19,26with the modi ﬁcation that the 2-butyloctyl
+instead of 2-ethylhexyl side chain was incorporated. Compound
+1was then converted to 2by monobromination using extremely
+slow addition (over 6 h) of 1 equiv of N-bromosuccinimide
+(NBS). This resulted in a mixture of isomers in an approximate
+ratio of 7:3 as determined from the HNMR spectrum, whichwere used as obtained in the next step. The monobrominated TT
+Figure 1. Structures of PTB2 ,PTB7 ,PTBF2 , and PBB3 polymers.Scheme 1. Synthesis of 4,40-Dibromo-[6,60]bi[thieno[3,4- b]-
+thiophenyl]-2,20-dicarboxylic Acid Bis-(2-butyl-octyl) Ester
+and PBB3 Polymer
+
+20470 dx.doi.org/10.1021/ja208642b | J. Am. Chem. Soc. 2011, 133, 20468–20475
+Journal of the American Chemical SocietyARTICLEcompound 2was then homo-coupled to produce the TT dimer 3
+using a modi ﬁed Stille condensation procedure employing (SnBu 3)2,
+catalyzed by Pd(PPh 3)4in a heated 4:1 mixture of toluene:DMF.
+The two major isomers formed in this step were then easilyseparated by silica gel column chromatography, resulting in
+isomerically pure 3as shown. The pure isomer of dimer 3was
+then dibrominated by NBS to form monomer 4.
+’CHARACTERIZATION OF THE POLYMER
+Optical Absorption Spectroscopy. PBB3 exhibited superior
+optical absorption properties as compared to the polymer PTB2
+andPTB7 with only one TT unit in terms of harvesting near-IR
+solar photons. The solution and film optical absorption spectra
+forPBB3 are shown in Figure 2 with solution spectra of PTB2 ,
+PTB7 , and PTBF2 for comparison. The relevant data are
+summarized in Table 1 with comparison data for PTB2 ,PTB7 ,
+and PTBF2 . The optical band gap was calculated from the
+absorption onset ( λonset). The solution λmaxvalue for PBB3
+was 779 nm, while the thin film absorption maximum was slightlyred-shifted at 790 nm with absorption onsets around 850 nm.
+This represents a significant red shift when compared to PTB2 ,19
+PTB7 ,17and PTBF2 ,24which showed absorbance maxima
+between 670 and 683 nm as shown in Table 1. As compared tothese other polymers, PBB3 shows a broader range of absor-
+bance, covering the region from around 500 to 850 nm. Com-
+paratively, PTB7 showed coverage from 550 to 750 nm; thus,
+PBB3 exhibits extended spectral coverage into the near-IR
+region of almost 100 nm. On the basis of the absorbance onset,
+PBB3 showed a narrower optical band gap of 1.44 eV, very close
+to the ideal value of 1.5 eV.22Because our design strategy was to
+modify the PTB series of polymers to reduce the polymer band
+gap to cover a broader range of the spectrum including absorp-
+tion in the near-IR range, it would appear based on the opticalabsorption spectrum that PBB3 had done exactly that. The solar
+photon flux reportedly peaks at around 700 nm (1.77 eV);15thus,
+the narrow optical band gap and near-IR coverage of PBB3
+showed promise for OPV applications.
+Electrochemical Properties. The electrochemical properties
+ofPBB3 were investigated using cyclic voltammetry (CV), and
+the results were compared to those previously reported for
+PTB2 ,PTB7 , and PTBF2 . The positions of the HOMO and
+LUMO energy levels were calculated as detailed in the Support-
+ing Information from the oxidation and reduction onset poten-
+tials of 0.20 and /C01.47 eV, respectively. The LUMO energy level
+forPBB3 was found to be /C03.28 eV, slightly lower than that of
+PTB2 (/C03.22) as shown in Table 2, and similar to the value
+of/C03.31 eV determined for PTB7 . The position of the LUMO of
+the donor material in organic photovoltaic devices is critical be-cause the offset between the LUMO of the donor and the LUMO
+of the acceptor must be sufficient to drive charge separation.
+According to Bittner and co-workers,27the band offset must
+be greater than the exciton binding energy; otherwise, the exciton
+will be the lowest energy excited state and charge separation
+Figure 2. Normalized optical absorption spectra of PBB3 (chloroform
+solution, thin ﬁlm),PTBF2 (chloroform solution), PTB7 (chloroform
+solution), and PTB2 (chloroform solution).
+Table 1. Molecular Weights and Thin-Film Optical Absorp-
+tion Properties of PBB3 As Compared to PTB2, PTB7, and
+PTBF2
+polymer Mw(kDa) PDI λmaxﬁlm(nm) λonset(nm) Egopt(eV)
+PTB2a23.2 1.38 683, 630 780 1.59
+PTB7b97.5 2.1 671, 628 737 1.68
+PTBF2c26.7 2.38 670, 611 709 1.75
+PBB3 181.3 1.99 790, 719 863 1.44
+aData from ref 19.bData from ref 17.cData from ref 24.
+Table 2. Characteristic Properties of Polymersa
+polymer HOMO (eV) LUMO (eV) Egelec(eV) polymer:PCBM (w/w) solvent Voc(V) Jsc(mA/cm2) FF (%) PCE (%)
+PTB2 :PC 61BMb/C04.94 /C03.22 1.72 1:1 DCB 0.58 14.1 62.4 5.1
+PTB7 :PC 71BMc/C05.15 /C03.31 1.84 1:1.5 CB/DIO 0.74 14.5 68.97 7.40
+PTBF2 :PC 71BMb/C05.41 /C03.60 1.81 1:1.5 DCB/DIO 0.68 11.1 42.2 3.20
+PBB3 :PC 61BM /C04.95 /C03.28 1.67 1:1.5 CB/DIO 0.57 6.51 38.6 1.44
+PBB3 :PC 71BM /C04.95 /C03.28 1.67 1:1.5 CB/DIO 0.63 6.37 51.0 2.04
+aHOMO/LUMO energy levels and electrochemical band gap ( Eg) for PBB3 calculated from cyclic voltammogram as shown in Figure 3. CB =
+chlorobenzene, DCB = 1,2-dichlorobenzene, DIO = 1,8-diiodooctane (3 wt % used). Data shown are best solar cell performance results achieved.bData
+from ref 24.cData from ref 17.
+Figure 3. Cyclic voltammogram of PBB3 .
+20471 dx.doi.org/10.1021/ja208642b | J. Am. Chem. Soc. 2011, 133, 20468–20475
+Journal of the American Chemical SocietyARTICLEwill not occur at the interface. It is reported that the offset must
+be at least 0.3 eV22to be sufficient to drive charge separation. The
+LUMO energy level of PC 61BM is reported to be /C03.70 eV.20
+Our own CV measurements were relatively consistent with this,
+showing the LUMO levels for PC 61BM and PC 71BM to be
+/C03.75 and /C03.76 eV, respectively. Clearly, the energy offset is
+sufficient to drive charge separation for all polymers reportedherein. The HOMO energy level for PBB3 (/C04.95 eV) was
+found to be very similar to that of PTB2 (/C04.94 eV), and they
+also showed nearly identical V
+ocvalues as shown in Table 2.
+Charge-Carrier Mobility. The charge-carrier mobility of the
+PBB3 polymer was measured according to the space charge
+limited current model (SCLC) as detailed in the Supporting Informa-tion. PBB3 showed a hole mobility of 1.08 /C210/C04cm2/(V3s) as
+compared to the values previously reported for PTB2 ,PTB7 ,
+andPTBF2 (2.7/C210/C04,4 . 1/C210/C04,a n d1 . 8 /C210/C04, respec-
+tively).
+Morphological Properties. The blend film morphology is
+critical in optimizing exciton diffusion, charge separation, andelectron (hole) transfer to cathode (anode). It is reported that
+the domain size should be on the order of the exciton diffusion
+length ( ∼10 nm) due to the limited life of the exciton.3Figure 4
+shows a TEM image of a PBB3 /PC 61BM blend film prepared
+using the same conditions as those found to give the best PCE
+results for PBB3 . This consisted of a 1:1.5 ratio of polymer:
+PC61BM spin coated from a 10 mg/mL chlorobenzene solution
+prepared with 3% (v/v) 1,8-diiodooctane additive. This PBB3
+polymer film possesses both uniform and fine features (approx-imately 10 /C020 nm scale), showing nanoscale phase separation
+as was previously observed for both PTB2 andPTB7 . Addi-
+tionally, the absence of large, spherical domains in the TEMimage suggests the formation of a bicontinuous network,which is a morphology conducive to good performance in BHJ
+devices.
+Solar Cell Device Performance. All of the above character-
+istics indicate that this polymer is very promising for BHJ solar
+cell applications. The solar cell performance of the PBB3
+polymer was studied in a device with the structure ITO/
+PEDOT:PSS/polymer:PC 71BM/Ca/Al. The active layer of
+polymer was spin-coated from a 10 mg/mL chlorobenzenesolution with a small amount of 1,8-diiodooctane additive. Thedevice was prepared from PBB3 in a weight ratio of 1:1.5
+polymer:PC
+71BM. The current density versus voltage ( J/C0V)
+curve was measured under AM 1.5G irradiation at 100 mW/cm2.
+The best results are summarized in Table 2. The J/C0Vcurve for
+the best-performing device prepared from PBB3 :PC 71BM is
+shown in Figure 5. As shown, the highest PCE achieved fromPBB3 was 2.04%, substantially lower than the values achievedfrom previously reported polymers. As compared to PTB2 ,
+PTB7 , and PTBF2 , the values of FF and J
+scforPBB3 are the
+most strikingly different.
+Given the seemingly optimal conditions observed in the
+optical absorption spectrum, the comparable values of HOMO
+and LUMO energy levels determined from cyclic voltammetry,
+and the morphology shown in the TEM images, it became clearthat there must be other factors involved in determining solar cell
+performance besides those we had already optimized. The most
+remarkable di ﬀerence shown is in the J
+scwhere devices based on
+PBB3 showed a low value of 6.37 mA cm/C02, less than one-half
+that obtained for PTB2 andPTB7 (Table 2). This is most likely
+the result of its low external quantum e ﬃciency throughout the
+absorption spectrum as detailed below. Additionally, PBB3
+showed a ﬁll factor of only 51.0% as shown in Table 2.
+External Quantum Efficiency. The external quantum effi-
+ciency (EQE) for PTB2 ,PTB7 ,PTBF2 , and PBB3 was mea-
+sured, and results are shown in Figure 6. The trend in EQEroughly tracks that observed in overall PCE, in which PBB3
+shows the lowest quantum efficiency and PTB7 shows the highest.
+As expected, PBB3 shows an EQE contribution at wavelengths
+Figure 4. TEM image of PBB3 :PC 61BM 1:1/CB/DIO. Scale bar =
+200 nm. CB = chlorobenzene, DIO = 3% 1,8-diiodooctane (v/v).
+Figure 5. J/C0Vcurve obtained from best-performing device based on
+PBB3 :PC 71BM measured under AM 1.5G at 100 mW/cm2. Device
+conﬁguration of ITO/PEDOT/ PBB3 :PC 71BM(1:1.5)/Ca(20 nm)/Al-
+(80 nm), PBB3 :PC 71BM (1:1.5), active layer spun at 1200 rpm
+from chlorobenzene (10 mg/mL) with 3% (v/v) 1,8-diiodooctane
+additive.
+Figure 6. External quantum e ﬃciency data measured for polymer:
+PC71BM blend ﬁlms prepared based on optimal solar cell device pre-
+paration conditions for each polymer. PTB2 :PC 71BM (1:1), DCB/3%
+DIO (w/w); PTB7 :PC 71BM (1:1.5), CB/3% DIO (w/w); PTBF2 :
+PC71BM (1:1.5), DCB; PBB3 :PC 71BM (1:1.5), CB/3% DIO (w/w).
+DCB = dichlorobenzene, CB = chlorobenzene, DIO = 1,8-diiodooctane.
+20472 dx.doi.org/10.1021/ja208642b | J. Am. Chem. Soc. 2011, 133, 20468–20475
+Journal of the American Chemical SocietyARTICLEbetween 700 and 800 nm, while the other three polymers do not,
+which is in keeping with the PBB3 polymer ’s red-shifted
+absorption maximum relative to the other polymers. The device
+based on PBB3 shows moderate photoconversion efficiencies
+(20/C030%) throughout the range from 400 to 800 nm. This is
+substantially lower than the photoconversion efficiencies ob-
+served for PTB7 of more than 60% throughout the 400 /C0700 nm
+range, and the lowest of the polymer series. The low EQE forPBB3 throughout the absorption spectrum is consistent with a
+slow decay in the exciton and fast charge recombination in this
+system as shown below and explains the low J
+scvalues obtained
+for the solar cell devices.
+Dipole Calculations. The calculated dipole moments for the
+TT monomer components of PTB2 ,PTB7 ,PTBF2 and the
+BTT monomer component of PBB3 are shown in Table 3, with
+oscillator strengths and extinction coefficients shown in Table S1of the Supporting Information. Additionally, the average dipole
+moments for 1 /C04 repeat units of the polymer are given in Table
+S2 of the Supporting Information. Calculations were based onplacing the ester groups in two main positions, then averaging the
+dipole of the two positions with the ester groups oriented 180 /C176
+relative to one another. To simulate the randomization of theester positions, the averaged dipole moments for each polymer
+were determined and used for the analysis of the backbone chain
+dipole dependence. The dimer of the PTB7 polymers shows a
+slightly lower dipole moment because the symmetry of themolecules is slightly increased. The increase of the dipole
+moment with respect to length is expected for these polymers
+due to the increase of the polar atoms in the system. The dipoleanalysis for both the ground and the excited states was deter-
+mined using the Austin model (AM1) in Hyperchem. For these
+simulations, the direction of the TT units in the PBB3 acceptor
+units was taken from the results in the HNMR spectrum of the
+monomer, which is shown in the Supporting Information. Both
+the ground ( μ
+g= 0.61 D) and the excited state ( μe= 0.82 D)
+dipole moments were calculated for PBB3 . The degree of
+photoinduced intramolecular charge transfer is related to the
+difference between the ground- and excited-state dipole moments(Δμ
+ge).28,29This number is not to be confused with the transi-
+tion state dipole ( μtr), which will be discussed further below.
+The directionality and amplitude of the local dipole moments
+of monomer units in PBB and non ﬂuorinated PTB are shown in
+the Supporting Information. The PBB monomer shown in
+Figure S1a of the Supporting Information shows the lowest
+dipole moment (0.61 D). The direction of the dipole is almostparallel to the direction of the BDT donor unit in the molecule,
+which indicates that the dipole moment is dominated by thissegment of the molecule. The calculated excited-state dipole of
+thePBB monomer is 0.82 D. The directional changes in the
+dipole moment of the monomers were also analyzed. The dipole
+moment increased out of the plane of the backbone chain by0.39 D and decreased in the direction along the backbone chain
+by 0.21 D. The overall change in the ground- and excited-state
+dipoleΔμ
+gewas determined by accounting for the changes of the
+dipole along each coordinate axis:
+Δμge¼½ ðμgx/C0μexÞ2þðμgy/C0μeyÞ2þðμgz/C0μezÞ2/C1381=2
+Using this relationship, Δμgeis 0.47 D. This change in the
+dipole moment is very similar to that in P3HT , which is also
+shown in Table 3 for comparison. This suggests that the local
+donor /C0acceptor nature of the PBB series is reduced due to the
+trans-conformation of the two TT moieties in the acceptor BTT
+unit where the electron density pulling directions from the two
+TT moieties are opposite. In contrast, the non ﬂuorinated PTB
+monomer analogue (Figure S1a) has the ground- and excited-state dipole moments of 3.6 and 6.37 D, which are signi ﬁcantly
+larger than that of the PBB monomer unit even though they have
+only one electron-withdrawing TT moiety.
+The local dipole of the PTB monomer is also oriented more
+along the TT unit, indicating that the ground-state dipole
+moment is dominated by the acceptor moiety. The asymmetricsingle TT unit along with the electron-withdrawing COOMe
+group draws a more signi ﬁcant amount of electron density into
+the acceptor moiety. The change in the dipole moment from theground to the excited state is 3.0 D, which is over 6 times greater
+as compared to the PBB monomer. Furthermore, the greatest
+change in the dipole moment is directed along the conjugatedchain backbone. These calculations indicate the enhanced in-tramolecular charge transfer properties of the PTB series. To
+further investigate this series, the dipole changes of the PTB
+monomer with varying degrees of ﬂuorination were also calcu-
+lated. These series are comparable to the aforementioned PTBF
+systems. The largest dipole change is observed in the PTB7
+monomer analogue.
+As shown, both PTBF2 andPBB3 indicate that the local
+dipole moment is reduced in one monomer unit of the copoly-
+mer as compared to that in PTB2 andPTB7 . The reduction
+eﬀect is most pronounced in PBB3 , with the dipole moment
+essentially canceled, while PTBF2 still maintains a net dipole
+moment in the TT component. As shown, the least e ﬃcient of
+this series of polymers was PBB3 , and second least e ﬃcient was
+PTBF2 . The reduced dipole in the former is due to the
+cancellation of the electron pulling in the opposite directions
+by the two TT moieties in a trans-conformation, and the e ﬀect in
+the latter is due to the two ﬂuorine atoms with the electron
+pulling direction opposite to that of the TT moiety in the
+monomer. It is possible that the BTT component of the polymerbackbone acts as a trapping site, thus preventing full charge
+separation from occurring. The push /C0pull concept
+14introduced
+by Havinga and co-workers has been utilized by many groupsacross organic photovoltaic research. This consists of pairing asigniﬁcantly electron-rich “donor ”with an electron-de ﬁcient
+“acceptor ”comonomer, thus lowering the band gap of the
+polymer and facilitating intrachain charge transfer.
+16,30Durrant and
+co-workers3reported that the separation of charge occurs
+through a pathway involving excitation of an electron to an
+excited state (HOMO /C0LUMO transition). This is followed by
+exciton di ﬀusion to the donor/acceptor interface, where a chargeTable 3. Calculated Dipole Moments for TT Monomer
+Components of PTB2, PTB7, PTBF2, and BTT Monomer
+Component of PBB3a
+polymer μg(D) μe(D) μtr(D) Δμge(D)
+PTB2 3.60 6.37 8.50 2.96
+PTB7 3.76 7.13 8.23 3.92
+PTBF2 3.35 5.45 9.19 2.41
+PBB3 0.61 0.82 10.62 0.47
+P3HT 0.19 0.43 6.64 0.42
+aμg= ground-state dipole moment, μe= excited-state dipole moment,
+μtr= transition-state dipole moment, Δμge=d iﬀerence between the
+ground- and excited-state dipole moments.
+20473 dx.doi.org/10.1021/ja208642b | J. Am. Chem. Soc. 2011, 133, 20468–20475
+Journal of the American Chemical SocietyARTICLEtransfer (CT) state formed via charge transfer to an acceptor,
+wherein the electron and hole, even though primarily existing on
+diﬀerent species, are still loosely Coulombically bound. Thus,
+recombination is still possible. Silva and co-workers31found that
+these so-called charge transfer excitons could act as intrinsic traps
+for newly photogenerated excitons, and that they showed a longlifetime relative to intrachain excitons. Thus, the Coulombicallybound CT excitons limited photocurrent generation in the
+device. In the PBB3 polymers, we reasoned that the poor
+performance may be the result of poor charge separationcharacteristics, that this may be the result of the minimization
+of net dipole moment inhibiting charge transfer (facilitating
+recombination), and that this explains the low J
+sc, low EQE,
+and low FF from the device because a similar e ﬀect was also
+observed in PTBF2 . The PTBF2 polymer exhibited a minimiza-
+tion of dipole moment in the polymer backbone. It would seemthat another factor, the net dipole moment, may be involved in
+controlling charge transfer in organic photovoltaic polymers. In
+other words, not only is the interfacial dipole moment in BHJsolar cells critical, but the intrachain dipole moment will alsoaﬀect charge transfer.
+Although the charge transfer characteristics are not optimized
+in the PBB polymer series, the transition dipole moment, and, in
+turn, the oscillator strength of the transition to the ﬁrst excited
+state, is highest. For comparison, the experimental extinction
+coeﬃcients and oscillator strengths for the polymers are shown
+in the Supporting Information (Table S1). The oscillator
+strength is related to the extinction coe ﬃcient by the relationship
+f≈4.31/C210
+/C09R
+εdν,32where fis the oscillator strength, εis the
+extinction coe ﬃcient, and νis the spectral frequency. The
+experimental results are consistent with the trend of the calcu-
+lated oscillator strengths for the monomers. The transitiondipole is a measure of the overlap between the ground-stateand excited-state moments. Therefore, it would follow that the
+higher changes in dipole moments would lead to a decrease in
+the overall oscillator strength. Nevertheless, it is interesting tonote that even though the light harvesting capability of the PBB
+polymers is very high, the e ﬃciency of the PBB OPV devices is
+still low due to the e ﬀects of intramolecular charge transfer within
+the polymer chains.Transient Absorption Spectroscopy: Effects of the Dipole
+Moment on the Exicted States. The decay traces for BHJ
+blended films of PTB2 ,PTB7 ,PTBF2 , and PBB3 for (a) the
+excitonic state and (b) the charge-separated state are shown inFigure 7. The measurement of the decay traces of the excitonic
+and charge-separated states is detailed in the Supporting Infor-
+mation. The fast decay component of the excitonic state isattributed to the electron transfer from the polymer to thePCBM acceptor molecules. PTB7 andPTB2 show the fastest
+electron transfer rates. The kinetic results are shown in Table 4.
+The electron transfer kinetics for PTB7 has one ultrafast decay
+component with a time constant shorter that the instrument
+response function of ∼120 fs. The excitons in the PTB2 polymer
+show ultrafast decay kinetics followed by a 4.9 ps decay. Thelonger decay component is attributed to the exciton migration to
+the polymer/PCBM interface. A corresponding 4.9 ps rise time
+in the charge-separated state was observed, showing the transferinto the charge-separated state. Grazing incidence X-ray experi-
+ments have shown enhanced crystallinity in PTB2 as compared
+toPTB7 .
+33
+The larger domain size will result in a larger exciton migration
+component in the PTB2 polymer. The electron transfer time of
+thePTBF2 polymer is 400 fs, which means that the driving force
+for electron transfer is smaller for this polymer. The PBB3
+molecule shows the slowest electron transfer dynamics in the
+ﬁlms. The initial fastest exciton decay component for the PBB3
+polymer is 2.8 ps. A lower driving force for electron transfer couldinhibit exciton splitting, which in turn will decrease the popula-
+tion of carriers able to di ﬀuse through the system and to their
+corresponding electrodes. The PTBF2 andPBB3 blended
+ﬁlms showed a faster recombination rate of the charge-separated
+species, further indicating that the electron and holes are more
+tightly bound in these systems, enhancing the encounters
+between the two species. Because the initial intramolecularcharge separation can be considered a nonadiabatic electron
+transfer reaction, its rate constant k
+ETcan be described by the
+Marcus equation for the electron transfer:3
+kET¼2π
+hHDA2ð4πλkBTÞ/C01=2exp/C0ðΔGþλÞ2
+4λkBT"#
+where HDAis the electronic coupling matrix between D and A,
+ΔGis the free energy or the driving force of the reaction, and the
+total reorganization energy is λ. As an approximation, the driving
+Figure 7. Decay traces for BHJ blended ﬁlms of PTB2 ,PTB7 ,PTBF2 ,
+andPBB3 for (a) the excitonic state and (b) the charge-separated state.Table 4. Thin-Film Electron Transfer Kinetics for PTB2,
+PTB7, PTBF2, and PBB3a
+polymer ex (ps) ex (%) CS (ps) CS (%)
+PTB2 <0.12 73 4.9 /C011 (rise)
+4.9 27 1500 32
+>3 ns 68
+PTB7 <0.12 100 87 /C016 (rise)
+>3 ns 100
+PTBF2 0.4 81 1.6 17
+19 19 93 23
+>3 ns 60
+PBB3 2.8 66 6 15
+190 34 70 51
+>3 ns 34
+aex = exciton decay component, CS = charge-separated state.
+20474 dx.doi.org/10.1021/ja208642b | J. Am. Chem. Soc. 2011, 133, 20468–20475
+Journal of the American Chemical SocietyARTICLEforce is conventionally determined by the energy di ﬀerence of
+the LUMO between the polymers and PCBM, assuming the
+reorganization energy in ﬁlms is minimized. However, the
+energy di ﬀerence for these two states for the PBB3 :PC 71BM
+system, which was determined by cyclic voltammetry, was
+approximately 0.47 eV, which is comparable to or surpasses the
+exciton binding energy required to overcome the Coulombicpotential of the electron and hole pairs. The low optical band gap
+indicates that the di ﬀerence of these two energy levels could in
+fact be smaller. The cyclic voltammetry results reveal similarenergetic HOMO and LUMO levels for the PTB7 andPBB3
+polymers. Therefore, the typical picture of the driving force of
+these systems breaks down in this comparison. Recently, there
+has been some controversy regarding the maximized energylevels to promote charge separation. From these results, the
+following picture emerges: the intramolecular transfer in the
+polymers will partially separate the charges, which will in turnlower the Coulombic potential between the electron and hole in
+the system. Therefore, the polymer systems with higher internal
+dipole moments will need a lower driving force to e ﬀectively
+create charges. The changes in the dipole moment can in e ﬀect
+change the relative interaction region of the electrons and holes
+in the polymer before injection, meaning that the optimal driving
+force can vary from polymer to polymer.
+The decay of the cationic state is shown in Figure 7. The
+PBB3 polymer has the fastest average recombination rate of the
+charge-separated state. The PTB2 andPTB7 polymers do not
+show an appreciable decay within 1 ns. The PTB7 shows a rise
+time that is connected to the charge dissociation in the blended
+ﬁlm and will be discussed in future works. A small amount of
+recombination is observed, but also a long-lived state that cannot
+be monitored within the time scale of these experiments. On the
+basis of nanosecond to millisecond TA measurements on con-ducting polymers, this lifetime is longer by several orders ofmagnitude than the 3 ns maximum window used in these
+experiments. The shorter recombination times indicate that
+the separated charges are not able to e ﬀectively overcome the
+Coulomb interaction between the electron and hole pair. The
+charge-separated state was also observed in the neat ﬁlm, but it is
+not shown here. The kinetics of the charge-separated state in theblended ﬁlm at early times are comparable to the charge-
+separated state in the neat ﬁlm. The electron transfer could be
+inhibited by low exciton migration rates or rapid transfer todefect states. Larger polymer domain sizes would hinder excitonmigration and will be discussed in detail in later works.
+From these results, the picture of a dipolar e ﬀect emerges. The
+large local dipole change ( Δμ
+ge(D)) in the single thienothio-
+phene unit in the PTB polymers renders the excited state largely
+polarized. The negative charge will be concentrated on the
+electron-de ﬁcient TT unit. This is a key feature of the donor /C0
+acceptor or “push/C0pull ”nature of the polymer.14Andersson and
+co-workers30showed that in D /C0A polymers, the electron resides
+primarily on the electron-poor component, while the hole residesprimarily on the electron-rich component. The concentration of
+negative charge on the TT unit favors charge transfer to PCBM
+as evidenced by the fast decay component of the excitonic stateshown in Figure 7a, in which PTB7 andPTB2 showed the fastest
+electron transfer rates. After charge separation, the negative
+charge will be transferred to the PCBM molecule in close contact
+with the TT unit. The positive charge, however, will be likely todistribute over the electron-rich BDT unit to avoid the dipolar
+ﬁeld in the TT unit. This is consistent with the longer lifetime ofthe cationic species in PTB7 andPTB2 , which makes further
+charge dissociation and transport easier. However, for PTBF2
+polymers, the introduction of two ﬂuorine atoms in the BDT unit
+makes the BDT unit more electron de ﬁcient and less compatible
+with positive charge. The more positive charge distribution will
+be forced into the TT units, which will increase the binding energy
+of the charge transfer complex formed. This leads to enhance-ment in its recombination decay rate constant, consistent with
+the faster recombination rate of the charge-separated species in
+PTBF2 as shown in Figure 7b. For PBB3 polymers, a similar
+reason exists except that the BTT unit has an almost canceleddipole moment, and thus the electron density in the BTT
+conjugated system remains very high (the BTT moiety contains
+20π-electrons over 16 atoms). Thus, it will be more accom-
+modative to positive charge, resulting in a strong binding force
+with negative charge in the neighboring PCBM molecule. Con-
+sistent with this, the charge recombination rate is the highestamong all of the polymers discussed. Thus, the solar cells from
+this polymer have the smallest J
+sc, lowest EQE, and lowest PCE,
+although all of the materials characteristics are seemingly opti-mal. Notably, our modeling studies of the dipole moment ofmonomer units as shown in Table 3 indicate that PBB3 shows a
+dipole moment very similar to that of P3HT . Signi ﬁcantly, while
+PCE ’s of close to 5% have been achieved from P3HT ,
+34the
+eﬃciencies of optimally processed P3HT are still much lower
+than those of the PTB series, as well as several recent examples
+from the literature, the high e ﬃciencies ( ∼7%) of which seem to
+support the incorporation of comonomers bearing a substantial net
+dipole moment in the polymer backbone.35/C038A possible explana-
+tion for this is that P3HT displays a much greater degree of
+crystallinity,5improving its e ﬃciency due to increased exciton
+diﬀusion length. Our recent work showed that the crystallinity of
+PTB7 is only about 18%, much smaller than P3HT , yet its solar
+cell e ﬃciency is much higher.39Of course, it is important to
+emphasize that while a dipolar e ﬀect seems to be consistent with
+the evidence presented herein, it is not the only e ﬀect present in
+OPV polymers, and a number of parameters must be synergis-tically optimized to achieve high PCE.
+’CONCLUSIONS
+The synthesis and characterization of the PBB3 polymer
+revealed the importance of the presence of a local dipole moment
+in repeating units of low band gap polymers. While the features
+such as HOMO and LUMO energy level matching with PCBMacceptors, thin ﬁlm morphology, and band gap were seemingly
+optimal, the performance of solar cell devices based on this
+polymer was signi ﬁcantly lower than expected. We rationalized
+this eﬀect based on the minimized dipole moment in the polymer
+backbone of the PBB3 polymer when compared to the high-
+eﬃciency PTB7 polymer. The large, localized change in the
+dipole moment in the single TT unit in polymers such as PTB7
+renders the excited state highly polarized when compared to that
+ofPBB3 ; thus, negative charge tends to be concentrated in this
+unit while the positive charge tends to be concentrated in theelectron-rich BDT unit. This facilitates electron transfer to the
+PCBM acceptor. Conversely, in the PBB3 polymers, the mini-
+mized dipole moment favors trapping of positive charge in theBTT dimer, thus leading more readily to recombination. The
+faster recombination rate of the charge-separated species indi-
+cates a greater binding energy in these species; thus, chargeseparation is more di ﬃcult. The success of a number of polymer
+20475 dx.doi.org/10.1021/ja208642b | J. Am. Chem. Soc. 2011, 133, 20468–20475
+Journal of the American Chemical SocietyARTICLEsystems reported in the recent literature underscores the im-
+portance of incorporating a net dipole moment into the back-
+bone of new polymers in the rational design of new systems for
+organic solar cells.
+’ASSOCIATED CONTENT
+bSSupporting Information. Experimental details for the
+syntheses of new compounds, characterization data for all new
+compounds, complete dipole calculations, oscillator strengthsand extinction coe ﬃcients, instruments, measurements, fabrica-
+tion of solar cell devices, as well as relevant transient absorption
+spectral data. This material is available free of charge via theInternet at http://pubs.acs.org.
+’AUTHOR INFORMATION
+Corresponding Author
+lchen@anl.gov; lupingyu@uchicago.edu
+’ACKNOWLEDGMENT
+We gratefully acknowledge support of this work by the NSF
+(NSF DMR-1004195), AFOSR and NSF MRSEC program at
+the University of Chicago, and DOE via the ANSER Center, anEnergy Frontier Research Center funded by the U.S. Department
+of Energy, O ﬃce of Science, O ﬃce of Basic Energy Sciences,
+under award number DE-SC0001059.
+’REFERENCES
+(1) Brabec, C. J.; Sariciftci, N. S.; Hummelen, J. C. Adv. Funct. Mater.
+2001 ,11, 15.
+(2) Cheng, Y.; Yang, S.; Hsu, C. Chem. Rev. 2009 ,109, 5868.
+(3) Clarke, T. M.; Durrant, J. R. Chem. Rev. 2010 ,110, 6736.
+(4) Sariciftci, N. S.; Smilowitz, L.; Heeger, A. J.; Wudl, F. Science
+1992 ,258, 1474.
+(5) Ohkita, H.; Cook, S.; Astuti, Y.; Du ﬀy, W.; Tierney, S.; Zhang, W.;
+Heeney, M.; McCulloch, I.; Nelson, J.; Bradley, D. D. C.; Durrant, J. R.
+J. Am. Chem. Soc. 2008 ,130, 3030.
+(6) Yu, G.; Gao, J.; Hummelen, J. C.; Wudl, F.; Heeger, A. J. Science
+1995 ,270, 1789.
+(7) Li, G.; Shrotriya, V.; Huang, J.; Yao, Y.; Moriarty, T.; Emery, K.;
+Yang, Y. Nat. Mater. 2005 ,4, 864.
+(8) Li, G.; Chu, C.; Shrotriya, V.; Huang, J.; Yang, Y. Appl. Phys. Lett.
+2006 ,88, 253503.
+(9) Li, G.; Yao, Y.; Yang, H.; Shrotriya, V.; Yang, G.; Yang, Y. Adv.
+Funct. Mater. 2007 ,17, 1636.
+(10) Roncali, J. Chem. Rev. 1997 ,97, 173.
+(11) Winder, C.; Sariciftci, N. S. J. Mater. Chem. 2004 ,14, 1077.
+(12) Bundgaard, E.; Krebs, F. C. Sol. Energy Mater. Sol. Cells 2007 ,
+91, 954.
+(13) Thompson, B. C.; Fr /C19echet, J. M. J. Angew. Chem., Int. Ed. 2008 ,
+47, 58.
+(14) Havinga, E. E.; Ten, H. W.; Wynberg, H. Polym. Bull. 1992 ,
+29, 119.
+(15) Dhanabalan, A.; Van, D.; Jeroen, K. J.; Van, H.; Paul, A.; Van, D.;
+Joost, L. J.; Janssen, R. A. J. Adv. Funct. Mater. 2001 ,11, 255.
+(16) Jespersen, K. G.; Beenken, W. J. D.; Zaushitsyn, Y.; Yartsev, A.;
+Andersson, M.; Pullerits, T.; Sundstrom, V. J. Chem. Phys. 2004 ,121,
+12613.
+(17) Liang, Y. Y.; Xu, Z.; Xia, J.; Tsai, S.; Wu, Y.; Li, G.; Ray, C.; Yu,
+L. P. Adv. Mater. 2010 ,22, E135.
+(18) Liang, Y. Y.; Yu, L. P. Acc. Chem. Res. 2010 ,43, 1227.
+(19) Liang, Y. Y.; Feng, D.; Wu, Y.; Tsai, S.; Li, G.; Ray, C.; Yu, L. P.
+J. Am. Chem. Soc. 2009 ,131, 7792.(20) Liang, Y. Y.; Wu, Y.; Feng, D.; Tsai, S.; Son, H.; Li, G.; Yu, L. P.
+J. Am. Chem. Soc. 2009 ,131, 56.
+(21) Liang, Y. Y.; Xiao, S.; Feng, D.; Yu, L. P. J. Phys. Chem. C 2008 ,
+112, 7866.
+(22) Scharber, M. C.; Muehlbacher, D.; Koppe, M.; Denk, P.;
+Waldauf, C.; Heeger, A. J.; Brabec, C. J. Adv. Mater. 2006 ,18, 789.
+(23) Kooistra, F. B.; Knol, J.; Kastenberg, F.; Popescu, L. M.;
+Verhees, W. J. H.; Kroon, J. M.; Hummelen, J. C. Org. Lett. 2007 ,9, 551.
+(24) Son, H. J.; Wang, W.; Xu, T.; Liang, Y. Y.; Wu, Y.; Li, G.; Yu,
+L. P. J. Am. Chem. Soc. 2011 ,133, 1885.
+(25) Carsten, B.; He, F.; Son, H. J.; Xu, T.; Yu, L. P. Chem. Rev. 2011 ,
+111, 1493.
+(26) He, F.; Wang, W.; Chen, W.; Xu, T.; Darling, S. B.; Strzalka, J.;
+Liu, Y.; Yu, L. P. J. Am. Chem. Soc. 2011 ,133, 3284.
+(27) Bittner, E. R.; Ramon, J. G. S.; Karabunarliev, S. J. Chem. Phys.
+2005 ,122, 214719.
+(28) Dehu, C.; Meyers, F.; Bredas, J. L. J. Am. Chem. Soc. 1993 ,
+115, 6198.
+(29) De, H.; Matthijs, P.; Warman, J. M. Chem. Phys. 1982 ,73, 35.
+(30) Svensson, M.; Zhang, F.; Veenstra, S. C.; Verhees, W. J. H.;
+Hummelen, J. C.; Kroon, J. M.; Inganaes, O.; Andersson, M. R. Adv.
+Mater. 2003 ,15, 988.
+(31) Gelinas, S.; Pare-Labrosse, O.; Brosseau, C.; Albert-Seifried, S.;
+McNeill, C. R.; Kirov, K. R.; Howard, I. A.; Leonelli, R.; Friend, R. H.;Silva, C. J. Phys. Chem. C 2011 ,
+115, 7114.
+(32) Hammond, V. J.; Price, W. C. Trans. Faraday Soc. 1955 ,51, 605.
+(33) Szarko, J. M.; Guo, J.; Liang, Y. Y.; Lee, B.; Rolczynski, B. S.;
+Strzalka, J.; Xu, T.; Loser, S.; Marks, T. J.; Yu, L. P.; Chen, L. Adv. Mater.
+2010 ,22, 5468.
+(34) Reyes-Reyes, M.; Kim, K.; Carroll, D. L. Appl. Phys. Lett. 2005 ,
+87, 083506.
+(35) Chu, T.; Lu, J.; Beaupre, S.; Zhang, Y.; Pouliot, J.; Wakim, S.;
+Zhou, J.; Leclerc, M.; Li, Z.; Ding, J.; Tao, Y. J. Am. Chem. Soc. 2011 ,
+133, 4250.
+(36) Zhang, Y.; Zou, J.; Yip, H.; Chen, K.; Zeigler, D. F.; Sun, Y.; Jen,
+A. K. Chem. Mater. 2011 ,23, 2289.
+(37) Piliego, C.; Holcombe, T. W.; Douglas, J. D.; Woo, C. H.;
+Beaujuge, P. M.; Fr /C19echet, J. M. J. J. Am. Chem. Soc. 2010 ,132, 7595.
+(38) Amb, C. M.; Chen, S.; Graham, K. R.; Subbiah, J.; Small, C. E.;
+So, F.; Reynolds, J. R. J. Am. Chem. Soc. 2011 ,133, 10062.
+(39) Hammond, M. R.; Kline, R. J.; Herzing, A. A.; Richter, L. J.;
+Germack, D. S.; Ro, H.; Soles, C. L.; Fischer, D. A.; Xu, T.; Yu, L. P.;Toney, M. F.; DeLongchamp, D. M. ACS Nano 2011 ,5, 8248.

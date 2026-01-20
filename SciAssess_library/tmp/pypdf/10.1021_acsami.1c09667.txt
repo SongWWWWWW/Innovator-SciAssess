@@ -1,0 +1,753 @@
+New Insights into the Mechanism of LiDFBOP for Improving the
+Low-Temperature Performance viathe Rational Design of an
+Interphase on a Graphite Anode
+Ge Song,#Zonglin Yi,#Fangyuan Su, *Lijing Xie, and Chengmeng Chen *
+Cite This: ACS Appl. Mater. Interfaces 2021, 13, 40042 −40052 Read Online
+ACCESS Metrics & More Article Recommendations *sıSupporting Information
+ABSTRACT: The high impedance of the solid electrolyte interphase (SEI) is one of the
+important factors that deteriorate the charge behavior of lithium-ion batteries (LIBs) atlow temperatures, which hinders their practical application in portable electronicproducts and electric vehicles under extreme conditions. Based on this consideration, aLiF-rich SEI ﬁlm with low impedance, using lithium di ﬂuorobis(oxalato)phosphate
+(LiDFBOP) as an electrolyte additive and a blank electrolyte without commercialadditives, is constructed on a graphite surface. The decomposition mechanism ofLiDFBOP is further deduced by density functional theory calculations. This additiveinhibits the decomposition of the electrolyte and then forms a thin SEI ﬁlm with more
+LiF. LiF, possessing high Young ’s modulus, makes the SEI ﬁlm dense and stable. At the
+same time, more LiF/Li
+2CO 3interfaces are formed to increase the ionic conductivity.
+Beneﬁting from the components and the structure of the SEI, the graphite/Li cells
+exhibit excellent cycling stability (ca. 85.5% initial capacity retention for 200 cycles at 1C) and an impressive low-temperature performance (ca. 200% capacity for electrolyteswithout LiDFBOP at −20°C). This work presents an e ﬀective strategy for developing a functional electrolyte to meet the
+requirement of LIBs with enhanced low-temperature performance.
+KEYWORDS: SEI, electrolyte additive, low temperature, decomposition mechanism, graphite
+1. INTRODUCTION
+Lithium-ion batteries (LIBs) have been widely used due to
+their high energy density, long cycle life, and zero memoryeﬀect. However, LIBs su ﬀer from severe energy and power
+density losses when the temperature falls below 0 °C, which
+limit their applications in portable electronic products andelectric vehicles in the polar and subpolar zones. The essentiallimitations at low temperatures can be summarized into fouraspects:
+1−3(a) high impedance of the solid electrolyte
+interphase (SEI) and the cathode electrolyte interface (CEI),(b) increased viscosity and poor Li
++conductivity of the
+electrolyte solvent, (c) the low solid di ﬀusion of Li+in the
+graphite anode and cathodes such as LiCoO 2, and (d) Li+
+plating on the anode surface at a high rate (greater than C/5).It is generally acknowledged that the limitation of LIB chargingat low temperatures is attributable to the graphite anode ratherthan cathodes such as LiCoO
+2and LiFePO 4.4Moreover, one
+of the performance inhibitors is fundamentally tied to theelectrolyte −anode interphase5because of the slow charge-
+transfer process at the SEI and the sluggish Li+diﬀusion
+through the SEI at subzero temperature.
+Regarding the subzero temperature condition, the SEI
+should be thin, robust, and should have low ionic resistivitybut high electronic resistivity. This not only ensures the batterylife but also improves the charge-transfer kinetics during thecharging process at low temperatures.
+6,7Various types of
+additives have been introduced and widely investigated. One ofthe excellent choices is oxalate group-containing salts, such aslithium bisoxalatoborate (LiBOB) and lithium di ﬂuoro oxalate
+borate (LiDFOP), which form a Li
+2C2O4-enriched or oxygen-
+enriched SEI/CEI on the surface of electrodes to improve thecycle performance at room temperature.
+8,9Fluorine-containing
+additives such as ﬂuorosulfonyl isocyanate and lithium
+diﬂuorophosphate (LiPO2F2) also have been adopted due to
+the fact that they can form a LiF-rich SEI ﬁlm with decreased
+resistance to promote the low-temperature performance.3,10
+What is more, LIBs consisting of Li 2CO 3and LiF can form a
+LiF/Li2CO3interface which can facilitate the di ﬀusion of Li+
+ions.11
+Based on the advantages discussed above, the combination
+ofﬂuoride and oxalate groups may be a good choice to tailor
+the component and structure of the surface ﬁlm on the
+Received: May 25, 2021
+Accepted: August 1, 2021
+Published: August 13, 2021
+Research Article www.acsami.org
+© 2021 American Chemical Society
+40042https://doi.org/10.1021/acsami.1c09667
+ACS Appl. Mater. Interfaces 2021, 13, 40042 −40052
+Downloaded via PEKING UNIV on March 5, 2024 at 04:44:46 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+electrode. The additive lithium di ﬂuorobis(oxalato)phosphate
+(LiDFBOP) has been gradually studied in recent years, whichascertained that LiDFBOP would be reduced prior to thecarbonate-based solvents to form a SEI/CEI ﬁlm.
+8,12−15Zhao
+et al. reported that the addition of LiDFBOP additive to the
+electrolyte could increase the content of organic ingredientsand reduce the inorganic substance, thereby reducing theimpedance of the SEI ﬁlm derived by LiDFBOP and increasing
+the capacity retention of MCMB/Li half cells at roomtemperature. In particular, the inorganic content of LiF goesup and Li
+2CO3goes down, which are not in accordance with
+other reports.12For instance, LiDFBOP was also used in
+LiCoO2/Li cells. However, the presence of LiF is not detected
+in the CEI ﬁlm, which leads to the decrease of CEI ﬁlm
+impedance.15Liao et al. explored the in ﬂuence of LiDFBOP as
+an electrolyte additive on the electrochemical performance of
+the LiNi 0.5Co0.2Mn 0.3O2/graphite cell at low temperature. The
+introduction of Li+from LiDFBOP results in surface ﬁlms with
+high ionic conductivity, which improves the low-temperatureperformance.16Apparently, the e ﬀects of LiDFBOP on the SEI
+are still debatable, and how LiDFBOP a ﬀects the ionic
+conductivity and low-temperature performance needs to befurther studied. Researchers then put forward di ﬀerent views
+on the mechanism of subsequent decomposition of LiDF-BOP,
+14,16where there is no consensus.
+In this work, we investigate the e ﬀect of the components and
+the structure of the SEI ﬁlm on the electrochemical
+performances of LIBs at low temperatures. In order to do so,a thin SEI ﬁlm with high structural stability and ionic
+conductivity on the graphite −electrolyte interphase is
+constructed using LiDFBOP a sa ne l e c t r o l y t ea d d i t i v e .
+According to transmission electron microscopy (TEM),Fourier-transform infrared (FTIR) spectroscopy, ex situ X-ray
+photoelectron spectroscopy (XPS), and the correspondingetching technology, the structure and the composition of theSEI in electrolyte systems that contain di ﬀerent LiDFBOP
+additive contents are analyzed. Combined with densityfunctional theory (DFT) calculations, a possible decomposi-tion mechanism of LiDFBOP is proposed. This work presentsan eﬀective strategy for developing a functional electrolyte to
+meet the requirement of LIBs with enhanced low-temperatureperformance and provide a theoretical insight for the structuraldesign of the additive.
+2. EXPERIMENTAL DETAILS
+2.1. Electrolytes and Electrodes. LiDFBOP was purchased from
+CHEMFISH CO., LTD in China. The prepared LiDFBOP was added
+to the baseline electrolyte (BE) of 1.0 M LiPF6in EC (ethylene
+carbonate)/DMC (dimethyl carbonate)/diethyl carbonate (1:1:1 by
+volume) at concentrations of 0.5, 1.0, 1.5, and 2.0 wt % to the whole
+electrolyte; these samples are simply referred to as BE0.5, BE1.0,BE1.5, and BE2.0 in this work, respectively.
+Graphite was obtained from Jiangxi Zichen Technology Co., Ltd.
+The graphite electrode was prepared by mixing graphite powder,
+acetylene black conductive, styrene-butadiene-rubber (SBR) adhesive,
+and sodium-carboxyl-methylcellulose (CMC) thixotropic agent in theweight ratio of 85:8:2:5 on a Cu current collector. Then, the electrode
+was dried at 85 °C for 12 h in a vacuum oven. The graphite electrodes
+were punched into 10 mm diameter disks, which made the averageloading of graphite on the Cu current collector to be about 4.5 −5m g
+cm
+−2.
+LiNi0.6Mn0.2Co0.2O2was obtained from BTR (Jiang Su) New
+Material Technology Ltd. The LiNi0.6Mn0.2Co0.2O2electrode was
+prepared by mixing LiNi0.6Mn0.2Co0.2O2powder, acetylene black, and
+polyvinylidene ﬂuoride (PVDF) binder in the weight ratio of 85:8:7on an Al current collector. Then, the electrode was dried at 85 °C for
+12 h in a vacuum oven. The LiNi0.6Mn0.2Co0.2O2electrodes were
+punched into disks with a diameter of 12 mm.
+Each CR2032 coin-type graphite/Li half cell was fabricated using a
+prepared composite electrode disk, a lithium foil disk, and a sheet ofpolypropylene separator (Celgard) with the prepared electrolyte. For
+each cell, 50 μL of electrolyte was used. The open circuit voltage of
+the assembled coin type half cells was initially approximately 2.5 −3V .
+The coin type full cells were fabricated using graphite as the anode
+and LiNi
+0.6Mn0.2Co0.2O2as the cathode (N/P = 1.05). 60 μLo f
+electrolyte was used in each full cell.
+2.2. Electrochemical Measurements. For graphite/Li half cells,
+cyclic voltammetry (CV) tests were performed from 0.005 to 3 V witha scan rate of 0.1 mV s
+−1. Before the rate performance and cycle
+performance tests, the graphite/Li cells were ﬁrst charged/discharged
+at 0.1 C (1 C = 372 mA g−1) in the potential range of 0.005 −2.0 V.
+These activation processes of the initial three cycles were
+accomplished at room temperature with a LAND system(CT2001A, Wuhan, China). Electrochemical impedance spectroscopy
+(EIS) of the graphite/Li cell was performed using an electrochemical
+workstation (Autolab, Metrohm, the Netherlands) in a frequencyrange from 100 kHz to 0.01 Hz using an AC signal of 5 mV.
+For LiNi
+0.6Mn0.2Co0.2O2/graphite full cells, the rate performance
+and cycle performance were tested after the initial three cycles at
+room temperature, with a program of a charging step to 4.2 V until
+the current decreased to 0.025 C and then discharging to 2.75 V (1 C= 170 mA g
+−1).
+2.3. Material Characterization. To analyze the elemental
+composition and microstructure of the surface of the graphite aftercycling, all the cycled cathodes were rinsed with DMC solvent three
+times and then left overnight in a glovebox. The surface compositions
+of the graphite cathode were analyzed by XPS (AXIS Ultra DLD,
+Thermo Fisher Scienti ﬁc, UK) under extreme vacuum with
+monochromatic Al K αradiation ( hν= 1486.6 eV). The micro-
+structure of the SEI ﬁlm on the surface of the graphite was performed
+using a transmission electron microscope. The sample was placed in
+acetone and sonicated for 5 min to obtain a uniform dispersion. Then,two drops of the solution were placed on a standard copper net.
+2.4. Computational Details. Spin-polarized DFT calculations
+were carried out using the Vienna ab initio simulation package
+(VASP) 5.4.
+17The generalized gradient approximation using the
+Perdew −Burke−Ernzerhof exchange −correlation function was se-
+lected. The frozen-core projector augmented wave method was
+chosen to be applied to describe the ion −electron interactions.18The
+eﬀect of dispersion was described by the empirical correction scheme
+of Grimme (DFD-D3). The electron wave functions were expanded
+on a plane wave basis with an energy cuto ﬀof 400 eV. The
+convergence criteria of maximum forces less than 0.04 eV Å−1and
+energy changes less than 1 ×10−7eV were employed. Binding
+energies of a certain chemical bond inside a molecule were de ﬁned by
+the following equation
+EEbm o l=− Σ μ (1)
+where Ebis the binding energy, Emolis the total free energy of a
+molecule, and μis the elemental chemical potential of the binding
+atoms.
+Enthalpy at a certain temperature H(T) was obtained by the
+following equation
+HTH() Z P ET ele 0ε=+ + Δ ⃗ (2)
+where εeleis the calculated electronic energy, ZPE is the zero-point
+energy, and ΔH0→Tis the enthalpy di ﬀerence between 0 K and the
+given temperature.
+Gibbs free energy at a certain temperature G(T) was obtained by
+the following equation
+GT HT() () T S=− (3)
+where Tis the given temperature and Sis the entropy at T
+temperature.ACS Applied Materials & Interfaces www.acsami.org Research Article
+https://doi.org/10.1021/acsami.1c09667
+ACS Appl. Mater. Interfaces 2021, 13, 40042 −4005240043
+
+3. RESULTS AND DISCUSSION
+3.1. Formation and Structural Characterization of the
+SEI. The SEI ﬁlm forms during the initial discharge of LIBs
+and stabilizes after subsequent several cycles. Figure 1 a shows
+theﬁrst CV curves of the graphite/Li half cells in di ﬀerent
+electrolytes. The CV curve of the BE shows a peak around 0.7V, which is related to EC, one of the electrolyte components,undergoing a reduction reaction to form the SEI ﬁlm. The
+peaks between 1.9 and 2 V appear in electrolytes with di ﬀerent
+contents (0.5, 1.0, 1.5, and 2.0 wt %) of LiDFBOP, which isbecause LiDFBOP will be reduced around 1.9 V (vs Li
++/Li)
+preferentially compared with that of EC. What is more, the
+intensity of the reduction peaks increases as the content of
+LiDFBOP grows, indicating that more LiDFBOP participatesin the reaction to form the SEI ﬁlm. According to the ﬁrst
+charge −discharge curves in Figure 1 b, the Coulombic
+eﬃciency (CE) is calculated, as shown in Table S1 . The CE
+of LIBs in the BE is only 80.8% due to the participation ofmore LiPF
+6and electrolyte solvents in the formation of the SEI
+ﬁlm. When LiDFBOP was added, the CE signi ﬁcantly
+improved, possibly because LiDFBOP reduced to form theSEIﬁlm which then prevented the further decomposition of
+LiPF 6and solvents.
+In order to understand the microstructure of the SEI, the
+electrodes after three cycles of activation at 0.1 C (1 C = 372
+mA g−1) are observed by TEM. The raw graphite, a mixture of
+graphite (85 wt %), acetylene black (8 wt %), and PVDFbinder (7 wt %), is used as a comparison. As shown in Figure
+S1a, the pure graphite with a smooth surface presents the
+perfect layered structure. The signi ﬁcant proportion of
+amorphous domains in Figures 1 c and S1b may be caused
+by the conductive agent and binder. After three cycles of
+activation in the BE without additives, the formed SEI ﬁlm is
+uneven in thickness. The thinnest SEI is 1.2 nm, while the
+thickest SEI is 4 nm, as shown in Figure 1 d. This is most likely
+because the volume expansion of graphite during Li
++
+intercalation leads to the rupture of the initial SEI ﬁlm and
+the re-exposure of graphite to the electrolyte, which encourage
+the SEI to continue to grow until the SEI separates the
+graphite from the electrolyte. After the addition of 0.5 wt %LiDFBOP, the SEI ﬁlm becomes relatively uniform, as shown
+inFigure 1 e, which is likely because the formed SEI ﬁlm in the
+electrolyte with LiDFBOP not only has higher mechanicalstrength to reduce the possibility of SEI ﬁlm rupture but also
+Figure 1. (a) First CV curves and (b) initial charge/discharge curves of the graphite/Li half cells with di ﬀerent contents (0, 0.5, 1.0, 1.5, and 2.0 wt
+%) of LiDFBOP. TEM of the graphite surface with di ﬀerent electrolytes: for raw graphite (c); for graphite after 3 cycles at 0.1 C in the electrolyte:
+BE (d), BE0.5 (e), BE1.0 (f), BE1.5 (g), and BE2.0 (h).ACS Applied Materials & Interfaces www.acsami.org Research Article
+https://doi.org/10.1021/acsami.1c09667
+ACS Appl. Mater. Interfaces 2021, 13, 40042 −4005240044
+
+shows poor electronic conductivity to prevent the continuous
+reaction between the electrons and the electrolyte. As the
+content of LiDFBOP increases, the uniform SEI ﬁlm becomes
+thicker, as shown in Figure 1 e−h. This is because LiDFBOP is
+involved in the reaction to form the SEI, which is consistent
+with the intensi ﬁed reduction peak, as shown in Figure 1 a.
+With the aim of better understanding the composition of the
+formed SEI in di ﬀerent electrolytes, analysis of the graphite
+anodes by FTIR spectroscopy was ﬁrst conducted to determine
+the type of SEI species ( Figure S2 ). Compared to raw graphite,
+the spectrum showed peaks of polycarbonate (1124, 1380, and
+1500 cm−1), Li 2CO 3(870 and 1440 cm−1), P−F (830 cm−1),
+and P−O (1085 cm−1),7,19,20which explained the formation of
+the SEI. Similar to the FTIR spectra, the XPS analysis results of
+the graphite electrode in a fully delithiated state are shown in
+Figure 2 a−c, and the absolute contents of peaks are
+summarized in Figure 2 d and Tables S2 −S4.I n Figure 2 a,
+four peaks of the C 1 sspectra are assigned as Li 2CO 3(290 eV),
+CO (288.8 eV), C −O (286.5 eV), and C −C/C−H (284.8
+eV), respectively.21,22The C −C/C−H peak represents the
+graphite electrode, which is because XPS can detect graphite
+through the SEI ﬁlm. It is obvious that the content of the C −
+C/C−H peak in BE0.5 is higher than that in BE, meaning that
+LiDFBOP is bene ﬁcial to form a thinner SEI ﬁlm. The content
+of Li 2CO 3, one of the decomposition products of the solvent, is
+signiﬁcantly reduced, indicating that LiDFBOP inhibits the
+decomposition of the solvent and improves the CE. In Figure
+2b and 2c, 686.5 eV in F 1s and 134.3 eV in P 2p are the
+characteristic peaks of −LixPO yFz, while the peaks centered at
+688 eV in F 1s and 137.1 eV in P 2p are assigned to −LixPFy.
+The variation patterns of −LixPFyand−LixPO yFzin the P 2p
+spectrum are consistent with those in the F 1s spectrum, which
+proves the reliability of the results of XPS peak separation. The
+contents of LiF and −LixPO yFzincrease signi ﬁcantly after
+adding 0.5 wt % LiDFBOP additives in the BE, indicating that
+LiDFBOP is involved in the formation of the SEI ﬁlm. What is
+more, the content of −LixPFyis reduced.3Combined with thephenomena mentioned earlier, we speculate that LiDFBOP
+would sacri ﬁcially decompose to form more LiF and then
+prevent the reaction of electrons with LiPF 6, resulting in the
+decrease of −LixPFy(the main decomposition product of
+LiPF 6).6,23The situation gets complicated as the additive
+content increases from 0.5 to 2 wt %. The C −C/C−H peak in
+C 1s spectra gradually decreases after reaching the maximumvalue in the electrolyte BE1, indicating that more LiDFBOPcan promote the formation of a thicker SEI, which is consistentwith the results observed by TEM.
+24At the same time, the
+content of LiF increases with the increase of LiDFBOP, furtherverifying that LiF comes from the decomposition of the
+additive LiDFBOP. Generally, LiF plays a positive role in
+improving the properties of the SEI layers because of the highYoung ’s modulus ( ≈64.9 GPa) and low electronic conductivity
+(10−31 S cm
+−1).11However, LiF shows poor ionic
+conductivity compared to porous organic substances; theeﬀect on the electrochemical performance of excessive LiF will
+be discussed later. In addition, the −Li
+xPO yFzcontent
+increased and subsequently decreased as the LiDFBOPcontent was increased from 0.5 to 2 wt %, as observed inFigure 2 b−d, showing the highest value when LiDFBOP is 1%.
+It is interesting to note that the variation pattern of −Li
+xPFyis
+exactly opposite to that of −LixPO yFz: when the content of
+LiDFBOP is 1% in BE, the content of −LixPFyin the SEI is the
+least. The increase of −LixPFyand the decrease of −LixPO yFz
+from BE1.0 to BE2.0 seem to be confusing. As we mentioned
+earlier, LiF derived from LiDFBOP can block the contactbetween the electron and the lithium salt LiPF
+6, which will
+reduce the decomposition of LiPF 6to form −LixPFy. The
+increase of −LixPFyhere will not be due to the decomposition
+product of LiPF6. Combining the opposite trends of −LixPFy
+and−LixPOyFz, we speculate that the above phenomenon may
+be caused by the breaking of the P −O bond in −LixPO yFz.T o
+further verify the decomposed mechanism and products ofLiDFBOP, DFT calculation will be used.
+Figure 2. XPS spectra of C 1s (a), F 1s (b), and P 2p (c) on the surface of the cycled graphite anode in electrolytes with di ﬀerent contents (0.0, 0.5,
+1.0, 1.5, and 2.0 wt %) of LiDFBOP. (d) Results of XPS high-resolution C 1s spectrum and F 1s of the cycled graphite anode in electrolytes with
+diﬀerent contents (0.0, 0.5, 1.0, 1.5, and 2.0 wt %) of LiDFBOP.ACS Applied Materials & Interfaces www.acsami.org Research Article
+https://doi.org/10.1021/acsami.1c09667
+ACS Appl. Mater. Interfaces 2021, 13, 40042 −4005240045
+
+3.2. DFT Calculations on the Decomposition of
+LiDFOB. Initially, LiDFBOP in the gas phase was optimized
+correctly. Two possible initial structures were constructedsince both F- and O-terminals can be the possible binding sitesfor the Li atom in Figure S3 . Computational results show that
+the structure is more thermodynamically favorable when Li
+binds with the O-terminal, with the total free energy of−110.25 eV, while that of Li binding with the F-terminal is
+−109.15 eV. Therefore, LiDFBOP with the Li atom attached
+with terminal O atoms is considered as the stable state for
+further analysis. Then, DFT calculations were applied forestablishing the reaction network step by step as shown inFigure 3 . The binding energy of each chemical bond in the
+molecule is listed in Table S5 , which is the key factor for
+determining the reaction network, since the binding energyrepresents the stability of a certain chemical bond. First, theP−O bond (Li side) is found to achieve the lowest binding
+energy of 2.34 eV and thus is considered as the weakest
+chemical bond in the molecule and would ﬁrst break, as
+inferred by XPS. Therefore, with two Li side P −O bonds being
+broken, the molecule accepts one electron and splits into a
+−LiC
+2O4radical and a DFOP (di ﬂuoro(oxalate)phosphate,
+C2O4PF2) molecule. −LiC 2O4could accept a Li+in the
+electrolyte and form Li 2C2O4, whose existence has been
+veriﬁed by previous research studies.8The second step of
+LiDFBOP decomposition is the further decomposition of
+DFOP. After another optimization of DFOP, the P −F
+chemical bond has the lowest binding energy of 2.87 eV.Therefore, it is reasonable to conclude that the second step of
+the reaction occurs when the DFOP molecule accepts one
+electron once more and is followed by the detachment of F
+−
+from DFOP. The detached F−is capable of forming LiF with
+Li+in the electrolyte, which is the main component of the SEI
+ﬁlm. What is left for DFOP is a FOP ( ﬂuor(oxalate)phosphate,
+C2O4FP) radical without one F atom. It is inferred that the
+ﬁnal step of the reaction could be multiple FOP molecules
+reacting with each other, followed by the possible formation of
+organic polymers. To verify this inference, the binding energy
+of each chemical bond in FOP is calculated. The P −O
+chemical bond possesses the lowest binding energy. Therefore,assuming that the P −O bond would break ﬁrst we constructed
+aL i
+2(FOP)2or Lin(FOP)nmolecule, with two or more Li
+atoms located at the terminal. The results show threeimaginary frequencies, but all below 50 cm
+−1(16.57, 23.40,
+and 45.17 cm−1), suggesting that the structure is stable.Therefore, Li n(FOP) nmay form according to this pattern. That
+organic substance is ﬂuﬀy and porous, which facilitates the
+diﬀusion of Li+. In the decomposition process of LiDFBOP,
+the two processes of P −O bond breaking result in the
+phenomenon where the content of −LixPO yFzincreased and
+the content of −LixPFydecreased, as observed by XPS. Finally,
+the di ﬀerences between Gibbs free energies and enthalpies of
+each product are listed in Table 1 , with the values of DFBOP
+set to zero. It can be concluded from the table that the Gibbs
+free energy of all the products is less than the value ofLiDFBOP, indicating that the decomposition reaction is athermodynamically driven spontaneous process.
+3.3. Electrochemical Performance at Room Temper-
+ature. In order to prove the practicality of this formed SEI
+ﬁlm, the electrochemical performance at room temperature is
+tested. Figure 4 a shows the rate performance of electrolytes
+with di ﬀerent additive contents, and their corresponding
+charge−discharge curves at di ﬀerent current densities are
+shown in Figure S4 . At a low current density of 0.2 C, the
+eﬀect of LiDFBOP on the speci ﬁc capacity is not obvious.
+However, with the increase of current density, the advantagesof LiDFBOP gradually appear, and the sequence of speci ﬁc
+capacity with di ﬀerent additive contents is BE1.0 > BE1.5 >
+BE2.0 > BE0.5 > BE. Compared to the four kinds of
+electrolytes with LiDFBOP, some of the electrolyte solvents
+and LiPF
+6in BE (without LiDFBOP) decompose to form a
+Li2CO 3-rich SEI ﬁlm, resulting in a reduction in CE. Li 2CO 3,
+as an electron conductor, allows the electrons to react with theelectrolyte continually and then reduces the reversiblecapacity.
+11On the contrary, all electrolytes with LiDFBOP
+derive a relatively thin SEI ﬁlm with more Li 2C2O4, LiF, and
+Figure 3. Decomposition mechanism of LiDFBOP and the possible reaction processes.
+Table 1. Di ﬀerences between Gibbs Free Energy and
+Enthalpy of All Productsa
+ΔG(T)
+(kcal/mol)ΔH(T)
+(kcal/mol)
+LiDFBOP
+(lithium di ﬂuoro-bis(oxalate)phosphate)00
+Li2C2O4 −15.49 −25.98
+DFOP (di ﬂuoro(oxalate)phosphate) −16.83 −23.72
+FOP ( ﬂuor(oxalate)phosphate) −17.19 −25.96
+Li2(FOP)2 −6.67 2.31
+aThe values of DFBOP are set to zero. The temperature is set to 298
+K.ACS Applied Materials & Interfaces www.acsami.org Research Article
+https://doi.org/10.1021/acsami.1c09667
+ACS Appl. Mater. Interfaces 2021, 13, 40042 −4005240046
+
+−LixPO yFz. According to Zhang ’s report, the high rate Li+
+transport occurs along the interfaces between LiF and other
+components such as Li 2CO 3, where the vacancies/excessive
+charges generated along the particle boundaries between
+diﬀerent materials create a facile pathway for ionic move-
+ment.25Therefore, the LiF/Li 2CO 3interface and the
+Lin(FOP)nporous organic layer facilitating the di ﬀusion of
+Li+,L i 2C2O4, and LiF make the SEI ﬁlm more stable. The
+additive also facilitates the formation of a thinner SEI, which
+decreases the transport path of Li+.23These favorable chemical
+components and structure greatly increase the speci ﬁc capacity
+under high current. With a given SEI thickness, the higher LiF
+content favors Li+diﬀusion and the resultant electrochemical
+performances.23Therefore, the thinnest SEI of BE1 with an
+optimized amount of both LiF and −LixPOyFzshows the best
+performance. However, as LiDFBOP is further increased from1 to 2 wt %, the rate performances become worse ( Figure 4 a).
+This is likely related to an increase of the SEI ﬁlm thickness
+and the presence of excessive LiF, making the di ﬀusion of Li
++
+in the SEI more di ﬃcult. Then, the cycle performance of the
+LIBs at 1 C is shown in Figure 4 b, and their charge −dischargecurves at the 1st,5 0th, 100th, 150th, and 200thcycles are shown
+inFigure S5 . It can be found that the higher the LiDFBOP
+content is, the higher the capacity retention rate. This is
+because LiDFBOP promotes the formation of LiF andLi
+2C2O4, making the SEI ﬁlm more stable.
+In order to analyze the impedance information of the SEI
+better, EIS spectra of the graphite/Li cells with di ﬀerent
+contents (0, 0.5, 1.0, 1.5, and 2.0 wt %) of LiDFBOP at the 3rd
+cycle were recorded and are shown in Figure 4 c. In addition,
+the changes in EIS spectra after 200 cycles are also analyzed in
+Figure 4 d.Figure 4 e,f shows the corresponding resistances
+evaluated by ﬁtting impedance measurements with the shown
+equivalent circuit. Every curve consists of two semicircular
+rings and a straight line, which is the typical EIS curve ofLIBs.
+2,26The impedance value of the ﬁve kinds of electrolytes
+is composed of four parts of ﬁtting circuit. Rs(ohmic
+impedance), the intersection of the spectrum, and the abscissain the high-frequency region could be a result of the material ’s
+intrinsic resistance and the contact resistance in the cell.
+6The
+semicircle in the high frequency region is R SEIand CPE1,
+which can be attributed to the SEI formed on the surface of the
+Figure 4. (a) Rate performance and (b) cycle performance of the graphite/Li cells with di ﬀerent contents (0, 0.5, 1.0, 1.5, and 2.0 wt %) of
+LiDFBOP. EIS spectra of the graphite/Li cells with di ﬀerent contents (0, 0.5, 1.0, 1.5, and 2.0 wt %) of LiDFBOP at the 3rdcycle (c) and 200th
+cycle (d) in a fully delithiated state, and the corresponding analog impedance values are shown in (e,f).ACS Applied Materials & Interfaces www.acsami.org Research Article
+https://doi.org/10.1021/acsami.1c09667
+ACS Appl. Mater. Interfaces 2021, 13, 40042 −4005240047
+
+active material particles.6Here, RSEIrepresents the impedance
+of the SEI. The charge-transfer impedance corresponds to the
+semicircle at a medium frequency, which is attributed to thecharge-transfer resistance ( R
+ct) and the constant phase element
+(CPE2). It can be found that the Rsof the ﬁve batteries share
+little di ﬀerence after the activation process of three cycles at
+0.1 C. After 200 cycles, the Rsof all cells increases. More
+speciﬁcally, the Rsof the battery in the BE without LiDFBOP
+increases the most in all ﬁve electrolytes, which is deemed to
+be the result of the consumption of the electrolyte and LiPF 6
+during cycling. In Figure 4 c,e, the interphase resistance (the
+sum of RctandRSEI) tends to decrease and then increase with
+the increase of the LiDFBOP content (from to 2.0 wt %) in the
+electrolyte. This is consistent with our previous analysis. Theappropriate content (1.0 wt % LiDFBOP) of additives can
+generate a thin and uniform SEI with lower impedance.
+Conversely, the massive overdose of LiDFBOP will form athicker SEI ﬁlm with a long Li
++transport distance and more
+LiF with low ionic conductivity, which have a detrimental
+eﬀect on cell impedance. Interestingly, the variation pattern of
+RSEIandRctis consistent with the results of rate performance,
+showing that the SEI can be rationally designed and controlled
+by using LiDFBOP to a ﬀect the electrochemical performance.
+As shown in Figure 4 c,e,RSEIand Rctalso greatly improved
+after 200 cycles. Similarly, the total impedance of cells in theBE grows signi ﬁcantly, while those of the electrolyte with
+LiDFBOP (such as BE1.0, BE1.5, and BE2.0) increases less
+signiﬁcantly, con ﬁrming the stabilizing e ﬀect of LiDFBOP on
+the SEI ﬁlm. Finally, the diagonal of the low frequency region
+mainly represents the di ﬀuse Warburg impedance ( W). In this
+study, only the electrolyte is replaced, thus Wis similar, so it
+will not be elaborated here.
+3.4. Mechanisms of LiDFBOP A ﬀecting the Electro-
+chemical Performance. To further understand the in ﬂuence
+of LiDFBOP on the electrochemical performance, the BE1
+electrolyte with an optimal performance and the BE electrolyte
+without LiDFBOP are selected for EIS at di ﬀerent voltages, as
+shown on the left side of Figure 5 a,b. The results of ﬁtting
+analysis are shown on the right. The R
+ctandRsof LIBs in the
+electrolyte BE are higher than those in BE1, especially below0.2 V. As we all know, the energy storage of graphite in LIBsmainly relies on the lithium intercalation/deintercalationbelow 0.2 V where there is a long platform.
+27Therefore, the
+SEIﬁlm formed by additives reduces the RSEIand Rctduring
+lithium intercalation/deintercalation, which e ﬀectively im-
+proves the electrochemical performance.
+XPS spectra of the SEI in the electrolytes BE and BE1 were
+recorded at di ﬀerent depths and re shown in Figure 6 a,b, and
+their corresponding areas below the peaks are summarized in
+Figure 6 c and Tables S6 −S9. As the sputtering time increases,
+C−O, CO, and −LixPO yZzshow a decreasing trend, while
+LiF, Li 2CO 3, and −LixPFyshow an increasing trend. This
+means the SEI ﬁlm holds the multilayer structure.11The inner
+layer is mainly composed of inorganic substances such as LiF,
+Li2CO 3, and−LixPFy, while the outer layer is made of organic
+polymeric species, such as ROCO 2Li and Li n(FOP) n. After
+sputtering for 18 s, the contents of inorganic components LiF
+and Li 2CO 3remain unchanged basically in BE, and a large
+amount of organic contents still exist as the inner layer of the
+SEI is not dense enough ( Figure 6 a). Such a loose inner layer
+containing more Li 2CO 3and organic components cannot
+eﬀectively inhibit the transport of electrons and the electrolyte,
+resulting in the continuous decomposition of the electrolyte
+and LiPF6. Thus, the formed SEI ﬁlm in BE is uneven in
+thickness, as shown in Figure 1 d. By contrast, the organic
+contents in BE1 are low after sputtering for 18 s, indicating
+that the inner SEI layer is continuous, compact, and
+impermeable to the electrolyte solution and LiPF 6(Figure
+6b). The LiF-rich inner layer is bene ﬁcial for stabilizing
+graphite.28Meanwhile, the combination of appropriate content
+of LiF and Li2CO3reduces the battery resistance and facilitates
+the lithium ion transfer. The outer layer contains more organiccomponents Li
+xPFyOz, which further promote the transport of
+lithium ions.9To make it easier to understand, the above-
+mentioned mechanism is shown in Figure 6 d. In the BE
+electrolyte without the additive LiDFBOP, EC will be reducedﬁrst, which will generate a lot of ROCO
+2Li, leading to a
+decreasing ﬁrst cycle CE. What is more, the decomposition
+reaction of LiPF 6also occurs during this process. The formed
+SEI in the electrolyte BE will not be dense and contain a small
+content of LiF and more Li2CO3, further causing the decrease
+in CE and reversible capacity. When LiDFBOP was added toBE, the additive will be reduced ﬁrst, thereby inhibiting the
+decomposition of the electrolyte and the lithium salt. Thus, the
+Figure 5. EIS spectra of the graphite/Li cell at various voltages and the corresponding analog impedance values without (a) or with LiDFBOP (b).ACS Applied Materials & Interfaces www.acsami.org Research Article
+https://doi.org/10.1021/acsami.1c09667
+ACS Appl. Mater. Interfaces 2021, 13, 40042 −4005240048
+
+ﬁrst cycle CE will be signi ﬁcantly improved. The SEI derived
+by LiDFBOP is thin, uniform, and dense, and Li 2C2O4and
+appropriate content of LiF help to reduce the probability ofSEI cracking. At the same time, the additive LiDFBOP willform a better organic Li
+n(FOP)nnetwork, which is an e ﬀective
+substance to improve the ion conductivity.3.5. Electrochemical Performance at Low Temper-
+atures. For LIBs, the rate-limiting process at low temperatures
+is the lithium insertion, so the discharge process of thegraphite/Li half cells in di ﬀerent electrolytes is ﬁrst evaluated
+at 0.1 C at various temperatures, as shown in Figure 7 a−d.
+Before this, the activation process of the initial three cycles was
+Figure 6. XPS spectra of C 1s and F 1s on the surface of the cycled graphite anode in the electrolyte BE (a) and BE1 (b) after di ﬀerent sputtering
+times. (c) XPS high-resolution C 1s and F 1s spectra of the cycled graphite anode in the electrolyte BE and BE1 after di ﬀerent sputtering times. (d)
+Mechanism of the SEI derived by LiDFBOP (in the electrolyte BE1) or EC (in the electrolyte BE).ACS Applied Materials & Interfaces www.acsami.org Research Article
+https://doi.org/10.1021/acsami.1c09667
+ACS Appl. Mater. Interfaces 2021, 13, 40042 −4005240049
+
+accomplished at room temperature to form a complete SEI
+ﬁlm. According to previous literature reports, due to the lower
+glass-transition temperature ( Tg), higher ionic conductivity,
+and better absorption of electrolyte, PVDF which helps reduce
+the impedance and accelerate the lithium ion di ﬀusion might
+be more suitable for low-temperature applications.29There-
+fore, these discharge capacities of the graphite electrode are
+based on PVDF binder. It can be found that the insertion of
+lithium ions at 25 °C is divided into four stages:30(a) C−
+LiC 36; (b) LiC 36−LiC 27; (c) LiC 27−LiC 12; and (d) LiC 12−
+LiC6. The decreasing temperature hinders the process of
+insertion of lithium ions into graphite, thereby reducing thespeciﬁc capacity greatly. At 0 °C, all four stages of lithium
+conversion can be completed, but not all lithium can be
+successfully embedded in graphite, resulting in a loss of energycompared to that at room temperature. As the temperaturegoes down to −10°C, the LiBs with BE only contain two
+stages, and the conversion of LiC
+27to LiC 12and LiC 12to LiC 6
+seem to be very di ﬃcult. However, LiDFBOP makes things
+better. The electrolytes with LiDFBOP (such as BE0.5, BE1,
+BE1.5, and BE2) can help more lithium ions to be inserted into
+graphite and promote the conversion of LiC 27to LiC 6, thus a
+higher speci ﬁc capacity can be obtained. Among them, BE1
+shows the highest speci ﬁc capacity of 80 mAh g−1, which is
+nearly twice the value of the BE at −20°C, indicating that
+LiDFBOP is a good choice to improve the low-temperatureperformance by forming the thinner SEI ﬁlm with higher Li+
+conductivity. Regrettably, though low-temperature perform-
+ance with the additive LiDFBOP is superior to, or at leastsimilar to, that of other reported LIBs,1,12the speci ﬁc capacity
+below 0 °C is unsatisfactory, which is because the electrolyte
+and electrode materials are not optimized. EIS is used to
+analyze the impedance of LIBs at di ﬀerent temperatures, as
+shown in Figure 7 e−h. It can be seen that both RSEIand Rct
+improved greatly as the temperature decreases, suggesting that
+the decrease of electrochemical performance is because of thegreat increased R
+SEIand Rctat low temperatures. As we
+mentioned earlier, RSEIrepresents the impedance of the SEI
+ﬁlm.RSEIof the SEI ﬁlm derived by LiDFBOP is much lower
+than that by EC, especially at −20°C, which is one of the
+reasons why electrolytes with LiDFBOP show a higher speci ﬁc
+capacity. Rctrefers to the charge-transfer resistance and the
+desolvation process, where the electrode materials are thesame, indicating that the SEI ﬁlm formed by the additive is
+more conducive to the desolvation process of lithium ions.
+The cyclic stability of the ﬁve electrolytes is also tested with
+the current density of 0.2 C at −20°Ci n Figure 8 a. Compared
+with BE, the addition of LiDFBOP can not only improve thecapacity but also improve the cycle stability. There are two
+reasons for this. First, the SEI ﬁlm formed by LiDFBOP
+contains LiF and Li
+2C2O4, which improves the stability of the
+SEIﬁlm. Second, the SEI ﬁlm with LiF and −LixPO yZzshows
+Figure 7. (a−d) Discharge curves of the graphite/Li cells with di ﬀerent contents (0, 0.5, 1.0, 1.5, and 2.0 wt %) of LiDFBOP at di ﬀerent
+temperatures. EIS spectra of the graphite/Li cell in the electrolyte BE (e) and BE1 (f) at di ﬀerent temperatures and (g −h) the corresponding
+analog impedance values.
+Figure 8. (a) Cycle performance of the graphite/Li full cells with di ﬀerent contents (0, 0.5, 1.0, 1.5, and 2.0 wt %) of LiDFBOP at −20°C. (b)
+Cycle performance and (c) rate performance of LiNi0.6Mn0.2Co0.2O2/graphite full cells with or without LiDFBOP at −20°C.ACS Applied Materials & Interfaces www.acsami.org Research Article
+https://doi.org/10.1021/acsami.1c09667
+ACS Appl. Mater. Interfaces 2021, 13, 40042 −4005240050
+
+higher ionic conductivity, which inhibits Li+plating at low
+temperature and reduces the generation of lithium dendrites.In order to further evaluate the practical application ofLiDFBOP, full cells with/without LiDFBOP were fabricatedusing graphite as the anode and LiNi
+0.6Mn 0.2Co0.2O2as the
+cathode (N/P = 1.05). Upon cycling at 0.2 C and −20°C, as
+shown in Figure 8 b, full cells with 1.0 wt % LiDFBOP display a
+reversible capacity of 85.6 mA h g−1after 125 cycles, which is
+87% of its initial capacity (98.3 mA h g−1). In contrast, the
+speciﬁc capacity of the electrolyte without LiDFBOP dropped
+signiﬁcantly after 100 cycles, showing an unstable state. The
+rate performance of full cells is illustrated in Figure 8 c. BE1.0
+has always shown superior performance to that of the BE. Fullcells with LiDFBOP can deliver reversible capacities of 107, 95,72, and 41 mA h g
+−1at the rates of 0.1, 0.2, 0.5, and 1 C,
+respectively. When the current rate was reset to 0.2 C, the
+initial capacity (60 mA h g−1) was almost fully restored,
+indicating the superior lithiation/delithiation kinetics andreversibility at −20°C. Regrettably, at the rate of 2 C, only
+a discharge capacity of 21 mA h g
+−1can be achieved, which
+may be limited by the solvent system of the electrolyte. Manyfactors might a ﬀect the battery performance at low temper-
+atures, such as the ionic conductivity of electrolytes and theinterfacial impedance of the electrodes. Although theapplication of LiDFBOP can increase the ionic conductivityof the SEI, the modi ﬁcation of the electrolyte is also
+particularly important, which we will discuss further discussin our next works.
+4. CONCLUSIONS
+To investigate the e ﬀect of the SEI ﬁlm (component and
+structure) on the low-temperature performance of LIBs, theSEIﬁlm formed in electrolytes with di ﬀerent LiDFBOP
+contents is studied systematically. The results show thatLiDFBOP can be reduced prior to the addition of theelectrolyte, and the formed SEI with a multilayer structurecontains more LiF, Li
+2C2O4, and−LixPO yFz. The presence of
+LiF and Li 2C2O4ensures the stability of the SEI ﬁlm, thereby
+improving the cycle stability of LIBs. LiF and −LixPO yFz
+ensure the fast ion conductivity of the SEI ﬁlm. Therefore, this
+SEI enables the graphite anode to couple with higher energydensity, excellent cycling stability, rate capability, and low-temperature performance. Finally, the decomposition mecha-nism of LiDFBOP is veri ﬁed by means of DFT calculations,
+identifying the key products that improve the electrochemicalperformance. The results of this study will further guide thedesign of electrolyte additives that can remove undesirable sidereactions and contribute to the construction of a controlledand stable electrolyte −electrode interphase.
+■ASSOCIATED CONTENT
+*sıSupporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acsami.1c09667 .
+CE of graphite/Li cells with di ﬀerent contents (0, 0.5, 1,
+1.5, and 2 wt %) of LiDFBOP; TEM of pure graphiteand a mixture of graphite, carbon black, and binderscraped o ﬀfrom the copper foil; FTIR spectra of
+graphite electrodes cycled in the electrolyte withdiﬀerent contents (0, 0.5, 1, 1.5, and 2 wt %) of
+LiDFBOP; absolute content of the C 1s, F 1s, and P 2ppeaks of the SEI formed in di ﬀerent electrolytes;optimized geometry of LiDFOB in the gas phase at
+the B3LYP/6-311++G(d,p) level and the binding energyof each chemical bond in the molecule; charge −
+discharge curves at di ﬀerent current densities and
+diﬀerent cycle numbers of the graphite/Li cells in
+diﬀerent electrolytes; discharge curves of the graphite
+electrode with (CMC + SBR) and PVDF binder indiﬀerent electrolytes at di ﬀerent temperatures ( PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+Fangyuan Su −CAS Key Laboratory of Carbon Materials,
+Institute of Coal Chemistry, Chinese Academy of Sciences,
+Taiyuan 030001, China ; Email: ccm@sxicc.ac.cn
+Chengmeng Chen −CAS Key Laboratory of Carbon
+Materials, Institute of Coal Chemistry, Chinese Academy ofSciences, Taiyuan 030001, China; Center of MaterialsScience and Optoelectronics Engineering, University ofChinese Academy of Sciences, Beijing 100049, China;
+orcid.org/0000-0003-4259-9923 ; Email: sufangyuan@
+sxicc.ac.cn
+Authors
+Ge Song −CAS Key Laboratory of Carbon Materials, Institute
+of Coal Chemistry, Chinese Academy of Sciences, Taiyuan030001, China; University of Chinese Academy of Sciences,Beijing 100049, China
+Zonglin Yi −CAS Key Laboratory of Carbon Materials,
+Institute of Coal Chemistry, Chinese Academy of Sciences,Taiyuan 030001, China; University of Chinese Academy ofSciences, Beijing 100049, China
+Lijing Xie −CAS Key Laboratory of Carbon Materials,
+Institute of Coal Chemistry, Chinese Academy of Sciences,Taiyuan 030001, China
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acsami.1c09667
+Author Contributions
+#Ge Song and Zonglin Yi contributed equally to this work.
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+This work was supported by the Key Research and
+Development (R&D) Projects of Shanxi Province(201903D121180), Research and Development Project ofKey Core and Common Technology of Shanxi Province(2020XXX014), Natural Science Basic Research Program of
+Shanxi(S2019-JC-LH-QY-SM-0345), and the Youth Innova-
+tion Promotion Association of CAS.
+■REFERENCES
+(1) Hou, J.; Yang, M.; Wang, D.; Zhang, J. Fundamentals and
+Challenges of Lithium Ion Batteries at Temperatures between −40
+and 60 °C.Adv. Energy Mater. 2020 ,10, 1904152.
+(2) Smart, M. C.; Lucht, B. L.; Dalavi, S.; Krause, F. C.; Ratnakumar,
+B. V. The Effect of Additives upon the Performance of MCMB/
+LiNixCo1−xO2Li-Ion Cells Containing Methyl Butyrate-Based Wide
+Operating Temperature Range Electrolytes. J. Electrochem. Soc. 2012 ,
+159, A739 −A751.
+(3) Yang, B.; Zhang, H.; Yu, L.; Fan, W.; Huang, D. Lithium
+Difluorophosphate as an Additive to Improve the Low TemperatureACS Applied Materials & Interfaces www.acsami.org Research Article
+https://doi.org/10.1021/acsami.1c09667
+ACS Appl. Mater. Interfaces 2021, 13, 40042 −4005240051
+
+Performance of LiNi0.5Co0.2Mn0.3O2/Graphite Cells. Electrochim. Acta
+2016 ,221, 107−114.
+(4) Plichta, E. J.; Behl, W. K. A Low-Temperature Electrolyte for
+Lithium and Lithium-Ion Batteries. J. Power Sources 2000 ,88, 192−
+196.
+(5) Gupta, A.; Manthiram, A. Designing Advanced Lithium-Based
+Batteries for Low-Temperature Conditions. Adv. Energy Mater. 2020 ,
+10, 2001972.
+(6) Kafle, J.; Harris, J.; Chang, J.; Koshina, J.; Boone, D.; Qu, D.
+Development of Wide Temperature Electrolyte for Graphite/
+LiNiMnCoO2 Li-Ion Cells: High Throughput Screening. J. Power
+Sources 2018 ,392,6 0−68.
+(7) Han, Y.; Xu, J.; Wang, W.; Long, F.; Qu, Q.; Wang, Y.; Zheng,
+H. Implanting an Electrolyte Additive on a Single Crystal Ni-RichCathode Surface for Improved Cycleability and Safety. J. Mater. Chem.
+A2020 ,8, 24579 −24589.
+(8) Zhuang, J.; Wang, X.; Xu, M.; Chen, Z.; Liu, M.; Cheng, X.; Li,
+W. A Self-Healing Interface on Lithium Metal with Lithium Difluoro(Bisoxalato) Phosphate for Enhanced Lithium Electrochemistry. J.
+Mater. Chem. A 2019 ,7, 26002 −26010.
+(9) Li, J.; Li, W.; You, Y.; Manthiram, A. Extending the Service Life
+of High-Ni Layered Oxides by Tuning the Electrode-ElectrolyteInterphase. Adv. Energy Mater. 2018 ,8, 1801957.
+(10) Shi, J.; Ehteshami, N.; Ma, J.; Zhang, H.; Liu, H.; Zhang, X.; Li,
+J.; Paillard, E. Improving the Graphite/Electrolyte Interface in
+Lithium-Ion Battery for Fast Charging and Low TemperatureOperation: Fluorosulfonyl Isocyanate as Electrolyte Additive. J.
+Power Sources 2019 ,429,6 7−74.
+(11) Tan, J.; Matz, J.; Dong, P.; Shen, J.; Ye, M. A Growing
+Appreciation for the Role of LiF in the Solid Electrolyte Interphase.
+Adv. Energy Mater. 2021 ,11, 2100046.
+(12) Zhao, D.; Wang, J.; Wang, P.; Liu, H.; Li, S. Regulating the
+Composition Distribution of Layered SEI Film on Li-Ion BatteryAnode by LiDFBOP. Electrochim. Acta 2020 ,337, 135745.
+(13) Jeong, S.; Kim, K. C.; Lee, S. R.; Mun, J. Cathode Electrolyte
+Interface of Lithium Difluorobis(Oxalato) Phosphate at 4.4 VOperation of LiCoO
+2for High-Energy Lithium-Ion Batteries.
+Electrochim. Acta 2019 ,300, 156−162.
+(14) Han, J.-G.; Park, I.; Cha, J.; Park, S.; Park, S.; Myeong, S.; Cho,
+W.; Kim, S.-S.; Hong, S. Y.; Cho, J.; Choi, N.-S. InterfacialArchitectures Derived by Lithium Difluoro(Bisoxalato) Phosphatefor Lithium-Rich Cathodes with Superior Cycling Stability and RateCapability. ChemElectroChem 2017 ,4,5 6−65.
+(15) Zhao, D.; Wang, J.; Lu, H.; Wang, P.; Liu, H.; Li, S. Tailoring
+Interfacial Architecture of High-Voltage Cathode with LithiumDifluoro(Bisoxalato) Phosphate for High Energy Density Battery. J.
+Power Sources 2020 ,456, 228006.
+(16) Liao, B.; Li, H.; Xu, M.; Xing, L.; Liao, Y.; Ren, X.; Fan, W.; Yu,
+L.; Xu, K.; Li, W. Designing Low Impedance Interface Films
+Simultaneously on Anode and Cathode for High Energy Batteries.Adv. Energy Mater. 2018 ,8, 1800802.
+(17) Kresse, G.; Furthmu ̈ller, J. Efficient Iterative Schemes for Ab
+Initio Total-Energy Calculations Using a Plane-Wave Basis Set. Phys.
+Rev. B: Condens. Matter Mater. Phys. 1996 ,54, 11169 −11186.
+(18) Blöchl, P. E. Projector Augmented-Wave Method. Phys. Rev. B:
+Condens. Matter Mater. Phys. 1994 ,50, 17953 −17979.
+(19) Zheng, X.; Fang, G.; Pan, Y.; Li, Q.; Wu, M. Synergistic Effect
+of Fluoroethylene Carbonate and Lithium Difluorophosphate on
+Electrochemical Performance of SiC-Based Lithium-Ion Battery. J.
+Power Sources 2019 ,439, 227081.
+(20) Chen, Y.; Zhang, D.; Bian, X.; Bie, X.; Wang, C.; Du, F.; Jang,
+M.; Chen, G.; Wei, Y. Characterizations of the Electrode/Electrolyte
+Interfacial Properties of Carbon Coated Li
+3V2(PO 4)3Cathode
+Material in LiPF 6Based Electrolyte. Electrochim. Acta 2012 ,79,
+95−101.
+(21) Xu, M.; Zhou, L.; Hao, L.; Xing, L.; Li, W.; Lucht, B. L.
+Investigation and Application of Lithium Difluoro(Oxalate)Borate
+(LiDFOB) as Additive to Improve the Thermal Stability ofElectrolyte for Lithium-Ion Batteries. J. Power Sources 2011 ,196,
+6794−6801.
+(22) Zhao, W.; Zheng, G.; Lin, M.; Zhao, W.; Li, D.; Guan, X.; Ji, Y.;
+Ortiz, G. F.; Yang, Y. Toward a Stable Solid-Electrolyte-Interfaces on
+Nickel-Rich Cathodes: LiPO2F2Salt-Type Additive and Its Working
+Mechanism for LiNi0.5Mn0.25Co0.25O2Cathodes. J. Power Sources
+2018 ,380, 149−157.
+(23) Shi, P.; Zhang, L.; Xiang, H.; Liang, X.; Sun, Y.; Xu, W. Lithium
+Difluorophosphate as a Dendrite-Suppressing Additive for Lithium
+Metal Batteries. ACS Appl. Mater. Interfaces 2018 ,10, 22201 −22209.
+(24) Liu, Y.; Xie, K.; Pan, Y.; Li, Y.; Lu, W.; Liu, S.; Zheng, C.
+Impacts of Lithium Tetrafluor oborate and Lith ium Difluoro-
+(Oxalate)Borate as Additives on the Storage Life of Li-Ion Batteryat Elevated Temperature. Ionics 2018 ,24, 1617−1628.
+(25) Zhang, Q.; Pan, J.; Lu, P.; Liu, Z.; Verbrugge, M. W.; Sheldon,
+B. W.; Cheng, Y.-T.; Qi, Y.; Xiao, X. Synergetic Effects of Inorganic
+Components in Solid Electrolyte Interphase on High Cycle Efficiency
+of Lithium Ion Batteries. Nano Lett. 2016 ,16, 2011−2016.
+(26) Guo, R.-D.; Chen, Y.-X.; Lan, G.-Y. Tailoring Low-Temper-
+ature Performance of a Lithium-Ion Battery via Rational Designing
+Interphase on an Anode. ACS Appl. Mater. Interfaces 2019 ,11,
+38285−38293.
+(27) Zhu, G.; Wen, K.; Lv, W.; Zhou, X.; Liang, Y.; Yang, F.; Chen,
+Z.; Zou, M.; Li, J.; Zhang, Y.; He, W. Materials Insights into Low-
+Temperature Performances of Lithium-Ion Batteries. J. Power Sources
+2015 ,300,2 9−40.
+(28) Zhou, Y.; Su, M.; Yu, X.; Zhang, Y.; Wang, J.-G.; Ren, X.; Cao,
+R.; Xu, W.; Baer, D. R.; Du, Y.; Borodin, O.; Wang, Y.; Wang, X.-L.;Xu, K.; Xu, Z.; Wang, C.; Zhu, Z. Real-Time Mass Spectrometric
+Characterization of the Solid −Electrolyte Interphase of a Lithium-Ion
+Battery. Nat. Nanotechnol. 2020 ,15, 224−230.
+(29) Eom, J.-Y.; Cao, L. Effect of Anode Binders on Low-
+Temperature Performance of Automotive Lithium-Ion Batteries. J.
+Power Sources 2019 ,441, 227178.
+(30) Ohzuku, T.; Iwakoshi, Y.; Sawai, K. Formation of Lithium-
+Graphite Intercalation Compounds in Nonaqueous Electrolytes andTheir Application as a Negative Electrode for a Lithium Ion
+(Shuttlecock) Cell. J. Electrochem. Soc. 1993 ,140, 2490−2498.ACS Applied Materials & Interfaces www.acsami.org Research Article
+https://doi.org/10.1021/acsami.1c09667
+ACS Appl. Mater. Interfaces 2021, 13, 40042 −4005240052
+

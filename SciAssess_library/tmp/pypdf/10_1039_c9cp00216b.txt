@@ -1,0 +1,750 @@
+This journal is ©the Owner Societies 2019 Phys. Chem. Chem. Phys., 2019, 21, 7857--7866 | 7857
+Cite this: Phys. Chem. Chem. Phys.,
+2019, 21,7 8 5 7Diﬀerence between approximate and rigorously
+measured transference numbers in fluorinatedelectrolytes †
+Deep B. Shah,
+abHien Q. Nguyen,aLorena S. Grundy,
+aKevin R. Olson,c
+Sue J. Mecham,cJoseph M. DeSimonecdand Nitash P. Balsara
+ *abe
+The performance of binary electrolytes is governed by three transport properties: conductivity, salt
+diﬀusion coeﬃcient, and transference number. Rigorous methods for measuring conductivity and thesalt diﬀusion coeﬃcient are well established and used routinely in the literature. The commonly used
+methods for measuring transference number are the steady-state current method, t
++,id, and pulsed field
+gradient NMR, t+,NMR . These methods yield the transference number only if the electrolyte is ideal,
+i.e., the salt dissociates completely into non-interacting anions and cations. In this work, we present a
+complete set of ion transport properties for mixtures of a functionalized perfluoroether, dimethylcarbonate terminated perfluorinated tetraethylene ether, and lithium bis(fluorosulfonyl)imide (LiFSI). Theequations used to determine these properties from experimental data are based on Newman’sconcentrated solution theory. The concentrated-solution-theory-based transference number, t
+0
++,i s
+negative across all salt concentrations, and it increases with increasing salt concentration. In contrast,
+the ideal transference number, t+,id, is positive across all salt concentrations and it decreases with salt
+concentration. The NMR-based transference number, t+,NMR , is approximately 0.5, independent of salt
+concentration. The disparity between the three transference numbers, which indicates the dominance ofion clustering, is resolved by the use of Newman’s concentrated solution theory.
+1. Introduction
+Developing next generation lithium-ion technology requires
+synergistic eﬀorts ranging from electrode development to electro-lyte engineering. Electrolytes us ed in current lithium-ion cells are
+typically mixtures of ethylene carb onate (EC), dimethyl carbonate
+(DMC) and lithium hexafluorophosphate (LiPF
+6).1–4However,
+these electrolytes are highly flammable at room temperature; theflash point of DMC is 18 1C. The development of nonflammable
+electrolytes has thus garnered considerable attention. Electrolytes
+based on fluorinated solvents have been recently shown asinteresting candidate materials for lithium-ion batteries.
+5–10
+While fluorinated additives are often used in lithium-ion tech-
+nology to help stabilize the solid electrolyte interphase layer atthe anode, the notion that a fluorinated solvent could serve asan electrolyte is relatively new.
+11,12These electrolytes exhibit
+larger electrochemical stability windows than alkyl carbonates.9
+The standard approach for quantifying ion transport in electro-lytes comprises measurement of ionic conductivity, k, using
+blocking electrodes. However, it is well established that complete
+characterization of a binary electrolyte (solvent + salt) requires
+measurement of two additional transport coefficients, the saltdiffusion coefficient, D, and the transference number of the cation
+with respect to the velocity of the solvent, t
+0
++, and the thermo-
+dynamic factor, Tf.13,14
+The transference number of fluorinated electrolytes is of
+interest due to fundamental diﬀerences in solvent–salt inter-actions relative to conventional electrolytes. In conventional
+electrolytes such as alkyl carbonate s, the salt–solvent interactions
+are dominated by associations b e t w e e no x y g e na t o m so nt h e
+solvent and lithium cations. Such associations are weakened influorinated electrolytes due to the electron withdrawing characterof fluorine atoms. Instead, one mig ht expect associations between
+the fluorinated solvent and the fluorinated anion due to theaDepartment of Chemical and Biomolecular Engineering, University of California,
+201 Gilman Hall, Berkeley, CA 94720-1462, USA. E-mail: nbalsara@berkeley.edu;
+Tel:+1-510-642-8973
+bMaterials Science Division, Lawrence Berkeley National Laboratory, Berkeley,
+CA 94720, USA
+cDepartment of Chemistry, University of North Carolina at Chapel Hill,Chapel Hill, North Carolina 27599, USA
+dDepartment of Chemical and Biomolecular Engineering, North Carolina StateUniversity, Raleigh, North Carolina 27695, USA
+eEnergy Storage and Distributed Resources Division, Lawrence Berkeley NationalLaboratory, Berkeley, CA 94720, USA
+†Electronic supplementary information (ESI) available. See DOI: 10.1039/c9cp00216bReceived 12th January 2019,
+Accepted 19th March 2019
+DOI: 10.1039/c9cp00216b
+rsc.li/pccpPCCP
+PAPER
+Published on 27 March 2019. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:23:48 AM. 
+View Article Online
+View Journal
+ | View Issue
+7858 |Phys. Chem. Chem. Phys., 2019, 21, 7857--7866 This journal is ©the Owner Societies 2019well-documented fluorous effect.15,16These interactions could
+result in an increase in the cation transference number, which,
+in turn, could improve the efficacy of fluorinated electrolytes.
+Interestingly, reported cation transference numbers of fluori-nated electrolytes in the literature are as high as 0.9, comparedwith 0.4 or less in conventional electrolytes.
+6,7,17–19All of
+the cation transference numbers of fluorinated electrolytesreported in the literature are based on the assumption thatthe solutions are ideal. An ideal electrolyte is defined to be onethat contains completely disassociated ions that do not interact
+with each other and this gives rise to activity coefficients that
+are unity and independent of molality. We use a symbol t
++,idto
+refer to the transference number based on the ideal solutionapproximation. The method for measuring t
++,idwas pioneered
+by Bruce and Vincent.20,21The high ideal cation transference
+number is often taken as a signature of rapid diffusion of thecation relative to the anion. A standard approach for measuringthe self-diffusion coefficient of the ions is pulsed field gradient
+NMR (PFG-NMR).
+22–26If the ideal solution assumption were
+valid, then t+,NMR and t+,idwould be in quantitative agreement.
+The purpose of this paper is to report on the complete
+electrochemical characterization of a fluorinated electrolyteincluding measurement of k,D,t
+0
++and Tf. The chemical
+structures of the fluorinated solvent, C8-DMC, is shown inFig. 1a and that of the FSI anion is shown in Fig. 1b. Pulsedfield gradient NMR experiments were used to quantify self-
+diﬀusion coeﬃcients of the cations and anions in this fluorinated
+electrolyte. We show that the rigorously measured transferencenumber, t
+0
++, diﬀers qualitatively from that obtained using the ideal
+solution approximation.
+2. Experimental details
+2.1 Perfluoroether synthesis
+The perfluoroether (PFE) was synthesized from a diol terminated
+precursor following procedures described in D. Wong et al. and
+K. Olson et al.8,27Fig. 1a shows our approach to synthesize
+C8-DMC. 0.10 mol of the perfluorinated glycol precursor(0.20 mol –OH end groups) and three molar equivalentstriethylamine (84 mL, 0.60 mol) were dissolved in 400 mL of
+1,1,1,3,3-pentafluorobutane in a 1 L 3-neck round-bottom flask.
+The solution was cooled to 0 1C under nitrogen atmosphere
+using a salt + ice bath. Methyl chloroformate (46 mL, 0.60 mol)was added dropwise over the course of two hours with rapidstirring, resulting in significant gas evolution and formation ofthe white triethylamine hydrochloride (TEA HCl) precipitate.
+The reaction was stirred overnig ht under nitrogen atmosphere at
+ambient temperature, and reaction completion was confirmed by
+proton nuclear magnetic resonance (
+1H-NMR).
+The TEA HCl salt was removed by gravity filtration, yielding
+a pale-yellow solution. The salt was washed three times with50 mL 1,1,1,3,3-pentafluorobutane to remove residual product.The combined pentafluorobutane solution was then washed3/C2with 500 mL water and 1 /C2with 500 mL brine using a
+separatory funnel. The solution was stirred with activated
+carbon to remove coloration and dried with magnesium sulfate.
+After filtering the solids, pentafluorobutane was removed underreduced pressure, yielding a clear oil. The dimethyl carbonateterminated perfluorinated tetraethylene ether (C8-DMC) wasdried under vacuum at 50 1C for two days. The molecular
+weight (MW) for C8-DMC is 526 g mol
+/C01. Fig. S1a and b in
+the ESI †show the1H-NMR spectra of the precursor and product
+dissolved in deuterated acetone.
+Thermogravimetric analysis (TGA) was used to determine
+the volatility of C8-DMC using a TA Instruments Q5000 TGAunder nitrogen flow (10 mL min
+/C01) from 25 1C to 500 1Ca ta
+heating rate of 10 1C min/C01. The temperature at which a 5%
+mass loss were recorded from the TGA curve was 129 1C for
+C8-DMC. Closed-cup flash point measurements were performedusing an Erdco Rapid Tester small-scale apparatus followingASTM D 3278. No flash point was detected for C8-DMC within
+the experimental window (up to 250 1C).
+2.2 Salts
+Lithium bis(fluorosulfonyl)imide (LiFSI) (cat. no. 097602) was
+purchased from Oakwood Products, Inc. The salt was Z99%
+pure, as confirmed by a Certificate of Analysis form. The saltwas dried at 100 1C under dynamic vacuum for three days
+inside a glovebox antechamber. The salt, oligomer, and electro-
+lytes were stored within an argon filled Vac glovebox with H
+2O
+and O 2concentrations kept below 1 ppm.
+2.3 Electrolyte preparation
+Prior to transfer into the glovebox, C8-DMC was dried under
+active vacuum inside the glovebox antechamber at 50 1C for
+72 hours. In order to form electrolytes, a predetermined
+amount of Li salt was added to a known mass of C8-DMC.Once the salt was added, the electrolytes were placed on amagnetic stirrer and were allowed to mix for 12 hours or moreusing a magnetic stir bar.
+Fig. 1 (a) Reaction to produce C8-DMC from the commercial C8-diol analog and (b) FSI anion.Paper PCCP
+Published on 27 March 2019. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:23:48 AM. 
+View Article Online
+This journal is ©the Owner Societies 2019 Phys. Chem. Chem. Phys., 2019, 21, 7857--7866 | 78592.4 Experimental characterization
+All experiments were conducted at 30 1C/C611C. Coin cells were
+run in heating ovens and concentration cells were immersed ina temperature controlled oil bath. All the error bars reportedare standard deviations of replicate measurements. Errorpropagation formulas for relevant measurements are reported
+in ESI. †
+Conductivity measurements. Conductivity samples were
+prepared by sandwiching an electrolyte soaked separator,Celgard 2500 (Celgard Company), with a stainless steel shim(MTI Corporation) on either side. The stainless steel shimswere 15.5 mm in diameter and 0.2 mm in thickness; Celgard2500 was cut to 19 mm in diameter and had a thickness of25mm. The stack was placed into CR2032 coin cells (Pred
+Materials) that were then hermetically sealed. Three replicate
+cells were produced and measured for each electrolyte. Conduc-tivity data was collected through ac impedance spectroscopyperformed on a Bio-Logic VMP3 potentiostat. The frequencyrange analyzed was between 1 MHz and 100 mHz at anamplitude of 60 mV. Fig. 2a shows typical impedance datacollected in coin cells and the equivalent circuit is shown in theinset. Here, R
+sis the resistance of the electrolyte/separator
+composite, Qand Qintare the constant phase elements asso-
+ciated with the electrolyte/separator and interface, respectively,and R
+cand Lcare the resistance and inductance, respectively,
+associated with the VMP3 cables. The conductivity of theelectrolytic phase, k, was calculated using eqn (1)
+k¼t
+fcl
+RsA(1)
+where Ais the electrode area of the coin cells in cm2,lis the
+thickness of the separator in cm, tis the tortuosity of the
+separator and fcis the volume fraction of the conducting
+element within the separator. Both tandfcare experimentallydetermined, and the ratio was determined by measuring the
+conductivity of five electrolytes using a FiveEasy Conductivity
+Meter F30 (Mettler Toledo) and dividing the obtained conduc-
+tivity values by the separator conductivities. The five molalitiesmeasured using the conductivity probe were 0.28, 0.60, 0.94,
+1.30 and 1.78 mol LiFSI per kg C8-DMC andt
+fcwas found to be
+8.47/C60.69.
+The conductivity of neat C8-DMC solvent was measured to
+be 3.02 /C210/C07Sc m/C01, which we assume is due to impurities.
+We treat this value as a background and report the conductivityof our electrolytes after subtracting 3.02 /C210
+/C07Sc m/C01from
+the measured values.
+The cell constant,t
+fc, is also known as the MacMullin
+number, Nm
+Nm¼t
+fc¼k
+ks(2)
+where ksis the separator conductivity.28The volume fraction
+was calculated following a similar procedure to that of ref. 29.In order to calculate the porosity of the Celgard 2500 separator,5 replicate uptake volume measurements for each salt molalitywere done. The average conducting phase volume fraction was
+found to be 0.535 /C60.030 across the range of salt molalities.
+The density, r, at each salt concentration was obtained by
+filling a diﬀerential scanning calorimetry (DSC) sample pan(TA Instruments) with a known volume of 40 mLa n dm e a s u r i n g
+the mass of the electrolyte at 30 1C; three replicates were mea-
+sured at each salt concentration. Results are shown in Table 1.
+The MacMullin number was combined with the conducting
+phase volume fraction in order to calculate the separator
+tortuosity, t= 4.53 /C60.45.
+Lithium symmetric cells for ideal transference number.
+Lithium symmetric cells were assembled similar to conductivitysamples. However, instead of stain less steel shims, lithium discs,
+Fig. 2 Ac impedance data of C8-DMC/LiFSI at m= 0.60 mol kg/C01atT=3 01C. (a) A symmetric cell with stainless steel (blocking) electrodes (data shown
+to 250 Hz for clarity) and (b) a symmetric cell with lithium (non-blocking) electrodes. The dashed black lines are fits to the equivalent circuits show n.PCCP Paper
+Published on 27 March 2019. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:23:48 AM. 
+View Article Online
+7860 |Phys. Chem. Chem. Phys., 2019, 21, 7857--7866 This journal is ©the Owner Societies 2019cut from lithium chips (MTI Corp.), were used on either side of
+the electrolyte-soaked Celgard. The diameter of the 150 mmt h i c k
+Li disc was 12.7 mm. Three replica te cells were produced for each
+electrolyte. Data were collected on a Bio-Logic VMP3 potentiostat.Each sample cell was subjected to a conditioning treatment,
+which consisted of charge and discharge cycles at 0.02 mA cm
+/C02
+in order to help stabilize the interfacial layer. The sequence
+performed was a 4 hour charge, 30 minutes rest, a 4 hourdischarge, 30 minutes rest, and repeated for a total of 6 times.Ac impedance was carried out before the beginning of con-ditioning, after each rest step, and at the end of conditioning.Each sample was then polarized at DV=/C640 mV and /C680 mV
+for 1 hour in order to ensure that the ideal transference number,t
++,id, collected was independent of the applied potential, an
+important consideration since the method assumes that mini-
+mal concentration gradients develop over the course of themeasurement. During chronopotentiometry, current was mea-sured at 1 second intervals in order to capture the full currentresponse. Ac impedance data were collected every 20 minuteswith an ac amplitude of 20 mV and 40 mV for the dc appliedpotentials of /C640 mV and /C680 mV, respectively. The data
+obtained for all of these cases were similar. We report data
+acquired using ac impedance spectroscopy with an amplitude
+of 20 mV during dc polarization of 40 mV in Fig. 2b. Data weremodeled to the equivalent circuit shown in the inset of Fig. 2b,where R
+intwas the interfacial resistance. Fig. 2b represents the
+typical impedance data seen for Li symmetric cells.
+Assuming Ohm’s law, which is a reasonable assumption
+prior to cell polarization due to a lack of concentration gradients,an initial current, I
+O, is given by eqn (3):
+IO¼DV
+RT(3)
+where DVis the applied polarization potential and RTis the total
+initial cell resistance as measured by ac impedance spectroscopy.
+Eqn (4) was then used to calculate the ideal transferencenumber:
+20,30
+tþ;id¼Iss
+IODV/C0IORi;0
+DV/C0IssRi;ss/C18/C19
+(4)
+where Issis the steady state current, R0is the initial interfacial
+resistance, and Rssis the interfacial resistance when Issis
+reached.
+Restricted diﬀusion measurements. Diﬀusion coeﬃcients
+were measured using the restricted diﬀusion technique.14,31Lithium electrodes (thickness 150 mm, diameter 12.7 mm)
+sandwiched electrolyte soaked Cel gard 2500 separators (thickness
+25mm). Four dc potentials, /C640 mV and /C680 mV, were used to
+polarize the cell until a steady-state current was realized. Thepotential was then removed and th e cells were allowed to relax for
+2 hours while the open-circuit potential, U, was measured every
+5 seconds. Porous separators were used in order to control forconvection, an important precau tion for liquid electrolytes.
+32
+Three configurations were used, with 5, 10 and 15 separators
+stacked to adjust the thickness of the electrolyte. The three
+thicknesses, combined with fo ur dc potentials resulted in 36
+independent diﬀusion coeﬃcient measurements for each saltconcentration. The open circuit relaxation potential was analyzed,and representative rel axation profiles for m=0 . 6 0m o lk g
+/C01can be
+seen in Fig. 3 for all three electrol yte thicknesses. The relaxation
+profiles were fit to eqn (5)
+U(t)=k0+ae/C0bt(5)
+where aand bare fit parameters and k0is an empirically
+determined oﬀset voltage. The salt diﬀusion coeﬃcient withinthe separator, D
+s, is related to bby
+Ds¼L2b
+p2(6)
+where Lis the thickness of the separator stack. The lower time
+limits of the fits are such that a=Dst/L240.05.33
+This paper reports the diﬀusion coeﬃcient of the salt in the
+electrolytic phase, D, and in order to do so, the tortuosity of the
+separator had to be taken into consideration:
+D=tDs (7)
+where Dsis the measured diﬀusion coeﬃcient within the
+separator.Table 1 Values of LiFSI wt%, molality, calculated concentration, and
+measured density for C8-DMC electrolytes
+LiFSI (wt%) m(mol kg/C01) c(mol L/C01) r(g L/C01)
+0 0 0 1459 /C664
+1.0 0.05 0.08 1487 /C626
+5.0 0.28 0.39 1447 /C672
+10.0 0.60 0.89 1660 /C617
+14.9 0.94 1.36 1681 /C624
+19.6 1.30 1.70 1627 /C675
+25.0 1.78 2.36 1764 /C614
+Fig. 3 Open circuit potential versus time after dc polarization of 40 mV of
+a C8-DMC/LiFSI electrolyte with m= 0.60 mol kg/C01in lithium-electrolyte-
+lithium cells with Celgard 2500 separators. The number of Celgard 2500
+separators was varied to obtain diﬀerent electrolyte thicknesses. Salt
+diﬀusion coeﬃcients are extracted by fitting the data to eqn (5) (solidblack curves). The diﬀusion coeﬃcients obtained from the diﬀerent fits arein good agreement (1.86 /C210
+/C08(a= 0.051), 2.39 /C210/C08(a= 0.051), 2.39 /C2
+10/C08(a= 0.050) cm2s/C01for 5, 10 and 15 stacked Celgards, respectively).Paper PCCP
+Published on 27 March 2019. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:23:48 AM. 
+View Article Online
+This journal is ©the Owner Societies 2019 Phys. Chem. Chem. Phys., 2019, 21, 7857--7866 | 7861Concentration cells. In order to gather information on the
+electrolytes’ thermodynamic factor, concentration cells were
+made. A U-cell design, similar to what is found in Stewart
+et al. , was custom made by Adams & Chittenden.34A porous
+glass frit separated the two sides of the U-cell, and care was
+taken to ensure that mixing did not occur between the twohalves. Two glass frits of diﬀerent pore size were used: one withpore sizes ranging from 10–16 mm and another ranging from
+1.0–1.6 mm. One side of the U-cell contained a reference
+electrolyte of m
+ref= 0.60 mol kg/C01, while the other side was
+filled with electrolytes of varying molalities. Both sides of the
+U-cell were filled with electrolyte such that the heights on both
+sides were the same, an effort necessary to minimize pressuredifferences across the glass frit. Strips of lithium (MTI Corp.)were cut and brushed, and then immersed into the two halvesof the U-cell. The open-circuit potential, U, was monitored with
+time. The open-circuit potential was monitored for 1 hour, inwhich the potential plateaued for the entirety of the measurement,
+further confirming that electroly te mixing did not occur within the
+measurement time frame. The potential difference is related to thethermodynamic factor by the following equation:
+13
+FðzþvþÞ
+vRT 1/C0t0
+þ/C0/C1dU
+dl nm¼1þdl ng/C6
+dl nm(8)
+where z+is the charge number, v+is the number of cations, both
+of which are 1 for LiFSI, anddU
+dl nmis the change in the open-
+circuit potential, U,w i t hl n ( m).
+Transference number calculation. The transference number
+of the electrolytic phase, t0
++, was then calculated by combining
+the above four independent measurements (conductivity, idealtransference number, concentration cells, and restricted diﬀusion).
+Balsara and Newman showed that the ideal transference number is
+related to the cation transference number
+35
+t0
+þ¼1/C0ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+F2fcDsc
+vksRT1
+tþ;id/C01/C18/C19
+1þdl ng/C6
+dl nmvuuuuut: (9)
+Here, vis related to the stoichiometric factor and is equal to 2 for
+a monovalent salt. The volume fraction of the conducting phase,
+f
+c, must also be included if the separator conductivity, ks, and
+separator salt diﬀusion coeﬃcient, Ds, are used since t0
++is a
+property of only the electrolytic phase. By combining eqn (9)with eqn (8), the thermodynamic factor can be determined withexperimentally measurable quantities
+kszþvþðÞ
+vRTfcDsc1
+tþ;id/C01/C18/C19dU
+dl nm/C18/C192
+¼1þdl ng/C6
+dl nm: (10)
+Eqn (10) is slightly diﬀerent from similar equations used by us
+to analyze data.36,37The main diﬀerence is that thedU
+dl nmterm
+in eqn (10) is squared. The sign of the open circuit potential
+depends on convention – some researchers report positivevalues for U, while others report negative values for U.
+34,36–38This depends on whether the positive or negative lead from the
+potentiostat is connected to the reference electrolyte. Eqn (10)
+is applicable regardless of convention or how the potentiostat is
+connected to the reference electrolyte. Once the thermodynamicfactor is calculated, t
+0
++can be determined. Additionally, the above
+equation is true for all concentrations, as there are no assump-tions about ideality within the calculation of t
+0
++.
+Pulsed field gradient NMR. NMR samples were prepared in
+an argon glovebox using 5 mm tubes with high-pressure caps.Self-diﬀusion coeﬃcients were measured on a Bruker Avance
+600 MHz instrument with a Z-gradient direct detection broad-
+band probe and a variable temperature unit maintained at301C throughout the experiments. Measurements were per-
+formed on
+7Li at 233 MHz and19F at 565 MHz to probe the
+diﬀusion of the lithium cations and fluorine-containing FSIanions. The peak at 50 ppm is assigned to the FSI anion (seeFig. S2a and b in ESI †). The T
+1of each peak was measured using
+inversion recovery, and a recycle delay of at least 4 times T1was
+used in diﬀusion measurements. For all samples containing
+less than m= 1.30 mol kg/C01, a double stimulated bipolar
+gradient pulse sequence (Bruker sequence dstebpgp3s) wasused to correct for convection in the sample.
+39,40Because of
+the lower signal intensity in more concentrated electrolytes, alongitudinal delay eddy current delay without convection com-pensation was used (Bruker sequence stebpgp1s). Experimentswere performed with a variety of diﬀusion delays and pulse
+lengths to confirm that convection was not a source of
+inaccuracy in these samples. Diﬀusion intervals, D, varied from
+0.5 to 1 s (
+7Li) and 0.07 to 0.15 s (19F), and pulse lengths, d,
+varied from 16 to 40 ms (7Li) and 2 to 11 ms (19F). For the
+dstebpgp3s program, the signal attenuation, E, was fit to
+E¼e/C0g2g2d2DiD/C05d
+8/C0td/C0/C1
+(11)
+where gis the gyromagnetic ratio, gis the gradient strength,
+Diis the self-diﬀusion coeﬃcient of species i, and tdis the delay
+for gradient recovery. For the stebpgp1s program, the signalattenuation was fit to
+E¼e
+/C0g2g2d2DiðD/C0d
+4Þ: (12)
+For both pulse programs, corrections for sine-shaped gradients
+were included.4132 experiments with varying gradient strength,
+g, were performed for each diﬀusion coeﬃcient measurement,
+always resulting in a linear signal attenuation on the Stejskal–
+Tanner plot. An example of the Li PFG-NMR data for a diffusiontime of 0.1 s is shown in Fig. S3 (ESI †), which shows the ln( E)vs.
+g
+2g2d2DiD/C05d
+8/C0td/C18/C19
+. All parameters on the x-axis are known,
+thus the magnitude of the slope is the self-diffusion coefficient
+of Li, DLi.
+3. Results and discussion
+The electrochemical characteriza tion experiments were conducted
+on C8-DMC/LiFSI mixtures contained within one or more Celgard2500 separators. Our objective is to extract the properties of thePCCP Paper
+Published on 27 March 2019. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:23:48 AM. 
+View Article Online
+7862 |Phys. Chem. Chem. Phys., 2019, 21, 7857--7866 This journal is ©the Owner Societies 2019C8-DMC/LiFSI electrolyte from these measurements. The ionic
+conductivity of the electrolytic phase, k, is extracted from the
+raw data using eqn (1), which accounts for the tortuosity of the
+separator, t, and the volume fraction of the conducting phase
+in the separator, fc. The salt diﬀusion coeﬃcient of the
+electrolytic phase, D, is extracted from the raw data obtained
+from restricted diﬀusion experiments using eqn (6)–(8); onlytortuosity affects D. The ideal transference number, t
++,id,i s
+obtained from the raw data with no corrections for the presenceof a separator. Obviously, the open circuit potential, U,
+obtained from concentration cells ( U-cell) is not corrected for
+tortuosity or porosity because the U-cell contains only liquids.
+However, the relationship between the thermodynamic factorand Ucontains a volume fraction correction, given by eqn (10)
+when values of the salt diffusion coefficient and conductivityobtained from separator/electrolyte systems are used. Similarly,the expression for t
+0
++also contains volume fraction corrections,
+as shown in eqn (9). Electrolyte properties thus obtained, k,D,
+t+,id, and Uare plotted as a function of molality in Fig. 4a–d.
+Fig. 4a indicates that at low concentrations, conductivity
+increases dramatically with increasing salt concentration,going through a shallow maximum of 8.49 /C210/C05Sc m/C01at
+m= 0.94 mol kg/C01. The maximum concentration studied was
+m= 1.78 mol kg/C01(25 wt% LiFSI); the solution with m= 2.31
+(30 wt% LiFSI) was phase separated, and the solubility limit wastaken as the average between these two molalities, which wasm= 2.03.
+6The salt diﬀusion coeﬃcient of our perfluoroether-
+based electrolytes, shown in Fig. 4b, monotonically decreaseswith increasing salt concentration. Over the accessible concen-tration range, Ddecreases by about an order of magnitude.
+It is perhaps worth noting that Din other ether-based solvents
+follows diﬀerent behavior. For example, in poly(ethylene oxide)-
+based electrolytes, Dis more or less independent of salt
+concentration over the same concentration window.
+36,37Fig. 4c
+is a plot of the ideal transference number vs.salt concentration.
+At the lowest concentration, t+,idis 0.97 which is remarkably close
+to unity. If our electrolytes were thermodynamically ideal, the nearunity transference number would imply that the cation is muchmore mobile than the anion. As concentration increases, t
++,id
+decreases monotonically to a value of 0.67 at m= 1.30. The fact
+that t+,idis greater than 0.5 everywhere suggests that the cation is
+more mobile throughout our concentration window. In conventional
+Fig. 4 Electrochemical properties of C8-DMC/LiFSI (electrolytic phase) as a function of molality. (a) The conductivity measured by ac impedance, (b) the
+diﬀusion coeﬃcient measured by the restricted diﬀusion method, and (c) t+,idas measured by the steady-state current method. (d) Results obtained in
+concentration cells with mref= 0.60 mol kg/C01(solid symbols). The solid line is a fit through the experimental data (eqn (13)). The open symbols and dashed
+line give the Nernst potential (eqn (14)).Paper PCCP
+Published on 27 March 2019. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:23:48 AM. 
+View Article Online
+This journal is ©the Owner Societies 2019 Phys. Chem. Chem. Phys., 2019, 21, 7857--7866 | 7863liquid electrolytes, t+,idis generally less than 0.5 at all salt
+concentrations.42A high t+,idis thought to be a desirable
+characteristic for electrolytes, as that reduces concentration
+overpotential. However, this is only true if the electrolyte isthermodynamically ideal. In Fig. 4d, the open circuit potentialfor concentration cells is shown in blue as a function ofthe natural log of salt molality. The potential equals zero whenboth sides of the U-cell contain the reference electrolyte
+(m= 0.60 mol kg
+/C01). A polynomial fit to the open circuit
+potential is shown in solid blue circles, and follows the equation,
+shown as a solid blue line:
+U(m)=/C01.896(ln m)4/C011.761(ln m)3/C023.298(ln m)2
+/C032.681 ln m/C012.928. (13)
+If the solution were thermodynamically ideal, then Uwould be
+given by the Nernst potential
+UðcÞ¼/C0RT
+Flnc
+cref/C18/C19
+; (14)
+and Table 1 is used to convert concentrations to molality and
+cref= 0.89. The open circles and dashed line in Fig. 4d represent
+the Nernst potential.
+The thermodynamic factor, 1þdl ng/C6
+dl nm, calculated using eqn (10)
+and the data shown in Fig. 4, is plotted as a function of concen-
+t r a t i o ni nF i g .5 .I ti n c r e a s e sm o n o t o nically with salt concentration.
+The transference number, t0
++,c a l c u l a t e du s i n ge q n( 9 )a n dt h ed a t a
+shown in Fig. 4, is plotted as a function of salt concentration inFig. 6. Interestingly, t
+0
++is negative over the entire experimental
+window. (At the lowest salt concentration, m= 0.05, our approach
+indicates that t0
++is/C010.8. The raw data were relatively noisier at this
+concentration, probably due to low conductivity.)
+In Fig. 7, the self-diﬀusion coeﬃcients of the lithium cation, DLi,
+and the fluorinated anion, DFSI, measured by PFG-NMR are plotted
+as a function of salt concentration. These diﬀusion coeﬃcients aresensitive functions of salt concentrations, decreasing by a factorof 30 over our concentration wind ow. However, the self-diﬀusion
+coeﬃcients for both species are approximately the same at all saltconcentrations, suggesting that their motion is coupled.The Nernst–Hartley relation is often used to obtain an
+overall salt diffusion coefficient from PFG-NMR experiments
+and is usually defined as:
+43–45
+DNMR¼2DLiDFSI
+DLiþDFSI(15)
+However, it should be noted that eqn (15) is only applicable to
+dilute electrolytes comprising completely disassociated ions.Fig. 8 compares D
+NMRwith D;Dis the salt diffusion coefficient
+measured by restricted diffusion. At the lowest concentration,
+m= 0.28 mol kg/C01, the two diffusion coefficients are within
+experimental error. Both diffusion coefficients decrease mono-tonically with salt concentration. It is evident that D
+NMR is a
+more sensitive function of concentration than D.
+Analogous to eqn (15), a transference number based on
+NMR measurements is usually defined as:
+tþ;NMR¼DLi
+DLiþDFSI: (16)
+Fig. 5 The thermodynamic factor as a function of salt concentration.
+Fig. 6 Transference number, t0
++, based on concentrated solution theory
+as a function of salt concentration in the range m= 0.28 to 1.78 mol kg/C01.
+The inset includes data at a very low concentration, m= 0.05 mol kg/C01.
+The rest of the paper will focus on the range m= 0.28 to 1.78 mol kg/C01.
+Fig. 7 Self-diﬀusion coeﬃcients of Li and FSI determined by PFG-NMR as
+a function of salt concentration. DFSIand DLiare very similar throughout
+the concentration window.PCCP Paper
+Published on 27 March 2019. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:23:48 AM. 
+View Article Online
+7864 |Phys. Chem. Chem. Phys., 2019, 21, 7857--7866 This journal is ©the Owner Societies 2019As was the case with eqn (15), eqn (16) is only applicable to
+dilute electrolytes comprising completely disassociated ions.
+We conclude this section by comparing three diﬀerent
+measurements of the transference number. Fig. 9 shows t+,id
+in blue, t+,NMR in red, and t0
++in black. Focusing on the data at
+m= 0.28 mol kg/C01,t+,id= 0.89. Based on the value of t+,idalone,
+one might have concluded that the cation is much more mobilethan the anion. However, at m= 0.28 mol kg
+/C01,t+,NMR = 0.48,
+suggesting that the cation and the anion are equally mobile.These two conclusions are clearly inconsistent with each other.
+Interpretations presented above are only true if the salt had
+disassociated into Li
++and FSI/C0ions that migrated indepen-
+dently of each other. The inconsistency indicates that themigration of Li
++and FSI/C0are not independent. The nature
+of ion motion in our electrolytes is complex and captured byfull electrochemical characterization. At m= 0.28 mol kg
+/C01,
+t0
++=/C01.0. The negative value of t0
++implies that when a field is
+applied to an electrolyte with uniform composition, both theLi+and FSI/C0are driven to the positive electrode. This can only
+happen if the solution contains charged clusters such as
+[Li(FSI) 2]/C0in addition to other charged species such as Li+
+and FSI/C0. It is possible that the observation that DLiand DFSI
+measured by PFG-NMR are similar due to the fact that most
+of the ions are present in the form of clusters. The starkdiﬀerences between t
++,NMR ,t+,idand t0
++are noteworthy. The
+NMR transference number, t+,NMR , is positive and independent
+of concentration. The ideal transference number, t+,id, is posi-
+tive and a monotonically decreasing function of concentration.
+In contrast, the rigorously defined transference number, t0
++,
+is negative and an increasing function of concentration,suggesting the presence of ion clusters in all of the electrolyteswe studied.
+4. Conclusion
+We have measured the electrochemical properties of a fluori-nated electrolyte comprising LiFSI dissolved in a perfluoroethersolvent (C8-DMC). Conductivity, k, was measured by ac impe-
+dance, the salt diﬀusion coeﬃcient, D, was measured by
+restricted diﬀusion, and the transference number based onthe ideal solution assumption, t
++,id, was measured using the
+steady-state current method. The open circuit potential mea-sured in concentration cells, U, was combined with the three
+measurements described above to obtain the transference
+number, t
+0
++. The equations used to determine t0
++are based on
+concentrated solution theory of Newman, which is applicable toall electrolytes, whether they are ideal or not. The self-diﬀusioncoeﬃcients of Li and FSI were measured by PFG-NMR, andthese results give a third measure of the transference number,t
++,NMR . If all of the salt molecules were dissociated into free Li+
+and FSI/C0, then the three transference numbers are expected to
+be identical (within experimental error). The data obtained
+from LiFSI/C8-DMC mixtures diﬀer qualitatively from thisexpectation. The rigorously defined transference number, t
+0
++,
+is negative across all salt concentrations, and it increases withincreasing salt concentration. In contrast, the ideal transferencenumber, t
++,id, is positive across all salt concentrations and it
+decreases with salt concentration. The most surprising result isobtained in the dilute limit at m=0 . 2 8m o lk g
+/C01where t+,id=0 . 8 9
+which suggests that the electrolyte is a single ion conductor,7,15
+while the rigorously defined transference number, t0
++,a tt h i s
+concentration is /C01.0. It is evident that in fluorinated electro-
+lytes, t+,iddoes not provide direct insight into the relative
+contribution of cations to the overall cell current. The NMR-basedtransference number, t
++,NMR , is approximately 0.5, independent of
+salt concentration.
+When an electric field is applied to a solution of uniform
+concentration, comprised of fully dissociated anions and
+cations, the positive ion will migrate toward the negativeelectrode and the negative ion will migrate toward the positiveelectrode. In this case, t
++,idand t+,NMR , which by definition are
+always positive, provide insight into the relative mobilities ofthe dissociated cation and anion. Our measurements of negative
+Fig. 8 Dependence of the salt-diﬀusion coeﬃcients measured by PFG-
+NMR and restricted diﬀusion on salt concentration.
+Fig. 9 The cation transference numbers measured by the steady-state
+current method, t+,id, and PFG-NMR, t+,NMR , are compared with the
+rigorously defined transference number based on concentrated solutiontheory, t
+0
++, at diﬀerent salt concentrations. The lack of agreement between
+the three measurements indicates the presence of ion clusters.Paper PCCP
+Published on 27 March 2019. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:23:48 AM. 
+View Article Online
+This journal is ©the Owner Societies 2019 Phys. Chem. Chem. Phys., 2019, 21, 7857--7866 | 7865t0
++imply that applying an electric field in an LiFSI/C8-DMC
+solution results in the migration of both Li+and FSI/C0towards
+the positive electrode. This implies the presence of charged
+clusters. Further experimental and theoretical work is neededto quantify the nature of charged (individual ions, triplets, etc.)
+and uncharged species (ion pairs, quadruplets, etc.) in solution.
+Nomenclature
+A Active surface area of electrode (cm2)
+a,b Fit parameters in eqn (5)
+c Concentration (mol L/C01)
+D Salt diﬀusion coeﬃcient of electrolytic phase
+(cm2s/C01)
+Di Self-diﬀusion coeﬃcient of species i as measuredby PFG-NMR (cm
+2s/C01)
+DFSI Self-diﬀusion coeﬃcient of FSI as measured by
+PFG-NMR (cm2s/C01)
+DLi Self-diﬀusion coeﬃcient of Li as measured byPFG-NMR (cm
+2s/C01)
+DNMR Overall self-diﬀusion coeﬃcient (cm2s/C01)
+Ds Salt diﬀusion coeﬃcient of electrolyte in separa-tor (cm
+2s/C01)
+E Attenuation of the echo
+F Faraday’s constant (96 485 C mol/C01)
+G Gradient strength
+Iss Steady-state current (mA)
+I0 Initial current (mA)
+k0 Oﬀset voltage (mV)
+Lc Inductance of measurement cabling (H)
+l Thickness of electrolyte/separator (cm)
+m Molality (mol kg/C01)
+Nm MacMullin number; obtained by taking the ratio
+ofk/ks
+Qel Constant phase element of the electrolyte
+Qint Constant phase element of the interface
+R Ideal gas constant (J mol/C01K/C01)
+Rc Resistance of measurement cabling ( O)
+Rint Resistance of electrolyte/electrode interface ( O)
+Ri,0 Resistance of electrolyte/electrode interface initi-ally, prior to polarization ( O)
+R
+i,ss Resistance of solvent/electrode interface when Iss
+reached ( O)
+Rs Resistance of electrolyte/separator composite ( O)
+RT Total resistance of cell ( Rs+Ri,0)
+T Temperature (K)
+Tf Thermodynamic factor
+t Time (s)
+t0
++ Transference number obtained using the Balsara
+and Newman method
+t+,id Ideal transference number using steady-statecurrent method
+t
++,NMR Transference number obtained using pulsedfield gradient NMR
+U Open-circuit voltage (mV)z
++Cation charge
+1þdl ng/C6
+dl nmThermodynamic factor
+Greek
+a Nondimensional time
+g Gyromagnetic ratio
+g/C6 Mean molal activity coeﬃcient of the salt
+D Diﬀusion interval (s)
+DV Dc polarization potential (mV)
+d Length of gradient pulse (s)
+k Conductivity of the electrolytic phase; (S cm/C01)
+ks Conductivity of the electrolyte and separatorcombined; (S cm
+/C01)
+v Stoichiometric parameter = 2 for univalent salts
+(=v++v/C0)
+viNumber of cations/anions per molecule of salt( i=+o r /C0)
+r Density of electrolyte (g L
+/C01)
+t Tortuosity of the separator
+td Delay for gradient recovery (s)
+fc Volume faction of conducting phase in separator
+Conflicts of interest
+There are no conflicts to declare.
+Acknowledgements
+This work was intellectually led by the Joint Center for EnergyStorage Research (JCESR), an Energy Innovation Hub funded bythe U.S. Department of Energy (DOE), Oﬃce of Science, BasicEnergy sciences (BES), under Contract No. DEAC02-06CH11357,which supported both synthesis and characterization workconducted by D. B. S., H. Q. N., and L. S. G., under the
+supervision of N. P. B. Early work by D. B. S. was supported
+by the National Science Foundation, grant number 1505669,under the SusChEM initiative. The electrolyte synthesis workwas initially established by K. R. O., S. J. M., and J. D. S.who were supported by the Center for Mesoscale TransportProperties, an Energy Frontier Research Center supported bythe U.S. Department of Energy, Oﬃce of Science, Basic EnergySciences, under award #DE-SC0012673.
+References
+1 D. Aurbach, B. Markovsky, A. Shechter, Y. Ein-Eli and
+H. Cohen, J. Electrochem. Soc. , 1996, 143, 3809–3820.
+2 R. Fong, U. von Sacken and J. R. Dahn, J. Electrochem. Soc. ,
+1990, 137, 2009–2013.
+3 D. Guyomard and J. M. Tarascon, J. Electrochem. Soc. , 1993,
+140, 3071–3081.
+4 J. M. Tarascon and D. Guyomard, Solid State Ionics , 1994, 69,
+293–305.PCCP Paper
+Published on 27 March 2019. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:23:48 AM. 
+View Article Online
+7866 |Phys. Chem. Chem. Phys., 2019, 21, 7857--7866 This journal is ©the Owner Societies 20195 J. H. Baik, D. G. Kim, J. H. Lee, S. Kim, D. G. Hong and
+J. C. Lee, J. Ind. Eng. Chem. , 2018, 64, 453–460.
+6 D. B. Shah, K. R. Olson, A. Karny, S. J. Mecham, J. M.
+DeSimone and N. P. Balsara, J. Electrochem. Soc. , 2017, 164,
+A3511–A3517.
+7 M. Chintapalli, K. Timachova, K. R. Olson, S. J. Mecham,
+D .D e v a u x ,J .M .D e s i m o n ea n dN .P .B a l s a r a , Macromolecules ,
+2016, 49, 3508–3515.
+8 D. H. C. Wong, J. L. Thelen, Y. Fu, D. Devaux, A. A. Pandya,
+V. S. Battaglia, N. P. Balsara and J. M. DeSimone, Proc. Natl.
+Acad. Sci. U. S. A. , 2014, 111, 3327–3331.
+9 Z. Zhang, L. Hu, H. Wu, W. Weng, M. Koh, P. C. Redfern,
+L. A. Curtiss and K. Amine, Energy Environ. Sci. , 2013, 6,
+1806–1810.
+10 E. Markevich, G. Salitra, A. Rosenman, Y. Talyosef,
+F. Chesneau and D. Aurbach, Electrochem. Commun. , 2015,
+60, 42–46.
+11 R. McMillan, H. Slegr, Z. X. Shu and W. Wang, J. Power
+Sources , 1999, 81, 20–26.
+12 Y.-M. Lin, K. C. Klavetter, P. R. Abel, N. C. Davy, J. L. Snider,
+A. Heller and C. B. Mullins, Chem. Commun. , 2012, 48,
+7268–7270.
+13 J. Newman and K. E. Thomas-Alyea, Electrochemical Systems ,
+John Wiley & Sons, Inc., Hoboken, New Jersey, 2004.
+14 Y. Ma, M. Doyle, T. F. Fuller, M. M. Doeﬀ, L. C. De Jonghe
+and J. Newman, J. Electrochem. Soc. , 1995, 142, 1859–1868.
+1 5 R .B e r g e r ,G .R e s n a t i ,P .M e t r a n g o l o ,E .W e b e ra n dJ .H u l l i g e r ,
+C h e m .S o c .R e v . , 2011, 40, 3496–3508.
+16 J. A. Gladysz, D. P. Curran and I. T. Horvath, Handbook of
+Fluorous Chemistry , Wiley Online Library, Weinheim, Ger-
+many, 2004.
+17 I. Villaluenga, K. H. Wujcik, W. Tong, D. Devaux,
+D. H. C. Wong, J. M. DeSimone and N. P. Balsara, Proc.
+Natl. Acad. Sci. U. S. A. , 2015, 113, 52–57.
+18 L. O. Valøen and J. N. Reimers, J. Electrochem. Soc. , 2005,
+152, A882–A891.
+19 A. Nyman, M. Behm and G. Lindbergh, Electrochim. Acta ,
+2008, 53, 6356–6365.
+20 J. Evans, C. A. Vincent and P. G. Bruce, Polymer , 1987, 28,
+2324–2328.
+21 P. G. Bruce and C. A. Vincent, J. Electroanal. Chem. , 1987,
+225, 1–17.
+22 A. Noda, K. Hayamizu and M. Watanabe, J. Phys. Chem. B ,
+2001, 105, 4603–4610.
+23 M. Gouverneur, F. Schmidt and M. Scho ¨nhoﬀ, Phys. Chem.
+Chem. Phys. , 2018, 20, 7470–7478.2 4 K .T i m a c h o v a ,M .C h i n t a p a l l i ,K .R .O l s o n ,S .J .M e c h a m ,J .M .
+D e S i m o n ea n dN .P .B a l s a r a , Soft Matter , 2017, 13, 5389–5396.
+25 H. G. Buss, S. Y. Chan, N. A. Lynd and B. D. McCloskey, ACS
+Energy Lett. , 2017, 2, 481–487.
+26 M. Joost, M. Kunze, S. Jeong, M. Scho ¨nhoﬀ, M. Winter and
+S. Passerini, Electrochim. Acta , 2012, 86, 330–338.
+27 K. R. Olson, D. H. C. Wong, M. Chintapalli, K. Timachova,
+R. Janusziewicz, W. F. M. Daniel, S. Mecham, S. Sheiko,N. P. Balsara and J. M. DeSimone, Polymer , 2016, 100,
+126–133.
+28 J. Landesfeind, J. Hattendorﬀ, A. Ehrl, W. A. Wall and
+H. A. Gasteiger, J. Electrochem. Soc. , 2016, 163, A1373–A1387.
+29 D. Devaux, Y. H. Chang, I. Villaluenga, X. C. Chen,
+M. Chintapalli, J. M. Desimone and N. P. Balsara, J. Power
+Sources , 2016, 323, 158–165.
+30 D. M. Pesko, M. A. Webb, Y. Jung, Q. Zheng, T. F. Miller,
+G. W. Coates and N. P. Balsara, Macromolecules , 2016, 49,
+5244–5255.
+31 J. Newman and T. W. Chapman, AIChE J. , 1973, 19, 343–348.
+32 A. Ehrl, J. Landesfeind, W. A. Wall and H. A. Gasteiger,
+J. Electrochem. Soc. , 2017, 164, A826–A836.
+33 S. D. Thompson and J. Newman, J. Electrochem. Soc. , 1989,
+136, 3362–3369.
+34 S. Stewart and J. Newman, J. Electrochem. Soc. , 2008, 155,
+A458–A463.
+35 N. P. Balsara and J. Newman, J. Electrochem. Soc. , 2015, 162,
+A2720–A2722.
+36 I. Villaluenga, D. M. Pesko, K. Timachova, Z. Feng,
+J. Newman, V. Srinivasan and N. P. Balsara, J. Electrochem.
+Soc., 2018, 165, A2766–A2773.
+37 D. M. Pesko, K. Timachova, R. Bhattacharya, M. C. Smith,
+I. Villaluenga, J. Newman and N. P. Balsara, J. Electrochem.
+Soc., 2017,
+164, E3569–E3575.
+38 A. Ehrl, J. Landesfeind, W. A. Wall and H. A. Gasteiger,
+J. Electrochem. Soc. , 2017, 164, A2716–A2731.
+39 J. Alexej and M. Norbert, J. Magn. Reson. , 1997, 375, 372–375.
+40 K. M. Diederichsen, K. D. Fong, R. C. Terrell, K. A. Persson
+and B. D. McCloskey, Macromolecules , 2018, 51, 8761–8771.
+41 D. Sinnaeve, Concepts Magn. Reson., Part A , 2012, 40, 39–65.
+42 D. Devaux, R. Bouchet, D. Gle ´and R. Denoyel, Solid State
+Ionics , 2012, 227, 119–127.
+43 V. K. Vanag and I. R. Epstein, Phys. Chem. Chem. Phys. , 2009,
+11, 897–912.
+44 J. Barthel, H. Krienke and W. Kunz, Physical chemistry of
+electrolyte solutions , Steinkopﬀ, Darmstadt, 1998.
+45 G. S. Hartley, Philos. Mag. , 1931, 12, 473.Paper PCCP
+Published on 27 March 2019. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:23:48 AM. 
+View Article Online

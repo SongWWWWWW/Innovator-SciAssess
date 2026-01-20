@@ -1,0 +1,515 @@
+Building a rigid-soft coupling interphase by
+a reduction –oxidation collaborative approach with
+lithium di ﬂuorobis(oxalato) phosphate additives †
+Peng Wang,abcShumin Wu,abcJingni Li,abcYulong Zhang,abcYu Zhang,abc
+Xiaoling Cui,abcChunlei Li,abcDongni Zhaoabcand Shiyou Li *abc
+Optimizing the properties of solid electrolyte interphase (SEI) layers on graphite electrodes is a crucial
+method for in ﬂuencing the performance of cells. However, most studies ignore any potential synergistic
+eﬀects of the reduction and oxidation products of electrolytes and only focus on their individual
+properties. In this study, we have formatted the pure reduction and oxidation products of lithium
+diﬂuorobis(oxalato) phosphate (LiDFBOP) on highly oriented pyrolytic graphite (HOPG) and lithiation
+HOPG surfaces and proved that there is rigid and high viscoelasticity, respectively. Accordingly,a cracked reduction product forming layer is built at a high discharge current. During the followingcharging process, a low current is used to oxidize LiDFBOP, generating oxidation products that stronglyattach to the crack inside. Finally, a multifunctional SEI layer with a gomphosis-like structure isconstructed, which prevents lithium dendrite degradation, improves the stability of the interphase layer,and signi ﬁcantly increases the capacity retention of graphite half cells (from 50.2% to 96.7% at 0.5C after
+200 cycles). This research opens up new possibilities for logically controlling the SEI production process
+and clari ﬁes the high-power LIB design strategy.
+1. Introduction
+In recent decades, lithium-ion batteries (LIBs) have had
+a stranglehold on the marketplace of portable devices, electric
+vehicles, and base stations due to their high energy density andsecurity.
+1–3Since almost all electrochemical reactions occur at
+the electrode –electrolyte interface, the properties of the solid
+electrolyte interphase (SEI) have a signi cant impact on how
+well cells work.4–6An eﬃcient SEI layer should typically have
+both Li+conductivity and electronic insulation to prohibit side
+reactions between electrodes and electrolytes, stop hydro uoric
+acid from eroding electrode materials, and prevent electrolysis
+of electrolytes on electrode surfaces.7–11Additionally, SEI layers
+should be mechanically strong enough to prevent the growth ofLi dendrites, which could result in safety risks and cycle lifedegradation.
+12,13Commonly, Li dendrites can be e ﬀectively
+suppressed when the Young's modulus of SEI layers is up to4 GPa, while most SEI possesses only 50 –400 MPa.
+14,15Greateﬀorts have been devoted to enhancing the modulus by
+increasing the content of LiF (modulus of 75 GPa) in SEI layers,such as introducing F-containing compounds as additives andincreasing the lithium salt concentration.
+16–21However, a LiF-
+rich layer tends to suppress the subsequent electrolyte electro-chemical decomposition, and thus reduces the amount of so 
+organic compounds, resulting in a rigid but fragile SEI layer.
+The problems are partly resolved using an arti cial SEI layer,
+which is constructed as a multilayer with a sti ﬀinorganic-rich
+inner and a so organic-rich outer layer.
+22,23However, this
+multi-layered structure makes it di ﬃcult to fully use the bene ts
+of each component. Instead of being released by the so layer,
+almost all of the pressures are still placed on the hard layer.
+Researchers may have lopsided knowledge because the
+feature of oxidation products of additives on graphite anodes
+has always been ignored, which would prevent them from
+taking full advantage of their advantages. We attribute theseproblems to the challenge of preparing pure electrolyte oxida-tion products on graphite electrode surfaces. Speci cally,
+during the rst discharge process of half cells, blocks of
+reduction products of electrolytes are generated on the graphiteelectrode surfaces. This prevents electrodes from coming intocontact with electrolytes, weakening the oxidation reaction of
+electrolytes and producing an undetectable oxidation product
+signal in measurement ndings, even in in situ spectral anal-
+ysis. In addition, the oxidation pathway of electrolytes maydiﬀer on di ﬀerent electrodes; thus it is hard to analyze theaSchool of Petrochemical Technology, Lanzhou University of Technology, Lanzhou
+730050, P. R. China. E-mail: lishiyoulw@163.com
+bKey Laboratory of Low Carbon Energy and Chemical Engineering of Gansu Province,
+Lanzhou 730050, P. R. China
+cGansu Engineering Laboratory of Electrolyte Material for Lithium-ion Battery, Baiyin,
+730900, China
+†Electronic supplementary information (ESI) available. See DOI:
+https://doi.org/10.1039/d2ta08386hCite this: J. Mater. Chem. A ,2 0 2 3 , 11,
+1734
+Received 27th October 2022
+Accepted 14th December 2022
+DOI: 10.1039/d2ta08386hrsc.li/materials-a
+1734 |J. Mater. Chem. A ,2 0 2 3 , 11,1 7 3 4 –1741 This journal is © The Royal Society of Chemistry 2023Journal of
+Materials Chemistry A
+PAPER
+Published on 14 December 2022. Downloaded by Peking University on 3/5/2024 11:30:04 AM. 
+View Article Online
+View Journal
+ | View Issue
+properties of oxidation products by using an electrode other
+than graphite.
+In this study, we prepared pure reduction and oxidation
+products by an electrochemical method. It supported us inengineering electrolytes to create a rigid-so coupling SEI layer
+with a gomphosis-like structure. Due to its strong SEI-formingcapabilities at both cathodes and anodes, di uorobis(oxalato)
+phosphate (LiDFBOP) was chosen as the ideal lithium saltadditive in the controlled electrolyte.
+24,25Then, during the rst
+discharging at a high current density, a LiF-rich incipient SEI
+layer that is cracked and rigid was built by the reduction ofLiDFBOP in LiPF
+6-based electrolytes. And in the following
+initial charging process in the low-current mode, the preferredLiDFBOP additive was oxidized in the speci c region where it
+could come in direct contact with the surface of the graphiteelectrode. Accordingly, the cracks of the incipient SEI layer werelled with so phosphates, generating a favorable SEI layer
+simultaneously containing reduction and oxidation cross-
+linked products. Compared with the traditional multi-layerstructure, the as-generated SEI layer with a gomphosis-likestructure combines multiple functions of high modulus andgood viscoelasticity. Precisely bene ting from this multifunc-
+tional SEI layer, the capacity retention of the cell has increasedfrom 50.2% to 96.7% at 0.5C during the rst 200 cycles. This
+work proposes a rational design strategy for constructing
+a stable SEI and provides guidance for further electrolyte design
+and interfacial property optimization.2. Results and discussions
+2.1. Preparation of reduction and oxidation products
+Fig. 1A shows the preparation process of pure reduction and
+oxidation products of the LiDFBOP-added electrolyte.Compared with the original sample (Fig. 1B), a large number ofcrystalline reduction products cover the HOPG electrode surface
+aer the discharging process, as shown in Fig. 1C. In addition,
+a rhagadiform surface with obvious cracks is observed, illus-trating that the reduction-products-dominated lm is incapable
+of resisting the pulling stress of graphite expansion. Corre-spondingly, a er scraping o ﬀthe reduction products layer and
+continued charging, Fig. 1D shows that the electrode surface iscoated with a crossing gel-like sediment lm without obvious
+cracks, which is interpreted to represent the oxidation products
+of the LiDFBOP-added electrolyte (Fig. 1D and S2 †). In contrast,
+both reduction and oxidation products of controlled electrolytesare disorganized and riddled with numerous cracks (Fig. S3 †),
+indicating that the decomposition products of the controlledelectrolyte hardly maintain their own integrity during theexpansion and contraction. In addition, this suggests thatLiDFBOP may be the most important element in the mechanicalproperty changes of SEI layers. These distinct morphological
+diﬀerences inspire our increasing exploration to identify the
+decomposition products in di ﬀerent electrochemical processes
+and illustrate their interaction mechanisms in lm formation.
+2.2. Characteristic property di ﬀerences of the reduction and
+oxidation products
+The atomic force microscopy (AFM) analysis was used to further
+distinguish the mechanical properties of di ﬀerent products.
+AFM height images in Fig. 2A show the test area, which,according to the SEM images in Fig. 1C and D, displays thespotted particles of reduction products and gel-like sediment ofoxidation products. The force curves as a function of tip-surfacedistance during the approach-retract process are shown in
+Fig. 2B. For the reduction products, the approach-retract curves
+are almost overlapped, suggesting that it is sti ﬀand cohesion-
+less.
+26Additionally, its elastic modulus is greater than 160 GPa,
+as shown in Fig. 2C, showing that the reduction-product-dominated SEI layer is not susceptible to distortion and mayinhibit lithium dendrite piercing.
+27In stark contrast, the
+oxidation products exhibit a substantial irreversibility betweenapproach and retreat curves and deliver a low elastic modulus of
+just about 900 MPa. This suggests that the oxidation products
+are highly viscoelastic and more exible.
+28In other words, the
+oxidation-product-dominated SEI layer can adhere to the elec-trode surface and deform when the graphite particles expand,rather than brittle failure and cracking. The discrepanciesbetween the mechanical characteristics of the reduction andoxidation products are consistent with the SEM ndings.
+By analyzing the composition of reduction and oxidation
+products with X-ray photoelectron spectroscopy (XPS), the
+major constituent factor in uencing their mechanical proper-
+ties was identi ed (Fig. 2D). In the C 1s pro le, in comparison
+with the reduction products, a new peak centered at ∼285.3 eV
+Fig. 1 Sample preparation of pure reduction and oxidation products
+of LiDFBOP-added electrolyte. (A) Diagram showing the assembling of
+cells and the generation of the product. First, during the initialdischarge process of the assembled coin cell (at 0.01 mA cm
+−2for 20
+h), the reduction products were obtained on the thin HOPG electrode.
+Second, the coin cell was disassembled, and the lithiation HOPG
+surface layers (referred to as HOPG@Li) together with the reductionproducts were scraped. And then the remaining golden HOPG@Li
+sheet (Fig. S1b †) was further used as the working electrode for the
+following charging process (at 0.01 mA cm
+−2to 2 V), generating an
+oxidation product layer on its surface. Finally, the as-preparedreduction and oxidation products were employed in the subsequent
+property studies. (B –D) FESEM images of the original HOPG surfaces
+and reduction and oxidation products on the electrode surface,respectively.
+This journal is © The Royal Society of Chemistry 2023 J. Mater. Chem. A ,2 0 2 3 , 11,1 7 3 4 –1741 | 1735Paper Journal of Materials Chemistry A
+Published on 14 December 2022. Downloaded by Peking University on 3/5/2024 11:30:04 AM. 
+View Article Online
+is detected in the oxidation products, consistent with the
+presence of carboxyl, indicating that additional organic prod-ucts are generated during the oxidation process.
+29It is worth
+noting that no corresponding peak at the same position in theoxidation products of the controlled electrolyte is observed
+(Fig. S4 †), further demonstrating that the additional carboxyl
+organics are derived from the oxidative decomposition ofLiDFBOP. In addition, as shown in the F 1s spectrum, thecontent of LiF (686.6 eV) is about 78.2% in the reductionproducts. However, it is about 50.1% in the oxidation products.It means that electrolytes are more likely to produce LiF duringthe reduction process than the oxidation process, which is o en
+regarded as a crucial factor in enhancing the sti ﬀness of SEI
+layers.
+30These results demonstrate their distinct mechanical
+properties: the additional LiF in the reduction products and theorganics in the oxidation products give the SEI layer rigidity andviscoelasticity, respectively. In the P 2s spectra, both productscontain the peaks of Li
+xPFyOzat∼137 eV. In particular, an
+additional peak at ∼134.7 eV appears in the oxidation products,
+which is assigned to the P –O bond.31
+To further elucidate the molecular structure of the P-
+containing compound, attenuated total internal re ectance
+Fourier transform infrared spectroscopy (ART-FTIR) and time-of-ight secondary ion mass spectrometry (TOF-SIMS) were
+employed. In particular, the P –O stretching in Li
+xPOyF assigned
+to the band at around 1057 cm−1in the FTIR spectrum isobserved in both the reduction and oxidation products, which is
+consistent with the XPS ndings,32while the peak at about 1192
+cm−1corresponding to the P –O vibration in P sp3reveals that
+the P atom in the oxidation products of LiDFBOP-added elec-trolytes likely exists in PO
+4-like forms.32Moreover, compared
+with the FTIR results of the reduction and oxidation products(Fig. S5 †), the parts of phosphate and uorate phosphate are
+generated by the oxidation and reduction of LiDFBOP. TOF-SIMS surface pro les of oxidation products (Fig. 2F) support
+this conjecture, in which the PO, PO
+2,P O 3,P F 2O2,L i 2PO2,
+Li3PO3, and Li 4PO4fragments are detected. Therefore, we
+determine the unique phosphate (PO 43−) really exists in the
+oxidation products, which has been proved to have excellent ionconductivity and electron insulation.
+33,34EIS and leakage
+current measurements shown in Fig. S6 †demonstrate that
+phosphates in the oxidation product SEI layer contribute tostabilizing SEI and decreasing interfacial resistance. Moreover,
+the C
+2O2H3fragment in Fig. 2F and the CO characteristic peak
+in Fig. 2E indicate that there are more organic compounds inoxidation products to increase the exibility of SEI layers, which
+is consistent with the C 1s of XPS data. From the abovecomponent analysis, it is reasonable to conclude that thediﬀerences in LiF, organics and phosphate content between the
+reduction and oxidation products are responsible for thevarious attributes.
+2.3. Electrochemical active sites and di ﬀerent reaction
+pathways of LiDFBOP
+We studied the electrochemically active sites and several reac-
+tion pathways of LiDFBOP in order to demonstrate the reasonsfor the various compositions of its reduction and oxidationproducts. The electron density Laplacian function map inFig. 3A indicates the potential electrophilic and nucleophilicsites of LiDFBOP.
+35The positive region shown in red is electron-
+decient, which is bene cial to being electrophilically attacked,
+whereas the negative region shown in blue is electron-rich and
+tends to be nucleophilically attacked. As can be seen, the site
+Fig. 2 Property characterization studies of the reduction and oxida-
+tion products on the graphite electrode surface. (A –C) AFM nano-
+indentation analysis: (A) AFM height images, (B) force-displacement
+curves, and (C) histogram of the elastic modulus. (D) XPS spectra of C1s, F 1s and P 2p. (E) ATR-FTIR spectrum. (F) Negative and positivemode TOF-SIMS of the oxidation products.
+Fig. 3 Electrochemical reactivity analysis of the LiDFBOP molecule.
+(A) Laplacian map of electron density distribution of the LiDFBOP
+molecule in the horizontal plane. (B) The density of electron distri-
+bution of LiDFBOP at the neutral, reduction, and oxidation states,respectively. (C) Reduction and oxidation pathways of LiDFBOP.
+1736
+|J. Mater. Chem. A ,2 0 2 3 , 11,1 7 3 4 –1741 This journal is © The Royal Society of Chemistry 2023Journal of Materials Chemistry A Paper
+Published on 14 December 2022. Downloaded by Peking University on 3/5/2024 11:30:04 AM. 
+View Article Online
+marked as I where the blue gets lighter and there is a visible gap
+and red-exposing around the P atom, indicating that it is prone
+to the breakage of P –O and P –F during the reduction process of
+obtaining an electron, whereas, II is surrounded by dark blue,favoring the electrophilic attack site that loses an electronduring the oxidation process, causing the C –C bond to break.
+Fig. 3B was used to describe the electron density pro les of
+LiDFBOP gaining and losing one electron to support the abovepredictions. In contrast to the neutral state, the lowest electron
+density around the P atom in the reduction state falls from 0.08
+to 0.01, signifying the bond strength of P –O and P –F reduces
+and easily breaks a er gaining an electron. The P –O bond's
+electron density decreases from 0.36 to 0.25, and the iso-heightcontours become sparse, both of which are indicative ofa broken bond on the P atom. A er losing one electron, the
+lowest electron density of the C –C bond decreases from 0.25 to
+0.12, which is suggestive of the C –C bond breaking in the
+oxidation state. The results from this analysis are consistent
+with that of the Laplacian function analysis shown in Fig. 3A.
+Furthermore, the candidate decomposition pathways of
+LiDFBOP were calculated using DFT calculations conducted atthe B3LYP/6-31G(d,p) level. Fig. 3C summarizes the reductionand oxidation pathways of LiDFBOP in conjunction with theresults of calculations and component analysis, as well as theconclusion drawn from prior research.
+36,37During the single-
+electron reduction of LiDFBOP, the P –O and P –F bonds will
+break to release unstable PF 22−anions, which will continue to
+react with Li+to form LiF. However, two pathways exist for the
+oxidation of LiDFBOP. First, the DFBOP-anion will lose anelectron and then the C –C single bond will break, forming S1.
+On one side, S1 will spontaneously disintegrate to produce CO
+2
+and di uorooxalate phosphate free radicals (S2). And it has
+been demonstrated that S2 reacts spontaneously with EC to
+produce organic polymers containing acetoxyl (CH 3COO –)n
+(path 1). On the other hand, S1 can also undergo C –O bond
+breaking, releasing CO and forming the S3 free radical, thuspreserving the structure of PO
+4−andnally generating phos-
+phates in the subsequent reaction (path 2).
+2.4. Building an SEI with a gomphosis-like structure
+To fully utilize the advantages of both the reduction and
+oxidation products of LiDFBOP, we built an SEI layer witha gomphosis-like structure. Initially, the graphite half-cell wasdischarged at a high current in the LiDFBOP-added electrolyte
+to produce an initial SEI layer with numerous cracks.
+38Then,
+the cell was charged at a low current to allow the oxidationproducts of the electrolyte to completely ll the fractures in the
+initial SEI.
+As illustrated in Fig. 4A, the initial discharge curves at
+various current densities were measured to optimize thedischarge current. Meanwhile, FESEM images illustrate thediﬀerence in morphology between SEI layers created at di ﬀerent
+current densities. When the current density increases from 0.1
+mA cm
+−2to 0.2 mA cm−2, both discharge curves display the
+same two separate platforms; however, the SEI layer at 0.2 mAcm
+−2appears to contain more holes and ssures. Thesendings indicate that the higher current density has no e ﬀect
+on the decomposition voltage of electrolytes and only results inmore cracks in SEI layers. Nonetheless, when the discharge
+current density increases to 0.5 mA cm
+−2, the LiDFBOP
+decomposition-related platform falls from 2.0 V to 1.9 V, thelithiation platform (above 0.2 V) becomes shorter, and the SEIlayer becomes loosened (Fig. 4B). At this current, the cellpolarity increases, accompanied by an abundance of side reac-tions at the interface. And cells su ﬀer from strong polarization
+when the discharge current density further increases to 1.0 mAcm
+−2, manifesting as the bent platform associated with the
+electrolyte decomposition and the disappeared lithiation plat-
+form. Besides, the SEI becomes uneven and incomplete, testi-fying that the discharge at excessive current density will greatlydeteriorate the cell. Therefore, we selected 0.2 mA cm
+−1as the
+discharging current density to get the reduction-product-dominated SEI layer with many cracks and 0.02 mA cm
+−1as
+the subsequent charging current density to ll the cracks with
+the oxidation products. We nally constructed an SEI layer with
+the characteristic structure of oxidation products inlaid with the
+reduction products. Compared with the SEI in the controlledelectrolyte, SEM images in Fig. 4C reveal that the graphitesurface in the LiDFBOP-added electrolyte is uniformly coveredwith a thicker and denser SEI layer.
+Fig. 4 (A) Discharge curves of cells with LiDFBOP-added electrolyte at
+various discharge rates. (B) SEM images of the reduction product layer
+on the graphite electrode surface after cells discharging at variousrates. (C) SEM images of the built SEI layer in LiDFBOP-added elec-trolyte and the SEI in controlled electrolyte after cells discharging at
+0.5 mA cm
+−2and subsequent charging at 0.1 mA cm−2, respectively.
+Negative mode TOF-SIMS analysis of the di ﬀerent SEI layers: (D)
+normalized depth pro ﬁles of the representative ion fragments of
+reduction products and oxidation products. (E) Individual 3D spatial
+distributions of the representative ion fragments of oxidation products.
+This journal is © The Royal Society of Chemistry 2023 J. Mater. Chem. A ,2 0 2 3 , 11,1 7 3 4 –1741 | 1737Paper Journal of Materials Chemistry A
+Published on 14 December 2022. Downloaded by Peking University on 3/5/2024 11:30:04 AM. 
+View Article Online
+Next, TOF-SIMS was utilized to display the composition and
+spatial distribution of the planned SEI. Fig. 4D depicts the
+normalized content pro les of the primary ion fragments in the
+various SEIs generated in the electrolyte with and withoutLiDFBOP, both of which display a double layered structure asthe LiF percentage in the outer layer is signi cantly lower than
+that in the inner. This is attributesd to the LiF rich reductionproducts of LiDFBOP, which are formed preferentially on thegraphite electrode surface.
+39Furthermore, as the principal
+oxidation products, the ion fragments associated with PO 43−
+(PO–and P 2O4–) account for about 0.2% in the outer layer and
+less than 0.1% in the deeper layer in the SEI with controlledelectrolyte. But for the SEI of LiDFBOP-added electrolyte, theproportion of such two fragments decreases from 0.9% to 0.5%and 0.3% with an increase in the sputtering time , respectively.The above data indicate that the majority of the phosphates inthe outer layer are the products of oxidation decomposition of
+LiDFBOP. And in the inner layer, a few phosphates are gener-
+ated in part by the decomposition of LiPF
+6and others by the
+oxidation of LiDFBOP in the cracks in the initial SEI layer.
+Additionally, for the SEI layer of the LiDFBOP-added sample,
+the organic fragments of CO 2H–are more prevalent in the outer
+layer and less in the interior layer. The number of organics inthe outer layer of the LiDFBOP-added SEI (2.7%) is signi cantly
+higher than that of the controlled electrolyte (0.14 –0.23%). This
+claries the bene cial eﬀect of LiDFBOP oxidation on
+increasing the content of organics in SEI layers.
+The 3D spatial distribution pro les of the main oxidation
+products in the SEI are shown in Fig. 4E. The CH –groups have
+been considered as the marker of the SEI lm because they are
+common in electrolyte decomposition products but absent ingraphite. Interestingly, PO
+43−(PO–and P 2O4–) and organic
+compounds (CO 2H–) in the SEI layer are wedge-shaped in the
+longitudinal direction, indicating that LiDFBOP was oxidized
+and its oxidation products lled in the cracks of the initial SEI
+layer. In other words, we believe that we have constructed an SEIlayer with a gomphosis-like structure on the surface of graphiteelectrodes, which is formed by wedging the viscoelastic oxida-tion products of LiDFBOP into its rigid reduction products.
+2.5. Electrochemical properties
+In the end, we build the reduction –oxidation cross-linked SEI
+layers in controlled and LiDFBOP-added electrolytes ongraphite electrodes, which are named controlled and LiDFBOP-
+added SEI. According to the discussion above, they are layered
+and gomphosis-like structures, respectively. Fig. 5A shows thatthe cell with controlled SEIs su ﬀers from a nonlinear aging
+process a er about 125 cycles, resulting in only 50.2% capacity
+retention a er 200 cycles. According to a previous report, it is
+because the SEI broke due to high current density, which leadsto lithium dendrites growing in the cracks of SEI layers.
+40
+Comparatively, the cell with LiDFBOP-added SEI layers shows
+a capacity retention rate of up to 96.7% a er 200 cycles, sug-
+gesting that it improves the mechanical properties of theinterphase layer, increasing the stability of interfaces. This isproved by the FESEM images of graphite electrodes. A er 200cycles, the controlled SEI layer appears broken, whereas the
+LiDFBOP-added SEI layers remain dense (Fig. 5B).
+Fig. 5C and S7 †depict the discharge-related d Q/dVcurves of
+graphite half cells stacked during each cycle with di ﬀerent SEI
+layers for 200 cycles in the top and perspective views. Accord-ingly, the three marked light bands represent three lithiationprocesses relating to discharge platforms.
+41In contrast to the
+cell with a controlled SEI, such bands of cells with the LiDFBOP-added SEI are brighter, indicating that each discharge platformis longer, the battery polarization is smaller, and the side
+reactions in the interface were reduced. This is supported by the
+results of the cyclic voltammogram of cells with di ﬀerent elec-
+trolytes (Fig. S8 †).
+These observations are further supported by Fig. 5D, which
+demonstrates that the cell with the LiDFBOP-added SEI layerhas a signi cantly smaller leakage current (0.3 mA) than that
+with the controlled SEI (2.3 mA). Aer 200 cycles, EIS measure-
+ments of two cells with various SEI lms were performed to
+investigate the e ﬀect of SEI layers on the interface charge
+transfer kinetics. R
+SEIand Rctrepresent the resistance of Li+
+transfer through SEI layers and charge transfer across the
+interphase, respectively. As shown in Fig. 5E, it is clear that boththe resistances of LiDFBOP-added SEI are far lower than thoseof the controlled SEI ( R
+ct: 33.8 Uvs.88.7; RSEI: 49.5 Uvs.98.33
+U). According to the analysis above, we think that this is because
+Fig. 5 Electrochemical performances of cells with reduction –oxida-
+tion cross-linked SEI layers in the electrolytes with (LiDFBOP-added)
+and without (controlled) LiDFBOP additives. (A) Cycling performance
+of charge and discharge at 0.5C. (B) FESEM images of the graphiteelectrode after 200 cycles. (C) Top view of discharge-related d Q/dV
+curves of the ﬁrst 200 cycles. (D and E) Leakage currents and EIS
+Nyquist plots of cells after the initial SEI formation cycle.
+1738
+|J. Mater. Chem. A ,2 0 2 3 , 11,1 7 3 4 –1741 This journal is © The Royal Society of Chemistry 2023Journal of Materials Chemistry A Paper
+Published on 14 December 2022. Downloaded by Peking University on 3/5/2024 11:30:04 AM. 
+View Article Online
+the wedge-shape-distribution phosphates in the LiDFBOP-
+added SEI provide Li+with a high conductivity di ﬀusion path.
+Meanwhile, the inherent cracks in the LiDFBOP-added SEI lm
+not only improve the stability of the interphase layer but also
+prevent the development of lithium dendrites. The viscoelasticorganic matter in the cracks can prevent dramatic distortionand enable the SEI layer to remain dense and complete, therebypreventing in ltration and excessive electrolyte decomposition,
+as well as interface side reactions, and ultimately enhancing therate performance of cells (Fig. S9 †). Fig. 6 summarizes the
+fabrication process of the LiDFBOP-added SEI layer in
+conjunction with its sti ﬀand so mechanical properties.
+3. Experimental section
+3.1. Materials preparation
+The controlled electrolyte (1 M LiPF 6in 1 : 1 ethylene carbonate
+(EC)/dimethylcarbonate (DMC)) was purchased from ChaoyangYongheng Chemical Co., Ltd. 0.1 M LiDFBOP (Macklin Inc.) wasadded to the controlled electrolyte to constitute the electrolyte
+required. Highly oriented pyrolytic graphite (HOPG, XFH16) was
+purchased from Nanjing XFNANO Materials Tech Co., Ltd.2025-type coin cells were assembled in an Ar- lled glovebox.
+Graphite-based electrodes consisted of 84 wt% active graphite,8 wt% conductive acetylene black, and an 8 wt% polyvinylidene
+uoride (PVDF) binder.
+3.2. General characterization
+Morphology observations were obtained using eld-emission
+scanning electron microscopy (FESEM, SU8010, Japan).Atomic force microscopy (AFM, Dimension Icon, BRUKER) wasused to investigate the surface morphology and analyze themechanical properties of the SEI layer on graphite anodesurfaces. The reduced modulus of surface layers was obtainedin peak force QNM mode with sharp AFM tips (BRUKER
+RTESPA-150). The scan area size was for AFM 2 mm×2mm.
+Surface elemental analysis was performed with Axis Ultra DLDXPS equipment (Kratos Analytical Ltd.) and Fourier transforminfrared (FTIR) spectroscopy in the frequency range of 400 –
+4000 cm
+−1. The surface element information was collected
+using a time-of- ight secondary ion mass spectrometer (TOF-
+SIMS, PHI nanoTOF II Time-of-Flight SIMS).
+3.3. Theoretical calculations
+The quantum chemical calculations were employed using the
+Gaussian 16 so ware to study the structural changes during
+electrochemical reactions.42The molecular geometry optimiza-
+tion was used with the B3LPY nonlocal correlation function atthe 6-31G(d,p) level. The frequency calculations were performedat the same level to validate whether the optimized structurewas at the lowest-energy state. The energy and wavefunction ofmolecules were considered for the 6-311G(d,p) basis set.Moreover, the Multiwfn program was used for wave functionanalysis, including Laplacian analysis of electron density
+distribution analysis.
+43First principles calculations were per-
+formed to analyze the molecular structure and di ﬀerential
+charge density distribution of adsorbed structures by usingMedeA-VASP so ware viaplane-wave pseudopotential forma-
+tion and with the generalized gradient approximation of thePerdew –Burke –Ernzerhof (PBE) form. For the optimization of
+structures, a 500 eV cuto ﬀenergy, 10
+−6eV energy convergence
+accuracy, and 3 ×5×1 Monkhorst –Pack k-mesh are utilized.
+3.4. Electrochemical evaluation
+Electrochemical performance tests were carried out on a LAND
+CT2001A tester (Wuhan, China) with a potential range of 2.00 –
+0.01 V in the CR2025 cells. The LSV determinations weremeasured on a DONGHUA DH7000 electrochemical worksta-tion (Jiangsu, China) with a three-electrode electrochemicalsystem, in which the as-prepared graphite electrode was used asthe working electrode, lithium foil as the counter electrode anda lithium ring as the reference electrode, respectively. Theleakage current test method of the battery was that the graphite
+half cells a er the initial SEI formation cycle were rst charged
+to 2.0 V at 0.1C, and then charged at 2.0 V for 3 hours. And theEIS measurements were performed over a frequency range from10
+5to 10−2Hz with an amplitude of 5 mV.
+Fig. 6 Schematic of the fabrication process of the gomphosis-like
+structure SEI layer, and its protective e ﬀects on preventing lithium
+dendrites and resisting stress.
+This journal is © The Royal Society of Chemistry 2023 J. Mater. Chem. A ,2 0 2 3 , 11,1 7 3 4 –1741 | 1739Paper Journal of Materials Chemistry A
+Published on 14 December 2022. Downloaded by Peking University on 3/5/2024 11:30:04 AM. 
+View Article Online
+4. Conclusions
+Based on the electrochemical and mechanical property di ﬀer-
+ences between the reduction and oxidation of LiDFBOP, wedevised a gomphosis-like structure for a rigid-so coupling SEI
+layer. In such layers, a crack-containing initial SEI was formedby the reduction products of LiDFBOP-added electrolyte that
+was rich in LiF and su ﬃciently rigid to restrict dendrite growth.
+The LiDFBOP additive was then oxidized in the cracks of theinitial SEI layer to generate a high viscoelasticity, organic- andphosphate-rich wedge cover that could improve the mechanicalproperties of the interphase layer. This multifunctional SEIcould guarantee outstanding electrochemical performance forLIBs, with capacity retention improving from 50.2% to 96.7%,and resistance and leakage current drastically lowered. This
+study provides an approach to the design of functionalized SEI
+layers. Future research will focus on identifying electrochemicalactivity additives, understanding their lm-forming mecha-
+nisms, and realizing their e ﬃcacy-enhancing properties.
+Author contributions
+Peng Wang: conceptualization, formal analysis, methodology,
+writing –original dra . Shumin Wu: data curation, formal
+analysis, investigation, visualization. Jingni Li: formal analysis,investigation, visualization. Yulong Zhang: formal analysis,visualization, resources. Yu Zhang: investigation, methodology,resources. Xiaoling Cui: data curation, funding acquisition,supervision, writing –review & editing. Chunlei Li: funding
+acquisition, supervision. Dongni Zhao: supervision, validation.Shiyou Li: project administration, funding acquisition, writing –
+review & editing.
+Conﬂicts of interest
+There are no con icts to declare.
+Acknowledgements
+This work was supported by the Lanzhou Science and Tech-
+nology Program (2021-1-152), National Natural Science Foun-dation of China (No. 51962019), Gansu Provincial Departmentof Education: Industrial Support Program (2022CYZC-23),Gansu Provincial Department of Education: Innovation FundProject (2022A-029), and Incubation Program of Excellent
+Doctoral Dissertation-Lanzhou University of Technology.
+Notes and references
+1F .D u ﬀner, N. Kronemeyer, J. Tubke, J. Leker, M. Winter and
+R. Schmuch, Nat. Energy , 2021, 6, 123 –134.
+2 J. L. Li, J. Fleetwood, W. B. Hawley and W. Kays, Chem. Rev. ,
+2022, 122, 903 –956.
+3 Y. S. Tian, G. B. Zeng, A. Rutt, T. Shi, H. Kim, J. Y. Wang,
+J. Koettgen, Y. Z. Sun, B. Ouyang, T. N. Chen, Z. Y. Lun,Z. Q. Rong, K. Persson and G. Ceder, Chem. Rev. , 2021,
+121, 1623 –1669.4 H. C. Hao, T. Hutter, B. L. Boyce, J. Watt, P. C. Liu and
+D. Mitlin, Chem. Rev. , 2022, 122, 8053 –8125.
+5 U. S. Meda, L. B. Lal, M. Sushantha and P. Garg, J. Energy
+Storage , 2022, 47, 103564.
+6 C. Villevieille, Adv. Mater. Interfaces , 2022, 9, 2101865.
+7 J. D. Huang, J. D. Liu, J. He, M. G. Wu, S. A. Qi, H. P. Wang,
+F. Li and J. M. Ma, Angew. Chem., Int. Ed. , 2021, 60, 20717 –
+20722.
+8 F. Li, J. He, J. D. Liu, M. G. Wu, Y. Y. Hou, H. P. Wang,
+S. H. Qi, Q. H. Liu, J. W. Hu and J. M. Ma, Angew. Chem.,
+Int. Ed. , 2021, 60, 6600 –6608.
+9 C. Jayawardana, N. Rodrigo, B. Parimalam and B. L. Lucht,
+ACS Energy Lett. , 2021, 6, 3788 –3792.
+10 D. X. Liu, X. Qu, B. L. Zhang, J. J. Zhao, H. W. Xie and
+H. Y. Yin, ACS Sustainable Chem. Eng. , 2022, 10, 5739 –5747.
+11 R. Singhvi, R. Nagpal and B. Krishnamurthy, J. Electrochem.
+Soc., 2016, 163, A1214 –A1218.
+12 L. Anand and S. Narayan, J. Electrochem. Soc. , 2019, 166,
+A1092 –A1095.
+13 C. Senthil, S. G. Kim, S. S. Kim, M. G. Hahm and H. Y. Jung,
+Small , 2022, 18, 2200919.
+14 X. R. Liu, X. Deng, R. R. Liu, H. J. Yan, Y. G. Guo, D. Wang
+and L. J. Wan, ACS Appl. Mater. Interfaces
+, 2014, 6, 20317 –
+20323.
+15 Z. Luo, X. J. Qiu, C. Liu, S. Li, C. W. Wang, G. Q. Zou,
+H. S. Hou and X. B. Ji, Nano Energy , 2021, 79, 105507.
+16 C. Liao, eTransportation , 2020, 5, 100068.
+17 J. Tan, J. Matz, P. Dong, J. F. Shen and M. X. Ye, Adv. Energy
+Mater. , 2021, 11, 2100046.
+18 S. Tan, Z. Shadike, J. Z. Li, X. L. Wang, Y. Yang, R. Q. Lin,
+A. Cresce, J. T. Hu, A. Hunt, I. Waluyo, L. Ma, F. Monaco,P. Cloetens, J. Xiao, Y. J. Liu, X. Q. Yang, K. Xu andE. Y. Hu, Nat. Energy , 2022, 7, 484 –494.
+19 J. Pan, P. Zhao, N. N. Wang, F. Q. Huang and S. X. Dou,
+Energy Environ. Sci. , 2022, 15, 2753 –2775.
+20 J. Chen, X. L. Fan, Q. Li, H. B. Yang, M. R. Khoshi, Y. B. Xu,
+S. Hwang, L. Chen, X. Ji, C. Y. Yang, H. X. He, C. M. Wang,E. Garfunkel, D. Su, O. Borodin and C. S. Wang, Nat.
+Energy , 2020, 5, 386 –397.
+21 X. Ren, X. Zhang, Z. Shadike, L. Zou, H. Jia, X. Cao,
+M. H. Engelhard, B. E. Matthews, C. Wang, B. W. Arey,
+X.-Q. Yang, J. Liu, J.-G. Zhang and W. Xu, Adv. Mater. ,
+2020, 32, 2004898.
+22 S. L. Cao, X. He, L. L. Nie, J. W. Hu, M. L. Chen, Y. Han,
+K. L. Wang, K. Jiang and M. Zhou, Adv. Sci. , 2022, 9, 2201147.
+23 G. Y. Jiang, K. Y. Li, F. Yu, X. L. Li, J. Y. Mao, W. W. Jiang,
+F. G. Sun, B. Dai and Y. S. Li, Adv. Energy Mater. , 2021, 11,
+2003496.
+24 B. Liao, H. Y. Li, M. Q. Xu, L. D. Xing, Y. H. Liao, X. B. Ren,
+W. Z. Fan, L. Yu, K. Xu and W. S. Li, Adv. Energy Mater. , 2018,
+8, 1800802.
+25 H. Ma, D. Hwang, Y. J. Ahn, M. Y. Lee, S. Kim, Y. Lee,
+S. M. Lee, S. K. Kwak and N. S. Choi, ACS Appl. Mater.
+Interfaces , 2020, 12, 29365 –29375.
+26 Y. Gao, X. Q. Du, Z. Hou, X. Shen, Y. W. Mai, J. M. Tarascon
+and B. A. Zhang, Joule , 2021, 5, 1860 –1872.
+27 L. Li, H. Dai and C. Wang, Nano Sel. , 2021, 2,1 6–36.
+1740 |J. Mater. Chem. A ,2 0 2 3 , 11,1 7 3 4 –1741 This journal is © The Royal Society of Chemistry 2023Journal of Materials Chemistry A Paper
+Published on 14 December 2022. Downloaded by Peking University on 3/5/2024 11:30:04 AM. 
+View Article Online
+28 X. P. Han, X. Li, Y. M. Zhang, S. J. Zhang and J. Sun, Adv.
+Funct. Mater. , 2022, 32, 2111074.
+29 J. Zhang, D. W. Wang, W. Lv, S. W. Zhang, Q. H. Liang,
+D. Q. Zheng, F. Y. Kang and Q. H. Yang, Energy Environ.
+Sci., 2017, 10, 370 –376.
+30 Z. Cai, Y. Liu, J. Zhao, L. Li, Y. Zhang and J. Zhang, J. Power
+Sources , 2012, 202, 341 –346.
+31 X. Z. Zheng, G. H. Fang, Y. Pan, Q. H. Li and M. X. Wu, J.
+Power Sources , 2019, 439, 227081.
+32 F. Wu, N. Zhu, Y. Bai, Y. Li, Z. H. Wang, Q. Ni, H. L. Wang
+and C. Wu, Nano Energy , 2018, 51, 524 –532.
+33 D. C. Lin, Y. Y. Liu and Y. Cui, Nat. Nanotechnol. , 2017, 12,
+194–206.
+34 S. Y. Li, S. C. Zhang, S. Y. Chai, X. X. Zang, C. Cheng, F. Y. Ma,
+L. Zhang and Y. Y. Lu, Energy Storage Mater. , 2021, 42, 628 –
+635.
+35 T. Lu and Q. X. Chen, Acta Phys.-Chim. Sin. , 2018, 34, 503 –
+513.
+36 J. Wang, D. Zhao, Y. Cong, N. Zhang, P. Wang, X. Fu and
+X. Cui, ACS Appl. Mater. Interfaces , 2021, 13, 16939 –16951.
+37 J.-G. Han, I. Park, J. Cha, S. Park, S. Park, S. Myeong, W. Cho,
+S.-S. Kim, S. Y. Hong, J. Cho and N.-S. Choi,ChemElectroChem , 2017, 4,5 6–65.
+38 A. Sarkar, P. Shrotriya and I. C. Nlebedim, ACS Appl. Energy
+Mater. , 2022, 5, 3179 –3188.
+39 Z. Li, X. Huang, L. Kong, N. Qin, Z. Wang, L. Yin, Y. Li,
+Q. Gan, K. Liao, S. Gu, T. Zhang, H. Huang, L. Wang,G. Luo, X. Cheng and Z. Lu, Energy Storage Mater. , 2022,
+45,4 0–47.
+40 S. F. Schuster, T. Bach, E. Fleder, J. Müller, M. Brand, G. Sextl
+and A. Jossen, J. Energy Storage , 2015, 1,4 4–53.
+41 H. L. Andersen, L. Djuandhi, U. Mittal and N. Sharma,
+Adv.
+Energy Mater. , 2021, 11, 2102693.
+42 M. J. Frisch, G. W. Trucks, H. B. Schlegel, G. E. Scuseria,
+M. A. Robb, J. R. Cheeseman, G. Scalmani, V. Barone,G. A. Petersson, H. Nakatsuji, X. Li, M. Caricato,
+A. V. Marenich, J. Bloino, B. G. Janesko, R. Gomperts,
+B. Mennucci, H. P. Hratchian, J. V. Ortiz, A. F. Izmaylov,J. L. Sonnenberg, D. Williams-Young, F. Ding, F. Lipparini,F. Egidi, J. Goings, B. Peng, A. Petrone, T. Henderson,D. Ranasinghe, V. G. Zakrzewski, J. Gao, N. Rega,G. Zheng, W. Liang, M. Hada, M. Ehara, K. Toyota,R. Fukuda, J. Hasegawa, M. Ishida, T. Nakajima, Y. Honda,O. Kitao, H. Nakai, T. Vreven, K. Throssell, J. A.
+Montgomery Jr, J. E. Peralta, F. Ogliaro, M. J. Bearpark,
+J. J. Heyd, E. N. Brothers, K. N. Kudin, V. N. Staroverov,T. A. Keith, R. Kobayashi, J. Normand, K. Raghavachari,A. P. Rendell, J. C. Burant, S. S. Iyengar, J. Tomasi,M. Cossi, J. M. Millam, M. Klene, C. Adamo, R. Cammi,J. W. Ochterski, R. L. Martin, K. Morokuma, O. Farkas,J. B. Foresman and D. J. Fox, Gaussian 16 (Revision C 01) ,
+Gaussian Inc., Wallingford, CT, 2016.
+43 T. Lu and F. Chen, J. Comput. Chem. , 2012, 33, 580 –592.
+This journal is © The Royal Society of Chemistry 2023 J. Mater. Chem. A ,2 0 2 3 , 11,1 7 3 4 –1741 | 1741Paper Journal of Materials Chemistry A
+Published on 14 December 2022. Downloaded by Peking University on 3/5/2024 11:30:04 AM. 
+View Article Online

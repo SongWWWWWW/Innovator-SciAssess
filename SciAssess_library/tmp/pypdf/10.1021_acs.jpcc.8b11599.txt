@@ -1,0 +1,1040 @@
+Lithium Speciation in the LiPF 6/PC Electrolyte Studied by Two-
+Dimensional Heteronuclear Overhauser Enhancement and Pulse-
+Field Gradient Di ﬀusometry NMR
+Vikas Kumar,†,#R. Ravikanth Reddy,‡,#B. V. N. Phani Kumar,‡Chilukuri V. Avadhani,†
+Subramanian Ganapathy,§Narayanan Chandrakumar,∥and Swaminathan Sivaram *,⊥
+†Polymer Science and Engineering Division, CSIR National Chemical Laboratory, Pune 411008, India
+‡NMR, Inorganic & Physical Chemistry Laboratory, CSIR Central Leather Research Institute, Adyar, Chennai 600020, India
+§CAS in Crystallography & Biophysics, University of Madras, Chennai 600025, India
+∥MRI-MRS Centre and Department of Chemistry, Indian Institute of Technology Madras, Chennai 600036, Tamil Nadu, India
+⊥Indian Institute of Science Education and Research, Dr Homi Bhabha Road, Pune 411008, India
+*SSupporting Information
+ABSTRACT: Electrolytic dissociation of lithium hexa ﬂuor-
+ophosphate (LiPF 6) in the nonaqueous cyclic propylene
+carbonate (PC) has been investigated in the wide range ofconcentration (0.05 −3.5 M) by
+7Li solution-state nuclear
+magnetic resonance (NMR) spectroscopy. Two-dimensionalheteronuclear Overhauser enhancement spectroscopy NMRexperiments have not only enabled the cation solvation andion-pairing to be directly monitored but additionally evidenceanion−solvent interaction at higher concentrations (>1.2 M)
+of the PC electrolyte. Preliminary analysis of kinetic nOe datahas been made to determine site-dependent cross-relaxation rates for the spatial interaction of the solvent with the Li
++cation
+and the PF 6−anion. The concentration dependence of the7Li NMR self-di ﬀusion coe ﬃcient ( Dself), determined using very
+strong pulsed magnetic ﬁeld gradients ( ∼1700 Gauss/cm), depicts two breaks to mark the solvation and ion-pairing events in a
+distinct manner. This in turn has aided the determination of solvent coordination number and average sizes of solvated and ion-paired clusters. Our results indicate that in the contact ion pair (CIP)-dominated electrolyte (>2 M), lithium-ion mobilityacross the solvated and ion-paired environments appears to be inhibited which makes the spectral distinction of solvated andion-paired environments possible. The concentration dependence of the
+7Li NMR spectral and di ﬀusometry data is in striking
+correspondence with that of bulk conductivity measurements and point to the detrimental e ﬀect of CIP aggregates in impeding
+the ionic conductivity at high salt concentrations. These results have signi ﬁcance in understanding the structure and dynamics
+of lithium-ion solvates that are ubiquitous in the working environment of a lithium-ion battery.
+■INTRODUCTION
+Lithium-ion batteries (LIBs) are the most commonly used
+energy storage system for portable electronics and have
+attracted great interest in recent years, mainly because oftheir high-energy density, high open-circuit voltage, longcycling life, and low self-discharge rate.
+1,2A typical LIB
+consists of an anode and a cathode sandwiched to a separator
+membrane and ﬁlled with an electrolyte.3,4The most widely
+used electrolyte for LIBs is LiPF 6because of its high
+conductivity. The LiPF 6is dissolved in a nonaqueous
+carbonate solvent mixture, consisting of a cyclic carbonate,for example, ethylene carbonate (EC), and one or more linear
+carbonates, for example, diethyl carbonate or dimethyl
+carbonate (DMC). The organic carbonate solvents possesshigh dielectric constant which causes LiPF
+6to disassociate,
+thus enhancing the electrolytic conductivity of the system.However, the conductivities of this electrolyte solution areextremely low when compared to their conductivity in aqueous
+solutions.
+5Electrolytes using propylene carbonate (PC: 4-
+methyl-1,3-dioxolan-2-one) are also commonly used in LIBs.6,7
+PC, besides being liquid at room temperature, has high
+solubility for LiPF6. PC is especially suited for fundamental
+experimental studies because it provides access to a muchwider concentration of LiPF
+6than those a ﬀorded by other
+cyclic carbonate solvents.
+An understanding of the nature of interaction between the
+lithium salt and the organic carbonate solvent is of paramount
+importance. Li-ion complexation in nonaqueous carbonatesolvents has been examined by several techniques such asRaman,
+8−10vibrational,11infrared,9,12and molecular rotation
+Received: December 2, 2018
+Revised: February 23, 2019
+Published: March 22, 2019Article
+pubs.acs.org/JPCC Cite This: J. Phys. Chem. C 2019, 123, 9661 −9672
+© 2019 American Chemical Society 9661 DOI: 10.1021/acs.jpcc.8b11599
+J. Phys. Chem. C 2019, 123, 9661 −9672
+Downloaded via UNIV TOWN OF SHENZHEN on December 14, 2022 at 07:49:12 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+spectroscopies.13Nuclear magnetic resonance (NMR) spec-
+troscopy12,14−18has also been used to glean valuable atomic
+level insights from the observed changes in the chemical shiftsof
+13C and17O of the solvent molecule upon complexation
+with the lithium cation. Molecular dynamics simulations and
+density functional theory a sw e l la sq u a n t u mc h e m i c a l
+calculations have been employed to understand the nature ofthe interaction between the lithium cation and the carbonatesolvent. These studies not only complement the experimentalﬁndings but have enabled the determination of thermodynamic
+parameters associated with such an interaction.
+8,12,19−21By
+and large, all of the studies on neat and mixed electrolytesreported thus far are mostly solvent-focused and invariablystudied in the solvent-rich regime (<1.4 M). Although
+information on the nature of primary and secondary solvation
+and the determination of solvent coordination number areprovided, information about the anion −solvent interaction and
+ion-pairing is hard to discern if the studies are restricted to lowconcentrations of the electrolyte. It may be noted that for theion-pairing e ﬀects to show up in experimental measurements, it
+is preferable to extend the studies to the salt-rich electrolyteregime as the lithium-solvent coordination is by then completeand ion-pairing e ﬀects would begin to assume importance.
+Electrolyte concentrations in the range of 1.4 −3.0 M are
+ideally conducive for monitoring the ion-pairing e ﬀects.
+12In
+fact, as we show in the present study, cation −solvent, anion −
+solvent, and cation −anion interactions can be individually
+discerned when the study covers the very low- to very high-concentration range, namely, 0.05 −3.0 M. It may be noted that
+super-concentrated electrolytes have attracted much attentionbecause of low solvent volatility, enhanced oxidative stability,
+and increased carrier density which are bene ﬁcial for advanced
+lithium-ion battery applications.
+22Thus, from the viewpoint of
+their peculiar solution structure, providing an understanding ofthe physicochemical properties of highly concentrated electro-lytes is considered important. This has been the main drivingforce behind the present study to investigate the PC-based LIBelectrolyte at much higher concentrations.
+NMR spectroscopy is an e ﬀective molecular characterization
+tool which aids to probe the solvent, cation and anionenvironments in the electrolyte at the atomic level. NMRinspection of the solvent molecules is facilitated through theobservation of
+1H,13C, and17O nuclei, and in the solvent-
+dominated regime, the details of cation solvation can bedirectly inferred from these studies.14,17,18,21Similarly,7Li
+NMR provides a direct access to probe the lithium cation
+environments with a very high detection sensitivity because ofits high natural abundance (92.6%). Despite being quadrupolar(I= 3/2), a high signal resolution is also guaranteed in the
+observed NMR spectra because of its small quadrupolemoment ( Q=−40.1 mbarn)
+23and the complete averaging
+of the electric ﬁeld gradient tensor in the isotropic solution
+phase.7Li NMR is however limiting in that the lithium cations
+present in di ﬀerent environments cannot be distinguished
+directly in the NMR spectrum in a single measurement at a
+given electrolyte concentration. This is due to the extremelyrapid lithium exchange mobility which causes a lone chemicalshift averaged resonance to be observed at ambient temper-ature. Nevertheless, this limitation can be overcome bycarrying out
+7Li NMR experiments as a function of the
+electrolyte concentration, for which the lithium speciation andchanges in their population directly in ﬂuence the time-
+averaged NMR response. Many of the NMR parameters(chemical shift, spin-relaxation, and self-di ﬀusion) are in fact
+determined as a population-weighted average of the lithium
+species present.
+7Li NMR experiments designed to determine
+dynamic parameters are extremely valuable and, in particular,the determination of
+7Li self-di ﬀusion coe ﬃcients from pulse-
+ﬁeld gradient NMR experiments has assumed considerable
+signiﬁcance24−27as it provides lithium distinction on a longer
+time scale ( ∼100 ms). Quantitative aspects of lithium solvation
+and ion pairing are provided when7Li NMR di ﬀusion
+experiments are employed to probe the solvent-rich and thesalt-rich regimes more closely as we have done in the presentstudy.
+In the context of LIB electrolyte characterization in terms of
+the chemically distinct lithium species present, doubleresonance experiments involving
+7Li and an interacting
+heterospin o ﬀer new opportunities. For the lithium cation,
+both its short-range interaction with the solvent and the long-range interaction with the anion are spatially dependent and
+can be fully explored through nuclear Overhauser enhance-
+ment (nOe). Here, the incoherent transfer of magnetizationbetween NMR active spins, which are located in di ﬀerent
+chemical environments, is mediated through a spatially
+dependent interaction, which is modulated by the motional
+dynamics existing in the isotropic solution phase. In general,there is an apprehension that in the case of most quadrupolar
+nuclei, the development of nOe is likely quelled by the
+extremely rapid quadrupolar-driven relaxation. However, in thecase of lithium, heteronuclear Overhauser enhancements are
+favored for both
+6Li (I= 1) and7Li (I= 3/2) because of their
+much weaker quadrupole interactions and the relatively longrelaxation times.28−306Li is exceptional because of its very
+small quadrupole moment ( Q=−0.82 mbarn)23and the
+increased dipolar character, which conduce to achieving themaximum theoretical enhancement of 339% upon protonirradiation. In practice, an enhancement of about 220% has
+been reached and reported.
+307Li is better suited because of the
+increased sensitivity and the shorter measurement timesoﬀered in the NMR studies.
+7Li-based heteronuclear Over-
+hauser enhancement spectroscopy (HOESY) experiments can
+be readily conducted in a wider multinuclear context andfurther incorporated into the one-dimensional di ﬀerence nOe
+and the two-dimensional (2D) HOESY correlation plans. 2D
+HOESY is elegant as it provides a pictorial view of theinteractions being probed through cross-peaks that develop
+exclusively through nOe and reveled in a single contour plot.
+2D HOESY can be conducted in the direct detection mode orthe inverse detection mode.
+31,32For the LiPF 6/PC, enormous
+detection sensitivity is brought into the NMR measurements
+through the direct detection of7Li and19F and for their dipolar
+correlation with1H. Furthermore, di ﬀerent HOESY combina-
+tions are at once envisaged by exploiting magnetically active
+nuclei located in the cationic (Li+:7Li), anionic (PF 6−:31P,
+19F), and the organic solvent (PC:1H) pools. Thus, HOESY
+combinations such as (a)7Li−1H/1H−7Li, (b)
+19F−1H/31P−1H, and (c)7Li−19F are amenable in actual
+measurements for studying the cation −solvent (a), anion −
+solvent (b) and cation −anion (c) interactions at the molecular
+level in a site-resolved manner. Indeed, the application of
+HOESY o ﬀers new opportunities for incisive electrolyte
+characterization in LIB research, and this is well borne in thestudy of electrolytes containing ionic liquids.33,34
+The present study deals with7Li NMR studies of an
+electrolyte solution consisting of LiPF 6in nonaqueous cyclicThe Journal of Physical Chemistry C Article
+DOI: 10.1021/acs.jpcc.8b11599
+J. Phys. Chem. C 2019, 123, 9661 −96729662
+
+PC over the salt concentration range of 0.05 −3.5 M. Although
+the LiPF 6/PC electrolyte has been studied using various
+physiochemical techniques including NMR,8−14the present
+work di ﬀers from earlier studies in the following perspectives.
+At the outset,7Li NMR experiments have been undertaken to
+monitor the spectral response over a wider concentration rangeof 0.05 −3.5 M than done before. This has aided in observing
+the spectral line shape changes occurring at very high saltconcentrations (>1.8 M) and providing cation speciation byspectral decomposition. Moreover, cutting edge
+7Li NMR
+diﬀusometry using extremely strong magnetic ﬁeld gradients
+(∼1700 Gauss/cm) has been employed to observe disconti-
+nuities in the concentration dependence of7Li self-di ﬀusion
+data to portray the solvation and ion-pairing events in a clearmanner. Such measurements have also been taken up to aid
+the quantitative determination of solvent coordination number
+and the average ion-pair cluster size. Finally, an approach awayfrom conventional NMR has been taken to bring 2Dh e t e r o n u c l e a rO v e r h a u s e re nhancement spectroscopy
+(HOESY) as a powerful LIB electrolyte characterization tool.This is pursued to gather molecular insights and reveal thepresence of the cation −solvent, cation −anion and anion −
+solvent interactions in a site-resolved manner than ever donebefore on a conventional LIB electrolyte.
+■EXPERIMENTAL SECTION
+Materials. Lithium hexa ﬂuorophosphate (LiPF 6)w a s
+purchased from Sigma-Aldrich and was used as received.Commercial PC was obtained from Sigma-Aldrich and usedafter distillation. Electrolyte solutions of di ﬀerent concen-
+trations in the range 0.05 −3.5 M were prepared by dissolving
+LiPF
+6in the PC solvent (0.5 mL) under moisture-free inert
+environment in an argon- ﬁlled glovebox at 25 °C at a moisture
+and oxygen level less than 0.1 ppm. Homogeneous and clearsolutions were carefully transferred into 5 mm NMR tubes andwere immediately used for NMR measurements without anyexposure to ambient air by fastening the sample tubes with air-tight caps and Poly ﬂon sealing. The purity and stability of the
+electrolyte solution at all of the prepared concentrations wereascertained through
+31P NMR (Figure S1 in the Supporting
+Information ). A total of 30 samples were prepared for7Li
+spectral measurements, whereas for the self-di ﬀusion studies,
+13 samples were used. In both cases, the salt concentrationadequately covered the very low (0.05 M) to the very high (3.5M) range.
+7Li NMR and HOESY.7Li NMR spectra were acquired on a
+Bruker AVANCE III HD 400 MHz NMR spectrometer at theLarmor frequency of 155.506 MHz using a 5 mm multinuclearprobe head. Typically, 40 free induction decays wereaccumulated in the single pulse mode with a 30 °ﬂip angle
+pulse (4 μs) and a 1 s relaxation delay and Fourier-transformed
+with 1 Hz exponential line broadening. Other relevantacquisition parameters were: time domain data points = 32K and spectral width = 50 ppm. The NMR spectra wereacquired on all of the samples in quick succession underidentical spectrometer conditions with optimally adjusted
+room-temperature shim settings.
+2D HOESY experiments were performed interchangeably on
+the JEOL ECA 500 MHz (
+7Li−1H,7Li−19F and31P−1H) and
+Bruker AVANCE III HD 400 MHz (7Li−1H,19F−1H)
+spectrometers equipped with a BBFO probe (Bruker). Therespective resonance frequencies were (JEOL ECA 500 MHz)500.15 (
+1H), 470.65 (19F), 202.46 (31P), and 194.38 (7Li)MHz and (Bruker 400 MHz) 400.23 (1H) and 376.59 (19F)
+MHz. The corresponding π/2 pulses were typically (JEOL
+ECA 500 MHz) 13, 13.15, 9.8, and 12 μs and (Bruker 400
+MHz) 12.8 and 13.2 μs. The relevant 2D acquisition and
+processing parameters are given in the corresponding ﬁgure
+captions. The chemical shifts were referenced externally toTMS (
+1H), 1 M LiCl (7Li), 85% H3PO4(31P) and tri ﬂuoro
+toluene (19F). NMR data were processed using Bruker
+TopSpin 3.5 and JEOL Delta 5.0 softwares. The7Li NMR
+spectra at the very high salt concentrations were iterativelyﬁtted to a mixed Gaussian/Lorentzian line shape using the
+software DMFIT.35
+7Li NMR Di ﬀusometry.7Li Di ﬀusion experiments were
+performed at the Larmor frequency of 194.38 MHz on aBruker AVANCE-III NMR spectrometer at the Indian
+Institute of Science (IISc), Ba ngalore, using specialized
+pulse- ﬁeld gradient hardware and equipped with a water-
+cooled broadband di ﬀusion probe (Di ﬀ-BB) to handle a
+maximum gradient strength of ∼1700 Gauss/cm. The
+calibration of the PFG strength was carried out using H
+2O
+for which the1H NMR self-di ﬀusion coe ﬃcient (at 25 °C) is
+reported to be 2.23 ×10−9m2s−1.36In the present work, the
+experimentally measured di ﬀusion coe ﬃcients span 2 orders of
+magnitude (2 ×10−10to 0.02 ×10−10m2s−1) over the salt
+concentration range of 0.1 −3.0 M (vide infra). Hence, the use
+of a very strong magnetic ﬁeld gradient and the optimization of
+gradient duration and di ﬀusion period were warranted in order
+to capture the full spin-echo decay. The self-di ﬀusion data were
+acquired using a stimulated echo ( “diﬀste”) sequence instead
+of the conventional spin-echo sequence. This alleviated theissue of signal loss due to T
+2relaxation during the di ﬀusion
+period and the signal evolution is dictated by the T1relaxation
+associated with the longitudinal magnetization.37For the
+diﬀusion coe ﬃcient measurement, 16 −40 gradient strengths
+(g) ranging from 5 to 95% of maximum gradient strength were
+used and the gradient duration time ( δ) and the di ﬀusion delay
+(Δ) were optimally chosen as 1/5 and 20/50 ms, respectively,
+for the maximum ﬁeld gradient strengths of ∼1700 Gauss/cm.
+By this way, we could achieve a signal attenuation of about 1/20 at the highest value of the ﬁeld gradient used over that of
+gradient-free signal for a reliable di ﬀusion measurement within
+2% error. A relaxation delay in the range 3 −7.5 s was used
+depending on the electrolyte concentration. The
+7Li spin-echo
+decay data were analyzed using the Stejskal −Tanner
+equation.37
+IIekD
+0=−
+where I0is the peak intensity in the absence of gradient pulses
+and the parameter k=(γδg)2(Δ−δ/3), where γis the
+magnetogyric ratio and Dis the translational self-di ﬀusion
+coeﬃcient. The di ﬀusion measurements were carried out at
+25.5 °C with precise temperature control using the Bruker
+variable-temperature controller.7Li NMR self-di ﬀusion data
+were analyzed and ﬁtted using Origin 9 graphic and analysis
+package.
+The ionic conductivity measurements were carried out on a
+Biologic SP300 electrochemical system at 25 °C.
+■RESULTS AND DISCUSSION
+7Li NMR Spectra. Figure 1 shows the7Li-NMR spectra of
+LiPF 6at a few selected salt concentrations in nonaqueous PC
+solvent. All of the7Li NMR spectra were recorded over theThe Journal of Physical Chemistry C Article
+DOI: 10.1021/acs.jpcc.8b11599
+J. Phys. Chem. C 2019, 123, 9661 −96729663
+
+entire concentration range (0.05 −3.5 M), and these are
+presented as a stack plot and shown in Figure S2A . A dominant
+signal with noticeable up ﬁeld shift of the resonance with
+increasing concentration is noticed. As seen, the7Li NMR
+spectra are characterized by a single resonance which remainssharp and symmetric down to 1.2 M but becomes broad andslightly asymmetric at higher concentrations. Electrolyteconcentrations in the range of 0.1 −1.2 M typically correspond
+to the solvent-rich regime in which progressive solvationaround the Li
++sites occurs to completion with a coordination
+number of 4 (vide infra). At low salt concentrations (<1.2 M),the solvent molecules far outweigh the lithium ions present innumber and thus all of the dissociated lithium is consumed inthe solvation shell. Further, the exchange of the PC solventbetween the Li
++bound and free sites occurs on the picosecond
+timescale at room temperature as determined by coherent 2Dinfrared spectroscopy.38For a dynamically averaged cation
+environment, the resultant7Li spectrum is a single exchange
+narrowed Lorentzian line having a width of 3 Hz and theobserved chemical shifts are determined by the populationweighted average of the free and solvent-bound lithiumenvironments which exist. Solvent domination at 1.2 M andbelow also implies that the Li
++and PF 6−ions are solvent-
+separated, and the spatial interaction for Li+is stronger with
+the solvent than with the anion. Thus, in the solvent-richregime (<1.2 M), the solvent-separated ion pairs (SSIPs)(Li
++−(solvent)n−PF6−) are the dominant species. This is well
+borne from independent7Li−1H and7Li−19F 2D HOESY
+experiments which are presented and discussed in the nextsection.
+Increased line broadening and marked asymmetry of the
+spectral line shape can be especially noticed at high saltconcentrations (>1.8 M) ( Figure S2A ). Asymmetric line shape
+characteristics due to quadrupole e ﬀects can be ruled out as the
+7Li quadrupole moment is rather small and the electric ﬁeld
+gradient tensor is completely averaged in the solution state and
+the line is expected to be narrow and its width determined bythe spin −spin relaxation rate. Because optimum shim
+conditions were maintained throughout the course of datacollection on all of the samples, the observed line shapechanges are not attributable to magnetic ﬁeld inhomogeneity
+across the sample volume. These suggest the presence of a
+second lithium species which are in slow exchange with thelithium species already present. Thus, the observed signal lineshape is considered to be governed by the two di ﬀerent lithium
+species present and their relative population in the salt-richelectrolyte. A deconvolution of the
+7Li spectra in the
+concentration range 1.8 −3.5 M shows that two componentsbest ﬁtt h eo b s e r v e dl i n es h a p ew i t hd i ﬀerent relative
+intensities ( Figure S2B ). Independent7Li spin −lattice and
+spin−spin relaxation time ( T1andT2) measurements of a 3 M
+electrolyte solution ( Figure S3 ) reveal a biexponential
+relaxation behavior for the total integrated signal intensityand additionally support the above interpretation.
+Two-Dimensional HOESY. Cation −Solvent Interaction
+through
+7Li−1H HOESY. The 2D7Li−1H HOESY spectra of
+the LiPF6/PC electrolyte taken at selected concentrations (0.2,
+1.0, and 2 M) using 1 s mixing time ( τm) are shown in Figure
+2. The corresponding 1D spectra are also shown alongside the
+2D contour plots. The 2D HOESY spectra clearly depict
+strong cation −solvent interaction at all of the above
+concentrations, and it can be further seen that the pairwise
+7Li−1H dipolar correlations are well resolved in the 2D spectra.
+For the 2 M sample, all of the7Li−1H dipolar correlations
+appear with the highest cross-peak intensities in the HOESYspectrum. The increase in cross-peak intensities with increasingsalt concentration is attributable to increasing number of
+7Li−1H spin pairs contributing to the observed spectral
+intensity. Site-dependent Overhauser enhancements for the
+7Li−1H spin pair interaction are hard to discern from the 2D
+contour spectra. However, independent 2D HOESY experi-
+ments carried out at di ﬀerent mixing times ( τm) show that the
+nOe build-up occurs at di ﬀerent rates for the di ﬀerent proton
+sites of PC. A kinetic analysis of the nOe build-up at the fourdiﬀerent proton sites has enabled us to determine their relative
+cross-relaxation rates and assess their relative spatial proximityto the Li
++cation (vide infra).
+Anion−Solvent Interaction through19F−1H/31P−1H
+HOESY. The anion −solvent interaction can be monitored
+through19F−1H and31P−1H 2D HOESY experiments as the
+nuclei of interest, which provide the spatially dependentdipolar correlation, are located in the PF
+6−anion (19F,31P) and
+the PC solvent (1H).19F−1H and31P−1H 2D HOESY spectra,
+acquired for the 1.0 and 2.0 M electrolyte samples with amixing time of 1 s, are shown in Figures 3 andS4, respectively.
+The corresponding 1D spectra are shown along with the 2Dcontour plots. It is noticed that for electrolyte samples at lowerconcentrations (<1 M), no
+19F−1HH O E S Yc r o s s - p e a k
+development occurs as judged by 2D spectra taken with 1 s
+Figure 1.7Li-NMR spectra of LiPF 6in PC at selected salt
+concentrations in the range 0.2 −3.5 M.
+Figure 2.7Li−1H HOESY contour plot of the LiPF 6/PC electrolyte at
+25°C. (A) 0.2, (B) 1, and (C) 2 M at τm= 1 s. Sixteen transients with
+a recycle delay of 1.5 s were coadded in each of the 128 experiments
+in the t1domain with increments of 345 μs using a 25/15 ppm
+acquisition spectral width. The 8192 ×4096 data matrix was
+processed in the magnitude mode using exponential window function
+in both F2and F1dimensions. The7Li and1H NMR spectra along
+with the proton signal assignments are shown along the orthogonal
+axes.The Journal of Physical Chemistry C Article
+DOI: 10.1021/acs.jpcc.8b11599
+J. Phys. Chem. C 2019, 123, 9661 −96729664
+
+mixing time. On the other hand, cross-peaks develop in the
+19F−1H 2D HOESY spectra at 1 M and these are more
+strongly emphasized when the electrolyte concentration is
+increased to 2 M ( Figure 3 B). Our HOESY results clearly
+show that spatially dependent anion −solvent interactions
+manifest at 1 M and become more prominent at 2 M ( Figure
+3B). The19F−1H HOESY observations are also duplicated in
+the complementary31P−1H HOESY spectra to lend further
+support ( Figure S4 ). The dipolar-based correlations we
+provide through HOESY for the LiPF 6/PC electrolyte may
+be compared to other approaches, such as Raman spectros-copy8−10and theoretical calculations.8−10,19−21For the LIB
+electrolyte characterization in terms of anion −solvent inter-
+actions, the HOESY approach may be considered to be elegantand e ﬀective. Our ﬁnding that anion −solvent interactions
+prevail in LiPF
+6/PC is well supported by the recent density
+functional theory (DFT) study on the LiPF 6/EC electrolyte.39
+Further insights are provided from a mixing time dependencestudy of the nOe build-up, which aids the determination of thecross-relaxation parameters for the site-dependent anion −
+proton interactions. These are discussed in the followingsection.
+Cation −Anion Interaction through
+7Li−19F HOESY. 2D
+HOESY results pertaining to7Li−19F, which aid in probing the
+cation−anion interaction, are presented in Figure 4 A,B for low
+(0.2 M) and high concentrations (2 M), respectively, at amixing time of 1 s. The HOESY results show that althoughcation−solvent interactions dominate at early concentrations
+(Figure 2 A) and proceed further to higher concentrations
+(Figure 2 B,C), the cation −anion interaction, which is
+implicated in the formation of contact ion pairs (CIPs),begins to assume importance only at a concentration of 2 M(Figure 4 B). This is evident from the absence of any
+7Li−19F
+cross-peaks at 0.2 and 1.0 M ( Figure 4 A) even at the long
+mixing time of 1 s and the detection of strong cross-peaks at 2M(Figure 4 B) for the same mixing time. Thus, it is observed
+that for the LiPF
+6/PC electrolyte, CIP becomes the dominant
+species only at a high electrolyte concentration of 2 M andabove, whereas at 1 M, which is typically used in LIBs, CIPaccumulation is far too less to outweigh the solvated cations.Our observations are consistent with the earlier ﬁndings
+6,12,16
+that for the cyclic carbonate, CIP is favored only at high salt
+concentrations. From7Li NMR results of the LiPF 6/PC
+electrolyte, we discern that the lithium cation speciation intothe SSIP and CIP types occurs in such a way that theirdominance prevails in well-demarcated regions of electrolyteconcentrations, namely, (0.1 −1M )a n d( 2 . 0 −3.0 M),
+respectively. We thus reckon from out HOESY studies thatCIP formation is quite signi ﬁcant at higher salt concentrations
+of 1.8 M and above which is further supported by our
+7Li
+NMR di ﬀusion studies (vide infra). From the point of view of
+the conventionally used electrolyte concentration of 1 M inLIBs, the CIP accumulation at lower concentrations is far tooless to inhibit the lithium-ion mobility in the electrolyte solventin any regressive manner.
+It is clear from the aforementioned discussion that the
+dissociation of LiPF
+6in PC initially favors Li+ions which are
+solvated and are separated from the PF 6−counterions. It is
+now known that in cyclic carbonates, solvation is readilyfavored because of the Li ion binding to the carbonyl sites ofthe solvent molecules and, thus, represents the ﬁrst event in
+lithium speciation.
+17To what limits of salt concentration the
+solvation would proceed to completion depends on the natureand geometrical details of the ion −solvent interaction.
+However, because of the similarity of molecular structureand geometry in most of the cyclic carbonates, the choice ofaround 1 M seems su ﬃcient to ensure that the competing
+eﬀects of contact ion formation are minimized and the
+electrolyte performance under ideal battery conditions is notunduly compromised.
+In the present study of the LiPF
+6/PC electrolyte, the7Li
+NMR spectroscopic distinction of the SSIP and CIP
+environments directly from the observed spectra at very
+electrolyte concentrations (2.5 −3.5 M) is somewhat surprising
+because these two lithium environments in a homogeneouselectrolyte solution are expected to exist in a chemicallyexchanging dynamic equilibrium. In such a situation, theindividual distinction of the lithium cation in SSIP and CIPenvironments would be precluded in the NMR experiment
+Figure 3.19F−1H HOESY contour plot of the LiPF6/PC electrolyte
+at 25 °C. (A) 1 M, τm= 1 s; (B) 2 M, τm= 1 s. Sixteen transients with
+a recycle delay of 5 s were coadded in each of the 128 experiments in
+the t1domain with increments of 100 μs using a 50/25 ppm
+acquisition spectral width. The 8192 ×4096 data matrix was
+processed in the magnitude mode using exponential window functionin both F
+2and F1dimensions. The19F and1H NMR spectra along
+with the proton signal assignments are shown along the orthogonal
+axes. The ﬂuorine appears as a doublet because of scalar coupling to
+31P(JF−P= 710 Hz).
+Figure 4.7Li−19F HOESY contour plot of the LiPF6/PC electrolyte
+at 25 °C. (A) 0.2 & 1 M, τm= 1 s; (B) 2 M, τm= 1 s. Sixteen
+transients with a recycle delay of 1.5 s were coadded in each of the
+128 experiments in the t1domain with increments of 15 μs using a
+25/128 ppm acquisition spectral width. The 8192 ×4096 data matrix
+was processed in the magnitude mode using exponential window
+function in both F2and F1dimensions. The ﬂuorine appears as a
+doublet along the indirect dimension because of scalar coupling to31P
+(JF−P= 710 Hz).The Journal of Physical Chemistry C Article
+DOI: 10.1021/acs.jpcc.8b11599
+J. Phys. Chem. C 2019, 123, 9661 −96729665
+
+because of rapid chemical exchange occurring in the fast
+exchange limit, namely, τexch≪|δSSIP−δCIP|where δSSIPand
+δCIPdenote the7Li chemical shifts associated with the SSIP
+and the CIP species, respectively, and expressed in hertz.However, the observed spectral line shapes and the changes
+which ensue with increasing electrolyte concentration are
+contrary to this view. Clearly, either the dynamic exchange ofLi
++between solvated and ion-paired sites is slow on the NMR
+time scale ( k< 15) or the Li+exchange is inhibited due to Li
+immobilization in CIPs when these species are not monomericin nature but rather exist as clusters or aggregates. Theobserved asymmetric line shapes in the
+7Li spectra at early
+concentrations (>1.8 M) and a distinct break in the7Li NMR
+diﬀusion data (vide infra) are in favor of discounting CIP
+species which are entirely monomers in the solution. The
+NMR observations suggest that a signi ﬁcant population CIP
+aggregates exist in the electrolyte solution in the salt-richregime of 2.0 −3.0 M. The 2D HOESY connectivities
+established in the LiPF
+6/PC electrolyte are presented in
+Table 1 .
+Transient nOe and Kinetic Analysis. We have monitored
+and analyzed the Overhauser enhancement build-up in the
+7Li−1H and19F−1H HOESY experiments to glean insights into
+the speci ﬁcs of the interaction that the PC solvent has with Li+
+cations and PF 6−anions. This was achieved by observing7Li or
+19F directly and repeating the 2D experiment with di ﬀerent
+mixing times for the 2 M LiPF 6/PC electrolyte. In each
+HOESY experiment, the use of nonselective pulses to obtainselective nOes entails the resolution of dipolar correlations atthe intersection of the chemical shifts of the two interactingnuclei, namely,
+7Li or19F, and1H. This allows us to measure
+the complete set of nOe build-up curves40,41for the four
+protons of the PC molecule from the observed cross-peakintensities. A stack plot of the signal build-up in the
+7Li−1H
+HOESY experiment as a function of the mixing time is showninFigure S5 .Figure 5 shows the complete transient
+Overhauser response for the
+7Li−1H (A) and19F−1H (B)
+interactions, which were determined at the four di ﬀerent
+proton sites from the two independent sets of 2D experiments.The mixing time dependence of the cross-peak intensitiesshows that cation −solvent and anion −solvent interactions are
+felt on all of the protons of the PC with slightly di ﬀerent nOe
+build-up rates. These transient nOe data lend themselves to
+kinetic analysis as described below.
+Heteronuclear Overhauser enhancement occurs due to the
+spatially dependent dipolar interaction between the observed(
+7Li,19F) and the perturbed (1H) spins, and their time
+dependence imparted by the motional dynamics in the solutionphase. For the transient nOe experiment involving
+1H and19F
+spins, the build-up curves can be analyzed using Solomon30,40rate equations, originally derived for a coupled spin 1/2 pair
+and solved for given initial conditions. For the transient nOeexperiment involving
+1H and7Li (I= 3/2) spins, however, spin
+quantum number dependencie sw o u l da p p l y .A d d i t i o n a l
+interplay from1H−1H cross-relaxation e ﬀects and exchange
+eﬀects, such as that due to solvation dynamics, complicates the
+kinetic analysis of the transient nOe data, and these must beconsidered in the analysis of the complete build-up curves.Because of the above complications, we have refrained fromusing the two-spin Solomon model to ﬁt the complete build-up
+curves. Instead, we have analyzed the kinetic data in the initialnOe build-up region for which a linear rate approximation(σ
+SIτm≪1) holds30and the following equation is derived for
+the initial rate of nOe build-up, viz.
+SS
+SI
+S()me q
+eqeq
+eqSI m SIR
+mτ
+στ στ−
+==
+(1)
+Here, S(τm) is the observed Smagnetization at the mixing time
+τm, its equilibrium value being Seq,w h e r e a s Ieqis the
+equilibrium Ispin magnetization. Equation 1 shows that in
+the initial rate approximation, the relative signal enhancement
+is proportional to the cross-relaxation rate and therefore σSI
+can be determined if the other parameters in eq 1 are known.
+However, our interest lies in comparing the relative cross-relaxation rates ( σ
+SIR) for7Li−1H pair interactions at each of the
+four proton sites of the solvent and similarly for19F−1H pair
+interactions. In our analysis, the relative magnitudes of theTable 1. 2D HOESY Connectivity Established in the LiPF6/
+PC Electrolytea
+concentration (M)7Li−1H7Li−19F19F−1H31P−1H
+0.2 xx
+1.0 xx xx1.8 xx xx xx xx2.0 xx xx xx xx3x x x x x x x x
+aThe HOESY connectivity established is indicated against the
+diﬀerent experiments (xx).
+Figure 5. Variation of the cross-peak intensities for the di ﬀerent
+protons of PC in LiPF 6/PC (2.0 M) determined in the (A)7Li−1H
+and (B)19F−1H HOESY experiments against the mixing time. Insets
+depict the linear ﬁts of HOE intensities for di ﬀerent protons of PC.The Journal of Physical Chemistry C Article
+DOI: 10.1021/acs.jpcc.8b11599
+J. Phys. Chem. C 2019, 123, 9661 −96729666
+
+cross-relaxation parameter are directly determined from the
+slope of the straight line graph and the σSIRvalues so
+determined permit interpretation of the kinetic HOESY
+results.
+We have accordingly carried out a linear regression analysis
+of the7Li−1H and19F−1H kinetic nOe data using eq 1, and
+these are shown in Figure 5 as insets above the mixing time
+build-up curves. The straight lines denote the least-squares ﬁt
+to the kinetic nOe data determined for each proton of PC from
+the7Li−1H(Figure 5 A) and19F−1H(Figure 5 B) 2D HOESY
+experiments. The cross-relaxation parameters extracted from
+our analysis are summarized in Table 2 .
+The results of our kinetic nOe analysis show that the relative
+cross-relaxation rates determined wrt the di ﬀerent protons are
+markedly di ﬀerent, and evidences site-dependent spatial
+interaction which varies across the four proton sites. This isrevealed from the individual value of σ
+LiHRassociated with each
+proton ’s interaction with the lithium cation. From the cross-
+relaxation rates determined for the7Li−1H interaction, we
+ascertain that the interaction of the solvent with lithium cationis stronger at the H
+cand Hdsites than at the Haand Hbsites
+(Table 2 ).
+The results in Table 2 show further that cation −solvent and
+anion−solvent interactions are distinctly demarcated, as seen
+from the values for σLiHRand σFHRwhich show essentially an
+order of magnitude di ﬀerence in the relative cross-relaxation
+rates of the two data sets. The changes in the slope can indeedbe readily noticed in the linear plots of Figure 5 as well. In the
+case of 2 M LiPF
+6/PC electrolyte, we have already inferred
+from 2D HOESY spectra that both cation −solvent and anion −
+solvent interactions coexist. The relative cross-relaxation rateratios inferred for
+7Li and19F when divided by γ7Li/γ19F(i.e.,
+0.413) allows us to infer the structure-dependent contributionto the ratio of cross-relaxation rates. Given that the ratio ofexperimental
+7Li and19F relative cross-relaxation rates is in therange 6.6 −12.7, determined from the results of the kinetic nOe
+analysis provided in Table 2 , this implies 15- to 30-fold
+stronger cation −solvent interactions, as compared to the
+corresponding anion −solvent interactions. This corresponds to
+1.57-fold to 1.78-fold shorter distances of cation −solvent
+interactions compared to anion −solvent interactions, on the
+rotational model of relaxation. Thus, the cross-relaxation
+parameters determined from the kinetic analysis clearly showthat the cation −solvent interaction occurs on a stronger
+footing and, by comparison, the anion −solvent interaction is
+weaker.
+It may be remarked that to a ﬁrst order, the relative cross-
+relaxation rates determined from the kinetic HOESY analysesare qualitatively interpretable as a re ﬂection of the average
+heteronuclear proximity, thus serving to assess the cation −
+solvent and the anion −solvent interactions in a site-speci ﬁc
+manner and hence to know if solvation occurs preferentially atcertain atomic sites. Further quantitative interpretation of thecross-relaxation rate in terms of internuclear distances ishowever not straightforward because the relevant dipolarinteraction is intermolecular in nature and the combined
+eﬀects of rotational and translational motions impart complex
+time dependence. Theoretical descriptions
+43−45of intermo-
+lecular nOe have shown that the spectral density function is nolonger Lorentzian and the deduction of intermolecular distanceinformation from the observed cross-relaxation rate is rendereddiﬃcult owing to the characteristic r
+−ndependence, nvarying
+between 1 and 6 depending on the NMR frequency of thenuclei and their dynamics. Further interpretation of the cross-relaxation rates in terms of internuclear distances would be
+aided by molecular dynamics simulations and adaptation of
+motional models which provide a comprehensive descriptionof the complex rotational and translational dynamics in the LIBelectrolyte.
+42,46,47
+7Li NMR Di ﬀusometry. We additionally provide lithium
+cation speciation in the LiPF 6/PC electrolyte through
+independent dynamic7Li NMR measurements based on7Li
+self-di ﬀusion coe ﬃcient ( Dself). Variable-concentration Dself
+data depict distinct pro ﬁles for the spin-echo decay because
+of their respective translational cation mobilities. It is notedthat all of the observed spin-echo decays in the investigated Liconcentration range (0.1 −3 M) exhibited single exponential
+behaviors, indicating fast exchange of Li between SSIP and CIPpool environments ( Figure S6 ). However,
+7Li−1H 2D HOESY
+data for 3 M at mixing times 0.1 and 1 s reveal the presence of
+two Li species which are better resolved at higher magnetic
+ﬁeld ( Figure S7 ). This clearly shows the presence of two
+distinct cation species which are in slow exchange and isfurther evidenced by
+7LiT2decay exhibiting biexponential
+characteristic ( Figure S3B ). The distinction is very clear in the
+T2decay plot than in the T1plot, and this can be ascribed to
+the fact that although the former additionally involves spectraldensity at zero frequency when compared to latter, causingslow motions to bear the observation. We notice that the spin-echo decay in di ﬀusion data clearly exhibit a single exponential
+behavior at all concentrations up to 3 M, as shown in Figure
+S6. Considering that we have used di ﬀusion times in the range
+of 20−50 ms in the present studies, any exchange occurring on
+a time scale which is shorter than this period would not revealany biexponential decay attributable to the translationmobilities of two distinct cation species. On the other hand,although the cation exchange occurs on the shorter time scaleof the di ﬀusion experiment, the two species may be consideredTable 2. Relative Cross-Relaxation Parameters for Cation −
+Solvent and Anion −Solvent Interactions in the LiPF 6/PC
+Electrolyte (2 M, 25 °C) from 2D HOESY Data Linear
+Analysesa
+slope from linear ﬁt(S)
+(10−2s−1) σSIR(10−2s−1)
+proton site7Li−1H19F−1H7Li−1H19F−1H T1H(s)b
+Ha 16.777 1.322 5.592c0.441c0.691
+(1.106) (0.049) (0.008)
+Hb 5.865 0.780 5.865 0.780 1.270
+(0.140) (0.051) (0.007)
+Hd 7.069 1.074 7.069 1.074 0.762
+(0.252) (0.136) (0.007)
+Hc 7.268 1.032 7.286 1.032 0.752
+(0.203) (0.076) (0.001)
+T1Li(s) 0.661 (0.002)
+T1F(s) 1.612 (0.002)
+aDetermined from linear regression analysis of normalized cross-peak
+intensities [{ S(τm)−Seq}/Seq] of 2D HOESY spectra recorded at
+diﬀerent mixing times and analyzed using eq 1 (vide text).bSpin−
+lattice relaxation times determined from inversion recovery experi-
+ments ( Figure S8 ). Values in parentheses denote standard error
+estimates.cThese values have been scaled by a factor of (1/3) wrt the
+corresponding slopes, in order to account for the three protons of the
+methyl group.The Journal of Physical Chemistry C Article
+DOI: 10.1021/acs.jpcc.8b11599
+J. Phys. Chem. C 2019, 123, 9661 −96729667
+
+to be long lived in the relaxation window and hence
+distinguished. The7Li NMR determined self-di ﬀusion ( Dself)
+as a function of variable concentration for the binary mixtureLiPF
+6/PC as a function of [LiPF 6] is depicted in Figure 6 A.
+The numerical values of the di ﬀusion coe ﬃcients determined
+from the analysis of spin-echo decays are presented in Table 3 .
+The plot shows a variation which can be distinctlycharacterized by Li ion in two distinct environments withdiﬀerent translational degrees of freedom. From the plot of
+D
+selfversus concentration ( Figure 6 A), two distinct breaks are
+apparent at 0.37 and 1.20 M and are attributable to onset ofSSIP and CIP species, respectively. A plateau in D
+selfis noted
+below a critical concentration of 0.37 M and is attributable tothe translational mobility of both free Li as well as partiallysolvated Li species as we may assume that these species share a
+common di ﬀusivity. However, changes in D
+selfabove 0.37 M
+are prominent, and these signal the onset of solvated Li speciesand the observed variation of D
+selfin the 0.37 −1.2 M region is
+fully governed by the lithium-solvent coordination in adynamically exchanging environment. A much greaterretardation to lithium translational mobility is observedbeyond 1.2 M and can be ascribed to the formation ofcontact −ion pair species. Overall, the distinctly di ﬀerent slopes
+that we have observed in the
+7Li self-di ﬀusion plot over the
+entire concentration range of 0.1 −3 M are in excellent accord
+with our7Li spectral line shape observations and the 2D
+heteronuclear7Li−1H and7Li−19F 2D HOESY results ( Figures
+2and4).
+It may be noted that in the solvent-rich regime (0.1 −1.2 M),
+the Li ion is in fast exchange between its free/PC-solvated andthe smaller population of CIP environments so that theobserved self-di ﬀusion is considered as a weighted average on
+the experimental NMR time scales (di ﬀusion time ≈20 ms).
+Such an adaptation for the NMR determined self-di ﬀusion is
+reasonable in the framework of two-site exchange model asreported elsewhere.
+48,49As we have noted earlier, this is also
+reﬂected in the7Li spectra which are exchange narrowed to a
+single Li resonance in the concentration range 0.1 −1.8 M due
+to dynamic exchange of Li ion between free/solvated and CIPenvironments. The observed di ﬀusion data can therefore be
+analyzed using the equation
+DD p D pobs f f bb=+ (2)
+where DfandDbrepresent di ﬀusion coe ﬃcients corresponding
+to Li in SSIP and CIP environments, respectively. Here, pfand
+pbdenote the free and bound fraction of Li, respectively, so
+that pf+pb=1 .
+By inserting the values of pf=cf/ctandpb=cb/ct, the eq 2
+can be reframed as
+D D cc Dcc D D Dcc (/) (/) ( )/obs f f t b b t b f b f t =+ = + −
+(3)
+Here, cfand cbare the free and bound concentrations of Li+
+species, respectively, whereas ct(=cf+cb) is the total Li-ion
+concentration. Alternatively, cfdenotes the critical onset
+concentration for SSIP for mation. A linear plot of Dobs
+(above the in ﬂection point or critical solvation concentration,
+where both SSIP and CIP species are present) versus 1/ ct
+yields the intercept Db, whereas the slope yields the product of
+cfand ( Df−Db). The hydrodynamic radius ( RH) can be
+Figure 6. (A)7Li self-di ﬀusion coe ﬃcient determined for the LiPF6/
+PC electrolyte over the concentration range 0.1 −3 M. The symbols
+denote the experimentally determined values, and the straight lines
+are drawn to show the two well-demarcated regions of7Li self-
+diﬀusion behavior with distinct breaks at 0.37 and 1.2 M.7Li self-
+diﬀusion data are also compared with conductivity data in the similar
+Li concentration range. (B)7Li self-di ﬀusion data plotted against 1/
+[LiPF 6] in the range 0.1 −1.2 M showing two distinct regions
+indicated by the straight lines and the break observed at 0.37 M.
+Linear ﬁt of the di ﬀusion data in the concentration range 0.1 −1.2 M
+using eq 3 is shown in the inset graph.Table 3.7Li NMR Self-Di ﬀusion Coe ﬃcients ( Dself) and
+Conductivity Data of LiPF 6/PC at Di ﬀerent
+Concentrationsa
+concentration
+(M) Dself/10−10m2s−1concentration
+(M)conductivity
+(S/m)
+0.1 2.0825 (0.0046) 0.2 0.00241
+0.15 2.05 (0.0025) 0.4 0.0040.35 2.0860 (0.0040) 0.6 0.005210.5 1.9070 (0.0032) 0.8 0.005880.6 1.6135 (0.0015) 1 0.006670.7 1.4874 (0.0022) 1.2 0.00690.8 1.5302 (0.0045) 1.4 0.006990.9 0.8235 (0.0014) 1.6 0.006331 1.2832 (0.0057) 1.8 0.005621.2 1.2945 (0.0039) 2 0.00526
+1.5 0.9784 (0.0022) 2.2 0.00392
+2 0.6904 (0.0019) 2.4 0.002992.5 0.0201 (0.0001) 2.6 0.00143 0.0205 (0.00008) 2.8 0.0007
+3 0.0006
+aValues in parentheses denote the corresponding error in the
+measured self-di ﬀusion coe ﬃcients.The Journal of Physical Chemistry C Article
+DOI: 10.1021/acs.jpcc.8b11599
+J. Phys. Chem. C 2019, 123, 9661 −96729668
+
+obtained from the knowledge of Db, given by Stokes −Einstein
+relation
+R kT D /6HB=π η (4)
+where all of the other symbols have their usual meaning.
+A quantitative description of variable-concentration7Li
+NMR di ﬀusion data in the PC solvent-dominated concen-
+tration range (0.1 −1.2 M) can be made with the aid of two-site
+model as follows: the observed Dselfdata plotted against 1/ ct
+ﬁtted to linear eq 3 (see the inset of Figure 6 B) yielded Df=
+2.02 ×10−10m2s−1and Db= 0.94 ×10−10m2s−1(by
+considering the break as cf= 0.37 M). A viscosity of PC at 25
+°C to 2.55 mPa s was considered.6The hydrodynamic radius
+calculated from the values of Df(using eq 4) is 4.24 Å and is
+indicative of the size of solvated lithium ion and in goodagreement with the Stokes radius of 4.4 Å for the Li
++ion in PC
+reported earlier.6The consequent e ﬀective volume of lithium
+ions Veff(Li+) volume 319 Å3calculated from the hydro-
+dynamic dimension (4.24 Å), which is reasonable agreementwith its reported value of 357 Å
+3found elsewhere.6In the
+present study, the coordination number of Li+for the PC
+solvent has been quantitatively determined to be about 4 fromthe ratio of the calculated V
+eff(Li+) (=319 Å3) and the volume
+of a PC molecule (=82.8 Å3).6The same value of coordination
+number has been reported for the LiPF 6/PC system from ab
+initio molecular dynamics (AIMD) simulation.50,51
+17O NMR studies of LiPF 6in mixed solvents of EC and
+DMC also show that in the fully EC bound limit, four ECmolecules bind to the Li
++cation in the solvation sheath.17We
+wish to remark that NMR studies by us and others39,51show
+that in dilute cyclic carbonate solvents (PC and EC), there is afourfold coordination of the solvent molecules around Li
++.
+Previous studies39on the nondilute LiPF 6-EC electrolyte
+solution by infrared femtosecond spectroscopy show that thesolvent coordination number is reduced to 2 because of thepresence of anions in the ﬁrst coordination sphere which tend
+to modify the tetrahedral structure around Li
++. This variance is
+indeed striking, but it must be borne in mind that althoughNMR determined coordination number is derived from adynamically averaged response, the free and solvated PC areindividually distinguished and analyzed by femtosecondspectroscopy for which the resolving power is very high.Furthermore, our calculations show that the average dimensionof the CIP (composed of Li
++and PF 6−) deduced from Dbis 9.2
+Å which is de ﬁnitely larger than the size of a single ion-pair and
+thus shows evidence for cluster formation.
+A distinct demarcation in7Li self-di ﬀusion in the salt-rich
+regime (1.2 −3 M) with a distinct break beyond complete
+solvation, at around 1.2 M, characterizes the CIP formationand its increasing dominance to impede the translationalmobility of the lithium ion. In this regard, the observed D
+self
+(>1.2 M) is mostly contributed by the slowly moving CIP
+species which determine the observed7Li spin-echo decay data
+and the data ﬁt we have obtained based on a single component
+ﬁt(Figure S6 ). From our observation of two distinct regions
+for7Li self-di ﬀusion, namely, 0.1 −1.2 and 1.2 −3M
+corresponding to the solvation and CIP dominating regions,
+respectively, and the distinct break in Dselfobserved at 1.2 M,
+we can recognize that two distinct lithium species co-exist inthe electrolyte solution.
+The lithium speciation provided by
+7Li NMR ﬁnds a striking
+comparison with the conductivity data determined over thesame electrolyte concentration range. The results are shown onthe same plot of Figure 6 A. The enhanced conductivity in the
+solvation regime (0.2 −1.2 M) during which SSIPs are the
+dominant species is at once evident ( Figure 6 A and Table 3 ).
+Conductivity maximization at 1.4 M for which completesolvation has been achieved is revealed from the data and,more interestingly, the sharp decrease in conductance is fullyreﬂected in the increased population of CIPs at high salt
+concentrations ( Figure 6 A). As inferred from our
+7Li NMR
+and HOESY results, the detrimental e ﬀects of CIPs to impede
+lithium mobility in the electrolyte solution occur beyond 1.4 Mand the actual conductivity at any given concentration in thesalt rich regime is likely determined by the relative compositionof the SSIPs and CIPs in the electrolyte solution. Weadditionally remark that although CIP dominance at highsalt concentrations (>2 M) is largely responsible for the rapid
+drop in ionic conductivity, the coexistence of anion −solvent
+interactions, which we have inferred from our
+19F−1H HOESY
+experiments, would additionally cause a dent in the lithium-ionconductivity. A previous study39based on femtosecond
+infrared spectroscopy and DFT calculations has shown thatin nondilute LiPF
+6EC solutions, the PF 6−anions in ﬂuence the
+local structure of lithium cation and lead to the formation ofcation/anion solvated weak complexes. The ionic conductivitydrop of lithium/carbonate electrolyte solutions at highconcentrations, which was not well correlated with change insolution viscosity, was explained based on the formation ofsuch complexes.
+39
+We have additionally measured solvent (1H) and anion
+(19F) NMR di ﬀusion self-di ﬀusion coe ﬃcients (0.1 −3 M) for
+the sake of completeness ( Figure S9 ). It may be noted that
+although7Li NMR di ﬀusion data show two distinct breaks
+attributable to the onset of SSIP and CIP, no such breaks couldbe detected in the anion and solvent di ﬀusion data. Our anion
+and solvent di ﬀusion data match well with those reported
+earlier on various lithium salts including LiPF
+6.24,26,27The
+striking similarity between7Li self-di ﬀusion and bulk
+conductivity further bears on how the local translationaldiﬀusion a ﬀects the bulk conductivity in the actual battery cell.
+Studies on assessing SSIP and CIP and their roles ininﬂuencing the overall conductivity (or mobility) of Li species
+in the battery cell, where the latter has an adverse e ﬀect on
+mobility, are extremely important. Minimizing detrimentaleﬀects of CIPs by a judicious choice of additives, that is, co-
+solvents, ionic liquids, hydrophilic copolymers, and so forth aresynthetically attractive and a full level systematic di ﬀusion
+approach (with the aid of strong ﬁeld gradients) will be quite
+rewarding to provide more accurate lithium-ion speciation, thelocal dynamics, and their link to the bulk electrolyte
+conductivity. Scheme 1 portrays the proposed microstructures
+of Li
++in the LiPF 6/PC binary mixture.■CONCLUSIONS
+7Li-NMR spectroscopy has been utilized to study the lithium
+cation speciation in the electrolyte solution of LiPF6in
+nonaqueous organic PC. The dominance of the SSIPs in thesolvent-rich regime (<1.2 M) and that of the CIPs in the high
+salt-rich regime (>1.2 M) of electrolyte concentration have
+been established from 2D heteronuclear Overhauser enhance-ment spectroscopy and through
+7Li NMR self-di ﬀusion
+measurements. Various combinations of 2D HOESY, byexploiting NMR active nuclei located on the solvent (PC),cation (Li
++) and anion (PF 6), have enabled to probe the spatial
+proximities between them. Speci ﬁcally, HOESY results showThe Journal of Physical Chemistry C Article
+DOI: 10.1021/acs.jpcc.8b11599
+J. Phys. Chem. C 2019, 123, 9661 −96729669
+
+that the cation −solvent interaction occurs in the vicinity of the
+Hcand H dsites of PC. Furthermore, de ﬁnite anion −solvent
+interactions are found to exist. The cross-relaxation parameters
+determined from the kinetic analysis show that the cation −
+solvent interaction occurs on a stronger footing as compared to
+anion−solvent interaction. The observed self-di ﬀusion data
+over the full concentration range re ﬂect two species with a
+clear demarcation of the translational mobilities. The di ﬀusion
+data in the solvent-rich region (0.1 −1.2 M) based on the two-
+site model have enabled the determination of a coordination
+number of four for the Li+-PC solvent interaction. We further
+infer that the CIP species are not entirely monomeric in nature
+but rather occur as molecular aggregates. Our spectral anddynamic
+7Li NMR di ﬀusion measurements and their
+comparison with conductivity data serve to establish the
+molecular basis for understanding bulk conductivity behavior
+of the LiPF6/PC electrolyte and additionally validate the
+presently used 1 M electrolyte concentration as Li-ion battery
+industrial standard for optimal battery performance.
+■ASSOCIATED CONTENT
+*SSupporting Information
+The Supporting Information is available free of charge on the
+ACS Publications website at DOI: 10.1021/acs.jpcc.8b11599 .
+31P (161.976 MHz) NMR spectra of 0.35 M (A), 2.5 M
+(B), and 3 M (C) LiPF6in PC; stack plot of7Li NMR
+spectra at all of the concentrations of LiPF6/PC in the
+entire range 0.2 −3.5 M and deconvolution of the spectra
+for 0.4, 1.2, 2.0, 2.8, 3.0, and 3.2 M;7Li signal recovery
+and decay as a function of the relaxation delay time for 3M electrolyte solution of LiPF
+6and PC in the inversion-
+recovery T1and Carr −Purcell −Meiboom −Gill T2
+experiments;31P−1H HOESY contour plot (25 °C) of
+2 M LiPF 6/PC electrolyte at τm= 1 s; evolution of1H
+magnetization as a function of mixing time τmused in
+the7Li−1H HOESY experiments (2 M LiPF 6in PC)
+depicting the Overhauser enhancement build-up;7Li
+spin-echo decay as a function of the applied magneticﬁeld gradient strength;
+7Li−1H HOESY contour plot
+(25°C) of 3 M LiPF 6−PC electrolyte at τm= 0.1 and 1
+s; magnetization recovery pro ﬁles for the solvent (1H:
+PC), anion (19F: PF 6−), and cation (7Li: Li+) recorded
+for 2 M LiPF 6/PC electrolyte; and self-di ﬀusion
+coeﬃcient determined for the cation (7Li: Li+), anion
+(19F: PF 6−), and solvent (1H: PC) LiPF 6/PC electrolyte
+over the concentration range 0.1 −3.0 M ( PDF)■AUTHOR INFORMATION
+Corresponding Author
+*E-mail: s.sivaram@iiserpune.ac.in . Phone: 020-2590 8434.
+ORCID
+R. Ravikanth Reddy: 0000-0002-1259-0082
+B. V. N. Phani Kumar: 0000-0001-5490-4345
+Chilukuri V. Avadhani: 0000-0003-2787-1829
+Narayanan Chandrakumar: 0000-0002-7089-3823
+Author Contributions
+#V.K. and R.R.R. contributed equally to this work.
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+This work was supported by CSIR under TAPSUN grant
+NWP0056-D. R.R.R. is thanks to CSIR, New Delhi, for thegrant of a Senior Research Fellowship. V.K. thanks UGC,India, for the grant of a research fellowship. R.R.R. andB.V.N.P.K. are grateful to Dr. B. Chandrasekaran, Director,CSIR-CLRI and Dr. J. Raghava Rao, Head-IPCL for theextended support. S.G. thanks the Council of Scienti ﬁc and
+Industrial Research, New Delhi, for support under EmeritusScientist Scheme (HRDG:21(0701)/07/EMR-II). NC ac-knowledges SERB for the award of a J.C. Bose NationalFellowship. Dr. S. Sivaram acknowledges ﬁnancial support
+from CSIR, New Delhi (Bhatnagar Fellowship), and Indian
+National Science Academy, New Delhi. Authors are indebtedto Prof. S. Ramakrishnan, IPC, IISc-Bangalore for providingaccess to specialized NMR facilities to carry out di ﬀusion
+measurements.
+■REFERENCES
+(1) Armand, M.; Tarascon, J.-M. Building Better Batteries. Nature
+2008 ,451, 652−657.
+(2) Yoshino, A. The Birth of the Lithium-Ion Battery. Angew. Chem.,
+Int. Ed. 2012 ,51, 5798−5800.
+(3) Goodenough, J. B.; Park, K.-S. The Li-Ion Rechargeable Battery:
+A Perspective. J. Am. Chem. Soc. 2013 ,135, 1167−1176.
+(4) Osiak, M.; Geaney, H.; Armstrong, E.; O ’Dwyer, C. Structuring
+Materials for Lithium-Ion Batteries: Advancements in Nanomaterial
+Structure, Composition, and Defined Assembly on Cell Performance.J. Mater. Chem. A 2014 ,2, 9433−9460.
+(5) Shirai, H.; Spotnitz, R. Lithium Ion Secondary Battery Materials
+and Applications ; Yoshio, K., Ed.; Nikkan Kogyo Shin-bun: Tokyo,
+1996; p 91, in Japanese.
+(6) Kondo, K.; Sano, M.; Hiwara, A.; Omi, T.; Fujita, M.; Kuwae, A.;
+Iida, M.; Mogi, K.; Yokoyama, H. Conductivity and Solvation of Li
++
+Ions of LiPF6in Propylene Carbonate Solutions. J. Phys. Chem. B
+2000 ,104, 5040−5044.
+(7) Kameda, Y.; Umebayashi, Y.; Takeuchi, M.; Wahab, M. A.;
+Fukuda, S.; Ishiguro, S.-I.; Sasaki, M.; Amo, Y.; Usuki, T. SolvationStructure of Li
++in Concentrated LiPF6−Propylene Carbonate
+Solutions. J. Phys. Chem. B 2007 ,111, 6104−6109.
+(8) Qiao, H.; Luan, H.; Fang, X.; Zhou, Z.; Yao, W.; Wang, X.; Li, J.;
+Chen, C.; Tian, Y. FT-Raman Spectroscopic and Density Functional
+Theory Studies on Ion Preferential Solvation and Ion Association ofLithium Tetrafluoroborate in 4-Methoxymethyl Ethylene Carbonate-
+Based Mixed Solvents. J. Mol. Struct. 2008 ,878, 185−191.
+(9) Burba, C. M.; Frech, R. Spectroscopic Measurements of Ionic
+Association in Solutions of LiPF
+6.J. Phys. Chem. B 2005 ,109, 15161 −
+15164.
+(10) Han, S.-D.; Yun, S.-H.; Borodin, O.; Seo, D. M.; Sommer, R.
+D.; Young, V. G.; Henderson, W. A. Solvate Structures andScheme 1.7Li NMR Depicting the Two Proposed
+Microstructures of Li+in a Solution of LiPF 6in PC
+The Journal of Physical Chemistry C Article
+DOI: 10.1021/acs.jpcc.8b11599
+J. Phys. Chem. C 2019, 123, 9661 −96729670
+
+Computational/Spectroscopic Characterization of LiPF6Electrolytes.
+J. Phys. Chem. C 2015 ,119, 8492−8500.
+(11) Aroca, R.; Nazri, M.; Nazri, G. A.; Camargo, A. J.; Trsic, M.
+Vibrational Spectra and Ion-Pair Properties of Lithium Hexafluor-ophosphate in Ethylene Carbonate Based Mixed-Solvent Systems forLithium Batteries. J. Solution Chem. 2000 ,29, 1047−1060.
+(12) Seo, D. M.; Reininger, S.; Kutcher, M.; Redmond, K.; Euler, W.
+B.; Lucht, B. L. Role of Mixed Solvation and Ion Pairing in theSolution Structure of Lithium Ion Battery Electrolytes. J. Phys. Chem.
+C2015 ,119, 14038 −14046.
+(13) Yuan, K.; Bian, H.; Shen, Y.; Jiang, B.; Li, J.; Zhang, Y.; Chen,
+H.; Zheng, J. Coordination Number of Li
++in Nonaqueous Electrolyte
+Solutions Determined by Molecular Rotational Measurements. J. Phys.
+Chem. B 2014 ,118, 3689−3695.
+(14) Yang, L.; Xiao, A.; Lucht, B. L. Investigation of Solvation in
+Lithium Ion Battery Electrolytes by NMR Spectroscopy. J. Mol. Liq.
+2010 ,154, 131−133.
+(15) Xu, K.; Lam, Y.; Zhang, S. S.; Jow, T. R.; Curtis, T. B. Solvation
+Sheath of Li+in Nonaqueous Electrolytes and Its Implication of
+Graphite/Electrolyte Interface Chemistry. J. Phys. Chem. C 2007 ,111,
+7411−7421.
+(16) Takeuchi, M.; Kameda, Y.; Umebayashi, Y.; Ogawa, S.; Sonoda,
+T.; Ishiguro, S.-I.; Fujita, M.; Sano, M. Ion −Ion Interactions of LiPF6
+and LiBF4in Propylene Carbonate Solutions. J. Mol. Liq. 2009 ,148,
+99−108.
+(17) Bogle, X.; Vazquez, R.; Greenbaum, S.; Cresce, A. V. W.; Xu, K.
+Understanding Li+−Solvent Interaction in Nonaqueous Carbonate
+Electrolytes with17O NMR. J. Phys. Chem. Lett. 2013 ,4, 1664−1668.
+(18) Vijayakumar, M.; Han, K. S.; Hu, J.; Mueller, K. T. Molecular
+Level Structure and Dynamics of Electrolytes Using17O Nuclear
+Magnetic Resonance Spectroscopy. eMagRes 2017 ,6,7 1−82.
+(19) Borodin, O.; Olguin, M.; Ganesh, P.; Kent, P. R. C.; Allen, J. L.;
+Henderson, W. A. Competitive Lithium Solvation of Linear andCyclic Carbonates from Quantum Chemistry. Phys. Chem. Chem.
+Phys. 2016 ,18, 164−175.
+(20) Seo, D. M.; Afroz, T.; Allen, J. L.; Boyle, P. D.; Trulove, P. C.;
+De Long, H. C.; Henderson, W. A. Structural Interactions withinLithium Salt Solvates: Cyclic Carbonates and Esters. J. Phys. Chem. C
+2014 ,118, 25884 −25889.
+(21) Chapman, N.; Borodin, O.; Yoon, T.; Nguyen, C. C.; Lucht, B.
+L. Spectroscopic and Density Functional Theory Characterization ofCommon Lithium Salt Solvates in Carbonate Electrolytes for LithiumBatteries. J. Phys. Chem. C 2017 ,121, 2135−2148.
+(22) Yamada, Y.; Yamada, A. Superconcentrated Electrolytes for
+Lithium Batteries. J. Electrochem. Soc. 2015 ,162, A2406 −A2423.
+(23) Pyykko ̈, P. The Nuclear Quadrupole Moments of the 20 First
+Elements: High-Precision Cal culations on Atoms and Small
+Molecules. Z. Naturforsch., A: Phys. Sci. 1992 ,47, 189−196.
+(24) Richardson, P. M.; Voice, A. M.; Ward, I. M. Pulsed-Field
+Gradient NMR Self Diffusion and Ionic Conductivity Measurementsfor liquid Electrolytes Containing LiBF
+4and Propylene Carbonate.
+Electrochim. Acta 2014 ,130, 606−618.
+(25) Hwang, S.; Kim, D.-H.; Shin, J. H.; Jang, J. E.; Ahn, K. H.; Lee,
+C.; Lee, H. Ionic Conduction and Solution Structure in LiPF6and
+LiBF4Propylene Carbonate Electrolytes. J. Phys. Chem. C 2018 ,122,
+19438−19446.
+(26) Berhaut, C. L.; Porion, P.; Timperman, L.; Schmidt, G.;
+Lemordant, D.; Anouti, M. LiTDI as Electrolyte Salt for Li-ion
+Batteries: Transport Properties in EC/DMC. Electrochim. Acta 2015 ,
+180, 778−787.
+(27) Hayamizu, K. Direct Relations Between Ion Diffusion
+Constants and Ionic Conductivity for Lithium Electrolyte Solutions.
+Electrochim. Acta 2017 ,254, 101−111.
+(28) Hilmersson, G.; Arvidsson, P. I.; Davidsson, O ̈.; Håkansson, M.
+Toward Solution-State Structure. A6Li,1H HOESY NMR, X-ray
+Diffraction, Semiempirical (PM3, MNDO), and ab Initio Computa-tional Study of a Chiral Lithium Amide. J. Am. Chem. Soc. 1998 ,120,
+8143−8149.(29) Gschwind, R. M.; Rajamohanan, P. R.; John, M.; Boche, G.
+Direct Insight into the Ion Pair Equilibria of Lithium Organocuprates
+by
+1H,6Li HOESY Experiments. Organometallics 2000 ,19, 2868−
+2873.
+(30) Neuhaus, D.; Williamson, N. P. The Nuclear Overhauser E ﬀect in
+Structural and Conformational Analysis ; Verlag Chemie: New York,
+1989.
+(31) Walker, O.; Mutzenhardt, P.; Canet, D. Heteronuclear
+Overhauser Experiments for Symmetric Molecules Magn .Magn.
+Reson. Chem. 2003 ,41, 776−781.
+(32) Bauer, W. Pulsed Field Gradient ’Inverse ’HOESY Applied to
+the Isotope Pairs1H,31P and1H.7Li. Magn. Reson. Chem 1996 ,34,
+532−537.
+(33) Bolimowska, E.; Castiglione, F.; Devemy, J.; Rouault, H.; Mele,
+A.; Pádua, A. A. H.; Santini, C. C. Investigation of Li+Cation
+Coordination and Transportation, by Molecular Modeling and NMR
+Studies, in a LiNTf2-Doped Ionic Liquid-Vinylene Carbonate
+Mixture. J. Phys. Chem. B 2018 ,122, 8560−8569.
+(34) Le, M. L. P.; Alloin, F.; Strobel, P.; Lepretre, J.-C.; Del Valle,
+C.; Judeinstein, P. Structure-Properties Relationships of Lithium
+Electrolytes Based on Ionic Liquid. J. Phys. Chem. B 2010 ,114, 894−
+903.
+(35) Massiot, D.; Fayon, F.; Capron, M.; King, I.; Le Calve ́, S.;
+Alonso, B.; Durand, J.-O.; Bujoli, B.; Gan, Z.; Hoatson, G. Modelling
+One- and Two-Dimensional Solid-State NMR Spectra. Magn. Reson.
+Chem. 2002 ,40,7 0−76.
+(36) Mills, R. Self-Diffusion in Normal and Heavy Water in the
+Range 1-45.deg. J. Phys. Chem. 1973 ,77, 685−688.
+(37) Stejskal, E. O.; Tanner, J. E. Spin Diffusion Measurements: Spin
+Echoes in the Presence of a Time-Dependent Field Gradient. J. Chem.
+Phys. 1965 ,42, 288−292.
+(38) Lee, K.-K.; Park, K.; Lee, H.; Noh, Y.; Kossowska, D.; Kwak,
+K.; Cho, M. Ultrafast Fluxional Exchange Dynamics in Electrolyte
+Solvation Sheath of Lithium Ion Battery. Nat. Commun. 2017 ,8,
+14658.
+(39) Jiang, B.; Ponnuchamy, V.; Shen, Y.; Yang, X.; Yuan, K.; Vetere,
+V.; Mossa, S.; Skarmoutsos, I.; Zhang, Y.; Zheng, J. The Anion Effect
+on Li+ion Coordination Structure in Ethylene Carbonate Solutions. J.
+Phys. Chem. Lett. 2016 ,7, 3554−3559.
+(40) Canet, D.; Mahieu, N.; Tekely, P. Heteronuclear Overhauser
+Effect Measurements in Surfactant systems. 1. The Direct Estimation
+of the Distance between Water and the Micellar Surface. J. Am. Chem.
+Soc.1992 ,114, 6190−6194.
+(41) Ganapathy, S.; Ray, S. S.; Rajamohanan, P. R.; Mashelkar, R. A.
+Hydration in Polymer Studied through Magic Angle Spinning Nuclear
+Magnetic Resonance and Heteronuclear13C{1H} Overhauser
+Enhancement Spectroscopy: Cro ss-Relaxation and Location of
+Water in Poly(acrylamide). J. Chem. Phys. 1995 ,103, 6783−6794.
+(42) Martin, P.-A.; Salager, E.; Forsyth, M.; O ’Dell, L. A.;
+Deschamps, M. On the Measurement of Intermolecular Hetero-
+nuclear Cross Relaxation Rates in Ionic Liquids. Phys. Chem. Chem.
+Phys. 2018 ,20, 13357 −13364.
+(43) Halle, B. Cross-Relaxation Between Macromolecular and
+Solvent Spins: The role of Long-Range Dipole Couplings. J. Chem.
+Phys. 2003 ,119, 12372 −12385.
+(44) Gabl, S.; Steinhauser, O.; Weinga ̈rtner, H. From Short-Range to
+Long-Range Intermolecular NOEs in Ionic Liquids: Frequency Does
+Matter. Angew. Chem. 2013 ,125, 9412−9416.
+(45) Gabl, S.; Schro ̈der, C.; Braun, D.; Weinga ̈rtner, H.; Steinhauser,
+O. Pair Dynamics and the Intermolecular Nuclear Overhauser effect
+(NOE) in Liquids Analysed by Simulation and Model Theories:
+Application to an Ionic Liquid. J. Chem. Phys. 2014 ,140, 184503.
+(46) Martin, P.-A.; Chen, F.; Forsyth, M.; Deschamps, M.; O ’Dell, L.
+A. Correlating Intermolecular Cross-Relaxation Rates with Distances
+and Coordination Numbers in Ionic Liquids. J. Phys. Chem. Lett.
+2018 ,9, 7072−7078.
+(47) Lingscheid, Y.; Paul, M.; Bro ̈hl, A.; Neudo ̈rfl, J.-M.; Giernoth,
+R. Determination of Inter-Ionic and Intra-Ionic Interactions in a
+Monofluorinated Imidazolium Ionic Liquid by a Combination of X-The Journal of Physical Chemistry C Article
+DOI: 10.1021/acs.jpcc.8b11599
+J. Phys. Chem. C 2019, 123, 9661 −96729671
+
+ray Crystallography and NOE NMR Spectroscopy. Magn. Reson.
+Chem. 2018 ,56,8 0−85.
+(48) Sethurajan, A. K.; Krachkovskiy, S. A.; Halalay, I. C.; Goward,
+G. R.; Protas, B. Accurate Characterization of Ion Transport
+Properties in Binary Symmetric Electrolytes Using in Situ NMRImaging and Inverse Modeling. J. Phys. Chem. B 2015 ,119, 12238 −
+12248.
+(49) Pettersson, E.; Topgaard, D.; Stilbs, P.; So ̈derman, O.
+Surfactant/Nonionic Polymer Interaction. A NMR Diffusometry
+and NMR Electrophoretic Investigation. Langmuir 2004 ,20, 1138−
+1143.
+(50) Ganesh, P.; Jiang, D.-E.; Kent, P. R. C. Accurate Static and
+Dynamic Properties of Liquid Electrolytes for Li-Ion Batteries fromAb Initio Molecular Dynamics. J. Phys. Chem. B 2011 ,115, 3085−
+3090.
+(51) Xing, L.; Zheng, X.; Schroeder, M.; Alvarado, J.; von Wald
+Cresce, A.; Xu, K.; Li, Q.; Li, W. Deciphering the Ethylene
+Carbonate −Propylene Carbonate Mystery in Li-ion Batteries. Acc.
+Chem. Res. 2018 ,51, 282−289.
+■NOTE ADDED AFTER ASAP PUBLICATION
+This paper originally posted ASAP on April 5, 2019, with
+errors in the TOC graphic, Scheme 1, and the SupportingInformation. The corrected version was reposted on April 9,2019.The Journal of Physical Chemistry C Article
+DOI: 10.1021/acs.jpcc.8b11599
+J. Phys. Chem. C 2019, 123, 9661 −96729672
+

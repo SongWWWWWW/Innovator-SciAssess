@@ -1,0 +1,713 @@
+Directing the Lithium −Sulfur Reaction Pathway via Sparingly
+Solvating Electrolytes for High Energy Density Batteries
+Chang-Wook Lee,†,‡,§Quan Pang,†,‡,∥Seungbum Ha,†,⊥Lei Cheng,†,¶Sang-Don Han,†,⊥
+Kevin R. Zavadil,†,#Kevin G. Gallagher, *,†,⊥Linda F. Nazar, *,†,∥and Mahalingam Balasubramanian *,†,§
+†Joint Center for Energy Storage Research, Lemont, Illinois 60439, United States
+§X-ray Science Division, Argonne National Laboratory, 9700 South Cass Avenue, Lemont, Illinois 60439, United States
+∥Department of Chemistry, Waterloo Institute for Nanotechnology, University of Waterloo, 200 University Avenue West, Waterloo,
+Ontario N2L 3G1, Canada
+⊥Chemical Sciences and Engineering Division, Argonne National Laboratory, Argonne, Illinois 60439, United States
+¶Materials Sciences Division, Argonne National Laboratory, Argonne, Illinois 60439, United States
+#Materials Science & Engineering, Sandia National Laboratories, PO Box 5800, Albuquerque, New Mexico 87185, United States
+*SSupporting Information
+ABSTRACT: The lithium −sulfur battery has long been seen as a
+potential next generation battery chemistry for electric vehicles owing tothe high theoretical speci ﬁc energy and low cost of sulfur. However,
+even state-of-the-art lithium −sulfur batteries su ﬀer from short lifetimes
+due to the migration of highly soluble polysul ﬁde intermediates and
+exhibit less than desired energy density due to the required excesselectrolyte. The use of sparingly solvating electrolytes in lithium −sulfur
+batteries is a promising approach to decouple electrolyte quantity fromreaction mechanism, thus creating a pathway toward high energydensity that deviates from the current catholyte approach. Herein, wedemonstrate that sparingly solvating electrolytes based on compact,polar molecules with a 2:1 ratio of a functional group to lithium salt canfundamentally redirect the lithium −sulfur reaction pathway by
+inhibiting the traditional mechanism that is based on fully solvatedintermediates. In contrast to the standard catholyte sulfur electrochemistry, sparingly solvating electrolytes promoteintermediate- and short-chain polysul ﬁde formation during the ﬁrst third of discharge, before disproportionation results in
+crystalline lithium sul ﬁde and a restricted fraction of soluble polysul ﬁdes which are further reduced during the remaining
+discharge. Moreover, operation at intermediate temperatures ca. 50 °C allows for minimal overpotentials and high utilization of
+sulfur at practical rates. This discovery opens the door to a new wave of scienti ﬁc inquiry based on modifying the electrolyte local
+structure to tune and control the reaction pathway of many precipitation −dissolution chemistries, lithium −sulfur and beyond.
+■INTRODUCTION
+Batteries as an electrochemical energy storage device have
+transformed portable electronics and launched the currentgeneration of electric vehicles. Lithium ion (Li-ion batterieshave improved tremendously since their commercialization in1991, but will be limited in speci ﬁc energyand potentially
+costby the intercalation host materials that comprise their
+positive and negative electrodes. The use of chemicaltransformations rather than intercalation to store energy mayprovide a step change in speci ﬁc energy and cost. Lithium sulfur
+(Li−S) is one such transformation chemistry that has been
+explored for decades with only modest success.
+1−4Technoe-
+conomic modeling of Li −S suggests that promising materials-
+only fundamentals can translate to long-term goals at thesystems level, assuming that progress is made in reducing excessmaterial burdens.
+5While current Li −S cells are lighter than Li
+ion (350 vs 250 Wh kg−1), they have lower energy density andsigniﬁcantly poorer cycle life.6−9Excess electrolyte is also
+required to overcompensate for its consumption in sidereactions with lithium metal and to fully solvate the polysul ﬁde
+intermediates. The fully solvating nature of conventional ether
+electrolytes enables facile reaction kinetics but concurrently
+promotes the migration of sulfur and polysul ﬁdes out of the
+positive electrode, resulting in the isolation of active materialand/or unfavorable redistribution of reactants.
+10Lithium metal
+must be protected to achieve long cycle life. This protectionpresumably would also mitigate the polysul ﬁde shuttle
+mechanism; however, sulfur and polysul ﬁde redistribution
+would still limit cycle life as has been demonstrated in manyother precipitation −dissolution chemistries.
+11,12
+Received: March 20, 2017
+Published: May 25, 2017Research Article
+http://pubs.acs.org/journal/acscii
+© 2017 American Chemical Society 605 DOI: 10.1021/acscentsci.7b00123
+ACS Cent. Sci. 2017, 3, 605 −613
+This is an open access article published under an ACS AuthorChoice License, which permits
+copying and redistribution of the article or any adaptations for non-commercial purposes.
+Downloaded via 129.227.56.30 on May 15, 2024 at 12:57:34 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+The concept of sparingly solvating electrolytes has been
+recently proposed, in theory, as a pathway to control reactant
+distribution owing to the very low solubility of polysul ﬁdes in
+such systems, and thus their short residence time in the
+solvated state.13Many well-known precipitation −dissolution
+secondary electrodes operate successfully by using the sparingly
+soluble concept, including Pb/PbSO 4, Ag/AgCl, and Fe/FeCl 2.
+Unlike conventional Li −S electrolytes, sparingly solvating
+electrolytes also break the coupling between the quantity of
+electrolyte required in the cell and the reaction mechanism.
+Solvates, ionic liquids, and superconcentrated electrolytes with
+reduced sulfur and polysul ﬁde solubility have been used with
+varying degrees of success in Li −S cells.3,13−17The electro-
+chemistry reported in nearly all electrolytes exhibits the
+traditional voltage response under galvanostatic discharge.
+The initial capacity is delivered during a plateau in the 2.3 −
+2.4 V vs Li/Li+range before transition to a second, lower-
+voltage plateau around 2 −2.1 V vs Li/Li+.18−20The speci ﬁc
+capacity associated with the transition to the second plateau
+varies, but often is near 300 −400 mAh g s−1. The solubility of
+polysul ﬁdes in Li −S batteries can be suppressed through
+properly designed electrolyte systems. For example, very high
+salt concentrations in the electrolyte mean that most solvent
+molecules strongly interact with the Li salt, leaving minimal or
+none to solubilize polysul ﬁdes.21,22A diluent, typically a
+hydro ﬂuorinated ether (TTE),23is often added to reduce the
+high viscosity of these electrolytes while maintaining or
+reducing polysul ﬁde solubility further.14,22High salt concen-
+tration electrolytes based on DOL:DME, glymes, and
+acetonitrile (ACN) exhibit good polysul ﬁde solubility control
+and electrochemical performance in Li −S batteries.14,15,21,22,24
+Such systems have been comprehensively reviewed.25,26
+Another class of electrolyte composed of a mixture of a room
+temperature ionic liquid with low donor ability and lithium-
+bis(tri ﬂuoromethane)sulfonamide (LiTFSI) salt at a moderate
+concentration also exhibits selectively low solvation power for
+polysul ﬁdes of varied chain length.27−29Li−S batteries using
+this class of electrolyte show promising performance.A recent report of Li −S electrochemistry using an electrolyte
+with ACN 2LiTFSI as the primary solvate and TTE as a diluent
+demonstrated a nontraditional reaction pathway.3This electro-
+lyte was classi ﬁed as a nonsolvent, since it exhibited no
+solubility for typical polysul ﬁdes at room temperature. Using
+sulfur melt-infused into a mesoporous carbon host, sulfurutilization and Coulombic e ﬃciency (CE) were enhanced.
+However, the electrochemistry at room temperature su ﬀered
+from very signi ﬁcant polarization (overpotential) on both
+discharge and charge. Overcoming this factor is essential tomove such an approach to more practical applications. Herein,we demonstrate that switching the nonsolvent electrolyte into asparingly solvating electrolyte accomplishes this, con ﬁrming our
+original concept earlier theorized. We ﬁnd that a moderate rise
+in operating temperature actually redirects the reaction pathway
+owing to a fundamental change in relative rates for competing
+reactions. This is evident from the unique electrochemicalproﬁle that is exhibited, which has not been observed before in
+Li−S batteries at elevated temperature.
+30The underlying
+process is not based on a simple increase of polysul ﬁde
+solubility with temperature. Mechanistic modeling which
+reproduces the highly unusual electrochemical pro ﬁleshows
+that species are generated that act as internal redox mediators.We accomplish greatly reduced polarization even withmicrometer-sized sulfur particles. This discovery opens thedoor to a new wave of scienti ﬁc inquiry based on modifying the
+electrolyte local environment to tune and eventually control thereaction pathway of many precipitation −dissolution chem-
+istries.
+■RESULTS
+Electrochemistry. InFigure 1 , the electrochemical
+behavior of Li −S cells using ACN 2LiTFSI −TTE electrolyte
+(1:1 by volume, denoted as ACN −TTE cell) is compared to 1
+M LiTFSI in DOL:DME (1:1 by volume) with 2 wt % LiNO 3
+electrolyte (denoted as DOL:DME cell). Cells were charged/discharged at a C/30 rate at di ﬀerent operating temperatures
+using various electrode architectures. In Figure 1 a, the
+Figure 1. First cycle voltage pro ﬁles during galvanostatic cycling at a C/30 rate (1C = 1675 mA g s−1): (a) at 30 °C using bulk sulfur electrode in
+ACN−TTE compared to bulk sulfur electrode in DOL:DME and (b) at 55 °C using bulk sulfur electrodes in ACN −TTE compared with
+DOL:DME; speci ﬁc discharge and charge capacities over multiple cycles for bulk sulfur electrodes in ACN −TTE compared to DOL:DME; (c) at 30
+°C and (d) 55 °C. The DOL:DME electrolyte contains 2 wt % LiNO3additive.ACS Central Science Research Article
+DOI: 10.1021/acscentsci.7b00123
+ACS Cent. Sci. 2017, 3, 605 −613606
+
+electrochemistry in the standard DOL:DME catholyte provides
+facile kinetics and reasonable sulfur utilization at 30 °C. In
+contrast, the cells with ACN −TTE electrolyte show a large
+overpotential. The use of melt-infused sulfur is typicallynecessary to obtain good sulfur utilization.31However,
+micrometer-sized sulfur particles were used in this study. We
+believe that this can shed light on the nature of the
+electrochemistry that is truly intrinsic to sulfur, therebyproviding mechanistic insights and guidance to overcomemajor stumbling blocks in solvate electrolyte systems. Figure 1 b
+shows the voltage pro ﬁles at 55 °C. The DOL:DME cell shows
+electrochemical behavior similar to that at 30 °C, except with a
+higher discharge capacity of 1505 mAh g
+s−1.T h e r e f o r e ,
+increasing the temperature of the “catholyte ”cell does not
+signﬁcantly alter the behavior but promotes the transition to
+solid Li 2S, thus increasing the capacity allocation in the second
+plateau. In sharp contrast, the electrochemistry of the ACN −
+TTE cell is remarkably improved by mild heating. At 30 °C, the
+initial capacity of the cell is only ∼580 mAh g s−1, and it exhibits
+poor energy e ﬃciency resulting from the large voltage gap
+between discharge and charge (polarization). Conversely, thevoltage pro ﬁle at 55 °C shows minimal polarization and
+excellent sulfur utilization of 1435 mAh g
+s−1. The polarization
+for the ACN −TTE electrolyte at 55 °C is even lower than that
+observed in DOL:DME, in fact. Even at half the electrolytevolume, i.e., an electrolyte/sulfur (E/S) ratio of 5 mL g
+s−1,a
+very similar pro ﬁle is observed, albeit with a little less capacity
+(see Figure S1 ). We note that the latter E/S value is close to
+the limit that can be sustained, but if the electrode is calendaredto 20 μm thickness and if a single layer of separator is
+employed, the E/S ratio could be further lowered to 1.6mL
+electrolyte /gs: see calculations in Table S1 . The CE during
+cycling is almost 100%, indicative of suppression of the
+polysul ﬁde (PS) shuttle process even though no LiNO3
+additive was added to passivate the negative electrode.32
+These electrochemical characteristics of the ACN solvate
+system are particularly noteworthy as the positive electrodeuses micrometer-sized (not mesoporous) sulfur as the active
+material.
+Three additional features of sulfur electrochemistry in the
+ACN−TTE electrolyte at 55 °C are striking due to their
+atypical nature. First, the 2.35 V plateau characteristic of
+conversion of S 8to long-chain polysul ﬁdes in conventional
+catholyte electrolytes is absent in the ACN −TTE system.
+This reveals that the mechanism of sulfur reduction in the ACNsolvate is di ﬀerent from that of conventional electrolytes.
+Second, a noticeable voltage “dip ”at ca. 450 mAh g
+s−1during
+discharge separates the ﬁrst and second plateaus. The dip is
+much larger in magnitude compared to what is commonlyobserved in catholyte systems. The presence of a voltage dropand recovery is often ascribed to a nucleation overpotential orsupersaturation event preceding the onset of precipitation as
+will be discussed later. However, in our case, the voltage
+actually rises after the dip. On the second plateau, the charge isdelivered at an electrode potential higher than during the ﬁrst
+400 mAh g
+s−1of capacity. Open-circuit voltage (OCV)
+measurements discussed at length later conﬁrm that a
+diﬀerence in equilibrium voltage is responsible for the voltage
+rise and not a di ﬀerence in overpotential due to kinetic factors.
+These three characteristics of the sulfur electrochemistry in theACN−TTE electrolyte, coupled with the excellent sulfur
+utilization and low polarization at 55 °C, result from a
+fundamentally di ﬀerent reaction pathway than what has been
+repeatedly reported in the literature over the past 20 years.
+Figures 1 c and 1d show the capacity retention over 50 cycles
+of the cells utilizing ACN −TTE and DOL:DME electrolytes.
+As expected, the capacity retention of the DOL:DME cells is
+poor at this slow C/30 rate: a direct consequence of the highlyactive PS shuttle process in the absence of any physicalconﬁnement of sulfur in the electrode. Although a high initial
+capacity of ∼1500 mAh g
+s−1is seen in DOL:DME at 55 °C, the
+PS shuttle e ﬀect is exacerbated at this temperature and the CE
+quickly drops. On the other hand, ACN −TTE cells exhibit
+improved cycling compared with DOL:DME cells, at both 30
+Figure 2. First cycle voltage pro ﬁles of separate ACN −TTE cells using bulk sulfur electrodes: (a) using C/30 rate and at indicated temperatures and
+(b) at a temperature of 55 °C but using various cycling rates (1C = 1675 mA gs−1); GITT pro ﬁles using ACN −TTE cells at (c) 55 °C and (d) 30
+°C; the green lines indicate where the equilibrium voltages lies upon relaxing.ACS Central Science Research Article
+DOI: 10.1021/acscentsci.7b00123
+ACS Cent. Sci. 2017, 3, 605 −613607
+
+and 55 °C. At 30 °C, the ACN −TTE cell requires a few initial
+activation cycles, but the capacity is delivered with >99% CE. At55°C, no activation is required, the sulfur utilization is
+excellent, and the ACN −TTE cell exhibits very high CE.
+Evidently, in the ACN solvate even at moderately hightemperatures, the crossover of PS species from the positive to
+negative electrode is somewhat suppressed. However, capacity
+fade occurs, which could be related to other additionaldetrimental side reactions. To explore this, we isolated thelithium from the positive sulfur electrode with an Ohara glassmembrane: a single-ion conductor (denoted as Ohara-ACNcell).
+33Over 50 cycles after peak capacity, the Ohara-ACN cell
+shows 89% capacity retention while the ACN −TTE cell shows
+only 48% capacity retention ( Figure S2 ). Future studies with
+protected lithium electrode s will probe the underlying
+mechanisms at play more closely, but are beyond the scope
+of this work.
+To con ﬁrm the very signi ﬁcant improvement found at
+moderate temperatures with the ACN 2LiTFSI −TTE solvate
+electrolyte, KB/S and CMK-3/S melt-infused sulfur compositeswith nanostructured carboneous materials were also examinedat both 30 and 55 °C(Figure S3 ). The melt-infused sulfur
+composites, KB/S and CMK-3/S, behave similarly at 30 °C.
+Both appear to promote greater utilization of sulfur than thesimple physical mixture of bulk sulfur and carbon black.However, all three sulfur electrodes exhibit striking similaritiesin the electrochemical discharge at 55 °C. Speci ﬁcally, all cells
+show a plateau at the beginning of discharge; the characteristicdip at ∼400−450 mAh g
+s−1; and the subsequent increase in
+voltage on traversing the dip ( Figure S3b ). Encouraging is that
+the capacity and cycling stability of bulk sulfur electrodes arecomparable to elaborately architectured sulfur electrodes at 55
+°C(Figure S3d ).
+To fully understand the e ﬀect of elevated temperature on the
+electrochemistry, the ﬁrst cycle in separate ACN −TTE cells
+was measured at several temperatures, from 20 to 70 °C.Figure
+2a shows the remarkable change of the system with
+temperature. Lower than 30 °C, a very large IR drop is
+observed at the start of discharge and the capacity is highlylimited. At 37 °C, polarization in the initial discharge is
+reduced, a broad voltage dip starts to take shape, and morecapacity is extractable beyond the dip. Further increase intemperature leads to reduced polarization in both regions alongwith a concomitant increase in capacity. The voltage of theregion beyond the dip becomes higher than the ﬁrst plateau at
+45°C. In parallel, the sulfur utilization is also maximized to
+∼1503 mAh g
+s−1(∼90% of the theoretical capacity) at 70 °C.
+Similar evolution of the electrochemical pro ﬁle is also observed
+as a function of C-rate for the ﬁrst cycle ( Figure 2 b). This
+uncanny similarity whether the temperature or the rate of
+charge/discharge is changed strongly suggests that complex
+factors a ﬀect the electrochemical response, and particularly that
+of the second plateau.
+In summary, the Li −S discharge pro ﬁle in ACN −TTE at
+moderate temperatures consists of a long plateau, interruptedby a prominent, unique dip in the pro ﬁle around 400 −500 mAh
+g
+s−1. Inspection reveals a small increase in electrode potential
+just past the dip. The fact that the lowest potential occurs fortheﬁrst∼25% of discharge is most unusual. This does not arise
+from impedance contributions but is actually thermodynamic inorigin. In Figures 2 c and 2d, the galvanostatic intermittent
+titration technique (GITT) is used to measure the quasi-OCVof the ACN −TTE cells at both 55 and 30 °C. In the regionbefore the dip, the quasi-equilibrium voltage attains a constant
+value of 2.20 V at 55 °C. Interestingly, the exact same OCV was
+obtained at 30 °C, which was masked during discharge ( Figure
+1a) by a large overpotential ( ∼200 mV larger than at 55 °C).
+As alluded to earlier, a low OCV of 2.20 V measured early in
+discharge points to a distinctly di ﬀerent reduction pathway.
+Additionally, the presence of a ﬂat plateau up to ca. 450 mAh
+g
+s−1suggests that the system exhibits classic two phase
+behavior, i.e., direct conversion of S 8to another product.
+This process is largely independent of the temperature of the
+reaction. The equilibrium voltage pro ﬁle at 55 °C does not
+show the dip, indicating that the underlying process iskinetically controlled. In the region past the dip the voltage
+response is complex: the OCV shows a small, continuous
+increase in the range of 400 −1000 mAh g
+s−1, followed by a
+reduction toward the end of discharge. Additional studies that
+(a) explore the complexity of the reaction by interpretation of
+the GITT dynamics and (b) show that the addition of TTE
+improves the kinetics without altering the inherent thermody-
+namics of the Li −S cell are provided in Figures S4 and S5 .
+To investigate if the new electrochemical signature dip is a
+unique phenomenon of only ACN 2LiTFSI, we performed
+sulfur electrochemistry using 1 M LiTFSI in ACN and another
+solvate electrolyte using THF, THF 2LiTFSI −TTE. The 1 M
+LiTFSI in ACN electrolyte shows electrochemical behaviorsimilar to that seen in other fully solvating electrolytes, such as
+in DOL:DME. In sharp contrast, the Li −S electrochemistry
+observed in THF
+2LiTFSI −TTE solvate closely resembled that
+of the ACN2LiTFSI −TTE electrolyte (see Figure S6 for
+details). Therefore, the presence of polar molecules with a 2:1
+ratio of a functional group to lithium salt seems to enable the
+unique electrochemistry in these solvate electrolytes.
+Physical and Chemical Characterization. As described
+earlier, the ACN −TTE cell shows a high capacity of ∼1430
+mAh g s−1at 55 °C, indicating a high sulfur utilization up to
+86%. The enhanced sulfur utilization and lowered polarization
+compared to room temperature cells is signi ﬁcant and could be
+the result of enhanced reaction kinetics from increasedpolysul ﬁde solvation, a solid-state reaction, or other factors.
+To further probe the reaction mechanism, operando XRD and
+XAS, polysul ﬁde solubility, and other physicochemical measure-
+ments were carried out.
+Ionic Conductivity and Polysul ﬁde Solubility. The ionic
+conductivity of ACN −TTE electrolyte increases only margin-
+ally to 2.64 mS cm
+−1at 55 °C from 1.59 mS cm−1at 27 °C
+(Figure S7 ). It is unlikely that such a small increase can solely
+explain the much improved and complex electrochemistry at
+moderately high temperatures. We also measured the solubilityof elemental sulfur and polysul ﬁdes (using Li
+2S6as the
+representative species) by UV −vis spectroscopy at 70 °C.
+These results are shown in Table 1 . The room temperature
+solubility of Li2S6in ACN −TTE was below the detection limit
+Table 1. Solubility Limit of Elemental Sulfur (S 8) and Li 2S6
+Determined Using UV −Vis Spectroscopy at an Elevated
+Temperature of 70 °C for Di ﬀerent Solvent/Electrolytes
+solubility (mg/mL)
+TTE ACN −TTE G4-LiTFSI G4-LiTFSI, rta
+Li2S6 0.11 0.20 4.90 0.57 (Li 2S4)
+S8 0.013 0.035 0.190
+aValues taken from ref 14(rt: room temperature).ACS Central Science Research Article
+DOI: 10.1021/acscentsci.7b00123
+ACS Cent. Sci. 2017, 3, 605 −613608
+
+of the UV −vis spectrometer. In contrast to the colorless
+solution at room temperature, the ACN −TTE electrolyte
+saturated with Li2S6shows a pale yellow color at 70 °C,
+indicating some solubility (see details in Figures S8a and S8c ).
+No precipitation occurred after the solution was cooled down
+to room temperature, even after 2 weeks. As quanti ﬁed by UV −
+vis spectroscopy, the ACN −TTE electrolyte can dissolve 0.20
+mg mL−1of Li 2S6, which corresponds to 0.2% of the total Li 2S6
+(if all the sulfur converted to Li 2S6) in a cell with an electrolyte
+to sulfur ratio of 10 mL g−1, or 0.02% at the target ratio of
+electrolyte to sulfur of 1 mL g−1. In stark contrast, TEGDME
+solubilizes ca. 100% of the Li2S8at an electrolyte to sulfur ratio
+of 4 mL g−1.26
+Also, sulfur exhibits 1 order of magnitude lower solubility
+(Table 1 ), excluding its role in enhancing the reaction kinetics.
+These results con ﬁrm that ACN −TTE sparingly solvates
+polysul ﬁdes at elevated temperature. This small but essential
+eﬀect acts as redox mediator for an otherwise solid-state
+reaction as we explain in the Discussion . Note that the ACN −
+TTE electrolyte shows almost double the solubility compared
+to pure TTE, which is likely due to the altered complexing
+behavior of the solvate at elevated temperatures: for instance,
+the presence of some free ACN solvent due to a shiftedequilibrium.34A TEGDME solvate (G4-LiTFSI) consisting of
+an equimolar ratio of TEGDME and LiTFSI, monitored usingthe same procedure, dissolves 25 times more Li
+2S6.
+Interestingly, however, G4-LiTFSI does not show major
+changes in its electrochemi cal behavior upon increasing
+temperature, much in the same way that DOL:DME does
+not.14GITT studies show that the G4-LiTFSI solvate exhibits
+an OCV of 2.35 V in the initial discharge characteristic of
+conversion of S 8to long-chain polysul ﬁdesfollowed by a
+second plateau of a lower voltage ( Figure S9 ). Clearly,
+increasing the solubility beyond a certain range might not
+necessarily be bene ﬁcial and/or only increasing the solubility is
+not su ﬃcient to improve the electrochemistry. Fine details of
+the solvate chemistry and structure may play a preeminent role
+in determining the nature of the solubilized intermediates. In
+fact, Dunning et al. suggest that a reactant solubility of theorder of 1 ×10
+−4M (i.e., 0.02 mg mL−1for Li2S6) is desired for
+long-lived and high-rate capability batteries based on
+precipitation/dissolution chemistry.35
+X-ray Di ﬀraction. Operando XRD was performed to
+understand the time-resolved evolution of crystalline species
+in the sparingly solvating electrolyte system. Although we
+observe the formation of crystalline Li 2S upon discharge and re-
+Figure 3. Operando XRD characterization of sulfur electrochemistry in two di ﬀerent electrolytes using ground KB-bulk sulfur electrodes. The XRD
+patterns of electrodes (a) after ﬁrst full discharge and (b) after ﬁrst full charge in ACN −TTE and DOL:DME electrolytes at room temperature (rt)
+or elevated temperatures, along with that of the pristine electrode. (c, e) The waterfall diagrams showing the evolution of XRD patterns (22 −33°)
+obtained operando as a function of discharge/charge states and (d, f) the peak-area quanti ﬁed evolution of crystalline sulfur ( α-o rβ-S8, blue dotted
+lines) and Li2S (green dotted lines) phases as a function of the capacity, during the ﬁrst full cycle for cells in (c) the DOL:DME electrolyte at 60 °C
+and (e) the ACN −TTE solvate electrolyte at 70 °C. The red patterns in the central position of panels c and e indicate the end of discharge; the
+colors in panels d and f code distinct stages with di ﬀerent compositions in terms of the presence of S8and Li2S (blue, only S8; green, only Li2S;
+yellow, neither S8nor Li2S; red, both S8and Li2S).ACS Central Science Research Article
+DOI: 10.1021/acscentsci.7b00123
+ACS Cent. Sci. 2017, 3, 605 −613609
+
+formation of sulfur for both ACN −TTE and DOL:DME
+systems ( Figures 3 a and 3b respectively), their evolution of S 8/
+Li2S is quite di ﬀerent. The individual di ﬀraction patterns as a
+function of discharge/charge are shown in Figures 3 c and 3e,
+respectively, as “waterfall ”plots. The evolution of elemental
+sulfur/Li 2S was quanti ﬁed by integrating the respective major
+peak areas in these patterns, and are presented along with the
+corresponding electrochemical pro ﬁles in Figures 3 d and 3f.
+On discharge, compared to the DOL:DME electrolyte where
+rapid consumption of sulfur is completed before the super-saturation point ( ﬁrst purple region, Figure 3 d), the ACN −
+TTE cell exhibits more gradual consumption of sulfur (purple
+region), which is complete only at the end of the second
+plateau ( ﬁrst pink region, Figure 3 f). However, no other
+crystalline phase is detected. For ACN −TTE, after the ﬁrst
+plateau, crystalline Li
+2S starts forming before the very end of
+the voltage dip (pink region, Figure 3 f), which may indicate a
+nucleation overpotential for the crystallization of Li 2S. As
+discussed in the Supporting Information , the dip has a complex
+response during extended cycling, and a de ﬁnitive under-
+standing is beyond the scope of the present study. Theproposed reaction corresponding to the voltage rise after the
+dip is discussed later. In summary, the linear increase of Li
+2S
+and an almost constant amount of sulfur over the secondplateau (pink region, Figure 3 f) suggests a two-phase reaction
+to form Li
+2S from the disproportionation of Li 2S2−4that
+involves sulfur. At the very end of discharge (corresponding tothe third plateau in GITT study, Figure 2 c), sulfur is fully
+consumed, resulting in the voltage drop.
+A salient contrasting feature of the two electrolyte systems is
+apparent on charge. While both commence discharge withorthorhombic α-S
+8, after charge, the ACN −TTE cell maintains
+theα-phase. However, a metastable monoclinic β-S8is obtained
+for the catholyte DOL:DME cell, consistent with thatpreviously reported.4This strongly suggests that a di ﬀerent
+conversion pathway exists for the ACN −TTE solvate, although
+its exact nature is still unclear.36,37Furthermore, for the
+DOL:DME system upon charge, sulfur formation begins only
+toward the ﬁnal stage of charging (S82−→β-S8+2 e−; purple
+region in Figure 3 d); however, sulfur forms much earlier for the
+ACN−TTE cell, just before the voltage rise (pink region,
+Figure 3 f). This early onset of sulfur formation indicates a more
+facile oxidation of short to mid chain length polysul ﬁde
+intermediates directly to sulfur. We further note the copresenceof solid S
+8and Li 2S in ACN −TTE (the red region in Figure 3 f),
+in contrast to their mutually exclusive presence in theDOL:DME system (purple and yellow regions in Figure 3 d).
+This demonstrates a quasi-solid-state reaction in the ACN −
+TTE system that is not dominated by polysul ﬁde solution
+mediation as in the DOL:DME system. The S
+8/Li2S evolution
+at room temperature for the ACN solvate system shows asimilar trend to that at elevated temperature ( Figure S10 ),
+although more unreacted S
+8is present on discharge. This
+means that sparing solvation at elevated temperature does notaﬀect the products of discharge/charge, but only alters the
+speciation pathway, as described above in the GITT studies,and later in the Discussion .
+X-ray Absorption Spectroscopy. In order to con ﬁrm that
+polysul ﬁde species are formed prior to the dip even during
+elevated temperature operation, operando XAS experiments
+were carried out. The data are qualitative rather thanquantitative owing to spectral distortion from self-absorptionof the large sulfur particles. Nonetheless, in agreement withprior room temperature studies, lithium polysul ﬁdes are indeed
+clearly generated upon the initiation of discharge ( Figure
+S11a).
+3XRD experiments ( Figure 3 andFigure S10 ) do not
+identify the formation of any new crystalline phase prior to thedip in ACN −TTE cells, irrespective of the temperature at
+which the electrochemistry is performed. Amorphous dischargeproducts, however, are invisible by XRD. Evidently, the earlyformation of Li
+2S2−4species results in the lower ﬁrst-plateau
+voltage of the ACN −TTE cells. Spectral evolution during
+operando XAS is largely consistent with the consumption of
+sulfur and subsequent growth of polysul ﬁdes on the surface of
+sulfur particles (see Figure S11 for details). Ex situ SEM and
+EDX studies were used to analyze the sulfur morphology anddistribution in the cathode and Li anode after cycling. The EDXsulfur mapping in the ACN −TTE system shows that the sulfur
+particles remain in a similar distribution as in the pristine
+electrode, upon cycling. Also, sulfur quanti ﬁcation in the
+lithium anode reveals that a factor of 10 less sulfur is foundcompared to a DOL:DME cell, which is in agreement with onlyminimal polysul ﬁde shuttling ( Figures S12 and S13 ).
+■DISCUSSION
+Proposed Reaction Scheme. Based on the observations
+reported above, we propose the following reaction scheme.Only two electrochemical reactions are utilized with equili-
+brium potentials suggested by observations made in the GITT
+study, though a slow relaxation process confounds the potentialforreaction 2 . The ﬁrst reaction, eq 1, is hypothesized to be the
+direct formation of a polysul ﬁde species Li
+2Sn·(4−n)S (i.e.,
+Li2S4) in a two phase process. The nominal stoichiometry Li 2S4
+is suggested based on Faraday ’s law; the observation of
+moderate- to short-chain polysul ﬁdes in XAS; and the absence
+of other crystalline species in XRD. Eq 2 corresponds to the
+reduction of a polysul ﬁde with some small but perhaps essential
+solubility in the electrolyte, here referred to as Li 2S6although
+LiS 3would also be possible. The remaining reactions are
+chemical in nature and do not require an electron transfer fromthe conducting network to proceed.
+++ ↔ =+−U1
+2S2 L i2 e L i S 2 . 2 V82 4(1)
+++ ↔ =+−U1
+2Li S Li e Li S 2.3 V26 23(2)
++↔ + LiS L iS L iS L iS r e d o x  m e d i a t i o n23 24 2 26
+(3)
++↔ LiS1
+8SL i S S c o n s u m p t i o n23 8 24 8
+(4)
+↔+ LiS L iS1
+4SL i S c o n s u m p t i o n23 2 8 23
+(5)
+We believe that the role of increasing temperature is to raise
+the concentration of a key reactant in the electrolyte, eq 2. This
+increased reactant concentration may be the result of highersolubility and/or increased driving force for the cleavage of adivalent polysul ﬁde into a monovalent radical such as shown in
+eq 6. Nonetheless the radical concentration is still low, i.e.,
+below the detection limit by XAS ( Figure S11 ).
+↔↔ LiS L iS 2 L i S2 6(s) 2 6(l) 3(l) (6)ACS Central Science Research Article
+DOI: 10.1021/acscentsci.7b00123
+ACS Cent. Sci. 2017, 3, 605 −613610
+
+Kinetic Modeling. To examine the feasibility of the
+proposed scheme, a kinetic model was created and solvednumerically to generate a voltage pro ﬁle, track temporal
+speciation, and quantify reaction rates (see Figure S14 ). The
+intermediate Li
+2S3was assumed to undergo rapid chemical
+reaction by eqs 3−5to minimize the number of unknown
+parameters to be ﬁt.Figure 4 illustrates the results for one set of
+rate constants for discharge at the C/30 rate. The model is able
+to recreate the voltage dip and higher voltage during the middle
+third of discharge as reported experimentally. Key observations
+from this simulation are that sulfur lingers and in someconditions regenerates during the middle third of discharge
+where the electrode potential rises near or above the standard
+potential for reaction 1 .
+Herein lies the counterintuitive nature to this new pathway.
+Theﬁrst reaction is more facile than the rest and thus controls
+the initial discharge voltage. This is seen in Figure 1 andFigure
+2where there is less polarization during the initial discharge.
+However, once reaction 1 has consumed a majority of sulfur,
+another reaction must carry the current. Our proposed schemesuggests that the equilibrium established by reactions 2 and4
+will generate a very small, but ﬁnite, quantity of a soluble
+polysul ﬁde species from the existing Li
+2S4generated by reaction
+1. These polysul ﬁdes are referred to here as Li2S6, but others
+are also possible. The dip observed during discharge is the
+overpotential necessary to drive reactions 2 and3. This then
+generates greater quantities of Li 2S6, lowering the overpotential
+for further production. This autocatalytic type behavior results
+in a quick rise in the potential if the electrolyte can solubilize
+the important redox mediator. We believe that the solutionconcentration of the latter is the di ﬀerence between room
+temperature and moderate temperature electrochemistry. Once
+suﬃcient polysul ﬁde solubility is reached, the redox mediation
+of S
+8and Li2S4allows for high speci ﬁc capacities to be accessed
+with minimal overpotential.
+The question remains as to why eq 1 is favored in the ACN −
+TTE class of electrolytes over the formation of long-chain
+polysul ﬁdes observed in traditional catholyte electrolytes such
+as DOL:DME, eqs 7 and8.38
+++ ↔ ° =+−U S 2Li 2e Li S 2.39 V82 8 (7)++ ↔ ° =+−U3
+2Li S Li e 2Li S 2.37 V28 26(8)
+We hypothesize that the dramatically reduced solubility of
+both elemental sulfur and polysul ﬁdes hinders the reaction
+kinetics of the traditional pathway to the point where eq 1 is
+favored. The competition between a solution pathway and a
+quasi-solid-state pathway likely always exists. In DOL:DME, thesolution pathway kinetics are at least an order of magnitudemore facile and thus the mixed potential is set by the solutionpathway shown in eqs 7 and8. Thus, a highly sloping regime is
+observed. Conversely in an electrolyte system that minimizesthe solution reduction of S
+8to Li 2S8and all the following redox
+mediation, we observe a classic two-phase reaction for the ﬁrst
+2.2 V plateau de ﬁned by eq 1. At the latter stages of reduction,
+the potential is again mixed and is therefore lower than the 2.3V expected from eq 2 alone.
+The variation in solution concentration of Li
+2S6is observed
+as the voltage rise after the dip and the increased overpotentialat the end of discharge. The voltage response in the regionsdominated by S and Li
+2S4suggests little dynamic change in
+solution concentration (i.e., rapid dissolution and precipitationat the solubility limit). Alternatively, the process proceeds in thesolid-state via a chemical transformation absent of concen-tration gradients. We have used the term quasi-solid-state todescribe this reaction. XRD and XAS studies leave unansweredquestions to the exact speciation and mechanism. However, webelieve that this unique pathway will be more completelyelucidated through future complementary operando experi-
+ments.
+■CONCLUSIONS
+In the Li −S battery, the use of sparingly solvating electrolytes
+provides a unique approach to control reactant distribution andhence the electrochemistry of the cell, while suppressing thesolubility of polysul ﬁdes. While such sparingly solvating systems
+such as the ACN
+2TFSI−TTE examined here are e ﬀectively
+“nonsolvent ”electrolytes at room temperature which results
+in signi ﬁcant cell polarization moderately raising the temper-
+ature promotes the solubility of key reaction intermediates. Itenables operation at practical rates with minimal overpotential.More importantly, the electrochemical pro ﬁle is profoundly
+changed by comparison to that observed in fully solvatingelectrolytes such as the well-known DOL:DME system. Whilelithium sul ﬁde, Li
+2S, is still formed on discharge and consumed
+on charge as proven by operando XRD measurements, the very
+low but non-negligible solubility of polysul ﬁdes in the
+ACN2TFSI−TTE electrolyte fundamentally alters the pathway
+to form lithium sul ﬁde. This gives rise to a quasi-solid-state
+reaction and minimal polysul ﬁde shuttling. The initial
+formation of intermediate- to short-chain polysul ﬁdes is also
+in sharp contrast to a typical solvated electrolyte system wherelong-chain polysul ﬁdes are favored at the start. We propose that
+this owes to a change in relative kinetic rates for competingreactions, because the dramatically reduced solubility of bothelemental sulfur and polysul ﬁdes hinders the reaction kinetics
+of the traditional pathway. Pairing sparingly solvating electro-
+lytes with a protected Li-metal anode is the next step in thepath to mitigate the polysul ﬁde shuttle e ﬀect, and reach a high
+energy density and long-lived Li −S battery by minimizing
+electrolyte volume and polysul ﬁde crossover. More generally,
+however, this discovery opens the door to tailored design basedon modifying the electrolyte local environment to tune and
+Figure 4. Simulated voltage pro ﬁle using a kinetic model with a set of
+rate constants for discharge at the C/30 rate (1C = 1675 mAgs−1). The
+colored lines indicate the simulated evolution of each sulfur species as
+a function of speci ﬁc capacity.ACS Central Science Research Article
+DOI: 10.1021/acscentsci.7b00123
+ACS Cent. Sci. 2017, 3, 605 −613611
+
+ultimately control the reaction pathway of many precipitation −
+dissolution chemistries.
+■ASSOCIATED CONTENT
+*SSupporting Information
+The Supporting Information is available free of charge on theACS Publications website at DOI: 10.1021/acscentsci.7b00123 .
+Experimental details, electrochemical studies (E/S ratio
+calculation, charge/discharge pro ﬁles, cycle performance
+and GITT study), ionic conductivity, polysul ﬁde
+solubility measurement, operando XAS/XRD studies,
+SEM/EDX study, and a kinetic model ( PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+*(M.B.) E-mail: mali@aps.anl.gov .
+*(K.G.G.) E-mail: kevinggallagher@gmail.com .
+*(L.F.N.) E-mail: lfnazar@uwaterloo.ca .
+ORCID
+Quan Pang: 0000-0003-0712-6952
+Sang-Don Han: 0000-0002-2931-659X
+Linda F. Nazar: 0000-0002-3314-8197
+Author Contributions
+‡These authors (C.-W.L. and Q.P.) contributed equally.
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+We gratefully acknowledge Dr. Larry Curtiss, Dr. Marine
+Cuisinier, Dr. Brian Adams, Dr. Tylan Watkins, Dr. Heng-LiangWu, Dr. Kim See, Dr. Kah Chun Lau, Dr. Hao Wang, MengyaoGao, and Dr. Zhengcheng Zhang for helpful discussions. Theauthors thank the sta ﬀat 9 BM for help with XAS studies. This
+work was supported as part of the Joint Center for EnergyStorage Research, an Energy Innovation Hub funded by theU.S. Department of Energy, O ﬃce of Science, Basic Energy
+Sciences. The submitted manuscript has been created byUChicago Argonne, LLC, Operator of Argonne NationalLaboratory ( “Argonne ”). Argonne, a U.S. Department of
+Energy O ﬃce of Science laboratory, is operated under Contract
+No. DE-AC02-06CH11357. The U.S. Government retains foritself, and others acting on its behalf, a paid-up nonexclusive,irrevocable worldwide license in said article to reproduce,prepare derivative works, distribute copies to the public, andperform publicly and display publicly, by or on behalf of theGovernment. The Department of Energy will provide publicaccess to these results of federally sponsored research inaccordance with the DOE Public Access Plan. http://energy.
+gov/downloads/doe-public-access-plan .
+■REFERENCES
+(1) Bruce, P. G.; Freunberger, S. A.; Hardwick, L. J.; Tarascon, J.-M.
+Li-O 2and Li-S batteries with high energy storage. Nat. Mater. 2012 ,
+11,1 9−29.
+(2) Manthiram, A.; Fu, Y.; Chung, S.-H.; Zu, C.; Su, Y.-S.
+Rechargeable Lithium −Sulfur Batteries. Chem. Rev. 2014 ,114,
+11751−11787.
+(3) Cuisinier, M.; Cabelguen, P. E.; Adams, B. D.; Garsuch, A.;
+Balasubramanian, M.; Nazar, L. F. Unique behaviour of nonsolvents
+for polysulphides in lithium-sulphur batteries. Energy Environ. Sci.
+2014 ,7, 2697 −2705.( 4 )U r b o n a i t e ,S . ;P o u x ,T . ;N o v a ́k, P. Progress Towards
+Commercially Viable Li −S Battery Cells. Adv. Energy Mater. 2015 ,5,
+1500118.
+(5) Eroglu, D.; Zavadil, K. R.; Gallagher, K. G. Critical Link between
+Materials Chemistry and Cell-Level Design for High Energy Density
+and Low Cost Lithium-Sulfur Transportation Battery. J. Electrochem.
+Soc.2015 ,162, A982 −A990.
+(6) Nelson, J.; Misra, S.; Yang, Y.; Jackson, A.; Liu, Y.; Wang, H.; Dai,
+H.; Andrews, J. C.; Cui, Y.; Toney, M. F. In Operando X-ray
+Diffraction and Transmission X-ray Microscopy of Lithium SulfurBatteries. J. Am. Chem. Soc. 2012 ,134, 6337 −6343.
+(7) Diao, Y.; Xie, K.; Xiong, S.; Hong, X. Analysis of Polysulfide
+Dissolved in Electrolyte in Discharge-Charge Process of Li-S Battery. J.
+Electrochem. Soc. 2012 ,159, A421 −A425.
+(8) Nazar, L. F.; Cuisinier, M.; Pang, Q. Lithium-sulfur batteries.
+MRS Bull. 2014 ,39, 436−442.
+(9) Hagen, M.; Hanselmann, D.; Ahlbrecht, K.; Mac ̧a, R.; Gerber, D.;
+Tu ̈bke, J. Lithium −Sulfur Cells: The Gap between the State-of-the-Art
+and the Requirements for High Energy Battery Cells. Adv. Energy
+Mater. 2015 ,5, 1401986.
+(10) Mikhaylik, Y. V.; Akridge, J. R. Polysulfide Shuttle Study in the
+Li/S Battery System. J. Electrochem. Soc. 2004 ,
+151, A1969 −A1976.
+(11) Yu, X.; Pan, H.; Zhou, Y.; Northrup, P.; Xiao, J.; Bak, S.; Liu, M.;
+Nam, K.-W.; Qu, D.; Liu, J.; Wu, T.; Yang, X.-Q. Direct Observation of
+the Redistribution of Sulfur and Polysufides in Li −S Batteries During
+the First Cycle by In Situ X-Ray Fluorescence Microscopy. Adv. Energy
+Mater. 2015 ,5, 1500072.
+(12) Peng, H.-J.; Huang, J.-Q.; Liu, X.-Y.; Cheng, X.-B.; Xu, W.-T.;
+Zhao, C.-Z.; Wei, F.; Zhang, Q. Healing High-Loading Sulfur
+Electrodes with Unprecedented Long Cycling Life: Spatial Hetero-geneity Control. J. Am. Chem. Soc. 2017 ,DOI: 10.1021/jacs.6b12358 .
+(13) Cheng, L.; Curtiss, L. A.; Zavadil, K. R.; Gewirth, A. A.; Shao, Y.;
+Gallagher, K. G. Sparingly Solvating Electrolytes for High Energy
+Density Lithium −Sulfur Batteries. ACS Energy Lett. 2016 ,1, 503−509.
+(14) Dokko, K.; Tachikawa, N.; Yamauchi, K.; Tsuchiya, M.;
+Yamazaki, A.; Takashima, E.; Park, J.-W.; Ueno, K.; Seki, S.; Serizawa,
+N.; Watanabe, M. Solvate Ionic Liquid Electrolyte for Li −S Batteries. J.
+Electrochem. Soc. 2013 ,160, A1304 −A1310.
+(15) Ueno, K.; Park, J. W.; Yamazaki, A.; Mandai, T.; Tachikawa, N.;
+Dokko, K.; Watanabe, M. Anionic Effects on Solvate Ionic LiquidElectrolytes in Rechargeable Lithium-Sulfur Batteries. J. Phys. Chem. C
+2013 ,117, 20509 −20516.
+(16) Seo, D. M.; Borodin, O.; Han, S.-D.; Boyle, P. D.; Henderson,
+W. A. Electrolyte Solvation and Ionic Association II. Acetonitrile-Lithium Salt Mixtures: Highly Dissociated Salts. J. Electrochem. Soc.
+2012 ,159, A1489 −A1500.
+(17) Yamada, Y.; Furukawa, K.; Sodeyama, K.; Kikuchi, K.; Yaegashi,
+M.; Tateyama, Y.; Yamada, A. Unusual Stability of Acetonitrile-BasedSuperconcentrated Electrolytes for Fast-Charging Lithium-Ion Bat-
+teries. J. Am. Chem. Soc. 2014 ,136, 5039 −5046.
+(18) Yamin, H.; Gorenshtein, A.; Penciner, J.; Sternberg, Y.; Peled, E.
+Lithium Sulfur Battery: Oxidation/Reduction Mechanisms of Poly-
+sulfides in THF Solutions. J. Electrochem. Soc. 1988 ,135, 1045−1048.
+(19) Cheon, S.-E.; Ko, K.-S.; Cho, J.-H.; Kim, S.-W.; Chin, E.-Y.;
+Kim, H.-T. Rechargeable Lithium Sulfur Battery: I. Structural Change
+of Sulfur Cathode During Discharge and Charge. J. Electrochem. Soc.
+2003 ,150, A796 −A799.
+(20) Lu, Y.-C.; He, Q.; Gasteiger, H. A. Probing the Lithium −Sulfur
+Redox Reactions: A Rotating-Ring Disk Electrode Study.
+J. Phys. Chem.
+C2014 ,118, 5733 −5741.
+(21) Suo, L. M.; Hu, Y. S.; Li, H.; Armand, M.; Chen, L. Q. A new
+class of Solvent-in-Salt electrolyte for high-energy rechargeablemetallic lithium batteries. Nat. Commun. 2013 ,4, 1481.
+(22) Pang, Q.; Kundu, D.; Cuisinier, M.; Nazar, L. F. Surface-
+enhanced redox chemistry of polysulphides on a metallic and polar
+host for lithium-sulphur batteries. Nat. Commun. 2014 ,5, 4759.
+(23) Weng, W.; Pol, V. G.; Amine, K. Ultrasound assisted design of
+sulfur/carbon cathodes with partially fluorinated ether electrolytes forhighly efficient Li/S batteries. Adv. Mater. 2013 ,25, 1608 −1615.ACS Central Science Research Article
+DOI: 10.1021/acscentsci.7b00123
+ACS Cent. Sci. 2017, 3, 605 −613612
+
+(24) Shin, E. S.; Kim, K.; Oh, S. H.; Cho, W. I. Polysulfide
+dissolution control: the common ion effect. Chem. Commun. 2013 ,49,
+2004−2006.
+(25) Yamada, Y.; Yamada, A. Review-Superconcentrated Electrolytes
+for Lithium Batteries. J. Electrochem. Soc. 2015 ,162, A2406 −A2423.
+(26) Zhang, S.; Ueno, K.; Dokko, K.; Watanabe, M. Recent Advances
+in Electrolytes for Lithium-Sulfur Batteries. Adv. Energy Mater. 2015 ,5,
+1500117.
+(27) Park, J. W.; Ueno, K.; Tachikawa, N.; Dokko, K.; Watanabe, M.
+Ionic Liquid Electrolytes for Lithium-Sulfur Batteries. J. Phys. Chem. C
+2013 ,117, 20531 −20541.
+(28) Yuan, L.; Feng, J.; Ai, X.; Cao, Y.; Chen, S.; Yang, H. Improved
+dischargeability and reversibility of sulfur cathode in a novel ionicliquid electrolyte. Electrochem. Commun. 2006 ,8, 610−614.
+(29) Park, J. W.; Yamauchi, K.; Takashima, E.; Tachikawa, N.; Ueno,
+K.; Dokko, K.; Watanabe, M. Solvent Effect of Room Temperature
+Ionic Liquids on Electrochemical Reactions in Lithium-Sulfur
+Batteries. J. Phys. Chem. C 2013 ,117, 4431 −4440.
+(30) Huang, J.-Q.; Liu, X.-F.; Zhang, Q.; Chen, C.-M.; Zhao, M.-Q.;
+Zhang, S.-M.; Zhu, W.; Qian, W.-Z.; Wei, F. Entrapment of sulfur in
+hierarchical porous graphene for lithium −sulfur batteries with high
+rate performance from −40 to 60 °C.Nano Energy 2013 ,2, 314−321.
+(31) Ji, X.; Lee, K. T.; Nazar, L. F. A highly ordered nanostructured
+carbon-sulphur cathode for lithium-sulphur batteries. Nat. Mater.
+2009 ,8, 500−506.
+(32) Zhang, S. S. Effect of Discharge Cutoff Voltage on Reversibility
+of Lithium/Sulfur Batteries with LiNO3-Contained Electrolyte. J.
+Electrochem. Soc. 2012 ,159, A920 −A923.
+(33) Gotoh, N.; Hayasaka, M. Glass-ceramics. U.S. Patent 5028567
+A, Jul 2, 1991.
+(34) See, K. A.; Wu, H. L.; Lau, K. C.; Shin, M.; Cheng, L.;
+Balasubramanian, M.; Gallagher, K. G.; Curtiss, L. A.; Gewirth, A. A.
+Effect of Hydrofluoroether Cosolvent Addition on Li Solvation inAcetonitrile-Based Solvate Ele ctrolytes and Its Influence on S
+Reduction in a Li-S Battery. ACS Appl. Mater. Interfaces 2016
+,8,
+34360−34371.
+(35) Ruetschi, P. Review on the lead acid battery science and
+technology. J. Power Sources 1977 ,2,3−120.
+(36) Walus ́, S.; Barchasz, C.; Bouchet, R.; Lepre ̂tre, J.-C.; Colin, J.-F.;
+Martin, J.-F.; Elkaïm, E.; Baehtz, C.; Alloin, F. Lithium/Sulfur Batteries
+Upon Cycling: Structural Modifications and Species Quantification byIn Situ and Operando X-Ray Diffraction Spectroscopy. Adv. Energy
+Mater. 2015 ,5, 1500165.
+(37) Lowe, M. A.; Gao, J.; Abruna, H. D. Mechanistic insights into
+operational lithium-sulfur batteries by in situ X-ray diffraction and
+absorption spectroscopy. RSC Adv. 2014 ,4, 18347 −18353.
+(38) Kumaresan, K.; Mikhaylik, Y.; White, R. E. A Mathematical
+Model for a Lithium −Sulfur Cell. J. Electrochem. Soc. 2008 ,155,
+A576−A582.ACS Central Science Research Article
+DOI: 10.1021/acscentsci.7b00123
+ACS Cent. Sci. 2017, 3, 605 −613613
+

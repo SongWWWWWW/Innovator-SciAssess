@@ -1,0 +1,437 @@
+Temperature Dependence of Self-Di ﬀusion Coe ﬃcients of Ions and
+Solvents in Ethylene Carbonate, Propylene Carbonate, and Diethyl
+Carbonate Single Solutions and Ethylene Carbonate + Diethyl
+Carbonate Binary Solutions of LiPF 6Studied by NMR
+Kikuko Hayamizu *
+National Institute of Advanced Industrial Science and Technology, AIST Tsukuba Center 2, Tsukuba 305-8568, Japan
+ABSTRACT: The self-di ﬀusion coe ﬃcients, D, of lithium, anions, and solvents in
+four binary-solution electrolytes of ethylene carbonate (EC) −diethyl carbonate
+(DEC) and three single-solution electrolytes of EC, DEC, and propylene carbonate(PC) including 1 M LiPF
+6were measured by1H,7Li, and19F NMR spectroscopy
+from (353 to 243) K or above freezing for seven solution electrolytes. In the single
+DEC electrolyte, DLiand DPF6had almost the same values at every temperature,
+whereas DLiwas smaller than DPF6in the EC and PC solutions. In the binary EC −
+DEC electrolytes, as the ratio of EC increased, DLigradually became smaller, while
+DPF6remained almost unchanged in the temperature range studied. At 303 K, the degree of ion dissociation αwas evaluated from
+the ionic conductivity, DLiandDPF6. The αvalue increased from 0.17 to 0.71 as the EC ratio increased from (0 to 100) %.
+■INTRODUCTION
+Important solution electrolytes used for lithium ion batteries
+(LIB) are mixed solvent systems composed of ethylenecarbonate (EC), propylene carbonate (PC), dimethyl carbonate
+(DMC), ethyl methyl carbonate (EMC), diethyl carbonate
+(DEC), and so on. Although LiPF
+6is well-known to have
+disadvantages such as thermal instability, HF (hydrogenﬂuoride) formation, and other reasons, it is still one of the
+most important lithium salts for producing practical LIB. Manystudies have been reported on their physicochemical propertiessuch as the ionic conductivity, dielectric constant, viscosity, and
+thermal properties. In particular, systematic studies on the ionic
+conductivity, viscosity, dielectric constant, and other propertieshave been reported for the PC −DEC and PC −EC binary
+solvent systems in wide ranges of solvent composition, lithiumsalt concentration, and temperature for LiPF
+6and LiBF 4.1−5
+However, self-di ﬀusion coe ﬃcients ( D) of individual compo-
+nents ( Dsolvent ,Danion,a n d DLi)i nt h eb i n a r ys o l u t i o n
+electrolytes including LiPF 6or LiBF 4have not yet been
+reported. We have reported Dvalues of the components for the
+binary solvent systems composed of the PC-1,2-dimethoxy-ethane (DME) and PC-DEC systems including LiN(SO
+2CF3)2
+(LiTFSA),6where the values of Dsolvent,DTFSA, and DLiwere
+measured by the pulsed-gradient spin −echo (PGSE) NMR
+method7of1H,7Li, and19F resonances, respectively. Also we
+reported Dvalues in single-solvent electrolytes including
+various lithium salts.8−12The Dvalues of organic solution
+electrolytes used for LIBs have also been reported.13−17
+To analyze the self-di ﬀusion coe ﬃcients of the lithium
+electrolytes, we assumed that the classical Stokes −Einstein
+equation holds asπη=DkT
+crs (1)
+where kis the Boltzmann constant, rsis the Stokes radius of the
+diﬀusing species, ηis the viscosity, and the constant c
+theoretically ranges between 4 to 6 for slip and stick boundaryconditions, respectively.
+7,18Here since the individual self-
+diﬀusion coe ﬃcients for the ions and solvents were measured,
+we assume that
+πη πη== DkT
+crDkT
+crandsolv
+ssolv ion
+sion(2)
+where rsionandrssolvare the Stokes radii for the ions and solvents,
+respectively, and candηare assumed to be the same for the all
+species. We have proposed an empirical R-parameter as8−12
+=∝RD
+Dr
+rsolv
+ionsion
+ssolv(3)
+The di ﬀusion coe ﬃcient of a species is inversely proportional to
+its hydrodynamic size, and Rbecomes a semiquantitative
+measure of the degree of ion solvation and ion association if theion and/or ion pair di ﬀuse as a unit for a longer time interval
+than the di ﬀusion measurement.
+The self-di ﬀusion coe ﬃcients of cations ( D
++) and anions
+(D−) measured by NMR are the weighted average values of the
+charged ions and the neutral (paired) ions. On the other hand,
+ionic conductivity measures the ion migration of charge
+Received: March 11, 2012
+Accepted: May 31, 2012
+Published: June 13, 2012Article
+pubs.acs.org/jced
+© 2012 American Chemical Society 2012 dx.doi.org/10.1021/je3003089 |J. Chem. Eng. Data 2012, 57, 2012 −2017
+Downloaded via UNIV TOWN OF SHENZHEN on November 23, 2022 at 06:46:20 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+carrying ions. The ionic conductivity calculated by the Nernst −
+Einstein (NE) equation from the ion di ﬀusion coe ﬃcients is
+always higher than the values determined by the electro-chemical alternating current (ac) method. As shown in ourprevious papers,
+10,11it is necessary to modify the NE equation
+by introducing the degree of ion association, ξ, such that
+σξ=+ −+−Ne
+kTDD( )(1 )D2
+(4)
+where Nis the number of ions included in a unit volume
+without distinguishing ion dissociation states. For convenience
+we de ﬁne the degree of dissociation as α=( 1−ξ) because it is
+more directly related to the conductivity. We have con ﬁrmed
+that ξis extrapolated to zero at in ﬁnite dilution for the PC and
+GBL electrolytes including LiTFSA and LiBF 4studied in
+inﬁnitesimal con centrations.10In the present paper, the
+temperature-dependent Ds are studied for the binary EC −
+DEC and single-solvent EC, DEC, and PC systems including 1M LiPF
+6. The basic properties of the three pure solvents are
+given in Table 1.
+■EXPERIMENTAL SECTION
+Sample Preparation. Lithium battery-grade EC, PC, DEC,
+and LiPF6were purchased from Tomiyama Pure Chemical
+Industries Ltd., Tokyo. The sample preparation was carried outin a dry atmosphere to prevent the inclusion of moisture. Themolar ratio of the mixed solvents was adjusted, and LiPF
+6was
+added in a 1 M concentration. For NMR measurements, eachelectrolyte was placed into a 5 mm NMR microtube with a
+special insert to a height of 3 mm to prevent convection e ﬀects
+at higher temperatures,20which sample tube was a modi ﬁed
+one from a 5 mm NMR microtube (BMS-005J, Shigemi,Tokyo).
+NMR Measurements. The PGSE-NMR measurements
+were made using a TecMag Apollo system with a 4.7 T widebore magnet equipped with JEOL gradient probes and acurrent ampli ﬁer. The temperature was varied with a JEOL
+GSH-200 console. D
+solvent,DPF6, and DLiwere measured using
+1H,19F, and7Li NMR at (200, 184, and 77.7) MHz,
+respectively from (233 to 353) K, except for EC and PC
+single-solvent systems and a EC rich binary solvent systemwhich were frozen above 233 K. All of the spectra did notinclude any impurity peaks. The simple Hahn spin −echo based
+sequence incorporating a ﬁeld-gradient pulse in each τperiod
+was used to measure Dand was calculated by plotting the echo
+attenuation ( E) according to eq 5 for a single di ﬀusing species
+in an isotropic medium,
+7
+γδ δ =− Δ −Eg D exp( ( /3))222(5)where gis the strength, δis the duration of a gradient pulse, and
+Δis the interval of the gradient pulses. In the present
+experiments, the data were obtained by setting Δas 50 ms and
+varying the δvalues between (0.1 and 2) ms, except for in the
+higher temperature region. Since the convection e ﬀects become
+signiﬁcant at high temperatures and cause the apparent Dto be
+larger with longer Δ, we measured Dwith varying Δand
+conﬁrmed that the data do not include the convection e ﬀect.
+The maximum gvalue was 12 Tm−1. The gradient settings used
+were chosen to cause su ﬃcient signal attenuation to enable an
+accurate estimation of the di ﬀusion coe ﬃcients. The errors of D
+estimated from the plots following to eq 5 were less than 5 %.21
+Ionic Conductivity Measurements. The ionic conductiv-
+ity was determined by the ac impedance method on a Solarton
+1286 electrochemical Interface and 1255 frequency response
+analyzer controlled by a personal computer. The electrolyte
+samples were poured into a sealed glass cell with the Pt
+electrodes. The measurements were carried out from 100 Hz to
+1 MHz at 303 K.
+■RESULTS AND DISCUSSION
+Self-Di ﬀusion Coe ﬃcient for Single-Solvent Electro-
+lytes. The temperature-dependent Dsolv,DPF6, and DLivalues
+are given in Table 2 for 1 M LiPF 6solution electrolytes for PC,
+EC, and DEC in the temperature range between (243 and 353)
+K, which is a slightly larger temperature range for LIBs. The
+solutions of PC and EC were frozen at (243 and 283) K,
+respectively. Arrhenius plots were made for the three samples in
+Figure 1 for (a) 1 M LiPF 6in DEC solution and (b) 1 M LiPF 6
+in EC and PC solutions on the same chart. The Arrhenius plotswere curved except for D
+DECin Figure 1a. When the EC
+solution was frozen at 283 K, the behaviors of Dwere similar in
+the EC and PC solutions above 293 K, where slightly larger D
+values were obtained in the EC than in PC solutions. Since EC
+is solid at ambient temperature, the preparation of PC solutions
+is easier. Here we found parallel relations in the D's between
+EC and PC solutions. The Vogel −Fulcher −Tamman (VFT) ﬁt
+likeD=Doexp(−B/(T−To)) was made, where Do,B, and To
+areﬁtting parameters. The values obtained are summarized in
+Table 3. Since the D's of EC were obtained in a narrow
+temperature range, we did not attempt ﬁtting for the D's of the
+EC solution. DDECwas found to have a linear ﬁt, and the
+activation energy was 15.2 ±0.3 kJ mol−1.
+Self-Di ﬀusion Coe ﬃcient for Binary-Solvent Electro-
+lytes. The temperature-dependent values of Dsolvent,DPF6, and
+DLifor the EC −DEC binary electrolytes for four compositions
+are summarized in Table 4, and the Arrhenius plots are shown
+in Figure 2. The VFT ﬁtting parameters of the DDEC,DEC,DPF6,
+andDLiare summarized in Table 5. In the EC/DEC 2:8 binary
+electrolyte, DDEC>DEC>DPF6>DLithroughout the whole
+temperature range. When the EC ratio increased, the
+diﬀerences between DDECand DECbecame smaller, and they
+became almost the same in the high-temperature region for the
+EC/DEC 4:6 electrolyte and in the low-temperature region for
+the EC/DEC 6:4 electrolyte. In the EC/DEC 8:2 electrolyte,
+DECwas slightly larger than DDEC. Since the viscosity and
+dielectric constant of DEC and EC are quite di ﬀerent, it is
+surprising that the DDECand DEChave similar values in the
+binary systems. We observed similar phenomena in PC −DEC
+binary systems but not in PC −DME binary systems.6In the
+PC−DEC binary systems DDECwas always slightly larger thanTable 1. Basic Properties of the Solvents19
+chemical name MF BP/K ηaεaDN
+EC ethylene
+carbonateC3H4O3 521 1.930d40d16.4
+PC propylene
+carbonateC4H6O3 515 2.530b64.92b15.1
+DEC diethyl
+carbonateC5H10O3 400 0.748b2.820c16.0
+aη(viscosity, mPa ·s) and ε(dielectric constant) data.bAt 298 K.cAt
+293 K.dAt 313 K.Journal of Chemical & Engineering Data Article
+dx.doi.org/10.1021/je3003089 |J. Chem. Eng. Data 2012, 57, 2012 −2017 2013
+
+DPC. The similar values of the solvent di ﬀusion coe ﬃcients in
+the binary systems suggest solvent −solvent interactions
+between DEC and EC or DEC and PC, because of thecommon substructure O −CO−O in DEC, EC, and PC.
+Composition Dependence of D.The composition
+dependences of D
+EC,DDEC,DPF6, and DLiare shown in Figure
+3 for (a) 353 K, (b) 303 K, and (c) 263 K. The EC solution was
+frozen at 283 K. In the single DEC solution, DPF6andDLihave
+similar values throughout the whole temperature range, as
+shown in Figure 1. When EC was added, DLibecame smaller as
+the EC ratio increased. On the other hand, DPF6was almost
+unchanged at every temperature. This indicates that EC
+molecules interact directly with Li ions while PF 6is almost
+independent of EC, especially at higher temperatures. DDEC
+decreased with the increase of the EC ratio, while the change of
+DECwas smaller. As pointed out above, DDECand DEChave
+similar values in the binary solvents of EC/DEC 4:6 and 6:4systems. It is noted that D
+ECbecomes slightly larger than DDEC
+solutions with a higher EC ratio, in spite of the large di ﬀerences
+inDvalues observed in single-solvent electrolytes at EC equal
+to (0 and 100) mol %.
+In Figure 4 DEC,DPF6, and DLiare plotted on the same chart
+against DDEC for the binary and single-solvent systems
+measured at (a) 263 K, (b) 303 K, and (c) 353 K. It is clearlyshown that D
+Liis proportional to DDECand the experimental
+ratio of DLi/DDECis approximately 0.5. The most important
+function of DEC in a practical LIB is the reduction of viscosityin the mixed electrolytes to promote ionic conductivity. In thisstudy, a good relationship between D
+LiandDDECis consistent
+with the known concept that the combination of DEC and ECis suitable for practical usage. It is noted that D
+ECandDDECare
+almost parallel and DLiis also proportional to DEC. On the
+other hand, DPF6is not sensitive to solvent composition.
+In Figure 5, R-parameters, RLi=DEC/DLiandDDEC/DLiand
+RPF6=DEC/DPF6and DDEC/DPF6, are plotted against mol % of
+EC at 303 K. Similar plots are obtained for the data measured at
+(353 and 263) K. Since the values of DECand DDECwere
+diﬀerent in the EC/DEC 2:8 solution, the di ﬀerences in the RLi
+and RPF6values referred to EC or DEC are slightly di ﬀerent.
+The RLiis almost 2.2 and insensitive to the EC ratio. On the
+other hand, RPF6decreased as the EC ratio increased. The van
+der Waals radii of Li, PF 6, PC, and EC were proposed to be
+(0.076, 0.254, 0.276, and 0.258) nm, respectively,22,23and the
+lithium ion is clearly much smaller than other species. Thesmallest D
+Lisuggests that a lithium ion di ﬀuses with an anion or
+solvents or both. The calculated van der Waals ratio of PF 6
+versus that of EC, rEC/rPF6,is 0.98. The experimental RPF6
+c h a n g e df r o m2 . 1t o1 . 2w i t ht h ec h a n g eo ft h eE C
+concentration from (0 to 100) %. Furthermore, RPF6and RLiTable 2. Temperature-Dependent Dsolv,DPF6, andDLiin 1 M
+LiPF 6for Single-Solvent Systems of PC, EC, and DEC (10−10
+m2·s−1)
+T/K PC PF 6 Li
+1 M LiPF 6in PC
+353 5.93 5.17 2.94343 4.91 4.27 2.53333 4.10 3.59 2.00323 3.34 2.91 1.60313 2.59 2.28 1.23303 2.04 1.84 0.96293 1.50 1.31 0.69283 1.06 0.952 0.48273 0.742 0.636 0.32263 0.472 0.408 0.185253 0.274 0.235 0.10
+1 M LiPF
+6in EC
+353 7.10 5.80 3.40343 5.97 5.10 2.83333 5.04 4.30 2.33323 4.04 3.63 1.82
+313 3.30 2.81 1.53
+303 2.59 2.14 1.13293 1.91 1.60 0.85
+1 M LiPF
+6in DEC
+353 14.5 7.43 7.10343 12.6 6.21 5.75333 10.7 5.30 5.00323 9.34 4.38 4.33313 7.50 3.77 3.40303 5.80 2.75 2.70293 5.10 2.43 2.27283 4.21 2.02 1.83273 3.37 1.71 1.60263 2.54 1.17 1.06253 2.07 0.77 0.69243 1.47 0.52 0.48
+Figure 1. Arrhenius plots of Dsolvent,DPF6, and DLifor (a) DEC
+solution, □, DEC; △,P F 6;▽, Li, and (b) PC and EC single-solvent
+systems,○, EC;△,P F6;▽, Li in the EC solution and ●, PC;▲,P F6;
+and▼, Li in the PC solution. The VFT ﬁtting curves are shown. DDEC
+had a linear ﬁt.Table 3. Fitting Parameters for VFT Equation for the
+Diﬀusion Coe ﬃcients Dof Single Electrolytes of PC and
+DEC for D=Doexp(−B/(T−To)
+sample component D0/(m2·s−1)B/T−1To(T) R2
+LiPF 6in PC PC 2.04 ·10−8759 138 0.99987
+PF6 1.74 ·10−8748 140 0.99979
+Li 1.38 ·10−8807 141 0.99929
+LiPF 6in DEC PF 6 2.13 ·10−8868 98 0.99793
+Li 1.86 ·10−8821 106 0.99864Journal of Chemical & Engineering Data Article
+dx.doi.org/10.1021/je3003089 |J. Chem. Eng. Data 2012, 57, 2012 −2017 2014
+
+Table 4. Di ﬀusion Coe ﬃcients of Solvents, PF 6, and Li in Four 1 M LiPF 6EC−DEC Binary Electrolytes (10−10m2·s−1)
+T/K DEC EC PF6 Li DEC EC PF6 Li
+EC/DEC 2:8 EC/DEC 4:6
+353 11.1 9.96 6.85 5.00 9.31 9.32 7.11 4.36343 9.56 8.22 5.63 4.25 7.84 7.76 5.61 3.82333 8.41 7.44 4.93 3.64 6.57 6.34 4.70 3.13323 6.80 5.90 4.00 2.83 5.48 5.49 3.80 2.55313 5.89 4.98 3.40 2.38 4.41 4.49 3.28 2.03
+303 4.57 3.80 2.66 1.88 3.60 3.5 2.61 1.70
+293 3.65 3.02 2.08 1.47 3.06 2.94 2.15 1.33283 2.82 2.28 1.63 1.10 2.39 2.29 1.63 1.08273 2.15 1.66 1.18 0.830 1.79 1.68 1.11 0.734263 1.60 1.20 0.935 0.633 1.27 1.16 0.831 0.494253 1.09 0.800 0.568 0.390 0.868 0.768 0.53 0.300243 0.740 0.521 0.362 0.238 0.538 0.451 0.297 0.169233 0.446 0.296 0.204 0.132 0.239 0.229 0.179 0.104
+EC/DEC 6:4 EC/DEC 8:2
+353 7.76 8.25 6.24 4.00 6.91 7.87 6.10 3.67343 6.47 6.92 5.16 3.41 5.87 6.68 5.40 3.30333 5.58 5.93 4.48 2.83 4.88 5.46 4.45 2.55323 4.52 4.97 3.49 2.20 4.14 4.62 3.75 2.07313 3.73 3.98 3.00 1.85 3.22 3.62 2.90 1.65303 2.99 3.15 2.41 1.41 2.57 2.91 2.41 1.27293 2.40 2.50 1.95 1.11 1.98 2.23 1.76 0.952283 1.88 1.87 1.39 0.780 1.50 1.68 1.34 0.721273 1.30 1.35 0.980 0.538 1.14 1.23 0.960 0.500263 0.933 0.900 0.621 0.361 0.785 0.865 0.660 0.337253 0.583 0.589 0.386 0.230243 0.317 0.313 0.207 0.120233 0.164 0.156 0.126 0.0644
+Figure 2. Arrhenius plots of DEC,DDEC,DPF6, and DLifor the EC −DEC binary solutions with EC/DEC ratios of (a) 2:8, (b) 4:6, (c) 6:4, and (d) 8:2
+and the VFT ﬁtting curves. □, DEC;○, EC;△,P F6;▽, Li.Journal of Chemical & Engineering Data Article
+dx.doi.org/10.1021/je3003089 |J. Chem. Eng. Data 2012, 57, 2012 −2017 2015
+
+have similar values in the DEC single solution. Then a PF6−ion
+is paired with a Li+ion that is surrounded by a DEC solvent
+molecule. When EC is added, polar EC molecules entercoordinate sites of Li
++rather than DEC molecules, and the ion
+association between Li+and PF6−becomes weaker. As the ratio
+of EC increased, RPF6became smaller, suggesting that the ion
+association decreased. In the EC solution, RPF6is about 1.3 and
+larger than the van der Waals ratio ( rEC/rPF6), indicating that
+ion dissociation is not complete. Since the lithium ion is much
+smaller than the other species, the RLivalues (about 2.1 to 2.3)suggest that a lithium ion di ﬀuses with accompanying PF 6and/
+or solvent molecules.
+Ionic Conductivity at 303 K. Ionic conductivities σfor the
+seven electrolytes were measured at 303 K, and the
+concentration dependence of σis shown in Figure 6a. The σ
+value at DEC 100 % was small, increased as the ECconcentration increased, and showed a moderate maximumnear EC/DEC 6:4. Similar phenomena were observed inDMC/PC and DEC/PC binary systems including 1 MLiTFSA.
+6By using eq 4, the degree of ion dissociation αwas
+calculated and plotted versus the concentration of EC in Figure6b. The value of αincreased with the increase of the EC ratio
+and reached 0.71 in the single solvent EC. Previously, wereported the αvalue for 1 M LiTFSA in PC to be 0.60.
+6Greater
+ion dissociation was obtained in 1 M LiPF 6EC electrolyte. For
+reference, a slightly smaller value of αwas obtained in the 1 M
+LiPF 6in PC, but it is larger than the value for 1 M LiTFSA in
+PC. RPF6in the single EC electrolyte was 1.2, which is larger
+than the ratio of van der Waals radii. The larger RPF6value is
+reﬂected by ion pairing e ﬀects.Table 5. Fitting Parameters for VFT Equation for Di ﬀusion
+Coeﬃcients D,D=Doexp(−B/(T−To)), for the Four
+Binary EC −DEC Systems
+Do/(m2·s−1) B/T−1To(T) R2
+EC/DEC 2:8
+DEC 3.85 ·10−8895 100 0.99968
+EC 4.00 ·10−8912 106 0.99968
+PF6 1.64 ·10−8742 122 0.99911
+Li 1.46 ·10−8796 119 0.99906
+EC/DEC 4:6
+DEC 9.47 ·10−9486 151 0.99731
+EC 1.31 ·10−8568 143 0.99909
+PF6 1.61 ·10−8720 128 0.99866
+Li 1.03 ·10−8699 133 0.99852
+EC/DEC 6:4
+DEC 1.11 ·10−8557 148 0.99944
+EC 1.35 ·10−8583 147 0.99973
+PF6 1.53 ·10−8696 136 0.99848
+Li 1.40 ·10−8795 130 0.99967
+EC/DEC 8:2
+DEC 5.80 ·10−81209 80 0.99963
+EC 6.13 ·10−81165 86 0.99986
+PF6 2.22 ·10−8833 120 0.99939
+Li 3.36 ·10−81157 95 0.99933
+Figure 3. Composition dependences of □,DDEC;○,DEC;△,DPF6and
+▽,DLiat (a) 353 K, (b) 303 K, and (c) 263 K.
+Figure 4. ■,□,DEC;▲,△,DPF6; and▼,▽,DLiare plotted versus
+DDECfor (a) 353 K, (b) 303 K, and (c) 263 K.
+Figure 5. Rparameters are plotted against mol % EC at 303 K. ▲,
+DDEC/DLi;▼,DEC/DLi;△,DDEC/DPF6, and▽,DEC/DPF6. The dotted
+lines are a guide to the eyes.Journal of Chemical & Engineering Data Article
+dx.doi.org/10.1021/je3003089 |J. Chem. Eng. Data 2012, 57, 2012 −2017 2016
+
+■CONCLUSION
+The self-di ﬀusion coe ﬃcients Dof the solvents, Li, and PF 6in
+the DEC −EC binary solvent systems including 1 M LiPF 6were
+measured in a wide temperature range by varying the relativeratio of DEC and EC. Also, temperature-dependent Dvalues
+for 1 M LiPF
+6single-solvent systems of DEC, PC, and EC were
+measured. The ion dissociation in the single DEC electrolyte isweak and is enhanced with the addition of EC. The factorsbehind the higher ion conductivity in the binary DEC −EC
+electrolytes were analyzed using D
+EC,DDEC,DLi, and DPF6.
+Although the physical properties are di ﬀerent in EC and DEC,
+they have the common substructure of the O −CO−O moiety.
+After mixing, DECandDDEChave similar values in wide ranges
+of temperature and relative composition. The binary solventsmay be homogeneous in microstructures. This propertycontributes to better performance of LIBs with EC −DEC-
+based electrolytes.
+■AUTHOR INFORMATION
+Corresponding Author
+*E-mail: hayamizu.k@aist.go.jp.
+Notes
+The authors declare no competing ﬁnancial interest.■ACKNOWLEDGMENTS
+We are indebted to H. Nakagawa for sample preparation and
+ionic conductivity measurement. The author deeply thanks toY. Aihara and S. Seki for valuable discussion.
+■REFERENCES
+(1) Ding, M. S. Electrolytic conductivity and glass transition
+temperatures as functions of salt content, solvent composition, or
+temperature for LiBF4in propylene carbonate + diethyl carbonate. J.
+Chem. Eng. Data 2003 ,48, 519−528.
+(2) Ding, M. S. Liquid phase boundaries, dielectric constant, and
+viscosity of PC-DEC and PC-EC binary carbonates. J. Electrochem. Soc.
+2003 ,150, A455 −A462.(3) Ding, M. S.; Jow, T. R. Conductivity and viscosity of PC-DEC
+and PC-EC solutions of LiPF6.J. Electrochem. Soc. 2003 ,150, A620−
+A628.
+(4) Ding, M. S. Conductivity and viscosity of PC-DEC and PC-EC
+solutions of LiBF4.J. Electrochem. Soc. 2004 ,151, A40−A47.
+(5) Ding, M. S. Electrolytic conductivity and glass transition
+temperatures as functions of salt content, solvent composition, or
+temperature for LiBF4in propylene carbonate + diethyl carbonate. J.
+Chem. Eng. Data 2004 ,49, 1102−1109.
+(6) Hayamizu, K.; Aihara, Y. Ion and solvent di ﬀusion and ion
+conduction of PC-DEC and PC-DME binary solvent electrolytes of
+LiN(SO 2CF3)2.Electrochim. Acta 2004 ,49, 3397−3402.
+(7) Price, W. S. NMR Studies of Translational Motion. Principles and
+Application ; Cambridge University Press: Cambridge, 2009.
+(8) Hayamizu, K.; Aihara, Y.; Arai, S.; Garcia-Martinez, C. Pulse-
+gradient spin-echo1H,7Li, and19F NMR di ﬀusion and ionic
+conductivity measurements of 14 organic electrolytes containing
+LiN(SO2CF3)2.J. Phys. Chem. B 1999 ,103, 519−524.
+(9) Hayamizu, K.; Akiba, E. An evaluation method of liquid
+electrolytes for lithium batteries by the multinuclear pulsed-gradient
+spin-echo NMR: The di ﬀusing radii of lithium ion and anions in
+organic solvents. Electrochemistry 2003 ,71, 1052−1054.
+(10) Aihara, Y; Sugimoto, K.; Price, W. S.; Hayamizu, K. Ionic
+conduction and self-di ﬀusion near in ﬁnitesimal concentration in
+lithium salt-organic solvent electrolytes. J. Chem. Phys. 2000 ,113,
+1981−1991.
+(11) Aihara, Y.; Bando, T.; Nakagawa, H.; Yoshida, H.; Hayamizu, K.;
+Akiba, E.; Price, W. S. The characteristic properties of ions for sixlithium salts including lithium bis-(oxorateborate) dissolved in γ-
+butyrolactone. J. Electrochem. Soc. 2004 ,151, A119−A122.
+(12) Hayamizu, K.; Matsuo, A.; Arai, J. A divalent lithium salt
+Li
+2B12F12dissolved in propylene carbonate (PC) studied by NMR
+methods. J. Electrochem. Soc. 2009 ,156, A744 −A750.
+(13) Kondo, K.; Sano, M.; Hiwara, A.; Omi, T.; Fujita, M.; Kuwae,
+A.; Iida, M.; Mogi, K.; Yokoyama, H. Conductivity and solvation of Li+
+ions of LiPF6in propylene carbonate solutions. J. Phys. Chem. B 2000 ,
+104, 5040−5044.
+(14) Tsunekawa, H.; Narumi, A.; Sano, M.; Hiwara, A.; Fujita, M.;
+Yokoyama, H. Solvation and ion association studies of LiBF4-
+propylenecarbonate and LiBF 4-propylenecarbonate-trimethyl phos-
+phate solutions. J. Phys. Chem. B 2003 ,107, 10962 −10966.
+(15) Takeuchi, M.; Kameda, Y.; Umebayashi, Y.; Ogawa, S.; Sonoda,
+T.; Ishigoro, S.; Fujita, M.; Sano, M. Ion-ion interactions of LiPF6and
+LiBF4in propylene carbonate solution. J. Mol. Liq. 2009 ,148,9 9−108.
+(16) Yang, L.; Xiao, A.; Lucht, B. L. Investigation of salvation in
+lithium ion battery electrolytes by NMR spectroscopy. J. Mol. Liq.
+2010 ,154, 131−133.
+(17) Zugmann, S.; Fleischmann, M.; Amereller, M.; Gschwind, R. M.;
+Winter, M.; Gores, H. J. Salt di ﬀusion coe ﬃcients, concentration
+dependence of cell potentials and transference numbers of lithium
+diﬂuoromono(oxalato)borate-based solutions. J. Chem. Eng. Data
+2011 ,56, 4786−4789.
+(18) Tyrrell, H. J. V.; Harris, K. R. Diﬀusion in Liquids: A Theoretical
+and Experimental Study ; Butterworths: London, 1984.
+(19) Riddick, J. A.; Bunger, W. B.; Sakano, T. K., Eds. Organic
+Solvents , 4th ed.; John Wiley & Sons: New York, 1986.
+(20) Hayamizu, K.; Price, W. S. A new type of sample tube for
+reducing convection e ﬀects in PGSE-NMR measurements of self-
+diﬀusion coe ﬃcients of liquid samples. J. Magn. Reson. 2004 ,167,
+328−333.
+(21) Hayamizu, K. On Accurate Measurements of Di ﬀusion Coe ﬃcients
+by PGSE NMR Methods ; http://www.ribm.co. jp/service/nmr_
+document/pgse-nmr_eng.pdf (accessed March 1, 2012).
+(22) Ue, M. Mobility and ion association of lithium and quaternary
+ammonium salts in propylene carbonate and γ-butyrolactone. J.
+Electrochem. Soc. 1994 ,141, 3336−3342.
+(23) Ue, M.; Murakami, A.; Nakamura, S. A convenient method to
+estimate ion size for electrolyte materials design. J. Electrochem. Soc.
+2002 ,149, A1385 −A1388.
+Figure 6. (a) Ionic conductivity σand (b) degree of ion dissociation α
+are plotted against mol % EC at 303 K.Journal of Chemical & Engineering Data Article
+dx.doi.org/10.1021/je3003089 |J. Chem. Eng. Data 2012, 57, 2012 −2017 2017
+

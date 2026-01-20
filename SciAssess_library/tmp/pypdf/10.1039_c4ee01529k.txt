@@ -1,0 +1,792 @@
+Semi-crystalline photovoltaic polymers with
+eﬃciency exceeding 9% in a /C24300 nm thick
+conventional single-cell device †
+T. L. Nguyen,aH. Choi,bS.-J. Ko,bM. A. Uddin,aB. Walker,bS. Yum,aJ.-E. Jeong,a
+M. H. Yun,bT. J. Shin,cS. Hwang,aJ. Y. Kim *band H. Y. Woo *a
+We report a series of semi-crystalline, low band gap (LBG) polymers and demonstrate the fabrication of
+highly e ﬃcient polymer solar cells (PSCs) in a thick single-cell architecture. The devices achieve a power
+conversion e ﬃciency (PCE) of over 7% without any post-treatment (annealing, solvent additive, etc.) and
+outstanding long-term thermal stability for 200 h at 130/C14C. These excellent characteristics are closely
+related to the molecular structures where intra- and/or intermolecular noncovalent hydrogen bonds anddipole –dipole interactions assure strong interchain interactions without losing solution processability.
+The semi-crystalline polymers form a well-distributed nano- ﬁbrillar networked morphology with PC
+70BM
+with balanced hole and electron mobilities (a h/e mobility ratio of 1 –2) and tight interchain packing (a
+p–pstacking distance of 3.57 –3.59 ˚A) in the blend ﬁlms. Furthermore, the device optimization with a
+processing additive and methanol treatment improves e ﬃciencies up to 9.39% in a /C24300 nm thick
+conventional single-cell device structure. The thick active layer in the PPDT2FBT:PC 70BM device
+attenuates incident light almost completely without damage in the ﬁll factor (0.71 –0.73), showing a high
+short-circuit current density of 15.7 –16.3 mA cm/C02. Notably, PPDT2FBT showed negligible changes in
+the carrier mobility even at /C241mmﬁlm thickness.
+Broader context
+Polymer solar cells (PSCs) have great potential as a promising candidate for clean and renewable energy sources. PSCs are attracting increasing atte ntion from
+both academia and industry, due to the demand for exible, portable and solution processable low-cost photovoltaic devices to comply with increasing global
+energy demand. As results of many e ﬀorts for developing PSCs, the power conversion e ﬃciency (PCE) of PSCs has been tremendously improved over the past
+decades. However, the low PCE is still a hurdle to overcome for commercial applications of PSCs. To further optimize PSCs, several challenges have to b e
+considered including development of highly soluble and crystalline photovoltaic polymers to enable thick lm production without damage in the ll factor. In
+this work, we report a new series of semi-crystalline photovoltaic polymers, demonstrating a clear molecular design strategy, structure –property relationships
+and the highest PCE of 9.39% (reported so far) in a 290 nm thick single-cell device. We believe that our ndings o ﬀer a bright future for the large scale
+commercialization of PSCs into daily-use electronic devices.
+1. Introduction
+Over the past few decades, polymer solar cells (PSCs) have made
+signicant progress, showing their potential in low-cost, ex-
+ible, lightweight, portable and large-area energy-harvesting
+devices.1Considerable e ﬀorts have been dedicated toward thedesign of new materials, device architectures and processing
+techniques in order to improve the power conversion e ﬃciency
+(PCE).2–5Recently, bulk heterojunction (BHJ) PSCs, consisting of
+low band gap (LBG) polymers (as an electron donor) mixed withC
+60or C 70fullerene derivatives (as an electron acceptor), have
+shown promising performance with PCEs of 8 –9% in single
+junction devices.6Cao et al. reported highly e ﬃcient (9.2% PCE)
+inverted-type PSCs based on the benzodithiophene –thieno-
+thiophene copolymer (PTB7) with an amine-functionalized
+polymer interlayer as an indium tin oxide (ITO) surface modi-
+er.7With regard to a single cell having conventional geometry,
+Yuet al. further optimized PTB7 by replacing thiophene with
+thienothiophene in the benzodithiophene moiety to yielda dithieno[2,3- d:2
+0,30-d0]benzo[1,2- b:4,5- b0]dithiophene-based
+polymer (PTDBD2) with a PCE of 7.6%.8Chou et al. reported aaDepartment of Nanofusion Engineering, Department of Cogno-Mechatronics
+Engineering, Pusan National University, Miryang 627-706, Korea. E-mail: hywoo@pusan.ac.kr
+bSchool of Energy and Chemical Engineering, Ulsan National Institute of Science and
+Technology (UNIST), Ulsan 689-798, Korea. E-mail: jykim@unist.ac.kr
+cPohang Accelerator Laboratory, San 31, Hyoja-dong, Pohang 790-784, Korea
+†Electronic supplementary information (ESI) available: Synthetic details for
+monomers, DFT calculation, additional GIWAXS and photovoltaic
+characterization data. See DOI: 10.1039/c4ee01529kCite this: Energy Environ. Sci. ,2 0 1 4 , 7,
+3040
+Received 17th May 2014
+Accepted 19th June 2014
+DOI: 10.1039/c4ee01529kwww.rsc.org/ees
+3040 |Energy Environ. Sci. ,2 0 1 4 , 7,3 0 4 0 –3051 This journal is © The Royal Society of Chemistry 2014Energy &
+Environmental
+Science
+PAPER
+Open Access Article. Published on 19 June 2014. Downloaded on 1/31/2024 1:36:42 PM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+View Journal
+ | View Issue
+new uorinated quinoxaline-based copolymer (PBDT-TFQ)
+showing 8% PCE.9
+To further improve PCEs, rst and foremost, the molecular
+structure of LBG polymers should be carefully designed byconsidering their close relationship with the photovoltaicparameters, including short-circuit current density ( J
+SC), open-
+circuit voltage ( VOC) and ll factor (FF). Recently, highly e ﬃcient
+photovoltaic materials have been designed by introducinguorine (F) atoms onto the polymeric chain.
+10,11Fluorine has a
+small van der Waals radius ( /C241.35 ˚A) and is the most electro-
+negative element with a Pauling electronegativity of 4.0. Theintroduction of uorine onto the periphery of an electron-de -
+cient unit is a versatile strategy, because it not only minimizesany undesired steric hindrance along the polymer chains butalso eﬀectively stabilizes the highest occupied molecular orbital
+(HOMO) and lowest unoccupied molecular orbital (LUMO)levels. Furthermore, hole mobility improves upon uorination,
+though a reverse trend has been observed in some cases.
+12The
+uorine substituent o en has a great in uence on inter- and
+intramolecular interactions,13–15which play important roles in
+the solid-state polymer organization with a cofacial p–pstack-
+ing. An e ﬀective approach to planarize a polymer chain (without
+losing its solution processability) is to create a noncovalentattractive interaction between neighboring moieties viaintra-
+molecular hydrogen bonds, dipole –dipole interactions, etc.
+Noncovalent intramolecular O /S interactions between alkoxy
+substituents and thiophene rings have been demonstrated to beeﬀective for minimizing torsional angles within polymer back-
+bones.
+16–18On increasing the coplanarity of a polymer chain
+with close solid-state p–pstacking, both polaron and exciton
+delocalization and their transport characteristics can beimproved.
+19–21
+This study reports highly e ﬃcient new LBG polymer struc-
+tures with a planar polymeric backbone formed vianoncovalent
+intra- and interchain hydrogen bonds and dipole –dipole inter-
+actions, leading to highly ordered lm morphologies, deep
+HOMO level, balanced electron and hole mobilities (a hole/electron mobility ratio of 1 –2) and exceptional device stability.
+Devices based on these polymers exhibit outstanding long-termthermal stability at 130
+/C14C for over 200 h and the highest PCE
+over 9% in a conventional PSC having a single-cell device
+structure with a /C24300 nm thick active layer.
+2. Results and discussion
+2.1. Molecular design, synthesis and characterization
+The dialkoxylphenylene and benzothiadiazole (BT)-based
+monomers were prepared according to the procedures repor-ted in the literature.
+22–241,4-Dibromo-2,5-bis(2-hexyldecyloxy)
+benzene was reacted with three BT-based monomers, 4,7-bis(5-trimethylstannylthiophen-2-yl)-2,1,3-benzothiadiazole(M1), 4,7-bis(5-trimethylstannyl-thiophen-2-yl)-5- uoro-2,1,3-
+benzothiadiazole (M2) and 4,7-bis(5-trimethylstannylthiophen-
+2-yl)-5,6-di uoro-2,1,3-benzothiadiazole (M3), to yield poly
+[(2,5-bis(2-hexyldec yloxy)phenylene)- alt-(4,7-di(thiophen-2-yl)-
+benzo[ c][1,2,5]thiadiazole)] (PPDTBT), poly[(2,5-bis(2-hexyl-
+decyloxy)phenylene)- alt-(5-uoro-4,7-di(thiophen-2-yl)benzo-[c][1,2,5]thiadiazole)] (PPDTFBT) and poly[(2,5-bis(2-hexylde-
+cyloxy)phenylene)- alt-(5,6-di uoro-4,7-di(thiophen-2-yl)benzo[ c]-
+[1,2,5]thiadiazole)] (PPDT2FBT), respectively, viaStille cross-
+coupling with Pd
+2(dba) 3as a catalyst in chlorobenzene using a
+microwave reactor (65 –70% yield). The chemical structures and
+synthetic scheme for three polymers are shown in Fig. 1a andScheme 1, respectively. The detailed synthetic procedures forthe monomers are described in the ESI. †
+22,23The number-
+average molecular weight and molecular weight distribution
+were measured to be 17.8 (polydispersity index, PDI ¼2.4), 29.8
+(2.4) and 42.6 kDa (2.8) for PPDTBT, PPDTFBT, PPDT2FBT,respectively (Table 1).
+Three di ﬀerent types of dialkoxyphenylene and BT-based
+LBG copolymers were designed by carefully considering theplanarity, chain curvature
+25and the resulting intermolecular
+orientations. The noncovalent attractive interactions between S(in thiophene) and O (in alkoxy groups), between S (in thio-
+phene) and F, and between C –H (in thiophene) and N (in BT)
+minimize the torsional angle, thus maximizing the planarity ofthe polymer chain (Fig. 1b).
+13–18,26,27Noncovalent coulomb
+interactions have been utilized to increase the planarity andordering of polymer chains. Guo et al. demonstrated the use of
+noncovalent S /O attractive interactions to x the chain
+conformation with improved planarity in methoxy-substitutedthiophene and bithiazoles (dihedral angle, /C240
+/C14) compared
+to unsubstituted ( /C2422/C14) and methyl-substituted thiophene-
+containing analogues ( /C2468/C14).17S/F interactions have
+been emphasized in controlling the stacking orientation inuorinated benzobisbenzothiophenes by single-crystal X-ray
+analyses.
+13Recently, Ratner and coworkers reported the role of
+nonbonding interactions in determining conformations ofconjugated polymers and small molecules.
+28In this paper, the
+binding energy was calculated to be 2.2, 0.51 and 0.44 kcal
+mol/C01for CH/N, O/S and F/S nonbonding interactions,
+respectively. The branched 2-hexyldecyloxy substituents endowgreat solubility in common organic solvents with little in uence
+on the intermolecular packing in the lm by keeping the
+branching point away from the main chain. Additionally, bychanging the number of uorine substituents, the electronic
+structures (such as frontier orbital energy levels) of the polymerscan be ne-tuned, which signi cantly in uences the thermal,
+electrical properties and temporal stabilities of the resulting
+devices.
+Computational studies using density functional theory (DFT,
+Jaguar quantum chemistry so ware, M06-2X/6-31G **level)
+were performed.
+29-33As shown in Fig. S1 †, torsional pro les
+obtained by the introduction of uorine atoms (in PPDTFBT
+and PPDT2FBT) were expected to be similar with that ofPPDTBT because of the small size of uorine atoms and intra-
+chain F/S interactions. The introduction of alkoxy substituents
+on the phenylene ring was observed to decrease the torsionalangle (18.4
+/C14–20.9/C14)via the S/O noncovalent interaction
+compared to the alkyl-substituted structure (38.6/C14). Fig. S1 †
+shows the minimum energy conformations of PPDTBT,PPDTFBT and PPDT2FBT. According to the torsional pro les for
+PPDT2FBT, there are two minimum energy conformations forthe thiophene –dialkoxybenzene linkage. This means that the
+This journal is © The Royal Society of Chemistry 2014 Energy Environ. Sci. ,2 0 1 4 , 7,3 0 4 0 –3051 | 3041Paper Energy & Environmental Science
+Open Access Article. Published on 19 June 2014. Downloaded on 1/31/2024 1:36:42 PM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+S/O interaction is comparable with that of the O /H–C inter-
+action (Fig. S1(b) †). The same argument can be applied to the
+thiophene –diuoro BT linkage (Fig. S1(a) †). We guess that these
+minimum energy conformations are expected to repeatrandomly in the polymeric backbone for the polymers, as dis-played in Fig. 1b. In order to estimate interchain packinginteractions, the binding energies were calculated by consid-ering three types of cofacial interactions.
+34The head-to-tail (HT)
+conguration was found to be the most stable among the
+various possible con gurations for all the polymers (Fig. S2 †).
+The calculated binding energies of HT-type cofacial dimers were/C018.7,/C022.5, and /C024.2 kcal mol
+/C01for PPDTBT, PPDTFBT and
+PPDT2FBT, respectively. In particular, the introduction ofuorine substituents greatly a ﬀected the interchain packing by
+way of attractive C –F/H, F/S and C –F/p
+Finteractions in the
+adjacent polymeric chains.35,36As shown in Fig. S2, †the
+replacement of methoxy substituents on the phenylene ring
+with ethyl groups destabilized the structure by /C243 kcal mol/C01
+because of the twisting in the main chain caused by the absence
+of S/Oo rO/H–C interactions. The HOMO levels were
+Fig. 1 (a) Chemical structures, (b) noncovalent attractive interactions within the polymer chain, (c) UV-vis absorption spectra (dashed: in
+chloroform, solid: in the ﬁlm), (d) TGA and DSC thermograms of PPDTBT, PPDTFBT and PPDT2FBT and (e) energy-band diagram.
+Scheme 1 Synthetic routes to the monomers and polymers. Reagents
+and reaction conditions : (i) 2-tributylstannylthiophene, Pd 2(dba) 3,
+tris(o-tolyl)phosphine, toluene; (ii) (CH 3)3SnCl, LiN(Pr-i) 2, THF; (iii)
+C16H33Br, KOH, 50% TBAB, toluene; (iv) Pd 2(dba) 3, tris( o-tolyl)phos-
+phine, chlorobenzene.
+3042 |Energy Environ. Sci. ,2 0 1 4 , 7,3 0 4 0 –3051 This journal is © The Royal Society of Chemistry 2014Energy & Environmental Science Paper
+Open Access Article. Published on 19 June 2014. Downloaded on 1/31/2024 1:36:42 PM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+measured to be /C05.29, /C05.35 and /C05.45 eV for PPDTBT,
+PPDTFBT and PPDT2FBT by cyclic voltammetry (CV) (Fig. S3 †),
+respectively. The LUMO levels were estimated to be /C03.57,
+/C03.63 and /C03.69 eV for PPDTBT, PPDTFBT and PPDT2FBT,
+respectively, from the HOMO values and the optical band gaps
+of the lms. Though the HOMO and LUMO electronic struc-
+tures were calculated to be similar for the three polymers(Fig. S4 †), their energies were clearly stabilized upon uorine
+substitution. The resulting energy band structures are alsosummarized in Fig. 1e.
+Fig. 1c shows the normalized UV-vis absorption spectra of
+the polymers in chloroform and in the lm. All the polymers
+exhibit broad absorption in the range of 350 –750 nm with two
+distinct high and low energy bands attributed to the localizedp–p*and internal charge transfer transitions, respectively. In
+chloroform, the maximum absorption was measured at l
+abs¼
+/C24575 nm, /C24585 nm and /C24650 nm for PPDTBT, PPDTFBT and
+PPDT2FBT, respectively. More importantly, the shoulder peak at650 nm was gradually enhanced with increasing uorine
+substitution. In the lm, three polymers show similar UV-vis
+proles, where the spectra are red-shi ed and the shoulder
+peak is substantially intensi ed, relative to those in solution.
+The di ﬀerences in UV-vis spectra in the solution and lm
+emphasize the facile interchain organization in the solid state.Optical band gaps were determined to be 1.72 –1.76 eV for the
+polymer lms. Thermal stability of the polymers was analyzed
+by thermogravimetric analysis (TGA) and di ﬀerential scanning
+calorimetry (DSC) (Fig. 1d). PPDTBT, PPDTFBT and PPDT2FBT
+showed the decomposition onset temperatures with 5% weight
+loss at 396, 397 and 402
+/C14C, respectively. Clear melting
+temperatures ( Tm) at 257, 283 and 317/C14C, and recrystallization
+points ( Tc) at 239, 276 and 308/C14C were measured for PPDTBT,
+PPDTFBT and PPDT2FBT, respectively, indicating clear crys-talline nature of the polymers. This clearly indicates that theintroduction of uorine atoms has a signi cant eﬀect on the
+thermal properties of the polymers. Detailed optical, electro-
+chemical and thermal properties of the three polymers are
+summarized in Table 1.
+2.2. Photovoltaic device characterization
+We investigated the photovoltaic properties of the polymers with
+a simple device architecture of ITO/PEDOT:PSS/polymer:PC
+70BM/
+Al (PEDOT:PSS, poly(3,4-ethylenedioxythiophene):polystyrenesulfonic acid; PC
+70BM, [6,6]-phenyl-C 71butyric acid methylester).To optimize the donor and acceptor (D : A) blend ratio, poly-
+mer:PC 70BM blend lms were processed using o-dichloro-
+benzene (DCB) as a solvent (Fig. S5 and Table S1 †). For all poly-
+mers, devices with a D : A weight ratio of 1 : 1.5 showed the best
+performance (PCE: 4.27%, 4.72% and 7.18% for PPDTBT,
+PPDTFBT and PPDT2FBT, respectively). The device usingPPDT2FBT exhibited the highest PCE of 7.18% with a J
+SCof 12.9
+mA cm/C02,VOCof 0.78 V and FF of 0.71. This is one of the highest
+PCE values reported so far for conventional PSCs without anypost-treatments ( i.e., thermal, solvent annealing and additives,
+etc.). Upon thermal annealing (130
+/C14C for 10 min), VOCand FF
+were substantially improved for the three polymer systems
+(Fig. 2a and Table 2). The VOCincreased from 0.76 –0.78 V to 0.81 –Table 1 Summary of photophysical-, electrochemical- and thermal properties of polymers
+Polymers Mna[kDa] PDIlonset
+(lm) [nm] Eopt
+gb[eV] HOMOc[eV] LUMOd[eV] Tde[/C14C] Tcf[/C14C] Tmf[/C14C]
+PPDTBT 17.8 2.4 720 1.72 /C05.29 /C03.57 396 239 257
+PPDTFBT 29.8 2.4 720 1.72 /C05.35 /C03.63 397 276 283
+PPDT2FBT 42.6 2.8 705 1.76 /C05.45 /C03.69 402 308 317
+aNumber-average molecular weight ( Mn) determined by GPC with o-dichlorobenzene at 80/C14C.bOptical band gap in the lm.cHOMO level was
+estimated from the tangential onset of oxidation ( Eonset
+ox) by cyclic voltammetry. HOMO (eV) ¼/C0 (Eonset
+ox/C0Eonset
+ferrocene + 4.8).dLUMO level was
+estimated from the HOMO value and optical band gap of the lm.eDecomposition temperature ( Td) was determined by TGA (with 5% weight-
+loss).fCrystallization ( Tc) and melting ( Tm) temperatures were obtained from the peak maxima by DSC.
+Fig. 2 (a) Current density versus voltage ( J–V) characteristics (w/o TA:
+without thermal annealing, w/TA: with thermal annealing) and (b)
+temporal stability (at an annealing temperature of 130/C14C) of poly-
+mer:PC 70BM PSCs. All devices were prepared from o-dichloroben-
+zene solutions.
+This journal is © The Royal Society of Chemistry 2014 Energy Environ. Sci. ,2 0 1 4 , 7,3 0 4 0 –3051 | 3043Paper Energy & Environmental Science
+Open Access Article. Published on 19 June 2014. Downloaded on 1/31/2024 1:36:42 PM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+0.86 V and the FF improved by /C240.03. This must be due to
+morphological changes in the photoactive layer and improvedcontact between the active layer and the electrode. Similar resultshave been reported.
+37Temporal stabilities of the devices were
+also characterized by annealing at 130/C14C for 200 h under
+nitrogen (Fig. 2b). A er thermal annealing for 200 h, the PPDTBT
+device showed a /C2455% decrease in PCE. Interestingly, the PSCs
+based on PPDTFBT and PPDT2FBT showed a substantialimprovement in temporal stability, showing 37% and 13%reductions in PCE, respectively. This remarkable device stabilitymust be closely related to the stronger intermolecular interactionand higher interchain ordering, which is also consistent with the
+TGA and DSC measurements. Furthermore, relatively small
+morphological changes were detected for the PPDT2FBT:PC
+70BM
+blend lm aer thermal annealing, compared to those of othertwo polymers and P3HT blends by atomic force microscopy
+(AFM) (Fig. 3). Until now, there have been few reports on conju-gated polymers achieving both high e ﬃciency of over 7% and
+long-term thermal stability for over 200 h in PSCs (Table S2 and
+S2-1†).
+Processing additives o ﬀer an e ﬃcient way to control the
+morphology of the active layer by selectively solvating one of thecomponents in BHJ systems.
+38–40Several additives were tested to
+modulate the morphology of the blend lms prepared from a 1
+wt% chlorobenzene (CB) solution, where the clearer additiveeﬀects were observed compared to the lms from DCB solu-
+tions. In contrast to poor performances of the devices fabricated
+without processing additives (Fig. S6 and Table S3 †), devices
+with additives showed substantial improvements in photovol-taic properties. Among the tested additives, diphenyl ether(DPE) was found to be an appropriate processing additive forour polymers. The addition of DPE to CB (CB : DPE ¼98 : 2 by
+volume) led to remarkable enhancements in device perfor-mances for the three polymeric structures, showing ca.5–8%
+PCE values (Fig. 4). PPDTBT:PC
+70BM and PPDTFBT:PC 70BM
+devices showed the best PCE with a lm thickness of /C24170 nm.
+Interestingly, the PPDT2FBT blend lm exhibited the best e ﬃ-
+ciency using a thick (290 nm) lm (as shown in Fig. S7 and
+Table S4 †). Fig. 4a and b show the J–Vcharacteristics and
+external quantum e ﬃciency (EQE) of the devices with DPE.
+Table 3 summarizes the detailed photovoltaic parameters. ThePPDT2FBT device showed the highest PCE of 8.64% with a J
+SCof
+15.73 mA cm/C02,VOCof 0.78 V and FF of 0.71, reaching EQE
+values of over 80% in the range of 470 –550 nm with a maximum
+EQE of 82.5% at 490 nm (Fig. 4b). These enhancements in JSC
+and FF by the addition of DPE are closely related to the strong
+interchain ordering with the recovery of the strong shoulderpeak (originating from strong intermolecular packing and/orp–pstacking) of polymer:PC
+70BM blend lms in UV-vis spectra
+(Fig. 5). In addition, we also measured a remarkable temporalstability of PPDTFBT- and PPDT2FBT-blend lms (in CB
+without DPE) at 130
+/C14C for 200 h, compared to PPDTBT and
+P3HT based devices (Fig. S8a †). For devices with the processing
+additive (DPE), poor thermal stability was measured, showing agradual decrease in PCE, compared to the devices without DPE(Fig. S8b †). It has been recognized previously that thermal
+treatment induces agglomeration with a concomitant decreasein device performance with processing additives. The solventadditive allows the components to remain partially dissolved,Table 2 Device characteristics of polymer:PC 70BM-based PSCs with thermal annealing (solvent: DCB, blend ratio: 1 : 1.5)
+Polymer Thermal annealingaJSC(mA cm/C02) VOC(V) FF PCE (%) Best/Ave.
+PPDTBT No 9.77 0.76 0.58 4.27/4.12
+Yes 10.40 0.81 0.61 5.08/4.89
+PPDTFBT No 10.6 0.76 0.59 4.72/4.38
+Yes 10.2 0.81 0.62 5.11/5.02
+PPDT2FBT No 12.9 0.78 0.71 7.18/6.94
+Yes 11.40 0.86 0.74 7.26/7.06
+aThermal annealing at 130/C14C for 10 min.
+Fig. 3 Tapping-mode AFM topography and phase images of poly-
+mer:PC 70BM blend ﬁlms (solvent: DCB) before and after thermal
+treatment at 130/C14C for 200 h. Before thermal treatment: PPDTBT (a 1
+and a 2), PPDTFBT (b 1and b 2), PPDT2FBT (c 1and c 2), P3HT (d 1and d 2).
+After thermal treatment: PPDTBT (e 1and e 2), PPDTFBT (f 1and f 2),
+PPDT2FBT (g 1and g 2), P3HT (h 1and h 2). The size of all images is
+1.5mm/C21.5mm.
+3044 |Energy Environ. Sci. ,2 0 1 4 , 7,3 0 4 0 –3051 This journal is © The Royal Society of Chemistry 2014Energy & Environmental Science Paper
+Open Access Article. Published on 19 June 2014. Downloaded on 1/31/2024 1:36:42 PM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+thus aﬀecting the morphology and di ﬀusion rate of fullerene
+molecules in the polymer matrix, and promoting the growth offullerene agglomerates. This can accelerate phase separationbetween the polymer and fullerene moieties during heat treat-
+ment, adversely a ﬀecting device performance.
+41
+To further optimize the PPDT2FBT device, the top of the
+active layer was treated with methanol (MeOH). Solvent treat-ments can be an e ﬀective strategy for simultaneously enhancing
+all device parameters.
+42,43Fig. 4c and d show J–Vcharacteristics
+of optimized, MeOH treated, PPDT2FBT:PC 70BM devices as
+measured in our laboratory and certi ed by the Korea Institute
+of Energy Research (KIER), respectively. More than 50 devices
+were fabricated for device optimization. The best performing
+device exhibited a PCE of 9.39% (average PCE ¼9.21%) with aJSCof 16.30 mA cm/C02,VOCof 0.79 V and FF of 0.73 (Table 3). The
+EQE values of these devices are above 80% in the range of 460 –
+570 nm with a maximum EQE of 83.6% at 490 nm (inset ofFig. 4c). The surface morphologies of PPDT2FBT:PC
+70BMlms
+with and without MeOH treatments were characterized by AFM
+(Fig. S9 †). There were no observable changes in the AFM
+images, indicating that the e ﬀects of MeOH treatment do not
+arise from reconstruction of the lm surface. Similar data and
+the detailed studies on the MeOH treatment e ﬀects have been
+reported previously. Bazan and Heeger et al. reported that
+MeOH treatment enhanced the photovoltaic e ﬃciency by
+increasing the internal electric eld and surface potential by
+Kelvin probe force microscopy (KPFM) and impedance
+measurements. Additionally, the series resistance decreased
+Fig. 4 Photovoltaic characteristics of polymer:PC 70BM-based devices fabricated using a CB:DPE solvent mixture. (a) Current density versus
+voltage ( J–V) characteristics and (b) external quantum e ﬃciency (EQE) of polymer:PC 70BM-based PSCs. (c) J–Vcharacteristics of the optimized
+PPDT2FBT:PC 70BM-based PSC obtained from our laboratory and (d) certi ﬁed by the KIER, respectively (c and d: with MeOH treatment). The inset
+of Fig. 4c shows the EQE values over 80% in the range of 460 –570 nm with the maximum EQE of 83.6% at 490 nm.
+Table 3 Summary of photovoltaic characteristics (prepared from a solvent mixture of CB and DPE)
+Polymer Active layer thickness (nm) MeOH treatment JSC(mA cm/C02) VOC(V) FF JSC[cal.]a(mA cm/C02)PCE (%)
+Best Ave.
+PPDTBT 170 No 11.73 0.70 0.63 11.77 5.17 5.04
+PPDTFBT 175 13.29 0.73 0.69 12.88 6.64 6.45PPDT2FBT 290 15.73 0.78 0.71 15.59 8.64 8.39PPDT2FBT 290 Yes 16.30 0.79 0.73 15.94 9.39 9.21
+aJSC[cal.], calculated JSCfrom a EQE curve.
+This journal is © The Royal Society of Chemistry 2014 Energy Environ. Sci. ,2 0 1 4 , 7,3 0 4 0 –3051 | 3045Paper Energy & Environmental Science
+Open Access Article. Published on 19 June 2014. Downloaded on 1/31/2024 1:36:42 PM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+and the shunt resistance increased a er methanol treatment, in
+good agreement with the observed improvements in JSCand
+FF.42,43A certi ed PCE of 8.78% was obtained by the KIER
+(Fig. 4d and S10 †) from a UV-epoxy encapsulated sample. This
+PCE was /C245% lower than the average PCE as measured in our
+laboratory, which could be attributed to non-ideal encapsula-tion.
+7,44The certi ed results con rm that the measured PCE
+values of over 9%, as obtained in our laboratory, are reasonable.Furthermore, this work is the rst report that showcases e ﬃ-
+ciency over 9% with a conventional-type, 290 nm thick, single
+cell structure without any additional interfacial layer (Table
+S5†). The high PCE and device thickness also suggest a mean-
+ingful approach for real commercial applications of PSCs.Although remarkable improvements in PCE have been reportedin PSCs, the device thickness is on the order of /C24100 nm. It is of
+great importance to develop photovoltaic materials which canfunction e ﬀectively at the greater lm thickness. It is not
+currently viable to fabricate uniform and defect-free lms on
+the order of 100 nm thickness using industrial solution casting
+techniques. Most previous PSCs showed that the performancedegrades with the concomitant decrease in FF, with increasinglm thickness. This must be closely related to space charge
+accumulation and charge recombination losses which becomestronger with thicker lms. It is noteworthy to emphasize that a
+/C24300 nm thick active layer in the PPDT2FBT:PC
+70BM device
+attenuates incident light almost completely without damage in
+thell factor (0.71 –0.73), showing a high JSCof 15.7 –16.3 mA
+cm/C02. These superior properties are closely related to the
+molecular structures and pronounced crystalline morphologyin the lm.
+2.3. Morphological and charge transport characteristics
+The nanoscale morphology of polymer:PC
+70BM blend lms (in
+CB) was studied by high-resolution transmission electronmicroscopy (HR-TEM) and tapping mode AFM. In Fig. 6, TEMimages show large domains with diameters of 100 –300 nm for
+the PPDTFBT and PPDT2FBT blend lms fabricated without
+DPE, whereas the PPDTBT lms show featureless morphol-
+ogies. Macrophase separation in the PPDTFBT and PPDT2FBTblend lms limits the probability for exciton dissociation by
+reducing donor/acceptor interfacial areas, leading to poor J
+SC
+and FF values by charge recombination loss.9,45In contrast, the
+blend lms with DPE show a clear morphological change for all
+polymers, forming well-distributed nano- brillar structures
+where a bicontinuous interpenetrating network may be formed
+in BHJ lms with PC 70BM. These brillar structures are expec-
+ted to enhance the charge-carrier mobility, JSC, FF and the
+resulting photovoltaic performance of PSCs.44,46Surface topog-
+raphy and phase images of the three blend lms obtained from
+AFM measurements are consistent with morphologies observedin HR-TEM images (Fig. 7).
+In order to quantify charge carrier mobilities, hole-only (ITO/
+PEDOT:PSS/polymer:PC
+70BM/Au) and electron-only (FTO/poly-
+mer:PC 70BM/Al, FTO: uorine-doped tin oxide) diodes were
+prepared47using optimized BHJ lms (CB : DPE ¼98 : 2 vol%)
+with various lm thicknesses (200 –1000 nm) and their J–V
+characteristics were analyzed by the space charge limitedcurrent (SCLC, J
+SCL) method. The potential loss due to the series
+resistance of the ITO and the built-in potential were carefullyconsidered in order to ensure accuracy in the measurements.
+The J–Vcharacteristics show a quadratic dependence on voltage
+over a range of several volts and an inverse cubic dependence onthelm thickness, consistent with the Mott –Gurney relation-
+ship (eqn (1)),
+48,49
+Fig. 5 UV-vis absorption spectra of polymer:PC 70BM blend ﬁlms based on (a) PPDTBT, (b) PPDTFBT and (c) PPDT2FBT. The ﬁlms were prepared
+with CB (w/o DPE) and mixed CB:DPE (98 : 2 vol%, w/DPE) as a solvent.
+Fig. 6 HR-TEM images of polymer:PC 70BMﬁlms without (a –c) and
+with DPE (d –f). PPDTBT (a and d), PPDTFBT (b and e) and PPDT2FBT
+(c and f).
+3046 |Energy Environ. Sci. ,2 0 1 4 , 7,3 0 4 0 –3051 This journal is © The Royal Society of Chemistry 2014Energy & Environmental Science Paper
+Open Access Article. Published on 19 June 2014. Downloaded on 1/31/2024 1:36:42 PM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+JSCL¼9303rmV2/(8L3) (1)
+where 30is the free-space permittivity, 3ris the dielectric
+constant of the semiconductor, mis the mobility, Vis the
+applied voltage and Lis the thickness of the active layer.
+The average hole and electron mobilities were determined to
+bem(hole) ¼3.2/C210/C04, 5.5/C210/C04and 3.0 /C210/C03cm2V/C01s/C01,
+and m(electron) ¼2.8/C210/C04, 4.2/C210/C04and 1.5 /C210/C03cm2
+V/C01s/C01for PPDTBT, PPDTFBT and PPDT2FBT devices, respec-
+tively. Plots of lms with similar thickness are found in Fig. 8,
+while additional plots with lms of various thicknesses are
+found in Fig. S11 and Table S6. †All the polymers showed well
+balanced hole/electron mobility ratios in the range of 1 –2 with
+various lm thicknesses. PPDT2FBT showed /C241 order higher
+hole and electron mobilities relative to other two polymers.
+Notably, PPDT2FBT showed negligible changes in the carriermobility even at /C241mmlm thickness. These SCLC results are
+consistent with the PCE data of PPDT2FBT, showing nodecrease in V
+OCand FF with a 290 nm thick active layer,
+resulting in a high JSCof 15.7 –16.3 mA cm/C02due to the
+increased light absorption.
+To further understand the detailed lm morphology of the
+three polymers with/without PC 70BM and before/a er additive
+treatments, the molecular arrangements and packing charac-teristics of the thin lms were studied by grazing incidence wide
+angle X-ray scattering (GIWAXS).
+43,50Fig. 9 shows GIWAXS
+patterns for pristine polymer and polymer:PC 70BM blend lmsprepared from CB solutions with and without DPE. From the
+GIWAXS pro les, packing parameters were extracted and are
+listed in Table S7. †Pronounced re ection peaks of (100), (200),
+and (300) in the out-of-plane direction were observed in the
+pristine PPDTBT lm, showing a lamellar spacing of 18.9 ˚A
+(Fig. 9a and S12 †). For the pristine PPDTFBT and PPDT2FBT
+lms, the lamellar spacing calculated from the (100) di ﬀraction
+peak was slightly increased to 20.7 ˚A. On increasing the number
+ofuorine substituents on the BT unit, the in-plane lamellar
+diﬀraction peak was also intensi ed (strongest in PPDT2FBT).
+Therefore, the presence of uorine atom may induce a face-on
+lamellar orientation coexisting with the edge-on lamellar
+stacks, which may facilitate an e ﬀective three-dimensional
+charge transport. The PPDTBT sample showed no p–pstacking
+(010) peak in the out-of-plane direction. Interestingly, the (010)peak ( d¼/C24 3.7˚A) in the out-of-plane direction becomes
+pronounced by the introduction of uorine substituents. The
+p–pstacking distance was shorter in PPDT2FBT (3.72 ˚A) than in
+PPDTFBT (3.78 ˚A), which indicates a stronger cofacial inter-
+chain orientation between the neighboring chains. Upon addi-
+tion of DPE to the pristine polymer lms, similar trends were
+observed with increased scattering intensity, indicating morepronounced interchain orientation with DPE. The GIWAXSpatterns of polymer:PC
+70BM blend lms are shown in Fig. 9c
+and d. The lamellar spacing for polymer:PC 70BM blend samples
+Fig. 7 Tapping-mode AFM topography (a 1–c1,a3–c3) and phase
+(a2–c2,a4–c4) images of polymer:PC 70BM blend ﬁlms. Without DPE:
+PPDTBT (a 1and a 2), PPDTFBT (b 1and b 2) and PPDT2FBT (c 1and c 2).
+With DPE: PPDTBT (a 3and a 4), PPDTFBT (b 3and b 4) and PPDT2FBT (c 3
+and c 4). The size of all images is 1.5 mm/C21.5mm.
+Fig. 8 J–Vcharacteristics of (a) hole- and (b) electron-only devices
+based on polymer:PC 70BM blend ﬁlms (solvent: CB : DPE ¼98 : 2
+vol%). Blue lines represent ﬁts of the curves using the Mott –Gurney
+relationship.
+This journal is © The Royal Society of Chemistry 2014 Energy Environ. Sci. ,2 0 1 4 , 7,3 0 4 0 –3051 | 3047Paper Energy & Environmental Science
+Open Access Article. Published on 19 June 2014. Downloaded on 1/31/2024 1:36:42 PM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+was measured to be 19.1 –19.9 ˚A for the three structures,
+showing similar spacings in the pristine polymer lms. Upon
+addition of DPE, the di ﬀraction patterns are clearer without
+noticeable changes in the lamellar spacing. We also observed afurther reduction in the p–pstacking distance (3.57 –3.59 ˚A) for
+the PPDTFBT:PC
+70BM and PPDT2FBT:PC 70BMlms with DPE,
+indicating an intensi ed interchain orientation upon addition
+of DPE. Interestingly, the blend lms with DPE show shorter
+p–pstacking distances than those of the pristine polymers
+(PPDTFBT: 3.78 ˚A and PPDT2FBT: 3.72 ˚A). The solvent additive
+allows the components to remain partially dissolved and a ﬀects
+the morphology and di ﬀusive rate of PC 70BM in the polymer
+matrix. This may allow a longer time for polymer chains to self-organize into highly ordered intermolecular structures.
+51
+3. Conclusion
+In summary, a series of dialkoxyphenylene-BT containing semi-crystalline LBG polymers were synthesized with noncovalentconformational locking to enhance chain planarity,intermolecular ordering and thermal stability without losing
+solution processability. The polymers formed well-distributedinterpenetrating nano- brillar networked morphologies with
+PC
+70BM, showing well-balanced hole and electron mobilities.
+Notably, PSCs based on these polymers exhibited PCEs of up to9.39% in a 290 nm thick conventional single-cell device structurewithout any additional interfacial layer. The thick active layer
+(290 nm) in the PPDT2FBT:PC
+70BM device enabled strong light
+absorption, yielding a high JSCof 15.7 –16.3 mA cm/C02without the
+loss in VOCand FF. It is of great importance to develop photo-
+voltaic materials which can function e ﬀectively at the thicker lm
+which can absorb solar light completely and is viable to beproduced using industrial solution processing techniques. Theseremarkable device characteristics with the great thickness areclosely related to the highly ordered organization of polymer
+chains vianoncovalent attractive interactions, showing nano-
+brillar structures in TEM with tight interchain packing (a p–p
+stacking distance of 3.57 –3.59 ˚A) in the blend lms. In addition,
+we also measured clear molecular weight dependence on thephotovoltaic properties. We synthesized more than 20 batches of
+Fig. 9 Grazing incidence wide angle X-ray scattering (GIWAXS) images. GIWAXS images of pristine polymer ﬁlms (upper two rows) (a) without
+and (b) with DPE, and polymer:PC 70BM blend ﬁlms (lower two rows) (c) without and (d) with DPE. Left, middle and right panels show the images
+for PPDTBT, PPDTFBT and PPDT2FBT, respectively.
+3048 |Energy Environ. Sci. ,2 0 1 4 , 7,3 0 4 0 –3051 This journal is © The Royal Society of Chemistry 2014Energy & Environmental Science Paper
+Open Access Article. Published on 19 June 2014. Downloaded on 1/31/2024 1:36:42 PM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+PPDT2FBT to optimize the photovoltaic characteristics. Among
+them, the high molecular weight batches (with /C2440 kDa) showed
+the PCE over 8 –9% but small molecular weight batches showed
+the relatively lower PCE values ( /C247%). The detailed study on the
+molecular weight dependence is now under investigation.Furthermore, this work also demonstrates a high PCE of over 7%(without any post-treatments) with long-term thermal stability at130
+/C14Cf o r/C24200 h. These new polymers provide a great possibility
+to overcome the e ﬃciency barrier of 10% and accelerate the real
+application of plastic solar cells.
+4. Experimental section
+4.1. General
+A microwave reactor (Biotage Initiator ™) was used to synthesize
+the polymers.1Ha n d13C NMR spectra were recorded on a JEOL
+(JNM-AL300) FT NMR system operating at 300 MHz and 75 MHz,respectively. UV-vis spectra were obtained with a JASCO V-630spectrophotometer. The number- and weight-average molecularweights of the polymers were determined by gel-permeationchromatography (GPC) with o-dichlorobenzene as an eluent at
+80
+/C14C on an Agilent GPC 1200 series, relative to polystyrene
+standards. Cyclic voltammetry (CV) experiments were performed
+with a Versa STAT 3 analyzer. All CV measurements were carried
+out in 0.1 M tetrabutylammoniumtetra uoroborate (Bu 4NBF 4)i n
+acetonitrile with a conventional three-electrode con guration
+employing a platinum wire as a counter electrode, platinumelectrode coated with a thin polymer lm as a working electrode,
+and Ag/Ag
++electrode as a reference electrode (scan rate: 50 mV
+s/C01). Thermogravimetric analysis (2050 TGA V5.4A) and di ﬀer-
+ential scanning calorimetry (DSC Q200 V24.4) measurements
+were performed at a heating and cooling rate of 10/C14Cm i n/C01
+under nitrogen (purity, 99.999%). The nanoscale morphology of
+the polymer lms was investigated using high-resolution trans-
+mission electron microscopy (HR-TEM) (JEM-2100, Cs corrector).Atomic force microscopy (AFM) images (1.5 mm/C21.5mm) were
+obtained using a Veeco AFM microscope in tapping mode.Carrier mobilities were calculated by the space charge limitedcurrent method using hole-only (ITO/PEDOT:PSS/active layer/Au)
+and electron-only (FTO/active layer/Al, FTO: uorine-doped tin
+oxide) diodes by tting their J–Vcharacteristics with the Mott –
+Gurney equation (eqn (1)).
+37,38Corrections were made for the built
+in potential ( V0) of the devices due to di ﬀerences in the work
+functions of the electrodes and for the loss in potential due to theseries resistance ( V
+RS) using the equation VRS¼I/C2RS.T h e
+thickness ( L) of each device was measured a er collecting J–V
+data using an atomic force microscope and a value of 3 was
+assumed for 3r.
+4.2. Synthesis of polymers
+In a glove box, M1 (0.230 g, 0.32 mmol), M4 (0.263 g, 0.32
+mmol), tris(dibenzylideneacetone)dipalladium(0) (4 mol%),
+tri(o-tolyl)phosphine (8 mol%) and 1 mL chlorobenzene were
+added in a 5 mL microwave vial. The polymerization reactionmixture was heated at 80
+/C14C (65 W, 10 min), at 100/C14C (70 W, 10
+min) and at 140/C14C (80 W, 40 min) in a microwave reactor. Thepolymer was end-capped by addition of 2-tributylstannylth-
+iophene (0.05 g, 0.14 mmol) and the mixture was further reacted
+at 140/C14C for 20 min. The solution was cooled down and 2-
+bromothiophene (0.09 g, 0.53 mmol) was added by a syringe.The reaction solution was heated at 140
+/C14C for another 20 min.
+Aer the reaction was nished, the crude PPDTBT polymer was
+precipitated into the mixture of methanol and HCl (36%) (350mL : 10 mL) and further puri ed by Soxhlet extraction with
+acetone, hexane and chloroform. The extracted PPDTBT poly-
+mer in chloroform was precipitated into MeOH, ltered and
+dried under vacuum. PPDTFBT and PPDT2FBT were synthe-sized by following the same procedure as PPDTBT.
+Poly[(2,5-bis(2-hexyldecyloxy)phenylene)- alt-(4,7-di(thiophen-
+2-yl)benzo[ c][1,2,5]-thiadiazole)] (PPDTBT). Yield: 70%. Number-
+average molecular weight ( M
+n)¼17.8 kDa, polydispersity index
+(PDI) ¼2.4.dH(300 MHz; CDCl 3)0 . 8 6 –2.02 (62H, br), 4.10 (4H,
+br), 7.48 (2H, br), 7.69 (2H, br), 7.91 (2H, br), 8.19 (2H, br).
+Poly[(2,5-bis(2-hexyldecyloxy)phenylene)- alt-(5-uoro-4,7-di-
+(thiophen-2-yl)benzo[ c][1,2,5]-thiadiazole)] (PPDTFBT). Yield:
+65%. Mn¼29.8 kDa, PDI ¼2.4.dH(300 MHz; CDCl 3) 0.86 –2.02
+(62H, br), 4.06 (4H, br), 7.06 –8.20 (7H, br).
+Poly[(2,5-bis(2-hexyldecyloxy)phenylene)- alt-(5,6-di uoro-
+4,7-di(thiophen-2-yl)benzo[ c][1,2,5]-thiadiazole)] (PPDT2FBT).
+Yield: 67%. Mn¼42.6 kDa, PDI ¼2.8. dH(300 MHz; CDCl 3)
+0.86 –2.02 (62H, br), 4.00 (4H, br), 7.06 –8.20 (6H, br).
+4.3. Fabrication and characterization of PSCs
+ITO-coated glass substrates were cleaned by ultrasonication in
+deionized water, acetone and iso-propanol, and then dried in anoven for 12 h. A er UV-ozone treatments for 10 min, PEDOT:PSS
+solution (Baytron P VPAI 4083, H. C. Starck) was spin-coated
+onto the ITO substrate at 5000 rpm for 40 s and then baked at140
+/C14C for 10 min. For deposition of the active layer, blend
+solutions of polymer (1 wt%):PC 70BM (1.5 wt%) dissolved in
+DCB or in CB (with/without 2 vol% diphenyl ether) were spin-cast on top of the PEDOT:PSS layer in a nitrogen- lled glove box.
+For methanol (MeOH) treatment, MeOH was spin-cast at 1000rpm for 40 s on top of the active layer. Subsequently, an Al (100
+nm) electrode was deposited on top of the active layer under
+vacuum (<10
+/C06Torr) by thermal evaporation. The area of the Al
+electrode de nes the active area of the device as 13.0 mm2. For
+the characterization of PSCs, their current density –voltage ( J–V)
+characteristics were measured using a Keithley 2635A SourceMeasure Unit. Solar cell performance was tested with an AirMass 1.5 Global (AM 1.5 G) solar simulator under an irradiationintensity of 100 mW cm
+/C02. EQE measurements were performed
+using a PV measurement QE system using monochromatic light
+from a xenon lamp under ambient conditions. The mono-chromatic light was chopped at 100 Hz and intensity was cali-brated relative to a standard Si photodiode using a lock-in-ampli er. A mask (13.0 mm
+2) made of thin metal was used for
+J–Vcharacteristics and EQE measurements.
+4.4. GIWAXS measurements
+GIWAXS measurements were carried out at the PLS-II 9A U-SAXS
+beam line of Pohang Accelerator Laboratory. X-ray coming from
+This journal is © The Royal Society of Chemistry 2014 Energy Environ. Sci. ,2 0 1 4 , 7,3 0 4 0 –3051 | 3049Paper Energy & Environmental Science
+Open Access Article. Published on 19 June 2014. Downloaded on 1/31/2024 1:36:42 PM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+the in-vacuum undulator (IVU) was monochromated ( Ek¼11.24
+keV, l¼1.103 ˚A) using a Si(111) double crystal monochromator
+and focused horizontally and vertically at the sample position(450 (H) /C260 (V) mm
+2in FWHM) using a K –B-type focusing
+mirror system. The GIWAXS sample stage was equipped with a7-axis motorized stage for the ne alignment of the thin sample
+and the incidence angle of X-rays was adjusted to 0.12 –0.14
+/C14.
+GIWAXS patterns were recorded with a 2D CCD detector(Rayonix SX165, USA), and X-ray irradiation time was 0.5 –5s
+depending on the saturation level of the detector. The di ﬀrac-
+tion angle was calibrated with a sucrose standard (monoclinic,P21,a¼10.8631 ˚A,b¼8.7044 ˚A,c¼7.7624 ˚A,b¼102.938
+/C14) and
+the sample-to-detector distance was approximately 232 mm.Samples for GIWAXS measurements were prepared by spin-coating polymer or polymer:PC
+70BM blend solutions on top of
+the Si substrates. We also checked GIWAXS data on top of thePEDOT:PSS/Si layer. We obtained same morphologies with and
+without PEDOT:PSS layer on the Si substrate.
+Acknowledgements
+T. L. Nguyen, H. Choi and S.-J. Ko contributed equally to this
+work. This work was supported by the National ResearchFoundation (NRF) of Korea (2012R1A1A2005855,2012M3A6A7055540, 2013M3C1A3065522, 2009-0093020) andthe International Cooperation of the Korea Institute of EnergyTechnology Evaluation and Planning (KETEP) grant funded by
+the Korea government Ministry of Knowledge Economy
+(2012T100100740).
+Notes and references
+1 G. Li, R. Zhu and Y. Yang, Nat. Photonics , 2012, 6, 153 –161;
+S. B. Darling and F. You, RSC Adv. , 2013, 3, 17633 –17648.
+2 L. Huo, S. Zhang, X. Guo, F. Xu, Y. Li and J. Hou, Angew.
+Chem., Int. Ed. , 2011, 50, 9697 –9702.
+3 T. Y. Chu, J. Lu, S. Beaupre, Y. Zhang, J. R. Pouliot, S. Wakim,
+J. Zhou, M. Leclerc, Z. Li, J. Ding and Y. Tao, J. Am. Chem.
+Soc., 2011, 133, 4250 –4253.
+4 L. Dou, J. You, J. Yang, C. C. Chen, Y. He, S. Murase,
+T. Moriarty, K. Emery, G. Li and Y. Yang, Nat. Photonics ,
+2012, 6, 180 –185.
+5 J. K. Kim, K. Lee, N. E. Coates, D. Moses, T. Q. Nguyen,
+M. Dante and A. J. Heeger, Science. , 2007, 317, 222 –225.
+6 C. Cabanetos, A. E. Labban, J. A. Bartelt, J. D. Douglas,
+W. R. Mateker, J. M. J. Fr ´echet, M. D. McGehee and
+P. M. Beaujuge, J. Am. Chem. Soc. , 2013, 135, 4656 –4659.
+7 Z. He, C. Zhong, S. Su, M. Xu, H. Wu and Y. Cao, Nat.
+Photonics , 2012, 6, 591 –595.
+8 H. J. Son, L. Lu, W. Chen, T. Xu, T. Zheng, B. Carsten,
+J. Strzalka, S. B. Darling, L. X. Chen and L. Yu, Adv. Mater. ,
+2013, 25, 838 –843.
+9 H.-C. Chen, Y. H. Chen, C.-C. Liu, Y.-C. Chien, S.-W. Chou
+and P.-T. Chou, Chem. Mater. , 2012, 24, 4766 –4772.
+10 B. C. Schroeder, Z. Huang, R. S. Ashraf, J. Smith, P. D'Angelo,
+S. E. Watkins, T. D. Anthopoulos, J. R. Durrant andI. McCulloch, Adv. Funct. Mater. , 2012, 22, 1663 –1670.11 Y. Zhang, S.-C. Chien, K.-S. Chen, H.-L. Yip, Y. Sun,
+J. A. Davies, F. C. Chen and A. K.-Y. Jen, Chem. Commun. ,
+2011, 47, 11026 –11028.
+12 Z. Li, J. Lu, S.-C. Tse, J. Zhou, X. Du, Y. Tao and J. Ding,
+J. Mater. Chem. , 2011, 21, 3226 –3233.
+13 Y. Wang, S. R. Parkin, J. Gierschner and M. D. Watson, Org.
+Lett., 2008, 10, 3307 –3310.
+14 F. Babudri, G. M. Farinola, F. Naso and R. Ragni, Chem.
+Commun. , 2007, 1003 –1022.
+15 K. Reichenbacher, H. I. Suss and J. Hulliger, Chem. Soc. Rev. ,
+2005, 34,2 2–30.
+16 W. Lee, H. Choi, S. Hwang, J. Y. Kim and H. Y. Woo, Chem. –
+Eur. J. , 2012, 18, 2551 –2558.
+17 X. Guo, J. Quinn, Z. Chen, H. Usta, Y. Zheng, Y. Xia,
+J. W. Hennek, R. P. Ortiz, T. J. Marks and A. Facchetti,J. Am. Chem. Soc. , 2013, 135, 1986 –1996.
+18 X. Guo, F. S. Kim, S. A. Jenekhe and M. D. Watson, J. Am.
+Chem. Soc. , 2009, 131, 7206 –7207.
+19 D. Beljonne, G. Pourtois, C. Silva, E. Hennebicq, L. M. Herz,
+R. H. Friend, G. D. Scholes, S. Setayesh, K. M ¨ullen and
+J. L. Br ´edas, Proc. Natl. Acad. Sci. U. S. A. , 2002, 99, 10982 –
+10987.
+20 J. L. Bredas, G. B. Street, B. Themans and J. M. Andre,
+J. Chem. Phys. , 1985, 83, 1323 –1329.
+21 R. A. Street, J. E. Northrup and A. Salleo, Phys. Rev. B:
+Condens. Matter Mater. Phys. , 2005, 71, 165202.
+22 L. Biniek, C. L. Chochos, N. Leclerc, O. Boyron, S. Fall,
+P. L´ev`eque and T. Heiser, J. Polym. Sci., Part A: Polym.
+Chem. , 2012, 50, 1861 –1868.
+23 J.-F. Jheng, Y.-Y. Lai, J.-S. Wu, Y.-H. Chao, C.-L. Wang and
+C.-S. Hsu, Adv. Mater. , 2013, 25, 2445 –2451.
+24 J. E. Carl
+´e, J. W. Andreasen, M. Jørgensen and F. C. Krebs,
+Sol. Energy Mater. Sol. Cells , 2010, 94, 774 –780.
+25 W. Lee, G.-H. Kim, S.-J. Ko, S. Yum, S. Hwang, S. Cho,
+Y.-H. Shin, J. Y. Kim and H. Y. Woo, Macromolecules , 2014,
+47, 1604 –1612.
+26 S. Yum, T. An, X. Wang, W. Lee, M. A. Uddin, Y. J. Kim,
+T. L. Nguyen, S. Xu, S. Hwang, C. Park and H. Y. Woo,Chem. Mater. , 2014, 26, 2147 –2154.
+27 S. Yum, T. K. An, X. Wang, M. A. Uddin, T. L. Nguyen, S. Xu,
+H. Ryu, Y. J. Kim, S. Hwang, C. E. Park and H. Y. Woo, Pure
+Appl. Chem. , 2014, DOI: 10.1515/pac-2014-0205.
+28 N. E. Jackson, B. M. Savoie, K. L. Kohlstedt, M. O. D. L. Cruz,
+G. C. Schatz, L. X. Chen and M. A. Ratner, J. Am. Chem. Soc. ,
+2013, 135, 10475 –10483.
+29 Y. Zhao and D. G. Truhlar, Theor. Chem. Acc. , 2008, 120, 215 –
+241.
+30 Y. Zhao and D. G. Truhlar, Acc. Chem. Res. , 2008, 41, 157 –
+167.
+31 M. Doemer, I. Tavernelli and U. Rothlisberger, J. Chem.
+Theory Comput. , 2013, 9, 955 –964.
+32 K. B. Bravaya, E. Epifanovsky and A. I. Krylov, J. Phys. Chem.
+Lett., 2012, 3, 2726 –2732.
+33 M. Walker, A. J. A. Harvey, A. Sen and C. E. H. Dessent,
+J. Phys. Chem. A , 2013, 117, 12590 –12600.
+34 H.-Y. Chen, J. Hou, A. E. Hayden, H. Yang, K. N. Houk and
+Y. Yang, Adv. Mater. , 2010, 22, 371 –375.
+3050 |Energy Environ. Sci. ,2 0 1 4 , 7,3 0 4 0 –3051 This journal is © The Royal Society of Chemistry 2014Energy & Environmental Science Paper
+Open Access Article. Published on 19 June 2014. Downloaded on 1/31/2024 1:36:42 PM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online
+35 A. C. Stuart, J. R. Tumbleston, H. Zhou, W. Li, S. Liu, H. Ade
+and W. You, J. Am.Chem. Soc. , 2013, 135, 1806 –1815.
+36 H. Bronstein, J. M. Frost, A. Hadipour, Y. Kim, C. B. Nielsen,
+R. S. Ashraf, B. P. Rand, S. Watkins and I. McCulloch, Chem.
+Mater. , 2013, 25, 277 –285.
+37 P. Kumar, C. Bilen, K. Feron, X. Zhou, W. J. Belcher and
+P. C. Dastoor, Appl. Phys. Lett. , 2014, 104, 193905;
+G. Gri ﬃni, J. D. Douglas, C. Piliego, T. W. Holcombe,
+S. Turri, J. M. J. Frechet and J. L. Mynar, Adv. Mater. , 2011,
+23, 1660 –1664.
+38 J. Peet, N. S. Cho, S. K. Lee and G. C. Bazan, Macromolecules ,
+2008, 41, 8655 –8659.
+39 C. Piliego, T. W. Holcombe, J. D. Douglas, C. H. Woo,
+P. M. Beaujuge and J. M. J. Fr ´echet, J. Am. Chem. Soc. ,
+2010, 132, 7595 –7597.
+40 J. Peet, J. Y. Kim, N. E. Coates, W. L. Ma, D. Moses,
+A. J. Heeger and G. C. Bazan, Nat. Mater. , 2007, 6, 497 –500;
+H.-C. Liao, C.-C. Ho, C.-Y. Chang, M.-H. Jao, S. B. Darling
+and W.-F. Su, Mater. Today , 2013, 16, 326 –336.
+41 L. Chang, H. W. A. Lademann, J.-B. Bonekamp, K. Meerholz
+and A. J. Moul ´e,Adv. Funct. Mater. , 2011, 21, 1779 –1787.
+42 J. H. Seo, A. Gutacker, Y. Sun, H. Wu, F. Huang, Y. Cao,
+U. Scherf, A. J. Heeger and G. C. Bazan, J. Am. Chem. Soc. ,
+2011, 133, 8416 –8419.43 H. Zhou, Y. Zhang, J. Sei er, S. D. Collins, C. Luo,
+G. C. Bazan, T.-Q. Nguyen and A. J. Heeger, Adv. Mater. ,
+2013, 25, 1646 –1652.
+44 H.-Y. Chen, J. Hou, S. Zhang, Y. Liang, G. Yang, Y. Yang,
+L. Yu, Y. Wu and G. Li, Nat. Photonics , 2009, 3, 649 –653.
+45 Y. Liang, Z. Xu, J. Xia, S.-T. Tsai, Y. Wu, G. Li, C. Ray and
+L. Yu, Adv. Mater. , 2010, 22, E135 –E138.
+46 X. Yang, J. Loos, S. C. Veenstra, W. J. H. Verhees,
+M. M. Wienk, J. M. Kroon, M. A. J. Michels and
+R. A. J. Janssen, Nano Lett. , 2005, 5, 579 –583.
+47 A. R. V. Benvenho, R. Lessmann, I. A. Hummelgen,
+R. M. Q. Mello, R. W. C. Li, F. F. C. Bazito and J. Gruber,Mater. Chem. Phys. , 2006, 95, 176 –182.
+48 Y. Shen, A. R. Hosseini, M. H. Wong and G. G. Malliaras,
+ChemPhysChem , 2004, 5,1 6–25.
+49 P. W. M. Blom, M. J. M. de Jong and M. G. van Munster, Phys.
+Rev. B: Condens. Matter Mater. Phys. , 1997, 55, R656 –R659.
+50 L. Ye, S. Zhang, W. Ma, B. Fan, X. Guo, Y. Huang, H. Ade and
+J. Hou, Adv. Mater. , 2012, 24, 6335 –6341; W. Chen,
+M. P. Nikiforov and S. B. Darling, Energy Environ. Sci. ,
+2012, 5, 8045 –8074.
+51 X. Guo, N. Zhou, S. J. Lou, J. Smith, D. B. Tice, J. W. Hennek,
+R. P. Ortiz, J. T. L. Navarrente, S. Li, J. Strzalka, L. X. Chen,R. P. H. Chang, A. Facchetti and T. J. Marks, Nat.
+Photonics , 2013, 7, 825 –833.
+This journal is © The Royal Society of Chemistry 2014 Energy Environ. Sci. ,2 0 1 4 , 7,3 0 4 0 –3051 | 3051Paper Energy & Environmental Science
+Open Access Article. Published on 19 June 2014. Downloaded on 1/31/2024 1:36:42 PM. 
+ This article is licensed under a 
+Creative Commons Attribution-NonCommercial 3.0 Unported Licence.
+View Article Online

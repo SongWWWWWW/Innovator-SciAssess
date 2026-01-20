@@ -1,0 +1,498 @@
+Tailored Donor −Acceptor Polymers with an A −D1−A−D2 Structure:
+Controlling Intermolecular Interactions to Enable Enhanced Polymer
+Photovoltaic Devices
+Tianshi Qin, *,†Wojciech Zajaczkowski,‡Wojciech Pisula,‡Martin Baumgarten,‡Ming Chen,†Mei Gao,†
+Gerry Wilson,†Christopher D. Easton,†Klaus Mu ̈llen,*,‡and Scott E. Watkins *,†
+†Ian Wark Laboratory, CSIRO Materials Science & Engineering, Clayton South, Victoria 3169 Australia
+‡Max Planck Institute for Polymer Research, Ackermannweg 10, D-55128 Mainz, Germany
+*SSupporting Information
+ABSTRACT: Extensive e ﬀorts have been made to develop
+novel conjugated polymers that give improved performance inorganic photovoltaic devices. The use of polymers based onalternating electron-donating and electron-accepting units notonly allows the frontier molecular orbitals to be tuned tomaximize the open-circuit voltage of the devices but alsocontrols the optical band gap to increase the number ofphotons absorbed and thus modi ﬁes the other critical device
+parameter the short circuit current. In fact, varying the
+nonchromophoric components of a polymer is often secondaryto the e ﬀorts to adjust the intermolecular aggregates and improve the charge-carrier mobility. Here, we introduce an approach to
+polymer synthesis that facilitates simultaneous control over both the structural and electronic properties of the polymers.Through the use of a tailored multicomponent acceptor −donor−acceptor (A −D−A) intermediate, polymers with the unique
+structure A −D1−A−D2 can be prepared. This approach enables variations in the donor fragment substituents such that control
+over both the polymer regiochemistry and solubility is possible. This control results in improved intermolecular π-stacking
+interactions and therefore enhanced charge-carrier mobility. Solar cells using the A −D1−A−D2 structural polymer show short-
+circuit current densities that are twice that of the simple, random analogue while still maintaining an identical open-circuitvoltage. The key ﬁnding of this work is that polymers with an A −D1−A−D2 structure o ﬀer signi ﬁcant performance bene ﬁts over
+both regioregular and random A −D polymers. The chemical synthesis approach that enables the preparation of A −D1−A−D2
+polymers therefore represents a promising new route to materials for high-e ﬃciency organic photovoltaic devices.
+■INTRODUCTION
+Bulk heterojunction (BHJ) organic photovoltaics (OPVs),
+based on blends of conjugated polymers and soluble fullerenederivatives, have attracted attention due to their uniqueadvantages of solution processability, ﬂexibility, lightweight,
+large area, and low cost production.
+1Over the past few years,
+organic chemists and material scientists have been workingtoward developing novel molecular structures and devicearchitectures to improve the performance of photovoltaicdevices.
+2To maximize the performance of OPV devices,3
+attention has shifted beyond just the molecular formula toother considerations such as molecular weight characteristics,
+4
+chemical and thermal stabilities,5end-group contributions,6and
+extrinsic impurities7as well as intra- and intermolecular charge
+carrier mobilities.8In addition, strategies such as the use of
+annealing processes or additives9as well as the use of interfacial
+materials10have been employed.
+Progress due to advances in the chemical structure of
+materials has mainly come through the use of a donor −
+acceptor (D −A) approach; polymers based on alternating
+fragments of electron-rich and electron-poor groups. Thiscombination allows the molecular orbitals to be tuned so as to
+enable intramolecular charge transfer (ICT).11The open circuit
+voltage ( Voc) of OPVs is directly related to the gap between the
+highest occupied molecular orbital (HOMO) of the polymerand lowest unoccupied molecular orbital (LUMO) of thefullerene. Tuning of the polymer molecular orbitals thereforeenables the V
+octo be maximized. While straightforward in
+design and practice, the use of simple, D −A polymers has a
+number of drawbacks. First, conventional polycondensationpolymerizations do not allow regioselectivity when asymmetricmonomers are employed. As such, there is no control over theorientation of functional groups with respect to each other.
+Regioregular polymers have a regular, alternating structure,
+whereas random polymers have substituents that are randomlyoriented along the chain. It is well-known that variations inmolecular order reduce intermolecular π-stacking interactions
+that in turn can limit charge transport through polymer ﬁlms.
+12
+A second disadvantage of simple D −A polymers is that there
+Received: February 2, 2014
+Published: April 4, 2014Article
+pubs.acs.org/JACS
+© 2014 American Chemical Society 6049 dx.doi.org/10.1021/ja500935d |J. Am. Chem. Soc. 2014, 136, 6049 −6055
+are only two variables, the solubilizing groups on the acceptor
+and donor fragments. This means that the solubility of thepolymer can only be altered by changing all of the solubilizinggroups on a donor or acceptor fragment at once. Such a changecould dramatically alter the properties of the polymer. A recentperspective article emphasized how the size and topology ofside chains as well as the orientation of repeating units caninﬂuence the macroscopic properties of polymers.
+13
+The design strategy conceived in this work is illustrated in
+Scheme 1. We present a stepwise synthetic strategy, based on
+an intermediate A −D−A intermediate, which provides
+simultaneous control over both the polymer regiochemistryand solubility. In this terminology, “A”represents an electron-
+accepting group, and “D”represents an electron-donating
+group. This route provides access to a series of π-conjugated
+polymers based on both A −D1−A−D1 and A −D1−A−D2
+structures. In the latter, two di ﬀerent donor fragments (D1 and
+D2) are used, and the structure of the polymer is controlled. Inside-by-side comparisons we demonstrate that by controllingthe orientation of substituents and the amount of non-chromophoric components in the polymer, the macromolecularinteractions can be enhanced which in turn lead to signi ﬁcant
+improvements in the short-circuit current densities of theOPVs.
+As outlined above, our strategy enables two di ﬀerent donor
+fragments to be used while still maintaining an alternating D −A
+structure. Janssen et al. have recently shown that combining theproperties of multiple D −A copolymer systems can have
+advantageous bene ﬁts.
+14Patil et al. have described an A1 −D−
+A2−D polymer for use in OFETs where optimized chain
+packing and the formation of large crystalline domains in thesolid state dramatically enhanced charge-carrier mobility.15Our
+design strategy is distinct in that it extends on these ideas byalso providing a means to control the regiochemistry of the
+polymer through the ﬁxed orientation of the acceptor
+fragments. To demonstrate the strategy we sought donor andacceptor fragments that would (i) enable variation in thepositioning of side chains and (ii) enable controllable reactivityin an asymmetric monomer. After a review of the literaturedithienyl-benzo[1,2-b:4,5-b ′]dithiophene ( DT-BDT )
+16and 5-
+ﬂuoro-2,1,3-benzothiadiazole ( FBT)17were selected as theycould satisfy both requirements. Compared with other well-
+known donor units, such as sila ﬂuorene18or dithienosilole,19in
+which two out-of-plane side chains have to be located on thefused heteroatom between the aromatic rings, the DT-BDT
+unit can provide multiple positions for solubilizing substituentswith varied out-of-plane dihedral angles. For the acceptorfragment, mono ﬂuoro substituted benzothiadiazole ( FBT)i s
+one of only two reported acceptor units (the other ispyridalthiadiazole
+20), which demonstrates asymmetric reactivity
+between ortho- and meta-positions.■RESULTS AND DISCUSSION
+Synthesis. To begin, we prepared two DT-BDT monomers
+(D1andD2, Figure S3) as donor units with various substituted
+alkyl-chains as well as the acceptor monomer 3,6-dibromo-5-ﬂuoro-2,1,3-benzothiadiazole ( FBT)(A, Figure S3). By using
+direct or stepwise synthesis methods, four novel DT-BDT-FBT
+based conjugated polymers with either random ( BFR1 and
+BFR2 ) or regioregular ( BFS3 andBFS4 ) orientations in the
+polymer backbone were achieved, Scheme 2. The random and
+regioregular labels refer to the orientation of the ﬂuorine atom
+on the FBT fragment with respect to the donor fragment. The
+synthetic routes are shown in Figure S3. The branched 2-ethylhexyl chain was ﬁrst used on the DTBDT units in an
+attempt to ensure adequate solubility of the target polymers.Unfortunately, the ﬁrst random copolymer BFR1 demonstrated
+limited solubility and could not be processed using commonsolvents. Accordingly, an extra linear hexyl chain was added tothe design, resulting in the second random copolymer BFR2
+with high solubility in chlo roform, chlorobenzene and
+dichlorobenzene. Polymer BFR2 is a control for comparison
+with the regioregular polymers BFS3 andBFS4 .
+Polymers BFS3 andBFS4 were prepared in a two-step route
+via an A−D1−Aintermediate. Control over the structure of the
+intermediate was achieved due to the preferential reaction ofthe Pd-catalyzed Stille coupling at the position meta- to theﬂuorine atom on the FBT group. This asymmetric reactivity
+gave the A−D1−Aintermediate in yields as high as 90%. The
+proposed regiochemical structure was con ﬁrmed by 2D NMR
+spectroscopy (Figure S4). No proton peaks were observedScheme 1. Design Strategy Based on an A −D−A
+Intermediatea
+aThe di ﬀerent coloured ellipses on D1 and D2 represent di ﬀerent
+substituents.Scheme 2. Repeat Units of the DT-BDT-FBT-Based
+Polymersa
+aRandom F-atom arranged BFR1 andBFR2 , regioregular BFS3 and
+BFS4 . The coloured ellipses highlight the di ﬀerent solubilising groups,
+and the red arrows emphasize the regiochemical control.Journal of the American Chemical Society Article
+dx.doi.org/10.1021/ja500935d |J. Am. Chem. Soc. 2014, 136, 6049 −6055 6050
+from A or D1 starting materials or from their polymeric side
+product. The A−D1−Aintermediate was then used to prepare
+the two regioregular, conjugated polymers BFS3 and BFS4 .
+Coupling A−D1−Awith monomer D1andD2, respectively,
+varied the amounts of pendant side chains while keeping the
+basic conjugated polymer backbone unchanged. BFR2 and
+BFS3 are structural isomers di ﬀering only in the fact that in the
+latter the position of the ﬂuorine atom is controlled, while in
+the former it is random. Polymer BFS4 has a lower proportion
+of nonchromophoric groups while still maintaining high
+solubility in common solvents.
+Thermal, Optical, and Optoelectrical Properties. High-
+temperature gel permeation chromatography (HT-GPC) was
+employed to evaluate the molecular weight distribution of the
+conjugated polymers. Although the random polymer BFR1
+showed poor solubility and could not be analyzed, the other
+three polymers were soluble in 1,2,4-trichlorobenzene which is
+used as the eluent in the HT-GPC system. The regioregularpolymer BFS4 was prepared with a high molecular weight with
+M
+n= 46 kDa and PDI = 2.8. For comparison, batches of the
+two regioregular polymers BFS3 andBFS4 were synthesized
+with similar molecular weights and polydispersity as the
+random counterpart BFR2 (Figure S5).
+The molar extinction coe ﬃcients of the three, soluble,
+conjugated polymers in chloroform solutions with a concen-
+tration of 10−6M and the absolute absorbance spectra of neat,
+100 nm thick ﬁlms are shown in Figure 1, and the data listed in
+Table 1. In dilute solutions, the main absorption band of
+polymer BFS4 is bathochromically shifted and broadened to
+some extent in comparison to that of its analogue BFS3 and
+random counterpart BFR2 . This di ﬀerence can be attributed to
+enhanced intermolecular π−πinteractions resulting from thereduced size of the pendant side groups and the regioregular
+arrangement of the polymer main chain.21In the solid-state
+absorption spectra these di ﬀerences were even more
+pronounced. The maximum absorption edge of BFR2 and
+BFS3 was at 778 and 783 nm, respectively, and 793 nm for
+BFS4 . Furthermore, the absorption intensity of BFS4 as a thin
+ﬁlm was higher than the other two polymers, an observation
+that is consistent with the reduction of the proportion ofnonchromophoric alkyl chains in the polymer.22The onset of
+theﬁlm absorbance spectra was used to estimate the HOMO −
+LUMO gaps of the three polymers, BFR2 ,BFS3 , and BFS4 .
+Photoelectron spectroscopy in air (PESA) was applied toestimate the HOMO of these conjugated polymers in thin ﬁlms
+(Figure S6).23The experimentally determined HOMO values
+and the calculated LUMO levels are summarized in Table 1. Itis clear that the variations to the polymers described here donot have a signi ﬁcant e ﬀect on the energy levels of the
+materials.
+Intermolecular Interactions. The organization of the
+regioregular polymers BFR2 ,BFS3 , and BFS4 in the bulk solid
+state was investigated by using two-dimensional, wide-angle X-ray scattering (2D-WAXS) measurements (Figure 2a −c).
+24
+Fibers of the neat polymers were macroscopically aligned by
+extrusion, and no further thermal pre- or postannealing
+processes were applied in order to ensure the same thermal
+treatment as during the device fabrication. At 30 °C the
+polymers revealed a characteristic pattern with re ﬂections being
+distributed in the equatorial and meridional planes.25However,
+signiﬁcant di ﬀerences in intensity and position of the re ﬂections
+were evident for both systems. The positions of the re ﬂections
+ofBFR2 and BFS3 in the equatorial small- and wide-angle
+Figure 1. UV−vis absorption spectra of DT-BDT-FBT polymers. (a)
+Molar absorptivities ( ε)o fBFR2 (□),BFS3 (○), and BFS4 (△)i n
+10−6M chloroform solutions. (b) Absolute absorbance spectra of the
+corresponding polymers in 100 nm ﬁlms.Table 1. Optical, Optoelectronic, And Frontier Molecular
+Orbital Level Data
+solutionaﬁlmb
+polymerλmax(nm)λedge(nm)λmax(nm)λedge(nm) Egopt(eV)cHOMO
+(eV)dLUMO
+(eV)
+BFR2 656 733 667 778 1.59 5.20 3.61
+BFS3 661 744 668 783 1.58 5.20 3.62
+BFS4 665 749 678 793 1.56 5.15 3.59
+a10−6M in chloroform solution.b100 nm thick ﬁlm.cCalculated from
+λedgeofﬁlm.dEstimated by PESA.
+Figure 2. 2D-WAXS patterns of ﬁlament extruded polymers of (a)
+BFR2 , (b) BFS3 , and (c) BFS4 at 30 °C and GIWAXS patterns of (d)
+BFR2 /PC61BM, (e) BFS3 /PC61BM, and (f) BFS4 /PC61BM thin
+ﬁlms.Journal of the American Chemical Society Article
+dx.doi.org/10.1021/ja500935d |J. Am. Chem. Soc. 2014, 136, 6049 −6055 6051
+region are similar (Figures 2a,b and S7). However, BFS3
+displayed only a faint 2D pattern due to its poor scattering. Forboth polymers, the equatorial small-angle re ﬂections were
+attributed to a chain-to-chain distance of 19.65 Å between thelamellar structures; the broad wide-angle scattering intensity onthe same plane was ascribed to a quite large stacking distance of
+4.18 Å, and the meridional, middle-angle position scattering
+reﬂection, corresponding to a d-spacing of 12.0 Å for BFR2 and
+12.65 Å for BFS3 , was assigned to the length of the single DT-
+BDT repeat unit of polymer chain.
+19By contrast, BFS4
+exhibited sharper, more distinct and a higher number ofreﬂections with a chain-to-chain distance of 24.51 Å, much
+smaller stacking distance of 3.66 Å and an unchanged repeatingspacing between DT-BDT units of 12.8 Å (Figures 2c and S7).Thus, the signi ﬁcantly closer packing and higher crystallinity for
+BFS4 in the bulk are in agreement with the absorption data and
+could be related to the polymer structure.
+To gain further information about the organization in the
+solar cell, grazing incidence WAXS (GIWAXS) on thin ﬁlms
+was performed (Figure 2d −f). The thin ﬁlms were prepared in
+the same way as for the devices including the PEDOT:PSS
+surface and the blending with PC
+61BM and 1,8-diiodooctane. In
+both cases, the order was lower than in the bulk as indicated bythe lack of higher order re ﬂections. This could be attributed to
+the spin-coating process. Nevertheless, a signi ﬁcant distinction
+in surface organization between the polymers could be derived.The meridional position of the wide-angle scattering intensityat q
+xy=0Å−1and q z= 1.72 Å−1in the pattern for BFS4
+(Figures 2f and S8), which was related to the stacking distanceof 3.66 Å, was characteristic for a face-on arrangement of the
+backbones toward the surface. In accordance with this
+alignment, the chain-to-chain re ﬂections appeared in the
+small-angle equatorial plane. Additional meridional small-angle re ﬂections were due to an edge-on orientation of a
+certain misaligned polymer fraction leading to a mixedorganization with a coexistent face- and edge-on arrangementin the ﬁlm.
+26It is expected that a face-on polymer arrangement
+favors the charge carrier transport perpendicular to the surfaceas is the case in a solar cell. By contrast, BFR2 andBFS3 reveal
+only a meridional small-angle scattering intensity and no π-
+stacking re ﬂection indicating low order in edge-on arranged
+polymer lamellae (Figures 2d,e and S8). Therefore, withrespect to both factors, better packing and face-on orientation,the data suggest that BFS4 is more optimized for solar cell
+applications than BFS3 .
+Computational analysis of the D−Adimer fragment in the
+two regioregular polymers ( BFS3 and BFS4 ) by density
+functional theory (DFT)
+27at the B3LYP/6-31+G(d,p) level of
+theory estimated that the dihedral angle between donor andacceptor units is only 5 −7°, meaning that the polymer
+backbones should be planar (Figure 3a). The pendantthiophene unit on the BDT unit displayed a calculated dihedral
+angle around 51 −55°. This means that the alkyl substituents
+may hinder close packing of the polymer chains. We then useda semiempirical AM1 method
+28to calculate the volume of
+space occupied by the various alkyl chains. For the bis-
+substituted donor fragment the combination of the para-substituted ethylhexyl and met a-substituted hexyl chains
+occupies a sphere with a maximum diameter of 4.8 Å (Figure3b). By contrast, for the monosubstituted donor fragment, withonly a single para-substituted ethylhexyl group, the maximumsize of a sphere occupied by the alkyl chains is signi ﬁcantly
+smaller, around 2.2 Å. As noted previously, the 2D-WAXSanalysis showed that stacking distance reduced by around 0.52
+Å from 4.18 Å for BFS3 to 3.66 Å for BFS4 for unannealed
+bulk organization. For BFS3 , every donor fragment features the
+large (4.8 Å) bis-substituted group. Two adjacent bis-substituted groups when aligned directly would ﬁll a space
+that is larger than the measured π−πstacking distance. It is
+therefore likely that, in BFS3 , the donor fragments in adjacent
+chains are o ﬀset with respect to each other (Figure 3c). By
+contrast, the presence of the smaller, monosubstituted donorfragment in BFS4 should not hinder the close approach of
+donor units on adjacent chains as the sum of the calculated
+maximum distance occupied by a large and small donor unit[(4.8 + 2.2 Å)/2] = 3.5 Å is less than the measured stackingdistance of 3.66 Å. It has previously been shown that D −A
+polymers are known to prefer an arrangement, where D and Agroups on adjacent chains align with the same groups aboveand below in a columnar fashion.
+29By reducing the steric bulk
+Figure 3. Computational representations. (a) B3LYP/6-31+G(d,p)
+calculation of D −A dimer fragments. (b) 3D simulation (semi-
+empirical AM1 model) of repeating unit A −D1−A−D2 in BFS4 . (c)
+Schematic edge-view illustration of the possible supramolecular
+organization in BFS3 andBFS4 .Journal of the American Chemical Society Article
+dx.doi.org/10.1021/ja500935d |J. Am. Chem. Soc. 2014, 136, 6049 −6055 6052
+of the substituents in BFS4 we postulate that an arrangement
+closer to an aligned, columnar structure (Figure 3c) is possibleand is indeed consistent with the WAXS data. Such an outcomeis directly attributable to the structural control provided by oursynthetic method.
+Device Performances. In order to investigate the in ﬂuence
+of the intermolecular interactions of the conjugated polymerson their electronic properties, single charge carrier devices wereprepared. The measured current density/voltage ( J−V)
+characteristics were then ﬁtted by using the space-charge-
+limited current (SCLC) model.
+30At a typical electric ﬁeld of
+105Vc m−1(corresponding to an applied voltage of 1 V to a
+100 nm neat polymer device), the observed occurrence of a
+SCLC enabled a direct estimate of the hole mobility of 2.3 ×
+10−5, 2.0 ×10−4, and 1.5 ×10−3cm2V−1s−1forBFR2 ,BFS3 ,
+andBFS4 , respectively (Figure S9). At a high voltage of 5 V,
+BFS4 also exhibited a ﬁeld-dependent electron mobility31of 7.5
+×10−4cm2V−1s−1(at 5 ×105Vc m−1, Figure S10). Notably,
+neither of the other two polymers showed any measurableelectron mobility. The observation that BFS4 has both the
+highest hole mobility and a measurable electron mobility isconsistent with the highest order and close π-stacking distance
+as derived from the structural analysis, and the structure
+postulated above whereby the reduced steric bulk permits anarrangement that is closer to a columnar structure. The highcharge mobility for BFS4 is also desirable with respect to
+increasing the short circuit current density ( J
+SC) in OPV
+devices.
+OPV devices were fabricated using these three polymers
+(BFR2 ,BFS3 , and BFS4 ), in turn, as the electron donor and
+PC61BM as the electron acceptor. The device structure was
+ITO/PEDOT:PSS/polymer:PC 61BM/PFN/Al. PFN is a poly-
+electrolyte that is used as an interlayer to assist with chargeextraction.32The optimized weight ratio of polymer to PC 61BM
+is 1:1.4. About 2% (1,8-diiodooctane (DIO)/ o-dichlorobenzene
+(o-DCB), v/v) of DIO was added as an additive to enable
+diﬀerential solubility.33No thermal pre- or postannealing
+processes were applied during the device fabrication. Device J−
+Vcharacteristics are shown in Figure 4a, and the parameters are
+listed in Table 2. From the J−Vcurves, a clear improvement of
+photovoltaic properties was observed in going from the randomto the regioregular polymers. The V
+OCandﬁll factor (FF)
+values were in the same range for the three polymers, a ﬁnding
+that is consistent with their similar HOMO levels, equal D/Aratio, and identical device structures. However, the J
+SCvalues
+for devices based on BFS4 were signi ﬁcantly increased in
+comparison with those of BFS3 andBFR2 , even with similar
+molecular weights. Notably, a JSCas high as 14.20 mA/cm2was
+obtained for devices based on BFS4 and PC61BM. Combined
+with its high VOCand FF, a high PCE of 7.38 ±0.4% (average
+from 40 devices, simulated sunlight, AM 1.5G, 100 mW cm−2)
+was achieved, the highest measured PCE being 7.80%. To thebest of our knowledge, the only reports of higher PCEs frompolymer OPV devices make use of the higher cost C
+70
+derivative.
+To further explore the properties of the devices, the incident
+photon-to-current e ﬃciency (IPCE) of the devices based on
+the three polymers was measured. The IPCE curves are shownin Figure 4b. All the devices exhibited a good response to short-wavelength sunlight in the range 300 −450 nm, attributable to
+the contribution of PC
+61BM.34Their photo conversion
+eﬃciencies in the long-wavelength range, 450 −750 nm, which
+correspond to the absorption of the polymers,35varied from17−32% to 36 −54% and up to 60 −68% for BFR2 ,BFS3 , and
+BFS4 , respectively. The integrated IPCE curves give calculated
+Jscs of 7.5, 10.7, and 14.0 mA/cm2forBFR2 ,BFS3 , and BFS4 ,
+respectively, con ﬁrming the accuracy of our photovoltaic
+measurements. These results are again consistent with theconclusion that the increased structural order and a reductionin the proportion of nonchromophoric side chains areresponsible for the signi ﬁcant improvements in device perform-
+ance.
+The advantageous e ﬀect of the A −D1−A−D2 structure on
+the PCE is most likely also related to the microstructure of thebulk heterojunction blends that are obtained during ﬁlm
+deposition. AFM phase images of the photoactive layers reveal
+clear phase separation arising from aggregated polymer chains(Figure 5). BFR2 /PC
+61BM and BFS3 /PC 61BM phase images
+are dominated by areas of dark phase (i.e., a low phase value),with needle-shaped bright phase regions ranging in length fromapproximately 10 to 200 nm. For BFS4 /PC
+61BM, the needle-
+shaped regions are more densely packed, leading to larger
+Figure 4. OPV performance of DT-BDT-FBT polymers. (a)
+Photocurrent density −voltage ( J−V) curves of BFR2 (□),BFS3
+(○) and BFS4 (△) under illumination of AM 1.5G, 100 mW cm−2.
+(b) IPCE curves of the corresponding OPVs.
+Table 2. Photovoltaic Properties of the OPVs Based on DT-
+BDT-FBT Polymers/PC 61BM
+PCE (%)
+polymerMn
+(kDa) PDIVOC
+(V)JSC
+(mA/cm2)FF
+(%) best avea
+BFR2 30 2.2 0.89 −7.25 60.56 3.91 3.74
+BFS3 34 2.2 0.90 −10.82 60.81 5.92 5.67
+BFS4 32 2.3 0.90 −13.19 60.33 7.16 7.02
+BFS4b46 2.8 0.90 −14.20 61.05 7.80 7.38
+aAveraged from at least 40 devices.bResults are shown for two
+diﬀerent batches of BFS4 .Journal of the American Chemical Society Article
+dx.doi.org/10.1021/ja500935d |J. Am. Chem. Soc. 2014, 136, 6049 −6055 6053
+islands of bright phase and a greater ratio of bright to dark
+phase for this blend. Thus, the bright phases mostly likelycorrespond to the donor material as we expect closer packingforBFS4 . The superior device performance of BFS4 is
+therefore likely the result of the packing density and frequencyof these regions observed herein.
+■CONCLUSION
+To conclude, we have demonstrated a chemical design
+approach to improving the performance of organic solar cells.
+The JSCof the OPV devices was increased through the use of
+tailored A −D−A intermediates and a stepwise approach to the
+synthesis of conjugated polymers. We have shown that the useof A−D1−A−D2 repeating units, as opposed to a typical A −D
+structure, enables control of the supramolecular interactionswithin a polymer ﬁlm. Speci ﬁcally, our method enables control
+over both the regiochemistry of the polymer backbone and theamount of nonchromophoric components in the polymer.Through molecular simulations backed by 2D-GIWAXSmeasurements we have presented compelling evidence thatthe intermolecular π-stacking interactions have been enhanced.
+In turn, these conclusions were supported by AFM, chargemobility, and photovoltaic device measurements that showsigniﬁcant improvements in the performance of the OPVs.
+Using the BFS4 polymer in a BHJ OPV with PC
+61BM a PCE
+higher than 7% has been reported. More generally, theapproach we have presented also provides an opportunity tofurther vary the optoelectronic properties of conjugatedpolymers through the use of two di ﬀerent electron-donor
+units. For example, the synthesis of A −D1−A−D2 type
+structures is now possible where D1 and D2 are electronicallyand not just structurally di ﬀerent. Such work would also enable
+a focus on increasing the V
+OCand therefore even further
+improve device performance.
+■ASSOCIATED CONTENT
+*SSupporting Information
+Experimental details of synthesis and additional character-ization; ﬁgures and tables as described in the text; description of
+the material included. This material is available free of chargevia the Internet at http://pubs.acs.org.
+■AUTHOR INFORMATION
+Corresponding Authors
+tianshi.qin@csiro.auscott.watkins@csiro.aumuellen@mpip-mainz.mpg.de
+Notes
+The authors declare no competing ﬁnancial interest.■ACKNOWLEDGMENTS
+This research was funded through the Flexible Electronics
+Theme of the CSIRO Future Manufacturing Flagship and wasalso supported by the Victorian Organic Solar Cell Consortium
+(Victorian Department of Primary Industries, Victorian
+Department of Business and Innovation and the AustralianRenewable Energy Agency (ARENA)) and the AustralianCentre for Advanced Photovoltaics (ACAP). W.P., M.B., andK.M. acknowledge ﬁnancial support from the ERC grant
+NANOGRAPH, European Community EC-ITN-SUPERIOR(GA-2009-238177) and the Nano Sci-E SENSORS program.T.Q. acknowledges a Postdoctoral Fellowship from the CSIROOﬃce of the Chief Executive and a Postdoctoral Fellowship
+from ARENA. T.Q. thanks Dr. Xiwen Chen for supply of theinterfacial PFN material, Dr. Noel W. Du ﬀy for IPCE data
+collection, and Dr. Roger Mulder for 2D-NMR measurements.
+■REFERENCES
+(1) Li, G.; Zhu, R.; Yang, Y. Nat. Photonics 2012 ,6, 153−161.
+(2) (a) Li, Y. F. Acc. Chem. Res. 2012 ,45, 723−733. (b) Sun, Y. M.;
+Welch, G. C.; Leong, W. L.; Takacs, C. J.; Bazan, G. C.; Heeger, A. J.
+Nat. Mater. 2012 ,11,4 4−48. (c) He, Z. C.; Zhong, C. M.; Su, S. J.;
+Xu, M.; Wu, H. B.; Cao, Y. Nat. Photonics 2012 ,6, 591−595. (d) Dou,
+L. T.; You, J. B.; Yang, J.; Chen, C. C.; He, Y. J.; Murase, S.; Moriarty,
+T.; Emery, K.; Li, G.; Yang, Y. Nat. Photonics 2012 ,6, 180−185.
+(3) Janssen, R. A. J.; Nelson, J. Adv. Mater. 2013 ,25, 1847−1858.
+(4) Chu, T. Y.; Lu, J. P.; Beaupre, S.; Zhang, Y. G.; Pouliot, J. R.;
+Zhou, J. Y.; Najari, A.; Leclerc, M.; Tao, Y. Adv. Funct. Mater. 2012 ,22,
+2345−2351.
+(5) Jorgensen, M.; Norrman, K.; Gevorgyan, S. A.; Tromholt, T.;
+Andreasen, B.; Krebs, F. C. Adv. Mater. 2012 ,24, 580−612.
+(6) Park, J. K.; Jo, J.; Seo, J. H.; Moon, J. S.; Park, Y. D.; Lee, K.;
+Heeger, A. J.; Bazan, G. C. Adv. Mater. 2011 ,23, 2430−2435.
+(7) Ashraf, R. S.; Schroeder, B. C.; Bronstein, H. A.; Huang, Z. G.;
+Thomas, S.; Kline, R. J.; Brabec, C. J.; Rannou, P.; Anthopoulos, T. D.;
+Durrant, J. R.; McCulloch, I. Adv. Mater. 2013 ,25, 2029−2034.
+(8) Johnson, K.; Huang, Y. S.; Huettner, S.; Sommer, M.; Brinkmann,
+M.; Mulherin, R.; Niedzialek, D.; Beljonne, D.; Clark, J.; Huck, W. T.
+S.; Friend, R. H. J. Am. Chem. Soc. 2013 ,135, 5074−5083.
+(9) (a) Chen, L. M.; Hong, Z. R.; Li, G.; Yang, Y. Adv. Mater. 2009 ,
+21, 1434−1449. (b) Peet, J.; Kim, J. Y.; Coates, N. E.; Ma, W. L.;
+Moses, D.; Heeger, A. J.; Bazan, G. C. Nat. Mater. 2007 ,6, 497−500.
+(10) (a) Tan, Z. A.; Zhang, W. Q.; Zhang, Z. G.; Qian, D. P.; Huang,
+Y.; Hou, J. H.; Li, Y. F. Adv. Mater. 2012 ,24, 1476−1481. (b) He, Z.
+C.; Zhong, C. M.; Huang, X.; Wong, W. Y.; Wu, H. B.; Chen, L. W.;
+Su, S. J.; Cao, Y. Adv. Mater. 2011 ,23, 4636−4643.
+(11) Li, Y. W.; Guo, Q.; Li, Z. F.; Pei, J. N.; Tian, W. J. Energy
+Environ. Sci. 2010 ,3, 1427−1436.
+(12) (a) Kim, Y.; Cook, S.; Tuladhar, S. M.; Choulis, S. A.; Nelson, J.
+Nat. Mater. 2006 ,5, 197−203. (b) Li, G.; Shrotriya, V.; Huang, J. S.;
+Yao, Y.; Moriarty, T.; Emery, K.; Yang, Y. Nat. Mater. 2005 ,4, 864−
+868.
+(13) (a) Piliego, C.; Holcombe, T. W.; Douglas, J. D.; Woo, C. H.;
+Beaujuge, P. M.; Fre ́chet, J. M. J. J. Am. Chem. Soc. 2010 ,132, 7595−
+7597. (b) Rivnay1, J.; Toney, M. F.; Zheng, Y.; Kauvar, I. V.; Chen, Z.H.; Wagner, V.; Facchetti, A.; Salleo, A. Adv. Mater. 2010 ,22, 4359−
+4363. (c) Mei, J. G.; Kim, D. H.; Ayzner, A. L.; Toney, M. F.; Bao, Z.
+H.J. Am. Chem. Soc. 2011 ,133, 20130 −20133. (d) Beaujuge, P. M.
+Fre ́chet, J. M. J. J. Am. Chem. Soc. 133 , 20009 −20029. (e) Mei, J. G.;
+Bao, Z. N. Chem. Mater. 2013 ,26, 604−615. (f) Henson, Z. B.;
+Mu ̈llen, K.; Bazan, G. C. Nat. Chem. 2012
+,4, 699−704.
+(14) Hendriks, K. H.; Heintges, G. H. L.; Gevaerts, V. S.; Wienk, M.
+M.; Janssen, R. A. J. Angew. Chem., Int. Ed. 2013 ,52, 8341−8344.
+(15) Kanimozhi, C.; Yaacobi-Gross, N.; Chou, K. W.; Amassian, A.;
+Anthopoulos, T. D.; Patil, S. J. Am. Chem. Soc. 2012 ,134, 16532 −
+16535.
+Figure 5. AFM phase images of the photoactive layers: (a) BFR2 /
+PC61BM, (b) BFS3 /PC61BM, and (c) BFS4 /PC61BM thin ﬁlms.Journal of the American Chemical Society Article
+dx.doi.org/10.1021/ja500935d |J. Am. Chem. Soc. 2014, 136, 6049 −6055 6054
+(16) (a) Huo, L. J.; Zhang, S. Q.; Guo, X.; Xu, F.; Li, Y. F.; Hou, J. H.
+Angew. Chem., Int. Ed. 2011 ,50, 9697−9702. (b) Huo, L. J.; Hou, J.
+H.; Zhang, S. Q.; Chen, H. Y.; Yang, Y. Angew. Chem., Int. Ed. 2010 ,
+49, 1500−1503. (c) Wang, M.; Hu, X. W.; Liu, P.; Li, W.; Gong, X.;
+Huang, F.; Cao, Y. J. Am. Chem. Soc. 2011 ,133, 9638−9641. (d) Dou,
+L. T.; Gao, J.; Richard, E.; You, J. B.; Chen, C. C.; Cha, K. C.; He, Y. J.;
+Li, G.; Yang, Y. J. Am. Chem. Soc. 2012 ,134, 10071 −10079. (e) Yang,
+T. B.; Wang, M.; Duan, C. H.; Hu, X. W.; Huang, L.; Peng, J. B.;
+Huang, F.; Gong, X. . Energy Environ. Sci. 2012 ,5, 8208 −8214.
+(f) Zhou, J. Y.; Zuo, Y.; Wan, X. J.; Long, G. K.; Zhang, Q.; Ni, W.;
+Liu, Y. S.; Li, Z.; He, G. R.; Li, C. X.; Kan, B.; Li, M. M.; Chen, Y. S. J.
+Am. Chem. Soc. 2013 ,135, 8484−8487.
+(17) (a) Thomas, S. P.; Love, J. A.; Nguyen, T. Q.; Bazan, G. C. Adv.
+Mater. 2012 ,24, 3646−3649. (b) Zhang, Y.; Chien, S. C.; Chen, K. S.;
+Yip, H. L.; Sun, Y.; Davies, J. A.; Chen, F. C.; Jen, A. K. Y. Chem.
+Commun. 2011 ,47, 11026 −11028. (c) Albrecht, S.; Janietz, S.;
+Schindler, W.; Frisch, J.; Kurpiers, J.; Kniepert, J.; Inal, S.; Pingel, P.;
+Fostiropoulos, K.; Koch, N.; Neher, D. J. Am. Chem. Soc. 2012 ,134,
+14932−14944. (d) Li, Y. X.; Zou, J. Y.; Yip, H. L.; Li, C. Z.; Zhang, Y.;
+Chueh, C. C.; Intemann, J.; Xu, Y. X.; Liang, P. W.; Chen, Y.; Jen, A.
+K. Y. Macromolecules 2013 ,46, 5497−5503. (e) Xiao, L.; Liu, B.; Chen,
+X. W.; Li, Y. F.; Tang, W. J.; Zou, Y. P. RSC Adv. 2013 ,3, 11869 −
+11876.
+(18) Duan, C. H.; Cai, W. Z.; Huang, F.; Zhang, J.; Wang, M.; Yang,
+T. B.; Zhong, C. M.; Gong, X.; Cao, Y. Macromolecules 2010 ,43,
+5262−5268.
+(19) Beaujuge, P. M.; Tsao, H. N.; Hansen, M. R.; Amb, C. M.;
+Risko, C.; Subbiah, J.; Choudhury, K. R.; Mavrinskiy, A.; Pisula, W.;Bre ́das, J. L.; So, F.; Mu ̈llen, K.; Reynolds, J. R. J. Am. Chem. Soc. 2012 ,
+134, 8944−8957.
+(20) (a) Henson, Z. B.; Welch, G. C.; van der Poll, T.; Bazan, G. C. J.
+Am. Chem. Soc. 2012 ,134, 3766−3779. (b) Ying, L.; Hsu, B. Y.; Zhan,
+H. M.; Welch, G. C.; Zalar, P.; Perez, L. A.; Kramer, E. J.; Nguyen, T.
+Q.; Heeger, A. J.; Wong, W. Y.; Bazan, G. C. J. Am. Chem. Soc. 2011 ,
+133, 18538 −18541.
+(21) (a) Szarko, J. M.; Guo, J. C.; Liang, Y. Y.; Lee, B.; Rolczynski, B.
+S.; Strzalka, J.; Xu, T.; Loser, S.; Marks, T. J.; Tu, L. P.; Chen, L. X.
+Adv. Mater. 2010 ,22, 5468−5472. (b) Yiu, A. T.; Beaujuge, P. M.; Lee,
+O. P.; Woo, C. H.; Toney, M. F.; Fre ́chet, J. M. J. Am. Chem. Soc. 2012 ,
+134, 2180−2185.
+(22) Yue, W.; Zhao, Y.; Shao, S. Y.; Tian, H. K.; Xie, Z. Y.; Geng, Y.
+H.; Wang, F. S. J. Mater. Chem. 2009 ,19, 2199−2206.
+(23) Davis, R. J.; Lloyd, M. T.; Ferreira, S. R.; Bruzek, M. J.; Watkins,
+S. E.; Lindell, L.; Sehati, P.; Fahlman, M.; Anthony, J. E.; Hsua, J. W. P.
+J. Mater. Chem. 2011 ,21, 1721−1729.
+(24) Zhu, L.; Cheng, S. Z. D.; Calhoun, B. H.; Ge, Q.; Quirk, R. P.;
+Thomas, E. L.; Hsiao, B. S.; Yeh, F. J.; Lotz, B. J. Am. Chem. Soc. 2000 ,
+122, 5957−5967.
+(25) Zhang, M.; Yang, C.; Mishra, A. K.; Pisula, W.; Zhou, G.;
+Schmaltz, B.; Baumgarten, M.; Mu ̈llen, K. Chem. Commun. 2007 ,17,
+1704−1706.
+(26) Mei, J. G.; Kim, D. H.; Ayzner, A. L.; Toney, M. F.; Bao, Z. N. J.
+Am. Chem. Soc. 2011 ,133
+, 20130 −20133.
+(27) Becke, A. D. J. Chem. Phys. 1993 ,98, 5648−5652.
+(28) Dewar, M. J. S.; Zoebisch, E. G.; Healy, E. F.; Stewart, J. J. P. J.
+Am. Chem. Soc. 1985 ,107, 3902−3909.
+(29) (a) Tsao, H. N.; Cho, D. M.; Park, I.; Hansen, M. R.;
+Mavrinskiy, A.; Yoon, D. Y.; Graf, R.; Pisula, W.; Spiess, H. W.;
+Mu ̈llen, K. J. Am. Chem. Soc. 2011 ,133, 2605−2612. (b) Osaka, I.;
+Zhang, R.; Sauve ́, G.; Smilgies, D. M.; Kowalewski, T.; McCullough, R.
+D.J. Am. Chem. Soc. 2009 ,131, 2521−2529.
+(30) Rose, A. Phys. Rev. 1955 ,97, 1538−1544.
+(31) (a) Kreouzis, T.; Baldwin, R. J.; Shkunov, M.; McCulloch, I.;
+Heeney, M.; Zhang, W. Appl. Phys. Lett. 2005 ,87, 172110.
+(b) Murgatroyd, P. N. J. Phys. D: Appl. Phys. 1970 ,3, 151−156.
+(32) Huang, F.; Wu, H. B.; Wang, D. L.; Yang, W.; Cao, Y. Chem.
+Mater. 2004 ,16, 708−716.(33) Lee, J. K.; Ma, W. L.; Brabec, C. J.; Yuen, J.; Moon, J. S.; Kim, J.
+Y.; Lee, K.; Bazan, G. C.; Heeger, A. J. J. Am. Chem. Soc. 2008 ,130,
+3619−3623.
+(34) He, Y. J.; Chen, H. Y.; Hou, J. H.; Li, Y. F. J. Am. Chem. Soc.
+2010 ,132, 1377−1382.
+(35) Roncali, J. Acc. Chem. Res. 2009 ,42, 1719−1730.Journal of the American Chemical Society Article
+dx.doi.org/10.1021/ja500935d |J. Am. Chem. Soc. 2014, 136, 6049 −6055 6055

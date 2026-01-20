@@ -1,0 +1,716 @@
+Improving the open-circuit voltage of alkylthio-substituted
+photovoltaic polymers via post-oxidation
+Sunsun Lia,b, Long Yea,*, Qi Wanga, Shaoqing Zhanga, Wenchao Zhaoa, Jianhui Houa,**
+aState Key Laboratory of Polymer Physics and Chemistry, Beijing National Laboratory for Molecular Sciences, Institute of Chemistry, Chinese Academ yo f
+Sciences, Beijing 100190, PR China
+bUniversity of Chinese Academy of Sciences, Beijing 100049, PR China
+article info
+Article history:Received 9 August 2015
+Received in revised form
+2 October 2015Accepted 8 October 2015Available online xxx
+Keywords:
+Polymer solar cellsPost-oxidationOpen-circuit voltageAlkylthioSulfonylabstract
+Molecular designing of photovoltaic polymers based on benzodithiophene (BDT) building blocks for high
+power conversion ef ﬁciency (PCE) in polymer solar cells (PSCs) arouse much attention in the past few
+years. To meliorate the energy levels of photovoltaic polymers featuring alkylthio substituted BDT units, a
+novel post-polymerization oxidation method was proposed applied in converting sulfur atom into sul-fonyl group on side chains of the pristine polymer PBT-S. After treating with tiny amount of meta-
+chloroperoxybenzoic acid ( m-CPBA) and hydrogen peroxide (H
+2O2), two batches of the target poly-
+mers, namely, PBT-SO 2-M and PBT-SO 2-H were prepared for the ﬁrst time, respectively. The photo-
+chemical and electrochemical results indicate that both the HOMO levels are distinctly dropped with
+almost no in ﬂuence on band gaps by introducing strong electron-withdrawing sulfonyl groups on side
+chains of BDT. Accordingly, the photovoltaic results reveal that the Vocof devices based on PBT-SO 2-M
+and PBT-SO 2-H are 0.81, 0.71 V which are 0.17 and 0.07 V higher than that of pristine polymer PBT-S,
+respectively. Moreover, the Jscand PCEof PBT-SO 2-H devices are comparable with those of the devices
+based on PBT-S. Overall, this work suggests that the molecular energy levels of D eA copolymers can be
+effectively tuned by a post-oxidation method.
+©2015 Elsevier B.V. All rights reserved.
+1. Introduction
+Tremendous efforts have been devoted to modulate the photo-
+voltaic properties of conjugated polymers, and the power conver-
+sion ef ﬁciencies (PCEs) of polymer solar cells (PSCs) have been
+boosted up to over 10% [1e9]. Since photovoltaic properties of PSCs
+closely correlate to the highest occupied molecular orbital (HOMO)
+level of the donor and the lowest unoccupied molecular orbital
+(LUMO) level of the acceptor used in the active layers, several
+molecular design strategies like altering the position or length of
+alkyl chains [10e17], inserting ﬂuorine atoms [18e28]or sulfonyl
+[29], etc, have been developed to effectively tune the molecular
+energy levels of conjugated polymers, and based on these methods,
+conjugated polymers with appropriate HOMO and LUMO levels
+were designed, prepared and employed in PSCs [30e32]. According
+to rapid progress in the ﬁeld of PSCs, we can conclude that the
+molecular energy level modulation of conjugated polymers hasplayed a critical role in molecular design of polymer photovoltaic
+materials.
+From the viewpoint of molecular design, the HOMO and LUMO
+levels of conjugated polymers can be effectively tuned through
+varied methods [30,31] , which can be classi ﬁed into two categories:
+1) the modi ﬁcation of composition, con ﬁguration and conforma-
+tion of the conjugated backbones; 2) the introduction or/and
+replacement of functional groups with varied properties. The ﬁrst
+method has been employed to construct conjugated polymers with
+varied backbones. For instance, the electron rich and de ﬁcient
+conjugated building blocks were copolymerized to get the so-called
+DeA polymers [33], and since the band gap and molecular energy
+levels of the D eA polymers can be easily tuned by changing the
+backbones, this type of polymers have been broadly used in highly
+efﬁcient PSCs [34e36]. Recently, the second method mentioned
+above has attracted much attention due to its superiorities in the
+ﬁne-tuning of molecular energy levels [30,31,37] . For example, the
+DeA polymer based on alkoxyl substituted benzo[1,2-b:4,5-b ’]
+dithiophene (BDT-O) and thieno[3,4-b]thiophene (TT) (PBDTTT-E)
+[18] showed a broad absorption band but a high-lying HOMO level
+(/C05.01 eV), so the PSCs based on this polymer gave a good short-*Corresponding author.
+**Corresponding author.
+E-mail addresses: yelong@iccas.ac.cn (L. Ye), hjhzlz@iccas.ac.cn (J. Hou).
+Contents lists available at ScienceDirect
+Organic Electronics
+journal homepage: www.elsevier.com /locate/orgel
+http://dx.doi.org/10.1016/j.orgel.2015.10.004
+1566-1199/ ©2015 Elsevier B.V. All rights reserved.Organic Electronics 28 (2016) 39 e46
+circuit current density ( Jsc) but a low open-circuit voltage ( Voc)[38];
+when the ester groups on the TT units were replaced by the ketone
+groups, its HOMO and LUMO levels can be reduced by 0.1 eV. As a
+result, the corresponding Vocof the PSC device can be improved
+from ~0.6 V to 0.7 V [18]. Overall, to tune the electron-pushing or/
+and electron-withdrawing effects of the functional groups has
+become an important method in molecular design of polymer
+photovoltaic materials.
+From the aspect of organic synthesis, most of conjugated poly-
+mers with the D eA structure were synthesized by the palladium
+catalyzed polycondensation reactions, especially by the Suzuki [39]
+or Stille [40,41] coupling reactions. Since the Suzuki and Stille
+polycondensation reactions are adapted to the monomers with
+varied functional groups, the conjugated polymers substituted by
+alkoxyl, alkyl, alkylsulfonyl, carboxyl, acylamino and so on can be
+easily prepared. Generally, the palladium catalyzed poly-
+condensation for making a D eA polymer is carried out between
+two types of monomers, i.e. an aromatic dihalide monomer and an
+aromatic monomer substituted by boric acid or tri-alkyl tin groups.
+Since highly reactive organic metal reagents like organolithium or
+-magnesium reagents should be used for the synthesis of theorganic boric acid and organic tin monomers, the function groups
+that are reactable with organolithium or -magnesium reagents can
+only be introduced into the aromatic dihalide monomers. Even
+some functional groups like ester groups can survive from the re-
+action treated with organolithium reagent like lithium diisopro-
+pylamide (LDA), the target product can not be easily prepared.
+Therefore, although some types of functional groups worked well
+for modulation of the molecular energy levels, some reactable
+functional groups especially alkylsulfonyl and carboxyl cannot
+readily be simultaneously introduced into both D and A units in the
+conjugated polymers with D eA structure. Very recently, it has been
+found that post-polymerization treatment of D eA conjugated
+polymers is a very promising method to optimize the photovoltaic
+parameters without altering most of the intrinsic properties
+[42e44]. However, the post-polymerization method to introducing
+the strong electron-withdrawing groups like alkylsulfonyl has not
+been explored yet. Based on the above considerations, more
+investigation of alkylsulfonyl is de ﬁnitely needed in the molecular
+design and effective synthesis of novel D eA conjugated polymers.
+As our attempt to explore the post-polymerization method for
+the purpose of introducing sulfonyl group, we initially designed
+and synthesized a new conjugated polymer based on BDT and TT
+units (named as PBT-S). In this pristine polymer, the BDT and TT
+units were substituted by alkylthiothiophene and carboxylate
+groups, respectively. This polymer showed a high-lying HOMO level
+and thus the PSC based on PBT-S/PC
+71BM exhibited a low Vocof
+0.64 V. Then, to meliorate the low Vocof this new polymer, two
+post-oxidation methods were employed. As depicted in Scheme 1 ,
+PBT-S was treated with two different oxidants, 3-
+chloroperoxybenzoic acid ( m-CPBA) [45] and hydrogen peroxide(H2O2), to acquire PBT-SO 2-M and PBT-SO 2-H, respectively. The
+results clearly showed that the alkylthio groups on the BDT units
+can be completely converted into alkylsulfonyl groups by using
+these two oxidants. Since alkylsulfonyl has strong electron with-
+drawing effect [29], much deeper HOMO and LUMO levels can be
+realized in the target polymers after the oxidation treatment.
+Accordingly, the photovoltaic results reveal that Vocof the devices
+based on PBT-SO 2-M and PBT-SO 2-H are 0.17 V and 0.07 V higher
+than that of the pristine polymer PBT-S, respectively. It should be
+noted that the oxidation effect of m-CPBA is too strong to cause
+over-oxidation of the polymer while H 2O2is an ideal oxidant for the
+post-oxidation treatment, and hence the PSC device based on PBT-
+SO2-H exhibited a much higher PCEthan the device based on PBT-
+SO2-M. The results demonstrated that alkylthio groups in conju-
+gated polymers can be converted into alkylsulfonyl groups by the
+post-oxidation treatment with an appropriate oxidant, and thus
+molecular energy levels of the conjugated polymers can be
+modulated effectively. More importantly, the post-oxidation strat-
+egy used in this work suggests a feasible approach to introduce
+varied types of functional groups in conjugated polymers and thus
+optimized photovoltaic properties can be achieved.
+2. Experimental section
+2.1. Materials
+Benzo[1,2- b:4,5- b0]dithiophene-4,8-dione was purchased from
+Solarmer Materials Inc. Pd(PPh 3)4was purchased from Frontiers
+Scienti ﬁc Inc. All the other chemicals and solvents were purchased
+from Aldrich, Alfa Aesar, TCI chemical Co. and used without further
+puriﬁcation. (4,8-Bis(5-(2-ethylhexylthio)thiophen-2-yl)benzo
+[1,2-b:4,5-b0]dithiophene-2,6-diyl) bis(trimethylstannane) (M1)
+and 2-octyldodecyl-4,6-bis(5-bromothiophene-2-yl)-thieno[3,4-b]
+thiophene-2-carboxylate (M2) were synthesized on the basis of
+procedures provided by the literature [46e48].
+2.2. Synthesis
+2.2.1. Synthesis of PBT-S
+The monomer M1 (524.7 mg, 0.542 mmol) and M2 (426.0 mg,
+0.542 mmol) were dissolved in toluene (11 ml). After being ﬂushed
+by argon for 5 min, tetrakis(triphenylphosphine)palladium(0)
+(27 mg, 0.023 mmol) was added as catalyst and then the mixture
+were ﬂushed by argon for another 15 min. The reaction was stirred
+at 110/C14C for 6 h to precipitate crude polymer into methanol. The
+dried polymer was further puri ﬁed by soxhlet extraction (acetone
+and hexane) and column chromatography. Finally, it was precipi-
+tated into methanol to afford PBT-S (512 mg, 0.404 mmol, 54%
+yield) as dark purple solid. The solid was dried in vacuum oven for
+24 h. Elemental analysis: calculated for [C 69H86O2S10]: C, 65.40%; H,
+6.79%. Found: C, 64.08%; H, 6.71%. The number-average molecular
+Scheme 1. Synthetic routes and molecular structures of pristine polymer PBT-S and two PBT-SO 2polymers.S. Li et al. / Organic Electronics 28 (2016) 39 e46 40
+weight (M n) and the polydispersity index (PDI) estimated by GPC
+are 14.37 kDa and 2.82, respectively.
+2.2.2. Synthesis of PBT-SO 2-M
+The polymer PBT-S (228.8 mg, 0.208 mmol) and meta-
+chloroperoxybenzoic acid ( m-CPBA) (215.8 mg, 1.250 mmol) were
+dissolved in 40 ml and 10 ml chloroform, respectively. After both
+being stirred at /C040/C14C for 0.5 h, m-CPBA chloroform solution was
+added dropwise. The reaction was stirred at /C040/C14C for 3 h and at
+room temperature for another 6 h. Then mixture solution was
+washed with aqueous sodium hyposul ﬁte and water twice to pre-
+cipitate the concentrated solution into methanol. Further puri ﬁ-
+cation is similar to the puri ﬁcation method of PBT-S. Finally, it was
+precipitated into methanol to afford PBT-SO 2-M (105 mg,
+0.079 mmol, 54% yield) as dark purple solid. The solid was dried in
+vacuum oven for 24 h. Elemental analysis: calculated for
+[C69H86O6S10]: C, 62.26%; H, 6.47%. Found: C, 59.92%; H, 6.21%. The
+Mnand PDI of PBT-SO 2-M estimated by GPC are 14.22 kDa and 3.41,
+respectively.
+2.2.3. Synthesis of PBT-SO 2-H
+The polymer PBT-S (150 mg, 0.118 mmol) was dissolved in 23 ml
+chloroform and 2.3 ml acetic acid was added. After stirred for 0.5 h
+under ice-water bath, 1 ml hydrogen peroxide (30%, v/v) was added
+dropwise into the reaction. Then it was stirred at 0/C14C for 3 h and at
+room temperature for another 6 h. The mixture solution was
+washed with aqueous sodium hyposul ﬁte and water twice suc-
+cessively to precipitate the concentrated solution into methanol.
+Further puri ﬁcation is similar to the puri ﬁcation method of PBT-S.
+Finally, it was precipitated into methanol to afford PBT-SO 2-H
+(70 mg, 0.053 mmol, 47% yield) as a dark purple solid. The solid was
+dried in vacuum oven for 24 h. Elemental analysis: calculated for
+[C69H86O6S10]: C, 62.26%; H, 6.47%. Found: C, 62.51%; H, 6.56%. The
+Mnand the PDI of PBT-SO 2-H estimated by GPC are 14.28 kDa and
+2.50, respectively.
+2.3. Instruments
+All1H and13C NMR spectra were recorded on a BRUKER Avance-
+400 spectrometer in CDCl 3at 293 K. The elemental analysis results
+of three polymers were measured by a FLASH EA1112 elemental
+analyzer. The molecular weight (Mn, Mw) and polydispersity index
+(PDI) of three polymers were determined by an Agilent PL-GPC 50
+at 45/C14C while narrow polydispersity polystyrene was used as a
+standard. All molecular weights of the small molecules were
+determined by a Bruker Auto ﬂex III time-of- ﬂight mass spectrom-
+eter. All infrared spectra of three polymers were captured on a
+Bruker Tensor-27 Fourier transform infrared spectroscopy. All
+UVevis absorption spectra of the three were taken on a TU-1901
+UVevis spectrophotometer. The electrochemical cyclic voltamme-
+try was conducted on a CHI650D electrochemical workstation
+which using Pt carbon, Pt plate and Ag/Agþelectrode as working
+electrode, counter electrode and reference electrode, respectively.
+0.1 M tetrabutylammonium hexa ﬂuorophosphate (Bu4NPF6)
+acetonitrile solution is preferred as electrolyte. The X-ray diffrac-
+tion spectra were taken on a Rigaku D/max 2500 X-ray diffrac-tometer. The detection of the surface morphology of blend ﬁlm was
+conducted on a Nanoscope V (Vecco) in tapping mode with a 2
+mm
+scanner. TEM images of blend ﬁlm were acquired by using a JEOL
+2200FS transmission electron microscopy with 200 kV accelerating
+voltage. All JeVcurves were captured under an AAA solar simulator
+(SAN-EI) calibrated by a standard single-crystal Si photovoltaic cell
+(certi ﬁcated by National Institute of Metrology). All EQE data were
+gained through the measurement of solar cell spectral response
+measurement system QE-R3011 (Enli Technology Ltd., Taiwan). Thespace-charge-limited current (SCLC) method was applied for the
+hole mobility measurement of pure polymer ﬁlm.
+2.4. Device fabrication and characterizations
+The fabrication and measurement methods of PSC devices are as
+follows: After a thorough cleaning of the indium-tin oxide (ITO)-
+coated glass substrate with deionized water, acetone, and iso-
+propanol in twice successively, 35 nm layer of poly(3,4-
+ethylenedioxythiophene):poly(styrenesulfonate) (PEDOT:PSS)
+(Heraeus Materials, 4083) was spin-coated on it and annealed for
+15 min. The concentration of the polymer: PCBM blend solution in
+this study for spin-coating was 10 mg/mL (polymer/ o-dichloro-
+benzene), and o-dichlorobenezene was used as the processing
+solvent. The additive, 1, 8-diiodooctane (DIO) was added into so-
+lution 30 min before spin-coating process. After being spin-coated
+of active layer and treated with methanol [49], the devices were
+completed by vacuum evaporating Mg/Al metal electrodes. The
+integrated device structure is ITO/PEDOT: PSS (35 nm)/active layer
+(~100 nm)/Mg (20 nm)/Al (100 nm). The current evoltage curves
+were measured under 100 mW/cm2standard AM 1.5G spectrum
+(calibrated by 2 cm /C22 cm monocrystalline silicon solar cell with a
+KG-3 ﬁlter[50]). A shadow mask with a single aperture (4.15 mm2)
+was placed onto the PSCs in order to accurately de ﬁne the photo-
+active area.
+3. Results and discussion
+3.1. Pristine properties of three polymers
+As shown in Scheme 1 , the polymer PBT-S was synthesized
+through Stille polycondensation reaction by using M1 and M2 as
+the monomers, and the two monomers were synthesized on the
+basis of previous works [46e48]. Then, PBT-S obtained from one
+batch of reaction was separated into three portions. The ﬁrst
+portion of PBT-S was puri ﬁed and used as the control material. The
+other two portions of PBT-S were oxidized by using m-CPBA and
+H2O2to get the target polymers of PBT-SO 2-M and PBT-SO 2-H,
+respectively, and the detailed reaction conditions of the oxidation
+reactions are provided in Experimental Section.
+All of the three polymers show good solubility in commonly
+used organic solvents, such as o-dichlorobenzene ( o-DCB), chloro-
+benzene (CB) and chloroform (CF). Molecular weights of three
+polymers were determined by gel permeation chromatography
+(GPC) method by using chloroform as the eluent and mono-
+dispersed polystyrene as the standard. The number average mo-
+lecular weight (M n) of PBT-S, PBT-SO 2-M and PBT-SO 2-H are 14.37,
+14.22 and 14.28 kDa, respectively, and it can be found that PBT-SO 2-
+H has similar polydispersity index (PDI) as the starting polymer
+(PBT-S), while the PBT-SO 2-M shows relatively higher PDI than PBT-
+S. Then, the chemical compositions of the three polymers were
+measured by elemental analysis (EA). As shown in Table 1 , for PBT-S,
+the real contents of carbon (C) and hydrogen (H) obtained from the
+EA measurements is slightly lower than the theoretical values, and
+Table 1
+Basic properties (molecule weight, elemental analysis, thermal stability) of the threepolymers.
+Polymer M
+na(kDa) PDIaC (%) (meas./cal.) H (%) (meas./cal.)
+PBT-S 14.37 2.82 64.08/65.35 6.71/6.84
+PBT-SO 2-M 14.22 3.41 59.92/62.21 6.21/6.51
+PBT-SO 2-H 14.28 2.50 62.26/62.22 6.47/6.51
+aMnand PDI were measured by GPC using narrow polydispersity polystyrene as a
+standard and CF as eluent.S. Li et al. / Organic Electronics 28 (2016) 39 e46 41
+the deviations for C and H are ca. 1.9%. After being oxidized by m-
+CPBA, the deviations between the real and theoretical contents of C
+and H for PBT-SO 2-M are signi ﬁcantly increased. Considering that
+both C and H contents for PBT-SO 2-M are lower than the theoretical
+values, we speculated that the polymer PBT-S might be over-
+oxidized by m-CPBA, i.e. not only the sulfur of alkylthio groups
+but also part of sulfur atoms on the conjugated backbones could be
+oxidized. On the contrary, for PBT-SO 2-H, the real C and H contents
+are quite similar as the theoretical values. To con ﬁrm the specula-
+tion, a small molecule named BDT-TS was used as a model molecule
+to be oxidized by m-CPBA and H 2O2, respectively ( Fig. S4eS6 in
+Supporting information ). For the oxidation reaction based on m-
+CPBA, a small portion of over-oxidized molecule BDT-TSO 2-2 was
+obtained. The1H NMR spectrum of BDT-TSO 2-2 indicates that half
+of the sulfur atoms on the conjugated backbone and side chain are
+converted to sulfoxide groups. The molar ratio of BDT-TSO 2-1 and
+BDT-TSO 2-2 is about 2:1. Hence, PBT-TSO 2-M can be referred as a
+random copolymer of P(BDT-TSO 2-1)0.67-(BDT-TSO 2-2)0.33. On the
+contrary, BDT-TSO 2-2 can not be found in the crude product after
+treating with H 2O2. Moreover, the post-polymerization oxidation
+was further con ﬁrmed by Fourier transform infrared (FTIR) spectra
+shown in Fig. S6 . Compared to the IR spectrum of PBT-TS, three
+strong bands at 1005 cm/C01,1 1 3 2c m/C01, and 1313 cm/C01of PBT-TSO 2-
+H were observed, which were identi ﬁed as the sulfonyl S ]O
+deformation, symmetrical stretching vibration, and asymmetrical
+stretching vibration, respectively. All of the three bands can be also
+found in BDT-TSO 2-1. Hence, the oxidization reaction using H 2O2
+should be more suitable for converting the alkylthio intoalkylsulfonyl.
+The quantum chemical calculation was employed to get insight
+into the difference of polymers when substituting sulfonyl group
+for sulfur atom. To insure the computational time within a
+reasonable range, density functional theory (DFT) with B3LYP/6-
+31G(d, p) basis set was used and all alkyl chains of BDT units and
+dimers of the two polymers were replaced by methyl groups. As
+depicted in Fig. 1 , the torsion angle between conjugated side chain
+and BDT of BDT-TSO
+2is 56.8/C14, which is slightly smaller than that of
+BDT-TS, and the angle between alkyl chain and thiophene side
+group also decreases. It can be inferred that the bulkier sulfonyl
+groups on side chains tends to push the alkyl chain far away from
+conjugated backbone. In terms of HOMO level, BDT-TSO 2descents
+distinctly as expected relative to BDT-TS. The DFT calculated HOMO
+and LUMO levels of the dimer of PBT-S are /C04.82 and /C02.71 eV,
+respectively. Compared to PBT-S, PBT-SO 2exhibits down-shifted
+molecular energy levels due to the higher electronegativity of sul-
+fonyl group [29]. In addition, the pendant sulfonyl moiety does notobviously affect the band gap of the conjugated polymer.
+Ultraviolet and visible (UV eVis) absorption spectrophotometer
+was employed to detect the in ﬂuence of oxidation on absorption
+spectrum. The absorption spectra of three polymers in solution and
+in solid ﬁlm state, acquired at ambient temperature are recorded in
+Fig. S7 andFig. 2 a, respectively, and all related data are summarized
+inTable 2 . All of the three polymers show strong absorption from
+500 to 700 nm both in solution and ﬁlm state. Compared to the
+absorption spectra in dilute solution, all three polymers reveal an
+absorption peak around 610 nm with a shoulder peak around
+660 nm in ﬁlm state which are identi ﬁed as the intramolecular and
+intermolecular pep* charge transition, respectively. As depicted in
+Fig. 2 a, polymer PBT-S shows absorption peak at 615 nm with a
+shoulder peak at 665 nm. In comparison with PBT-S, PBT-SO 2-M
+shows slightly blue-shifted which attributed to effectively
+decreasing of HOMO by introducing the strong electron-
+withdrawing sulfonyl group on BDT building block. Besides, the
+weakened intensity shoulder may due to the increased steric hin-
+drance of molecular packing. The dihedral angel between branched
+thiophene and backbone is enlarged by introducing excessive
+bulkier sulfonyl groups on PBT-SO 2-M. On the contrary, polymer
+PBT-SO 2-H reveals slightly red-shifted with enhanced intensity
+shoulder. The absorption spectra of three polymers also give the
+onsets ( ledge) at 747, 737, 755 nm, corresponding to three compa-
+rable optical band gaps (E gopt) of 1.66, 1.68, and 1.64 eV, respectively.
+Cyclic voltammetry (CV) plots of the three polymers in solid
+state which calibrated by Fc/Fcþredox couple are recorded in
+Fig. 2 b and the corresponding data are listed in Table 2 . As shown in
+Fig. 2 b, the oxidation onset potentials of PBT-S, PBT-SO 2-M and PBT-
+SO2-H are identi ﬁed as 0.21, 0.43 and 0.36 V, corresponding to the
+HOMO levels of each are /C05.01, /C05.23, /C05.16 eV, respectively. It is
+obvious that the HOMO levels of two batches of PBT-SO 2are 0.22
+and 0.15 eV lower than that of PBT-S. The LUMO levels of PBT-S,
+PBDT-SO 2-M, and PBT-SO 2-H determined by reduction onset po-
+tentials are /C02.98, /C03.16, and /C03.14 eV, respectively. The LUMO
+levels have also been reduced by post-polymerization oxidation,
+demonstrating that introducing strong electron-withdrawing sul-
+fonyl group on BDT is favorable to lowering both the HOMO and
+LUMO energy levels of the polymer. Hence, the PSCs based on PBT-
+SO2may possess higher Vocthan the PSCs based on PBT-S. Conse-
+quently, we develop a simple and ef ﬁcient method in modulating
+molecular energy levels with almost no in ﬂuence on band gaps.
+3.2. Photovoltaic performances based on three polymers
+To further investigate the photovoltaic properties of three
+Fig. 1. Theoretical calculations of BDT-TS and BDT-TSO 2units and dimers of PBT-S and PBT-SO 2based on DFT with B3LYP/6-31G(d, p) basis set.S. Li et al. / Organic Electronics 28 (2016) 39 e46 42
+polymers, PSCs based on conventional structure ITO/PEDOT: PSS/
+Polymer:PC 71BM/Mg/Al were employed and all devices were
+fabricated in parallel [46]. The active layers were spin-coated onto
+PEDOT: PSS by blends of polymer:PC 71BM, which were all dissolved
+and intensively mixed in o-DCB. The JeVcurves of three devices
+based on optimal conditions under the illumination of standard AM
+1.5G 100 mW/cm2are shown in Fig. 3 a, and the corresponding
+photovoltaic data are summarized in Table 3 . By scanning the
+polymer/PC 71BM weight ratios (w/w) of PBT-S/PC 71BM blends from
+1:1 to 1:2 (as shown in Fig. S8 and Table S1 ), the Voc,Jscand FF
+increase from 0.57 to 0.70 V, 6.41 e7.83 mA/cm2, 44.1% e53.0%,
+respectively, in which the optimum D/A ratio is 1:1.5. The other two
+also reveal the similar results that the optimum PCEs are obtained
+from D/A ratio in 1:1.5. The further optimization of photovoltaic
+performance was operated by adding 1,8-diiodooctane (DIO) as
+additive into the D/A mixed o-DCB solution (as shown in Fig. 3 a,
+Fig. S9 and Table S2 ), the optimum ratio of DIO is 3%. After adding
+3% (v/v) DIO, it is observed that the PCEs of devices based on three
+polymers can be effectively improved from 2.61% to 6.70%, from1.17% to 1.82%, from 4.35% to 6.52%, respectively. The distinct raising
+of PCEs bene ﬁts from increasing of Jscand FF. By comparing the
+results of devices based on PBT-S: PC 71BM, PBT-SO 2-M: PC 71BM and
+PBT-SO 2-H: PC 71BM fabricated under optimum condition, the Vocof
+two batches of PBT-SO 2devices are 0.17 and 0.07 V higher than that
+of pristine PBT-S, respectively, which is coincident with the results
+obtained from HOMO levels (see Table 2 ). The Jscand FFof PBT-SO 2-
+M are signi ﬁcantly decreased into half while PBT-SO 2-H reveals400 500 600 700 800 9000.00.20.40.60.81.0 ).u.a(noitprosbAdezilamroN
+Wavelength (nm)PBT-S 
+ PBT-SO2-M 
+ PBT-SO2-H(a)
+-2.0 -1.6 -1.2 -0.8 -0.4 0.0 0.4 0.8
+Potential (V vs Fc/Fc+)Current
+PBT-SO2-HPBT-SO2-MPBT-S(b)
+Fig. 2. (a) Normalized UV eVis absorption spectra of three polymers in solid ﬁlm state. (b) Cyclic voltammetry curves detected of ﬁlms of polymers on Pt carbon electrode in 0.1 M
+tetrabutylammonium hexa ﬂuorophosphate (Bu 4NPF 6) acetonitrile solution at a scan rate of 20 mV/s (calibrated by ferrocene/ferricinium ion (Fc/Fcþ) redox couple).
+Table 2
+Optical and electrochemical properties of the polymers.
+Polymer lmax(nm) ledgeb(nm) E gopt(eV) HOMOc(eV) LUMOc(eV)
+Sol.aFilm
+PBT-S 625 615 665 747 1.66 /C05.01 /C02.98
+PBT-SO 2-M 605 601 650 737 1.68 /C05.23 /C03.16
+PBT-SO 2-H 653 622 667 755 1.64 /C05.16 /C03.14
+aMeasured in diluted chloroform at ambient temperature.
+bReferred to the cut-off wavelength of three polymers in solid ﬁlm state.
+cCalculated from HOMO/LUMO ¼/C0e( E onsetox/redþ4.8) (eV).
+0.0 0.2 0.4 0.6 0.8-16-12-8-40Current Density (mA/cm2)
+Voltage (V)PBT-S
+ PBT-SO -M
+ PBT-SO -H(a)
+300 400 500 600 700 800 9000153045607590EQE (%)
+Wavelength (nm)PBT-S
+ PBT-SO2-M
+ PBT-SO2-H(b)
+Fig. 3. (a)JeVcurves and (b) EQE spectra of three devices based on blends of polymer/PC 71BM (1:1.5, w/w) by adding 3% DIO under the AM 1.5G, 100 mW/cm2illumination.Table 3
+Optimal photovoltaic properties of the PSCs based on different polymer/PC 71BM
+blends under the illumination of AM1.5G 100 mW/cm2.
+Polymer Voc(V) Jsc(mA/cm2) FF(%) PCEa(%) Thickness (nm)
+PBT-S 0.64 14.9 70.3 6.70 95
+PBT-SO 2-M 0.81 5.95 37.9 1.82 75
+PBT-SO 2-H 0.71 14.6 62.9 6.52 90
+aThe processing solvent is CB/DIO(97/3, v/v) and the D/A weight ratio is 1:1.5 (w/
+w).S. Li et al. / Organic Electronics 28 (2016) 39 e46 43
+similar Jscand slightly declined FF, which may due to peroxidation
+of the former. The results clearly indicate that introducing electron-
+withdrawing sulfonyl group on appropriate sites of BDT by post-
+polymerization oxidation is an effective method in increasing the
+Voc, in which the Jscand FFare hardly affected by using H 2O2as the
+oxidant in this structural system.
+The external quantum ef ﬁciency (EQE) spectra of corresponding
+devices are shown in Fig. 3 b. All three curves reveal broad response
+range, from 300 nm to nearly 800 nm. And all integral current
+density values deduced from EQE spectra is coincident with the
+measurement results of JeVcurves. Compared to the other two,
+PBT-SO 2-M devices show lower EQE value, and the maximum EQE
+value is merely 30%. The EQE curves of PBT-S and PBT-SO 2-H show
+different outlines, in which the maximum EQE value of each is
+located in 500 nm and 600 nm, respectively. In addition, the EQE
+value in long wavelength region of PBT-SO 2-H is higher than that of
+the former. Furthermore, the hole mobility of three devices based
+on polymers/PC 71BM (1:1.5, w/w) fabricated in parallel determined
+by space-charge-limited-current (SCLC) method [49] (as shown inFig. S10 ) are 2.85 /C210/C03, 4.28 /C210/C05, and 3.16 /C210/C04cm2/(Vs),
+respectively. The hole mobility of PBT-SO 2-M/PC 71BM is more than
+2 order of magnitude lower than the other two, which may be the
+main reason of low Jsc. Hence, the excessive electron-withdrawing
+sulfonyl group on the polymer donor materials is unfavorable to
+charge transfer that may cause drastically decreased Jscwhich can
+be further veri ﬁed by the results of X-ray diffraction.
+X-ray diffractometer was employed to detect the ordered mo-
+lecular arrangement of pure polymer in solid ﬁlm state. The X-ray
+diffraction (XRD) patterns of three polymers casted onto Si sub-
+strate by chloroform are shown in Fig. 4 . The ﬁlm of PBT-S shows
+two distinct re ﬂection peaks at 2 q¼4.12/C14, 24.88/C14, respectively,
+which indicated as a laminar d-spacing of 21.4 Å and a pepstack d-
+spacing of 3.57 Å, respectively. The re ﬂection peak is hardly
+observed in the ﬁlm of PBT-SO 2-M, while a weak re ﬂection peak at
+2q¼24.52/C14(corresponding to a pepstack d-spacing of 3.62 Å) is
+identi ﬁed of the ﬁlm spin-coated by PBT-SO 2-H. By comparing of
+the three polymers, a more ordered arrangement is formed in the
+ﬁlm of PBT-S. The differences among three pure polymeric ﬁlms
+demonstrate that substituting sulfur for bulkier sulfonyl group on
+the BDT building block tends to break the ordered pepstacking of
+molecular backbone as well as interchain packing. Moreover,
+further disturbing of ordered molecular packing is attributed to the
+excessive sulfonyl group in PBT-SO 2-M. As a result, it also provides a
+new approach in tuning the crystallization property of pure poly-
+mer and the morphology of blend ﬁlm by introducing a bulkier
+sulfonyl group on side chains of donor materials.
+3.3. Morphology study based on different blend ﬁlms
+By utilizing atomic force microscopy (AFM), the surface
+morphology of blend ﬁlms based on polymer/PC 71BM were detec-
+ted. The topographic and phase images of PBT-S/PC 71BM, PBT-SO 2-
+M/PC 71BM, and PBT-SO 2-H/PC 71BM active layers are listed in Fig. 5
+and Fig. S11 . The blend ﬁlms without DIO additive (as shown in
+Fig. S11 ) are apparently rougher than that processed with DIO, and
+the large-scale phase separation between polymer and PC 71BM is
+observed which may be the reason of low Jscin devices. As depicted
+inFig. 5 , the root-mean-square roughness ( Rq) of PBT-S/PC 71BM is
+2.47 nm and the distinct domain can be observed in phase image,5 1 01 52 02 53 00100200300400500600Intensity (a.u.)
+2Theta (Degree)PBT-S
+ PBT-SO2-M
+ PBT-SO2-H
+π-π stacking
+Fig. 4. XRD patterns of three pure polymers ﬁlms spin-coating onto Si substrates.
+Fig. 5. Tapping mode AFM images of blend ﬁlms in optimal condition, including topographic images and phase images of PBT-S/PC 71BM (a, d), PBT-SO 2-M/PC 71BM (b, e) and PBT-
+SO2-H/PC 71BM (c, f), respectively.S. Li et al. / Organic Electronics 28 (2016) 39 e46 44
+while the Rqof two batches of PBT-SO 2/PC71BM is 1.51 and 1.58 nm,
+respectively, with relatively smooth surface.
+Transmission electron microscopy (TEM) was further employed
+to observe the real-space images of active layers and the corre-
+sponding photographs are shown in Fig. 6 andFig. S11 . After adding
+3% DIO, the dark domain size referred as the aggregation of PC 71BM
+was effectively decreased for all of the blend ﬁlms, which are
+accordance with the results obtained from AFM. As depicted in
+Fig. 6 , the TEM images of blend ﬁlms based on PBT-S/PC 71BM and
+PBT-SO 2-H/PC 71BM re ﬂect appropriate phase separation size of
+10e20 nm, which is similar with the morphology of PBDT-TS1/
+PC71BM[46]. However, the blend ﬁlm of PBT-SO 2-M/PC 71BM re-
+veals a much smaller domain characteristic length, which is unfa-
+vorable for the ef ﬁcient charge transport. Overall, the optimal
+morphology of the three detected by AFM and TEM indicate that
+substituting sulfur atom for sulfonyl group may cause great impact
+on the roughness of surface, but has almost no in ﬂuence on phase
+separation size of both polymers. Besides of the relatively smooth
+surface and appropriate length scale of phase separation size of
+10e20 nm, the excellent hole mobility of ~10/C03cm2/(Vs) is also a
+key contributor to the high Jscin PSC based on PBT-SO 2-H.
+4. Conclusions
+In this study, a simple and ef ﬁcient post-polymerization
+oxidation method was ﬁrst applied in converting sulfur atom into
+sulfonyl group on conjugated side chains in a newly designed
+polymer PBT-S by common oxidant m-CPBA and H 2O2to acquire
+two batches of target polymers (PBT-SO 2-M and PBT-SO 2-H).
+Theoretical calculation results indicate that introducing strong
+electron-withdrawing sulfonyl group tends to lower the HOMO and
+LUMO energy levels simultaneously without changing the bandgaps. CV and UV eVis spectra characterizations con ﬁrm the spec-
+ulation that the HOMO energy levels of both PBT-SO
+2-M and PBT-
+SO2-H noticeably descend by 0.22 and 0.15 eV relative to PBT-S,
+respectively, and the band gap ﬂuctuations are maintained within
+small margin of 0.02 eV. Accordingly, the V ocvalues of PBT-SO 2-M
+and PBT-SO 2-H-based PSC devices are 0.81 and 0.71 V, which are
+0.17 and 0.07 V higher than that of PBT-S device, respectively.
+Particularly, the device of PBT-SO 2-H shows a Jscof 14.6 mA/cm2and
+aPCEof 6.52% which is comparable with the results of pristine PBT-
+S(Jscof 14.9 mA/cm2,PCE of 6.70%). Application of this post-
+oxidation treatment in the state-of-the-art alkylthio-substituted
+photovoltaic polymers [46,47,51,52] like PBDT-TS1 is still on-going.
+Acknowledgments
+The authors acknowledge the ﬁnancial support from NSFC (Nos.51173189, 21325419, and 91333204), and the Chinese Academy of
+Science (No. XDB12030200).
+Appendix A. Supplementary data
+Supplementary data related to this article can be found at http://
+dx.doi.org/10.1016/j.orgel.2015.10.004 .
+References
+[1]C.-C. Chen, W.-H. Chang, K. Yoshimura, K. Ohya, J. You, J. Gao, Z. Hong, Y. Yang,
+An ef ﬁcient triple-junction polymer solar cell having a power conversion ef-
+ﬁciency exceeding 11%, Adv. Mater. 26 (2014) 5670 e5677 .
+[2]Y. Liu, J. Zhao, Z. Li, C. Mu, W. Ma, H. Hu, K. Jiang, H. Lin, H. Ade, H. Yan, Ag-
+gregation and morphology control enables multiple cases of high-ef ﬁciency
+polymer solar cells, Nat. Commun. 5 (2014) 5293 .
+[3]A.R.b.M. Yusoff, D. Kim, H.P. Kim, F.K. Shneider, W.J. da Silva, J. Jang, A high
+efﬁciency solution processed polymer inverted triple-junction solar cell
+exhibiting a power conversion ef ﬁciency of 11.83%, Energy Environ. Sci.
+(2015) 303 e316.
+[4]Z. He, B. Xiao, F. Liu, H. Wu, Y. Yang, S. Xiao, C. Wang, T.P. Russell, Y. Cao,
+Single-junction polymer solar cells with high ef ﬁciency and photovoltage, Nat.
+Photonics 9 (2015) 174 e179.
+[5]C. Liu, C. Yi, K. Wang, Y. Yang, R.S. Bhatta, M. Tsige, S. Xiao, X. Gong, Single-
+junction polymer solar cells with over 10% ef ﬁciency by a novel two-
+dimensional donor eacceptor conjugated copolymer, ACS Appl. Mater. In-
+terfaces 7 (2015) 4928 e4935 .
+[6]L. Zuo, C.-Y. Chang, C.-C. Chueh, S. Zhang, H. Li, A.K.Y. Jen, H. Chen, Design of a
+versatile interconnecting layer for highly ef ﬁcient series-connected polymer
+tandem solar cells, Energy Environ. Sci. 8 (2015) 1712 e1718 .
+[7]H. Zhou, Y. Zhang, C.-K. Mai, S.D. Collins, G.C. Bazan, T.-Q. Nguyen, A.J. Heeger,
+Polymer homo-tandem solar cells with best ef ﬁciency of 11.3%, Adv. Mater. 27
+(2015) 1767 e1773 .
+[8]S. Zhang, L. Ye, W. Zhao, B. Yang, Q. Wang, J. Hou, Realizing over 10% ef ﬁciency
+in polymer solar cell by device optimization, Sci. China Chem. 58 (2015)248e256.
+[9]W. Li, A. Furlan, K.H. Hendriks, M.M. Wienk, R.A.J. Janssen, Ef ﬁcient tandem
+and triple-junction polymer solar cells, J. Am. Chem. Soc. 135 (2013)
+5529e5532 .
+[10] L. Yang, J.R. Tumbleston, H. Zhou, H. Ade, W. You, Disentangling the impact of
+side chains and ﬂuorine substituents of conjugated donor polymers on the
+performance of photovoltaic blends, Energy Environ. Sci. 6 (2013) 316 e326.
+[11] L. Han, W. Chen, T. Hu, J. Ren, M. Qiu, Y. Zhou, D. Zhu, N. Wang, M. Sun,
+R. Yang, Intra- and intermolecular steric hindrance effects induced higher
+open-circuit voltage and power conversion ef ﬁciency, ACS Macro. Lett. 4
+(2015) 361
+e366.
+[12] W. Li, K.H. Hendriks, A. Furlan, W.S.C. Roelofs, S.C.J. Meskers, M.M. Wienk,
+R.A.J. Janssen, Effect of the ﬁbrillar microstructure on the ef ﬁciency of high
+molecular weight diketopyrrolopyrrole-based polymer solar cells, Adv. Mater.
+26 (2014) 1565 e1570 .
+[13] I. Meager, R.S. Ashraf, S. Mollinger, B.C. Schroeder, H. Bronstein, D. Beatrup,
+M.S. Vezie, T. Kirchartz, A. Salleo, J. Nelson, I. McCulloch, Photocurrentenhancement from diketopyrrolopyrrole polymer solar cells through alkyl-
+chain branching point manipulation, J. Am. Chem. Soc. 135 (2013)
+11537e11540 .
+[14] I. Osaka, M. Saito, T. Koganezawa, K. Takimiya, Thiophene ethiazolothiazole
+copolymers: signi ﬁcant impact of side chain composition on backbone
+orientation and solar cell performances, Adv. Mater. 26 (2014) 331 e338.
+[15] C. Cabanetos, A. El Labban, J.A. Bartelt, J.D. Douglas, W.R. Mateker,
+J.M.J. Fr /C19echet, M.D. McGehee, P.M. Beaujuge, Linear side chains in benzo[1,2-b:
+Fig. 6. TEM images of blend ﬁlms based on PBT-S/PC 71BM (a), PBT-SO 2-M/PC 71BM (b), and PBT-SO 2-H/PC 71BM (c) processed under the optimal condition. The scale bar is 100 nm for
+all of the images.S. Li et al. / Organic Electronics 28 (2016) 39 e46 45
+4,5-b0]dithiophene eThieno[3,4-c]pyrrole-4,6-dione polymers direct self-
+assembly and solar cell performance, J. Am. Chem. Soc. 135 (2013)
+4656e4659 .
+[16] S. Zhang, M.A. Uddin, W. Zhao, L. Ye, H.Y. Woo, D. Liu, B. Yang, H. Yao, Y. Cui,
+J. Hou, Optimization of side chains in alkylthiothiophene-substituted benzo
+[1,2-b:4,5-b0]dithiophene-based photovoltaic polymers, Polym. Chem. 6
+(2015) 2752 e2760 .
+[17] H. Yao, L. Ye, B. Fan, L. Huo, J. Hou, In ﬂuence of the alkyl substitution position
+on photovoltaic properties of 2D-BDT-based conjugated polymers, Sci. China
+Mater. 58 (2015) 213 e222.
+[18] H.-Y. Chen, J. Hou, S. Zhang, Y. Liang, G. Yang, Y. Yang, L. Yu, Y. Wu, G. Li,
+Polymer solar cells with enhanced open-circuit voltage and ef ﬁciency, Nat.
+Photonics 3 (2009) 649 e653.
+[19] M. Zhang, X. Guo, S. Zhang, J. Hou, Synergistic effect of ﬂuorination on mo-
+lecular energy level modulation in highly ef ﬁcient photovoltaic polymers,
+Adv. Mater. 26 (2014) 1118 e1123 .
+[20] T.L. Nguyen, H. Choi, S.J. Ko, M.A. Uddin, B. Walker, S. Yum, J.E. Jeong,
+M.H. Yun, T.J. Shin, S. Hwang, J.Y. Kim, H.Y. Woo, Semi-crystalline photovoltaicpolymers with ef ﬁciency exceeding 9% in ~300 nm thick conventional single-
+cell device, Energy Environ. Sci. 7 (2014) 3040 e3051 .
+[21] Q. Peng, X. Liu, D. Su, G. Fu, J. Xu, L. Dai, Novel benzo[1,2-b:4,5-b
+0]dithio-
+pheneebenzothiadiazole derivatives with variable side chains for high-
+performance solar cells, Adv. Mater. 23 (2011) 4554 e4558 .
+[22] S.C. Price, A.C. Stuart, L. Yang, H. Zhou, W. You, Fluorine substituted conju-
+gated polymer of medium band gap yields 7% ef ﬁciency in polymer /C0fullerene
+solar cells, J. Am. Chem. Soc. 133 (2011) 4625 e4631 .
+[23] H.-C. Chen, Y.-H. Chen, C.-C. Liu, Y.-C. Chien, S.-W. Chou, P.-T. Chou, Prominent
+short-circuit currents of ﬂuorinated quinoxaline-based copolymer solar cells
+with a power conversion ef ﬁciency of 8.0%, Chem. Mater. 24 (2012)
+4766e4772 .
+[24] K. Li, Z. Li, K. Feng, X. Xu, L. Wang, Q. Peng, Development of large band-gap
+conjugated copolymers for ef ﬁcient regular single and tandem organic solar
+cells, J. Am. Chem. Soc. 135 (2013) 13549 e13557 .
+[25] H. Wang, X. Yu, C. Yi, H. Ren, C. Liu, Y. Yang, S. Xiao, J. Zheng, A. Karim,
+S.Z.D. Cheng, X. Gong, Fine-tuning of ﬂuorinated thieno[3,4-b]thiophene
+copolymer for ef ﬁcient polymer solar cells, J. Phys. Chem. C 117 (2013)
+4358e4363 .
+[26] J. Min, Z.-G. Zhang, S. Zhang, Y. Li, Conjugated side-chain-isolated D-A co-
+polymers based on benzo[1,2-b:4,5-b0]dithiophene-alt-dithienylbenzo-
+triazole: synthesis and photovoltaic properties, Chem. Mater. 24 (2012)
+3247e3254 .
+[27] P. Liu, K. Zhang, F. Liu, Y. Jin, S. Liu, T.P. Russell, H.-L. Yip, F. Huang, Y. Cao,
+Effect of ﬂuorine content in thienothiophene-benzodithiophene copolymers
+on the morphology and performance of polymer solar cells, Chem. Mater. 26
+(2014) 3009 e3017 .
+[28] W. Li, S. Albrecht, L. Yang, S. Roland, J.R. Tumbleston, T. McAfee, L. Yan,
+M.A. Kelly, H. Ade, D. Neher, W. You, Mobility-controlled performance of thicksolar cells based on ﬂuorinated copolymers, J. Am. Chem. Soc. 136 (2014)
+15566e15576 .
+[29] Y. Huang, L. Huo, S. Zhang, X. Guo, C.C. Han, Y. Li, J. Hou, Sulfonyl: a new
+application of electron-withdrawing substituent in highly ef ﬁcient photo-
+voltaic polymer, Chem. Commun. 47 (2011) 8904 e8906 .
+[30] H. Zhang, L. Ye, J. Hou, Molecular design strategies for voltage modulation in
+highly ef ﬁcient polymer solar cells, Polym. Int. 64 (2015) 957 e962.
+[31] Z.G. Zhang, Y.F. Li, Side-chain engineering of high-ef ﬁciency conjugated
+polymer photovoltaic materials, Sci. China Chem. 58 (2015) 192 e209.
+[32] L. Ye, S. Zhang, L. Huo, M. Zhang, J. Hou, Molecular design toward highly
+efﬁcient photovoltaic polymers based on two-dimensional conjugated ben-
+zodithiophene, Acc. Chem. Res. 47 (2014) 1595 e1603 .
+[33] M. Svensson, F. Zhang, S.C. Veenstra, W.J.H. Verhees, J.C. Hummelen,J.M. Kroon, O. Ingan €as, M.R. Andersson, High-performance polymer solar cells
+of an alternating poly ﬂuorene copolymer and a fullerene derivative, Adv.
+Mater. 15 (2003) 988 e991.
+[34] H. Zhou, L. Yang, W. You, Rational design of high performance conjugated
+polymers for organic solar cells, Macromolecules 45 (2012) 607 e632.
+[35] L. Ye, X. Jiao, H. Zhang, S. Li, H. Yao, H. Ade, J. Hou, 2D-conjugated benzodi-
+thiophene-based polymer acceptor: design, synthesis, nanomorphology, and
+photovoltaic performance, Macromolecules 48 (2015) 7156 e7163 .
+[36] C. Duan, F. Huang, Y. Cao, Recent development of push-pull conjugated
+polymers for bulk-heterojunction photovoltaics: rational design and ﬁne
+tailoring of molecular structures, J. Mater. Chem. 22 (2012) 10416 e10434 .
+[37] R.L. Uy, S.C. Price, W. You, Structure-property optimizations in donor poly-
+mers via electronics, substituents, and side chains toward high ef ﬁciency solar
+cells, Macromol. Rapid Comm. 33 (2012) 1162 e1177
+.
+[38] J. Hou, H.-Y. Chen, S. Zhang, R.I. Chen, Y. Yang, Y. Wu, G. Li, Synthesis of a low
+band gap polymer and its application in highly ef ﬁcient polymer solar cells,
+J. Am. Chem. Soc. 131 (2009) 15586 e15587 .
+[39] A. Suzuki, Cross-coupling reactions of organoboranes: an easy way to
+construct C eC bonds (Nobel Lecture), Angew. Chem. Int. Ed. 50 (2011)
+6722e6737 .
+[40] J.K. Stille, The palladium-catalyzed cross-coupling reactions of organotin re-
+agents with organic electrophiles, Angew. Chem. Int. Ed. 25 (1986) 508 e524.
+[41] B. Carsten, F. He, H.J. Son, T. Xu, L. Yu, Stille polycondensation for synthesis of
+functional materials, Chem. Rev. 111 (2011) 1493 e1528 .
+[42] C.B. Nielsen, R.S. Ashraf, S. Rossbauer, T. Anthopoulos, I. McCulloch, Post-
+polymerization ketalization for improved organic photovoltaic materials,
+Macromolecules 46 (2013) 7727 e7732 .
+[43] C. Liu, W. Xu, X. Guan, H.-L. Yip, X. Gong, F. Huang, Y. Cao, Synthesis of
+anthracene-based donor eacceptor copolymers with a thermally removable
+group for polymer solar cells, Macromolecules 47 (2014) 8585 e8593 .
+[44] C. Liu, S. Dong, P. Cai, P. Liu, S. Liu, J. Chen, F. Liu, L. Ying, T.P. Russell, F. Huang,
+Y. Cao, Donor eacceptor copolymers based on thermally cleavable indigo,
+isoindigo, and DPP units: synthesis, ﬁeld effect transistors, and polymer solar
+cells, ACS Appl. Mater. Interfaces 7 (2015) 9038 e9051 .
+[45] T.M. Pappenfus, D.T. Seidenkranz, M.D. Lovander, T.L. Beck, B.J. Karels,
+K. Ogawa, D.E. Janzen, Synthesis and electronic properties of oxidized benzo
+[1,2-b:4,5-b0] dithiophenes, J. Org. Chem. 79 (2014) 9408 e9412 .
+[46] L. Ye, S. Zhang, W. Zhao, H. Yao, J. Hou, Highly ef ﬁcient 2D-conjugated
+benzodithiophene-based photovoltaic polymer with linear alkylthio side
+chain, Chem. Mater. 26 (2014) 3603 e3605 .
+[47] C. Cui, W.-Y. Wong, Y. Li, Improvement of open-circuit voltage and photo-
+voltaic properties of 2D-conjugated polymers by alkylthio substitution, En-ergy Environ. Sci. 7 (2014) 2276 e2284 .
+[48] M. Zhang, X. Guo, W. Ma, S. Zhang, L. Huo, H. Ade, J. Hou, An easy and effective
+method to modulate molecular energy level of the polymer based on ben-
+zodithiophene for the application in polymer solar cells, Adv. Mater. 26 (2014)
+2089e2095 .
+[49] L. Ye, Y. Jing, X. Guo, H. Sun, S. Zhang, M. Zhang, L. Huo, J. Hou, Remove the
+residual additives toward enhanced ef ﬁciency with higher reproducibility in
+polymer solar cells, J. Phys. Chem. C 117 (2013) 14920 e14928 .
+[50] L. Ye, C. Zhou, H. Meng, H.-H. Wu, C.-C. Lin, H.-H. Liao, S. Zhang, J. Hou, Toward
+reliable and accurate evaluation of polymer solar cells based on low band gap
+polymers, J. Mater. Chem. C 3 (2015) 564 e569.
+[51] J.-H. Kim, J.B. Park, I.H. Jung, S.C. Yoon, J. Kwak, D.-H. Hwang, New alkylthio-
+thieno[3,2-b]thiophene-substituted benzodithiophene-based highly ef ﬁcient
+photovoltaic polymer, J. Mater. Chem. C 3 (2015) 4250 e4253 .
+[52] H. Yao, H. Zhang, L. Ye, W. Zhao, S. Zhang, J. Hou, Molecular design and
+application of a photovoltaic polymer with improved optical properties and
+molecular energy levels, Macromolecules 48 (2015) 3493 e3499 .S. Li et al. / Organic Electronics 28 (2016) 39 e46 46

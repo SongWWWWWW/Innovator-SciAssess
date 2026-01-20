@@ -1,0 +1,625 @@
+Contents lists available at ScienceDirect
+Solid State Ionics
+journal homepage: www.elsevier.com/locate/ssi
+Crosslinked per ﬂuoropolyether solid electrolytes for lithium ion transport
+Didier Devauxa,b,c, Irune Villaluengaa,b,c, Mahesh Bhattb,c,d, Deep Shahc, X. Chelsea Chend,
+Jacob L. Thelenb,c,d, Joseph M. DeSimonee,f, Nitash P. Balsaraa,b,c,d,⁎
+aEnvironmental Energy Technologies Division, Lawrence Berkeley National Laboratory, Berkeley, CA 94720, USA
+bJoint Center for Energy Storage Research (JCESR), Lawrence Berkeley National Laboratory, Berkeley, CA 94720, USA
+cDepartment of Chemical and Biomolecular Engineering, University of California, Berkeley, CA 94720, USA
+dMaterials Science Division, Lawrence Berkeley National Laboratory, Berkeley, CA 94720, USA
+eDepartment of Chemistry, University of North Carolina at Chapel Hill, Chapel Hill, NC 27599-3290, USA
+fDepartment of Chemical and Biomolecular Engineering, North Carolina State University, Raleigh, NC 27695, USA
+ARTICLE INFO
+Keywords:
+Perﬂuoropolyether
+Polyhedral oligomeric silsesquioxaneSolid electrolyteCrosslinked electrolyteLithium batteryABSTRACT
+Perﬂuoropolyethers (PFPE) are commercially available non- ﬂammable short chain polymeric liquids. End-
+functionalized PFPE chains solvate lithium bis(tri ﬂuoromethanesulfonyl)imide (LiTFSI) salt and these mixtures
+can be used as electrolytes for lithium (Li) batteries. Here we synthesize and characterize a new class of solid
+PFPE electrolytes. The electrolytes are made by either thermal or UV crosslinking PFPE chains with urethane
+methacrylate end-groups. For the synthesis of thermally crosslinked electrolytes, polyhedral oligomeric silses-
+quioxane (POSS) with organic acrylopropyl groups was used as crosslinker agent, while for UV cured electrolytesa photoinitiatior was used. We present thermal, morphological, and electrical data of the solid electrolytes. Wecompare these properties with those of the two parent liquids (PFPE with urethane methacrylate end-groups and
+POSS with acrylopropyl groups) mixed with LiTFSI. The solubility limit of LiTFSI in the PFPE-based solids is
+higher than that in the liquids. The conductivity data are analyzed using the Vogel –Tamman– Fulcher equation.
+The concentration of eﬀ ective charge carriers is a strong function of the nature of the solvent (solid versus liquid)
+whereas the activation energy is neither a strong function of the nature of the solvent nor salt concentration.
+1. Introduction
+Solid polymer electrolytes are one of the key materials that could
+lead to the development of next generation rechargeable lithium (Li)
+batteries [1,2] . Poly(ethylene oxide) (PEO) laden with alkali metal salt
+is the most studied polymer electrolyte since the initial works by Fentonet al. and Armand et al. [3,4] A commonly used salt is lithium bis(tri-
+ﬂuoromethanesulfonyl)imide (LiTFSI). The performance of electrolytes
+depends on many parameters such as ionic conductivity, cation trans-
+ference number, salt di ﬀusion coe ﬃcient, and the thermodynamic
+factor [5,6] . For practical applications, the ionic conductivity of elec-
+trolytes must exceed 10
+−5S/cm; one may consider this to be the lower
+limit for a viable electrolyte regardless of the values of the othertransport and thermodynamic factors. The requisite conductivity in
+PEO electrolytes is only obtained in the rubbery state, above the PEO
+melting temperature, which is in the vicinity of 60 °C. At this tem-perature, conductivities as high as 10
+−3S/cm are obtained [7,8] . Un-
+fortunately, in this state, PEO is a viscoelastic liquid; in order to createsolids, one must chemically crosslink the PEO chains.Numerous polyether-based crosslinked polymer electrolytes have
+been studied [9–18]. Simple strategies for crosslinking usually involve
+thermally activated reactions or UV irradiation [18–21]. Unfortunately,
+the ionic conductivity of these solids is often below 10
+−5S/cm at room
+temperature [22]. In an important study, Pan et al. developed a series of
+crosslinked polymer electrolytes using PEO as the conducting polymer
+and polyhedral oligomeric silsesquioxane (POSS) as the crosslinker
+[19]. Through a one-step thermally activated reaction between octakis
+(3-glycidyloxypropyldimethylsiloxy)octasilsesquioxane (octa-POSS)and amine-terminated PEO in the presence of LiTFSI, electrolytes with
+ionic conductivity higher than 10
+−5S/cm at 30 °C, and close to
+10−3S/cm at 90 °C, were produced. These values are very similar to
+that of PEO homopolymer doped with LiTFSI [23]. It is perhaps sur-
+prising that in this particular system, crosslinking does not hinder iontransport.
+Functionalized POSS particles are ideally suited for fundamental
+studies due to their well-de ﬁned organic/inorganic architecture at the
+molecular level and the wide range of organic outer shells that can be
+attached to the POSS particles [24–26]. Wunder and coworkers
+http://dx.doi.org/10.1016/j.ssi.2017.08.007
+Received 25 July 2017; Received in revised form 11 August 2017; Accepted 13 August 2017⁎Corresponding author at: Department of Chemical Engineering, 201 Gilman Hall, University of California, Berkeley, CA 94720-1462, USA.
+E-mail address: nbalsara@berkeley.edu (N.P. Balsara).Solid State Ionics 310 (2017) 71–80
+0167-2738/ © 2017 Published by Elsevier B.V.
+MARK
+investigated PEO-terminated POSS as a liquid based electrolyte de-
+pending on the PEO chain length and the Li salt nature [27–31]. For
+short PEO chains, between 4 and 8 repeat units, the ionic conductivityat room temperature is about 10
+−4S/cm. Another electrolyte, devel-
+oped by the same group, comprised of a mixture of PEO and functio-nalized Li salt based on multi-ionic POSS had a room temperature ionic
+conductivity similar to the PEO-terminated POSS electrolyte [32].I n
+the context of polymer electrolytes, the inorganic POSS content isusually considered as a minor non-ionically-conductive component.
+There is considerable controversy surrounding the e ﬀect of inorganic
+oxides on the conductivity of PEO/inorganic hybrid electrolytes. Inearly work, it was thought that the addition of inorganic ﬁllers such as
+silica and alumina (particle sizes in the sub-micron to micron range)could enhance the conductivity of rubbery electrolytes by factors as
+large as 200 due to interactions between the polymer, salt, and ﬁller
+that are generally referred to as “space-charge” eﬀects[33]. More re-
+cent studies, however, suggest that the addition of ﬁllers can lead to a
+decrease in the conductivity of rubbery electrolytes. E ﬀorts to study
+polymer-salt- ﬁller interactions by spectroscopy have led to the con-
+clusion that “space-charge” eﬀects are absent [34].
+Conventional ether- and carbonate-based electrolytes dissolve salts
+due to interactions between the cation and oxygens in the electrolytethat are characterized by a partial negative charge. To our knowledge,
+all of the solid polymer electrolytes studied thus far fall into this cate-
+gory. In the rubbery state, ion transport is coupled to segmental motion,
+which, in turn is coupled to the glass transition temperature ( T
+g). One of
+the limitations of PEO-based electrolytes is the rapid increase in Tgwith
+added salt due to the interactions between oxygen-bearing segmentsand lithium cations [8,35] . While the Tgof pure PEO is in the vicinity of
+−65 °C, that of PEO electrolytes with optimal lithium salt concentra-
+tion is in the vicinity of −45 °C [8,36] . In recent work, we examined
+the possibility of using mixtures of lithium salts and per-
+ﬂuoropolyethers (PFPEs) as electrolytes for lithium batteries [37–41].
+Perﬂuoropolyethers are non-crystalline, non- ﬂammable short chain
+polymers with extremely low Tg; the Tgof pure PFPEs is in the vicinity
+of−90 °C. Preliminary evidence suggests that the ability of PFPE-based
+electrolytes to dissolve salts is due to interactions between the ﬂuori-
+nated anions in the salt and the ﬂuorinated backbones of PFPE [37].T o
+date, all of the published work on PFPE electrolytes is limited to liquid
+electrolytes.
+The purpose of this paper is to report on the synthesis and char-
+acterization of solid PFPE electrolytes with LiTFSI. We present data on
+two types of crosslinked PFPEs: thermally crosslinked POSS-based PFPE
+electrolytes inspired by Pan et al. [19] and UV crosslinked solids in-
+spired by the work of Williams et al. [42] The POSS-based system was
+obtained by reacting acrylate-functionalized POSS with PFPE. We show
+that crosslinking increases the solubility of LiTFSI in PFPE-based solids
+(both POSS and UV crosslinked systems). Our data suggest that POSS
+particles may play an important role in ion transport; mixtures of ac-
+rylate-functionalized POSS and LiTFSI exhibit signi ﬁcant conductivity.
+The conductivities of solid PFPE electrolytes can be as high as 10−4S/
+cm at elevated temperatures. In future work, we hope to measure other
+transport and thermodynamic properties of these solid electrolytes.
+Fig. 1. Schematic of the reactions to produce (a) thermally and (b) UV crosslinked electrolytes.D. Devaux et al. Solid S tate Ionics 310 (2017) 71–80
+72
+2. Experimental section
+2.1. Materials
+Perﬂuoropolyether-urethane methacrylate (Fluorolink ®MD700,
+Solvay) (PFPE) was purchased from the supplier Cornerstone
+Technology Inc. The PFPE average molecular weight from the material
+datasheet is 1920 g/mol. Polyhedral oligomeric silsesquioxane with
+organic acrylopropyl groups attached at the corners of the POSS cage,
+with a formula weight of 1321.75 g/mol, was purchased from Hybrid
+Plastic Inc. (Acrylo POSS MA0736, (C 6H9O2)n(SiO 1.5)n) (POSS). The α-
+hydroxycyclohexyl phenylketone photoinitiator and inhibitor-free an-hydrous tetrahydrofuran (THF) solvent were obtained from Sigma
+Aldrich. All materials were stored and used as received in an argon
+ﬁlled MBraun glovebox with ultralow concentrations of water and
+oxygen. Prior to use, lithium bis(tri ﬂuoromethanesulfonyl)imide
+(LiTFSI) obtained from Novolyte was dried at 120 °C under vacuum for
+three days in the glove box antechamber before being brought inside
+the glove box.
+2.2. Electrolytes formulation
+All the liquid- and solid-based electrolytes were prepared inside an
+argon glove box. Liquid-based electrolytes were formulated by mixing
+PFPE, or POSS, with a predetermined amount of LiTFSI at 90 °C until
+complete dissolution of the salt was observed by the naked eye. Typical
+mixing times were in the range of 4 h. The LiTFSI weight fraction
+(w
+LiTFSI) in PFPE- and POSS-based liquid electrolyte was varied between
+0 and 0.50. The PFPE- and POSS-based liquid electrolytes are labelledPFPE_ w
+LiTFSI and POSS_ wLiTFSI, respectively.
+Our approach for synthesizing thermally crosslinked solid electro-
+lytes is summarized in Fig. 1a. POSS, PFPE, and LiTFSI were ﬁrst dis-
+solved in THF and stirred for 1 h at room temperature followed by 3 h
+at 70 °C. The solution was cast on a polytetra ﬂuoroethylene (PTFE)
+Petri dish and dried at 60 °C for 3 days to ensure complete solventevaporation. Dry solid electrolytes were obtained by annealing the cast
+ﬁlms inside the glove box antechamber for 48 h under vacuum at
+120 °C. During this step, the PFPE methacrylate end groups react withthe acrylate groups on the POSS molecules to generate a crosslinked
+network. After cooling down to room temperature, the resulting elec-
+trolyte ﬁlms were peeled o ﬀthe Petri dish. These crosslinked electro-
+lytes are labelled XL-POSS w
+POSS-PFPE_ wLiTFSI, with wPOSSandwLiTFSI the
+weight fraction of POSS and LiTFSI, respectively. The weight fraction of
+POSS was varied between 0.24 and 0.49, while wLiTFSI was varied be-
+tween 0 and 0.52.
+Solid electrolytes were also obtained by a UV activated crosslinked
+reaction as summarized in Fig. 1b. PFPE and LiTFSI were mixed to-
+gether at 90 °C until complete dissolution of the salt, as seen by the
+naked eye, typically for 4 h. Then, 0.2 wt% of photoinitiator was added
+to the mixture and stirred for 2 min at 90 °C. The ﬁnal mixture was cast
+on a PTFE Petri dish at room temperature. A solid ﬁlm was obtained by
+a UV irradiation step inside the glove box using light with a wavelength
+of 365 nm (UV curing chamber ELC-500, Electron-Lite Co.) for 2 min.
+The UV activated crosslinked electrolytes are labelled XL-PFPE_ wLiTFSI,
+with wLiTFSI ranging in between 0 and 0.5.
+2.3. Thermal characterization
+The thermal properties of the electrolytes were studied by di ﬀer-
+ential scanning calorimetry (DSC). Inside the argon glove box, elec-trolyte samples were sealed in aluminum (Al) hermetic pans and DSC
+experiments were performed on a TA Instruments DSC Q200 instru-
+ment. The samples were ﬁrst equilibrated at −90 °C, and two heating-
+cooling cycles were performed in between −90 and 150 °C at 10 °C/
+min. The electrolyte glass transition temperatures ( T
+g) were extracted
+from the second heating cycle.Thermogravimetric analysis (TGA) was carried out to determine the
+solid electrolyte thermal stability. The samples, placed in an Al pan,were equilibrated at 40 °C, and heated up to 600 °C at 10 °C/min under
+a constant ﬂow of argon gas. For comparison, the LiTFSI salt was also
+characterized, starting at 140 °C. The onset temperature of electrolytedegradation ( T
+d) corresponds to a 5% weight loss.
+2.4. Symmetric cell assembly and characterization
+Stainless-steel symmetric cells were assembled inside the argon
+glove box. The liquid-based electrolytes ﬁlled a 0.3 cm diameter hole of
+a 254 μm-thick silicone spacer that deﬁ nes the active area ( S) of the
+cell. Two 200 μm-thick stainless steel blocking electrodes were then
+placed on each side of the electrolyte-spacer assembly and pressed at
+room temperature. At each step of the assembly the overall thickness
+was measured to monitor the electrolyte thickness ( l). An Al tab was
+taped on each stainless steel electrode and the assembly was vacuumsealed in a pouch bag (Showa Denko). For the solid electrolytes a si-
+milar cell assembly was used except that a wider electrolyte disk than
+the stainless-steel electrode diameter was punched from the dry elec-
+trolyte ﬁlm. The active cell area, S, was de ﬁned by the stainless steel
+electrodes which were 1.5 cm in diameter.
+The cells were mounted into a custom heating stage and connected
+to a potentiostat (VMP3, Bio-Logic SAS). Impedance spectroscopy ex-periments were performed using an ac voltage between 10 and 40 mV
+in a frequency range between 10
+6and 1 Hz. The temperature ( T) pro-
+gram consisted of an initial heating scan from 30 to 90 °C in 10 °C steps,followed by cooling scan to 30 °C using 10 °C steps. This was followed
+by a second heating scan similar to the ﬁrst one. The data were ana-
+lyzed from the cooling scan and subsequent heating scan. A typicalimpedance spectrum of the XL-POSS
+0.12-PFPE_0.3 electrolyte at 90 °C is
+shown in Fig. 2. For each T, the equilibrated value of Relwas extracted
+from the impedance spectra by ﬁtting the pro ﬁle with an equivalent
+electrical circuit consisting of inductance, resistors and constant phaseelements [23]. This circuit, shown in the inset of Fig. 2, is composed of
+the apparatus resistance ( R
+c) and inductance ( Lc), in series with Relin
+parallel with the electrolyte pseudo-capacitance ( CPE el), in series with
+the blocking electrode electrolyte interface pseudo-capacitance
+(CPE int). After the experiments, the cells were returned to the argon
+glove box and disassembled to determine the ﬁnal electrolyte thickness,
+l. Conductivity, σ, at a given temperature, T, was calculated using Eq.
+Fig. 2. AC impedance spectrum at 90 °C of the XL-POSS 0.12PFPE_0.3 electrolyte. The
+symbols are the experimental data and the dashed line corresponds to the best ﬁt using
+the electrical equivalent circuit shown in the inset.D. Devaux et al. Solid S tate Ionics 310 (2017) 71–80
+73
+(1):
+=∙σTl
+SR T()()el (1)
+The average conductivity for each electrolyte was determined from
+three to ﬁve independent measurements and the error bars represent
+the standard deviation.
+2.5. Morphology characterization
+The morphologies of two representative solid electrolytes, XL-
+PFPE_0.40 and XL-POSS 0.13PFPE_0.35, were determined by scanning
+transmission electron microscopy (STEM). Thin sections with thick-
+nesses of approximately 100 nm were obtained by staining the samples
+with RuO 4for 10 min, followed by cryo-microtomy using a Leica EM
+FC6. The sections were picked up on a lacey carbon coated copper grid(Electron Microscopy Sciences). STEM experiments were performed on
+a Tecnai F20 UT FEG, equipped with a high angle annular dark ﬁeld
+(HAADF) detector, using 200 keV acceleration voltage, and atomiccompositions were determined using a built-in energy-dispersive spec-
+trometry (EDS) X-ray detector.
+3. Results and discussion
+The LiTFSI solubility limits in the liquid and solid electrolytes are
+reported in Table 1. The solubility limit ( w
+LiTFSI_limit inTable 1) is taken
+to be the average wLiTFSI of the two solutions at the boundary between
+single-phase and two-phase systems. Based on the Flory-Huggins theory
+[43,44] often used to describe mixtures of small molecules and poly-
+mers, one expects the solubility of the small molecules to be reduced bycrosslinking of the host polymer chains due to the increase in chain
+length and the concomitant reduction of entropy. The opposite is seen
+inTable 1. The solubility of LiTFSI in both types of solid electrolytes is
+higher than that in the liquid electrolytes. LiTFSI is more soluble inliquid POSS than in liquid PFPE. One expects this to a ﬀect the solubility
+of LiTFSI in the POSS-containing crosslinked solids. However, the factthat salt solubility is higher in the XL-POSS
+0.12-PFPE solids than either
+liquid is unexpected. Similarly, salt solubility in XL-PFPE is also higher
+than that of PFPE liquid. Perhaps the interactions between the salt ionsand the crosslinked chains are fundamentally di ﬀerent from those in the
+liquid systems. Separate spectroscopic experiments that are beyond thescope of the present work may shed light on the factors that a ﬀect salt
+solubility in liquid and solid PFPEs. It is, perhaps, helpful to recall theprocessing steps involved in creating the solid electrolytes. In the XL-
+POSS
+0.12-PFPE case, the components are dissolved and reacted in THF
+at 70 °C. Similarly, XL-PFPE is made by dissolving the components at
+90 °C. It is not surprising that the more LiTFSI is solubilized in thepresence of solvent and elevated temperatures. The fact that salt did not
+precipitate after the solids were cooled to room temperature and dried
+(in the XL-POSS
+0.12-PFPE case) is surprising. We studied the crosslinked
+solids for several weeks after they were synthesized by examining them
+visually and by measuring the ionic conductivity. No evidence of saltprecipitation was found. We also examined microtomed sections of the
+two classes of solid electrolytes by STEM to examine the possibility of
+the formation of small precipitates that cannot be seen visually. Typicalmicrographs of two crosslinked samples XL-PFPE_0.40 and XL-POS-
+S
+0.13PFPE_0.35 are shown in Fig. 3a and b, respectively. These micro-
+graphs show no evidence of salt precipitation.
+The STEM image of XL-PFPE_0.40 ( Fig. 3a) is featureless, suggesting
+that the sample is homogeneous. The composition of this electrolyte
+was characterized by EDS to obtain the elemental maps of carbon,
+oxygen, ﬂuorine, and sulfur. The result, shown in Fig. 4a, shows a
+uniform distribution of these elements throughout the samples. Theabsence of large sulfur rich domains indicates that the salt is uniformly
+distributed in the electrolyte; sulfur is only present in the TFSI
+−anion.Table 1
+Salt solubility in electrolytes.
+Electrolyte Liquid
+POSSLiquidPFPESolid XL-
+POSS
+0.12-
+PFPESolid XL-
+PFPE
+wLiTFSI,limit 0.45 0.28 0.49 0.53
+Highest wLiTFSI where
+homogeneous electrolyte
+is observed0.4 0.25 0.47 0.5
+Lowest wLiTFSI where
+heterogeneous
+electrolyte is observed0.5 0.3 0.52 0.55
+wLiTFSI is the weight fraction of LiTFSI.
+Fig. 3. STEM images of the solid electrolytes (a) XL-PFPE_0.40 and (b) XL-POSS 0.12-
+PFPE_0.35.D. Devaux et al. Solid S tate Ionics 310 (2017) 71–80
+74
+STEM image of XL-POSS 0.12-PFPE_0.35 shows some heterogeneity
+(Fig. 3 b). The corresponding EDS map of this sample, shown in Fig. 4b,
+indicates the presence of PFPE-rich (dark) and POSS-rich (bright) do-
+mains: carbon, oxygen and ﬂuorine elements are homogeneously dis-
+tributed throughout the sample while silicon is concentrated in thebright domains. In addition, sulfur, which indicates the location of
+TFSI
+−anions, is seen in the dark PFPE domains, suggesting that the salt
+is primarily solvated by the ﬂuorinated PFPE chains.
+Representative DSC heating scans (heat ﬂow versus temperature)
+are presented for XL-POSS 0.12-PFPE_0.26 and XL-PFPE_0.25 in Fig. 5a.
+Also shown in Fig. 5a are representative data obtained from two liquid
+electrolytes, POSS_0.10, PFPE_0.10. All samples, except XL-PFPE_0.25,
+exhibit signatures of a glass transition, and the Tgs of the samples are
+indicated by arrows on the DSC curves. The glass transition temperatureassociated with the motion of the ﬂuorine atoms in pure PFPE liquids
+occurs at −90 °C, a value that is outside the range of the instrument
+that we have access to [45]. The glass transition seen between −40 and
+−60 °C obtained from liquid PFPE_0.10 may re ﬂect the motion of the
+urethane methacrylate end-groups. At the same w
+LiTFSI value, the
+POSS_0.10 electrolyte presents a glass transition between −35 and
+−60 °C. The glass transition of XL-POSS 0.12-PFPE_0.26, is locatedbetween −40 and−10 °C, a value that is higher than that of the liquid-
+based electrolyte at the same wLiTFSI. For reasons that are not clear,
+none of the UV cured crosslinked solid electrolytes presented signatures
+of a glass transition.
+The DSC data are summarized in Fig. 5b where Tgis plotted against
+wLiTFSI for the three systems that showed glass transitions. In the neat
+state ( wLiTFSI = 0), the solid XL-POSS 0.12-PFPE presents the highest Tg,
+followed by POSS, followed by PFPE. At wLiTFSI = 0.2, the Tgof the
+solid electrolyte is much higher than that of the liquid electrolytes.However, the increase in T
+gwith salt concentration from wLiTFSI from
+0.2 to 0.5 is weaker in the solid relative to the liquid electrolytes. Thisresult is in agreement with those reported by Le Nest et al. in which it
+was shown that LiTFSI concentration has little in ﬂuence on the glass
+transition temperature of crosslinked PEO-based networks [10]. All of
+the electrolytes exhibit similar T
+gs in the vicinity of wLiTFSI = 0.5. The
+observed linear relationships between Tgand wLiTFSI inFig. 5 b are si-
+milar to those reported for PEO homopolymer and PEO-terminated
+POSS electrolytes [8,10,29,31] . For wLiTFSI > 0.15, the POSS- and
+PFPE-based liquid electrolyte Tgs are similar.
+The thermal stability of the solid electrolytes was investigated by
+TGA experiments. In Fig. 6a, the TGA curves of two representative
+Fig. 4. EDS elemental maps of solid electrolytes (a) XL-PFPE_0.40
+and (b) XL-POSS 0.12-PFPE_0.35.D. Devaux et al. Solid S tate Ionics 310 (2017) 71–80
+75
+electrolytes, XL-POSS 0.12-PFPE and XL-PFPE, at wLiTFSI of 0.30 are
+shown. Both electrolytes are stable up to 260 °C with an onset tem-
+perature of electrolyte degradation ( Td) at 268 °C and at 262 °C for the
+XL-PFPE_0.30 and XL-POSS 0.12-PFPE_0.30, respectively. An additional
+degradation event starting at about 330 °C is also seen for both elec-
+trolytes. This is attributed to LiTFSI degradation. In Fig. 6 b, the Td
+values of the two solid electrolytes, XL-PFPE and XL-POSS 0.12-PFPE, are
+shown as a function of wLiTFSI. Without Li salt, Tdis very similar for both
+materials, XL-PFPE_0 and XL-POSS 0.12-PFPE_0, with a value around
+230 °C. For the XL-POSS 0.12-PFPE electrolytes, Tdis almost independent
+ofwLiTFSI with an average value of 258 ± 4 °C. More complex behavior
+is seen in the case of XL-PFPE. The excellent thermal stability of the
+electrolytes may prove important for Li polymer battery applications.
+The ionic conductivity ( σ) of the liquid- and solid-based electrolytes
+was determined as a function of the temperature in between 30 and
+90 °C. All of the electrolytes are above their glass transition tempera-
+tures in this regime. Fig. 7a shows σof POSS, PFPE, XL-POSS 0.12-PFPE,
+and XL-PFPE electrolytes at wLiTFSI = 0.30 as a function of 1000 / T.The conductivity of PFPE with urethane methacrylate end-groups is
+similar to that of other PFPE electrolytes reported in previous studies
+[37–41]. The conductivity of POSS_0.30 (the most conductive electro-
+lyte in this study) is higher than that of the PFPE electrolyte by a factor3.2 ± 0.8 over the entire temperature window, reaching
+6.7 × 10
+−5S/cm at 90 °C. The ion-conducting capability of acrylo-
+propyl-terminated POSS has not been reported previously; the reportedwork on ion-conducting POSS-containing systems is based on PEO-
+terminated POSS mixed with Li salt [29,46] and POSS-based ionic li-
+quid electrolytes [47]. Not surprisingly, the conductivity of XL-
+POSS
+0.12-PFPE_0.30 is lower than that of liquid POSS_0.30 and
+PFPE_0.30 electrolytes ( Fig. 7a). On average, σof POSS_0.30 and
+PFPE_0.30 is higher than that of XL-POSS 0.12-PFPE_0.30 by factors of
+16.4 ± 6.4 and 4.7 ± 0.9, respectively. The XL-PFPE electrolyte at
+wLITFSI of 0.30 is lower in conductivity than the other liquid- and solid-
+based PFPE electrolytes, reaching only 1.1 × 10−6S/cm at 90 °C. The
+conductivity of XL-POSS 0.12-PFPE_0.30 is larger than that of XL-
+PFPE_0.30 by factors ranging from 10 to 100. It is evident that themethod used for crosslinking has a large e ﬀect on ionic conductivity. It
+Fig. 5. (a) DSC thermograms, heat ﬂow as a function of temperature, for selected elec-
+trolytes. The curves are shifted vertically by factors of 0.18, 0.12, 0.02, and 0 for
+POSS_0.10, PFPE_0.10, XL-POSS 0.12-PFPE_0.26, and XL-PFPE_0.25, respectively. The heat
+ﬂow is shown with exothermic peaks up. (b) Glass transition temperature as a function of
+the LiTFSI weight fraction for the ( □) POSS, ( ) PFPE, and ( )XL-POSS 0.12-PFPE elec-
+trolytes.
+Fig. 6. (a) Thermogravimetric curves, weight percent as a function of the temperature for
+theXL-POSS 0.12-PFPE_0.30 and XL-PFPE_0.30. (b) Onset temperature of electrolyte de-
+gradation as a function of the LiTFSI weight fraction for the ( )XL-POSS 0.12-PFPE and ( )
+XL-PFPE electrolytes.D. Devaux et al. Solid S tate Ionics 310 (2017) 71–80
+76
+is conceivable that the presence of POSS units in the crosslinks is re-
+sponsible for the higher conductivity of XL-POSS 0.12-PFPE_0.30 seen in
+Fig. 7a.
+InFig. 7 b,σis reported as a function of wLiTFSI at 90 °C for the four
+electrolytes. For the liquid-based POSS electrolyte, the conductivityincreases with LiTFSI content until a maximum at 1.4 × 10
+−4S/cm for
+wLiTFSI = 0.20. At higher wLiTFSI values, σdecreases down to
+3.6 × 10−5S/cm at wLiTFSI = 0.50, the solubility limit of LiTFSI in
+acrylopropyl-terminated POSS (see Table 1). This σ-wLiTFSI relationship
+is similar to that obtained in PEO and PEO-terminated POSS electrolytes
+with LiTFSI salt mixed in [8,29] . The σ-wLiTFSI data of the liquid PFPE
+electrolyte appears to be more complex with multiple local maxima. Itis not clear if this is due to complex interactions between the salt and
+the solvent or experimental di ﬃculties. There is, however, a general
+trend toward higher conductivity with increasing salt concentration,similar to that reported in previous studies on PFPE electrolytes
+[37,41] . In the solid electrolytes, XL-PFPE and XL-POSS
+0.12-PFPE, σincreases with wLiTFSI, reaching a plateau in the high salt concentration
+limit. For XL-POSS 0.12-PFPE electrolytes σ= 1.3 × 10−6S/cm at
+wLiTFSI = 0.13, and it reaches a plateau of 1.2 ± 0.2 × 10−5S/cm for
+wLiTFSI > 0.34. For the XL-PFPE electrolytes, σ= 5.3 × 10−9S/cm for
+wLiTFSI = 0.15, a value that is 3 orders of magnitude smaller than that
+of the POSS-based solid at similar salt loading, but reaches a plateau of6.5 ± 0.2 × 10
+−5S/cm for wLiTFSI≥0.40, a value that is higher than
+that of the POSS-based electrolyte by a factor of 5. It appears that thepresence of POSS is important for conductivity in solid PFPEs with low
+salt loading. At high salt loading, the presence of POSS results in lower
+conductivity.
+One expects the conductivity of thermally crosslinked solid PFPE
+electrolytes to depend on POSS loading. This dependence is shown in
+Fig. 8 where the conductivity of a series of solid electrolytes with w
+LiTFSI
+heldﬁxed at 0.17 is shown as a function of POSS weight fraction at
+90 °C. We ﬁnd a conductivity maximum at wPOSS= 0.12. Most of our
+work on this class of solid electrolytes was thus done on systems withw
+POSS= 0.12.
+Returning to Fig. 7a, the conductivities of all the reported electro-
+lytes are consistent with the empirical Vogel– Tamman –Fulcher equa-
+tion[48–50].
+⎜ ⎟ =∙ ⎛
+⎝−
+∙−⎞⎠σ
+TA
+TB
+RT T() e x p() 0 (2)
+where Ris the gas constant, T0is the glass transition temperature ( Tg)
+minus 50 K [51]. The conductivity data were ﬁt using Eq. (2)using the
+pre-exponential parameter, A, and the activation energy, B, as free
+parameters, while T0wasﬁxed using the electrolyte Tgvalues obtained
+from DSC ( Fig. 5b). We exclude the XL-PFPE electrolytes from this
+discussion as we were unable to detect a signature of the glass transition
+in DSC. The curves in Fig. 7a represent VTF ﬁts through the data from
+the other three electrolytes.
+In addition to Tg, the conductivity of our electrolytes is a ﬀected by
+factors such as ion dissociation and mobility of the solvent molecules.One can factor out the e ﬀect of T
+gby examining the dependence of
+conductivity as a function of 1000 / ( T−Tg+ 50) as suggested by the
+VTF equation. This is shown in Fig. 9. At low salt loading
+(wLiTFSI = 0.11), the liquid conductivities are about an order of mag-
+nitude above that of the POSS-based solid ( XL-POSS 0.12-PFPE) electro-
+lyte ( Fig. 9a). The data obtained from the three systems appear to be
+parallel lines when plotted in the VTF format, suggesting that the maindiﬀerence between the electrolytes is in the parameter A(not B). It is
+Fig. 7. (a) Ionic conductivity as a function of 1000/T for each electrolyte at a LiTFSI
+weight fraction of 0.30. The dotted curves are the VTF ﬁts using Eq. (2). (b) Ionic con-
+ductivity at 90 °C as a function of LiTFSI weight fraction. The symbols correspond to ( □)
+POSS, ( ) PFPE, ( )XL-POSS 0.12-PFPE, and ( )XL-PFPE electrolytes.
+Fig. 8. Ionic conductivity at 90 °C as a function of the POSS weight fraction of the XL-
+POSS wPOSS-PFPE_0.17 electrolytes.D. Devaux et al. Solid S tate Ionics 310 (2017) 71–80
+77
+generally assumed that Areﬂects the concentration of e ﬀective charge
+carriers and thus the data in Fig. 9a suggests that more ion pairs are
+present in the solid electrolyte with wLiTFSI = 0.11. At high salt loading
+(wLiTFSI = 0.30), the distinction between the solids and liquids is di-
+minished, as shown in Fig. 9b, suggesting that the concentration of
+eﬀective charge carriers in the liquids and solids is similar.
+The VTF parameters obtained from our electrolytes are summarized
+inFig. 10 where the dependencies of Aand BonwLiTFSI are shown. As
+seen in Fig. 10a, Ais a strong function of the nature of the solvent (solid
+versus liquid). In addition, Aincreases by two orders of magnitude over
+the accessible salt concentration range. In contrast, Bis not a strong
+function of either the nature of the solvent nor salt concentration
+(Fig. 10b), increasing by a modest factor of 1.7 over the accessible salt
+concentration range.
+4. Conclusion
+We report on the ﬁrst attempt to synthesize solid ﬂuorinatedelectrolytes using PFPE with urethane methacrylate end-groups. Two
+kinds of crosslinked systems were prepared using thermally and UV
+activated curing reactions. For the thermally crosslinked electrolytes,
+POSS nanoparticles with acrylopropyl groups were used as the cross-
+linking agent. The UV cured electrolytes were prepared using a pho-
+toinitiatior. In both cases, LiTFSI salt was mixed into the uncured liquid
+prior to the crosslinking step. We compared the ionic conductivity of
+solid electrolytes with that of the two liquid precursors in our systems:
+PFPE with urethane methacrylate end-groups and POSS with acrylo-
+propyl groups, both mixed with LiTFSI. To our surprise, mixtures of
+POSS and LiTFSI exhibited signi ﬁcant ionic conductivity. (The con-
+ductivity of the liquid PFPE electrolyte was similar to that reported inprevious studies [37,41] .) The LiTFSI solubility limit in both types of
+solid electrolytes is higher than that of the liquid electrolytes. Aftersynthesis, no evidence of salt precipitation was found for several weeks.
+In addition, LiTFSI is more soluble in liquid POSS than in liquid PFPE.
+Glass transition temperatures were detected by DSC for the liquid-based
+and thermally crosslinked solid electrolytes. None of the UV crosslinked
+solid electrolytes presented signatures of a glass transition. Upon
+Fig. 9. (a) Ionic conductivity as a function of 1000 / ( T−Tg+ 50) for the ( □) POSS_0.1,
+() PFPE_0.1, and ( )XL-POSS 0.12-PFPE_0.13 electrolytes. (b) Ionic conductivity as a
+function of 1000 / ( T−Tg+ 50) for the ( □) POSS_0.3, ( ) PFPE_0.3, and ( )XL-
+POSS 0.12-PFPE_0.3 electrolytes.
+Fig. 10. VTF parameters, (a) Aand (b) B, obtained using Eq. (2)as a function of LiTFSI
+weight fraction. The symbols correspond to ( □) POSS, ( ) PFPE, and ( )XL-POSS 0.12-
+PFPE electrolytes.D. Devaux et al. Solid S tate Ionics 310 (2017) 71–80
+78
+addition of LiTFSI, the increase in Tgwith wLiTFSI from 0.2 to 0.5 is
+weaker in the solid relative to the liquid electrolytes. A general trend is
+seen toward higher conductivity with increasing salt concentration. For
+the solid electrolytes, XL-PFPE and XL-POSS 0.12-PFPE, σincreases with
+wLiTFSI, reaching a plateau in the high salt concentration limit. At the
+lowest salt concentration studied, the conductivity of the POSS-con-
+taining solid is greater than that of the solid that does not contain POSS
+by a factor of 243. It appears as though the salt ions selectively interact
+with the POSS moieties at low salt loadings and that this increases salt
+dissociation. Our conductivity measurements on liquid mixtures of
+POSS and LiTFSI provide some support for this. At high salt loading,
+however, the conductivity of the POSS-containing solid and that of the
+solid that does not contain POSS is within a factor of 5, and the con-
+ductivity of the latter solid is higher. We posit that the conductivity in
+the high concentration limit is dominated by the interactions between
+salt and PFPE chains. It is evident that in addition to Tg, the con-
+ductivity of the electrolytes is a ﬀected by ion dissociation and mobility
+of the solvent molecules. We used the VTF framework to quantify these
+factors. The VTF prefactor, A, that is related to the concentration of
+eﬀective charge carriers, is a strong function of the nature of the solvent
+(solid versus liquid) whereas the activation energy, B, is neither a
+strong function of the nature of the solvent nor salt concentration.
+We hope that the present work sets the stage for developing solid
+ﬂuorinated polymer electrolytes with optimized properties.
+Acknowledgements
+This project is primarily funded by the National Science Foundation,
+Grant Number 1505669, under the SusChEM initiative. Irune
+Villaluenga and Mahesh Bhatt were supported by the Joint Center for
+Energy Storage Research, an Energy Innovation Hub funded by the U.S.
+Department of Energy (DOE), O ﬃce of Science, Basic Energy Sciences
+(BES). Didier Devaux was supported by a postdoctoral fellowship from
+the Philomathia Center at the University of California at Berkeley.
+References
+[1]J.-M. Tarascon, M. Armand, Issues and challenges facing rechargeable lithium
+batteries, Nature 414 (2001) 359 –367.
+[2]M. Armand, The history of polymer electrolytes, Solid State Ionics 69 (1994)309–319.
+[3]D.E. Fenton, J.M. Parker, P.V. Wright, Complexes of alkali metal ions with poly
+(ethylene oxide), Polymer 14 (1973) 589 .
+[4] M. Armand, J.M. Chabagno, M.J. Duclot, No title, in: V. Fast Ion Transport in Solids
+Electrodes and Electrolytes P. Vashishta, Mundy, J.-N. & Shenoy, G. K. (Ed.), North-
+Holland, Amsterdam, n.d.
+[5]M. Doyle, T.F. Fuller, J. Newman, The importance of the lithium ion transferencenumber in lithium/polymer cells, Electrochim. Acta 39 (1994) 2073 –2081 .
+[6]M. Doyle, J. Newman, Analysis of transference number measurements based on the
+potentiostatic polarization of solid polymer electrolytes, J. Electrochem. Soc. 142
+(1995) 3465 –3468 .
+[7]J. Shi, C.A. Vincent, The e ﬀect of molecular-weight on cation mobility in polymer
+electrolytes, Solid State Ionics 60 (1993) 11 –17.
+[8]S. Lascaud, M. Perrier, A. Vallée, S. Besner, J. Prudhomme, M. Armand, Phase-
+diagrams and conductivity behavior of poly(ethylene oxide) molten-salt rubbery
+electrolytes, Macromolecules 27 (1994) 7469 –7477 .
+[9]A. Killis, J.F. Le Nest, A. Gandini, H. Cheradame, J.P. Cohen-Addad, Correlationamong transport properties in ionically conducting cross-linked networks, Solid
+State Ionics 14 (1984) 231 –237.
+[10] J.F. Le Nest, S. Callens, A. Gandini, M. Armand, A new polymer network for ionic-conduction, Electrochim. Acta 37 (1992) 1585 –1588 .
+[11] F. Alloin, J.Y. Sanchez, M. Armand, Electrochemical behavior of lithium electro-
+lytes based on new polyether networks, J. Electrochem. Soc. 141 (1994)
+1915 –1920 .
+[12] M. Watanabe, A. Nishimoto, E ﬀects of network structures and incorporated salt
+species on electrochemical properties of polyether-based polymer electrolytes, SolidState Ionics 79 (1995) 306 –312.
+[13] M.C. Borghini, M. Mastragostino, A. Zanelli, Reliability of lithium batteries withcrosslinked polymer electrolytes, Electrochim. Acta 41 (1996) 2369 .
+[14] B. Laik, L. Legrand, A. Chausse, R. Messina, Ion –ion interactions and lithium sta-
+bility in a crosslinked PEO containing lithium salts, Electrochim. Acta 44 (1998)
+773–780.
+[15] M. Kono, E. Hayashi, M. Watanabe, Network polymer electrolytes with free chain
+ends as internal plasticizer, J. Electrochem. Soc. 145 (1998) 1521 –1527 .[16] J.F. Snyder, R.H. Carter, E.D. Wetzel, Electrochemical and mechanical behavior in
+mechanically robust solid polymer electrolytes for use in multifunctional structural
+batteries, Chem. Mater. 19 (2007) 3793 –3801 .
+[17] R.
+Khurana, J.L. Schaefer, L.A. Archer, G.W. Coates, Suppression of lithium dendrite
+growth using cross-linked polyethylene/poly(ethylene oxide) electrolytes: a newapproach for practical lithium-metal polymer batteries, J. Am. Chem. Soc. 136
+(2014) 7395 –7402 .
+[18] Z. Xue, D. He, X. Xie, Poly(ethylene oxide)-based electrolytes for lithium-ion bat-teries, J. Mater. Chem. A 3 (2015) 19218 –19253.
+[19] Q. Pan, D.M. Smith, H. Qi, S. Wang, C.Y. Li, Hybrid electrolytes with controllednetwork structures for lithium metal batteries, Adv. Mater. 27 (2015) 5995 –6001 .
+[20] J.Y. Lee, Y.M. Lee, B. Bhattacharya, Y.-C. Nho, J.-K. Park, Solid polymer electrolytes
+based on crosslinkable polyoctahedral silsesquioxanes (POSS) for room temperature
+lithium polymer batteries, J. Solid State Electrochem. 14 (2010) 1445 –1449 .
+[21] B.K. Lee, N.-G. Cha, L.-Y. Hong, D.-P. Kim, H. Tanaka, H.Y. Lee, T. Kawa,Photocurable silsesquioxane-based formulations as versatile resins for nanoimprint
+lithography, Langmuir 26 (2010) 14915 –14922.
+[22] F.B. Dias, L. Plomp, J.B.J. Veldhuis, Trends in polymer electrolytes for secondary
+lithium batteries, J. Power Sources 88 (2000) 169 –191.
+[23] D. Devaux, R. Bouchet, D. Glé, R. Denoyel, Mechanism of ion transport in PEO/LiTFSI complexes: e ﬀect of temperature, molecular weight and end groups, Solid
+State Ionics 227 (2012) 119 –127.
+[24] G. Li, L. Wang, H. Ni, C.U. Pittman Jr., Polyhedral oligomeric silsequioxane (POSS)
+polymers and copolymers: a review, J. Inorg. Organomet. Polym. 11 (2002)123–154.
+[25] S.-W. Kuo, F.-C. Chang, POSS related polymer nanocomposites, Prog. Polym. Sci. 36(2011) 1649 –1696 .
+[26] D.B. Cordes, P.D. Lickiss, F. Rataboul, Recent developments in the chemistry ofcubic polyhedral oligosilsesquioxanes, Chem. Rev. 110 (2010) 2081 –2173 .
+[27] P. Maitra, S.L. Wunder, Oligomeric poly(ethylene oxide)-functionalized silses-
+quioxanes: interfacial e ﬀects on Tg, Tm, and ΔHm, Chem. Mater. 14 (2002)
+4494 –4497 .
+[28] P. Maitra, S.L. Wunder, POSS based electrolytes for rechargeable lithium batteries,
+Electrochem. Solid-State Lett. 7 (2004) A88 –A92.
+[29] H. Zhang, S. Kulkarni, S.L. Wunder, Polyethylene glycol functionalized poly-octahedral silsesquioxanes as electrolytes for lithium batteries, J. Electrochem. Soc.253 (2006) A239 –A248 .
+[30] H. Zhang, S. Kulkarni, S.L. Wunder, Blends of POSS −PEO(n = 4)8 and high mo-
+lecular weight poly(ethylene oxide) as solid polymer electrolytes for lithium bat-
+teries, J. Phys. Chem. B 111 (2007) 3583 –3590 .
+[31] P.R. Chinnam, S.L. Wunder, Polyoctahedral silsesquioxane-nanoparticle electrolytes
+for lithium batteries: POSS-lithium salts and POSS-PEGs, Chem. Mater. 23 (2011)
+5111 –5121 .
+[32] P.R.
+Chinnam, S.L. Wunder, Self-assembled Janus-like multi-ionic lithium salts form
+nano-structured solid polymer electrolytes with high ionic conductivity and Li+ion transference number, J. Mater. Chem. A 1 (2013) 1731 –1739 .
+[33] F. Croce, G.B. Appetechi, L. Persi, B. Scrosati, Nanocomposite polymer electrolytesfor lithium batteries, Nature 394 (1998) 456 –458.
+[34] P. Johansson, M.A. Ratner, D.F. Shriver, The in ﬂuence of inert oxide ﬁllers on poly
+(ethylene oxide) and amorphous poly(ethylene oxide) based polymer electrolytes,J. Phys. Chem. B 105 (2001) 9016 –9021 .
+[35] M.A. Webb, Y. Jung, D.M. Pesko, B.M. Savoie, U. Yamamoto, G.W. Coates,N.P. Balsara, Z.-G. Wang, T.F. Miller, Systematic computational and experimentalinvestigation of lithium-ion transport mechanisms in polyester-based polymer
+electrolytes, ACS Cent. Sci. 1 (2015) 198 –205.
+[36] M. Chintapalli, T.N.P. Le, N.R. Venkatesan, N.G. Mackay, A.A. Rojas, J.L. Thelen,X.C. Chen, D. Devaux, N.P. Balsara, Structure and ionic conductivity of polystyrene-
+block-poly(ethylene oxide) electrolytes in the high salt concentration limit,Macromolecules 49 (2016) 1770 –1780 .
+[37] D.H.C. Wong, J.L. Thelen, Y. Fu, D. Devaux, A.A. Pandya, V.S. Battaglia,N.P. Balsara, J.M. DeSimone, Non ﬂammable perﬂ uoropolyether-based electrolytes
+for lithium batteries, Proc. Natl. Acad. Sci. U. S. A. 111 (2014) 3327 –3331 .
+[38] D.H.C. Wong, A. Vitale, D. Devaux, A. Taylor, A.A. Pandya, D.T. Hallinan,
+J.L. Thelen, S.J. Mecham, A.M. Lapides, P.R. Resnick, T.J. Meyer, R.M. Kostecki,
+N.P. Balsara, J.M. DeSimone, Phase behavior and electrochemical characterizationof blends of perﬂ uoropolyether, poly(ethylene glycol), and a lithium salt, Chem.
+Mater. 27 (2015) 597 –603.
+[39] D. Devaux, Y.H. Chang, I. Villaluenga, X.C. Chen, M. Chintapalli, J.M. DeSimone,
+N.P. Balsara, Conductivity of carbonate- and perﬂ uoropolyether-based electrolytes
+in porous separators, J. Power Sources 323 (2016) 158 –165.
+[40] M. Chintapalli, K. Timachova, K.R. Olson, S.J. Mecham, D. Devaux, J.M. DeSimone,N.P. Balsara, Relationship between conductivity, ion di ﬀusion, and transference
+number in perﬂ uoropolyether electrolytes, Macromolecules 49 (2016) 3508 –3515 .
+[41] K.R. Olson, D.H.C. Wong, M. Chintapalli, K. Timachova, R. Janusziewicz,
+W.F.M. Daniel, S. Mecham, S. Sheiko, N.P. Balsara, J.M. DeSimone, Liquid per-
+ﬂuoropolyether electrolytes with enhanced ionic conductivity for lithium battery
+applications, Polymer 100 (2016) 126 –133.
+[42] S.S. Williams, S. Retterer, R. Lopez, R. Ruiz, E.T. Samulski, J.M. DeSimone, High-resolution PFPE-based molding techniques for nanofabrication of high-pattern
+density, sub-20 nm features: a fundamental materials approach, Nano Lett. 10
+(2010) 1421 –1428 .
+[43] M.L. Huggins, Solutions of long chain compounds, J. Chem. Phys. 9 (1941) 440 .
+[44] P.J.
+Flory, Thermodynamics of high polymer solutions, J. Chem. Phys. 10 (1942)
+51–61.
+[45] Z. Hu, J.A. Finlay, L. Chen, D.E. Betts, M.A. Hillmyer, M.E. Callow, J.A. Callow,J.M. DeSimone, Photochemically cross-linked perﬂ uoropolyether-based elastomers:D. Devaux et al.
+Solid S tate Ionics 310 (2017) 71–80
+79
+synthesis, physical characterization, and biofouling evaluation, Macromolecules 42
+(2009) 6999 –7007 .
+[46] D.-G. Kim, J. Shim, J.H. Lee, S.-J. Kwon, J.-H. Baik, J.-C. Lee, Preparation of solid-state composite electrolytes based on organic/inorganic hybrid star-shaped polymer
+and PEG-functionalized POSS for all-solid-state lithium battery applications,Polymer 54 (2013) 5812 –5820 .
+[47] K. Tanaka, F. Ishiguro, Y. Chujo, POSS ionic liquid, J. Am. Chem. Soc. 132 (2010)17649 –17651 .[48] H. Vogel, The law of the relationship between viscosity of liquids and the tem-
+perature, Phys. Z. 22 (1921) 645 –646.
+[49] V.G. Tamman, W. Hesse, Die Abhängigkeit der Viscosität von der Temperatur bieUnterkühlten Flüssigkeiten, Z. Anorg. Allg. Chem. 156 (1926) 245 –257.
+[50] G.S. Fulcher, Analysis of recent measurements of the viscosity of glasses, J. Am.
+Ceram. Soc. 8 (1925) 339 –355.
+[51] J.L. Souquet, M. Duclot, M. Levy, Salt-polymer complexes: strong or weak elec-trolytes? Solid State Ionics 85 (1996) 149 –157.D. Devaux et al.
+Solid S tate Ionics 310 (2017) 71–80
+80

@@ -1,0 +1,2927 @@
+Subscriber access provided by University of Pennsylvania Libraries
+The Journal of Organic Chemistry is published by the American Chemical Society.
+1155 Sixteenth Street N.W., Washington, DC 20036
+Published by American Chemical Society. Copyright © American Chemical Society.
+However, no copyright claim is made to original U.S. Government works, or works
+produced by employees of any Commonwealth realm Crown government in the course
+of their duties.Article
+In Silico Design of Halogen-Bonding-Based Organocatalyst for Diels-
+Alder Reaction, Claisen Rearrangement and Cope-Type Hydroamination
+Choon Wee Kee, and Ming Wah Wong
+J. Org. Chem. , Just Accepted Manuscript  • DOI: 10.1021/acs.joc.6b01147 • Publication Date (Web): 03 Aug 2016
+Downloaded from http://pubs.acs.org on August 8, 2016
+Just Accepted
+“Just Accepted” manuscripts have been peer-reviewed and accepted for publication. They are posted
+online prior to technical editing, formatting for publication and author proofing. The American Chemical
+Society provides “Just Accepted” as a free service to the research community to expedite the
+dissemination of scientific material as soon as possible after acceptance. “Just Accepted” manuscripts
+appear in full in PDF format accompanied by an HTML abstract. “Just Accepted” manuscripts have been
+fully peer reviewed, but should not be considered the official version of record. They are accessible to all
+readers and citable by the Digital Object Identifier (DOI®). “Just Accepted” is an optional service offered
+to authors. Therefore, the “Just Accepted” Web site may not include all articles that will be published
+in the journal. After a manuscript is technically edited and formatted, it will be removed from the “Just
+Accepted” Web site and published as an ASAP article. Note that technical editing may introduce minor
+changes to the manuscript text and/or graphics which could affect content, and all legal disclaimers
+and ethical guidelines that apply to the journal pertain. ACS cannot be held responsible for errors
+or consequences arising from the use of information contained in these “Just Accepted” manuscripts.
+ 1In Silico Design of HalogenwBondingwBased 
+Organocatalyst for DielswAlder Reaction, Claisen 
+Rearrangement and CopewType Hydroamination  
+Choon Wee Kee and Ming Wah Wong* 
+Department of Chemistry, National University of Sin gapore, 3 Science Drive 3, Singapore 
+117543 
+ABSTRACT:  Using DFT calculations, we investigated the use of  halogen bonding (XB) 
+interactions to accelerate and control organic reac tions, namely DielswAlder reaction, Claisen 
+rearrangement and Copewtype hydroamination. Our des igned triarylbenzene tripodal 
+organocatalyst is characterized by three halogen bo nd donors, perfluorowiodophenyl groups. The 
+calculated transition states unravel multiple halog en bonds between the iodine atoms and various 
+types of halogen bond acceptors (lone pair, π and σ bonds). These cooperative nonwcovalent 
+interactions provide efficient binding between the catalyst and substrate (~15 kcal/mol binding 
+energy) and are the key factors for transitionwstat e stabilization and molecular recognition. On 
+the basis of our DFT calculations and calculated tu rnover frequencies, the XBwcatalyzed 
+reactions  are found to be competitive with the corresponding hydrogen bonding catalysis 
+reported in literature. 
+KEYWORDS:  halogen bond, organocatalysis, density functional t heory (DFT), Lewis acid 
+catalysis, Diels-Alder reaction, Claisen rearrangem ent, Cope-type hydroamination Page 1 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 21. INTRODUCTION 
+Halogen bonding (XB) is a nonwcovalent interaction between a halogen atom (X) acting as a 
+Lewis acid and an electron donor acting as a Lewis base.1 The high directionality and strength of 
+halogen bond make it one of the key nonwcovalent in teractions in crystal engineering and 
+supramolecular chemistry. 2 XB has also been recognized as an important nonwco valent 
+interaction in biology. 3 Within the past years, there is an increasing amou nt of research which 
+aims to harness XB in organocatalysis. 4 The group of Huber is particularly active in this 
+aspect. 4b,4d,4e,5 We have also disclosed an example where XB is used  as key nonwcovalent 
+interaction in enantioselective reaction through a combination of experimental results and 
+theoretical calculations.6 The parallel between hydrogen bond and halogen bon d (Xwbond) in 
+terms of high directionality and strength has been recognized.7 Given the ubiquitous applications 
+of hydrogen bond as key interactions in organocatal ysis, 8 the potential of halogen bond in 
+organocatalysis is evident. 
+In this work, we have explored and demonstrated the  feasibility of halogen bond catalysis in 
+DielswAlder reaction, Claisen rearrangement and Cop ewtype hydroamination, through an in silico  
+designed XBwbased neutral organocatalyst. These rea ctions are known to be accelerated by 
+hydrogenwbondingwbased catalysts. Our in silico catalyst design is inspired by a tripodal 
+hydrogen bond anion receptor reported by Wang, Kass  and cowworkers. 9  We replaced the three 
+hydroxyl functional groups of the triarylbenzene wi th halogens (Figure 1) and studied the 
+catalytic cycle of typical DielswAlder, Claisen and  Copewtype hydroamination reactions via DFT 
+calculations.  
+  Page 2 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 3
+ 
+Figure 1. Design of halogenwbondingwbased tripodal organocata lyst.  
+ 
+Recently, Huber, Waldvogel and cowworkers have demo nstrated that a related molecule could 
+bind acetone in a tridentate mode. 10  We envisaged that such tridentate binding model co uld 
+activate an α,βwunsaturated carbonyl as dienophile and thereby accelerating a DielswAlder 
+reaction. For Claisen rearrangement, the increase o f partial negative charge on the ether oxygen 
+from the substrate or prewtransition state (prewTS)  complex to transition state (TS) is the basis of 
+hydrogen bondwcatalyzed Claisen rearrangement (Figu re 2).11  As the strength of XB stabilization 
+is also dependent on the negative charge present on  the Xwbond acceptor, 12  we hypothesized that 
+XB could also play a critical role in accelerating Claisen rearrangement. Based on the same 
+principle of increasing partial charge in the trans ition state (Figure 2) as basis of accelerating 
+hydrogen/halogenwbondingwbased reaction, Copewtype hydroamination 13  presents also an 
+attractive opportunity to further exploit XB in org anocatalysis. Acceleration of Copewtype 
+hydroamination by protic solvent has been observed by Beauchemin and cowworkers. 14  Jacobsen 
+and cowworkers postulated that hydrogen bonding int eraction of thiourea catalyst with substrate 
+is able to accelerate this reaction. 15  Page 3 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 4 
+ 
+Figure 2. Comparison of atomic charges (MKwESP) between the p rewTS and TS for uncatalyzed 
+Claisen rearrangement and Copewtype hydroamination.  
+ 
+2. COMPUTATIONAL METHODS 
+M06w2X 16 functional was employed in this study as this empi rical functional is better suited than 
+the normal hybrid DFT methods (e.g. B3LYP) for hand ling nonwcovalent interactions (include 
+halogen bond). 16a,17,18   Two basis sets, SMALL and LARGE, were used for ge ometry 
+optimizations and singlewpoint energy calculations,  respectively. The SMALL basis set 
+comprises of the standard 6w31G(d) basis set for al l atoms except bromine and iodine, while the 
+BIG basis set comprises of a larger 6w311+G(d,p) ba sis set for all atoms except bromine and 
+iodine. In both SMALL and BIG basis set, the augwcc wpVTZ basis set together with the SDB 
+pseudopotential was used for bromine and iodine,19  obtained from basis set exchange.20 For the 
+singlewpoint calculations with a larger basis set, a larger integration (via int = ultrafine) grid was  
+employed. Solvent effect is modeled by the SMD impl icit solvation model.21  Unless otherwise 
+noted, relative energies (∆H and ∆G) reported in th e text correspond to the M06w2X/BIG//M06w
+2X/SMALL level of theory at 298.15 K. Density funct ional theory (DFT) calculations were 
+performed with the Gaussian 09 suite of programs,22 while benchmark CCSD(T)wF12 23 
+calculations were carried out with the MOLPRO 2015 program. 24 Page 4 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 5Visualization of nonwcovalent interactions in trans ition state was carried out using the NCI 
+plot.25 The NCI isosurfaces were calculated with NCIplot 26 and visualized with Visual Molecular 
+Dynamics (VMD) software.27 In NCI plots, green represents weakly attractive w hile blue 
+denotes strongly attractive. Images are rendered fr om POVRAY with script generated from 
+CYLview. 28  
+ Translating calculated barrier to rate constants. Investigating a reaction pathway by 
+locating key stationary points on the relevant pote ntial energy surface provides us with the 
+energetic landscape. However, a connection between this energy landscape and experimental 
+observable, in the form of rate constant, is requir ed in order to correlate computational result 
+with experimental finding. For a simple unimolecula r reaction, the transition state theory readily 
+provides this connection by transforming the activa tion barrier into a rate constant. For a 
+bimolecular reaction, as in the case of the DielswA lder reaction, the reaction can be described as 
+two consecutive molecular processes: diffusion of r eactants to form the reactive 
+intermediate/prewTS complex and the actual cycloadd ition (Figure 3).  
+The free energy of activation (∆G ≠) of the cycloaddition reaction can be obtained as the 
+difference between the free energies of the TS and prewTS complex, with the basic assumption 
+that the diffusion of reactants is a barrierwfree p rocess. For the uncatalyzed reactions examined in 
+this paper, we adopted a prewequilibrium kinetic mo del where we assume that equilibrium 
+between the prewTS and the free reactants (A and B)  can be attained (eq 1). 
+/g(0(1/g4670/g(04(/g(04)/g(04ℎ/g(0(1/g(048/g(0(0/g(047 /g4671
+/g(0(1/g(047 =/g186(/g18(7/g(0(ℎ/g(044 /g4670/g18ℎ7/g4671/g4670/g18ℎ8/g4671, /g186(=/g1870/g18)(/g187ℎ/g18)7	/g18))/g1867/g1866/g1871/g187ℎ/g18)(/g1866/g187ℎ,/g18(7 /g(0(ℎ/g(044 =/g18)7/g1869/g187(/g1861/g1864/g18)4/g1861/g1870/g187(/g186)	/g18))/g1867/g1866/g1871/g187ℎ/g18)(/g1866/g187ℎ							 (1) 
+Thus, the equilibrium constant is given by eq 2. 
+/g18(7/g(0(ℎ/g(044 =/g18)7/gℎ879/g(ℎ)6/g(ℎ91/g(ℎ9(/g(ℎ80/g(ℎ69/g(ℎ68 /g(1ℎ7/g(ℎ)6/g(ℎ)0/g(1ℎ7/g(ℎ)6/g(ℎ)1
+/g(ℎ67/g(ℎ69 =/g18)7/gℎ879∆/g(1(9
+/g(1)0/g(1)ℎ                                                      (2) 
+The rate constant is obtained from the conventional  transition state theory (eq 3) Page 5 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 6/g186(=/g186(/g(00(/g1846
+ℎ/g18)7/gℎ879(/g(008/g(ℎ69/g(ℎ68 /gℎ879/g(008/g(ℎ91/g(ℎ9(/g(ℎ80/g(ℎ69/g(ℎ68 )
+/g(019/g(0ℎ1 =/g18)7/gℎ879∆/gℎ891/g(ℎ47
+/gℎ90ℎ/gℎ904 																																																			 			(3)  
+The prewequilibrium rate constant is then given by eq 4 
+/g186(/g18(7/g(0(ℎ/g(044 =/g186(/g(00(/g1846
+ℎ/g18)7/gℎ879(∆/g(008/g(ℎ47/gℎ878∆/g(008)
+/g(019/g(0ℎ1 =/g186(/g(00(/g1846
+ℎ/g18)7/gℎ879/g(008/g(ℎ69/g(ℎ68 /gℎ879/g(008/g(ℎ)0/gℎ879	/g(008/g(ℎ)1
+/g(019/g(0ℎ1 																																											(4)  
+Therefore, the effective activation barrier is the difference between the free energies of the 
+TS (G TS ) and the free reactant (G A + G B). This definition is used in the subsequent comput ational 
+investigation. A pictorial representation of ∆G, ∆G prewTS  and ∆G ≠ is given in Figure 3. 
+ 
+Figure 3. Definition of ∆G, ∆G prewTS  and ∆G ≠ using DielswAlder reaction as an illustration.  
+ 
+Defining the activation barrier as the difference b etween the free energies of TS and the free 
+reactants (i.e. A and B) will generally overestimat e the translational and rotational entropy loss. 
+A correction of −2.6 kcal/mol for a reaction transforming two molecu les into one has been 
+proposed by Li and Zhou.29 However, we have not applied any correction as it does not change 
+our conclusion.  Page 6 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 7Energetic span model. In the case of a catalytic reaction, we employed th e energetic span 
+model of Shaik and Kozsch. 30  This model captures the influence of intermediates  and transition 
+states in the calculation of turnover frequency (TO F).  In the case where the TOF is determined 
+by only one intermediate and one transition state, these are defined as the turnwover determining 
+intermediate (TDI) or transition state (TDTS). Othe rwise, the influence of intermediate and 
+transition on TOF is measured by their degree of TO F control. 
+TOF is independent of catalyst concentration and it s relationship to experimentally observed 
+reaction rate is given by eq 5  
+/g1846/g1841/g18(ℎ=/g1870/g18)(/g187ℎ/g18)7 
+/g4670/g18))/g18)(/g187ℎ/g18)(/g1864/g1877/g1871/g187ℎ/g4671																																																			 																	(5)  
+Experimentally, the rate is measured under saturati on kinetic condition i.e. the region where 
+substrate concentration does not affect the reactio n.  
+TOF measures the turnover frequency of a reaction c atalyzed by a particular catalyst. It can 
+be converted to reaction rate by multiplying with t he initial catalyst concentration (TOF × 
+[catalyst], for example a TOF of 10 hw1 and catalyst concentration of 0.01 mM will produce  the 
+product at a rate of 0.1 mM/h). In this study, TOF calculations were performed with the 
+AutoTOF program.32 For the uncatalyzed reactions examined in this pap er, we used the prew
+equilibrium kinetic model to gauge the concentratio n independent rate constants under pseudo 
+zero order condition. This is to allow for comparis on with TOF calculated by AutoTOF for the 
+catalytic reactions. 
+ Page 7 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 83. RESULTS AND DISCUSSION 
+3.1 Diels-Alder reaction 
+Experimentally, XB catalysis in DielswAlder reactio n has been shown to be feasible by the 
+groups of Huber 4d  and Takeda 4f  and in both studies, the authors reported the use of cationic Xw
+bond donor (XBD) as organocatalysts. Neutral bident ate XBDs are reported as organocatalysts 
+for transfer hydrogenation of quinoline by the grou p of Bolm 4a  and nucleophilic displacement 
+reaction by the group of Huber. 4b  However, to the best of our knowledge, no neutral XBD has 
+been reported for DielswAlder reaction. The use of neutral XBD has the advantage over ionic 
+XBD in that a potential Lewis basic counteranion is  absent. Huber and cowworkers have 
+demonstrated that a Lewis basic counteranion such a s triflate could potentially coordinate to the 
+XBwbased catalysts and quenches its catalytic activ ity. 4d  
+Design of catalyst.  It is instructive to examine initially the effect of multiple halogen bonds 
+on the activation barrier. To this end, various num bers of iodobenzene were considered as XB 
+catalysts for DielswAlder reaction of cyclopentadie ne with butenw2wone. The halogen bond donor, 
+iodobenzene, serves as a Lewis acid catalyst. The p otential of multidentate Xwbond in stabilizing 
+transition state of DielswAlder reaction is evident  from the calculated activation enthalpies (∆H ≠) 
+in  Table 1. Compared to the uncatalyzed reaction, the formation of Xwbond between iodobenzene 
+and butenw2wone lowers the ∆H≠ by 4.3 kcal/mol. Inclusion of a second molecule of  iodobenzene 
+further reduces the ∆H≠. With three iodobenzenes, the ∆H≠ is reduced to  − 4.4 kcal/mol. The 
+negative barrier is due to the formation of a fairl y stable halogenwbonded prewTS complex. 
+However, unfavorable entropy contribution outweighs  the stabilization effect and the activation 
+free energy (∆G ≠) increases by approximately 5 kcal/mol with each i odobenzene catalyst added 
+(Table 1). Halogen bonds, with I···O distance of ~3. 0 Å, are observed in all transition states Page 8 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 9(Figure 4). In the case of PhI-3 , the third iodine atom interacts with C=C π bond of butenw2wone, 
+which serves as an Xwbond acceptor (Figure 4). 
+ 
+Table 1.  Calculated activation barriers (in kcal/mol) for u ncatalyzed and XBwcatalyzed Dielsw
+Alder reactions. Only endo  product is considered. 
+catalyst ∆H ≠ ∆G ≠ 
+nil 10.0 23.8 
+PhI-1 5.7 28.2 
+PhI-2 1.4 33.2 
+PhI-3 −4.4 38.7 
+CAT-3-PhI −0.5 26.5 
+CAT-3-perFPhI −5.2 21.3 
+ 
+One plausible solution to reduce the Gibbs free ene rgy of activation  is to pay for the entropy 
+cost in the synthesis step, by building a molecule with three iodobenzenes in a suitable 
+geometrical arrangement to reproduce the three key XB interactions in PhI-3 . Based on the 
+triarylbenzene core structure of Wang, Kass and cow workers,9 a tripodal catalyst CAT-3-PhI  
+(Figure 1) was tested in silico . The calculated ∆H ≠ is higher than that in PhI-3 , but the ∆G≠ is 
+reduced significantly by about 12 kcal/mol. However , the predicted ∆G≠ of CAT-3-PhI  is higher 
+than the uncatalyzed reaction (Table 1).  Page 9 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 10 
+ 
+Figure 4.  Optimized transition state structures for various catalyzed DielswAlder reactions. 
+ 
+Further improvement to CAT-3-PhI  could be achieved by exploiting the well documente d 
+fact that for a given structure, electron withdrawi ng group on halogen bond donor increases the 
+strength of Xwbond.31 With this in mind, a modified catalyst CAT-3-perFPhI , with three 
+perfluorowiodophenyl groups (Figure 1), was tested.  Indeed, ∆H≠ decreases to −5.2 kcal/mol and 
+a corresponding decrease in ∆G≠ to 21.3 kcal/mol. Compared to the uncatalyzed Diel swAlder 
+reaction, ∆G ≠ of the CAT-3-perFPhI wcatalyzed reaction is lowered by 2 kcal/mol. Thus,  we 
+expect our designed neutral XBwbased catalyst to ac celerate the DielswAlder reaction between 
+cyclopentadiene and butenw2wone. 
+Analysis of non-covalent interactions in Diels-Alde r TS.  The most stable TS for the  CAT-
+3-perFPhI wcatalyzed DielswAlder reaction is shown in  Figure 4. Nonwcovalent interactions (NCI) Page 10 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 11 index developed by Yang and cowworkers enables the visualization of nonwcovalent interaction. 25 
+The result of NCI analysis transforms nonwcovalent interaction from reduced density gradient 
+into surface which color is representative of the n ature (repulsive or attractive) and strength of 
+the NCI.  Two halogen bonds between the lone pairs of carbonyl and iodines are evident from 
+the NCI isosurface (Figure 5).  
+The bidentate halogen bond lengths are similar (2.9 8 and 3.00 Å). One additional Xwbond 
+between iodine and the π bond of C=C is also observ ed. In addition to forming Xwbond with 2w
+butenone, the lone pairs of the iodine also form mu ltiple C −H···I hydrogen bonds (refer to 
+Figure S3 and SI for further discussion). These mul tiple nonwcovalent interactions act together to 
+stabilize the TS, which is readily manifested in th e negative ∆H≠ of the CAT-3-perFPhI w
+catalyzed reaction (Table 1).  
+ 
+Figure 5. NCI isosurface between the substrate and catalyst f or the transition state of  CAT-3-
+perFPhI wcatalyzed DielswAlder reaction. Key intermolecular  distances are given in  Figure 6. 
+Interaction strength increases from green to blue. 
+ Page 11 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 12 
+ 
+Figure 6.  Fragment approach to estimate key nonwcovalent int eractions in the transition state of  
+CAT-3-perFPhI wcatalyzed DielswAlder reaction. The core of cataly st is replaced by a hydrogen 
+with C −H bond length of 1.07 Å. Counterpoise correction is  included in the calculated 
+stabilization energy (∆E int ). 
+ 
+We have adopted a fragmentwbased approach to estima te the nonwcovalent stabilization 
+between each perfluorowiodophenyl group of CAT-3-perFPhI  and the substrates. The 
+stabilization energy, ∆E int = E TS – (E CAT-3-perFPhI + Esubstrate ), is computed by partitioning CAT-3-
+perFPhI  to isolate the nonwcovalent interactions that are associated with each of the perfluorow
+iodophenyl group present in CAT-3-perFPhI  (Figure 6). Using this approach, the Xwbond 
+between iodine and the C=C π bond provides −4.1 kcal/mol of stabilization (Figure 6a). For the 
+Xwbond involving the oxygen lone pair (i.e. b and c in Figure 6), the interactions energies are 
+larger, −6.2 and −6.6 kcal/mol, respectively. The iodine involved in the Xwbond labeled as b in  
+Figure 6  is also involved in weaker interactions with the me thyl C −H’s in its vicinity, while the 
+iodine involved in the Xwbond labeled as c in Figure 6 is involved in a stronger sp 2 C−H···I 
+hydrogen bond. This is manifested in the slightly l arger interaction energy (∆E int ) of about 0.4 Page 12 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 13 kcal/mol. Our adopted fragment approach is validate d by the fact that the total ∆E int  of the 
+fragment ( −16.9 kcal/mol) is very close to the directly calcul ated interaction energy between 
+CAT-3-perFPhI  and substrates in the TS ( −16.7 kcal/mol). 
+ 
+Temperature Effect and TOF.  From the definition of Gibbs free energy (∆G ≠ = ∆H ≠ –
+T∆S ≠), the unfavorable contribution of entropy to ∆G≠ (mainly from the loss of translational 
+entropy, if S≠ < 0) could be minimized by reducing the reaction t emperature. For the catalyzed 
+reaction, the effect of reduction on the T∆S term i s larger than the uncatalyzed reaction, as the 
+catalyzed reaction involves the assembly of three b ut the uncatalyzed reaction only involves two 
+molecules. The results in Table 2 are consistent wi th our argument. However, a reduction in 
+barrier is insufficient to assess catalytic perform ance due to reasons that will be discussed in the 
+following paragraph. 
+ 
+Table 2. Activation barriers for uncatalyzed and CAT-3-perFPhI wcatalyzed DielswAlder 
+reaction, rate constant for uncatalyzed reaction an d TOF for  the  catalyzed reaction at various 
+temperatures.  
+temperature (K) uncatalyzed catalyzed  uncatalyzed catalyzed  
+ ∆G ≠ (kcal/mol) kKeq a/M hw1 TOF/h w1 
+298.15 23.8 21.3 0.057 5.5 
+273.15 22.7 19.1 0.014 11 
+248.15 25.0 16.8 1.9×10 w3 28 
+a Prewequilibrium kinetic model and pseudo zero w.r.t  reactants condition is assumed. 
+ 
+A more realistic assessment of catalytic performanc e could be performed using the energetic 
+span model of Shaik and Kozuch.30,32 Lowering of temperature have two main effects: 1) it Page 13 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 14 reduces the amount of energy to overcome the kineti c barriers and 2) it reduces unfavorable 
+contribution from the entropy term in ∆G ≠. In the case of the uncatalyzed DielswAlder 
+rearrangement, the first effect dominates, and, as a result, the rate constant is reduced despite the 
+decrease in ∆G ≠ (Table 2). For CAT-3-perFPhI wcatalyzed reaction, the second effect dominates. 
+Thus, the computed TOF increases with decreasing te mperature, this reflects the lowering of ∆G ≠ 
+which in this case is equal to the energetic span. At 248.15 K, the catalyzed reaction has a TOF 
+of 28 hw1 while the uncatalyzed reaction is negligible (Tabl e 2). This lends further support to our 
+conclusion that our designed XBwbased catalyst is a pplicable to DielswAlder reaction. 
+ 
+Endo/Exo Selectivity and Solvent Effect.  Endo and exo selectivity is an important issue in 
+DielswAlder reaction. Our calculations indicate tha t in the XBwcatalyzed DielswAlder reaction by 
+CAT-3-perFPhI , the endowproduct selectivity is increased signifi cantly relative to the 
+uncatalyzed reaction. The results are summarized in  Table 3. 
+ 
+Table 3. Endo and exo selectivity for uncatalyzed and  CAT-3-perFPhI- catalyzed DielswAlder 
+reactions. 
+ relative energy a endo-C1  endo-C2  exo-C1  exo-C2  
+uncatalyzed ∆∆H≠ 0.0 1.9 4.6 0.6 
+∆∆G≠ 0.0 2.4 4.5 0.3 
+catalyzed ∆∆H≠ 0.0 2.5 5.6 1.3 
+∆∆G≠ 0.0 3.4 7.1 2.1 
+a In kcal/mol, temperature = 298.15 K.  C1 and C2 de fine the relative orientation of the ketone 
+group (see SI Figure S2 for detail). 
+ Page 14 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 15 The effect of solvent on the activation barrier of both uncatalyzed and CAT-3-perFPhI-
+catalyzed DielswAlder reaction is modeled via the S MD implicit solvation model. We have 
+chosen two common solvents nwhexane and chloroform for this purpose. The result s are tabulated 
+in Table 4. When solvent effect is included, the ba rriers of both catalyzed and uncatalyzed 
+reactions increase. Chloroform and nwhexane gave similar barriers for the uncatalyzed D ielsw
+Alder reaction. For the catalyzed reaction, the bar riers and the respective TOF increase with the 
+inclusion of solvation effects. According to our ca lculations, chloroform reduces the TOF 
+significantly. 
+ 
+Table 4. The effect of solvent on  uncatalyzed and CAT-3-perFPhI- catalyzed DielswAlder 
+reactions at 248.15 K.  
+solvent uncatalyzed catalyzed uncatalyzed catalyzed  
+∆G ≠ (kcal/mol) kKeq/M hw1 TOF/h w1 
+gas phase 21.6 16.8 1.9×10 w3 28.0 
+nwhexane 23.1 20.3 9.0×10 w5 2.5×10 w2 
+chloroform 23.1 22.1 8.5×10 w5 6.1×10 w4 
+ 
+3.2 Claisen Rearrangement 
+Claisen rearrangement is a powerful method to const ruct highly functionalized molecules. 33 The 
+accelerating effect of protic solvents and Brønsted  acids are well established in the literature. In 
+particular, the work of Hiersemann, Strassner and c owworkers reported that in the presence of 
+stoichiometric amount of thiourea organocatalyst, t hermal Claisen rearrangement is accelerated 
+(Scheme 1).34 Jacobsen and cowworkers reported enantioselective Claisen rearrangement Page 15 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 16 catalyzed by guanidinium salts. 35 These works have laid the foundation of hydrogen b onds as 
+key element in organocatalytic Claisen rearrangemen t. 
+Here, we studied the catalytic cycle of our designe d XBwbased catalyst CAT-3-perFPhI  on 
+the model Claisen rearrangement. The model substrat e was chosen based on the work of 
+Hiersemann and Strassner (Scheme 1). The effect of nwhexane and chloroform on the reaction 
+barriers were modeled by the SMD solvation method. These solvents are chosen as they were 
+used experimentally by the groups mentioned in the preceding paragraph. The calculated barriers 
+for thermal (uncatalyzed) Claisen rearrangement are  given in Scheme 1.  For both the gasw and 
+solutionwphase calculations, s-trans -TS  and s-cis -TS  gave almost identical barrier (see Table 5 
+and SI Table S1). The corresponding boat conformati ons ( s-trans -boat-TS  and s-cis -boat-TS ) 
+are highly unfavorable in terms of barrier, and, th erefore, they were not considered in subsequent 
+calculations which involve CAT-3-perFPhI  and Thiourea  catalysts. 
+ 
+Scheme 1. Model Claisen rearrangement reported by Hiersemann and Strassner et al . ∆G≠ is in 
+kcal/mol. 
+ 
+Conformational analysis.  Based on the sw trans  and sw cis  conformations of the uncatalyzed 
+TS, two possible binding modes could be conceived, labeled as 1 and 2 in Figure 7. For the Page 16 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 17 CAT-3-perFPhI wcatalyzed rearrangement, conformation analysis lea ds to four possible TS 
+conformations. For both sw trans  and sw cis  conformations, the most stable TS corresponds to t he 
+binding mode 1 (Figure 7). Additional conformations  can be generated from rotation about the iw
+Pr group, and they are labeled based on the relativ e position of the methyl groups (Figure 7). 
+ 
+Figure 7.  Conformational analysis for transition state of ca talyzed Claisen rearrangement. 
+ 
+The relevant calculated barriers for the CAT-3-perFPhI wcatalyzed Claisen rearrangement 
+are given in Table 5. The most stable TS, namely CAT-3-perFPhI-s- trans -1, have the lowest 
+∆H≠ and ∆G≠. These values are significantly less than the corr esponding barriers in the gaswphase 
+uncatalyzed reaction. Further analysis in terms of TOF will be given below (Table 6). 
+ 
+Analysis of non-covalent interaction in Claisen rea rrangement TS.  The key nonwcovalent 
+interactions in transition state CAT-3-perFPhI-s- trans -1 is shown in Figure 8. All three iodine 
+atoms, labeled as 1 – 3, readily form halogen bonds with the substrate. Em ploying the same 
+fragmentwbased approach adopted for DielswAlder rea ction, the interaction energy due to each of 
+the perfluorowiodophenyl group was estimated. I(1)  forms an Xwbond with the C=C π bond which 
+Page 17 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 18 provides 3.2 kcal/mol of stabilization. The total i nteraction energies based on the fragment that 
+contains I(2)  is −5.5 kcal/mol, while the fragment which contains I(3)  has a slightly larger 
+interaction energy of −6.4 kcal/mol. The directly calculated interaction e nergy of CAT-3-
+perFPhI  and substrate in CAT-3-perFPhI-s- trans -1 is −15.5 kcal/mol. 
+ 
+ 
+Table 5.  Calculated barriers (kcal/mol) of CAT-3-perFPhI wcatalyzed Claisen rearrangement 
+barrier CAT-3-
+perFPhI-s-
+trans -1 CAT-3-
+perFPhI-s-
+trans -2 CAT-3-
+perFPhI-s-
+cis -1 CAT-3-
+perFPhI-s-
+cis -2 uncatalyzed 
+∆H≠ (gas phase) 10.8 13.9 11.2 18.9 26.8 b/27.1 c 
+∆H≠ (nwhexane) a 12.0 15.3 12.4 19.5 26.1 b/26.0 c 
+∆H≠ (chloroform) a 13.1 16.2 13.6 19.3 25.7 b/25.4 c 
+∆G≠ (gas phase) 25.7 29.5 26.8 34.8 29.5 b/29.1 c 
+∆G≠ (nwhexane) a 27.3 31.2 28.5 35.9 29.2 b /28.4 c 
+∆G≠ (chloroform) a 28.5 32.3 29.8 35.9 28.9 b /27.9 c 
+a Solvent effect was examined with the SMD solvation  model. b swtrans  TS. c swcis  TS. 
+ Page 18 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 19  
+Figure 8.  NCI isosurface of transition state CAT-3-perFPhI-s- trans -1 
+For comparison purpose and also to gauge the predic tive power of our calculations, the 
+Thiourea  catalyst employed by Hiersemann, Strassner and cow workers 34 is included (Scheme 1). 
+Based on the TS provided by Hiersemann et al , we calculated the energy span and TOF of the 
+Thiourea wcatalyzed Claisen rearrangement (see Scheme 1) at various temperatures. As 
+evidenced in Table 6, the TOF for Thiourea wcatalyzed reaction at 318.15 K (or 45 °C) is two 
+orders of magnitude higher than kK eq of the uncatalyzed reaction. Given that the concent ration of 
+Claisen-SM-1  is usually less than 1 M (0.05 M in the case of Hi ersemann et al ), the results 
+suggest that under saturation kinetic condition (i. e. pseudo zero order with respect to reactant), 
+catalytic amount of Thiourea  does not accelerate the Claisen rearrangement of Claisen-SM- 1 
+(TOF = rate/[ Thiourea ]total . Therefore, in order for Thiourea wcatalyzed Claisen rearrangement to 
+be competitive, [ Thiourea ] has to be much more than 1 M). This is in qualita tive agreement with 
+the finding of Hiersemann et al  – stoichiometric amount of Thiourea  is required for an increase 
+in rate of Claisen rearrangement of Claisen-SM-1 .34 
+ 
+Page 19 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 20 Table 6.  Calculated reaction parameters of uncatalyzed and catalyzed Claisen rearrangements 
+based on conditions reported by Hiersemann et al.34  
+Temperature (K)  uncatalyzed CAT-3-
+perFPhI Thiourea  CAT-3-
+perFPhI Thiourea 
+∆G ≠ 
+(kcal/mol)  kK eq a
+ 
+(M hw1) ∆G ≠
+chloroform  (kcal/mol)  TOF (h w1) 
+318.15 28.1 1.1×10 w3 29.5 30.7 1.2×10 w4 2.0×10 w5 
+a Prewequilibrium approximation rate constant under p seudo zero order condition. 
+ 
+For our designed XBwbased catalyst CAT-3-perFPhI , the predicted TOF is at least an order 
+of magnitude higher than that of the Thiourea  catalyst (Table 6). With decreasing temperature, 
+the different between kK eq  and TOF of CAT-3-perFPhI  decreases and at 273.15 K, the TOF 
+becomes higher than kK eq  and, thus, allowing for the opportunity of catalyt ic Claisen 
+rearrangement. Based on our result (see SI Table S2 ), chloroform is not a good choice of solvent. 
+nwHexane is predicted to be a better solvent for cat alyzed Claisen rearrangement (Table 7). At 
+298.15 K, the TOF for CAT-3-perFPhI  is an order of magnitude larger than kK eq . In addition, 
+the TOF of CAT-3-perFPhI in nwhexane is at least an order of magnitude larger th an the 
+corresponding one in chloroform. In summary, XB cat alysis based on CAT-3-perFPhI  is 
+applicable and feasible for Claisen rearrangement b ut it requires a higher catalyst loading than 
+the DielswAlder reaction. 
+ 
+Table 7. Calculated Claisen rearrangement parameters in nwhexane. 
+temperature 
+(K) uncatalyzed CAT -3-perFPhI wcatalyzed  
+∆G ≠ 
+(kcal/mol)  1kK eq 
+(M h w1) ∆G ≠
+nwhexane  
+(kcal/mol)  TOF (h w1) 
+318.15 26.5 5.3×10 w4 28.3 8.6×10 w4 Page 20 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 21 298.15 26.5 3.3×10 w5 27.3 2.3×10 w4 
+273.15 26.4 5.3×10 w7 26.0 2.5×10 w5 
+a Prewequilibrium approximation rate constant under p seudo zero order condition. 
+ 
+3.3 Cope-Type hydroamination 
+Similar to Claisen rearrangement, Copewtype hydroam ination has been demonstrated to be 
+accelerated in protic solvent such as iPrwOH 14,36 and catalyzed by hydrogenwbondingwbased 
+organocatalysts. 15  Based on our results on DielswAlder and Claisen re arrangement, we envisaged 
+that XBwbased organocatalysts will be able to catal yze Copewtype hydroamination. Our model 
+substrate with CAT-3-perFPhI  is Nw(pentw4wenw1wyl)hydroxylamine (Scheme 2), which is  
+employed by Jacobsen and cowworkers in their comput ational study on the feasibility of thioureaw 
+catalyzed Copewtype hydroamination. 15  
+ 
+Scheme 2.  Model Copewtype hydroamination reaction. 
+ 
+In the present study, we will assume that the proto n transfer step is facile. Thus, we will 
+focus only on the kinetic of the cyclization step ( Scheme 2). This assumption is supported by the 
+work of  Beauchemin and cowworkers 14  and our computational result − in the presence of a 
+proton source such as alcohol, the barrier of proto n transfer is lower than the cyclization step 
+(Table 8). It should be noted that the intramolecul ar proton transfer has a higher barrier than the 
+cyclization step (Scheme 3). Page 21 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 22 At the present level of theory, the uncatalyzed rea ction has a barrier height of 24.2 kcal/mol 
+in the gas phase (Table 8). A test of two common so lvents: chloroform and nwhexane with singlew
+point energy calculations indicate that ∆G≠ will be lowered when these are employed as solvent  
+(Table 8, see SI Table S4 for information on chloro form.). Furthermore, our calculations predict 
+that the uncatalyzed reaction proceeds with a simil ar ∆G≠ value in chloroform and nwhexane for 
+the cyclization step (please refer to SI for chloro form results). 
+ 
+ 
+Scheme 3. Reaction pathway for uncatalyzed intramolecular Cop ewtype hydroamination. 
+ 
+Table 8.  Calculated relative energies a (kcal/mol) of uncatalyzed intramolecular Copewtype  
+hydroamination shown in Scheme 3. 
+ Cope-Pre-TS  Cope-TS Cope-P Cope-TS2 Cope-P2 Page 22 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 23 ∆H≠ (gas phase) 0.00 19.9 1.3 28.0 b (−7.6) c −13.1 
+∆H≠ (nwhexane) 0.00 18.6 −1.8 23.2 b (−8.0) c −13.8 
+∆G≠ (gas phase) 1.8 24.2 4.9 31.4 b (7.1)c −9.9 
+∆G≠ (nwhexane) 1.8 22.9 1.8 26.7 b (6.6)c −10.6 
+a With respect to  Cope-R .  b Intramolecular proton transfer.  c MeOH assisted proton transfer. 
+ 
+The key stationary points of the potential energy s urface calculated for CAT-3-perFPhI w
+catalyzed Copewtype hydroamination are summarized i n Scheme 4. The corresponding change in 
+Gibbs free energy in the gas phase, nwhexane and chloroform relative to Cope-R  and CAT-3-
+perFPhI  are given in Table 9. The proton transfer from Cope-PostTS-CAT  to Cope-P2-CAT 
+(omitted in Scheme 4 ) assisted by MeOH is predicted to have a small bar rier (∆G≠) of 1.1 
+kcal/mol in nwhexane solvent. 
+Our calculations indicate that only ∆G≠ in the gas phase for CAT-3-perFPhI  catalyzed 
+Copewtype hydroamination is lower than the uncataly zed one (Table 9). The inclusion of 
+solvation effect via SMD solvation model virtually removes the reduction in ∆G≠ due to nonw
+covalent interaction between CAT-3-perFPhI  and the substrate in the TS (Table 9). In 
+chloroform solvent, the complex between CAT-3-perFPhI  and product ( Cope-P2 ) is more 
+stable than the free product and catalyst (Table 9,  compared with the energetic span of 24.7 
+kcal/mol). This results in product inhibition and a n increase in the energetic span (TDI is Cope-
+P2-CAT ). However, in nwhexane which is the solvent employed experimentall y by the group of 
+Jacobsen, Cope-P2-CAT is higher in free energy than the free product and catalyst, and, 
+therefore, the TDI becomes the free reactant and ca talyst. The energetic span becomes equal to 
+the barrier as defined by the difference between Cope-TS-CAT  and Cope-R + CAT-3-perFPhI . Page 23 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 24 
+ 
+Scheme 4. Schematic reaction profile of CAT-3-perFPhI wcatalyzed Copewtype hydroamination. 
+ 
+Table 9. Calculated relative free energies a (kcal/mol) for Scheme 4.  
+species ∆G (gas) ∆G ( nwhexane) ∆G (chloroform) 
+Cope-Pre-TS-CAT 3.6 5.0 6.2 
+Cope-TS-CAT 22.2 (24.2)b 22.9 (22.9)b 24.2 (22.9)b 
+Cope-PostTS-CAT −7.6 −8.1 −7.8 
+Cope-P2-CAT −11.8 −15.2 −15.6 
+Cope-P2 + CAT-3-perFPhI −15.6 −17.9 −15.1 
+a With respect to Cope-R  + CAT-3-perFPhI . b Uncatalyzed results in parenthesis. 
+ Page 24 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 25 Temperature and TOF.  In contrast to the trend in TOF for DielswAlder re action, the 
+maximum TOF is at 273.15 K (Table 10). Further lowe ring of temperature does not result in 
+significant increase in TOF. At 273.15 K, the TOF o f CAT-3-perFPhI  catalyzed Copewtype 
+hydroamination is approximately 30 times larger tha n the kK eq  of the uncatalyzed reaction. At 
+248.15 K, this difference becomes 281 times, thus a llowing for catalytic amount of CAT-3-
+perFPh  to be used. 
+ 
+Table 10.  Calculated parameters of CAT-3-perFPhI wCopewtype hydroamination in nwhexane. 
+ ∆G ≠
+nwhexane  (kcal/mol) uncatalyzed  CAT-3-perFPhI  
+Temperature  uncatalyzed  CAT-3-perFPhI  kK eq a/M hw1 TOF 3B /h w1 
+298.15K 22.9 22.9 0.3 0.4 
+273.15K 21.8 20.1 0.06 1.8 
+248.15K 21.6 18.8 0.002 0.5 
+a Prewequilibrium approximation rate constant under p seudo zero order condition. 
+Analysis of non-covalent interaction in Cope-type h ydroamination TS.  Analysis of 
+intermolecular interactions with the NCI plot revea ls that in addition to two strong Xwbonds 
+between iodines [ I(1)  and I(2)  in Figure 9] of CAT-3-perFPhI  and oxygen of the substrate, a 
+third Xwbond between iodine: I(3)  of CAT-3-perFPhI  and C −H sigma bond. The interaction 
+energy between catalyst and substrate in cope-TS-CAT  is −14.3 kcal/mol. The interaction 
+energy of the fragment which contains I(2)  is −5.8 kcal/mol. It is lower than that of the fragment  
+which contains I(1)  by 0.5 kcal/mol due to the presence of weak hydrog en bonds between the 
+lone pair of I(1)  and the C −H bonds of the substrate (Figure 9, refer to Figure  S4 and SI for 
+further discussion 39 ). Interestingly, there is a halogen bond between i odine I(3)  of CAT-3-
+perFPhI  and sigma bond of C −H. This is somewhat analogous to Xwbond between C=C  or C=O Page 25 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 26 π bond and a halogen which is observed in both Diel swAlder and Claisen rearrangement reported 
+in preceding sections. However, to the best of our knowledge, such Xwbond between a 
+developing sigma bond and halogen in TS has not bee n documented in the literature. 
+ 
+ 
+Figure 9.  NCI isosurfaces for key intermolecular interaction s found in the transition states of 
+CAT-3-perFPhI w and CAT-3perF wCopewtype hydroamination . I(1) – I(3)  are halogen bond 
+distances in Å. 
+To provide a semiwqualitative estimate on the stren gth of such halogen bond, we modified 
+CAT-3-perFPhI  and calculated the effect of substitution on atom( s) that is (are) involved in the 
+sigmawiodine Xwbond on the cyclization barriers (Ta ble 11). The reaction barriers ∆E≠ provide 
+information on the strength of the sigmawiodine Xwb ond. By replacing the affected I with F (i.e. 
+from CAT-3-perFPhI  to CAT-3-perF) , Xwbond strength weakens from I to F, a correspond ing 
+increase of 2.6 kcal/mol in ∆E ≠. Similarly, by changing the perfluoroiodophenyl gr oup to phenyl 
+group, we expect that the stabilizing sigmawiodine XB interaction will disappear. Indeed, our 
+calculation corroborates this: an increase of 2.6 k cal/mol in ∆E ≠ (i.e. CAT-3-perFPhI to  CAT-
+2-perF-1-PhH ). Ongoing from perfluoroiodophenyl to iodophenyl ( i.e. from CAT-3-perFPhI  to 
+CAT-2-perF-1PhI ), which is expected to weaken the sigmawiodine Xwb ond, resulted in an Page 26 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 27 increase of ∆E ≠ by 1.2 kcal/mol. Based on these results, we estima ted the sigmawiodine Xwbond 
+to be worth ~ 2.6 kcal/mol of stabilization. For com parison, the interaction energy of this sigmaw
+iodine Xwbond estimated by the fragment approach ou tlined in Figure 6 is −2.8 kcal/mol. 
+ 
+Table 11.  The effect of substitution/removal of halogen invol ved in the sigmawtype halogen 
+bond on the activation barrier (in kcal/mol) of cat alyzed Copewtype hydroamination. 
+ 
+ 
+ 
+ 
+ 
+∆E ≠ 7.8 10.3 8.9 10.3 
+∆H ≠ 6.7 8.5 7.0 8.6 
+∆G ≠ 22.2 23.3 23.3 24.5 
+ 
+Comparing the optimized geometries of the transitio n states for CAT-3-perFPhI  and CAT-
+3-perF (Figure 9) indicates that the substrate tilted to o ne side in the absence of the third 
+perfluoroiodophenyl group. This structural differen ce readily reflects the presence of stabilizing 
+interaction, which is further supported by NCI anal ysis (Figure 9). 
+ 
+3.4 Benchmarking of DFT Methods for halogen bond ca talysis 
+Due to the long interaction distance of the halogen  bond activation (3.0 – 3.5 Å) and the presence 
+of other nonwcovalent interactions (e.g. CwH···I) i n the key transition states, proper treatment of 
+longwrange dispersion in the DFT method employed is  expected to be important. Based on 
+extensive benchmark studies of geometries and disso ciation energies of halogen bonded Page 27 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 28 complexes, M06w2X functional has shown to be suffic iently reliable. 18  However, similar 
+performance assessment on transition states involvi ng halogen bond is lacking. Thus, we have 
+examined the performance of several popular DFT met hods and the dispersion corrected 
+counterparts on the reaction barriers for both unca talyzed and catalyzed (i.e. energetic span) 
+DielswAlder reaction (Table 12). In these benchmark  calculations, singlewpoint calculations using 
+6w311+G(d,p) basis set was employed, based on the M 06w2X/6w31G* optimized geometries. Our 
+best theoretical estimates correspond to the result s obtained at CCSD(T)wF12/augwccwpVDZ 
+level. The CCSD(T)wF12 method is known to offer a g ain in 2−3 zeta steps in accuracy of 
+CCSD(T) result based on the size of basis set, thus  it allows the electronic energy of CCSD(T)w
+F12/augwccwpVDZ to reach the accuracy of augwccwpVT Z or augwccwpVQZ. 37  
+As evidenced in Table 12, various DFT functionals g ive a range of results for both the 
+catalyzed and uncatalyzed DielswAlder reactions. Fo r the uncatalyzed reaction, M06w2X and M11 
+yield results that are closest to the CCSD(T) refer ence, i.e. CCSD(T)wF12/augwccwpVDZ level. 
+Unfortunately, CCSD(T)wF12/augwccwpVDZ calculations  for the catalyzed reaction is not within 
+our reach computationally. Nevertheless, it can be assumed that M06w2X give reasonable results 
+based on the additional benchmark results of Claise n rearrangement and CopewType 
+hydroamination (see Table S7w10 in SI). The importa nce of dispersion correction in DFT 
+functional is evident from the comparison of the re sults for PBE0 and PBEwD3 (Table 12). As 
+M06w2X, which is employed in this computational stu dy, has already accounted for dispersion 
+through the training of its functional parameters w ith training set that contains dispersion 
+information, the inclusion of D3 correction (i.e. M 06w2XwD3) does not make a significant impact 
+to the results. It is worth noting that with the 6w 311+G(d,p) basis set, MP2 severely 
+underestimates the barrier compared to the CCSD(T) reference.   Page 28 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 29 Table 12. Calcuated gaswphase relative free energies (in kcal /mol) and TOFs of uncatalyzed and 
+catalyzedwDielswAlder reactions. a  
+method uncatalyzed reaction b CAT -perF wcatalyzed reaction 
+ ∆G prewTS  ∆G ≠ ∆G ≠ + ∆G prewTS  energetic span TOF 
+M06w2X 4.2 17.3 21.6 19.3 0.18 
+M06w2XwD3 3.8 17.4 21.2 18.9 0.42 
+M11 4.4 17.5 21.9 19.7 9.2×10 w2 
+ωwB97XwD 5.0 19.3 24.3 22.0 5.0×10 w4 
+B3LYPwD3 5.7 17.8 23.5 21.3 3.4×10 w3 
+PBE0 9.8 13.2 23.0 26.3 1.4×10 w7 
+PBE0wD3 5.4 12.9 18.3 16.0 151 
+B97wD3 4.8 12.9 17.7 15.3 580 
+MP2 4.2 8.3 12.5   
+CCSD(T) 6.0 17.0 22.9   
+CCSD(T)wF12  c 5.4 16.7 22.1   
+a Based on geometry optimization and frequency calcu lation at M06w2X/6w31G(d) level. Basis 
+set for singlewpoint energy calculations is 6w311+G (d,p). Temperature = 248.15 K. 
+b For definition of ∆G ≠ + ∆G prewTS , refer  to Figure 3. 
+c augwccwpVDZ basis set. 
+ 
+We have explored also the effect of basis set on ge ometry optimization and frequency 
+calculation. For the DielswAlder reaction considere d here, the use of a larger 6w311G(d) basis set 
+has minimal impact on our computational results (se e SI Table S5). In particular, it does not 
+change our conclusion when we compared the reaction  barrier and energetic span. Finally, we 
+examined the effect of hindered rotor correction. T he overestimation of the partition function 
+when hindered rotor is approximated as harmonic osc illator is well established. This could Page 29 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 30 potentially lead to a large error in calculated bar rier. Here, we applied 1D hindered rotor 
+correction 38,39  to the uncatalyzed and catalyzed DielswAlder react ions and found insignificant 
+change in the calculated barrier and energy span (s ee SI Table S6). This is due mainly to the 
+cancellation of error. In summary, various benchmar k calculations lend us confidence to the 
+M06w2X predicted reaction barriers and turnover fre quencies in halogen bond catalysis. 
+ 
+CONCLUSION 
+In conclusion, we have demonstrated, within the lim its of the theoretical methods employed, the 
+feasibility of halogen bonding catalysis in DielswA lder reaction, Claisen rearrangement and 
+Copewtype hydroamination. Our designed tripodal org anocatalyst have three halogen bond 
+donors, namely perfluorowiodophenyl groups. The iod ine atoms are able to provide strong 
+stabilization in term of halogen bond and secondary  interaction via its lone pair. In all three 
+reactions, multiple halogen bonds, involving lone p air, π bond and even σ bond as halogen bond 
+acceptors, are observed in the key transition state s. The cooperative nonwcovalent interactions are 
+sufficient strong (~15 kcal/mol) to drive the molecu lar recognition in various transition states. A 
+novel Xwbond between C −H sigma bond and iodine is disclosed. We acknowledg ed that the 
+translation of computational results remains a chal lenging issue. 40  For instance, while we have 
+considered the reaction pathway to form the desired  product, but not deactivating pathways such 
+as stability of catalyst and undiscovered competing  pathways. Nevertheless, we hope this 
+computational work will further stimulate experimen tal work in halogen bonding catalysis. 
+ 
+ASSOCIATED CONTENT 
+Supporting Information   Page 30 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 31 The supporting information is available free of cha rge on the ACS Publication website.   
+Additional computational results, total energies an d Cartesian coordinates of all optimized 
+structures are given in a zip file. 
+ 
+AUTHOR INFORMATION 
+Corresponding Author 
+*Ewmail: chmwmw@nus.edu.sg . 
+Author Contributions 
+The manuscript was written through contributions of  all authors. All authors have given approval 
+to the final version of the manuscript.  
+ACKNOWLEDGMENT 
+This research was supported by the National Univers ity of Singapore (Grant No: Rw143w000w555w
+112). 
+REFERENCES 
+(1) Desiraju, G. R.; Ho, P. S.; Kloo, L.; Legon, A.  C.; Marquardt, R.; Metrangolo, P.; 
+Politzer, P.; Resnati, G.; Rissanen, K. Pure Appl. Chem.  2013 , 85 , 1711w1713. 
+(2) (a) Corradi, E.; Meille, S. V.; Messina, M. T.;  Metrangolo, P.; Resnati, G. Angew. Chem. 
+Int. Ed.  2000 , 39 , 1782w1786. (b) Metrangolo, P.; Resnati, G. Chem. - Eur. J.  2001 , 7, 
+2511w2519. (c) Aakeröy, C. B.; Fasulo, M.; Schulthe iss, N.; Desper, J.; Moore, C. J. Am. 
+Chem. Soc.  2007 , 129 , 13772w13773. (d) Metrangolo, P.; Meyer, F.; Pilat i, T.; Resnati, 
+G.; Terraneo, G. Angew. Chem. Int. Ed.  2008 , 47 , 6114w6127. (e) Vargas Jentzsch, A.; 
+Emery, D.; Mareda, J.; Metrangolo, P.; Resnati, G.;  Matile, S. Angew. Chem. Int. Ed.  
+2011 , 50 , 11675w11678. (f) Priimagi, A.; Cavallo, G.; Metra ngolo, P.; Resnati, G. Acc. 
+Chem. Res.  2013 , 46 , 2686w2695. 
+(3) (a) Auffinger, P.; Hays, F. A.; Westhof, E.; Ho , P. S. Proc. Natl. Acad. Sci. U. S. A.  2004 , 
+101 , 16789w16794. (b) Scholfield, M. R.; Vander Zanden , C. M.; Carter, M.; Ho, P. S. 
+Protein Sci . 2013 , 22 , 139w152. Page 31 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 32 (4) (a) Bruckmann, A.; Pena, M. A.; Bolm, C. Synlett  2008 , 2008 , 900w902. (b) Kniep, F.; 
+Jungbauer, S. H.; Zhang, Q.; Walter, S. M.; Schindl er, S.; Schnapperelle, I.; Herdtweck, 
+E.; Huber, S. M. Angew. Chem. Int. Ed.  2013 , 52 , 7028w7032. (c) He, W.; Ge, Y.wC.; Tan, 
+C.wH. Org. Lett.  2014 , 16 , 3244w3247. (d) Jungbauer, S. H.; Walter, S. M.; S chindler, S.; 
+Rout, L.; Kniep, F.; Huber, S. M. Chem. Commun.  2014 , 50 , 6281w6284. (e) Jungbauer, 
+S. H.; Huber, S. M. J. Am. Chem. Soc.  2015 , 137 , 12110w12120. (f) Takeda, Y.; Hisakuni, 
+D.; Lin, C.wH.; Minakata, S. Org. Lett.  2015 , 17 , 318w321. (g) Heinz, N.; Dolg, M.; 
+Albrecht Berkessel, A. J. Comput. Chem . 2015 , 36, 1812–1817. (h) Nziko, V. d. P. N.; 
+Scheiner, S. J. Org. Chem. 2016,  81 , 2589. 
+(5) Jungbauer, S. H.; Schindler, S.; Kniep, F.; Wal ter, S. M.; Rout, L.; Huber, S. M. Synlett  
+2013 , 24 , 2624w2628. 
+(6) Zong, L.; Ban, X.; Kee, C. W.; Tan, C.wH. Angew. Chem. Int. Ed.  2014 , 53 , 11849w11853. 
+(7) Metrangolo, P.; Neukirch, H.; Pilati, T.; Resna ti, G. Acc. Chem. Res.  2005 , 38 , 386w395. 
+(8) (a) Schreiner, P. R. Chem. Soc. Rev.  2003 , 32 , 289w296. (b) Taylor, M. S.; Jacobsen, E. 
+N. Angew. Chem. Int. Ed.  2006 , 45 , 1520w1543. (c) Doyle, A. G.; Jacobsen, E. N. Chem. 
+Rev.  2007 , 107 , 5713w5743. (d) Marcelli, T. In Ideas in Chemistry and Molecular 
+Sciences ; WileywVCH Verlag GmbH & Co. KGaA, 2010. (e) Johns ton, R. C.; Cheong, P. 
+H.wY. Org. Biomol. Chem.  2013 , 11 , 5057w5064. 
+(9) Beletskiy, E. V.; Schmidt, J.; Wang, X.wB.; Kas s, S. R. J. Am. Chem. Soc.  2012 , 134 , 
+18534w18537. 
+(10) Linke, A.; Jungbauer, S. H.; Huber, S. M.; Wal dvogel, S. R. Chem. Commun.  2015 , 51 , 
+2040w2043. 
+(11) Severance, D. L.; Jorgensen, W. L. J. Am. Chem. Soc.  1992 , 114 , 10966w10968. 
+(12) (a) Beale, T. M.; Chudzinski, M. G.; Sarwar, M . G.; Taylor, M. S. Chem. Soc. Rev.  2013 , 
+42 , 1667w1680. (b) Cavallo, G.; Metrangolo, P.; Pilat i, T.; Resnati, G.; Sansotera, M.; 
+Terraneo, G. Chem. Soc. Rev.  2010 , 39 , 3772w3783. (c) Vargas Jentzsch, A.; Hennig, A.; 
+Mareda, J.; Matile, S. Acc. Chem. Res.  2013 , 46 , 2791w2800. 
+(13) (a) House, H. O.; Manning, D. T.; Melillo, D. G.; Lee, L. F.; Haynes, O. R.; Wilkes, B. E. 
+J. Org. Chem.  1976 , 41 , 855w863. (b) House, H. O.; Lee, L. F. J. Org. Chem.  1976 , 41 , 
+863w869. (c) Oppolzer, W.; Spivey, A. C.; Bochet, C . G. J. Am. Chem. Soc.  1994 , 116 , 
+3139w3140. (d) Cooper, N. J.; Knight, D. W. Tetrahedron  2004 , 60 , 243w269. 
+(14) Beauchemin, A. M.; Moran, J.; Lebrun, M.wE.; S éguin, C.; Dimitrijevic, E.; Zhang, L.; 
+Gorelsky, S. I. Angew. Chem. Int. Ed.  2008 , 47 , 1410w1413. 
+(15) Brown, A. R.; Uyeda, C.; Brotherton, C. A.; Ja cobsen, E. N. J. Am. Chem. Soc.  2013 , 
+135 , 6747w6749. Page 32 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 33 (16) (a) Zhao, Y.; Truhlar, D. G. Acc. Chem. Res.  2008 , 41 , 157w167. (b) Zhao, Y.; Truhlar, D. 
+Theor. Chem. Acc.  2008 , 120 , 215w241. 
+(17) (a) Rokob, T. A.; Hamza, A.; Papai, I. Org. Lett . 2007 , 9, 4279w4282. (b) Yang, H.; 
+Wong, M. W. J. Am. Chem. Soc.  2013 , 135 , 5808w5818. (c) Cho, B.; Tan, C.wH.; Wong, 
+M. W. J. Org. Chem.  2012 , 77 , 6553w6562. (d) Wong, M W.; Ng, E. A. M. Aust. J. 
+Chem . 2014 , 67, 1100w1109. 
+(18) (a) Kozuch, S.; Martin, J. M. L. J. Chem. Theory Comput . 2013 , 9, 1918w1931. (b) 
+Doemer, M.; Tavernelli, I.; Rothlisberger, U. J. Chem. Theory Comput . 2013 , 9, 955w964. 
+(c) Forni, A.; Pieraccini, S.; Rendine, S.; Sironi, M. J. Comput. Chem . 2014 , 35 , 386w394 . 
+(d) Zhang, U.; Ma, N.; Wang, W. J. Theor. Comput. Chem . 2012 , 6, 1165w117 
+(19) Martin, J. M. L.; Sundermann, A. J. Chem. Phys.  2001 , 114 , 3408w3420. 
+(20) (a) Feller, D. J. Comput. Chem.  1996 , 17 , 1571w1586. (b) Schuchardt, K. L.; Didier, B. 
+T.; Elsethagen, T.; Sun, L.; Gurumoorthi, V.; Chase , J.; Li, J.; Windus, T. L. J. Chem. Inf. 
+Model. 2007 , 47 , 1045w1052. 
+(21) Marenich, A. V.; Cramer, C. J.; Truhlar, D. G.  J. Phys. Chem. B  2009 , 113 , 6378w6396. 
+(22) Frisch, M. J.; Trucks, G. W.; Schlegel, H. B.;  Scuseria, G. E.; Robb, M. A.; Cheeseman, 
+J. R.; Scalmani, G.; Barone, V.; Mennucci, B.; Pete rsson, G. A.; Nakatsuji, H.; Caricato, 
+M.; Li, X.; Hratchian, H. P.; Izmaylov, A. F.; Bloi no, J.; Zheng, G.; Sonnenberg, J. L.; 
+Hada, M.; Ehara, M.; Toyota, K.; Fukuda, R.; Hasega wa, J.; Ishida, M.; Nakajima, T.; 
+Honda, Y.; Kitao, O.; Nakai, H.; Vreven, T.; Montgo mery, J. A.; Peralta, J. E.; Ogliaro, 
+F.; Bearpark, M.; Heyd, J. J.; Brothers, E.; Kudin,  K. N.; Staroverov, V. N.; Kobayashi, 
+R.; Normand, J.; Raghavachari, K.; Rendell, A.; Bur ant, J. C.; Iyengar, S. S.; Tomasi, J.; 
+Cossi, M.; Rega, N.; Millam, J. M.; Klene, M.; Knox , J. E.; Cross, J. B.; Bakken, V.; 
+Adamo, C.; Jaramillo, J.; Gomperts, R.; Stratmann, R. E.; Yazyev, O.; Austin, A. J.; 
+Cammi, R.; Pomelli, C.; Ochterski, J. W.; Martin, R . L.; Morokuma, K.; Zakrzewski, V. 
+G.; Voth, G. A.; Salvador, P.; Dannenberg, J. J.; D apprich, S.; Daniels, A. D.; Farkas; 
+Foresman, J. B.; Ortiz, J. V.; Cioslowski, J.; Fox,  D. J. In Gaussian 09, Revision D.01  
+Wallingford CT, 2009. 
+(23) Adler, T. B.; Knizia, G.; Werner, H.wJ. J. Chem. Phys . 2007 , 127 , 221106w221109.  
+(24) Werner, H.wJ.; Knowles, P. J.; Knizia, G.; Man by, F. R.; Schütz, M.; Celani, P.; Györffy, 
+W.; Kats, D.; Korona, T.; Lindh, R.; Mitrushenkov, A.; Rauhut, G.; Shamasundar, K. R.; 
+Adler, T. B.; Amos, R. D.; Bernhardsson, A.; Bernin g, A.; Cooper, D. L.; Deegan, M. J. 
+O.; Dobbyn, A. J.; Eckert, F.; Goll, E.; Hampel, C. ; Hesselmann, A.; Hetzer, G.; Hrenar, 
+T.; Jansen, G.; Köppl, C.; Liu, Y.; Lloyd, A. W.; M ata, R. A.; May, A. J.; McNicholas, S. 
+J.; Meyer, W.; Mura, M. E.; Nicklaß, A.; O'Neill, D . P.; Palmieri, P.; Peng, D.; Pflüger, Page 33 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 34 K.; Pitzer, R.; Reiher, M.; Shiozaki, T.; Stoll, H. ; Stone, A. J.; Tarroni, R.; Thorsteinsson, 
+T.; Wang, M., MOLPRO Version 2015.1, see http://www .molpro.net.  
+(25) Johnson, E. R.; Keinan, S.; MoriwSánchez, P.; ContreraswGarcía, J.; Cohen, A. J.; Yang, 
+W. J. Am. Chem. Soc.  2010 , 132 , 6498w6506.  
+(26) ContreraswGarcía, J.; Johnson, E. R.; Keinan, S.; Chaudret, R.; Piquemal, J.wP.; Beratan, 
+D. N.; Yang, W. J. Chem. Theory Comput.  2011 , 7, 625w632. 
+(27) Humphrey, W.; Dalke, A.; Schulten, K. J. Mol. Graphics  1996 , 14 , 33w38. 
+(28) Legault, C. Y.; 1.0.562 BETA ed.; Université d e Sherbrooke, 2012. 
+(29) Zhou, Q.; Li, Y. J. Am. Chem. Soc.  2015 , 137 , 10182w10189. 
+(30) (a) Kozuch, S.; Shaik, S. Acc. Chem. Res.  2011 , 44 , 101w110. (b) Liu, P.; Cheong, P. H.w
+Y.; Yu, Z.wX.; Wender, P. A.; Houk, K. N. Angew. Chem. Int. Ed. 2008,  47 , 3939. (c) Xu, 
+X.; Liu, P.; Lesser, A.; Sirois, L. E.; Wender, P. A.; Houk, K. N. J. Am. Chem. Soc. 2012,  
+134 , 11012. (d) Mustard, T. J. L.; Wender, P. A.; Cheo ng, P. H.wY. ACS Catal. 2015,  5, 
+175 
+(31) (a) Politzer, P.; Lane, P.; Concha, M.; Ma, Y. ; Murray, J. J. Mol. Model.  2007 , 13 , 305w
+311. (b) Bundhun, A.; Ramasami, P.; Murray, J.; Pol itzer, P. J. Mol. Model.  2013 , 19 , 
+2739w2746. 
+(32) (a) Kozuch, S.; Shaik, S. J. Am. Chem. Soc.  2006 , 128 , 3355w3365. (b) Uhe, A.; Kozuch, 
+S.; Shaik, S. J. Comput. Chem.  2011 , 32 , 978w985. 
+(33) (a) Martín Castro, A. M. Chem. Rev.  2004 , 104 , 2939w3002. (b) Majumdar, K. C.; Nandi, 
+R. K. Tetrahedron  2013 , 69 , 6921w6957. 
+(34) Kirsten, M.; Rehbein, J.; Hiersemann, M.; Stra ssner, T. J. Org. Chem.  2007 , 72 , 4001w
+4011. 
+(35) (a) Uyeda, C.; Jacobsen, E. N. J. Am. Chem. Soc.  2008 , 130 , 9228w9229. (b) Uyeda, C.; 
+Rötheli, A. R.; Jacobsen, E. N. Angew. Chem. Int. Ed.  2010 , 49 , 9753w9756. (c) Uyeda, 
+C.; Jacobsen, E. N. J. Am. Chem. Soc.  2011 , 133 , 5062w5075. 
+(36) Moran, J.; Gorelsky, S. I.; Dimitrijevic, E.; Lebrun, M.wE.; Bédard, A.wC.; Séguin, C.; 
+Beauchemin, A. M. J. Am. Chem. Soc.  2008 , 130 , 17893w17906. 
+(37) (a) Knizia, G.; Adler, T. B.; Werner, H.wJ. J. Chem. Phys . 2009 , 130 , 54104w54124. (b) 
+Kong, L.; Bischoff, F. A.; Valeev, E. F. Chem. Rev.  2012 , 112 , 75w107.  
+(38) (a) Truhlar, D. G. J. Comput. Chem. 1991,  12 , 266. (b) Ayala, P. Y.; Schlegel, H. B. J. 
+Chem. Phys. 1998,  108  (6), 2314. 
+(39) Lu, T.; Chen, F. J. Comput. Chem. 2012,  33  (5), 580. 
+(40) Hoffmann, R.; Schleyer, P. v. R.; Schaefer, H.  Angew. Chem. Int. Ed. 2008,  47 , 7164. 
+ Page 34 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 35  Table of Contents Graphic 
+ 
+ Page 35 of 35
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60

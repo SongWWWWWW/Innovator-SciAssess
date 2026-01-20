@@ -1,0 +1,609 @@
+Ring Substituents Mediate the Morphology of PBDTTPD-PCBM Bulk-
+Heterojunction Solar Cells
+Julien Warnan,†Abdulrahman El Labban,†Cle ́ment Cabanetos,†Eric T. Hoke,‡Pradeep Kumar Shukla,§,∥
+Chad Risko,§Jean-Luc Bre ́das,§Michael D. McGehee,‡and Pierre M. Beaujuge *,†
+†Physical Sciences and Engineering Division, King Abdullah University of Science and Technology (KAUST) Thuwal 23955-6900,
+Saudi Arabia
+‡Department of Materials Science and Engineering, Stanford University, Stanford, California 94305, United States
+§School of Chemistry and Biochemistry and Center for Organic Photonics and Electronics, Georgia Institute of Technology, Atlanta,
+Georgia 30332-0400, United States
+*SSupporting Information
+ABSTRACT: Among π-conjugated polymer donors for e ﬃcient bulk-
+heterojunction (BHJ) solar cell applications, poly(benzo[1,2- b:4,5-
+b′]dithiophene −thieno[3,4- c]pyrrole-4,6-dione) (PBDTTPD) poly-
+mers yield some of the highest open-circuit voltages (VOC, ca. 0.9 V)
+andﬁll-factors (FF, ca. 70%) in conventional (single-cell) BHJ devices
+with PCBM acceptors. In PBDTTPD, side chains of varying size andbranching a ﬀect polymer self-assembly, nanostructural order, and
+impact material performance. However, the role of the polymer side-chain pattern in the intimate mixing between polymer donors andPCBM acceptors, and on the development of the BHJ morphology isin general less understood. In this contribution, we show that ring substituents such as furan (F), thiophene (T) and selenophene
+(S)incorporated into the side chains of PBDTTPD polymers can induce signi ﬁcant and, of importance, very di ﬀerent
+morphological e ﬀects in BHJs with PCBM. A combination of experimental and theoretical (via density functional theory)
+characterizations sheds light on how varying the heteroatom of the ring substituents impacts (i) the preferred side-chainconﬁgurations and (ii) the ionization, electronic, and optical properties of the PBDTTPD polymers. In parallel, we ﬁnd that the
+PBDT(X)TPD analogs (with X= F, T, or S) span a broad range of power conversion e ﬃciencies (PCEs, 3 −6.5%) in optimized
+devices with improved thin- ﬁlm morphologies via the use of 1,8-diiodooctane (DIO), and discuss that persistent morphological
+impediments at the nanoscale can be at the origin of the spread in PCE across optimized PBDT(X)TPD-based devices. Withtheir high V
+OC∼1 V, PBDT(X)TPD polymers are promising candidates for use in the high-band gap cell of tandem solar cells.
+■INTRODUCTION
+While providing the solubility required to process π-conjugated
+polymers from solution, side-chain substituents play adetermining role in polymer self-assembly (e.g., theirpropensity to form ordered domains) in thin- ﬁlms and can
+aﬀect the resulting material electronic and optical properties.
+1−4
+In bulk-heterojunction (BHJ) thin- ﬁlm solar cells with fullerene
+acceptors,5the side-chain pattern of the polymer donor can also
+impact (i) the formation of oriented π-aggregates and (ii) the
+correlation lengths for π−πand lamellar stacking across
+ordered domains, which are two parameters thought tocorrelate with BHJ device performance.
+6−11In particular, in
+previous work, we have shown that varying the size andbranching of alkyl substituents appended to the π-conjugated
+main chain may a ﬀect the degree of structural order across the
+BHJ
+12and can in ﬂuence polymer crystallite orientation,10
+implying a preferential backbone orientation relative to the
+device substrates. On the other hand, the role played by the
+polymer side-chain pattern in the intimate mixing betweenpolymer donors and fullerene acceptors is less clear.In blends of polymer donors and fullerene acceptors, such as
+phenyl-C61/C71-butyric acid methyl ester (PCBM), e ﬃcient
+BHJs rely on the formation of cocontinuous donor and
+acceptor domains and less-ordered mixed phases.
+1,13−15While
+an accurate BHJ model remains a matter of debate,16−19it is
+often argued that the length scale of phase separation betweenpolymer-rich and PCBM-rich domains should be within range
+of the exciton di ﬀusion length pertaining to the BHJ
+components (i.e., 5 −20 nm). It is worth noting, however,
+that signi ﬁcant degrees of intermixing within the domains can
+promote e ﬃcient exciton separation despite seemingly large
+length scales of phase separation. In contrast, in systems with
+relatively coarse phase-segregated morphologies and low
+degrees of intermixing within domains, reduced devicephotocurrents may result from incomplete exciton di ﬀusion
+to the donor −acceptor interfaces and high yields of exciton
+Received: January 16, 2014
+Revised: February 26, 2014
+Published: February 27, 2014Article
+pubs.acs.org/cm
+© 2014 American Chemical Society 2299 dx.doi.org/10.1021/cm500172w |Chem. Mater. 2014, 26, 2299 −2306
+decay within the donor- and acceptor-rich phases. Thus, a
+signiﬁcant body of work has emphasized the use of processing
+additives to mitigate the thin- ﬁlm morphology in BHJ solar
+cells.6,20−28For example, small-molecule additives such as 1-
+chloronaphthalene (CN) and 1,8-diiodooctane (DIO) havepreviously been shown to help optimize the blend morphologyin BHJs with PCBM,
+21,22,28sometimes increasing the device
+photocurrent by several fold and leading to considerableimprovements in power conversion e ﬃciency (PCE).22,23
+Recent work has shown that the presence of small molecule
+additives in the blend solutions promotes the formation ofordered polymer aggregates that serve as templates for polymercrystallization, favoring the development of a ﬁne nanoscale
+network by limiting the long-range di ﬀusion of PCBM across
+the BHJ in the early stage of ﬁlm formation.
+29
+The side-chain substituents appended to the conjugated
+polymer backbone to promote solubility can have a profoundeﬀect on polymer self-assembly, and, in turn, are expected to
+aﬀect the development of the BHJ morphology. For example, in
+earlier work, we showed that polymers with distinct side-chainsubstituents (linear vs branched) can respond di ﬀerently to the
+presence of processing additives in blend solutions.
+12In
+particular, for devices cast from poly(benzo[1,2- b:4,5-b′]-
+dithiophene −thieno[3,4- c]pyrrole-4,6-dione) (PBDTTPD)
+polymers with branched-substituted TPD units and PCBM,the use of DIO in the blend solutions yields characteristicphotocurrent improvements, whereas PBDTTPD systems withlinear-substituted TPD moieties yield comparably high PCEs insolar cells cast from blends prepared with and without DIO,suggesting morphological e ﬀects induced by the structure of the
+TPD substituent in BHJs with PCBM.
+12In this report, we show
+that the incorporation of various ring substituents, spanningfuran (F), thiophene (T) and selenophene (S), into the sidechains of PBDTTPD polymers (Chart 1) can induce signi ﬁcant
+morphological e ﬀects in BHJs with PCBM. BHJ devices cast
+from blends containing DIO show improved thin- ﬁlm
+morphologies, increased photocurrents and drastically im-proved PCEs, yet the three PBDT(X)TPD polymer analogs(with X= F, T or S) span a broad range of PCEs (max.: 3%,
+6.5%, and 4.7%) in optimized devices. Our results suggest thatthe choice of the ring substituents can have signi ﬁcant
+implications in the intimate mixing between polymer donorsand fullerene acceptors and may also a ﬀect polymer perform-
+ance in optimized BHJ solar cells with “adequate ”thin-ﬁlm
+morphologies.
+■RESULTS AND DISCUSSION
+Design and Synthesis. Recent work has emphasized the
+relevance of thiophene-substituted benzo[1,2- b:4,5- b′]-dithiophene (BDT(T)) as a synthon in the preparation of
+polymer donors that yield high V OC∼1 V in BHJ solar cells
+with PCBM.30In developing BDT(X) analogs, the substitution
+with various ring-substituents can in ﬂuence the aromaticity of
+BDT and, thus, ﬁne-tune the electronics of the synthon as the
+nature of the heterocycle, and in particular, the size andelectronegativity of the heteroatom, may a ﬀect the coplanarity
+of the building block. For example, in systems with largertorsion angles between ring-substituents and the main unit, theheterocycle may contribute less to the electronic properties ofthe synthon. The larger torsion angles may also induce moresolubility to the resulting polymer by moderating polymerbackbone-to-backbone interactions.
+Here, ring-substituted BDT(X) (with X= F, T or S) units
+were synthesized by addition of lithiated 2-(2-ethylhexyl)aryl
+on benzo[1,2-b:4,5-b ’]dithiophene-4,8-dione in THF. The
+trimethyltin moieties were installed by deprotonation with n-
+BuLi at −78°C and subsequent quenching of the lithiated
+intermediate with trimethyltin chloride (SnMe
+3Cl) (see
+Scheme 1). Synthetic details and characterization data are
+provided in the Supporting Information (SI). Similar protocols
+have been used in recent studies for the synthesis of variousBDT(X) units.30−37The thieno[3,4- c]pyrrole-4,6-dione (TPD)
+units were synthesized in three steps according to ourpreviously reported methods (see SI). The PBDT(X)TPDpolymers (Scheme 2) were synthesized by a microwave-assistedChart 1. Molecular Structures of PBDTTPD and the Ring-Substituted PBDT(X)TPD Derivatives (with X=F ,T ,o rS )
+Scheme 1. Synthesis of BDT(X) Motifs
+Scheme 2. Synthesis of the PBDT(X)TPD(R 1/R2)
+Derivatives (with X= F, T or S) with Branched 2-Ethyhexyl
+(2EH) Side Chains on the BDT(X) Motifs and Linear OctylSide Chains (C8) on TPD
+Chemistry of Materials Article
+dx.doi.org/10.1021/cm500172w |Chem. Mater. 2014, 26, 2299 −2306 2300
+approach (150 °C for 1 h (ca. 190 W); see details in SI) in
+order to control polymer growth and molecular weight (MW),while minimizing reaction times and were puri ﬁed using
+established methods.10,12The size exclusion chromatography
+(SEC)-estimated polymer molecular weights and the thermog-ravimetric analyses (TGA) of the polymers are provided in theSI (Table S1, and Figure S2).
+Prior to considering the in ﬂuence of the heterocycle
+substitution on the ionization, electronic, and optical propertiesof the PBDT(X)TPD polymers, it is of importance tounderstand how the heteroatom substitution impacts thegeometry of the BDT(X) synthon. We therefore carried outa series of density functional theory (DFT) calculations withthe hybrid B3LYP functional
+38−40and the 6-31G(d,p) basis set
+to evaluate the BDT(X) synthons. We note that the alkyl side
+chains were modeled as methyl groups to reduce the
+computational cost; the structure and nature of such sidechains, while important to polymer packing in the solid state,tend to have minimal in ﬂuence on the electronic and optical
+properties of isolated, conjugated backbones.
+41−45All calcu-
+lations were performed with the Gaussian 09 (Revision B.01)software suite.46
+Torsion potential energy surfaces (PES) for twisting the
+heterocyclic ring in the BDT(F), BDT(T), and BDT(S)synthons are provided in Figure 1; all geometric parameters
+were allowed to relax except for the ﬁxed torsion angles
+between the benzodithiophene and adjoining heterocyclic ring,which were taken here to be identical for the two rings. Wenote that while self-interaction errors in DFT can lead tooveremphasis both of the structural planarity of the moleculeand torsion barrier heights,
+47−53the B3LYP functional was used
+for the evaluation of the PES to maintain consistency with thecalculations of larger oligomers that follow. Each PES ischaracterized by two minima; the fully planar con ﬁgurations
+(syn-/0°and anti-/180 °,d eﬁned in Figure 1, with synhaving
+the largest degree of chalcogen −chalcogen interactions) are
+energetically unstable. For BDT(F), the minima are found attorsion angles of 33 °and 150 °, whereas the BDT(T) and
+BDT(S) structures are more twisted (minima at 56 °and
+≈125°). The global minimum in each structure has the
+heterocyclic ring in the anti-conﬁguration.So why do these one-atom substitutions in the ring
+substituents lead to such large deviations in the preferredorientations? To understand the di ﬀerences in optimal torsion
+angles, we examined individual geometric parameters of the
+heterocyclic rings (see SI Table S2). We observe a correlation
+between the heteroatom size and the relative torsion of theheterocyclic ring with respect to the BDT unit. With increasingheteroatom size (O < S < Se), the angle formed betweenheteroatom and the adjoining carbon atoms becomes moreacute (108 °[O] > 92 °[S] > 88 °[Se]) and the carbon −
+heteroatom bond length increases; these results are consistent
+with the geometries of isolated furan, thiophene, andselenophene rings determined via gas-phase microwave spec-troscopy
+54−58and previous wave function, correlated wave
+function, and DFT theoretical studies.59−65The more acute
+angles and longer bond lengths in the S- and Se-substitutedrings, in turn, induce an elongation of the heterocyclic ring (as
+deﬁned by the distance between the heteroatom and the
+midpoint of the bond de ﬁned by carbon atoms 3 and 4, see SI
+Table S2), 2.11 Å [O] < 2.47 Å [S] < 2.57 Å [Se]. Therefore,to reduce steric interactions with the BDT unit, the moreelongated thiophene- and selenophene-substituted systemstwist to a greater extent than the more compact furan structure.The di ﬀerences in the torsion angle, while at ﬁrst sight modest,
+play an important role in the intrinsic polymer ionization and
+optical properties since it is generally considered that somesigniﬁcant degree of conjugation is maintained up to torsion
+angles of about 40 °.
+66
+Optical Absorption and Ionization Energies. The
+optical absorption spectra of the three PBDT(X)TPD(2EH/C8) polymers are shown in Figure 2a −c, and Figure 2d
+provides the ionization potentials (IP) of the polymersmeasured by photoelectron spectroscopy in air (PESA).
+It should be noted that the IP of PBD(F)TPD, 5.21 eV, is
+slightly smaller than that of its PBDT(T)TPD and PBDT(S)-TPD counterparts, 5.29 eV. The slightly higher PESA-estimatedIP for PBDT(F)TPD could arise from the distinct orbital
+Figure 1. Potential energy surfaces for twisting the heterocyclic ring of
+the BDT(X) ( X= F, T, or S) moieties with respect to BDT as
+determined at the B3LYP/6-31G(d,p) level of theory.
+Figure 2. Superimposed UV −vis optical absorption spectra (solution
+and ﬁl m )o f( a )P B D T ( F ) T P D ,( b )P B D T ( T ) T P D ,a n d( c )
+PBDT(S)TPD. (d) PESA-estimated ionization potentials (IP, circles)
+and optical band gap ( Eopt, triangles) estimated from the onset of the
+UV−vis absorption spectra ( ﬁlms) for the three PBDT(X)TPD
+polymer analogs.Chemistry of Materials Article
+dx.doi.org/10.1021/cm500172w |Chem. Mater. 2014, 26, 2299 −2306 2301
+overlap and electron-donating contribution of the furan
+substituents to BDT ( vide infra ).
+Considering optical gaps estimated from the onsets of the
+thin-ﬁlm absorptions (Figure 2d), PBDT(F)TPD is found to be
+a lower-optical-gap material: 1.78 eV vs 1.88 and 1.85 eV,
+respectively, for PBDT(T)TPD and PBDT(S)TPD. It is worth
+noting that the vibronic structure of the spectral absorptions of
+the PBDT(T)TPD and PBDT(S)TPD systems is more
+resolved, involving a pronounced π−π*transition peak at ca.
+620 nm (2 eV). Importantly, considering all three polymer
+analogs, minimal spectral shifts can be observed on comparing
+solution and thin- ﬁlm absorptions, and neither the solution nor
+the thin- ﬁlm spectra show evidence of polymer aggregation.
+This weak propensity of PBDT(X)TPD polymers to formaggregates was con ﬁrmed in a set of UV −vis absorption
+experiments at variable temperatures (SI Figure S3a −c). In
+contrast with the model polymer PBDTTPD(2EH/C8), for
+which a clear onset of aggregation can be observed at longer
+wavelengths by temperature-dependent UV −vis spectrosco-
+py,67,68none of the PBDT(X)TPD showed similar behavior,
+implying that the polymers are well dissolved in solution, and
+that the ﬁlm-forming process with PBDT(X)TPDs is not
+governed by polymer aggregation.
+To further our understanding of the di ﬀerences in intrinsic
+polymer properties, DFT and time-dependent DFT (TDDFT)
+calculations at the B3LYP/6-31G(d,p) level were carried out
+for a series of BDT(X)TPD tetramers; such oligomer lengthshave been shown to produce good models to address the
+electronic and optical properties of PBDTTPD polymers.41We
+note that the donor −acceptor con ﬁgurations of the BDTTPD
+motif were constructed such that fused thiophene segments of
+the BDT and TPD units were in the syn-conﬁguration, the most
+energetically stable form as shown by Jackson and co-workers.53
+Vertical and adiabatic ionization potentials, HOMO andLUMO energies, and the S
+0→S1vertical transition energies
+(Evert), oscillator strengths ( f), and main electronic con ﬁg-
+urations are presented in Table 1.
+Yuan and co-workers30recently showed that the HOMO
+energies of BDT(T)TPD motifs with varying alkyl side chains
+had little-to-no in ﬂuence on the HOMO energy (the HOMO
+energies fell within a range of 0.04 eV with changing the alkylchain). A di ﬀerent outcome emerges upon heteroatom
+substitution in the BDT(X) unit. For the tetramers, theadiabatic ionization potentials (and HOMO energies) fallwithin a somewhat broader energetic range of 0.15 eV, ingeneral agreement with the PESA measurements of the solid-state ionization potentials ( Figure 2d). Importantly, the
+ionization potentials (and HOMO energies) for BDT(T)TPDand BDT(S)TPD are quite similar, while those for BDT(F)-TPD are smaller. These di ﬀerences can be attributed to the less
+twisted con ﬁguration (33 °) of the furan ring in the BDT(F)
+moiety, which, as Figure 3 shows, allows for greater
+delocalization of the HOMO into the furan ring of the
+BDT(F)TPD oligomers. In comparison, the more twistedstructures ( ≈55°) found in BDT(T) and BDT(S) lead to very
+little HOMO delocalization into the thiophene and seleno-phene rings of the BDT(T)TPD and BDT(S)TPD oligomers.Interestingly, the heterocyclic rings induce almost no change tothe LUMOs, which are equally distributed among the backbonedonor and acceptor units (SI Figure S6) and there is nodiﬀerence in the LUMO energies.
+The characteristics of frontier molecular orbitals provide
+further explanation for the smaller optical gap of PBDT(F)-TPD compared to PBDT(T)TPD and PBDT(S)TPD. TheTDDFT (B3LYP/6-31G(d,p)) results for the S
+0→S1vertical
+transition energies (Evert) (Table 1) stand in good agreement
+with the experimental absorption results (i.e., the absorptiononset of PBDT(F)TPD is red-shifted with respect to
+PBDT(T)TPD and PBDT(S)TPD, see Figure 2a). Notably,
+the S
+0→S1vertical excitations are mainly HOMO →LUMO
+electronic transitions (83 −88%). Hence, the more delocalized
+HOMO (onto the furan ring) in PBDT(F)TPD induces asmaller HOMO energy, smaller HOMO −LUMO gap (HL
+gap),
+and smaller S 0→S1transition energy vs PBDT(T)TPD and
+PBDT(S)TPD. Overall, while swapping furan for thiopheneTable 1. HOMO and LUMO Energies, HOMO −LUMO
+gaps (HL gap), Adiabatic Ionization Potentials (AIP), the S 0
+→S1Vertical Transition Energies ( Evert), Oscillator
+Strengths ( f) (in Arbitrary Units), and Electronic
+Conﬁgurations for the Tetramers of PBDT(F)TPD,
+PBDT(T)TPD and PBDT(S)TPDa
+tetramer
+properties PBDT(F)BDT PBDT(T)BDT PBDT(S)BDT
+HOMO −4.85 −5.01 −4.98
+LUMO −2.76 −2.76 −2.76
+HL gap 2.09 2.25 2.22
+AIP 5.39 (5.21) 5.54 (5.29) 5.51 (5.29)S
+0→S1Transition:
+Evert 1.81 (1.78) 1.95 (1.88) 1.92 (1.85)
+f 2.30 3.29 3.15
+Electronic Con ﬁguration:
+HOMO→LUMO 83% 88% 88%
+aThe experimental ionization potentials and onsets of absorption are
+provided in parentheses. All energies are expressed in eV.
+Figure 3. Representations of the BDT(X)TPD tetramer HOMOs as
+obtained at the B3LYP/6-31G(d,p) level of theory.Chemistry of Materials Article
+dx.doi.org/10.1021/cm500172w |Chem. Mater. 2014, 26, 2299 −2306 2302
+and selenophene in the side chain pattern of PBDTTPD
+polymers may at ﬁrst seem relatively innocuous, the greater
+torsion of the heterocyclic ring with respect to the BDT unitinduced by the larger S and Se heteroatoms does a ﬀect the
+ionization, electronic, and optical properties of the polymers.
+Device Testing and Characterization. Thin- ﬁlm BHJ
+solar cells with the standard con ﬁguration ITO/PEDOT:PSS/
+PBDT(X)TPD:PC
+71BM/Ca/Al were fabricated and tested
+under AM1.5G solar illumination (100 mW/cm2). The cells
+with optimized PBDT(X)TPD:PC71BM blend ratios (1:1, wt/
+wt) were cast from chloroform (CF); similar device fabricationand optimization procedures were used for all of thePBDT(X)TPD derivatives (see SI).
+As shown in Table 2, “as-cast ”solar cells fabricated from
+PBDT(F)TPD, PBDT(T)TPD, and PBDT(S)TPD achieved
+low PCEs of only ca.1.3% (max.: 1.5%), 1.4% (max.: 1.5%),
+and 1.1% (max.: 1.2%), respectively. These devices combinerelatively modest ﬁll-factors (FF) in the 39 −51% range, and
+comparably low short-circuit currents ( J
+SC) of less than 4 mA/
+cm2. Meanwhile, the devices cast from PBDT(T)TPD and
+from PBDT(S)TPD achieve high VOCvalues of 1 V, while a
+slightly lower VOC(0.9 V) is obtained for PBDT(F)TPD, likely
+due to the slightly higher PESA-estimated IP for this polymer(Figure 2d). The current density −voltage ( J−V) curves of the
+optimized PBDT(X)TPD-based devices, and the externalquantum e ﬃciency (EQE) spectra of optimized devices of
+the three polymer analogs are shown in Figure 4a and b. TheEQE responses for the three polymer donors are comparablylow in the range 350 −650 nm, falling within 12 −22%; an
+observation in agreement with the low device J
+SCvalues
+obtained with the PBDT(X)TPD analogs (<4 mA/cm2). The
+EQE response of PBDT(F)TPD extends beyond that of itsBDT(T) and BDT(S) counterparts by ca.30 nm, which is
+consistent with the distinct polymer absorption onsets (Figure1b), but remains under 15% on average across the visiblespectrum. The low EQE of the “as-cast ”devices could arise
+from morphological e ﬀects ( vide infra ). Estimated from the
+space charge limited current (SCLC) model, the hole mobilities
+of PBDT(F)TPD, PBDT(T)TPD, and PBDT(S)TPD 1.9×
+10
+−4cm2V−1s−1(see SI, Figure S8a), 4.7 ×10−4cm2V−1s−1
+(Figure S8b), and 2.4 ×10−4cm2V−1s−1(Figure S8c),
+respectively are on the same order of magnitude as those
+measured in previous work for their high-performingPBDTTPD(2EH/C8) counterpart: 1.9 ×10
+−4cm2V−1s−1.19
+Thus, other parameters must be at play to explain the low JSCand FF values in “as-cast ”BHJ solar cells with PBDT(X)TPD
+polymers.
+The BHJ morphologies of optimized devices of PBDT(F)-
+TPD, PBDT(T)TPD, and PBDT(S)TPD were examined bybright- ﬁeld transmission electron microscopy (TEM) (see
+details in SI) analyses shown in Figure 5a −c. Here, all the
+three BHJ thin ﬁlms show a marked degree of phase separation,
+yet on di ﬀerent length scales: ∼75 nm (avg.) in PBDT(S)-
+TPD:PC
+71BM,∼100 nm (avg.) in PBDT(T)TPD:PC 71BM,
+and in the 150 −350 nm range in PBDT(F)TPD:PC 71BM
+blend ﬁlms (see higher-magni ﬁcation TEM images in SI, Figure
+S10a−c). In bright- ﬁeld TEM, the darker areas are attributed to
+the PCBM-rich regions, here interconnected via a network ofpolymer-rich boundaries. The coarsely phase-separated mor-phology in the “as-cast ”blend ﬁlms is likely to limit the
+eﬃciency of exciton di ﬀusion to the polymer-PCBM interfaces,
+in turn yielding low device photocurrents and poor BHJ solarcell e ﬃciencies. These morphologies contrast with the ﬁbrilar
+networks achieved in e ﬃcient BHJ devices cast from the model
+polymer PBDTTPD(2EH/C8), which have been shown to be
+produced from polymer aggregation in solution, preventing the
+growth of large fullerene domains on going from solution tothinﬁlms.
+67
+Considering that small-molecule processing additives (e.g.,
+CN, DIO) in polymer:PCBM blend solutions can help mitigatethe thin- ﬁlm morphology in BHJ solar cells,6,20−25,28devices
+were also fabricated from blend solutions containing optimumTable 2. PV Performance of the PBDT(X)TPD Derivativesin Standard BHJ Devices with PC
+71BMa,b
+PBDT(X)TPD DIOJSC
+[mA/cm2]VOC
+[V] FFavg.
+PCE
+[%]max.
+PCE
+[%]
+PBDT(F)TPD 3.3 0.90 0.51 1.3 1.5
+3%c7.8 0.90 0.42 2.7 3.0
+PBDT(T)TPD 3.5 1.0 0.44 1.4 1.5
+3%c11.1 1.0 0.58 6.1 6.5
+PBDT(S)TPD 3.1 1.0 0.39 1.1 1.2
+3%c8.7 0.98 0.48 4.3 4.7
+aOptimized devices with a polymer:PC71BM ratio of 1:1 (w/w). All
+devices were solution-cast from chloroform (CF).bAdditional device
+statistics, including variances, are provided in the SI (Figure S7).
+cDevices prepared from blends containing 3% (v/v) of the processing
+additive 1,8-diiodioctane (DIO).
+Figure 4. (a) Characteristic J−Vcurves of optimized BHJ solar cells
+fabricated from the PBDT(X)TPD derivatives under AM1.5G; castfrom CF, no DIO additive (empty symbols), and with 3% DIO (v/v)
+(full symbols). Additional device statistics, including variances, are
+provided in the SI (Figure S7). (b) Superimposed EQE spectra of theoptimized BHJ devices; no DIO additive (empty symbols), and with
+3% DIO (v/v) (full symbols). Integrated EQEs are in agreement with
+theJ
+SCvalues reported in Table 2 ( ±0.2 mA cm−2).Chemistry of Materials Article
+dx.doi.org/10.1021/cm500172w |Chem. Mater. 2014, 26, 2299 −2306 2303
+concentrations of DIO additive (3%, v/v), and the results are
+summarized in Table 2. As illustrated in Figure 4a, PBDT(X)-TPD devices cast from blends containing DIO achieved a 2 −3
+fold increase in photocurrent, reaching J
+SCvalues of 7.8 mA/
+cm2, 8.7 mA/cm2, and 11.1 mA/cm2with PBDT(F)TPD,
+PBDT(S)TPD, and PBDT(T)TPD, respectively. While theV
+OCof the PBDT(S)TPD- and PBDT(T)TPD-based devices is
+nearly unchanged ( ∼1 V), the signi ﬁcant increase in FFs
+(PBDT(S)TPD: +8%. PBDT(T)TPD: +14%) in devices castfrom DIO-containing blends is a major contributor to improvedPCEs (see Table 2). Thus, optimized BHJ solar cells made withPBDT(S)TPD and PBDT(T)TPD reach PCEs of 4.7% (avg.:4.3%) and 6.5% (avg.: 6.1%), representing a ca.4-fold increase
+in PCE relative to the “as-cast ”BHJ devices. The J−Vcurves of
+the PBDT(X)TPD-based devices optimized with 3% DIO, andthe EQE spectra of these optimized devices are superimposedin Figure 4, panels a and b, respectively. Here, the EQEresponses for the three polymer donors are very distinct in
+magnitude throughout the range 350 −650 nm: ∼40%,∼55%
+and∼65% on average for PBDT(F)TPD, PBDT(S)TPD, and
+PBDT(T)TPD, respectively; this observation is in agreementwith the higher device J
+SCvalues obtained with the PBDT(X)-
+TPD analogs (>7.5 mA/cm2). Consistent with the trend
+apparent from the EQE data, the internal quantum e ﬃciency
+(IQE) plots superimposed in SI Figure S11 con ﬁrm the greaterphoton-to-current conversion e ﬃciency of the PBDT(T)TPD
+and PBDT(S)TPD polymers, compared to that of PBDT(F)-TPD: ∼76%,∼72% vs ∼50% on average, respectively. Here
+again, morphological e ﬀects hindering charge separation and
+favoring carrier recombination could explain the low EQE/IQEof the PBDT(F)TPD devices.
+As shown in Figure 5d −f, in examining the thin- ﬁlm
+morphologies of the solar cells cast from the PBDT(X)TPDanalogs in blends with PC
+71BM and DIO (3%), the relatively
+coarse networks of polymer- and PCBM-rich domains visible
+earlier in the BHJ thin ﬁlms are no longer apparent. In contrast,
+much ﬁner patterns can be observed for all three BHJ thin ﬁlms
+(see higher-magni ﬁcation TEM images in SI, Figure S10d −f),
+suggesting more intimately mixed polymer:PC 71BM blend
+morphologies. Such improvements in BHJ morphology areconsistent with the 2 −3 fold increase in device photocurrent
+achieved with the PBDT(X)TPD analogs (Table 2, Figure 4).
+It is also worth noting that no correlation can be made betweenthe low IQE of the optimized PBDT(F)TPD devices and theblend morphology with PC
+71BM (seemingly favorable).
+Turning to an examination of the propensity of the polymers
+to self-assemble in thin ﬁlms, the texture of the BHJs cast with
+DIO (3%) was inspected in a set of grazing incidence X-rayscattering (GIXS) experiments (see SI, Figure S12), and found
+to be somewhat comparable across the three PBDT(X)TPD-
+based thin ﬁlms. In general, the GIXS patterns show a faint
+partial arc at q≈1.7 Å
+−1, with more apparent scattering
+intensity in the out-of-plane direction ( qxy≈0), suggesting a
+modest degree of π−aggregation ( π−πspacing: ca.3.7 Å) with
+π−conjugated backbones adopting a preferential “face-on ”
+orientation relative to the substrate. The weak propensity of the
+polymers to form π-aggregates in solutions (SI Figure S3a −c)
+and thin ﬁlms (Figure 2) was discussed earlier.
+While the optimized BHJ morphologies imaged by TEM
+across the PBDT(X)TPD devices can be seen as comparable atthis level of characterization, the presence of poorly connectedsmall-sized domains and aggregate trap states in the PBDT-
+(F)TPD-based BHJ thin ﬁlms could also be responsible for the
+low EQE/IQE of the optimized PBDT(F)TPD devices. Thesemorphological features are di ﬃcult to observe via direct
+imaging techniques, but can be inferred from reverse bias
+analyses and SCL carrier transport measurements across the
+BHJs. In Figure 6, the photocurrent ( J
+photo) is plotted as a
+Figure 5. Bright- ﬁeld TEM images of the thin- ﬁlm morphologies in
+optimized BHJs of (a) PBDT(S)TPD, no DIO additive; (b)
+PBDT(T)TPD, no DIO; (c) PBDT(F)TPD; no DIO; (d) PBDT-
+(S)TPD, 3% DIO (v/v); (e) PBDT(T)TPD, 3% DIO (v/v); (f)
+PBDT(F)TPD; 3% DIO (v/v). Dark areas: PCBM-rich domains.Clear areas: polymer-rich domains.
+Figure 6. Photocurrent ( Jphoto) versus e ﬀective applied voltage ( V0−
+Vapp) for optimized BHJ devices of PBDT(F)TPD, PBDT(T)TPD
+and PBDT(S)TPD with PC71BM (Note: the PBDT(F)TPD-based
+devices break down at biases >8 V).Chemistry of Materials Article
+dx.doi.org/10.1021/cm500172w |Chem. Mater. 2014, 26, 2299 −2306 2304
+function of the e ﬀective applied voltage ( Veff); with Jphoto =
+Jlight−Jdark, where JlightandJdarkare the device current densities
+under illumination and in the dark, respectively, and with Veff=
+V0−Vapp, where V0and Vappare the compensation voltage
+(voltage at Jphoto= 0) and the applied bias, respectively. As the
+reverse voltage sweep is applied to the optimized PBDT(X)-TPD devices, J
+photolevels o ﬀrelatively quickly at ca. Veff=2V
+in the PBDT(T)TPD-based BHJ, whereas Jphotodoes not seem
+to saturate before ca. Veff= 6 V in the PBDT(S)TPD and
+PBDT(F)TPD devices (the latter is shown to break down pastca.V
+eff= 7 V). Meanwhile, PBDT(T)TPD-based BHJs yield
+greater Jphoto values across the voltage range swept and, as
+expected, a higher JSCin the operating voltage range of the
+device. These results indicate that carriers can be moreeﬃciently separated and extracted in PBDT(T)TPD devices,
+and suggest that optimized PBDT(F)TPD-based BHJs remain
+hindered by morphological e ﬀects. It is also worth noting that
+the hole mobilities of the PBDT(T)TPD-based BHJs extractedfrom the SCLC model are approximately twice as high as thoseof the PBDT(F)TPD devices: 4.9 ×10
+−5cm2V−1s−1vs 2.3 ×
+10−5cm2V−1s−1, respectively (see SI, Figure S9). The extent
+and composition of the mixed polymer-fullerene phase inPBDT(X)TPD-based BHJs can be considered as a morpho-logical e ﬀect,
+19and may also a ﬀect the JSCand FF values of the
+PBDT(X)TPD optimized devices, however these detailedanalyses are beyond the scope of this study.
+■CONCLUSIONS
+In summary, we have shown that the incorporation of ringsubstituents such as furan (F), thiophene (T), and selenophene(S) into the side chains of PBDTTPD polymers can inducesubstantial morphological e ﬀects in BHJs with PCBM. On this
+basis, ring substitutions can be an approach to mediating theintimate mixing between polymer donors and fullereneacceptors, and our empirical results emphasize the key role ofthe polymer side-chain pattern on the development of BHJmorphologies. In parallel, we ﬁnd that the PBDT(X)TPD
+polymer analogs span a broad range of PCEs (3 −6.5%) in
+optimized solar cells with improved thin- ﬁlm morphologies
+through the use of the small-molecule processing additive DIO.These results suggest that the ring substitutions may also a ﬀect
+polymer performance in the BHJ solar cells with seemingly“adequate ”morphologies, and that this parameter should be
+taken into account in selecting the proper ring substituents infuture polymer design. With their high V
+OC∼1 V, PBDT(X)-
+TPD polymers are promising candidates for use in the high-band gap cell of tandem solar cells.
+■ASSOCIATED CONTENT
+*SSupporting Information
+Synthetic details, monomer and polymer characterizations,
+TGA, T-dependent UV −vis absorption, supplementary the-
+oretical analyses, device fabrication protocols and statistics,SCLC mobility plots, higher-magni ﬁcation TEM images, IQE
+data, and GIXS patterns. This material is available free of chargevia the Internet at http://pubs.acs.org/.
+■AUTHOR INFORMATION
+Corresponding Author
+*E-mail: pierre.beaujuge@kaust.edu.sa.
+Notes
+The authors declare no competing ﬁnancial interest.∥Author Status P.K.S. is on leave from Department of Physics,
+Assam University, Silchar 788011, India■ACKNOWLEDGMENTS
+The authors acknowledge ﬁnancial support under Baseline
+Research Funding from King Abdullah University of Scienceand Technology (KAUST). E.H., C.R., J.L.B., and M.D.M.c.G.acknowledge ﬁnancial support by the Center for Advanced
+Molecular Photovoltaics (CAMP) (Award KUS-C1-015-21)
+made possible by KAUST. The authors thank KAUSTAnalytical Core Laboratories for mass spectrometry, SECmeasurements and elemental analyses, and Sandra Seywald(MPIPMainz, Germany) for additional SEC measurements.
+The authors thank the Advanced Imaging and CharacterizationLaboratories at KAUST for technical support. Portions of thisresearch were carried out at the Stanford SynchrotronRadiation Lightsource user facility, operated by StanfordUniversity on behalf of the U.S. Department of Energy, O ﬃce
+of Basic Energy Sciences. P.K.S. is grateful to the UniversityGrants Commission, New Delhi, India for a research fellowship.
+■REFERENCES
+(1) Beaujuge, P. M.; Fre ́chet, J. M. J. J. Am. Chem. Soc. 2011 ,133,
+20009−20029.
+(2) Zhou, H.; Yang, L.; You, W. Macromolecules 2012 ,45, 607−632.
+(3) Mei, J.; Bao, Z. Chem. Mater. 2013 ,26, 604−615.
+(4) Lei, T.; Wang, J.-Y.; Pei, J. Chem. Mater. 2013 ,26, 594−603.
+(5) Darling, S. B.; You, F. RSC Adv. 2013 ,3, 17633 −17648.
+(6) Rogers, J. T.; Schmidt, K.; Toney, M. F.; Kramer, E. J.; Bazan, G.
+C.Adv. Mater. 2011 ,23, 2284 −2288.
+(7) Yiu, A. T.; Beaujuge, P. M.; Lee, O. P.; Woo, C. H.; Toney, M. F.;
+Fre ́chet, J. M. J. J. Am. Chem. Soc. 2011 ,134, 2180 −2185.
+(8) Chen, W.; Nikiforov, M. P.; Darling, S. B. Energy Environ. Sci.
+2012 ,5, 8045 −8074.
+(9) Rivnay, J.; Mannsfeld, S. C. B.; Miller, C. E.; Salleo, A.; Toney, M.
+F.Chem. Rev. 2012 ,112, 5488 −5519.
+(10) Cabanetos, C.; El Labban, A.; Bartelt, J. A.; Douglas, J. D.;
+Mateker, W. R.; Fre ́chet, J. M. J.; McGehee, M. D.; Beaujuge, P. M. J.
+Am. Chem. Soc. 2013 ,135, 4656 −4659.
+(11) Vandewal, K.; Himmelberger, S.; Salleo, A. Macromolecules
+2013 ,46, 6379 −6387.
+(12) Piliego, C.; Holcombe, T. W.; Douglas, J. D.; Woo, C. H.;
+Beaujuge, P. M.; Fre ́chet, J. M. J. J. Am. Chem. Soc. 2010 ,132, 7595−
+7597.
+(13) Gunes, S.; Neugebauer, H.; Sariciftci, N. S. Chem. Rev. 2007 ,
+107, 1324 −1338.
+(14) Thompson, B. C.; Fre ́chet, J. M. J. Angew. Chem., Int. Ed. 2008 ,
+47,5 8−77.
+(15) Dennler, G.; Scharber, M. C.; Brabec, C. J. Adv. Mater. 2009 ,21,
+1323−1338.
+(16) Treat, N. D.; Brady, M. A.; Smith, G.; Toney, M. F.; Kramer, E.
+J.; Hawker, C. J.; Chabinyc, M. L. Adv. Energy Mater. 2011 ,1,8 2−89.
+(17) Chen, W.; Xu, T.; He, F.; Wang, W.; Wang, C.; Strzalka, J.; Liu,
+Y.; Wen, J.; Miller, D. J.; Chen, J.; Hong, K.; Yu, L.; Darling, S. B. Nano
+Lett. 2011 ,11, 3707 −3713.
+(18) Yin, W.; Dadmun, M. ACS Nano 2011 ,5, 4756 −4768.
+(19) Bartelt, J. A.; Beiley, Z. M.; Hoke, E. T.; Mateker, W. R.;
+Douglas, J. D.; Collins, B. A.; Tumbleston, J. R.; Graham, K. R.;
+Amassian, A.; Ade, H.; Fre ́chet, J. M. J.; Toney, M. F.; McGehee, M.
+D.Adv. Energy Mater. 2013 ,3, 364−374.
+(20) Peet, J.; Kim, J. Y.; Coates, N. E.; Ma, W. L.; Moses, D.; Heeger,
+A. J.; Bazan, G. C. Nat. Mater. 2007 ,6, 497−500.
+(21) Lee, J. K.; Ma, W. L.; Brabec, C. J.; Yuen, J.; Moon, J. S.; Kim, J.
+Y.; Lee, K.; Bazan, G. C.; Heeger, A. J. J. Am. Chem. Soc. 2008 ,130,
+3619−3623.
+(22) Hoven, C. V.; Dang, X.-D.; Coffin, R. C.; Peet, J.; Nguyen, T.-
+Q.; Bazan, G. C. Adv. Mater. 2010 ,22, E63−E66.Chemistry of Materials Article
+dx.doi.org/10.1021/cm500172w |Chem. Mater. 2014, 26, 2299 −2306 2305
+(23) Woo, C. H.; Beaujuge, P. M.; Holcombe, T. W.; Lee, O. P.;
+Fre ́chet, J. M. J. J. Am. Chem. Soc. 2010 ,132, 15547 −15549.
+(24) Moon, J. S.; Takacs, C. J.; Cho, S.; Coffin, R. C.; Kim, H.; Bazan,
+G. C.; Heeger, A. J. Nano Lett. 2010 ,10, 4005 −4008.
+(25) Graham, K. R.; Mei, J.; Stalder, R.; Shim, J. W.; Cheun, H.;
+Steffy, F.; So, F.; Kippelen, B.; Reynolds, J. R. ACS Appl. Mater.
+Interfaces 2011 ,3, 1210 −1215.
+(26) Rogers, J. T.; Schmidt, K.; Toney, M. F.; Bazan, G. C.; Kramer,
+E. J. J. Am. Chem. Soc. 2012 ,134, 2884 −2887.
+(27) Liu, X.; Huettner, S.; Rong, Z.; Sommer, M.; Friend, R. H. Adv.
+Mater. 2012 ,24, 669−674.
+(28) Liao, H.-C.; Ho, C.-C.; Chang, C.-Y.; Jao, M.-H.; Darling, S. B.;
+Su, W.-F. Mater. Today 2013 ,16, 326−336.
+(29) Schmidt, K.; Tassone, C. J.; Niskala, J. R.; Yiu, A. T.; Lee, O. P.;
+Weiss, T. M.; Wang, C.; Fre ́chet, J. M. J.; Beaujuge, P. M.; Toney, M.
+F.Adv. Mater. 2014 ,26, 300−305.
+(30) Yuan, J.; Zhai, Z.; Dong, H.; Li, J.; Jiang, Z.; Li, Y.; Ma, W. Adv.
+Funct. Mater. 2013 ,23, 885−892.
+(31) Huo, L.; Zhang, S.; Guo, X.; Xu, F.; Li, Y.; Hou, J. Angew. Chem.,
+Int. Ed. 2011 ,50, 9697 −9702.
+(32) Wang, Y.; Liu, Y.; Chen, S.; Peng, R.; Ge, Z. Chem. Mater. 2013 ,
+25, 3196 −3204.
+(33) Wu, Y.; Li, Z.; Ma, W.; Huang, Y.; Huo, L.; Guo, X.; Zhang, M.;
+Ade, H.; Hou, J. Adv. Mater. 2013 ,25, 3449 −3455.
+(34) Zhang, M.; Gu, Y.; Guo, X.; Liu, F.; Zhang, S.; Huo, L.; Russell,
+T. P.; Hou, J. Adv. Mater. 2013 ,25, 4944 −4949.
+(35) Dong, Y.; Hu, X.; Duan, C.; Liu, P.; Liu, S.; Lan, L.; Chen, D.;
+Ying, L.; Su, S.; Gong, X.; Huang, F.; Cao, Y. Adv. Mater. 2013 ,25,
+3683−3688.
+(36) Zhang, Y.; Gao, L.; He, C.; Sun, Q.; Li, Y. Polym. Chem. 2013 ,4,
+1474−1481.
+(37) Yuan, J.; Zhai, Z.; Li, J.; Lu, J.; Huang, X.; Xu, Z.; Ma, W. J.
+Mater. Chem. A 2013 ,1, 12128 −12136.
+(38) Lee, C. B.; Yang, W.; Parr, R. G. Phys. Rev. B: Condens. Matter.
+Mater. Phys. 1988 ,37, 785−789.
+(39) Becke, A. D. Phys. Rev. A: At., Mol., Opt. Phys. 1988 ,38, 3098−
+3100.
+(40) Becke, A. D. J. Chem. Phys. 1993 ,98, 1372 −1377.
+(41) Risko, C.; McGehee, M. D.; Bredas, J.-L. Chem. Sci. 2011 ,2,
+1200−1218.
+(42) Pandey, L.; Risko, C.; Norton, J. E.; Bre ́das, J.-L. Macromolecules
+2012 ,45, 6405 −6414.
+(43) Note: While including the full alkyl side chains can be expected
+to induce tangible changes to the torsion pro ﬁles of conjugated
+polymers, as has been shown for polythiophenes (see refs 44 and 45),such impacts are expected to be minimized here as the alkyl sidechains, due to the construction of the conjugated polymer, areremoved from the points of torsion along the conjugated backbone.
+(44) Darling, S. B. J. Phys. Chem. B 2008 ,112, 8891 −8895.
+(45) Darling, S. B.; Sternberg, M. J. Phys. Chem. B 2009 ,
+113, 6215−
+6218.
+(46) Frisch, M. J.; Trucks, G. W.; Schlegel, H. B.; Scuseria, G. E.;
+Robb, M. A.; Cheeseman, J. R.; Scalmani, G.; Barone, V.; Mennucci,
+B.; Petersson, G. A.; Nakatsuji, H.; Caricato, M.; Li, X.; H. P. H.;Izmaylov, A. F.; Bloino, J.; Zheng, G.; Sonnenberg, J. L.; Hada, M.;Ehara, M.; Toyota, K.; Fukuda, R.; Hasegawa, J.; Ishida, M.; Nakajima,
+T.; Honda, Y.; Kitao, O.; Nakai, H.; Vreven, T.; Jr., J. A. M.; Peralta, J.
+E.; Ogliaro, F.; Bearpark, M.; Heyd, J. J.; Brothers, E.; Kudin, K. N.;Staroverov, V. N.; Kobayashi, R.; Normand, J.; Raghavachari, K.;Rendell, A.; Burant, J. C.; Iyengar, S. S.; Tomasi, J.; Cossi, M.; Rega,N.; Millam, J. M.; Klene, M.; Knox, J. E.; Cross, J. B.; Bakken, V.;
+Adamo, C.; Jaramillo, J.; Gomperts, R.; Stratmann, R. E.; Yazyev, O.;
+Austin, A. J.; Cammi, R.; Pomelli, C.; Ochterski, J. W.; Martin, R. L.;Morokuma, K.; Zakrzewski, V. G.; Voth, G. A.; Salvador, P.;D a n n e n b e r g ,J .J . ;D a p p r i c h ,S . ;D a n i e l s ,A .D . ;F a r k a s ,O ̈.;
+Foresman, J. B.; Ortiz, J. V.; Cioslowski, J.; Fox, D. J. Gaussian 09,
+Revision B.01. Gaussian, Inc.: Wallingford, CT, 2009.
+(47) Choi, C. H.; Kertesz, M.; Karpfen, A. Chem. Phys. Lett. 1997 ,
+276, 266−268.(48) Viruela, P. M.; Viruela, R.; Ortí, E.; Bre ́das, J.-L. J. Am. Chem.
+Soc.1997 ,119, 1360 −1369.
+(49) Raos, G.; Famulari, A.; Marcon, V. Chem. Phys. Lett. 2003 ,379,
+364−372.
+(50) Kwasniewski, S. P.; Claes, L.; Franc ̧ois, J.-P.; Deleuze, M. S. J.
+Chem. Phys. 2003 ,118, 782.
+(51) Raos, G.; Famulari, A.; Meille, S. V.; Gallazzi, M. C.; Allegra, G.
+J. Phys. Chem. A 2004 ,108, 691−698.
+(52) Zhao, Y.; Truhlar, D. G. J. Phys. Chem. A 2006 ,110, 10478 −
+10486.
+(53) Jackson, N. E.; Savoie, B. M.; Kohlstedt, K. L.; Olvera de la
+Cruz, M.; Schatz, G. C.; Chen, L. X.; Ratner, M. A. J. Am. Chem. Soc.
+2013 ,135, 10475 −10483.
+(54) Bak, B.; Christensen, D.; Andersen, J. R.; Tannenbaum, E. J.
+Chem. Phys. 1956 ,25, 892.
+(55) Bak, B.; Christensen, D.; Hansen-Nygaard, L.; Rastrup-
+Andersen, J. J. Mol. Spectrosc. 1961 ,7,5 8−63.
+(56) Bak, B.; Christensen, D.; Dixon, W. B.; Hansen-Nygaard, L.;
+Andersen, J. R.; Schottla ̈nder, M. J. Mol. Spectrosc. 1962
+,9, 124−129.
+(57) Pozdeev, N. M.; Akulinin, O. B.; Shapkin, A. A.; Magdesieva, N.
+N.J. Structural Chem. 1970 ,11, 804−809.
+( 5 8 )H a r m o n y ,M .D . ;L a w r i e ,V .W . ;K u c z k o w s k i ,R .L . ;
+Schwendeman, R. H.; Ramsey, D. A.; Lovas, F. J.; Lafferty, W. J.;Maki, A. G. J. Phys. Chem. Ref. Data 1979 ,8, 619.
+(59) Simandiras, E. D.; Handy, N. C.; Amos, R. D. J. Phys. Chem.
+1988 ,92, 1739 −1742.
+(60) Yadav, V. K.; Yadav, A.; Poirier, R. A. J. Mol. Structure:
+THEOCHEM 1989 ,186, 101−116.
+(61) Hinchliffe, A.; Humberto, J.; Soscu ́n, M. J. Mol. Structure:
+THEOCHEM 1995 ,331, 109−125.
+(62) Buehl, M.; Thiel, W.; Fleischer, U.; Kutzelnigg, W. J. Phys. Chem.
+1995 ,99, 4000 −4007.
+(63) Millefiori, S.; Alparone, A. J. Mol. Structure: THEOCHEM 1998 ,
+431,5 9−78.
+(64) Millefiori, S.; Alparone, A. Phys. Chem. Chem. Phys. 2000 ,2,
+2495−2501.
+(65) Kupka, T.; Wrzalik, R.; Pasterna, G.; Pasterny, K. J. Mol. Struct.
+2002 ,616,1 7−32.
+(66) Bre ́das, J. L.; Street, G. B.; The ́mans, B.; Andre ́,J .M . J. Chem.
+Phys. 1985 ,83, 1323 −1329.
+(67) Bartelt, J. A.; Douglas, J. D.; Mateker, W. R.; El Labban, A.;
+Tassone, C. J.; Toney, M. F.; Fre ́chet, J. M. J.; Beaujuge, P. M.;
+McGehee, M. D. Adv. Energy Mater. 2014 , Accepted, DOI: 10.1002/
+aenm.201301733.
+(68) Warnan, J.; Cabanetos, C.; El Labban, A.; Hansen, M. R.;
+Tassone, C.; Toney, M. F.; Beaujuge, P. M. Adv. Mater. 2014 ,
+Accepted.Chemistry of Materials Article
+dx.doi.org/10.1021/cm500172w |Chem. Mater. 2014, 26, 2299 −2306 2306

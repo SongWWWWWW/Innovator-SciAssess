@@ -1,0 +1,740 @@
+Accepted Manuscript
+Synthesis and photovoltaic properties of naphthobisthiadiazole-triphenylamine- based
+donor-acceptor π-conjugated polymer
+Takeshi Yasuda, Yuki Shinohara, Yutarou Kusagaki, Takaaki Matsuda, Liyuan Han,
+Tsutomu Ishi-i
+PII: S0032-3861(14)01160-4
+DOI: 10.1016/j.polymer.2014.12.060
+Reference: JPOL 17519
+To appear in: Polymer
+Received Date: 8 October 2014
+Revised Date: 24 November 2014
+Accepted Date: 28 December 2014
+Please cite this article as: Yasuda T, Shinohara Y, Kusagaki Y, Matsuda T, Han L, Ishi-i T, Synthesis
+and photovoltaic properties of naphthobisthiadiazole-triphenylamine- based donor-acceptor π-
+conjugated polymer, Polymer  (2015), doi: 10.1016/j.polymer.2014.12.060.
+This is a PDF file of an unedited manuscript that has been accepted for publication. As a service to
+our customers we are providing this early version of the manuscript. The manuscript will undergo
+copyediting, typesetting, and review of the resulting proof before it is published in its final form. Please
+note that during the production process errors may be discovered which could affect the content, and all
+legal disclaimers that apply to the journal pertain.
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTN
+C8H17n 
+poly(CR-TPA) N
+C8H17n NS
+N
+NSN
+poly(NTD-TPA) Graphical Abstract 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 00.1 0.2 0.3 
+300 400 500 600 700 800 Absorbance 
+Wavelength (nm) ̿̿ ̿̿ ̿̿ ̿̿―― poly(NTD-TPA) 
+̿̿ ̿̿ ̿̿ ̿̿ࠉpoly(CR-TPA) 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTSynthesis and photovoltaic properties of naphthobis thiadiazole-triphenylamine- 
+based donor-acceptor π-conjugated polymer 
+ 
+Takeshi Yasuda a*, Yuki Shinohara b, Yutarou Kusagaki b, Takaaki Matsuda c, Liyuan Han a, Tsutomu 
+Ishi-ic* 
+ 
+aOrganic Thin-Film Solar Cells Group, Photovoltaic M aterials Unit, National Institute for Materials 
+Science (NIMS), 1-2-1 Sengen, Tsukuba, Ibaraki 305- 0047, Japan 
+bMaterial Engineering Advanced Course, Advanced Engi neering School, Kurume National College 
+of Technology, 1-1-1, Komorino, Kurume, Fukuoka 830 -8555, Japan 
+cDepartment of Biochemistry and Applied Chemistry, K urume National College of Technology, 1-1-1 
+Komorino, Kurume, Fukuoka 830-8555, Japan 
+Correspondence to: T. Yasuda (E-mail: YASUDA.Takesh i@nims.go.jp) or T. Ishi-I (E-mail: 
+ishi-i@kurume-nct.ac.jp) 
+ 
+Keywords: Photovoltaic, Naphthobisthiadiazole, Dono r-Acceptor polymer 
+ 
+ABSTRACT 
+We report the synthesis, optoelectronic properties,  and photovoltaic properties of a donor-acceptor 
+low-band-gap polymer, poly(naphthobisthiadiazole-tr iphenylamine) [poly(NTD-TPA)], which 
+consists of TPA as a donor unit and NTD as a strong er acceptor than benzothiadiazole. This polymer 
+had an absorption edge at long wavelengths up to 61 0 nm. The optimized bulk-heterojunction (BHJ) 
+organic photovoltaic (OPV) cell using poly(NTD-TPA)  and [6,6]-phenyl C71 butyric acid methyl 
+ester (PC 70 BM) exhibited a short-circuit current of 6.87 mA cm−2, an open-circuit voltage Voc  of 0.79 
+V, a ﬁll factor of 0.40, and a power conversion eff iciency of 2.15%. The validities of these 
+photovoltaic properties are discussed using the inc ident-photon-to-current conversion efficiency, film  
+morphology, field-effect hole mobility, and electro luminescence (EL) spectrum from the charge 
+transfer states between the highest occupied molecu lar orbital of poly(NTD-TPA) and the lowest 
+unoccupied molecular orbital of PC 70 BM. In particular, the Voc  estimated from the current 
+density−voltage curve agreed well with that estimat ed from the peak energy of the EL spectra. 
+ 
+1. Introduction 
+In recent years, solution-processable organic photo voltaic (OPV) cells have received much 
+attention because of their many advantages such as low cost, light weight, ease of large-scale 
+fabrication, roll-to-roll printing techniques, and feasibility of flexible devices [1,2]. The most wid ely 
+used active layer for OPVs, the so-called bulk hete rojunction (BHJ), is based on blending of 
+electron-accepting and electron-donating materials [3–5]. The BHJ significantly increased the 
+performance of OPVs based on polymer donors and ful lerene acceptors if the morphology of BHJ 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTlayer was optimized [6–8], and BHJ OPVs have exhibi ted a power conversion efficiency (PCE) of 
+more than 9% under standard illumination conditions  (AM 1.5G) [9–11]. The development of novel 
+π-conjugated polymers as donors for BHJ OPV cells ha s contributed to significant improvements in 
+the PCE. For example, low-band-gap polymers are obt ained with an alternating electronic 
+donor-acceptor (D-A) structure along the backbone[1 2,13]. The presence of D-A units on one chain 
+creates a push-pull effect that can be excited by l ower-energy photons, leading to low-band-gap 
+photovoltaic materials [14–19]. Recent years have s een the emergence of an approach to designing 
+D-A polymers based on the use of triphenylamine (TP A) or triarylamine as donor units [20–29]. 
+These TPA-based polymers present a number of speciﬁ c advantages owing to their excellent thermal 
+and electrochemical stability, electron-donating ab ility, hole transport properties, and high absorpti on 
+coefﬁcients [30]. 
+Along these lines, we have developed the amorphous D-A polymer poly(benzothiadiazole-TPA) 
+[poly(BTD-TPA)], which consists of TPA as a donor u nit and BTD as an acceptor, for BHJ OPV 
+cells [24,25]. However, its optical band gap (absor ption edge) in the film state was 2.21 eV (561 nm).  
+Thus, in this study, we developed the amorphous TPA -based polymer with a more red-shifted onset 
+of absorption by introducing the acceptor unit naph thobisthiadiazole (NTD) [31,32] as shown in Fig. 
+1. Compared with BTD, NTD has an enlarged planar ar omatic structure (bulky π-conjugated group) 
+containing two BTDs and a strong electron-withdrawi ng nature [33–37], which can lower the band 
+gap of poly(BTD-TPA). As we expected, poly(NTD-TPA) , had an absorption edge at longer 
+wavelengths, up to 610 nm (an optical band gap of 2 .03 eV), than poly(BTD-TPA). The effect of 
+bulky π-conjugated groups between TPA units in TPA-based c opolymers on optoelectronic properties 
+has also been reported in previous papers [30]. In view of this effect, poly(chrysene-TPA) 
+[poly(CR-TPA)], which consists of TPA and CR (simil ar in shape to NTD), was also used as the 
+reference polymer material as shown in Fig. 1.  
+In this paper, we report the synthesis, optical pro perties, and photovoltaic properties of 
+poly(NTD-TPA) with a comparative study of the relat ed polymers mentioned above. Highly 
+crystalline polymers using NTD units for fabricatin g BHJ OPVs have already been reported in recent 
+papers [33–37], but there is no report on an amorph ous polymer using NTD units for fabricating BHJ 
+OPVs. Generally, absorbance in a thin film of a cry stalline polymer much changes depending on the 
+degree of crystallization [5]. On the other hand, b y using amorphous polymers, we can simply 
+discuss optical band gaps in terms of highest occup ied molecular orbital (HOMO) and lowest 
+unoccupied  molecular  orbital (LUMO) energy levels of the materials.  
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTN
+C8H17n N
+C8H17n NS
+N
+NSN
+poly(NTD-TPA) 
+poly(CR-TPA)  
+Fig. 1. Chemical structures of poly(NTD-TPA) and poly(CR-TP A).  
+ 
+2. Experimental section 
+2.1. Materials 
+In Scheme 1, 4,9-dibromonaphtho[1,2- c:5,6-c′]bis[1,2,5]thiadiazole ( 1) [31,32] and 
+4-octyl-N,N -bis[4-(5,5-dimethyl-1,3,2-dioxaborinan-2-yl)phenyl ]aniline ( 2) [24] were prepared 
+according to methods reported previously. As the re ference polymer, poly(CR-TPA), which was 
+supplied by Tosoh Corp., was prepared according to methods in the literature [30]. 
+Poly(3,4-ethylenedioxythiophene)-poly(styrenesulfon ate) (PEDOT:PSS, CLEVIOS P VP AI 4083) 
+was purchased from Heraeus. [6,6]-Phenyl C71 butyri c acid methyl ester (PC 70 BM) (purity 99%) 
+was purchased from Solenne. 
+ 
+2.2. General measurements and characterization 
+The infrared (IR) spectra were recorded on a JASCO FT/IR-470 plus Fourier-transform IR 
+spectrometer and were measured using KBr pellets. T he 1H NMR spectra were obtained by 
+dissolving the samples in deuterated chloroform (CD Cl 3) and using a JEOL JNM-LA 400 
+spectrometer. The residual solvent protons were use d as the internal standard, and the chemical shifts  
+δ are given relative to tetramethylsilane. The coupl ing constants J are reported in hertz (Hz). 
+Elemental analysis was performed at the Elemental A nalytical Center, Kyushu University.  
+The molecular weight of poly(NTD-TPA) was analyzed by gel permeation chromatography 
+(GPC) on a TOSOH HPLC-8020 system with two TSKgel G MHxl-L (7.8 × 300 mm) columns, using 
+a refractive index detector eluted with chloroform (high-performance liquid chromatography grade) 
+(1.0 mL min −1). The number-average molecular weight Mn, weight-average molecular weight Mw, 
+and polydispersity Mw/M n were determined using a TOSOH Multi Station GPC-80 20 calibrated with 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTa series of polystyrenes as a standard. 
+The thermal stability was analyzed using a Mettler Toledo TGA 851 at a heating rate of 10 °C 
+min −1 under a nitrogen atmosphere. Thermal analysis was also performed using a differential 
+scanning calorimeter (DSC, Mettler Toledo DSC822e).  The sample was analyzed during three sets of 
+heating and cooling cycles at a scan rate of 10 °C min −1. Ultraviolet-visible absorption spectra were 
+recorded on a U-3010 spectrometer (HITACHI). The HO MO energy levels of the polymers were 
+estimated using photoelectron yield spectroscopy wi th an AC-3 spectrometer (Riken Keiki) [38]. The 
+surface morphologies of the BHJ films were observed  using atomic force microscopy (AFM, 
+Nanocute, SII NanoTechnology, Inc.). 
+ 
+ 
+Scheme 1.  Synthesis route for poly(NTD-TPA). 
+ 
+2.3. Preparation of poly(NTD-TPA) 
+To a mixture of 1 (402 mg, 1.0 mmol) and tetrakis(triphenylphosphine )palladium(0) (23 mg, 0.02 
+mmol) in deaerated toluene (10 mL) were added 2 (581 mg, 1.0 mmol), potassium carbonate (2.21 g, 
+16.0 mmol), and an Aliquat 336 (40 mg, 0.1 mmol) wa ter solution (5 mL) under an argon 
+atmosphere, and the mixture was heated at 90 °C for 20 h. After reaction completion, bromobenzene  
+(11 µL, 0.10 mmol) and tetrakis(triphenylphosphine)palla dium(0) (2 mg, 0.002 mmol) were added to 
+the reaction mixture. One hour later, phenylboronic  acid (12 mg, 0.10 mmol) was added, and the 
+reaction mixture was heated at 90 °C for 2 h to complete the end-capping reaction. The  reaction 
+mixture was poured into water and extracted with ch loroform. The organic layer was washed with 
+brine and water, dried over anhydrous magnesium sul fate, and evaporated in vacuo to dryness. The 
+residue was purified by silica gel column chromatog raphy (WAKO C300) eluted with chloroform 
+and GPC (JAIGEL-2H/3H) eluted with chloroform to gi ve poly(NTD-TPA) in 34% yield (203 mg, 
+0.340 mmol) as a dark violet film:  IR (KBr, cm –1) 3028, 2952, 2922, 2850, 1596, 1506, 1494, 1321, 
+1281, 1182, 1115, 883, 831; 1H NMR (400 MHz, CDCl 3) δ 0.75–0.96 (m, 3 H, CH 3), 1.10–1.43 (m, 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPT10 H, CH 2), 1.53–1.72 (m, 2 H, CH 2), 2.47–2.69 (m, 2 H, CH 2), 6.83–7.54 (m, 8 H, ArH), 7.85–8.06 
+(m, 4 H, ArH), 8.61–8.93 (m, 2 H, ArH); Anal. Calc’ d for C 336 H289 N45 S18  (n = 10) (6132.16): C, 
+72.86; H, 5.26; N, 11.42. Found: C, 73.43; H, 5.60;  N, 11.03.  
+ 
+2.4. Fabrication and characterization of organic fi eld-effect transistors (OFETs) 
+To estimate the hole mobilities of the TPA-based po lymers, we fabricated and characterized 
+OFETs with a top-contact geometry. A glass/Au gate electrode/Parylene-C insulator substrate was 
+prepared according to previously reported methods [ 39]. The Parylene-C layer was deposited with 
+thicknesses ranging from 1173 to 1669 nm. The diele ctric capacitance of the insulating layer per unit 
+area ranged from 2.41 to 1.70 nF cm −2. The π-conjugated polymers were spin-coated from an 
+o-dichlorobenzene ( o-DCB) solution onto the Parylene-C layer. The coate d substrate was then 
+transferred to a N 2-filled glove box where it was dried for 10 min at 110 °C. Au (40 nm) source-drain 
+electrodes were thermally evaporated onto the subst rates through shadow masks. The channel length 
+and width were fixed at 75 µm and 5 mm, respectively. The OFET measurement was conducted 
+using a Keithley 2636A System. The OFET parameters were calculated as the average of the 
+measured results for four OFETs. Although the OFET measuring provides information on carrier 
+mobility in the direction parallel to thin films, t hese measurements are helpful for estimating 
+mobilities perpendicular to the substrate and inter preting the behavior of OPVs, in the case of the 
+amorphous films of poly(CR-TPA) or poly(NTD-TPA) in  which the main chains are three 
+dimensionally structure extended at the central ami ne and isotropic carrier transports are realized. I n 
+fact, Veres et al. reported the field-effect hole m obility of amorphous organic semiconductors such as  
+polytriaryamines (PTAA) was very close to the bulk time-of-flight mobility [40].  
+ 
+2.5. Fabrication and characterization of OPV cells 
+The OPV cells were fabricated in the following conf iguration: indium tin oxide 
+(ITO)/PEDOT:PSS/BHJ layer/LiF/Al. The patterned ITO  (conductivity: 10 Ω/square) glass was 
+precleaned in an ultrasonic bath of acetone and eth anol and then treated in an ultraviolet-ozone 
+chamber. A thin layer (40 nm) of PEDOT:PSS was spin -coated onto the ITO at 3000 rpm and 
+air-dried at 110 °C for 10 min on a hot plate. The substrate was then  transferred to a N 2-filled glove 
+box where it was re-dried at 110 °C for 10 min on a hot plate. An o-DCB solution of the TPA-based 
+polymers and PC 70 BM blended in 1:4 weight ratios was subsequently sp in-coated onto the 
+PEDOT:PSS surface to form the BHJ layer. The substr ates with the BHJ layers were dried for 10 min 
+at 110 °C for the spin-cast film. LiF (1 nm) and Al (80 nm)  were then deposited onto the active layer 
+by conventional thermal evaporation at a chamber pr essure lower than 5 × 10 −4 Pa, which yielded 
+devices with an active area of 2 × 2 mm 2. The thicknesses of the BHJ and PEDOT:PSS layers w ere 
+measured using an automatic microfigure measuring i nstrument (SURFCORDER ET200, Kosaka 
+Laboratory, Ltd.). The current density–voltage ( J–V) curves were measured using an ADCMT 6244 
+DC voltage current source/monitor under AM 1.5G sol ar-simulated light irradiation of 100 mW cm −2 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPT(OTENTO-SUN III, Bunkoh-Keiki Co., Ltd.). The OPV p arameters were calculated as the average 
+of the measured results for four OPVs. The incident -photon-to-current conversion efficiency (IPCE) 
+was measured using an SM-250 system (Bunkoh-Keiki C o., Ltd.).  
+ 
+2.6. Fabrication and characterization of organic li ght-emitting diodes (OLEDs) 
+The OLEDs were fabricated in the following configur ation: ITO/PEDOT:PSS/polymer or 
+PC 70 BM or polymer:PC 70 BM layer/LiF/Al. The OLEDs were fabricated by the s ame method as the 
+BHJ OPVs. By applying a positive bias voltage to th e ITO electrode with respect to the Al, both 
+electrons from the Al and holes from the ITO can be  injected into the OLEDs (BHJ OPVs). The 
+resultant electroluminescence (EL) spectra from the  OLEDs (BHJ OPVs) were measured using an 
+array spectrometer (MCPD-9800-311C, Otsuka Electron ics Co., Ltd.). The spectrometer was 
+calibrated in wavelength and intensity. 
+ 
+3. Results and discussion 
+3.1. Synthesis and characterization of poly(NTD-TPA ) 
+ Poly(NTD-TPA) was obtained by polymerization throu gh the palladium(0)-catalyzed Suzuki 
+coupling reaction of dibromonaphthobisthiadiazoles 1 [31,32] with triphenylamineboronic acid esters 
+2 [24]. After polymerization, an end-capping reaction  was conducted by treatment with 
+bromobenzene and phenylboronic acid. Thermogravimet ric analysis and DSC analysis of the 
+polymer indicate high thermal stability with a deco mposition temperature Td around 413 °C (5% 
+weight loss) and a glass transition temperature Tg of 153 °C. The number-average molecular weight 
+Mn, weight-average molecular weight Mw, and polydispersity Mw/Mn were estimated to be 5,900, 
+8,200, and 1.5, respectively. Although the Mn and Mw of poly(NTD-TPA) are slightly low in the 
+polymeric regime, our previous study confirms that a strong Mw influence on performances of 
+OFETs is not observed in the case of using tripheny lamine polymers with Mw ranging from 5500 to 
+9400 [30]. The polymerization results and optical p roperties of the polymers are summarized in 
+Table 1. 
+ 
+Table 1. Polymerization results for polymers and optical pro perties of polymer films. 
+a Cited from Ref. 30 
+b Calculated from LUMO = HOMO + Eg 
+ 
+ Polymer Mw 
+(g mol −1) Mn 
+(g mol −1) Mw/
+Mn  λmax 
+(nm) λonset 
+(nm) Eg 
+(eV) HOMO  
+(eV) LUMO 
+(eV) b 
+poly(CR-TPA) 15,600 a 9750 a 1.6 a  377 420 2.95 −5.55 −2.60 
+poly(NTD-TPA) 8,200 5,900 1.5  553 610 2.03 −5.40 − 3.37 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPT3.2. Optical properties and field-effect hole mobil ities 
+The optical properties of poly(NTD-TPA) were compar ed with those of poly(CR-TPA) to 
+investigate the effect of the strong acceptor natur e of NTD. Unlike poly(CR-TPA), poly(NTD-TPA) 
+exhibits broad absorption at long wavelengths ( λmax  = 553 nm) due to intramolecular charge transfer 
+(CT) from TPA donors to NTD acceptors [Fig. 2(a)]. The absorbance of the poly:PC 70 BM (1:4) blend 
+film is also larger between 450 and 700 nm [Fig. 2( b)]. The absorption edges in the neat films were 
+at 610 and 420 nm, which correspond to optical band  gaps of 2.03 eV and 2.95 eV for 
+poly(NTD-TPA) and poly(CR-TPA), respectively. The H OMO energy levels of poly(NTD-TPA) and 
+poly(CR-TPA) were determined to be −5.40 and −5.55 eV, respectively. The absorption edge in the 
+film state was at 561 nm (a band gap of 2.21 eV) fo r poly(BTD-TPA). Therefore, we successfully 
+developed TPA-based polymers with a more red-shifte d onset of absorption by introducing the strong 
+acceptor unit NTD instead of the typical acceptor B TD.  
+ 
+00.1 0.2 0.3 
+300 400 500 600 700 800 900 Absorbance 
+Wavelength (nm) ̿̿―― poly(NTD-TPA) 
+----ࠉ poly(CR-TPA) 
+ 
+00.1 0.2 0.3 0.4 
+300 400 500 600 700 800 900 Absorbance 
+Wavelength (nm) ̿̿ ―poly(NTD-TPA):PC 70 BM (1:4) 
+---- ―poly(CR-TPA):PC 70 BM (1:4) 
+ 
+Fig. 2. Absorption spectra of (a) poly(NTD-TPA) film (thick ness of 33 nm) and poly(CR-TPA) film 
+(thickness of 31 nm) and (b) BHJ films based on pol y(NTD-TPA):PC 70 BM(1:4) (thickness of 72 nm) 
+and poly(CR-TPA):PC 70 BM(1:4) (thickness of 73 nm).  (a) 
+(b) 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPT 
+To estimate the hole mobility of the polymers used in this study, we fabricated and characterized 
+the OFETs. Figure 3 shows the transfer characterist ics (at a drain voltage of −100 V) of the OFETs 
+based on poly(NTD-TPA) and poly(CR-TPA). Above the threshold voltage, the field-effect hole 
+mobility can be calculated from the slope of the pl ot of the square root of the drain current versus t he 
+gate voltage. From the plots in Fig. 3, the field-e ffect hole mobility was calculated to be 4.9 × 10 −5 
+cm 2 V−1 s−1 with a threshold voltage of −44 V and an on/off ra tio of 8.9 × 10 2 for the 
+poly(NTD-TPA)-based OFET. For the poly(CR-TPA)-base d OFET, the field-effect hole mobility was 
+calculated to be 1.3 × 10 −4 cm 2 V−1 s−1 with a threshold voltage of −54 V and an on/off ra tio of 1.3 × 
+10 3. Generally, TPA-based copolymers including poly(CR -TPA) which consist of TPA and a donor 
+unit has relatively high hole mobilities ranging fr om 10 −4 to 10 −2 cm 2 V−1 s−1 [41]. So, OFETs based 
+on poly(CR-TPA) exhibited the higher hole mobility and on/off ratio than those based on 
+poly(NTD-TPA) which consists of TPA and the accepto r unit. 
+ 
+ 
+ 
+Fig. 3.  Transfer characteristics (measured at drain voltag e of −100 V) of OFETs based on 
+poly(NTD-TPA) and poly(CR-TPA) films. 
+ 
+3.3. Photovoltaic properties  
+Figure 4(a) shows the J–V curves for the optimized BHJ OPVs using poly(NTD-T PA) or 
+poly(CR-TPA), and Table 2 lists the average device characteristics of four devices, including the 
+short-circuit current density Jsc , open-circuit voltage Voc , ﬁll factor (FF), and PCE under illumination 
+with 100 mW cm −2 of AM 1.5G. BHJ OPVs using poly(NTD-TPA) always sh owed higher PCEs than 
+these using poly(CR-TPA). The PCEs of the BHJ OPVs using poly(NTD-TPA) and poly(CR-TPA) 
+were both decreased by making the BHJ layer thicker . The decrease was caused mainly by a decrease 
+in the FF, which is ascribed to relatively low hole  mobilities in amorphous polymers compared to 10 -11 10 -10 10 -9 10 -8 
+-100 -80 -60 -40 -20 0Drain current (-A) 
+Gate voltage (V) 2×10 -4 
+ە▲　poly(NTD-TPA) 
+○△ 　poly(CR-TPA) 
+1×10 -4 Square root of drain current (-A) 1/2 
+0 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTcrystalline polymers or increased photocurrent reco mbination in the thicker BHJ layer [25,42,43]. 
+The optimized BHJ OPV cell using poly(NTD-TPA) had higher IPCEs than the cell using 
+poly(CR-TPA), as shown in Fig. 4(b), because the ab sorbance of the poly(NTD-TPA):PC 70 BM at 
+wavelengths of 450–650 nm exceeded that of poly(CR- TPA):PC 70 BM, as shown in Fig. 2(b). To 
+accentuate the absorption peak at the wavelength of  553 nm due to intramolecular CT from TPA 
+donors to NTD acceptors in the poly(NTD-TPA) [Fig. 2(a)], BHJ OPVs with PC 60 BM that has not 
+absorption at visible wavelengths were also fabrica ted, characterized, and summarized in Fig. S1 and 
+Table S1 in Supporting Information. The enhanced ab sorption of AM 1.5G solar-simulated light led 
+to the higher Jsc  in the BHJ OPVs based on poly(NTD-TPA) than in tho se based on poly(CR-TPA).  
+ 
+Table 2. Photovoltaic parameters for ITO/PEDOT:PSS (40 nm)/v arious BHJ layers/LiF (1 nm)/Al 
+(80 nm) illuminated at 100 mW cm −1 of AM 1.5G. These parameters were calculated as th e average 
+of the measured results for four OPV cells. 
+ 
+ 
+ 
+ BHJ layer 
+Polymer:PC 70 BM(1:4) Thickness 
+(nm) Jsc  
+(mA  cm −2) Voc 
+(V) FF PCE 
+(%) 
+poly(NTD-TPA) 130 5.21 0.77 0.34 1.36 
+poly(NTD-TPA) 72 6.87 0.79 0.40 2.15 
+      
+poly(CR-TPA) 103 4.19 0.77 0.31 1.01 
+poly(CR-TPA) 73 6.02 0.76 0.33 1.52 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPT-4 
+-2 
+0
+2
+4
+6
+8
+0 0.2 0.4 0.6 0.8 Current density (mA/cm 2)
+Voltage (V) ە―poly(NTD-TPA) light 
+ۑ―poly(NTD-TPA) dark 
+ڸ―poly(CR-TPA) light 
+ڹ―poly(CR-TPA) dark 
+ 
+010 20 30 40 50 60 
+300 400 500 600 700 800 900 IPCE (%) 
+Wavelength (nm) ە―poly(NTD-TPA) 
+ڸ―poly(CR-TPA) 
+ 
+Fig. 4. (a) J–V curves of BHJ OPV cells based on poly(NTD-TPA):PC 70 BM(1:4) (thickness of 72 
+nm) and poly(CR-TPA):PC 70 BM(1:4) (thickness of 73 nm). (b) IPCE spectra of t he OPV cells. 
+ 
+The Voc  values of OPVs based on poly(CR-TPA) (HOMO of −5.5 5 eV) should be higher than 
+those of OPVs based on poly(NTD-TPA) (HOMO of −5.40  eV), because the Voc  of BHJ cells using 
+PC 70 BM as an acceptor is determined mainly by the energ y difference between the lowest 
+unoccupied molecular orbital (LUMO) level of PC 70 BM (−3.76 eV) [44] and the HOMO level of 
+polymers [45–47]. However, the experimental values of Voc  in this study were almost the same. Thus, 
+to obtain detailed information on these Voc  values, EL spectra from the CT states between the HOMO 
+level of the polymer and the LUMO level of PC 70 BM in the BHJ OPVs were measured. The peak 
+energy of CT EL spectra reportedly has an empirical  relationship with Voc  expressed as Voc  (V) = CT 
+EL peak energy (eV) − 0.4 [48]. Figure 5 shows the EL spectra from (a) OLEDs with 
+single-component layers and (b) BHJ OPVs with polym er:PC 70 BM blended layers. Completely 
+different EL spectra are observed in Figs. 5(a) and  (b). Thus, we can conclude that the EL spectra of (a) 
+(b) 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTBHJ OPVs originate from the CT emission in the poly mer/PC 70 BM interface.  
+ 
+00.4 0.8 1.2 
+300 500 700 900 1100 EL intensity (a.u.) 
+Wavelength (nm) ----― poly(CR-TPA) 
+̿̿― poly(NTD-TPA) 
+㸫㸫― PC 
+70 BM 
+ 
+300 500 700 900 1100 00.4 0.8 1.2 EL intensity (a.u.) 
+Wavelength (nm) ----― poly(CR-TPA):PC 70 BM (1:4) 
+̿̿― poly(NTD-TPA):PC 70 BM (1:4) 
+ 
+Fig. 5. EL spectra from (a) OLEDs with single-component lay ers and (b) BHJ OPVs with 
+polymer:PC 70 BM blended layers.  
+ 
+The peak wavelengths of CT EL in the BHJ OPVs were 898 nm, which corresponds to 1.38 eV, 
+for poly(CR-TPA):PC 70 BM and 1016 nm, which corresponds to 1.22 eV, for 
+poly(NTD-TPA):PC 70 BM. From the empirical equation mentioned above, th e calculated Voc  values 
+(experimental Voc  values from the J–V curves) were 0.98 (0.76) V for poly(CR-TPA):PC 70 BM and 
+0.82 (0.79) V for poly(NTD-TPA):PC 70 BM. The experimental Voc  value estimated from the J–V 
+curve agrees well with the Voc  value estimated from the empirical equation for th e 
+poly(NTD-TPA):PC 70 BM-based OPV cell, but not for the poly(CR-TPA):PC 70 BM-based OPV cell.  
+The two possible origins of the observed excessive Voc  loss in the poly(CR-TPA):PC 70 BM-based 
+OPV cell are the low hole mobilities and the morpho logy of the BHJ layer, which has an insufficient (a) 
+(b) 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTpercolation path for electrons or holes. Poly(CR-TP A) had a higher hole mobility than 
+poly(NTD-TPA), which rules out the first possible o rigin. Next, we investigated the morphology of 
+the BHJ OPVs using X-ray diffraction (XRD) and AFM.  The difference in XRD profiles (Fig. S2) 
+was not observed due to the amorphous nature of TPA -based polymers. The AFM image in Figure 
+6(a) shows that the poly(NTD-TPA):PC 70 BM blend film has a higher root mean square (RMS) 
+surface roughness (0.41 nm) than the poly(CR-TPA):P C 70 BM blend film (0.19 nm) in Fig. 6(b), 
+indicating good miscibility of poly(CR-TPA) and PC 70 BM in the blended films. Thus, the BHJ OPVs 
+based on poly(CR-TPA) and PC 70 BM may have insufficient percolation paths for elec trons (or holes) 
+to the Al (or ITO) electrodes, increasing the proba bility of bimolecular recombination and thereby 
+reducing the Voc  values. 
+ 
+Fig. 6. AFM images (5 × 5 µm2) of (a) poly(NTD-TPA):PC 70BM (1:4) and (b) 
+poly(CR-TPA):PC 70BM (1:4) films.  
+ 
+4. Conclusions 
+In this study, we designed the TPA-based amorphous polymer by introducing the acceptor unit 
+NTD, which is a stronger acceptor than BTD, and rep orted the synthesis, optoelectronic properties, 
+and photovoltaic properties of poly(NTD-TPA). For a  comparative study of these properties, 
+poly(CR-TPA), which consists of TPA and CR (similar  in shape to NTD), was used as the reference 
+(a) 
+(b) 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTmaterial. Poly(NTD-TPA) had an absorption edge at l onger wavelengths, up to 610 nm, than 
+poly(BTD-TPA) (561 nm) and poly(CR-TPA) (420 nm). T he optimized BHJ OPVs using 
+poly(NTD-TPA):PC 70 BM [poly(CR-TPA):PC 70 BM] exhibited a Jsc  of 6.87 (6.02) mA cm −2, a Voc  of 
+0.79 (0.76) V, and a PCE of 2.15% (1.52%). The opti mized BHJ OPV cell using poly(NTD-TPA) 
+exhibited higher IPCEs than the cell using poly(CR- TPA) because the absorbance of 
+poly(NTD-TPA):PC 70 BM at wavelengths of 450–650 nm exceeded that of po ly(CR-TPA):PC 70 BM. 
+The enhanced absorption of AM 1.5G solar-simulated light led to the higher Jsc  in the BHJ OPVs 
+based on poly(NTD-TPA) than in those based on poly( CR-TPA). 
+The experimental Voc  value estimated from the J–V curve agrees well with the Voc  value 
+estimated from  the empirical equation for poly(NTD-TPA):PC 70 BM, but not for 
+poly(CR-TPA):PC 70 BM. AFM images showed that the poly(NTD-TPA):PC 70 BM blend film had a 
+higher RMS surface roughness than the poly(CR-TPA): PC 70 BM blend film, indicating good 
+miscibility of poly(CR-TPA) and PC 70 BM in the blended films. Thus, the BHJ OPV based on  
+poly(CR-TPA) and PC 70 BM may have insufficient percolation paths for elec trons (or holes) to the Al 
+(or ITO) electrodes, increasing the probability of bimolecular recombination and thereby reducing 
+the Voc  values. 
+ 
+Acknowledgments 
+We thank Tosoh Corp. for supplying the poly(CR-TPA) . T. Ishi-i, acknowledges funding from 
+The Yoshida Foundation for the Promotion of Learnin g and Education. 
+ 
+References 
+[1] Fabrication and processing of polymer solar cel ls: A review of printing and coating techniques, F.  
+C. Krebs, Sol. Energy Mater. Sol. Cells 93 (2009) 3 94–412. 
+[2] Roll-to-roll fabrication of polymer solar cells , R. Søndergaard, M. Hösel, D. Angmo, T. T. 
+Larsen-Olsen, F. C. Krebs, Mater. Today 15 (2012) 3 6–49. 
+[3] Structural Factors That A ﬀect the Performance of Organic Bulk Heterojunction Solar Cells, K. 
+Vandewal, S. Himmelberger, A. Salleo, Macromolecule s 46 (2013) 6379−6387. 
+[4] Polymer donor–polymer acceptor (all-polymer) so lar cells, A. Facchetti, Material Today 16 
+(2013) 123−132. 
+[5] Bulk-Heterojunction Organic Photovoltaic Cells Fabricated Using a High Viscosity Solution of 
+Poly(3-hexylthiophene) with Extremely High Molecula r Weight, T. Yasuda, H. Meguro, S. Okamoto, 
+L. Han, Polym. J. 45 (2013) 129−132. 
+[6] Conjugated Polymer-Based Organic Solar Cells, S . Günes, H. Neugebauer, N. S. Sariciftci, Chem. 
+Rev. 107 (2007) 1324−1338. 
+[7] Structural Factors That Affect the Performance of Organic Bulk Heterojunction Solar Cells, K. 
+Vandewal, S. Himmelberger, A. Salleo, Macromolecule s 46 (2013) 6379−6387. 
+[8] Molecular mixing in donor and acceptor domains as investigated by scanning transmission X-ray 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTmicroscopy, Y. Moritomo, T. Sakurai, T. Yasuda, Y. Takeuchi, K. Yonezawa, H. Kamioka, H. Suga, Y. 
+Takahashi, Y. Yoshida, N. Inami, K. Maze, K. Ono, A ppl. Phys. Express 7 (2014) 052302.    
+[9] Enhanced power-conversion efﬁciency in polymer solar cells using an inverted device structure, 
+Z. C. He, C. M. Zhong, S. J. Su, M. Xu, H. B. Wu, Y . Cao, Nat. Photonics 6 (2012) 593–597. 
+[10] Semi-crystalline photovoltaic polymers with e ﬃciency exceeding 9% in a 300 nm thick 
+conventional single-cell device, T. L. Nguyen, H. C hoi, S.-J. Ko, M. A. Uddin, B. Walker, S. Yum, 
+J.-E. Jeong, M. H. Yun, T. J. Shin, S. Hwang, J. Y.  Kim, H. Y. Woo, Energy Environ. Sci. (2014) 7 
+3040–3051. 
+[11] Enhanced Photovoltaic Performance by Modulatin g Surface Composition in Bulk 
+Heterojunction Polymer Solar Cells Based on PBDTTT- C-T/PC 71 BM, X. Guo, M. Zhang, W. Ma , L. 
+Ye, S. Zhang, S. Liu, H. Ade, F. Huang, J. Hou, Adv . Mater. 26 (2014) 4043–4049. 
+[12] Rational Design of High Performance Conjugated  Polymers for Organic Solar Cells, H. Zhou, L. 
+Yang, W. You, Macromolecules 45 (2012) 607−632. 
+[13] Recent progress in the design of narrow bandga p conjugated polymers for high-efﬁciency 
+organic solar cells, L. Bian, E. Zhu, J. Tang, and W. Tang F. Zhang, Prog. Polym. Sci. 37 (2012) 
+1292– 1331. 
+[14] Effect of Branched Alkyl Chains Attached at sp 3 Silicon of Donor-Acceptor Copolymers on 
+Their Morphology and Photovoltaic Properties, T. Na kanishi, Y. Shirai, T. Yasuda, L. Han, J. Polym. 
+Sci. A: Polym. Chem. 50 (2012) 4829– 4839. 
+[15] A Series of New Medium-Bandgap Conjugated Poly mers Based on 
+Naphtho[1,2-c:5,6-c]bis(2-octyl-[1,2,3]triazole) fo r High-Performance Polymer Solar Cells, Y. Dong, 
+X. Hu, C. Duan, P. Liu, S. Liu, L. Lan, D. Chen, L.  Ying, S. Su, X. Gong, F. Huang, Y. Cao, Adv. 
+Mater. 25 (2013) 3683–3688. 
+[16] Low band gap polymers for photovoltaic device with photocurrent response wavelengths over 
+1000 nm, E. Zhou, K. Hashimoto, K. Tajima, Polymer 54 (2013) 6501–6509. 
+[17] Syntheses and photovoltaic properties of narro w band gap donor-acceptor copolymers with 
+carboxylate-substituted benzodiophene as electron a cceptor unit, K. Shibasaki, K. Tabata, Y. 
+Yamamoto, T. Yasuda, and M. Kijima, Macromolecules 47 (2014) 4987–4993. 
+[18] Synthesis of Naphthalene Diimide-Based Conjuga ted Polymer by Two-Step Direct Arylation, Y. 
+Nohara, J. Kuwabara, T. Yasuda, L. Han, T. Kanbara,  J. Polym. Sci. A: Polym. Chem. 52 (2014) 
+1401–1407. 
+[19] Low-bandgap copolymers consisting of 2,1,3-ben zoselenadiazole and carbazole derivatives with 
+thiophene or selenophene π–bridges, J.-H. Kim, J. B. Park, S. A. Shin, M. H. Hyun, D.-H. Hwang, 
+Polymer 55 (2014) 3605–3613. 
+[20] Alternating Copolymers of Electron-Rich Arylam ine and Electron-Deﬁcient 
+2,1,3-Benzothiadiazole: Synthesis, Characterization  and Photovoltaic Properties, L. Huo, C. He, M. 
+Han, E. Zhou, Y. Li, J. Polym. Sci. A: Polym. Chem.  45 (2007) 3861–3871. 
+[21] TPA-PPEs – New Alternating Donor Copolymers fo r Potential Application in Photovoltaic 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTDevices, L. Blankenburg, M. D. Hager, S. Sell, S. S ensfuss, E. Klemm, J. Appl. Polym. Sci. 111 
+(2009) 1850–1861. 
+[22] Enhanced Performance of Bulk Heterojunction So lar Cells Using Novel Alternating 
+Phenylenevinylene Copolymers of Low Band Gap with C yanovinylene 4-Nitrophenyls, J. A. 
+Mikroyannidis, A. N. Kabanakis, P. Balraju, G. D. S harma, Macromolecules 43 (2010) 5544–5553. 
+[23] Air-stable triarylamine-based amorphous polyme r as donor material for bulk-heterojunction 
+organic solar cells, T. Yasuda, T. Suzuki, M. Takah ashi, L. Han, Sol. Energy Mater. Sol. Cells 95 
+(2011) 3509–3515. 
+[24] Improved power conversion efficiency of bulk-h eterojunction organic solar cells using a 
+benzothiadiazole-triphenylamine polymer, T. Yasuda,  Y. Shinohara, T. Matsuda, L. Han, T. Ishi-I, J. 
+Mater. Chem. 22 (2012) 2539–2544. 
+[25] Use of benzothiadiazole-triphenylamine amorpho us polymer for reproducible performance of 
+polymer-fullerene bulk-heterojunction solar cells, T. Yasuda, Y. Shinohara, T. Ishi-I, L. Han, Org. 
+Electron. 13 (2012) 1802–1808. 
+[26] Synthesis and photovoltaic behaviors of benzot hiadiazole- and triphenylamine-based alternating 
+copolymers, M. Wang, C. Li, A. Lv, Z. Wang, Z. Bo, F. Zhang, Polymer 53 (2012) 324–332. 
+[27] Synthesis and photovoltaic properties of amorp hous polymers based on 
+dithienylbenzothiadiazole-triphenylamine with hexyl  side chains on different positions of thienyl 
+groups, T. Yasuda, Y. Shinohara, T. Matsuda, L. Han , T. Ishi-I, J. Polym. Sci. A: Polym. Chem. 51 
+(2013) 2536–2544. 
+[28] Reduced-Bandgap Triphenylamine-alt-benzo[1,2-b :4,5-b0 ]dithiophene Copolymers Pending 
+Benzothiadiazole or Diketopyrrolopyrrole Units for Efficient Polymer Solar Cells, K. Nie, H. Tan, X. 
+Deng, Y. Wang, Q. Chen, Y. Huang, Y. Liu, C. Yang, Z. Huang, M. Zhu, W. Zhu, J. Polym. Sci. A: 
+Polym. Chem. 51 (2013) 4103–4110. 
+[29] Synthesis of triarylamine-based alternating co polymers for Polymeric solar cell, J. Lee, H. Cha, 
+H. Kong, M. Seo, J. Heo, I. H. Jung, J. Kim, H.-K. Shim, C. E. Park, S. Y. Kim, Polymer 55 (2014) 
+4837–4845. 
+[30] Synthesis and Carrier Transport Properties of Triarylamine-Based Amorphous Polymers for 
+Organic Field-Effect Transistors, T. Yasuda, T. Suz uki, M. Takahashi, T. Tsutsui, Chem. Lett. 38 
+(2009) 1040–1041. 
+[31] Selective Formation of Benzo- and Benzobis[1,2 ,5]thiadiazole Skeleton in the Reaction of 
+Tetrasulfur Tetranitride with Naphthalenols and Rel ated Compounds, S. Mataka, K. Takahashi, Y. 
+Ikezaki, T. Hatta, A. Tori-I, M. Tashiro, Bull. Che m. Soc. Jpn. 64 (1991) 68–73. 
+[32] Aggregation of Naphthobisthiadiazole-Based Don or-Acceptor-Donor Dyes That Restrict 
+Quenching in Solution and Emit Red Light in Polar A queous Media, T. Ishi-i, R. Hashimoto, M. 
+Ogawa, Asian J. Org. Chem. 3 (2014) 1074–1082. 
+[33] Donor-Acceptor Conjugated Polymer Based on Nap htho[1,2-c:5,6-c]bis[1,2,5]thiadiazole for 
+High-Performance Polymer Solar Cells, M. Wang, X. H u, P. Liu, W. Li, X. Gong, F. Huang, Y. Cao, J. 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTAm. Chem. Soc. 133 (2011) 9638–9641. 
+[34] Synthesis, Characterization, and Transistor an d Solar Cell Applications of a 
+Naphthobisthiadiazole-Based Semiconducting Polymer,  I. Osaka, M. Shimawaki, H. Mori, I. Doi, E. 
+Miyazaki, T. Koganezawa, K. Takimiya, J. Am. Chem. Soc. 134 (2012) 3498−3507. 
+[35] Rational design of novel A-A-D-A-A type electr on donors for small molecule organic solar cells, 
+L. Zhang, K. Pei, H. Zhao, S. Wu, Y. Wang, J. Gao, Chem. Phys. Lett. 543 (2012) 199–204. 
+[36] Naphthodithiophene−Naphthobisthiadiazole Copol ymers for Solar Cells: Alkylation Drives the 
+Polymer Backbone Flat and Promotes E ﬃciency, I. Osaka, T. Kakara, N. Takemura, T. Kogane zawa, 
+K. Takimiya, J. Am. Chem. Soc. 135 (2013) 8834−8837 . 
+[37] Effect of Molecular Order on the Performance o f Naphthobisthiadiazole-Based Polymer Solar 
+Cells, Y. Sun, J. Seifter, M. Wang, L. A. Perez, C.  Luo, G. C. Bazan, F. Huang, Y. Cao, A. J. Heeger, 
+Adv. Energy Mater. 4 (2014) 1301601. 
+[38] Near edge structures of Mg-, Co-, Cu- and Zn-t etraphenylporphyrins measured by PESA and 
+calculated with DV-X α, Y. Nakajima, M. Hoshino, D. Yamashita, M. Uda, Ad v. Quantum Chem. 42 
+(2013) 399–405. 
+[39] Organic Field-Effect Transistors with Gate Die lectric Films of Poly-p-Xylylene derivatives 
+prepared by Chemical Vapor Deposition, T. Yasuda, K . Fujita, H. Nakashima, T. Tsutsui, Jpn. J. Appl. 
+Phys. 42 (2003) 6614–6618. 
+[40] Low-k Insulators as the Choice of Dielectrics in Organic Field-Effect Transistors 
+J. Veres, S. D. Oger, S. W. Leeming, D. C. Cupertin o, S. M. Khaffaf, Adv. Funct. Mater. 13 (2003) 
+199–204. 
+[41] Systematic Improvement in Charge Carrier Mobil ity of Air Stable Triarylamine Copolymers, W. 
+Zhang, J. Smith, R. Hamilton, M. Heeney, J. Kirkpat rick, K. Song, S. E. Watkins, T. Anthopoulos, I. 
+McCulloch, J. Am. Chem. Soc. 131 (2009) 10814–10815 . 
+[42] Investigation of annealing effects and film th ickness dependence of polymer solar cells based on 
+poly(3-hexylthiophene), G. Li, V. Shrotriya, Y. Yao , Y. Yang, J. Appl. Phys. 98 (2005) 043704. 
+[43] Fill factor in organic solar cells, D. Gupta, S. Mukhopadhyay and K.S. Narayan, Sol. Energy 
+Mater. Sol. Cells 94 (2010) 1309–1313. 
+[44] Examining the Effect of the Dipole Moment on C harge Separation in Donor Acceptor Polymers 
+for Organic Photovoltaic Applications, B. Carsten, J. M. Szarko, H. J. Son, W. Wang, L. Lu, F. He, B. 
+S. Rolczynski, S. J. Lou, L. X. Chen, L. Yu, J. Am.  Chem. Soc. 133 (2011) 20468–20475. 
+[45] Design Rules for Donors in Bulk-Heterojunction  Solar Cells  Towards 10 % 
+Energy-Conversion Efficiency, M.  C. Scharber, D. Mühlbacher, M. Koppe, P. Denk, C. W aldauf, A.  J. 
+Heeger, C.  J. Brabec, Adv. Mater. 18 (2006) 789–794. 
+[46] Origin of the open-circuit voltage of organic thin-film solar cells based on conjugated polymers,  
+T. Yamanari, T. Taima, J. Sakai, K. Saito, Sol. Ene rgy Mater. Sol. Cells, 93 (2009) 759–761. 
+[47] Dielectric Effect on the Photovoltage Loss in Organic Photovoltaic Cells, S. Chen, S.-W. Tsang, 
+T.-H. Lai, J. R. Reynolds, F. So, Adv. Mater. 26 (2 014) 6125–6131. 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPT[48] Electroluminescence from Charge Transfer State s in Polymer Solar Cells, K. Tvingstedt, K. 
+Vandewal, A. Gadisa, F. Zhang, J. Manca, O. Inganäs , J. Am. Chem. Soc. 131 (2009) 11819–11824. 
+ 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTHighlights 
+►The synthesis of the amorphous D-A polymer, poly(NT D-TPA), is reported. 
+►Poly(NTD-TPA) had an absorption edge at longer wave lengths than poly(CR-TPA). 
+►BHJ OPVs based on poly(NTD-TPA) exhibited a PCE of 2.15%. 
+ 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTSupporting Information for: 
+ 
+Synthesis and photovoltaic properties of naphthobis thiadiazole-triphenylamine- 
+based donor-acceptor π-conjugated polymer 
+ 
+Takeshi Yasuda a* , Yuki Shinohara b, Yutarou Kusagaki b, Takaaki Matsuda c, Liyuan Han a, 
+Tsutomu Ishi-ic*  
+ 
+aOrganic Thin-Film Solar Cells Group, Photovoltaic M aterials Unit, National Institute 
+for Materials Science (NIMS), 1-2-1 Sengen, Tsukuba , Ibaraki 305-0047, Japan 
+bMaterial Engineering Advanced Course, Advanced Engi neering School, Kurume 
+National College of Technology, 1-1-1, Komorino, Ku rume, Fukuoka 830-8555, Japan 
+cDepartment of Biochemistry and Applied Chemistry, K urume National College of 
+Technology, 1-1-1 Komorino, Kurume, Fukuoka 830-855 5, Japan 
+Correspondence to: T. Yasuda (E-mail: YASUDA.Takesh i@nims.go.jp) or T. Ishi-I 
+(E-mail: ishi-i@kurume-nct.ac.jp) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTFabrication and characterization of Polymer:PC 60 BM (1:4)-based OPV cells 
+ 
+To accentuate the absorption peak at the wavelength  of 553 nm due to intramolecular 
+charge transfer from TPA donors to NTD acceptors in  the poly(NTD-TPA) [Fig. 2(a)], 
+BHJ OPVs with PC 60 BM that has not absorption at visible wavelengths w ere fabricated 
+and characterized. The OPV cells were fabricated in  the following configuration: ITO/ 
+PEDOT:PSS/ Polymer:PC 60 BM (1:4)/ LiF/ Al. The fabrication and characteriza tion 
+methods of these OPVs are the same as those of BHJ OPVs in the main text with the 
+exception of using PC 60 BM instead of PC 70 BM.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. S1. IPCE spectra of BHJ OPV cells based on poly(NTD-TP A):PC 60 BM(1:4) and 
+poly(CR-TPA):PC 70 BM(1:4). 
+ 
+ 
+ 
+ 
+Table S1. Photovoltaic parameters for ITO/PEDOT:PSS (40 nm)/v arious BHJ 
+layers/LiF (1 nm)/Al (80 nm) illuminated at 100 mW cm −1 of AM 1.5G. 
+ 
+ 
+ BHJ layer 
+Polymer:PC 60BM(1:4) Thickness 
+(nm) Jsc  
+(mA  cm −2) Voc 
+(V) FF PCE 
+(%) 
+poly(NTD-TPA) 98 2.86 0.77 0.35 0.77 
+poly(CR-TPA) 107 1.78 0.68 0.32 0.38 010 20 30 40 50 60 
+300 400 500 600 700 800 900 IPCE (%) 
+Wavelength (nm) ە poly(NTD-TPA) 
+ڸ poly(CR-TPA) 
+MANUSCRIPT 
+ACCEPTED
+ACCEPTED MANUSCRIPTOut-of-plane X-ray diffraction (XRD) measurement of  BHJ films 
+ 
+Out-of-plane XRD measurement was carried out with a  RINT2500 (Rigaku 
+Corporation). Thin films of the polymer:PC 70 BM (1:4) spin-coated onto SiO 2 (300 nm) 
+coated Si wafers were analyzed by XRD using a stand ard θ-2θ scan with Cu K α 
+radiation operated at 40 kV and 300 mA. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Fig. S2. XRD patterns of poly(NTD-TPA):PC 70 BM(1:4) (thickness of 72 nm) and 
+poly(CR-TPA):PC 70 BM(1:4) (thickness of 73 nm).  10 210 310 410 5
+5 10 15 20 25 30 Intensity (cps) 
+2ȟȟ ȟȟ(degrees) - - -  poly(NTD-TPA):PC 
+70 BM 
+- - -  poly(CR-TPA):PC 70 BM 

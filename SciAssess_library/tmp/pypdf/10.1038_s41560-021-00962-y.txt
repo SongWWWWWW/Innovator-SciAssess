@@ -1,0 +1,2334 @@
+Articles
+https:/ / doi.org/10.1038/s41560-021-00962-y1Department of Chemical Engineering, Stanford University, Stanford, CA, USA. 2Department of Chemistry, Stanford University, Stanford, CA, USA. 
+3Department of Materials Science and Engineering, Stanford University, Stanford, CA, USA. 4College of Chemistry Nuclear Magnetic Resonance Facility 
+(CoC-NMR), University of California, Berkeley, CA, USA. 5Stanford Institute for Materials and Energy Sciences, SLAC National Accelerator Laboratory, 
+Menlo Park, CA, USA. ✉e-mail: jianq@stanford.edu; yicui@stanford.edu; zbao@stanford.eduLithium (Li) metal battery is highly pursued as the next-  
+generation power source1,2. However, the implementation of 
+Li metal anode is hindered by poor cycle life, which origi -
+nates from uncontrollable Li/electrolyte side reactions and the 
+resulting unstable and fragile solid–electrolyte interphase (SEI). Subsequently, the notorious issues such as cracking of SEI, dendritic 
+Li growth and ‘dead Li’ formation generate a vicious cycle, leading 
+to irreversible Li consumption and finally battery failure
+3–5.
+Liquid electrolyte engineering is regarded as a cost-effective and 
+pragmatic approach6–10 to address the root cause, that is, uncontrol -
+lable parasitic reactions between Li metal anodes and electrolytes. By fine-tuning electrolyte components, the SEI chemistry and Li morphology can be regulated to improve Li metal cyclability. Several 
+promising strategies have been investigated, including high concen
+-
+tration electrolytes11, localized high concentration electrolytes12,13, 
+mixed solvents14–16, additive tuning17, liquified gas electrolytes18, 
+dual-salt-dual-solvent electrolytes19,20 and single-salt-single-solvent 
+electrolytes21–25.
+To enable practical Li metal or anode-free batteries, several key 
+requirements10,21,26 should be simultaneously fulfilled for a promis -
+ing electrolyte. First, high Coulombic efficiency (CE) including the 
+initial cycles, that is, fast activation of Li metal anode; second, anodic stability to avoid cathode corrosion; third, low electrolyte consump
+-
+tion under practical operating conditions such as lean electrolyte and limited Li inventory; fourth, moderate Li salt concentration for cost-effectiveness and last, high boiling point and the absence of any 
+gassing issue to ensure processability and safety.
+Beyond these requirements, high ionic conductivity is another 
+critical parameter for realistic cycling rates. Several papers
+21,27–29 reported improved Li metal stability using weakly solvating solvents. 
+However, insufficient solvation will cause ion clustering, poor ion motion and low solubility of salts, leading to low ionic conductivity. Therefore, fine-tuning of the solvation capability
+30 of the solvent is 
+necessary to simultaneously achieve Li metal cyclability, oxidative stability and ionic conductivity of the electrolyte.
+In this work, we systematically investigate a family of 
+fluorinated-1,2-diethoxyethane (fluorinated-DEE) molecules that are readily synthesized on large scales to use as the electrolyte sol
+-
+vents. Selected positions on 1,2-diethoxyethane (DEE, distinct from the diethyl ether previously reported
+24) are functionalized with 
+various numbers of fluorine (F) atoms through iterative tuning, to reach a balance between CE, oxidative stability and ionic conduc
+-
+tion (Fig. 1a). Paired with 1.2 M lithium bis(fluorosulfonyl)imide 
+(LiFSI), these fluorinated-DEE-based, single-salt-single-solvent electrolytes are thoroughly characterized. Their Li
++–solvent bind -
+ing energies and geometries (from density functional theory (DFT) calculations), solvation environments (from solvation free energy measurements
+31, 7Li-nuclear magnetic resonance (NMR), 
+molecular dynamics simulations and diffusion-ordered spectros -
+copy (DOSY)32), and results in batteries (measured ion conduc -
+tivities and cell overpotentials) are found to be tightly correlated with each other. The above studies lead to an unexpected finding: a partially fluorinated, locally polar –CHF
+2 group results in higher 
+ionic conduction than fully fluorinated –CF3 while still maintain -
+ing excellent electrode stability. Specifically, the best-performing F4DEE and F5DEE solvents both contain –CHF
+2 group(s). In 
+addition to high ionic conductivity and low and stable overpoten -
+tial, they achieve roughly 99.9% Li CE with ±0.1% fluctuation as Rational solvent molecule tuning for high- 
+performance lithium metal battery electrolytes
+Zhiao Yu   1,2, Paul E. Rudnicki1, Zewen Zhang   3, Zhuojun Huang3, Hasan Celik4, 
+Solomon T. Oyakhire1, Yuelang Chen   1,2, Xian Kong1, Sang Cheol Kim3, Xin Xiao   3, Hansen Wang3, 
+Yu Zheng1,2, Gaurav A. Kamat   1, Mun Sek Kim   1,3, Stacey F. Bent1, Jian Qin   1 ✉, Yi Cui   3,5 ✉ and 
+Zhenan Bao   1 ✉
+Electrolyte engineering improved cycling of Li metal batteries and anode-free cells at low current densities; however, high-rate 
+capability and tuning of ionic conduction in electrolytes are desirable yet less-studied. Here, we design and synthesize a 
+family of fluorinated-1,2-diethoxyethanes as electrolyte solvents. The position and amount of F atoms functionalized on 
+1,2-diethoxyethane were found to greatly affect electrolyte performance. Partially fluorinated, locally polar –CHF2 is identified 
+as the optimal group rather than fully fluorinated –CF3 in common designs. Paired with 1.2 M lithium bis(fluorosulfonyl)imide, 
+these developed single-salt-single-solvent electrolytes simultaneously enable high conductivity, low and stable overpotential, 
+>99.5% Li||Cu half-cell efficiency (up to 99.9%, ±0.1% fluctuation) and fast activation (Li efficiency >99.3% within two cycles). 
+Combined with high-voltage stability, these electrolytes achieve roughly 270 cycles in 50-μm-thin Li||high-loading-NMC811 full batteries and >140 cycles in fast-cycling Cu||microparticle-LiFePO
+4 industrial pouch cells under realistic testing conditions. 
+The correlation of Li+–solvent coordination, solvation environments and battery performance is investigated to understand 
+structure–property relationships.
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 94
+Articles Nature eNergywell as fast activation, that is, the CEs of the Li||copper (Cu) half 
+cells reach >99.3% from the second cycle. Aluminium (Al) cor -
+rosion is also suppressed due to the oxidative stability that origi -
+nates from suitable amount of fluorination. These features enable roughly 270 cycles in thin Li (50-μm thick)||high-loading-NMC811 (LiNi
+0.8Mn0.1Co0.1O2, roughly 4.9 mAh cm−2) full batteries and >140 
+cycles in fast-cycling anode-free Cu||microparticle-LFP (LiFePO4, 
+roughly 2.1 mAh cm−2) industrial pouch cells, both of which stand 
+among the state-of-the-art performances.
+Design logic of fluorinated-DEE molecular family
+Despite the high stability towards Li metal anodes and high-voltage cathodes, our previously reported fluorinated 1,4-dimethoxylbutane (FDMB) solvent (Fig. 1a) was found to have the drawbacks of poor 
+ionic conductivity and large overpotential
+16,21,33, which stem from 
+the weak solvation ability of FDMB molecules (Fig. 1b). Such a fea -
+ture hindered ion diffusion due to the formation of ionic clusters 
+as most electrolyte solvates, while on the other hand benefiting Li metal anode stability
+11,34. To address this issue, we rationalize that 
+ethylene oxide structure may be desirable as it is a known and widely used segment
+27,35 for good solvation and separating Li+ and the 
+anion. The ether groups in the ethylene oxide segment, separated by two methylene groups, can form a stable five-member ring with Li
++ 
+(Fig. 1c), thus enhancing cation–anion separation. Such a chelat -
+ing structure has been commonly observed in liquid electrolytes27 
+containing 1,2-dimethoxyethane (DME) and in solid polymer elec -
+trolytes35 using polyethylene oxide. However, here we select DEE 
+(Fig. 1a) instead of DME as the starting backbone for the following 
+additional reasons. First, the DEE electrolyte has been inadequately 
+studied in the community despite recent reports on its superior 
+high-rate performance than DME for Li metal27,28 and silicon36 
+anodes. Second, the ethyl terminal groups of DEE provide more structural tunability than DME and suitable β-fluorination
+32,37,38 is 
+expected to endow DEE with both stability and high conductivity.
+As will be elaborated in the following sections, the Li metal 
+CE and oxidative stability of unmodified DEE still fall short when tested under strict full-cell conditions, albeit performing slightly better than DME. Therefore, starting from DEE structure, we first incorporate the electron-withdrawing –CF
+3 groups39 in the 
+β-position of DEE, to enhance both Li metal and oxidative stabil -
+ity while retaining its solvation ability of –O– groups (Fig. 1a,d). The two obtained electrolyte solvents, F3DEE and F6DEE (Fig. 1a), are found to outperform their DEE counterpart in Li metal batter
+-
+ies, although overfluorination decreases the ionic conductivity of F6DEE. Next, we further finely tune the degree of fluorination, that 
+is, changing from –CF3 groups to –CHF2, to obtain more ionically 
+conductive and stable solvents, F4DEE and F5DEE (Fig. 1a). The 
+partially fluorinated, asymmetric –CHF2 group, as will be discussed 
+in detail later, contains a local dipole (Fig. 1e) that enables strong intermolecular interactions in F4DEE and F5DEE and better Li
++ 
+solvation than its all-fluorinated, symmetric counterpart, –CF3  
+(Fig. 1d). The stronger intermolecular interaction is also evidenced 
+by the high boiling points and viscosities measured for F4DEE and F5DEE (Supplementary Figs. 1 and 2 and Supplementary Table 1). 
+The iteratively designed molecules F4DEE and F5DEE integrate 
+several desired properties, including fast ion conduction, low and stable cell overpotential, high Li metal efficiency, fast activation and oxidative stability.
+None of the designed molecules are commercially available, and 
+they were obtained by two-step syntheses on large scales (Methods). The general physicochemical properties of this molecular family and their 1.2 M LiFSI electrolytes are determined and shown in 
+Supplementary Table 1.
+Improved ionic transport by experimental results
+The critical targets in this work are to improve the ionic conductiv -
+ity and interfacial transport issues of the already high-performing FDMB electrolyte. The 1 M LiFSI/FDMB electrolyte was used to 
+maintain consistency with our previous reports
+16,21,33 while 1.2 M 
+LiFSI was dissolved in fluorinated-DEEs for optimized conductiv -
+ity. The ionic conductivities measured with separators followed the trend of LP40 ≅ DEE ≫ F4DEE ≅ F3DEE > F5DEE ≫ F6DEE ≅ FD
+MB (Fig. 2a), which is fully consistent with our rationales. Those 
+measured without separators by Swagelok cells showed a similar 
+trend (Fig. 2b , Supplementary Fig. 2 and Supplementary Table 1), 
+although the values are higher due to the absence of the separator.
+Li||Li symmetric cells were used to evaluate the overall ionic 
+transport, especially interfacial conduction. As shown in Fig. 2c, the overpotential of 1 M LiFSI/FDMB cell vastly increased with cycling; 
+by contrast, the cells using fluorinated-DEE electrolytes main
+-
+tained stable and low overpotentials. The electrochemical imped -
+ance spectra (EIS) of Li||Li cells and the voltage plateau of Li||Cu cells at different cycle numbers confirmed these cycling observa
+-
+tions (Supplementary Figs. 3–9). Although the large overpotential increase in the FDMB electrolyte caused only a small capacity drop in full cells according to our previous reports
+16,21,33, the excellent 
+maintenance of low overpotential in fluorinated-DEE electrolytes is required for realistic batteries. The zoomed-in plot of Li||Li cycling DEEa
+CF3OO
+OO
+CF3OO CF3F2HC
+F2HCOO CHF2
+OO CF3F3DEE F4DEE
+F6DEE F5DEEDesign logic flow
+Electron-withdrawing
+–CF3
+for electrode stabilityLocally polar
+–CHF2
+for fast conduction O
+OFF
+FF
+FDMBCloser distance between
+–O– groups
+for favourable solvation
+O O
+Li+Li+O O
+O O
+Li+–DME Li+–PEOO
+FFFOverall-group dipole
+O
+FFHOverall-group dipole
+Local dipolec d e
+O
+C
+F2OFFLi+ b
+Li+–FDMB
+Weak solvation Strong solvation Locally symmetric Locally asymmetric
+Fig. 1 | Step-by-step design principles of the fluorinated-DEE solvent family. a, Logical flow, starting from FDMB, for the design of the fluorinated-DEE 
+family. b, Weak Li+–FDMB coordination structure. c, Conventional strong coordination structure of Li+–EO segments. T wo examples are given here: Li+–
+DME in liquid electrolytes and Li+–polyethylene oxide (PEO) in solid polymer electrolytes. d,e, Spatial configuration and dipole direction of –CF3 (d) and 
+–CHF2 (e).
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 95
+Articles Nature eNergyoverpotentials shows the trend of DEE < F3DEE ≅ F4DEE < F5DEE 
+≪ F6DEE ≪ FDMB (Fig. 2d), which is in accord with the inverse of 
+the ion conductivity trends mentioned above.
+Rationales for improved ionic conduction
+In addition to the experimental observations, we here rationalize 
+the improvement of ionic transport in fluorinated-DEE electrolytes via thorough theoretical studies, and correlate both theoretical and 
+experimental results for better understanding the structure–prop
+-
+erty relationships.
+We first used DFT to determine optimized binding configura -
+tions between Li+ and each type of solvent molecule (Fig. 3a–f ). 
+While the coordination structure of Li+–FDMB and Li+–DEE 
+matched with those in the previous report21, the Li+ ions all showed 
+tripod or tetrapod coordination geometry with fluorinated-DEEs 
+whose F atoms interacted with Li+ ions. The Li+ showed stronger 
+interaction (that is, shorter Li–F distance) with –CHF2 than –CF3. 
+Taking Li+–F5DEE as a representative example (Fig. 3f ), the Li–F 
+(on –CHF2) distance was 1.96 Å versus 2.04 Å for –CF3. The nonpar -
+ticipation of –CF3 in Li+ solvation was also proved by Amanchukwu 
+et al.25 recently. Such a stronger interaction between Li+ and the 
+–CHF2 group can be rationalized by the fact that –CHF2 group is 
+locally polar and more negatively charged than –CF3 in the calcu -
+lated electrostatic potentials (Fig. 1e and Supplementary Fig. 10). The upfield shift of –CHF
+2 signals detected by 19F-NMR spectra of 
+fluorinated-DEE electrolytes also supports this Li–F interaction40,41 
+(Supplementary Fig. 11).
+Molecular dynamics simulations were conducted to further 
+investigate the Li+ solvation sheath and determine the distribu -
+tion of Li+ solvates (Fig. 3g–l and Supplementary Figs. 12–17).  The functional groups tightly interacting with Li+ in the first solva -
+tion sheath were consistent with those in the aforementioned DFT results. Particularly, the Li–F radial distribution functions (RDFs) of simulated 1.2 M LiFSI/F5DEE clearly demonstrated more F 
+atoms on –CHF
+2 participating in Li+ solvation than those on –CF3 
+(Supplementary Fig. 17). More information was provided by the dis -
+tribution of Li+ solvates, that is, percentages of solvent surrounded 
+Li+ (SSL), Li+–anion single pair (LASP) and Li+–anion cluster (LAC), 
+each of which has a distinct number of Li+ coordinating anions of 
+0, 1 and ≥2 in the primary solvation sheath, respectively. It is note -
+worthy that the classification of these Li+ solvates is slightly differ -
+ent from the conventional definition of solvent separated ion pair, contact ion pair or aggregate
+11,15,24,25. The latter ones use the anion as 
+the centre to count the coordinating Li+ number; instead, the SSL, 
+LASP and LAC herein are proposed on the basis of Li+ solvation 
+structures. In all electrolytes, LAC dominated the Li+ solvate species 
+but the content of SSL and LASP (both classified as non-LAC) var -
+ied dramatically from one electrolyte to another, indicating substan -
+tial difference in ion dissociation degree. While almost no SSL and only a small proportion of LASP was observed in FDMB or F6DEE electrolytes, the non-LAC increased in the order of F5DEE (7.5% 
+SSL + 11.9% LASP), F4DEE (9.5% SSL + 10.3% LASP), F3DEE 
+(4.9% SSL + 31.4% LASP) and DEE (12.0% SSL + 37.6% LASP).
+To explain structure–property correlations in depth, the follow
+-
+ing seven parameters/properties were leveraged to cross-validate 
+the Li+–solvent interaction, solvation environments and properties 
+measured in batteries (Fig. 3m): (1) Li+–solvent binding energies 
+from DFT (Fig. 3a–f ); (2) coordinating solvent numbers calculated 
+from DOSY–NMR32 (Supplementary Table 2 and Supplementary 
+Fig. 18); (3) non-LAC percentages from molecular dynamics  
+a
+Ionic conductivity (mS cm–1)
+Ionic conductivity (mS cm–1) 1 M LiFSI/FDMB
+1.2 M LiFSI/DEE
+1.2 M LiFSI/F3DEE
+1.2 M LiFSI/F6DEE
+1.2 M LiFSI/F4DEE
+1.2 M LiFSI/F5DEE
+c
+0 100 200 300 400–0.6–0.4–0.200.20.40.60.81.01 M LiFSI/FDMB
+1.2 M LiFSI/DEE
+1.2 M LiFSI/F3DEE   1.2 M LiFSI/F6DEE
+1.2 M LiFSI/F4DEE   1.2 M LiFSI/F5DEE
+Overpotential (V)
+Cycling time (h)DEE < F3DEE /uni2248 F4DEE
+< F5DEE << F6DEE << FDMBd
+190 200 210 220 230–0.3–0.2–0.100.10.20.30.4
+Overpotential (V)
+Cycling time (h)LP40
+02.04.06.08.010.012.014.01 M LiFSI/FDMB
+1.2 M LiFSI/DEE
+1.2 M LiFSI/F3DEE
+1.2 M LiFSI/F6DEE
+1.2 M LiFSI/F4DEE
+1.2 M LiFSI/F5DEEb
+00.060.120.180.240.300.360.420.48
+Fig. 2 | Ionic conductivity and cycling overpotential of FDMB and fluorinated-DEE electrolytes. a,b, Ionic conductivities of developed electrolytes with (a) 
+and without (b) separators. Each bar stands for the mean of two replicated ion conductivity measurements and every single measurement is shown with hollow dots. The 1 M LiFSI/FDMB data in b were extracted from ref. 
+21. c,d, Cycling performance of Li||Li symmetric cells. Note: d is a portion of c (from 190 
+h to 230 h) to enable visualization of the overpotential trends.
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 96
+Articles Nature eNergysimulations (Fig. 3g–l and Supplementary Figs. 12–17); (4) chemical 
+shifts of 7Li-NMR (Supplementary Fig. 19); (5) solvation free ener -
+gies measured according to our recent work31 (Supplementary Fig. 
+20); (6) ionic conductivities shown in Fig. 2a and (7) overall cycling overpotentials of Li||Li cell extracted from Fig. 2c (converted to 
+inversed overpotentials to better represent conduction property).As plotted in Fig. 3m, these parameters follow similar trends 
+against the choice of electrolytes. The main logic and rationales 
+are as follows. First, more solvent molecules participating in the Li
++ solvation sheath, that is, higher coordination numbers calcu -
+lated by DOSY and more non-LAC solvates shown in molecular dynamics simulations, indicate greater binding ability and stronger 
+ Fig. 3 | Theoretical and experimental study on the Li+ solvation structures and the structure–property correlations. a–f, Coordination structures and 
+binding energies between one Li+ ion and one solvent molecule calculated using DFT. a, Li+–FDMB. b, Li+–F6DEE. c, Li+–F5DEE. d, Li+–F4DEE. e, Li+–F3DEE. 
+f, Li+–DEE. g–l, Most probable solvation structures of the first Li+ solvation sheath from molecular dynamics (MD) simulations and the distribution of 
+different Li+ solvates, that is, SSL, LASP and LAC. g, 1 M LiFSI/FDMB. h, 1.2 M LiFSI/F6DEE. i, 1.2 M LiFSI/F5DEE. j, 1.2 M LiFSI/F4DEE. k, 1.2 M LiFSI/
+F3DEE. l, 1.2 M LiFSI/DEE. The coordinating atoms on solvents (O and F) are labelled. Colour scheme of molecules: Li, dark grey; F, pink; O, red; C, light 
+blue; N, navy; S, yellow; and H, white. m, Structure–property relationship plot of Li+–solvent binding, solvation environments and properties measured in 
+batteries. The axes are shown in gradient height and each axis corresponds to the line chart with the same colour.
+aDFT, Li+–FDMB complexfDFT, Li+–DEE complexeDFT, Li+–F3DEE complexbDFT, Li+–F6DEE complexdDFT, Li+–F4DEE complexcDFT, Li+–F5DEE complex
+Strong binding Weak/poor interaction
+gMD, 1M LiFSI/FDMBlMD, 1.2 M LiFSI/DEEkMD, 1.2 M LiFSI/F3DEEhMD, 1.2 M LiFSI/F6DEEjMD, 1.2 M LiFSI/F4DEEiMD, 1.2 M LiFSI/F5DEE
+m
+1 M LiFSI/
+FDMB1.2 M LiFSI/
+DEE1.2 M LiFSI/
+F3DEE1.2 M LiFSI/
+F6DEE1.2 M LiFSI/
+F4DEE1.2 M LiFSI/
+F5DEEO O
+1.86 ÅO O
+F1.91 Å
+2.02 ÅO O
+FHC
+FCHF
+F1.99 Å
+1.98 ÅO O
+F F1.98 Å
+2.03 ÅO O
+FHC
+F F1.99 Å
+1.96 Å 2.04 Å
+FDMBOFFSI–
+Li+FSI–
+FSI–
+Li+Li+FSI–
+Li+FSI–
+FSI–
+Li+ Li+Li+
+Li+Li+ Li+Li+
+Li+O
+C
+F2F2C F2C CF2CF2
+OFF1.89 Å
+1.87 Å
+Li+-solvent
+bindingSolvation environmentProperties measured 
+in batteriesSolvent surrounded Li+ (SSL, Li+ (FSI)0) Li+–anion single pair (LASP, Li+(FSI)1) Li+–anion cluster (LAC, Li+(FSI)≥2) Distribution of Li+ solvates:1.7
+8.0
+90.30.4
+8.9
+90.77.5
+11.9
+80.69.5
+10.3
+80.24.9
+31.4
+63.712.0
+37.650.4
+3020100–10
+Solvation free energy (kJ mol–1)
+00.020.040.060.080.10
+Overpotential–1 (mV–1)
+00.10.20.30.4
+Ion conductivity (mS cm–1)–1.2–1.0–0.8–0.6–0.4
+7Li-NMR shift (ppm)200220240260280300
+Binding energy by DFT (kJ mol–1)
+0102030405060
+Non-LAC percentage by MD 1.41.61.82.02.22.4
+Coordinating solvent number by DOSYStructure–property correlation plotBinding energy: 202.1 kJ mol–1266.0 kJ mol–1273.5 kJ mol–1293.5 kJ mol–1274.8 kJ mol–1283.8 kJ mol–1
+O
+F6DEEOF
+F4DEEO
+F3DEEO
+DEEOF
+F5DEE
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 97
+Articles Nature eNergyLi+–solvent interaction regardless of minor deviations in the 
+trend24,42; meanwhile, more coordinating solvents dispel electron-  
+dense FSI– anions near Li+ and cause downfield (less negative) shift 
+of 7Li-NMR peak. Second, solvation free energy is an overall esti -
+mation of the solvation environment31 (and the extent of Gibbs free 
+energy decrease) between Li+ ions and surrounding species includ -
+ing both solvents and anions. Since the anion was fixed as FSI– in 
+this work, stronger binding solvents will lead to more negative solva -
+tion energies. Third, at moderate concentrations where the vehicu -
+lar mechanism dominates Li+ transport11,34, strong binding solvents 
+and good solvation reduce severe Li+–FSI– clustering (revealed by 
+increasing non-LAC percentage and downfield 7Li shift), and result 
+in separated mobile Li+ charge carriers11,24,25,36 that are responsible 
+for the higher ionic conductivity and lower overall overpotential 
+obtained in batteries. Last but not the least, it is worth noting that 
+all the fluorinated-DEEs should still be classified as weakly solvat -
+ing solvents; however, fine-tuning of fluorination enables sufficient 
+solvation for fast transport while retaining electrode stabilities.
+These arguments can be further cross-validated by attenuated 
+total reflection–Fourier transform infrared spectroscopy (ATR–FTIR, Supplementary Fig. 21). All these factors and their correla
+-
+tions are consistent with each other and fill a broad range of scales ranging from molecular-level structure to mesoscopic Li
++ solvation 
+cluster statistics to bulk electrolyte properties, and finally to battery performance.
+Enhanced Li metal and oxidative stability
+Next, we investigated the electrolyte stability at Li metal anode and at high voltage separately. As shown in Fig. 4a, activation dur
+-
+ing initial cycles was tested using conventional Li||Cu half-cell  
+setup at 0.5 mA cm−2 current density and 1 mAh cm−2 areal capacity.  The 1 M LiFSI/FDMB showed a five-cycle activation before ramp -
+ing up to 99% CE21; while the DEE electrolyte never reached a CE 
+of 99% (Supplementary Fig. 22). This confirms the argument above that DEE possesses fast ion conduction but sacrifices Li metal 
+stability. In accord with our design, F3DEE and F6DEE solvents 
+showed a substantial improvement over DEE, with activation peri
+-
+ods measured to be around 30 and 90 cycles, respectively (Fig. 4a 
+and Supplementary Fig. 22), confirming the benefit of fluorina -
+tion. However, tens of activation cycles are still far from ideal case. The partially fluorinated electrolytes that contain –CHF
+2 groups  
+(Fig. 1a) performed much better, as the Li metal anode in F4DEE 
+and F5DEE was activated within only three and four cycles, respec -
+tively. The CE of Li||Cu half cells using 1.2 M LiFSI/F5DEE was 
+further boosted to roughly 99.9% when hard spring component (thus high pressure) was implemented in coin cells (Fig. 4b and 
+Supplementary Fig. 23). Such a high average CE is reliable
+10 since 
+the fluctuation range is as low as ±0.1% from the 100th to the 580th 
+cycle even under ambient conditions (Fig. 4c and source data of 
+Fig. 4). When the areal capacity was increased to 5 mAh cm−2, the 
+CE rapidly reached roughly 99.5% and the activation could even 
+be completed by the second cycle (the second cycle CE > 99.3%), 
+which is one of the fastest among the state-of-the-art electrolytes (Fig. 4d). At high current densities (>4 mA cm
+−2), the CE of Li||Cu 
+cells showed a slight decrease and fluctuation (Supplementary Fig. 24). The benefit of fluorinated-DEE electrolytes was further 
+validated by Aurbach CE measurements
+43,44, in which F4DEE and 
+F5DEE showed higher average CEs than other electrolytes (Fig. 4e 
+and Supplementary Fig. 25).
+The anodic stability was evaluated by linear sweep voltammetry 
+(LSV) of Li||Al half cells, where the leakage current is a good met -
+ric to evaluate the corrosion of Al current collector7,23. As shown in 1.2 M LiFSI/F4DEE, >99.4%
+1.2 M LiFSI/F5DEE, 99.74/99.90%a
+e0246810121416182095969798991001011021 M LiFSI/FDMB, 5 cycles
+1.2 M LiFSI/DEE, never
+1.2 M LiFSI/F3DEE, >30 cycles
+1.2 M LiFSI/F6DEE, >90 cycles
+1.2 M LiFSI/F4DEE, 3 cycles
+1.2 M LiFSI/F5DEE, 4 cycles
+Cycle number
+010 20 30 40 50 60 70 80–0.200.20.40.60.81.0
+Voltage (V)
+Time (h)1 M LiFSI/FDMB, 99.4%
+1.2 M LiFSI/DEE, 99.0%
+1.2 M LiFSI/F3DEE, 99.3%
+1.2 M LiFSI/F6DEE, 99.3%
+1.2 M LiFSI/F4DEE, 99.5%
+1.2 M LiFSI/F5DEE, 99.5%
+05101520
+Current (µA cm–2)
+3.0 3.2 3.4 3.6 3.8 4.0 4.2 4.4 4.6 4.8
+Voltage versus Li+/Li (V)LP30+2%VC+10%FEC
+1 M LiFSI/FDMB
+1.2 M LiFSI/DEE
+1.2 M LiFSI/F3DEE
+1.2 M LiFSI/F6DEE
+1.2 M LiFSI/F4DEE
+1.2 M LiFSI/F5DEEfc
+0 100 200 300 400 500 60096979899100101102
+Cycle numberb
+99.9%
+99.4%
+(Replicated cells for each) (Replicated cells for each)
+(Replicated cells for each)d
+02468101214161820222426979899100101102
+CE (%)CE (%) CE (%) CE (%)
+Cycle number1.2 M LiFSI/F4DEE, 2 cycles
+1.2 M LiFSI/F5DEE, 2 cycles100 200 300 400 500 60099.2099.3099.4099.5099.6099.7099.8099.90100.00100.10100.20
+Cycle number1.2 M LiFSI/F5DEE
+99.74/99.90% ± 0.10%, replicated cells
+Fig. 4 | Li metal efficiency and high-voltage stability. a–d, Li||Cu half cells showing the Li metal initial activation at 0.5 mA cm−2 current density and 
+1 mAh cm−2 areal capacity (a), long cycling at 0.5 mA cm−2 and 1 mAh cm−2 (b,c), and initial activation at 0.5 mA cm−2 and 5 mAh cm−2 (d). Note: c is  
+the zoomed-in plot of b from the 100th to the 600th cycles. e, Aurbach protocol43,44 in Li||Cu half cells to calculate the average Li metal CE (replicated 
+results are shown in Supplementary Fig. 25). f, LSV of Li||Al half cells to show anodic stability and tolerance to Al corrosion. Note: replicated cell results  
+are shown in a–d.
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 98
+Articles Nature eNergy
+1 M LiFSI/FDMB1 M LiFSI/FDMBc d e
+0 50 100 150 200050100150200250300
+Discharge specific capacity (mAh g–1)
+Discharge specific capacity (mAh g–1)Discharge specific capacity (mAh g–1)
+Cycle number1.2 M LiFSI/DEE
+1.2 M LiFSI/F3DEE 1.2 M LiFSI/F6DEE
+1.2 M LiFSI/F4DEE 1.2 M LiFSI/F5DEE
+i j k
+0 40 80 120 160050100150200250
+ 1.2 M LiFSI/F4DEE *3
+ 1.2 M LiFSI/F5DEE *2Total capacity (mAh) Total capacity (mAh) Total capacity (mAh)
+Cycle number0 20 40 60 80 100 120 140050100150200250
+Cycle number80% retention 80% retention
+ 1.2 M LiFSI/F4DEE *4
+ 1.2 M LiFSI/F5DEE *2
+0 20 40 60 80 100050100150200250
+Cycle number 1.2 M LiFSI/F4DEE *3
+ 1.2 M LiFSI/F5DEE *280% retentionCu (–)
+Separator and electrolyteNMC or LFPAl (+)
+Thin Lib a
+Al case Steel caseCu (–)
+Separator and electrolyteNMC or LFPAl (+) Al (+)
+Pouch
+1 M LiFSI/FDMBf
+1.2 M LiFSI/F3DEE
+1.2 M LiFSI/F6DEE
+1.2 M LiFSI/F4DEE
+1.2 M LiFSI/F5DEE
+0 20 40 60 80 100 120050100150200250
+Total capacity (mAh)
+Cycle numberg h0 50 100 150 20000.20.40.60.81.0
+Polarization (V)
+Cycle number
+1.2 M LiFSI/DEE
+1.2 M LiFSI/F3DEE
+1.2 M LiFSI/F6DEE
+1.2 M LiFSI/F4DEE
+1.2 M LiFSI/F5DEE
+0 50 100 150 200100110120130140150160170
+Cycle number0 50 100 150 20000.20.40.60.81.01.21.4
+Polarization (V)
+Cycle number80% retention
+1.2 M LiFSI/F4DEE
+1.2 M LiFSI/F5DEE80% retention
+80% retention030 60 90120 150 180 210 240 270050100150200250300
+Cycle number(Replicated coin cells for each)(Replicated coin cells for each)
+(Replicated pouch cells for each)
+(Replicated pouch cells for each) (Replicated pouch cells for each) (Replicated pouch cells for each)50 µm Li || 4.9 mAh cm–2 NMC81 1, 2.8–4.4 V ,
+0.2 C charge/0.3 C discharge, E/C /uni22488 g Ah–150 µm Li || 4.9 mAh cm–2 NMC81 1, 2.8–4.4 V ,
+0.1 C charge/0.3 C discharge, E/C /uni22488 g Ah–1
+Cu || 3.1 mAh cm–2 NMC532, 3–4.4 V ,
+0.2 C charge/0.3 C dischage, E/C = 2.4 g Ah–1750 µm Li || 2 mAh cm–2 LFP, 2.5–3.9 V , 
+0.5 C charge/0.5 C discharge, E/C /uni2248 20 g Ah–1Voltage polarization of cells in c
+Voltage polarization of cells in g
+Cu || 2.1 mAh cm–2 LFP, 2.5–3.8 V , 
+0.2 C charge/2 C dischage, E/C = 2.4 g Ah–1Cu || 2.1 mAh cm–2 LFP, 2.5–3.8 V , 
+1 C charge/2 C dischage, E/C = 2.4 g Ah–1Cu || 2.1 mAh cm–2 LFP, 2.5–3.8 V , 
+0.5 C charge/2 C dischage, E/C = 2.4 g Ah–1. . . . . .
+Fig. 5 | Full-cell performance of FDMB and fluorinated-DEE electrolytes. a,b, Cell structure of Li metal full battery (a) and anode-free pouch cell (b).  
+c,d, Long-cycling performance (c) and voltage polarization (d) of thin Li||high-loading-NMC811 coin cells. Conditions: 50-μm thick Li, 4.9 mAh cm−2 
+NMC811, 2.8–4.4 V, 0.2 C charge 0.3 C discharge and electrolyte-to-cathode ratio (E/C) = 8 g Ah−1. e, Long-cycling performance of thin Li||high-loading- 
+NMC811 coin cells. Conditions: 50-μm thick Li, 4.9 mAh cm−2 NMC811, 2.8–4.4 V, 0.1 C charge 0.3 C discharge and E/C = 8 g Ah−1. f, Long-cycling 
+performance of Cu||NMC532 industrial anode-free pouch cells. Conditions: 3.1 mAh cm−2 NMC532, 3–4.4 V, 0.2 C charge 0.3 C discharge and 
+E/C = 2.4 g Ah−1. g,h, Long-cycling performance (g) and voltage polarization (h) of thick Li||microparticle-LFP coin cells. Conditions: 750-μm thick Li, 
+2 mAh cm−2 LFP, 2.5–3.9 V, 0.5 C charge, 0.5 C discharge with random 0.7 C discharge caused by instrument error and E/C = 20 g Ah−1. i–k, Long-cycling 
+performance of Cu||microparticle-LFP anode-free pouch cells with different cycling rates. Conditions: 2.1 mAh cm−2 LFP, 2.5–3.8 V, E/C = 2.4 g Ah−1, slow 
+charge fast discharge (i, 0.2 C charge 2 C discharge) and fast charge fast discharge (j, 0.5 C charge 2 C discharge, and k, 1 C charge 2 C discharge).  Note: replicated cell results are shown in c,e,f,i–k. For NMC811, 1 C = 200 mA g
+−1; for LFP, 1 C = 155 mA g−1.
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 99
+Articles Nature eNergyFig. 4f, the DEE electrolyte was the most vulnerable at high voltage 
+among these electrolytes; however, it was still far more stable against 
+oxidation than DME (Supplementary Fig. 26). The leakage current 
+evolution of FDMB21 under a high-voltage scan was similar to that of 
+a conventional carbonate electrolyte (1 M LiPF6 in ethylene carbon -
+ate/dimethyl carbonate (1/1) with 2% vinylene carbonate and 10% 
+fluoroethylene carbonate, denoted as LP30 + 2%VC + 10%FEC), 
+indicating reasonable high-voltage stability. As expected, the  
+anodic stability of fluorinated-DEE electrolytes generally followed the trend of fluorination: F5DEE ≅ F6DEE > F4DEE ≫ F3DEE. 
+Potentiostatic polarization tests at high voltage and molecular orbital 
+energy level calculations provided similar trends (Supplementary 
+Figs. 27 and 28).
+Performance of Li metal and anode-free full cells
+We proceeded to full cells to test the practicality of these devel -
+oped electrolytes. Two types of Li metal battery are examined in this work: Li metal full cells using thin Li foil (Fig. 5a) and 
+ 
+industrial anode-free jelly-roll pouch cells (Fig. 5b and Supplementary Table 3).
+We first constructed Li metal full cells by pairing thin Li foil 
+(50-μm thick, roughly 10 mAh cm
+−2) with an industrial high-  
+loading NMC811 cathode (roughly 4.9 mAh cm−2). Using the electrolyte-to-cathode ratio of around 8 g Ah−1, these coin cells 
+were cycled at 0.2 C charge and 0.3 C discharge. These conditions 
+are harsh among the state-of-the-art cells26. The cycle life, which is 
+defined as the cycle number before reaching 80% capacity reten -
+tion, followed the trend of F5DEE > F4DEE ≫ F6DEE ≅ F3DEE > F
+DMB ≫ DEE (Fig. 5c). All the cells showed high and stable full-cell 
+CEs before failure (Supplementary Fig. 29a). The cycle life can be 
+further correlated with voltage polarization45, which is defined as 
+the average voltage gap between charge and discharge. As shown 
+in Fig. 5d and Supplementary Figs. 30 and 31, the poorly perform -
+ing DEE showed drastic polarization increase with cycling; while the FDMB and F6DEE showed high yet slowly evolving overpo
+-
+tentials. The polarization of the F3DEE cell sharply increased at roughly 100 cycles, coinciding with when the cell suffered drastic capacity loss. Consistent with our expectation, the overpotentials 
+of the long-cycling F4DEE and F5DEE full cells were low and stable 
+throughout the whole cycle life. Using the best-performing electro
+-
+lyte 1.2 M LiFSI/F5DEE, 50-μm thick Li||4.9 mAh cm−2 NMC811 
+full cells maintained stable capacity for 270 cycles at a slow charg -
+ing rate of 0.1 C, which are among the best high-loading Li metal 
+full-cell performances12,13,26 (Fig. 5e and Supplementary Table 4). 
+Similar to Li metal coin cells, the industrial anode-free pouch cells using single-crystal NMC532 showed the same trend of cycle life 
+and impedance (Fig. 5f and Supplementary Fig. 32). Other types of 
+cell or different cycling conditions also supported these conclusions (Supplementary Figs. 29 and 33–35).
+To better evaluate the effect of fast ionic transport on full-cell 
+performance, we further selected microparticle-LFP , a poorly con
+-
+ductive yet cost-effective cathode material46,47. We started the inves -
+tigation with thick Li||LFP half cells at a slightly higher cycling rate (0.5 C, 1 mA cm
+−2). As demonstrated in Fig. 5g , the highly conduc -
+tive electrolytes, F3DEE, F4DEE and F5DEE, resulted in stable cycling with high capacities. The half cell using a less conductive yet Li-metal compatible F6DEE electrolyte delivered lower spe
+-
+cific capacity. Although the capacity of both DEE and FDMB cells gradually diminished, we ascribed this to different mechanisms
+45: 
+for DEE, oxidation still happened at the charge voltage cut-off and the accumulation of side products increased the cell polarization 
+ 
+(Fig. 5h and Supplementary Fig. 36), leading to capacity loss; for 
+FDMB, its slow ionic conduction and continuously increasing over -
+potential due to residue SEI accumulation16,33 were responsible for 
+its steady capacity decay, which was similar to the thin Li||NMC811 case (Fig. 5c,d and Supplementary Fig. 30). The benefit of stable 
+and low overpotentials using F4DEE and F5DEE (Fig. 5h and 
+Supplementary Fig. 36) was further verified by the rate capability 
+tests of LFP half cells (Supplementary Fig. 37).
+Industrial multilayer anode-free pouch cells using microparticle-
+ 
+LFP (with a practical loading of 2.1 mAh cm−2) were cycled at 
+high rates to examine the limit of the developed electrolytes under stringent conditions. Compared to the lithium-nickel-
+ 
+manganese-cobalt-oxide (NMC) cathodes in anode-free cells, the LFP provides less Li excess inventory on the anode side dur
+-
+ing the first charging and consequently the cycle life will be shorter
+29,46,48–50. Due to this material limitation, LFP-based anode-free 
+batteries have seldom been studied in the community46. As shown 
+in Fig. 5i , at slow charge (0.2 C) and fast discharge (2 C) rate, the 
+F4DEE and F5DEE electrolyte maintained roughly 110 and 140 
+cycles, respectively, before reaching 80% capacity. Faster charg -
+ing rates were further applied. At a 0.5 C charge and 2 C discharge 
+rate, roughly 110 cycles were achieved for both F4DEE and F5DEE  
+(Fig. 5j). When the charging rate was boosted to 1 C, the faster con -
+ducting F4DEE electrolyte outperformed F5DEE, enabling 80–90 
+cycles before fading (Fig. 5k). These fast-cycling conditions are harsh for low-cost microparticle-LFP-based anode-free pouch cells, 
+and the cycle lives are among the state-of-the-art (Supplementary 
+Table 5). Performance of anode-free LFP pouch cells under other 
+a1.2 M LiFSI/F3DEEb1.2 M LiFSI/F6DEE
+c1.2 M LiFSI/F4DEEd1.2 M LiFSI/F5DEE
+e1.2 M LiFSI/F4DEE f1.2 M LiFSI/F5DEE
+Fig. 6 | Li metal morphology in fluorinated-DEE electrolytes. a–d, Li metal 
+morphology after 80 slow cycles (0.2 C slow charge, 0.3 C slow discharge) in Cu||microparticle-LFP anode-free pouch cells using 1.2 M LiFSI in F3DEE (a), F6DEE (b), F4DEE (c) and F5DEE (d), respectively. e,f, Li metal morphology after 90 fast cycles (1 C fast charge, 2 C fast discharge) in Cu||microparticle-LFP anode-free pouch cells using 1.2 M LiFSI in F4DEE (e) and F5DEE (f), respectively. Scale bars, 10 μm.
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 100
+Articles Nature eNergycycling conditions also supported our arguments (Supplementary 
+Fig. 38). Moreover, no gassing issue was observed for these pouch cells after fast cycling even though no degassing procedure was 
+implemented, indicating high safety and ease of manufacturing 
+(Supplementary Fig. 39).
+Li morphology, SEI structure and cathode characterization
+Li metal morphology and SEI properties are crucial for Li metal bat -
+tery performance. Anode-free pouch cells after cycling were chosen here for scanning electron microscope (SEM) examination since they generated the Li deposits under realistic full-cell conditions. 
+After 80 cycles at 0.2 C charge and 0.3 C discharge, the Cu||LFP 
+pouch cells were charged to the upper cut-off voltage, that is, Li
++ 
+ions in LFP cathode were fully deposited as metallic Li on the anode. 
+As shown in Fig. 6a–d and Supplementary Figs. 40 and 41, chunky 
+and desired Li deposits were observed in all fluorinated-DEE elec -
+trolytes. However, careful examination revealed more favourable Li 
+deposition in F4DEE and F5DEE electrolytes where the Li deposits had characteristic length scales much larger than 10 μm (Fig. 6c,d). 
+In particular, the Li deposits in the F4DEE electrolyte were almost flat with few grain boundaries, and such morphology was consistent with its long cycle life in anode-free cells. The diameters of Li depos
+-
+its in F3DEE and F6DEE, in contrast, were slightly lower than 10 μm 
+(Fig. 6a,b). Under fast-cycling condition (1 C charge 2 C discharge), 
+F4DEE and F5DEE maintained chunky Li morphology, which 
+matched well with their outstanding cycle life at a high rate (Fig. 6e,f 
+and Supplementary Fig. 41). The SEM images taken under other cycling conditions (Supplementary Fig. 41) or with Cu||NMC532 pouch cells (Supplementary Fig. 42) exhibited similar features.
+Next, X-ray photoelectron spectroscopy (XPS) was used to 
+examine the SEI compositions. The XPS F1s spectra with sputtering showed a distinct difference between DEE and fluorinated-DEEs, in which the latter contained clear LiF signal while the former only showed trivial signal for this species (Fig. 7a–e). Although 
+ 
+uniformly distributed LiF throughout depth profiling dominated the surface fluorine species in all fluorinated-DEEs, the anion 
+ species –SOxF remained on the top surface of Li metal in F3DEE and 
+F6DEE electrolytes, indicating incomplete anion decomposition or passivation. The LiF-rich, vertically homogeneous SEI in F4DEE 
+and F5DEE corroborates with their outstanding Li metal efficiency 
+(Fig. 4a–e). Depth profiles of other representative elements dem
+-
+onstrated similar observations (Supplementary Figs. 43–45). Such a fine difference agreed well with our careful design rationales evolv
+-
+ing from F3DEE/F6DEE to F4DEE/F5DEE. Furthermore, the O1s spectra showed that Li
+2O was present (Supplementary Fig. 43) and 
+the oxygen content was higher in the fluorinated-DEE electrolytes especially in the best-performing F4DEE and F5DEE, indicat
+-
+ing an oxygen-rich SEI (Fig. 7f ). Such a robust SEI was reported 
+to be beneficial to Li metal efficiency as well as interfacial Li+ ion 
+transport51,52.
+We further performed cryogenic transmission electron micros -
+copy (cryo-TEM) and corresponding energy-dispersive X-ray spectroscopy (cryo-TEM EDS or cryo-EDS) to unveil the fine structural and local chemical information of compact direct SEIs
+33,53 
+on Li metal surface. All compact SEIs in these electrolytes exhib -
+ited thin, uniform and amorphous nanostructure under cryo-TEM  
+(Fig. 7g–k and Supplementary Fig. 46); however, the SEIs in F4DEE 
+and F5DEE were the thinnest, corroborating with their high CE and fast activation. The nitrogen-to-carbon (N/C) ratio by cryo- EDS 
+served as an indicator of anion-derived favourable SEIs since FSI
+– is 
+solely the source of N element in these electrolytes. Much higher N/C 
+ratios were observed in F4DEE and F5DEE (Fig. 7l), correspond -
+ing to more anion-derived SEIs. These facts were cross-validated by other elemental ratios, especially the sulfur-to-carbon (S/C) and fluorine-to-carbon (F/C) (Supplementary Figs. 47 and 48), again 
+indicating anion-derived inorganic-rich SEIs
+16,21,33.
+Robust cathode–electrolyte interphase and suppression of cath -
+ode cracking are also critical for stable full-cell operation23. We ana -
+lysed the elemental composition of cathode–electrolyte interphase 
+by XPS and found that high C and F content yet negligible Ni spe -
+cies were observed on the cathode surface when using FDMB and fluorinated-DEE electrolytes, confirming their cathode protection 
+0.055 0.0580.0680.1370.14419.127.6
+25.528.929.3
+Oxygen atomic content (%)
+ 1.2 M LiFSI/DEEa1.2 M LiFSI/DEEb1.2 M LiFSI/F3DEEc1.2 M LiFSI/F6DEEd1.2 M LiFSI/F4DEEe1.2 M LiFSI/F5DEE
+Intensity (a.u.) Intensity (a.u.) Intensity (a.u.) Intensity (a.u.) Intensity (a.u.)LiF –SOxF –SOxF –SOxF
+N/C elemental ratio690 687 684 681
+Binding energy (eV)0 min
+690 687 684 681
+Binding energy (eV)690 687 684 681
+Binding energy (eV)LiF LiF
+1 min
+2 min
+3 min
+4 min
+690 687 684 681
+Binding energy (eV)LiF
+690 687 684 681
+Binding energy (eV)LiF
+ 1.2 M LiFSI/F3DEE
+ 1.2 M LiFSI/F6DEE
+ 1.2 M LiFSI/F4DEE
+ 1.2 M LiFSI/F5DEE 1.2 M LiFSI/F4DEE
+ 1.2 M LiFSI/F5DEE1.2 M LiFSI/DEE
+1.2 M LiFSI/F3DEE
+1.2 M LiFSI/F6DEEg1.2 M LiFSI/DEEh1.2 M LiFSI/F3DEEi1.2 M LiFSI/F6DEEj1.2 M LiFSI/F4DEEk1.2 M LiFSI/F5DEE
+Li metal
+SEI /uni2248 13 nm SEI /uni2248 16 nmLi metal Li metal
+SEI /uni2248 18 nmSEI /uni2248 25 nmLi metal
+SEI /uni2248 12 nmLi metalf
+l
+Fig. 7 | SEI examination in fluorinated-DEE electrolytes. a–e, XPS F1s depth profiles (by sputtering for different lengths of time) of cycled Li metal 
+electrodes using 1.2 M LiFSI in DEE (a), F3DEE (b), F6DEE (c), F4DEE (d) and F5DEE (e), respectively. a.u., arbitrary units. f, Oxygen atomic contents by XPS of cycled Li metal electrodes in fluorinated-DEE electrolytes. g–k, Cryo-TEM images of 0.1 mAh cm
+−2 deposited Li metal using 1.2 M LiFSI in DEE (g), 
+F3DEE (h), F6DEE (i), F4DEE (j) and F5DEE (k), respectively. Scale bars, 10 nm. l, N/C elemental ratios by cryo-EDS of Li metal deposits in fluorinated-DEE electrolytes.
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 101
+Articles Nature eNergyeffect13,23 (Supplementary Fig. 49). Furthermore, NMC811 particles 
+showed limited intergranular cracking after cycling, again indicat -
+ing the stability of cathode towards these developed electrolytes 
+(Supplementary Fig. 50).
+Overall evaluation of fluorinated-DEE electrolytes
+We evaluated the electrolytes studied in this work from five angles: bulk ionic conduction, overpotential/polarization improvement, Li metal CE, activation speed and oxidative stability (Fig. 8a). The DEE 
+electrolyte exhibits advantageous ionic conduction but poor Li metal 
+CE, slow activation and oxidative instability; conversely, FDMB shows improvement over all the above aspects except for worse ionic conduction and poor interfacial transport. The fluorinated-DEEs all show more balanced behaviour; however, F4DEE and F5DEE outperform F3DEE and F6DEE, which confirms our design logic 
+ 
+(Fig. 8b). Our study suggests that the strongest binding solvents 
+(such as DEE) are not necessarily desirable; instead, a balance needs to be achieved by finely modulating the molecular structure of 
+weakly binding solvents, which ensures both electrode stability and 
+sufficient solvation for fast transport (Fig. 8c).
+Conclusions
+In summary, we investigated a family of fluorinated-DEE  
+based electrolytes for Li metal batteries, in which the partially  ba
+Molecular structural tuning
+and
+high-energy, long-cycling
+practical Li metal batteries
+with fast-rate capabilityDEEOO
+O
+OFF
+FF
+FDMBCF3OO
+CF3OO CF3F3DEE
+F6DEEF2HC
+F2HCOO CHF2
+OO CF3F4DEE
+F5DEE
+High Li metal CE
+Fast CE activation
+Oxidative stabilityFast ion conduction
+Low overpotential
+Poor Li metal CESlow CE activation
+Oxidative instability
+Slow ion conduction
+High overpotentialOverpotential Improvement
+Oxidative stability Ion conduction
+Average CE CE activationFDMB   DEE  F3DEE
+  F6DEE  F4DEE
+  F5DEEcStrong binding solvent
+solvent-derived, poor SEI
+Weak binding solventanion-derived, favoured SEISlightly stronger solventfast ion conduction
+Slightly weaker solvent
+slow ion conductionOptimal balanceGood solvation
+(fast ion transport) Poor solvation
+(electrode stability)
+Fine tuning10
+8
+642
+0
+Fig. 8 | Summary and overall evaluation of fluorinated-DEE electrolytes. a, Radar plot evaluating the developed electrolytes. The ratings between 1 
+and 10 are given according to the measured performance of each electrolyte. The rating of 1 represents extremely slow ionic conduction, large/unstable overpotential, poor Li metal CE, slow CE activation or oxidative instability; while 10 stands for the opposite, ideal properties. The rating values are provided in the source data. b, Development directions for good electrolytes: fast ion conduction, low overpotential, high Li metal efficiency, fast CE activation and high oxidative stability. c, A scheme showing the principles in this work: finding an optimal balance between good and poor solvation, that is, searching relatively strong solvents among weakly binding ones..
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 102
+Articles Nature eNergyfluorinated –CHF2 group was identified and rationalized as the 
+designer choice. The developed electrolytes, especially F4DEE 
+and F5DEE, simultaneously possess high ionic conductivity, low 
+and stable interfacial transport, reproducibly high Li metal effi -
+ciency (up to 99.9% with only ±0.1% fluctuation for 1.2 M LiFSI/
+F5DEE in Li||Cu half cells), record-fast activation (CE > 99.3% 
+within from the second cycle in Li||Cu half cells) and high-voltage stability. These features enable long cycle life of Li metal batter
+-
+ies and anode-free pouch cells under lean electrolyte and realis -
+tic testing conditions. Thorough morphological characterization 
+and SEI examination revealed flat Li deposition as well as an ideal anion-derived SEI. We also conducted a systematic study on the 
+structure–performance relationships in these electrolytes via mul
+-
+tiple theoretical and experimental tools, in which crucial properties 
+including Li+–solvent coordination, solvation structure and battery 
+performance were cross-validated and their correlations were thor -
+oughly explained. Our work emphasizes the critical yet less-studied direction, fast ion conduction, in the Li metal battery electrolyte research. It is critical to achieve a balance between fast ion conduc
+-
+tion and electrode stability through fine-tuning the solvation ability of the solvent, and molecular design and synthetic tools play impor
+-
+tant roles here. We believe that rational molecular-level design and chemical synthesis can endow the electrolyte field with more oppor
+-
+tunities in the future.
+Methods
+General materials. 2,2,3,3-Tetrafluoro-1,4-butanediol, 2-(2,2,2-trifluoroethoxy)
+ethanol, 2,2-difluoroethanol, ethyl p-toluenesulfonate, 2,2,2-trifluoroethyl p-toluenesulfonate and 2,2-difluoroethyl p-toluenesulfonate were purchased from SynQuest. Ethylene carbonate (98%), sodium hydride (60% in mineral oil), methyl iodide, tetraglyme and other general reagents were purchased from Sigma-Aldrich, Fisher Scientific or TCI. All chemicals for reactions were used without further purification. LiFSI was obtained from Guangdong Canrd New Energy Technology and Arkema. DME (99.5% over molecular sieves) and DEE (also denoted as ethylene glycol diethyl ether, 99%) were purchased from Acros. Anhydrous vinylene carbonate and fluoroethylene carbonate were purchased from Sigma-Aldrich. The commercial carbonate electrolytes LP30 and LP40 were purchased from Gotion. The commercial Li battery separator Celgard 2325 (25-μm thick, polypropylene/polyethylene/polypropylene) was purchased from Celgard and used in all coin cells. Thick Li foil (roughly 750-μm thick) and Cu current collector (25-μm thick) were purchased from Alfa Aesar. Thin Li foils (roughly 50- and 20-μm thick, supported on Cu substrate) were purchased from China Energy Lithium. Commercial LFP and NMC532 cathode sheets were purchased from MTI, and NMC811 cathode sheets were purchased from Targray (roughly 2.2 and 4.9 mAh cm
+−2 areal capacity). Industrial dry Cu||NMC532 and Cu||LFP pouch 
+cells were purchased from Li-Fun Technology. Other battery materials, such as 2032-type coin-cell cases, springs and spacers, were all purchased from MTI.
+Syntheses. FDMB was synthesized using the same protocol as our previous 
+report
+21. To a 1,000-ml round-bottom flask, 64 g of 2,2,3,3-tetrafluoro-
+1,4-butanediol and 400 ml of anhydrous tetrahydrofuran were added, and the 
+solution was cooled to 0 °C by ice bath to stir for 10 min. Then 40 g of NaH (60% 
+in mineral oil) was added in batches and the suspension was stirred at 0 °C for 
+30 min. Next, 140 g of methyl iodide was added slowly into the stirring suspension 
+and then the ice bath was removed to allow the suspension to warm up to room temperature. After stirring at room temperature for 2 h, the flask was slowly heated 
+up to 60 °C to reflux overnight. After the completion of reaction, the flask was 
+allowed to cool down to room temperature, the mixture was filtered off and the solvents were removed under vacuum. The crude product underwent vacuum distillation (roughly 45 °C under 1 kPa) three times to yield the final product as a 
+colourless liquid.
+For 2-(2,2-Difluoroethoxy)ethanol (Supplementary Figs. 51–54), in a 1,000-ml 
+round-bottom flask were added 150 g of 2,2-difluoroethanol, 140 g of ethylene 
+carbonate, 8 g of NaOH and 200 ml of tetraglyme. Under nitrogen atmosphere, the 
+suspension was heated to 140 °C to stir for 48 h. The suspension was then distilled 
+under vacuum (roughly 65 °C under 1 kPa) three times to yield roughly 100 g of 
+colourless liquid as the product. Yield: roughly 43%. 
+1H-NMR (400 MHz, CDCl3, 
+δ/ppm): 6.00–5.70 (tt, 2H), 3.71 3.60 (m, 6H), 3.05 (s, 1H). 13C-NMR (100 MHz, 
+CDCl3, δ/ppm): 116.96–112.17, 73.63, 70.74–70.20, 61.67. 19F-NMR (376 MHz, 
+CDCl3, δ/ppm): −125.74–−125.96 (dt, 4 F).
+For F3DEE (Supplementary Figs. 51 and 55–57), to a 1,000-ml round-bottom 
+flask 22 g of NaH (60% in mineral oil) and 400 ml of anhydrous tetrahydrofuran 
+were added, and the suspension was cooled to 0 °C by ice bath to stir for 
+10 min. Then 56 g of 2-(2,2,2-trifluoroethoxy)ethanol was added dropwise and the suspension was further stirred at 0 °C for 30 min. Next, 93 g of ethyl 
+p-toluenesulfonate was added in batches and the ice bath was removed to allow the suspension to warm up to room temperature. After stirring at room temperature for 2 h, the flask was slowly heated up to 60 °C to reflux overnight. After the 
+completion of reaction, the flask was allowed to cool down to room temperature and 200 ml of deionized water was slowly added into the suspension to dissolve all 
+solids. The remaining tetrahydrofuran in the resulting solution was removed under vacuum, and then the solution was extracted with 500 ml of dichloromethane three 
+times. The dichloromethane layer was washed with brine, dried by anhydrous MgSO
+4 and the solvents were removed under vacuum. The crude product 
+underwent vacuum distillation (roughly 40 °C under 1 kPa) three times to yield 
+roughly 43 g of colourless liquid as the product. Yield: roughly 64%. 1H-NMR 
+(400 MHz, CDCl3, δ/ppm): 3.94–3.87 (q, 2H), 3.77–3.59 (m, 4H), 3.55–3.50 (q, 
+2H), 1.23–1.19 (3H). 13C-NMR (100 MHz, CDCl3, δ/ppm): 128.44–120.10, 72.25, 
+70.06, 69.48–68.47, 67.00, 15.34. 19F-NMR (376 MHz, CDCl3, δ/ppm): −74.66–
+−74.71 (t, 3 F). Electrospray ionization–mass spectrometry (ESI–MS) calculated 
+[M + H+]: 173.16; found: 173.32.
+For F6DEE (Supplementary Figs. 51 and 58–60), the same procedure as for 
+F3DEE synthesis was adopted, except that 93 g of ethyl p-toluenesulfonate was 
+replaced by 120 g of 2,2,2-trifluoroethyl p-toluenesulfonate. The crude product 
+underwent vacuum distillation (roughly 40 °C under 1 kPa) three times to yield 
+roughly 50 g of colourless liquid as the product. Yield: roughly 57%. 1H-NMR 
+(400 MHz, CDCl3, δ/ppm): 3.92–3.86 (q, 4H), 3.80 (s, 4H). 13C-NMR (100 MHz, 
+CDCl3, δ/ppm): 128.28–119.95, 72.14, 69.53–68.52. 19F-NMR (376 MHz, CDCl3, δ/
+ppm): −74.97–−75.01 (t, 6F). ESI–MS calculated [M+H+]: 227.13; found: 227.20.
+For F4DEE (Supplementary Figs. 51 and 61–63), the same procedure as 
+for F3DEE synthesis was adopted, except that 56 g of 2-(2,2,2-trifluoroethoxy)
+ethanol was replaced by 50 g of 2-(2,2-difluoroethoxy)ethanol and 93 g ethyl 
+p-toluenesulfonate was replaced by 110 g of 2,2-difluoroethyl p-toluenesulfonate. 
+The crude product underwent vacuum distillation (roughly 60 °C under 1 kPa) 
+three times to yield roughly 45 g of colourless liquid as the product. Yield: roughly 
+60%. 1H-NMR (400 MHz, CDCl3, δ/ppm): 6.00–5.70 (tt, 2H), 3.73–3.68 (td, 4H), 
+3.69 (s, 4H). 13C-NMR (100 MHz, CDCl3, δ/ppm): 116.80–112.01, 71.35, 70.74–
+70.20. 19F-NMR (376 MHz, CDCl3, δ/ppm): −125.35–−125.57 (dt, 4F). ESI–MS 
+calculated [M+H+]: 191.15; found: 191.22.
+For F5DEE (Supplementary Figs. 51 and 64–66), the same procedure as 
+for F3DEE synthesis was adopted, except that 56 g of 2-(2,2,2-trifluoroethoxy)
+ethanol was replaced by 50 g of 2-(2,2-difluoroethoxy)ethanol and 93 g of ethyl 
+p-toluenesulfonate was replaced by 120 g of 2,2-difluoroethyl p-toluenesulfonate. 
+The crude product underwent vacuum distillation (roughly 60 °C under 1 kPa) 
+three times to yield roughly 62 g of colourless liquid as the product. Yield: roughly 
+75%. 1H-NMR (400 MHz, CDCl3, δ/ppm): 6.01–5.71 (tt, 1H), 3.92–3.85 (td, 
+2H), 3.79–3.67 (m, 6H). 13C-NMR (100 MHz, CDCl3, δ/ppm): 128.09–119.74, 
+116.74–111.94, 71.83, 71.41, 70.82–70.28, 69.21–68.19. 19F-NMR (376 MHz, CDCl3, 
+δ/ppm): −74.53–−74.58 (t, 3F), −125.37–−125.59 (dt, 2F). ESI–MS calculated [M+H
++]: 209.14; found: 209.31.
+Electrolyte preparation.  LiFSI (2,244 mg) was dissolved in 10 ml of DEE or 
+fluorinated-DEEs to obtain the respective 1.2 M LiFSI electrolyte. LiFSI (1,122 mg) 
+was dissolved in 6 ml of DME or FDMB to obtain 1 M LiFSI/DME and 1 M LiFSI/
+FDMB, respectively. All the electrolytes were prepared and stored in an argon-filled glovebox (Vigor, oxygen <0.5 ppm, water <0.1 ppm) at room temperature.
+Theoretical calculations. The molecular geometries for the ground states were optimized by DFT at the B3LYP/6–311G+ (d, p) level, and then the energy, orbital levels and electrostatic potential surfaces of molecules were evaluated at the B3LYP/6–311G+ (d, p) level as well. All DFT calculations were carried out with Gaussian16 on Sherlock server at Stanford University.
+Molecular dynamics simulations were carried out using Gromacs 2018 
+program
+54, with electrolyte molar ratios taken from experimental results. Molecular 
+forces were calculated using the Optimized Potentials for Liquid Simulations all atom force field
+55. Topology files and bonded and Lennard–Jones parameters were 
+generated using the LigParGen server56. Atomic partial charges were calculated 
+by fitting the molecular electrostatic potential at atomic centres in Gaussian16 using the Møller–Plesset second-order perturbation method with a cc-pVTZ basis set
+57. Due to the use of a non-polarizable force field, partial charges for charged 
+ions were scaled by 0.8 to account for electronic screening, which has been shown to improve predictions of interionic interactions
+58. The simulation procedure 
+consisted of an energy minimization using the steepest descent method followed by an 8-ns equilibration step using a Berendsen barostat and a 40-ns production run using a Parrinello–Rahman barostat, both at a reference pressure of 1 bar 
+with timesteps of 2 fs. A Nose–Hoover thermostat was used throughout with a 
+reference temperature of 300 K. The particle mesh Ewald method was used to 
+calculate electrostatic interactions, with a real space cut-off of 1.2 nm and a Fourier 
+spacing of 0.12 nm. The Verlet cut-off scheme was used to generate pairlists. A 
+cut-off of 1.2 nm was used for non-bonded Lennard–Jones interactions. Periodic 
+boundary conditions were applied in all directions. Bonds with hydrogen atoms were constrained. Convergence of the system energy, temperature and box size were checked to verify equilibration. The final 30 ns of the production run were 
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 103
+Articles Nature eNergyused for the analysis. Density profiles and RDFs were generated using Gromacs, 
+while visualizations were generated with VMD59. Solvation shell statistics were 
+calculated using the MDAnalysis Python package60 by histogramming the observed 
+first solvation shells for Li+ ions during the production simulation, using a method 
+similar to our previous work21. The cut-off distance for each species in the first 
+solvation shell was calculated from the first minimum occurring in the RDF (referenced to Li
++ ions) after the initial peak. The SSL, LASP and LAC each has 
+a distinct number of Li+ coordinating anions of 0, 1 and ≥2 (2–5 in this work), 
+respectively (Supplementary Figs. 12–17), in the first solvation sheath, and the percentage of each was counted based on this criterion.
+General material characterizations. 
+1H-, 13C- and 19F-NMR spectra were recorded 
+on a Varian Mercury 400 MHz NMR spectrometer and 7Li-NMR spectra were 
+recorded on a UI 500 MHz NMR spectrometer at room temperature. Solvation 
+free energies were measured according to our recent work31. ATR–FTIR spectra 
+were measured using a Nicolet iS50 with a diamond attenuated total reflectance 
+attachment. FEI Magellan 400 XHR and Thermo Fisher Scientific Apreo S LoVac were used for taking SEM images. Ion milling was done by Fischione Model 1061 Ion Mill. For XPS measurements, each Li foil (after ten Li||Li cell cycles) or NMC811 cathode (after 30 Li||NMC811 cell cycles) was washed with DME for 30 s 
+to remove the remaining electrolytes. The samples were transferred and sealed into the XPS holder in the argon-filled glovebox. The XPS profiles were collected with a PHI VersaProbe 1 scanning XPS microprobe. Viscosity measurements were carried out using an Ares G2 rheometer (TA Instruments) with an advanced Peltier system at 25.0 °C.
+Cryo-TEM and cryo-TEM EDS. A Thermo Fisher Titan 80-300 environmental 
+transmission electron microscope at an accelerating voltage of 300 kV and a Gatan 
+626 side-entry holder were used for cryo-TEM and cryo-TEM EDS experiments. Cryo-TEM sample preparations prevent air and moisture exposure and reduce 
+electron beam damage, as described previously
+53. The TEM is equipped with an 
+aberration corrector in the image-forming lens, which was tuned before imaging. 
+Cryo-TEM images were acquired by a Gatan K3 IS direct-detection camera in the electron-counting mode. Cryo-TEM images were taken with an electron dose rate of around 100 e
+– Å–2 s–1, and a total of five frames were taken with 0.1 s per frame for 
+each image.
+DOSY–NMR. For sample preparation, benzene-d6 was placed in an external 
+coaxial insert and the 1H chemical shifts were referenced to it at 7.16 ppm. In 
+an argon glovebox, 20 μl of anhydrous toluene was mixed into 300 μl of sample 
+solution and then added into the NMR tube. The cap of NMR tube was sealed by parafilm to avoid moisture penetration during the DOSY–NMR experiment.
+The measurement methods and parameters were as follows: all DOSY–NMR 
+experiments were carried out using a 500 MHz Bruker Avance I spectrometer 
+equipped with a z axis gradient amplifier and a 5-mm BBO probe with a z axis gradient coil that is capable of a maximum gradient strength at 0.535 T m
+–1. 
+The spectrometer frequencies for 1H- and 7Li- experiments were 500.23 and 
+194.41 MHz, respectively. 1H- and 7Li-pulsed field gradient (PFG) measurements 
+were performed to determine the diffusion coefficients for the solvents and electrolytes in this work. Both 
+1H- and 7Li-PFG measurements were performed 
+at 298 K using the standard dstebpgp3s Bruker pulse program, using a double 
+stimulated echo sequence, bipolar gradient pulses for diffusion and three spoil gradients. Apparent diffusion coefficients were calculated by fitting peak integrals to the Stejskal–Tanner equation modified for the dstebpgp3s pulse sequence
+61, 
+and the signal attenuation due to diffusion as a function of gradient strength was in good agreement with the numerical fits for all data sets (Supplementary Table 2 and Supplementary Fig. 18). The sample temperature was calibrated to 298 K using the 
+1H chemical shifts of the ethylene glycol sample62. Similarly, the 
+performance for the PFGs was calibrated at 298 K using dstebpgp3s sequence 
+and the ethylene glycol sample63. The PFG experiments were conducted using the 
+following set of parameters. 1H-PFG of solvents: diffusion delay (Δ, d20) = 40 ms, 
+gradient pulse duration (δ, 2 × p30) = 2 ms, gradient recovery delay (d16) = 200 µs, 
+array of gradient strength (gpz6) = 5% to 80% with 12 linear increments, recycling 
+delay (d1) = 2 s and high power 90° pulse (p1) = 9 µs. 1H-PFG of electrolytes: 
+diffusion delay (Δ, d20) = 150 ms, gradient pulse duration (δ, 2 × p30) = 2 ms, 
+gradient recovery delay (d16) = 200 µs, array of gradient strength (gpz6) = 5 to 
+80% with linear 12 increments, recycling delay (d1) = 2 s and high power 90° pulse 
+(p1) = 9 µs. 7Li-PFG of electrolytes: diffusion delay (Δ, d20) = 500 ms, gradient 
+pulse duration (δ, 2 × p30) = 4 ms, gradient recovery delay (d16) = 200 µs, array of 
+gradient strength (gpz6) = 5% to 80% with linear 12 increments, recycling delay 
+(d1) = 2 s and high power 90° pulse (p1) = 13 µs.
+Electrochemical measurements. All battery components used in this work were commercially available and all electrochemical tests were carried out in a Swagelok-cell, 2032-type coin-cell or pouch-cell configuration. All coin cells were fabricated in an argon-filled glovebox, and one layer of Celgard 2325 was used as a separator. The EIS, Li
++ transference number, LSV and pouch-cell cycling were 
+carried out on a Biologic VMP3 system. The cycling tests for coin cells and some pouch cells were carried out on an Arbin instrument. The EIS measurements were taken over a frequency range of 1 MHz to 100 mHz. For the Li
++ transference 
+number measurements, 10 mV constant voltage bias was applied to Li||Li cells. 
+The cathodic cyclic voltammetry tests were carried out over a voltage range of –0.1 to 2 V for one cycle in Li||Cu cells, while the anodic LSV tests were over a voltage 
+range of 2.5 to 6.5 V in Li||Al cells. For Li||Li symmetric-cell cycling, 1 mA cm
+−2 
+current density and 1 mAh cm−2 areal capacity were applied. For Li||Cu half-cell 
+CE tests, ten precycles between 0 and 1 V were initialized to clean the Cu electrode 
+surface, and then cycling was done by depositing 1 (or 5) mAh cm−2 of Li onto the 
+Cu electrode followed by stripping to 1 V . The CE is calculated by dividing the 
+total stripping capacity by the total deposition capacity after the formation cycles. For the Aurbach CE test
+43,44, a standard protocol was followed: (1) perform one 
+initial formation cycle with Li deposition of 5 mAh cm−2 on Cu under 0.5 mA cm−2 
+current density and stripping to 1 V; (2) deposit 5 mAh cm−2 Li on Cu under 
+0.5 mA cm−2 as a Li reservoir; (3) repeatedly strip/deposit Li of 1 mAh cm−2 under 
+0.5 mA cm−2 for ten cycles; (4) strip all Li to 1 V . The Li||NMC and Cu||NMC full 
+cells were cycled with the following method (unless specially listed): after the first two activation cycles at 0.1 C charge/discharge (or 0.1 C charge 0.3 C discharge 
+for anode-free pouch cells), the cells were cycled at different rates. Then a constant-current-constant-voltage protocol was used for cycling: cells were charged to top voltage and then held at that voltage until the current dropped below 0.1 C. 
+The NMC811 coin cells were cycled between 2.8 and 4.4 V and the single-crystal 
+NMC532 pouch cells were cycled between 3.0 and 4.4 V . The Li||LFP and Cu||LFP 
+full cells were cycled with the following method (unless specially listed): after the first two activation cycles at 0.1 C charge/discharge (or 0.1 C charge 2 C discharge 
+for anode-free pouch cells), the cells were cycled at different rates. The LFP coin cells were cycled between 2.5 and 3.9 V and the LFP pouch cells were cycled 
+between 2.5 and 3.8 V , or between 2.5 and 3.7 V . All pouch cells were clamped in 
+woodworking vises to a rough pressure of 1,000 kPa and cycled under ambient 
+conditions without temperature control.
+Data availability
+All relevant data are included in the paper and its Supplementary Information. Source data are provided with this paper.
+Code availability
+The Python script and rationale for analysing the Li+ solvation structures are 
+available at https://github.com/xianshine/LiSolvationStructure .
+Received: 19 August 2021; Accepted: 24 November 2021;  
+Published online: 13 January 2022
+References
+ 1. Liu, J. et al. Pathways for practical high-energy long-cycling lithium metal batteries. Nat. Energy  4, 180–186 (2019).
+ 2. Cao, Y ., Li, M., Lu, J., Liu, J. & Amine, K. Bridging the academic and industrial metrics for next-generation practical batteries. Nat. Nanotechnol.  
+14, 200–207 (2019).
+ 3. Tikekar, M. D., Choudhury, S., Tu, Z. & Archer, L. A. Design principles for electrolytes and interfaces for stable lithium-metal batteries. Nat. Energy  1, 
+16114 (2016).
+ 4. Cheng, X.-B. et al. A review of solid electrolyte interphases on lithium metal anode. Adv. Sci. 3, 1500213 (2016).
+ 5. Lin, D., Liu, Y . & Cui, Y . Reviving the lithium metal anode for high-energy batteries. Nat. Nanotechnol.  12, 194–206 (2017).
+ 6. Flamme, B. et al. Guidelines to design organic electrolytes for lithium-ion batteries: environmental impact, physicochemical and electrochemical properties. Green Chem. 19, 1828–1849 (2017).
+ 7. Aspern, N., Röschenthaler, G.-V ., Winter, M. & Cekic-Laskovic, I. Fluorine and lithium: Ideal partners for high-performance rechargeable battery electrolytes. Angew. Chemie Int. Ed. 58, 15978–16000 (2019).
+ 8. Jie, Y ., Ren, X., Cao, R., Cai, W . & Jiao, S. Advanced liquid electrolytes for rechargeable li metal batteries. Adv. Funct. Mater. 30, 1910777 (2020).
+ 9. Fan, X. & Wang, C. High-voltage liquid electrolytes for Li batteries: progress and perspectives. Chem. Soc. Rev. 50, 10486–10566 (2021).
+ 10. Hobold, G. M. et al. Moving beyond 99.9% Coulombic efficiency for lithium anodes in liquid electrolytes. Nat. Energy  6, 951–960 (2021).
+ 11. Y amada, Y ., Wang, J., Ko, S., Watanabe, E. & Y amada, A. Advances and issues in developing salt-concentrated battery electrolytes. Nat. Energy  4, 269–280 
+(2019).
+ 12. Cao, X., Jia, H., Xu, W . & Zhang, J.-G. Review—localized high-concentration electrolytes for lithium batteries. J. Electrochem. Soc. 168, 010522 (2021).
+ 13. Ren, X. et al. Enabling high-voltage lithium-metal batteries under practical conditions. Joule  3, 1662–1676 (2019).
+ 14. Chen, J. et al. Electrolyte design for Li metal-free Li batteries. Mater. Today  
+39, 118–126 (2020).
+ 15. Holoubek, J. et al. An all-fluorinated ester electrolyte for stable high-voltage li metal batteries capable of ultra-low-temperature operation. ACS Energy Lett. 5, 1438–1447 (2020).
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 104
+Articles Nature eNergy 16. Wang, H. et al. Dual-solvent li-ion solvation enables high-performance 
+Li-metal batteries. Adv. Mater.  33, 2008619 (2021).
+ 17. Zhang, H. et al. Electrolyte additives for lithium metal anodes and rechargeable lithium metal batteries: progress and perspectives. Angew. Chemie Int. Ed. 57, 15002–15027 (2018).
+ 18. Y ang, Y . et al. Liquefied gas electrolytes for wide-temperature lithium metal batteries. Energy Environ. Sci. 13, 2209–2219 (2020).
+ 19. Weber, R. et al. Long cycle life and dendrite-free lithium morphology in anode-free lithium pouch cells enabled by a dual-salt liquid electrolyte.  Nat. Energy  4, 683–689 (2019).
+ 20. Louli, A. J. et al. Diagnosing and correcting anode-free cell failure via electrolyte and morphological analysis. Nat. Energy  5, 693–702 (2020).
+ 21. Yu, Z. et al. Molecular design for electrolyte solvents enabling energy-dense and long-cycling lithium metal batteries. Nat. Energy  5, 526–533 (2020).
+ 22. Amanchukwu, C. V . et al. A new class of ionically conducting fluorinated ether electrolytes with high electrochemical stability. J. Am. Chem. Soc. 142, 
+7393–7403 (2020).
+ 23. Xue, W . et al. Ultra-high-voltage Ni-rich layered cathodes in practical Li metal batteries enabled by a sulfonamide-based electrolyte. Nat. Energy  6, 
+495–505 (2021).
+ 24. Holoubek, J. et al. Tailoring electrolyte solvation for Li metal batteries cycled at ultra-low temperature. Nat. Energy  6, 303–313 (2021).
+ 25. Ma, P ., Mirmira, P . & Amanchukwu, C. V . Effect of building block connectivity and ion solvation on electrochemical stability and ionic conductivity in novel fluoroether electrolytes. ACS Cent. Sci. 7, 1232–1244 (2021).
+ 26. Xiao, J. et al. Understanding and applying coulombic efficiency in lithium metal batteries. Nat. Energy  5, 561–568 (2020).
+ 27. Chen, Y . et al. Steric effect tuned ion solvation enabling stable cycling of high- voltage lithium metal battery. J. Am. Chem. Soc. 143, 18703–18713 (2021).
+ 28. Pham, T. D. & Lee, K. Simultaneous stabilization of the solid/cathode electrolyte interface in lithium metal batteries by a new weakly solvating electrolyte. Small  17, 2100133 (2021).
+ 29. Xu, R. et al. Designing and demystifying the lithium metal interface toward highly reversible batteries. Adv. Mater.  33, 2105962 (2021).
+ 30. Chen, X. & Zhang, Q. Atomic insights into the fundamental interactions in lithium battery electrolytes. Acc. Chem. Res. 53, 1992–2002 (2020).
+ 31. Kim, S. C. et al. Potentiometric measurement to probe solvation energy and its correlation to lithium battery cyclability. J. Am. Chem. Soc. 143, 
+10301–10308 (2021).
+ 32. Su, C.-C. et al. Principle in developing novel fluorinated sulfone electrolyte for high voltage lithium-ion batteries. Energy Environ. Sci. 14, 3029–3034 (2021).
+ 33. Wang, H. et al. Efficient lithium metal cycling over a wide range of pressures from an anion-derived solid-electrolyte interphase framework. ACS Energy Lett.  6, 816–825 (2021).
+ 34. Liu, X. et al. Enhanced Li
++ transport in ionic liquid-based electrolytes aided 
+by fluorinated ethers for highly efficient lithium metal batteries with improved rate capability. Small Methods  9, 2100168 (2021).
+ 35. Halat, D. M. et al. Modifying Li
++ and anion diffusivities in polyacetal 
+electrolytes: a pulsed-field-gradient nmr study of ion self-diffusion. Chem. Mater.  33, 4915–4926 (2021).
+ 36. Ando, H. et al. Mixture of monoglyme-based solvent and lithium bis(trifluoromethanesulfonyl)amide as electrolyte for lithium ion battery using silicon electrode. Mater. Chem. Phys. 225, 105–110 (2019).
+ 37. Sasaki, Y ., Shimazaki, G., Nanbu, N., Takehara, M. & Ue, M. Physical and electrolytic properties of partially fluorinated organic solvents and its application to secondary lithium batteries: Partially fluorinated dialkoxyethanes. ECS Trans. 16, 23–31 (2019).
+ 38. Yue, Z., Dunya, H., Aryal, S., Segre, C. U. & Mandal, B. Synthesis and electrochemical properties of partially fluorinated ether solvents for lithium–sulfur battery electrolytes. J. Power Sources 401, 271–277 (2018).
+ 39. Zhang, Y . & Viswanathan, V . Design rules for selecting fluorinated linear organic solvents for li metal batteries. J. Phys. Chem. Lett. 12, 5821–5828 
+(2021).
+ 40. Yu, Z. et al. A dynamic, electrolyte-blocking, and single-ion-conductive network for stable lithium-metal anodes. Joule  3, 2761–2776 (2019).
+ 41. Jia, M. et al. Fluorinated bifunctional solid polymer electrolyte synthesized under visible light for stable lithium deposition and dendrite-free all-solid-state batteries. Adv. Funct. Mater. 31, 2101736 (2021).
+ 42. Zou, Y . et al. Interfacial model deciphering high-voltage electrolytes for high energy density, high safety, and fast-charging lithium-ion batteries. Adv. Mater.  33, 2102964 (2021).
+ 43. Aurbach, D., Gofer, Y . & Langzam, J. The correlation between surface chemistry, surface morphology, and cycling efficiency of lithium electrodes in a few polar aprotic systems. J. Electrochem. Soc. 136, 3198–3205 (1989).
+ 44. Adams, B. D., Zheng, J., Ren, X., Xu, W . & Zhang, J.-G. Accurate determination of coulombic efficiency for lithium metal anodes and lithium metal batteries. Adv. Energy Mater. 8, 1702097 (2018).
+ 45. Niu, C. et al. Balancing interfacial reactions to achieve long cycle life in high-energy lithium metal batteries. Nat. Energy  6, 723–732 (2021). 46. Sripad, S., Bills, A. & Viswanathan, V . The iron age of automotive batteries: techno-economic assessment of batteries with lithium metal anodes paired with iron phosphate cathodes. Preprint at ECSarXiv https://doi.org/10.1149/
+osf.io/fx4p9 (2021).
+ 47. Eftekhari, A. LiFePO4/C nanocomposites for lithium-ion batteries. J. Power Sources  343, 395–411 (2017).
+ 48. Nanda, S., Gupta, A. & Manthiram, A. Anode-free full cells: a pathway  to high-energy density lithium-metal batteries. Adv. Energy Mater. 11, 
+2000804 (2021).
+ 49. Park, S. H., Jun, D., Lee, G. H., Lee, S. G. & Lee, Y . J. Toward high-performance anodeless batteries based on controlled lithium metal deposition: a review. J. Mater. Chem. A 9, 14656–14681 (2021).
+ 50. Qian, J. et al. Anode-free rechargeable lithium metal batteries. Adv. Funct. Mater.  26, 7094–7102 (2016).
+ 51. Guo, R. & Gallant, B. M. Li2O solid electrolyte interphase: probing  transport properties at the chemical potential of lithium. Chem. Mater. 32, 
+5525–5533 (2020).
+ 52. May, R., Fritzsching, K. J., Livitz, D., Denny, S. R. & Marbella, L. E. Rapid interfacial exchange of li ions dictates high coulombic efficiency in li metal anodes. ACS Energy Lett. 6, 1162–1169 (2021).
+ 53. Huang, W ., Wang, H., Boyle, D. T., Li, Y . & Cui, Y . Resolving nanoscopic and mesoscopic heterogeneity of fluorinated species in battery solid-electrolyte interphases by cryogenic electron microscopy. ACS Energy Lett. 5,  
+1128–1135 (2020).
+ 54. Abraham, M. J. et al. GROMACS: High performance molecular simulations through multi-level parallelism from laptops to supercomputers. SoftwareX 1–2, 19–25 (2015).
+ 55. Jorgensen, W . L., Maxwell, D. S. & Tirado-Rives, J. Development and testing of the OPLS all-atom force field on conformational energetics and properties of organic liquids. J. Am. Chem. Soc. 118, 11225–11236 (1996).
+ 56. Dodda, L. S., Cabeza de Vaca, I., Tirado-Rives, J. & Jorgensen, W . L. LigParGen web server: an automatic OPLS-AA parameter generator for organic ligands. Nucleic Acids Res. 45, W331–W336 (2017).
+ 57. Sambasivarao, S. V . & Acevedo, O. Development of OPLS-AA force field parameters for 68 unique ionic liquids. J. Chem. Theory Comput. 5, 
+1038–1050 (2009).
+ 58. Self, J., Fong, K. D. & Persson, K. A. Transport in superconcentrated  LiPF6 and LiBF4/propylene carbonate electrolytes. ACS Energy Lett. 4, 
+2843–2849 (2019).
+ 59. Humphrey, W ., Dalke, A. & Schulten, K. VMD: visual molecular dynamics.  J. Mol. Graph. 14, 33–38 (1996).
+ 60. Michaud-Agrawal, N., Denning, E. J., Woolf, T. B. & Beckstein, O. MDAnalysis: a toolkit for the analysis of molecular dynamics simulations.  J. Comput. Chem. 32, 2319–2327 (2011).
+ 61. Sinnaeve, D. The Stejskal-Tanner equation generalized for any gradient shape-an overview of most pulse sequences measuring free diffusion. Concepts Magn. Reson. Part A 40A, 39–65 (2012).
+ 62. Ammann, C., Meier, P . & Merbach, A. A simple multinuclear NMR thermometer. J. Magn. Reson. 46, 319–321 (1982).
+ 63. Spees, W . M., Song, S.-K., Garbow, J. R., Neil, J. J. & Ackerman, J. J. H. Use of ethylene glycol to evaluate gradient performance in gradient-intensive diffusion MR sequences. Magn. Reson. Med. 68, 319–324 (2012).
+Acknowledgements
+This work is supported by the US Department of Energy, under the Assistant Secretary 
+for Energy Efficiency and Renewable Energy, Office of Vehicle Technologies, the 
+Battery Materials Research Program and Battery500 Consortium. Part of this work was performed at the Stanford Nano Shared Facilities, supported by the National Science Foundation under award no. ECCS-2026822. Z.Y . thanks B. Siegl at Arkema 
+for providing LiFSI. Z.Y . also thanks J. Y ang at Stanford University for measuring 
+mass spectrometry and X. Chen at Tsinghua University for discussing the definition of Li
++ solvates. Z.Z. acknowledges support from Stanford Interdisciplinary Graduate 
+Fellowship. S.T.O. acknowledges support from the Knight Hennessy Scholarship for graduate studies at Stanford University. G.A.K. gratefully acknowledges support from 
+the National Science Foundation Graduate Research Fellowship under grant no. 1650114.
+Author contributions
+Z.Y ., Y .Cui and Z.B. conceived the idea. J.Q., Y .Cui and Z.B. directed the project. 
+Z.Y . designed the logical flow and experiments. Z.Y . performed syntheses, material characterizations, DFT calculations, electrochemical measurements and battery tests. P .E.R., X.K. and J.Q. conducted molecular dynamics simulations and rationales. Z.Z. 
+performed cryo-TEM and cryo-TEM EDS experiments. Z.H. took SEM images and 
+collected viscosity data. H.C. performed DOSY–NMR experiments. S.T.O. collected 
+XPS data. Y .Chen collected 
+7Li- and 19F-NMR and contributed to key discussion. S.C.K. 
+measured solvation free energies. X.X. carried out ion milling and took part of SEM 
+images. H.W . helped with electrochemical measurements and battery testing. Y .Z. and 
+G.A.K. helped with syntheses. M.S.K. helped with discussion. All authors discussed and 
+analysed the data. Z.Y ., S.F.B., J.Q., Y .Cui and Z.B. cowrote and revised the manuscript.
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 105
+Articles Nature eNergyCompeting interests
+Z.B., Y .Cui. and Z.Y . declare that this work has been filed as US Provisional  
+Patent Application No. 63/283,828. The remaining authors declare no  
+competing interests.
+Additional information
+Supplementary information The online version contains supplementary material 
+available at https://doi.org/10.1038/s41560-021-00962-y .Correspondence and requests for materials should be addressed to Jian Qin, Yi Cui or Zhenan Bao.
+Peer review information Nature Energy  thanks the anonymous reviewers for their 
+contribution to the peer review of this work.
+Reprints and permissions information is available at www.nature.com/reprints.
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in 
+published maps and institutional affiliations.
+© The Author(s), under exclusive licence to Springer Nature Limited 2022
+NATURE ENERGY | VOL 7 | JANUAR Y 2022 | 94–106 | www.nature.com/natureenergy 106
+Rational solvent molecule tuning for high-
+performance lithium metal battery 
+electrolytes
+In the format provided by the 
+authors and unedited
+Supplementary informationhttps://doi.org/10.1038/s41560-021-00962-y
+ 1 Supplement ary Information  
+Rational solvent molecule tuning for high -performance lithium 
+metal battery electrolytes  
+ 
+Zhiao Yu,1,2 Paul E. Rudnicki,1 Zewen Zhang,3 Zhuojun Huang,3 Hasan Celik,4 Solomon T. Oyakhire,1 Yuelang Chen,1,2 Xian 
+Kong,1 Sang Cheol Kim,3 Xin Xiao,3 Hansen Wang,3 Yu Zheng,1,2 Gaurav A. Kamat,1 Mun Sek Kim,1,3 Stacey F. Bent,1 Jian 
+Qin,1,* Yi Cui,3,5,* and Zhenan Bao1,* 
+ 
+1Department of Chemical Engineering and 2Department of Chemistry, Stanford University, Stanford, CA 94305, USA. 
+3Department of Materials Science and Engineering, Stanford University, Stanford, CA 94305, USA. 4College of Chemistry 
+Nuclear Magnetic Resonance Facility (CoC -NMR), University of California, Berkeley, CA 94720, USA. 5Stanford Institute 
+for Materials and Energy Sciences, SLAC National Accelerator Laboratory, Menlo Park, CA 94025, USA.  
+*Corresponding author e -mails: jianq@stanford.edu; yicui@stanford.edu; zbao@stanford.edu.  
+ 
+  
+Supplementary T ables  1-5, Figures 1- 66, References 1 -31. 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 2 1. Supplementary Tables  
+ 
+Supplementary Table 1.  Physicochemical properties of developed solvents and electrolytes.  
+ DEE  F3DEE F6DEE F4DEE  F5DEE  
+Molecular weight  
+(g mol-1) 118.17 172.15 226.12 190.14 208.13 
+ Density (g mL-1) 0.842 1.07 1.40 1.24 1.29 
+Boiling point at  
+~1 kPa  (oC) <20 ~40 ~40 ~60 ~60 
+Boiling point  at 
+1 atm  (oC)* 122 ~161 ~161 ~186 ~186 
+Closed -cup flash 
+point (oC) <25 31 63 >70 60-70 
+ 
+ 1.2 M LiFSI/  
+DEE  1.2 M LiFSI/  
+F3DEE 1.2 M LiFSI/  
+F6DEE 1.2 M LiFSI/  
+F4DEE  1.2 M LiFSI/  
+F5DEE  
+Density (g mL-1) 0.972 1.21 1.54 1.38 1.42 
+Viscosity  
+(cp at 25 oC) 1.46 2.21 3.61 6.97 3.39 
+Conductivity  (mS cm-
+1) without separator  11.0±0.5  6.18±0.04  4.48±0.21  4.76±0.007  5.01±0.09  
+Conductivity  (mS cm-
+1) with swelled 
+Celgard separator  0.336±0.006  0.166±0.011  0.045±0.0004  0.178±0.014  0.101±0.002  
+LTN** 0.223 0.316 0.483 0.234 0.398 
+Li+ conductivity (mS 
+cm-1) = conductivity  
+without separator  × 
+LTN 2.45 1.95 2.16 1.11 1.99 
+    * Boiling points at 1 atm were estimated from those under vacuum using  Sigma -Aldrich Pressure- Temperature 
+Nomograph Interactive Tool ( https://www.sigmaaldrich.com/chemistry/solvents/learning -
+center/nomograph.html?gclid=CjwKCAjw9r -
+DBhBxEiwA9qYUpctOuvLP40XzFVLCoWHjYl6vEho6xQ1V2uNm3QzJUdEsakSbSvpuOxoCsFoQAvD_BwE ). 
+    ** LTN: Li+ transference number measured using Li || Li symmetric cells under potentiostatic polarization1. 
+ 3 Supplementary Table 2.  Fitting and c alculation results from DOSY NMR2,3. 
+Solution Dtoluene* DFDMB * DLi+* αFDMB  Coordinati ng 
+solvent  number** 
+FDMB  12.37 8.810 N/A N/A N/A 
+1 M LiFSI/ FDMB  7.049 4.060 1.613 0.281 1.77 
+ 
+Solution Dtoluene * DDEE* DLi+* αDEE Coordinating 
+solvent  number** 
+DEE 24.87 21.20 N/A N/A N/A 
+1.2 M LiFSI/DEE  11.86 8.269 3.511 0.306 2.20 
+ 
+Solution Dtoluene * DF3DEE * DLi+* αF3DEE  Coordinating 
+solvent  number** 
+F3DEE 20.26 14.94 N/A N/A N/A 
+1.2 M 
+LiFSI/F3DEE  10.18 5.830 2.770 0.354 2.19 
+ 
+Solution Dtoluene * DF6DEE * DLi+* αF6DEE  Coordinating 
+solvent  number** 
+F6DEE 15.29 9.779 N/A N/A N/A 
+1.2 M 
+LiFSI/F6DEE  8.239 4.280 1.361 0.253 1.57 
+ 
+Solution Dtoluene * DF4DEE * DLi+* αF4DEE  Coordinating 
+solvent  number** 
+F4DEE 9.028 5.765 N/A N/A N/A 
+1.2 M 
+LiFSI/F4DEE  4.290 2.193 1.122 0.337 2.20 
+ 
+Solution Dtoluene * DF5DEE* DLi+* αF5DEE Coordinating 
+solvent  number** 
+F5DEE 12.06 8.035 N/A N/A N/A 
+1.2 M 
+LiFSI/F5 DEE 6.098 3.137 1.289 0.333 2.06 
+* Diffusion coefficients are in the unit of 10-6 cm2 s-1. 
+** Coordinati ng solvent  number was calculated by multiplying the coordination ratio (α) with the molar number of the solvent . 
+ 4 Supplementary Table 3. Information about industrial  pouch cells.  
+Information  Cu || single -crystal NMC532  Cu || micro -LFP Li || poly -crystal NMC811  
+Cu foil thickness  8 μm  Cu 7 μm C u  
+with 1 μm carbon coating  No Cu current collector,  
+Pristine 50 μm free -
+standing Li foil towards 
+double- sided NMC811  
+Al foil thickness  12 μm  
+Separator thickness  12 μm thick PE coated with alumina 
+Package foil thickness  ~80 μm  
+Active material  : 
+Carbon : Binder  94.0 : 4.0 : 2.0 96.7 : 1.5 : 1.8 95.5 : 2.7 : 1.8  
+Areal capacity*  ~3.1 mAh cm-2  ~2.1 mAh cm-2 3.8 mAh cm-2 
+Total capacity*  200 mAh (0.3C discharge)  210 mAh (0.3C discharge)  
+170 mAh (2C discharge)  120 mAh (0.5C discharge)  
+Electrolyte/Cathode ratio  
+(E/C, g Ah-1) 2.4 2.4 2.5 
+External temperature  Uncontrolled room temperature (18 -25 oC) 
+Pressure  ~1000 kPa  
+* The capacities were based on the corresponding cycling ranges: Cu  || NMC532: 3.0-4.4 V;  Cu || LFP: 2. 5-3.8 V; Li || 
+NMC811: 2.8- 4.4 V.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 5 Supplementary Table 4. Comparison of the state -of-the-art high- voltage Li metal full battery performances.  
+Electrolyte Electrolyte 
+Amount  Cell Condition  Cycling Condition & Capacity 
+Retention  
+7 M LiFSI in FEC  (ref.4) Not 
+mentioned  2.5 mAh cm-2 Li || 1.83 
+mAh cm-2 LNMO 
+N/P = 1.37  70% after 140 cycles  
+1LiFSI- 3TMS- 3TTE  (ref.5) 40 mL  Ah-1 50 μm Li || 1.5 mAh cm-2 
+NMC111  
+N/P = 6.67  C/3 cycling, 80% after 300 cycles  
+1.2 M LiFSI/DMC -BTFE  
+(ref.6) 80 mL  Ah-1 450 μm Li || 2 mAh cm-2 
+NMC111  
+N/P = 45 0.5C charge 2C discharge, 80% after 700 
+cycles  
+1 M LiPF 6/FEC -FEMC- HFE 
+(ref.7) 50 g Ah-1 2 mAh cm-2 Li || 2 mAh 
+cm-2 NMC811 coin cell  
+N/P = 1  C/2 cycling, 95% after 120 cycles  
+1LiFSI- 1.2DME- 3TTE  (ref.8) 3 g Ah-1 50 μm Li || ~4.2 mAh cm-2 
+NMC811 coin cell  
+N/P = 2.38  C/3 cycling, 80% after 155 cycles   
+1M LiFSI/DME/TFEO  (ref.9) 50 g Ah-1 50 μm Li || ~1.5 mAh cm-2 
+NMC811 coin cell  
+N/P = 6.67  C/3 cycling, 80% after 300 cycles  
+1LiFSI- 1.3DME- 2TFEO  
+(ref.10) ~4.5 g Ah-1 50 μm Li || ~4.2 mAh cm-2 
+NMC811 coin cell  
+N/P = 2.38  0.1C charge 0.3C discharge, 80% after 
+~210 cycles  
+1 M LiFSI/FSA  (ref.11) 25 mL  Ah-1 60 μm Li || 1.6 mAh cm-2 
+NMC622  
+N/P = 7.5 89% after 200 cycles  
+1 m LiFSI in DMTMSA  
+(ref.12) ~12 mL Ah-1 60 μm Li || ~1.7 mAh cm-2 
+NMC811  
+N/P = 7.06  4.7 V, 0.5C cycling, 88% after 100 cycles  
+1 M LiPF 6/EC-DEC with 10 
+mM In(OTf) 3 and 0.5 M 
+LiNO 3 (ref.13) 8.4 g Ah-1 50 μm Li || ~4.3 mAh cm-2 
+NMC811 coin cell  
+N/P = 2.33  0.3C charge 0.5C discharge, 80% after 160 
+cycles  
+1 M LiPF 6/FEC -EMC with 3 
+wt% LiNO 3 and 1 wt% 
+TPFPB  (ref.14) 3.4 g Ah-1 50 μm Li || ~3.4 mAh cm-2 
+NMC811 coin cell  
+N/P = 2.94  0.1C charge 0.3C discharge, 80% after 140 
+cycles  
+ 6 1 M LiFSI/FDMB  (ref.1) ~6 g Ah-1 20 μm Li || 1.6 mAh cm-2 
+NMC532 coin cell  
+N/P = 2.5 C/3 cycling, 100% after 210 cycles  
+This work:  
+1.2 M LiFSI/F3DEE  
+1.2 M LiFSI/F6DEE  
+1.2 M LiFSI/F4DEE  
+1.2 M LiFSI/F5DEE  ~2.5 g Ah-1 25 μm Li || 3.8 mAh cm-2 
+NMC811 industrial 
+pouch cells  
+N/P = 1.32  0.2C charge 0.5C discharge  
+F3DEE, 80% after 135 cycles  
+F6DEE, 80% after 110 cycles  
+F4DEE, 80% after 105 cycles  
+F5DEE, 85% after 150 cycles  
+This work:  
+1.2 M LiFSI/F3DEE  
+1.2 M LiFSI/F6DEE  
+1.2 M LiFSI/F4DEE  
+1.2 M LiFSI/F5DEE  ~8 g Ah-1 50 μm Li || 4.9 mAh cm-2 
+NMC811 coin cells  
+N/P = 2.04  0.2C charge 0.3C discharge  
+F3DEE, 80% after 125 cycles  
+F6DEE, 80% after 130 cycles  
+F4DEE, 80% after 180 cycles  
+F5DEE, 80% after >200 cycles  
+This work:  
+1.2 M LiFSI/F4DEE  
+1.2 M LiFSI/F5DEE  ~8 g Ah-1 50 μm Li || 4.9 mAh cm-2 
+NMC811 coin cells  
+N/P = 2.04  0.1C charge 0.3C discharge  
+F4DEE, 80% after 180 cycles  
+F5DEE, 80% after 2 70 cycles  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 7 Supplementary Table 5. Comparison of anode -free Li metal battery  (zero Li excess)  performances.  
+Electrolyte Electrolyte 
+Amount  Cell Condition  Cycling Condition & Capacity 
+Retention  
+4 M LiFSI in DME  (ref.15) ~44 g Ah-1 Cu || LFP coin cell,  
+1.71 mAh cm-2 ~C/8 charge/discharge,  
+60% after 50 cycles  
+1 M LiTFSI + 2 M LiFSI + 3 
+wt% LiNO 3 in DME/DOL  
+(ref.16) Not 
+mentioned  Cu || LFP coin cell,  
+0.85 mAh cm-2 39% after 100 cycles  
+1.7 M LiFSI in MeTHF/TTE  
+(ref.17) 4.0 g Ah-1 Cu || LFP pouch cell,  
+2.7 mAh cm-2, 560 mAh  0.3C charge 0.5C discharge,  
+41.6% after 150 cycles  
+7 M LiFSI in FEC  (ref.4) Not 
+mentioned  Cu || LNMO coin cell,  
+1.43 mAh cm-2 54% after 50 cycles  
+2 M LiPF 6 in EC/DEC + 50% 
+FEC (ref.18) Not 
+mentioned  Cu || NMC111 coin cell,  
+~1.6 mAh cm-2 ~C/8 charge/discharge,  
+40% after 50 cycles  
+1 M LiPF 6 in 
+FEC/FEMC/HFE (ref.7) ~47 g Ah-1 Cu || NMC811 coin cell,  
+~2.0 mAh cm-2 ~C/4 charge/discharge,  
+50% after 30 cycles  
+1LiFSI- 1.2DME- 3TTE  (ref.8) 3 g Ah-1 Cu || NMC811 coin cell,  
+~4.2 mAh cm-2 C/10 charge C/3 discharge,  
+77% after 70 cycles  
+0.6 or 1 M LiDFOB + 0.6 or 
+0.2 M LiBF 4 in FEC/DEC  
+(ref.19) ~2 g Ah-1 Cu || NMC532 pouch cell,  
+~245 mAh  ~80% DOD (depth of discharge), C/5 
+charge C/2 discharge, 40 oC, 80% after 80 
+or 90 cycles (low pressure)  
+High concentration, 1.8 M 
+LiDFOB + 0.4 M LiBF 4 in 
+FEC/DEC  (ref.20) ~2 g Ah-1 Cu || NMC532 pouch cell,  
+~210 mAh  ~70% DOD, C/5 charge C/2 discharge, 40 
+oC hot formation, 80% after 90 cycles (low 
+pressure) / 80% after 195 cycles (high 
+pressure)  
+0.6 M LiDFOB + 0.6 M 
+LiBF 4 in FEC/DEC  (ref.20) ~2 g Ah-1 Cu || NMC532 pouch cell,  
+~210 mAh  ~70% DOD, C/5 charge C/2 discharge, 
+controlled 20 oC, 80% after ~16 cycles 
+(low pressure) / 80% after 50 -60 cycles 
+(high pressure)  
+ 8 High concentration, 2.0 M 
+LiDFOB and 1.4 M LiBF 4 in 
+FEC/DEC  (ref.21) ~2.6 g Ah-1 Cu || NMC532 pouch cell,  
+~210 mAh  ~70% DOD, C/5 charge C/2 discharge, 
+controlled 20 oC, 80% after 200 cycles 
+(high pressure)  
+1 m LiFSI in N,N-
+dimethyltrifluoromethane -
+sulfonamide ( DMTMSA)  
+(ref.12) ~3 g Ah-1 Cu || NMC811 coin cell,  
+4.5 mAh cm-2 100% DOD (3 -4.5 V), C/10 charge C/3 
+discharge, 73% after 65 cycles  
+1 M LiFSI/FDMB  (ref.1) ~2 g Ah-1 Cu || NMC532, Cu || 
+NMC622, and Cu || 
+NMC811 pouch cells, 200 -
+250 mAh 100% DOD, C/5 charge C/3 discharge, 
+uncontrolled room temperature (18 -25 oC), 
+80% after 100 cycles (low pressure)  
+This work:  
+1.2 M LiFSI/F4DEE  
+1.2 M LiFSI/F5DEE  ~2.4 g Ah-1 Cu || micro -LFP pouch 
+cells that have never been 
+tried in the field, ~170 
+mAh at 2C discharge  Fast cycling:  
+100% DOD, uncontrolled room 
+temperature (18 -25 oC), 
+0.2C charge 2C discharge, 80% after 140 cycles (high pressure) /  
+0.5C charge 2C discharge, 80% after 
+110 cycles (high pressure) /  
+1C charge 2C discharge, 80% after 90 
+cycles (high pressure)  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 9 2. Supplementary Figures  
+ 
+ 
+ 
+Supplementary Fig. 1. (a,b) Boiling points of synthesized fluorinated -DEEs : vapor temperatures measured during vacuum 
+distillation (a) and estimated boiling points at 1 atm (b). (c) Viscosities of 1.2 M LiFSI in fluorinated -DEEs versus shear rate, 
+measured by rheology.  
+Note: The same as those in Supplementary Table 1, boiling points at 1 atm were estimated from those under vacuum using 
+Sigma -Aldrich Pressure- Temperature Nomograph Inte ractive Tool 
+(https://www.sigmaaldrich.com/chemistry/solvents/learning -center/nomograph.html?gclid=CjwKCAjw9r -
+DBhBxEiwA9qYUpctOuvLP40XzFVLCoWHjYl6vEho6xQ1V2uNm3QzJUdEsakSbSvpuOxoCsFoQAvD_BwE).  
+ 
+ 
+ 
+a b
+c
+ 10  
+Supplementary Fig. 2. Ionic conductivities of developed electrolytes and control electrolytes measured with (a) and without  
+(b) Celgard 2325 separators . Each  bar stand s for the mean of two replicated ion conductivity measurements and every single 
+measurement is shown with hollow dots. 
+Note: Swagelok cells measure the conductivities of pure electrolyte liquids  without separator,  while coin cells measure the 
+Celgard 2325 separators swelled by the electrolytes. The latter ones mimic the situation in realistic cells.  The 1 M 
+LiFSI/FDMB data in (b) was extracted from ref.1. From (a), we can see that the ion conductivity of 1.2 M LiFSI/DEE is 
+similar to that of LP40 (1 M LiPF 6 in EC/DEC [1/1]) electrolyte, while that of F3DEE or F4DEE was as ~60% high as the 
+DEE one. The conductivity of 1.2 M LiFSI/F5DEE was ~40% that of 1.2 M LiFSI/DEE, but 1.2 M LiFSI/F6DEE and 1 M 
+LiFSI/FDMB were similarly low.  
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+a b
+ 11  
+Supplementary Fig. 3. EIS plots of Li || Li symmetric cells with cycling : before cycling (a), and after 20 cycles (b), 60 cycles 
+(c), 120 cycles (d), 140 cycles (e), 180 cycles (f) . 
+Note: Generally , the impedance evolution of Li || Li cells with cycling follows the overpotential  trend.  The overall impedances 
+of DEE, F3DEE, F4DEE, and F5DEE cells were maintained to be low, while those of F6DEE and FDMB cells increased 
+vastly with cycling . 
+ 
+a
+c
+eb
+d
+f
+ 12  
+Supplementary Fig. 4. Voltage profiles of Li || Cu half cell using 1 M LiFSI/FDMB at different cycle numbers.  
+ 
+ 
+ 
+Supplementary Fig. 5. Voltage profiles of Li || Cu half cell  using 1.2 M LiFSI/DEE  at different cycle numbers.  
+ 
+ 
+ 
+Supplementary Fig. 6. Voltage profiles of Li || Cu half cell using 1.2 M LiFSI/F3DEE at different cycle numbers.  
+a b
+a b
+ 13  
+Supplementary Fig. 7. Voltage profiles of Li || Cu half cell using 1.2 M LiFSI/F6DEE at different cycle numbers.  
+ 
+ 
+ 
+Supplementary Fig. 8. Voltage profiles of Li || Cu half cell using 1.2 M LiFSI/F4DEE at different cycle numbers.  
+ 
+ 
+ 
+Supplementary Fig. 9. Voltage profiles of Li || Cu half cell using 1.2 M LiFSI/F5DEE at different cycle numbers.  
+a b
+a b
+a b
+ 14  
+ 
+Supplementary Fig. 10. Electrostatic potential (ESP) of different solvent molecules.  
+Note: Generally, the negative charge was more located on O and F atoms  of these molecules . However, fine difference can 
+be observed when comparing  the ESP of –CF 3 and –CHF 2. At the same isopotential scale, the –CHF 2 group showed more 
+concentrated negative charge (darker red color) while  the symmetric –CF 3 group showed slightly less negative charge (more 
+yellowish color), especially when one compares the –CF 3 and –CHF 2 in F5DEE, or compares F4DEE and F6DEE. This 
+obser vation is consistent with the stronger coordination capability of –CHF 2 than –CF 3, as elaborated in the manuscript.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+F3C OO
+F2HC OO CHF2F3C OO CF3OOO
+OFF
+FF
+CHF2 O
+O F3CaFDMB
+cF3DEE dF6DEE
+eF4DEE fF5DEEbDEE
+-0.02 +0.02
+ 15  
+Supplementary Fig. 11. 19F-NMR (376 MHz) spectra of pure fluorinated -DEEs and 1.2 M LiFSI in fluorinated- DEES.  (a) –
+CF 3 on F3DEE and 1.2 M LiFSI/F3DEE. (b) –CF 3 on F6DEE and 1.2 M LiFSI/F6DEE. (c) –CHF 2 on F4DEE and 1.2 M 
+LiFSI/F4DEE. (d)  –CF 3 on F5DEE and 1.2 M LiFSI/F5DEE. (e)  –CHF 2 on F5DEE and 1.2 M LiFSI/F5DEE.  
+Note: All –CF 3 groups on fluorinated- DEEs showed downfield shift while the –CHF 2 ones showed upfield shift. The upfield 
+shift was recognized as an indication of strong Li–F interaction1,22– 24 since Li+ ions and their attached  (surrounding)  FSI– 
+anions are close to these F atoms on – CHF 2 groups, leading to anion shielding effect.  
+ F3DEE
+1.2MLiFSI /F3DEEa
+		
+
+
+ 
+  		
+
+ 
+ 
+F6DEE
+1.2MLiFSI /F6DEEb
+   	 	 
+ 
+          
+ 
+F4DEE
+1.2MLiFSI /F4DEEc
+ 		
+
+ 
+ 
+F5DEE
+1.2MLiFSI /F5DEEd–CF 3 –CF 3
+–CF 3–CHF 2
+   	 	 
+ 
+          
+ 
+F5DEE
+1.2MLiFSI /F5DEEe
+–CHF 2
+ 16  
+Supplementary Fig. 12. MD simulation results of 1 M LiFSI/FDMB.  (a) Probabilities of different Li+ solvates (with different 
+anion and solvent numbers in the first solvation sheath). Blue: solvent surrounded Li+ (SSL, i.e. Li+(FSI) 0); green: Li+–anion 
+single pair (LASP, i.e. Li+(FSI) 1); yellow: Li+–anion cluster  (LAC, i.e. Li+(FSI) ≥2). (b) RDF between Li+ and O atoms on FSI–. 
+(c) RDF between Li+ and O/F atoms on FDMB solvent.  
+Note: These results were from newly conducted MD simulations where “scaled charges” were used for solvent molecules to 
+maximize the electrostatic effect contributed by the  solvents. Therefore the results here are different from those in ref.1. 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+
+ 17  
+ 
+Supplementary Fig. 13. MD simulation results of 1.2 M LiFSI/DEE.  (a) Probabilities of different Li+ solvates (with different 
+anion and solvent numbers in the first solvation sheath). Blue: SSL; green: LASP ; yellow: LAC. (b) RDF between Li+ and O 
+atoms on FSI–. (c) RDF between Li+ and O atoms on DEE solvent.  
+ 
+
+ 18  
+Supplementary Fig. 14. MD simulation results of 1.2 M LiFSI/F3DEE.  (a) Probabilities of different Li+ solvates (with 
+different anion and solvent numbers in the first solvation sheath). Blue: SSL; green: LASP ; yellow: LAC. (b) RDF between 
+Li+ and O atoms on FSI–. (c) RDF between Li+ and O/F atoms on F3DEE solvent.  
+ 
+ 
+
+ 19  
+Supplementary Fig. 15. MD simulation results of 1.2 M LiFSI/F6DEE.  (a) Probabilities of different Li+ solvates (with 
+different anion and solvent numbers in the first solvation sh eath). Blue: SSL; green: LASP ; yellow: LAC. (b) RDF between 
+Li+ and O atoms on FSI–. (c) RDF between Li+ and O/F atoms on F6DEE solvent.  
+ 
+ 
+
+ 20  
+Supplementary Fig. 16. MD simulation results of 1.2 M LiFSI/F4DEE.  (a) Probabilities of different Li+ solvates (with 
+different anion and solvent numbers in the first solvation sheath). Blue: SSL; green: LASP ; yellow: LAC. (b) RDF between 
+Li+ and O atoms on FSI–. (c) RDF between Li+ and O/F atoms on F4DEE solvent.  
+Note: Compared with the Li- FF6DEE  RDF (Supplementary Fig. 15c), the Li -FF4DEE  showed higher peak around 0.2 nm, 
+indicating stronger Li -F interaction between Li+ and –CHF 2 than –CF 3. This is consistent with our design logic.  
+ 
+
+ 21  
+Supplementary Fig. 17. MD simulation results of 1.2 M LiFSI/F5DEE.  (a) Probabilities of different Li+ solvates (with 
+different anion and solvent numbers in the first solvation sheath). Blue: SSL; green: LASP ; yellow: LAC. (b) RDF between 
+Li+ and O atoms on FSI–. (c) RDF between Li+ and O/F atoms on F5DEE solvent. (d) Separated RDF between Li+ and F 
+atoms on –CHF 2 than –CF 3. 
+Note: As shown in Supplementary Fig. 17d, the Li -F–CHF2 RDF peak is much higher than Li -F–CF3 one at around 0.2 nm, 
+indicating more F atoms on –CHF 2 participating into the Li+ solvation than the ones on –CF 3. Such stronger interaction 
+between Li+ and –CHF 2 matches well with the DFT results (lower distance between Li+ and –CHF 2 than –CF 3). This con firms 
+the benefit of –CHF 2 incorporation, and is consistent with our design.  
+ 
+ 
+ 
+
+ 22  
+ 
+Supplementary Fig. 18. Fitting results of internal reference DOSY NMR (taking the pair of F3DEE and 1.2 M LiFSI/F3DEE 
+as an example here). A ll the results were summarized in Supplementary Table 2. The method was previously developed by 
+Amine et al.2,3 to determine the Li+ coordination number in electrolyte solution. 
+ y = -2.7705E -06x -5.1136E -02
+R² = 9.9884E -01
+-2.5-2-1.5-1-0.500.5
+0 100000 200000 300000 400000 500000 600000 700000ln(I/I0)
+baToluene inF3DEE solvent bF3DEE inF3DEE solvent
+cToluene in1.2MLiFSI /F3DEE solution dDEE in1.2MLiFSI /F3DEE solution
+eLi+in1.2MLiFSI /F3DEE solutiony = -2.0258E -05x + 3.0655E -02
+R² = 9.9994E -01
+-2.5-2-1.5-1-0.500.5
+0 10000 20000 30000 40000 50000 60000 70000 80000 90000
+y = -1.4944E -05x + 3.8062E -02
+R² = 9.9982E -01
+-2.5-2-1.5-1-0.500.5
+0 10000 20000 30000 40000 50000 60000 70000 80000 90000
+y = -1.0181E -05x + 1.3923E -02
+R² = 9.9999E -01
+-3.5-3-2.5-2-1.5-1-0.500.5
+0 50000 100000 150000 200000 250000 300000 350000
+y = -5.8302E -06x + 7.2012E -03
+R² = 9.9999E -01
+-2.5-2-1.5-1-0.500.5
+0 50000 100000 150000 200000 250000 300000 350000
+ 23  
+ 
+Supplementary Fig. 19 . 7Li NMR (194 MHz) results of 1 M LiFSI/FDMB ( extracted from  ref.1) and 1.2 M LiFSI in 
+fluorinated -DEEs. The chemical shift positions were plotted in (b),  following  the design flow (the x -axis order is different 
+from that in main Fig. 3).  
+Note: The more negative the 7Li shift is (upfield shift), the more shielded the Li+ ion is. Usually this indicates more anions 
+surrounding Li+ ions since negatively charged anions p rovide more shielding effect for Li+. In 7Li-NMR spectra, more upfield 
+shift was observed for 1 M LiFSI/FDMB and 1.2 M LiFSI/F6DEE, indicating weakly -solvated anion -shielded Li+ (i.e. close 
+Li+-FSI– clustering); on the contrary, downfield chemical shifts in DEE, F3DEE and F4DEE electrolytes confirmed their 
+strong solvation ability (i.e. separating Li+-FSI– ion pairs)25.  	
+ 	
+   
+ 1MLiFSI /FDMB1.2MLiFSI /DEE1.2MLiFSI /F3DEE1.2MLiFSI /F6DEE1.2MLiFSI /F4DEE1.2MLiFSI /F5DEE
+a
+b
+ 24  
+ 
+Supplementary Fig. 20. Solvation energy (ΔG solvation ) measurements of fluorinated- DEE electrolytes  following  the design 
+flow (the x -axis order is different from that in main Fig. 3) . 
+Note : The solvation Gibbs free energy (ΔG solvation ) was converted from the measured H -cell open circuit voltage (E H-cell) using 
+equation: ΔG = –nFE. The detailed method and rationales were described in Kim and Cui et al. unpublished. Regardless of 
+the measurement technique, the solvation Gibbs free energy is an overall evaluation of the binding strength (how much the Gibbs energy decreases) betwee n Li
++ and surrounding species (both solvent and anion). Since the anion is fixed as FSI– in the 
+measured electrolytes, stronger binding solvents (e.g. DME and DEE herein) will participate more into the Li+ solvation 
+sheath and lead to more negative solvati on energies, indicating more Li+-anion dissociation (or less ion pairing). This 
+argument is consistent with both theoretical and other experimental results as well as the discussions in the manuscript.  
+  
+ 
+ 
+
+ 25  
+Supplementary Fig. 21. FTIR results of 1.2 M LiFSI in fluorinated -DEEs.  (a) The whole spectra. (b) Zoomed -in region of 
+FSI- anion peaks. (c) Zoomed -in region of ether group peaks.  
+Note: The zoomed -in region of C -O-C stretching showed higher “solvated” ether peaks in F3DEE (3s), F4DEE (4s), and 
+F5DEE (5s) electrolytes compared to F6DEE one (6s), indicating more solvating solvents in the former three electrolytes. In 
+F6DEE, even only “free” solvent (6f) can be observed.  
+ 
+ 
+a
+b c
+ 26  
+Supplementary Fig. 22. Long cycling of conventional (thin spring) Li || Cu half cells at 0.5 mA cm-2 and 1 mAh cm-2, using 
+fluorinated -DEE electrolytes: 1 M LiFSI/FDMB (a , extracted from  ref.1), 1.2 M LiFSI/DEE (b), 1.2 M LiFSI/F3DEE (c), 1.2 
+M LiFSI/F6DEE (d), 1.2 M LiFSI/F4DEE (e), and 1.2 M LiFSI/F5DEE (f).  Two parallel cells were shown in each electrolyte.  
+a
+c
+eb
+d
+f1.2MLiFSI /FDMB 1.2MLiFSI /DEE
+1.2MLiFSI /F3DEE 1.2MLiFSI /F6DEE
+1.2MLiFSI /F4DEE 1.2MLiFSI /F5DEE
+ 27  
+Supplementary Fig. 23. (a,b) Initial cycling of Li || Cu half cells at 0.5 mA cm-2 and 1 mAh cm-2 (a) and 0.5 mA cm-2 and 5 
+mAh cm-2 (b). (c) Long cycling of high -pressure (tough spring  shown in (e) ) Li || Cu half cells at 0.5 mA cm-2 and 1 mAh cm-
+2. (d) CV curves of Li || Cu cells using different electrolytes in this work.  (e) Images of soft and strong springs.  Parallel  cell 
+results were given in each case.  (f) Pressure inside coin cells with different springs measured by pressure -indicating films 
+(Fujifilm Prescale® LLLW , 28-85 psi ). 
+Note: Under different conditions, the F4DEE and F5DEE electrolytes enabled high CE in Li || Cu half cells. Particularly, the 
+CE of Li || Cu half cells using F5DEE under high pressure reached 99.8 -99.9% during long cycling.  Figure (d) showed FSI– 
+anion decomposition peaks for all electrolytes when scanning CV for Li || Cu half cells, indicating anion -derived SEI; however, 
+1.2 M LiFSI/DEE showed earlier  and easier FSI– decomposition (gray curve, >1. 3 V) compared to fluorinated -DEE 
+electrolytes, which may be responsible for worse Li metal stability in DEE.  Figure (f) showed that  the strong spring  provided 
+higher and more uniform internal pressure for coin cells than the soft one.  
+a b
+c d
+Soft spring Tough, strong springe
+Soft spring Tough, strong springf
+85psi
+28psi
+ 28  
+Supplementary Fig. 24. Cycling CE of Li || Cu half cells  at high currents and high capacities. (a) Cu foil, 2 mA cm-2 plating, 
+4 mA cm-2 stripping and 4 mAh cm-2 capacity. (b) Cu foam, 4 mA cm-2 plating, 4 mA cm-2 stripping and 4 mAh cm-2 capacity. 
+(c) Cu foam, 8 mA cm-2 plating, 2 mA cm-2 stripping and 4 mAh cm-2 capacity. (d) Cu foam, 10 mA cm-2 plating, 2 mA cm-2 
+stripping and 4 mAh cm-2 capacity.   
+Note: In Li || Cu half cells, higher currents (> 4 mA cm-2) can l ead to a reasonable decrease in Li metal CE compared to lower 
+currents (Supplementary Fig. 23). However, at 2 mA cm-2 plating, 4 mA cm-2 stripping and 4 mAh cm-2 capacity which are 
+harsher than the cycling condition in anode -free Cu || LFP cells (main text  Fig. 5i -k), the cycling CE using 1.2 M LiFSI/F4DEE 
+or 1.2 M LiFSI/F5DEE was still maintained as high as ~99%.  
+ 
+a
+c db
+ 29  
+ 
+Supplementary Fig. 25. Aurbach method26,27 using repeated Li || Cu half cells to obtain aver age CEs for the fluorinated -DEE 
+based electrolytes : 1 M LiFSI/FDMB (a), 1.2 M LiFSI/DEE (b), 1.2 M LiFSI/F3DEE (c), 1.2 M LiFSI/F6DEE (d), 1.2 M 
+LiFSI/F4DEE (e), and 1.2 M LiFSI/F5DEE (f) . 
+Note: For each electrolyte, two parallel cells were tested to show repeatability of Aurbach method. Both cells for each 
+electrolyte showed similar average Li metal CE and similar overpotential.  
+ 
+a
+c
+eb
+d
+f
+ 30  
+Supplementary Fig. 26. LSV of Li || Al coin cells using fluorinated -DEE electrolytes , in which the data of 1 M LiFSI/FDMB 
+and 1 M LiFSI/DME were extracted from  ref.1. 
+Note: The leaking current is an indication of Al corrosion at high voltage, which is a critical factor for the stability of cathodes 
+and functionality of high -voltage batteries.  
+ 
+a b
+Li||Al,2032 coin cell, 1mVs-1
+ 31  
+Supplementary Fig. 27. Potatiostatic polarization of Li || Al coin cells using fluorinated -DEE electrolytes: 1 M LiFSI/FDMB 
+(a, extracted from  ref.1), 1.2 M LiFSI/DEE (b), 1.2 M LiFS I/F3DEE (c), 1.2 M LiFSI/F6DEE (d), 1.2 M LiFSI/F4DEE (e), 
+and 1.2 M LiFSI/F5DEE (f). 
+Note: All developed electrolytes, except 1.2 M LiFSI/DEE and 1.2 M LiFSI/F3DEE, showed decent oxidative stability in 
+these potatiostatic polarization  tests by exhibiting either decaying or plateaued current during each voltage holding step . 
+a
+c
+eb
+d
+f1.2MLiFSI /FDMB 1.2MLiFSI /DEE
+1.2MLiFSI /F3DEE 1.2MLiFSI /F6DEE
+1.2MLiFSI /F4DEE 1.2MLiFSI /F5DEE
+ 32  
+ 
+Supplementary Fig. 28. HOMO and LUMO levels of different fluorinated -DEE molecules.  
+  
+ 
+ 
+ 
+  
+ 
+ 
+ 
+  
+ 
+ 
+cDEE, HOMO, -7.10 eV
+dDEE, LUMO, 0.21 eVeF3DEE, HOMO, -7.46 eV
+fF3DEE, LUMO, 0.004 eVaFDMB, HOMO, -7.74 eV
+bFDMB, LUMO, 0.01 eV
+gF6DEE, HOMO, -8.22 eV
+hF6DEE, LUMO, -0.19 eViF4DEE, HOMO, -7.97 eV
+jF4DEE, LUMO, -0.03 eVkF5DEE, HOMO, -8.07 eV
+lF5DEE, LUMO, -0.15 eV
+
+ 33  
+Supplementary Fig. 29 . Cycling performance of thin Li || 4.9 mAh cm-2 NMC811 coin cells using fluorinated -DEE 
+electrolytes. (a) CE s of 50 μm Li || 4.9 mAh cm-2 NMC811 cells at 0.2C charge 0.3C discharge , which were extracted from 
+the testing results in main text Fig. 5c . (b,c) Capacity retention (b) and CE s (c) of 5 0 μm Li || 4.9 mAh cm-2 NMC811  cells at 
+0.1C charge 0.3C discharge.  (d,e) Capacity retention (d) and CE s (e) of 20 μm Li || 4.9 mAh cm-2 NMC811  cells at 0.2C 
+charge 0.3C discharge . Rep licated  cell data were shown here. 
+Note: The 50 μm Li || 4.9 mAh cm-2 NMC811 cells at 0.1C charge 0.3C discharge using 1.2 M LiFSI/F5DEE showed CE 
+fluctuation at the early stage, which was caused by the instrument shutdown and temperature fluctuation.  
+b c
+d ea
+ 34  
+Supplementary Fig. 30. Charge/discharge curves of 50 μm Li || ~4.9 mAh cm-2 NMC811 coin cells using fluorinated -DEE 
+electrolytes  at 0.2C charge 0.3C discharge . 
+ 
+ 
+a
+c
+eb
+d
+f1.2MLiFSI /FDMB 1.2MLiFSI /DEE
+1.2MLiFSI /F3DEE 1.2MLiFSI /F6DEE
+1.2MLiFSI /F4DEE 1.2MLiFSI /F5DEE
+ 35  
+Supplementary Fig. 31. Voltage polarization of Li || NMC811 or micro particle- LFP coin cells. (a,b) 20 μm Li || ~2.2 mAh 
+cm-2 NMC811. (c,d) 50 μm Li || ~4.9 mAh cm-2 NMC811. (e,f) 750 μm Li || ~2 mAh cm-2 microparticle -LFP. (b,d,f) showed 
+the overpotential increase percentage.  
+ 
+ 
+a
+c
+eb
+d
+f
+ 36  
+Supplementary Fig. 3 2. EIS plots (a) and fitting results (b,c) of Cu || NMC532 pouch cells after 40 cycles at 0.2C charge 
+0.3C discharge.  The fitting is based on simplified equivalent circuit28. The R interface  was the sum of SEI, CEI, and charge 
+transfer resistance, serving as the overall estimation of interfacial impedance.  
+Note: Similar to the overpotential trend in Li || NMC811 cells (Supplementary Fig. 30 and 31), the EIS of anode -free Cu || 
+NMC532 cells sh owed impedance trend of FDMB ~ F6DEE >> F5DEE ~ F3DEE > F4DEE.  
+ 
+Lcable Rion
+RSEI RCTWsCPESEI CPEDL
+Rion(Ω) Rinterface (Ω)*
+1MLiFSI /FDMB 1.05 0.614
+1.2MLiFSI /F3DEE 0.392 0.317
+1.2MLiFSI /F6DEE 1.11 0.490
+1.2MLiFSI /F4DEE 0.350 0.159
+1.2MLiFSI /F5DEE 0.508 0.239a
+b
+c/CEI
+/CEI
+ 37  
+Supplementary Fig. 33. Battery s tructure (a) and  cycling performance  (b,c) of 25 μm Li || 3.8 mAh cm-2 NMC811 industrial 
+free-standing pouch cells using fluorinated -DEE electrolytes. ( c) is the zoomed -in scale of ( b).  
+Note: The free -standing Li metal foil used in these industrial pouch cells was 50 μm thick but it faced two NMC811 electrodes 
+with its both sides; therefore, we counted it as 25 μm Li || 3.8 mAh cm-2 NMC811 . 
+ 
+ 
+ 
+b c
+a
+ 38  
+Supplementary Fig. 3 4. Cycling performance of 20 μm Li || ~2.2 mAh cm-2 NMC811 coin cells using fluorinated -DEE 
+electrolytes  at 0.5C charge 0.5C discharge : capacity retention (a,b) and CE (c -h) with cycle number. (b) is the zoomed -in scale 
+of (a). 
+c d1.2MLiFSI /FDMB 1.2MLiFSI /DEE
+e f1.2MLiFSI /F3DEE 1.2MLiFSI /F6DEE
+g h1.2MLiFSI /F4DEE 1.2MLiFSI /F5DEEa b
+ 39  
+Supplementary Fig. 3 5. Charge/discharge curves of 20 μm Li || ~2. 2 mAh cm-2 NMC811 coin cells using fluorinated -DEE 
+electrolytes  at 0.5C charge 0.5C discharge . 
+ 
+ 
+a
+c
+eb
+d
+f1.2MLiFSI /FDMB 1.2MLiFSI /DEE
+1.2MLiFSI /F3DEE 1.2MLiFSI /F6DEE
+1.2MLiFSI /F4DEE 1.2MLiFSI /F5DEE
+ 40  
+Supplementary Fig. 3 6. Charge/discharge curves of 750 μm Li || ~2 mAh cm-2 microparticle -LFP coin cells using fluorinated -
+DEE electrolytes  at 0.5C charge 0.5C discharge . 
+ 
+ 
+a
+c
+eb
+d
+f1.2MLiFSI /FDMB 1.2MLiFSI /DEE
+1.2MLiFSI /F3DEE 1.2MLiFSI /F6DEE
+1.2MLiFSI /F4DEE 1.2MLiFSI /F5DEE
+ 41  
+ 
+Supplementary Fig. 3 7. Rate capability tests fluorinated -DEE electrolytes using 20 μm Li || ~2 mAh cm-2 microparticle -LFP 
+coin cells. Symmetric charge and discharge were applied. 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+
+ 42  
+Supplementary Fig. 38 . Cycling performance of Cu || ~2.1 mAh cm-2 microparticle -LFP anode -free pouch cells using 
+fluorinated -DEE electrolytes . (a) CE of cells cycled at 0.2C charge 2C discharge. (b) CE of cells cycled at 0.5C charge 2C 
+discharge. (c,d) Capacity retention and CE of cells cycled at 0.2C charge 0.3C discharge. (e,f) Capacit y retention and CE of 
+cells cycled at 0.5C charge 0.5C discharge.  
+ 
+c da
+e fb
+ 43  
+ 
+ 
+Supplementary Fig.  39. Optical images of the Cu  || microparticle -LFP pouch cell s using 1.2 M LiFSI/F4DEE (left of a and 
+b) and 1.2 M LiFSI/F5DEE (right of a and c) after 14 0 cycles.  
+Note: No obvious gassing issue was observed for both electrolytes  under different yet fast cycling conditions (0.5C charge 
+2C discharge for F4DEE and 1C charge 2C discharge for F5DEE) , even though no degassing procedure was implemented 
+after initial cycles.  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+  
+ 
+a
+b c
+ 44  
+ 
+Supplementary Fig. 40. SEM and optical  images of the Cu side in Cu || microparticle -LFP pouch cells cycled at 0.2C charge 
+0.3C discharge for 80 cycles (kept at charged state at last).  
+50μm 1cm
+50μm 1cm
+50μm 1cm50μm 1cm
+50μm 1cma1MLiFSI /FDMB
+b1.2MLiFSI /F3DEE c1.2MLiFSI /F6DEE
+d1.2MLiFSI /F4DEE e1.2MLiFSI /F5DEE
+20μm 10μm
+20μm 10μm 20μm 10μm
+20μm 10μm
+ 20μm 10μm
+ 45  
+ 
+Supplementary Fig. 41. SEM and optical images of the Cu side in Cu || microparticle -LFP pouch cells under fast cycling 
+(kept at charged state at last) . (a) 1.2 M LiFSI/F4DEE at 0.5C charge 2C discharge for 150 cycles. (b) 1.2 M LiFSI/F5DEE at 
+0.5C charge 2C discharge for 150 cycles. (c) 1.2 M LiFSI/F4DEE at 1C charge 2C discharge for 90 cycles. (d) 1.2 M 
+LiFSI/F5DEE at 1C charge 2C discharge for 90 cycles.  
+ 
+ 
+ 
+ 
+ 
+50μm 1cm
+50μm 1cm50μm 1cm
+50μm 1cma1.2MLiFSI /F4DEE, 0.5C charge 2Cdischarge, 150cycles b1.2MLiFSI /F5DEE, 0.5C charge 2Cdischarge, 150cycles
+c1.2MLiFSI /F4DEE, 1Ccharge 2Cdischarge, 90cycles d1.2MLiFSI /F5DEE, 1Ccharge 2Cdischarge, 90cycles
+20μm
+20μm 20μm
+20μm
+ 10μm
+ 10μm
+10μm
+ 10μm
+ 46  
+ 
+Supplementary Fig. 42. SEM images of the Cu side in Cu || NMC532 pouch cells cycled at 0.2C charge 0.3C discharge  (kept 
+at charged state at last).  
+50μm 1cm
+50μm 1cm
+50μm 1cm50μm 1cm
+50μm 1cma1MLiFSI /FDMB, 110cycles
+b1.2MLiFSI /F3DEE, 80cycles c1.2MLiFSI /F6DEE, 140cycles
+d1.2MLiFSI /F4DEE, 130cycles e1.2MLiFSI /F5DEE, 140cycles20μm 10μm
+20μm 10μm 20μm 10μm
+20μm 10μm 20μm 10μm
+ 47  
+Supplementary Fig. 43. XPS O1s depth profiles of cycled Li metal electrodes using  fluorinated -DEE electrolytes.   
+Note : The O1s signal s revealed that Li 2O and –SO x species dominated in fluorinated -DEE electrolytes. This feature is 
+consistent with cryo- EDS results and has been reported to be both highly interfacial conductive29,30 and Li metal compatible8,31. 
+a1.2MLiFSI /DEE, O1s
+b1.2MLiFSI /F3DEE, O1s c1.2MLiFSI /F6DEE, O1s
+d1.2MLiFSI /F4DEE, O1s e1.2MLiFSI /F5DEE, O1s
+0min
+1min
+2min
+3min
+4min
+0min
+1min
+2min
+3min
+4min0min
+1min
+2min
+3min
+4min
+0min
+1min
+2min
+3min
+4min0min
+1min
+2min
+3min
+4min
+ 48  
+Supplementary Fig. 44. XPS S2p depth profiles of cycled Li metal electrodes using  fluorinated -DEE electrolytes.   
+Note: The S2p  signals showed uniformly distributed Li 2S and Li 2Sx species with depth profiling in fluorinated -DEE 
+electrolytes, indicating anion -derived robust SEIs24,31; by contrast , only trivial S2p signal s existed in the DEE electrolyte.  
+a1.2MLiFSI /DEE, S2p
+b1.2MLiFSI /F3DEE, S2p c1.2MLiFSI /F6DEE, S2p
+d1.2MLiFSI /F4DEE, S2p e1.2MLiFSI /F5DEE, S2p0min
+1min
+2min
+3min
+4min
+0min
+1min
+2min
+3min
+4min0min
+1min
+2min
+3min
+4min
+0min
+1min
+2min
+3min
+4min0min
+1min
+2min
+3min
+4min
+ 49  
+Supplementary Fig. 4 5. XPS C1s depth profiles of cycled Li metal electrodes using  fluorinated -DEE electrolytes.   
+ 
+a1.2MLiFSI /DEE, C1s
+b1.2MLiFSI /F3DEE, C1s c1.2MLiFSI /F6DEE, C1s
+d1.2MLiFSI /F4DEE, C1s e1.2MLiFSI /F5DEE, C1s0min
+1min
+2min
+3min
+4min
+0min
+1min
+2min
+3min
+4min0min
+1min
+2min
+3min
+4min
+0min
+1min
+2min
+3min
+4min0min
+1min
+2min
+3min
+4min
+ 50  
+ 
+Supplementary Fig. 46. Cryo -TEM images of Li metal deposits using  fluorinated -DEE electrolytes.  
+Note : The direct SEIs (dSEIs) on Li surface in F4DEE and F5DEE electrolytes were thinner than others while that in F6DEE 
+showed wavy structure (non -uniformity). The one in DEE electrolyte was the thickest dSEI. All these facts were consistent 
+with our battery results especially Li metal CE.  a1.2MLiFSI /DEE
+b1.2MLiFSI /F3DEE c1.2MLiFSI /F6DEE
+d1.2MLiFSI /F4DEE e1.2MLiFSI /F5DEE
+Li
+dSEI
+10nm
+Li
+dSEI
+10nm
+LidSEI
+10nm
+Li
+dSEI
+10nm
+LidSEI
+10nm
+ 51  
+Supplementary Fig. 47. Different elemental ratios  obtained from cryo -EDS of Li metal deposits using  fluorinated -DEE 
+electrolytes.  
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+aN/C elemental ratio bS/Celemental ratio
+aF/Celemental ratio bO/C elemental ratio
+ 52  
+ 
+Supplementary Fig. 4 8. Cryo -EDS plots of Li metal deposits using fluorinated -DEE electrolytes.  
+ 
+a1.2MLiFSI /DEE
+b1.2MLiFSI /F3DEE c1.2MLiFSI /F6DEE
+d1.2MLiFSI /F4DEE e1.2MLiFSI /F5DEE
+ 53  
+Supplementary Fig. 49. Atomic ratio  by XPS with different depths  of NMC811 cathode s after 30 cycles.  
+Note : The atomic ratio of CEI in 1.2 M LiFSI/DEE showed huge fluctuation with depth profiling, and particularly, high Ni 
+content was observed on the initial surface (without sputtering)  and after 4 -min sputtering , showing the poor passivation of 
+NMC811 in DEE. By contrast, all the fluorinated -DEE and FDMB electrolytes showed high F and C species and negligible 
+Ni content in the CEI, indicating excellent cathode surface protection.  
+a1MLiFSI /FDMB
+c1.2MLiFSI /F3DEE d1.2MLiFSI /F6DEEb1.2MLiFSI /DEE
+e1.2MLiFSI /F4DEE f1.2MLiFSI /F5DEE
+ 54  
+ 
+Supplementary Fig. 5 0. Cross -sectional SEM images of NMC811 cathodes after 30 cycles.  
+Note : The polycrystalline- NMC811 particles in the 1.2 M LiFSI/DEE electrolyte showed a universal cracking feature and 
+some particles were completely pulverized. By contra st, the cycled NMC811 particles still maintained complete shape or only 
+showed limited cracking in FDMB or fluorinated -DEE electrolytes.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+50μma1MLiFSI /FDMB
+c1.2MLiFSI /F3DEE d1.2MLiFSI /F6DEEb1.2MLiFSI /DEE
+5μm 50μm 5μm
+50μm 5μm 50μm 5μm
+e1.2MLiFSI /F4DEE f1.2MLiFSI /F5DEE
+50μm 5μm
+ 50μm 5μmNocracking Severe cracking
+Limited cracking Nocracking
+Nocracking Nocracking
+ 55  
+ 
+Supplementary Fig. 51. Synthetic scheme of fluorinated- DEEs studied in this work.  
+  
+ 
+Supplementary Fig. 52. 
+1H-NMR of 2 -(2,2-difluoroethoxy)ethanol (400 MHz, CDCl 3, δ/ppm): 6.00 ~ 5.70 (tt, 2H), 3.71 ~ 
+3.60 (m, 6H), 3.05 (s, 1H).  F3C OO
+F3C OOHNaH, EtOTs
+0oC to r.t.,
+then reflux
+F3C OO CF3NaH, CF3CH2OTs
+0oC to r.t.,
+then reflux
+O
+OO HF2C OOHHF2C OH
+140oC refluxHF2C OO CF2H
+0oC to r.t.,
+then refluxNaH, CHF2CH2OTs
+HF2C OO CF3
+0oC to r.t.,
+then refluxNaH, CF3CH2OTs
+F5DEEF4DEEF3DEE
+F6DEE
+HF2C OOH
+12
+43
+5
+12,3,4
+5
+CDCl3
+ 56  
+Supplementary Fig. 53 . 13C-NMR of 2 -(2,2-difluoroethoxy)ethanol (100 MHz, CDCl 3, δ/ppm): 116.96 ~ 112.17, 73.63, 
+70.74 ~ 70.20, 61.67.  
+ 
+ 
+Supplementary Fig. 5 4. 19F-NMR of 2- (2,2-difluoroethoxy)ethanol (376 MHz, CDCl 3, δ/ppm): – 125.74 ~ –125.96 (dt, 4F).  
+HF2C OOH
+12
+43
+124
+3
+CDCl3
+HF2C OOH
+11
+ 57  
+Supplementary Fig. 55. 1H-NMR of F3DEE (400 MHz, CDCl 3, δ/ppm): 3.94 ~ 3.87 (q, 2H), 3.77 ~ 3.59 (m, 4H), 3.55 ~ 
+3.50 (q, 2H), 1.23 ~ 1.19 (3H).  
+ 
+ 
+Supplementary Fig. 56. 13C-NMR of F3DEE (100 MHz, CDCl 3, δ/ppm): 128.44 ~ 120.10, 72.25, 70.06, 69.48 ~ 68.47, 
+67.00, 15.34.  
+F3C OO
+F3C OO1
+32
+45
+CDCl31
+3
+245
+F3C OO
+12
+43
+56
+156
+234
+CDCl3
+ 58  
+Supplementary Fig. 57. 19F-NMR of F3DEE (376 MHz, CDCl 3, δ/ppm): – 74.66 ~ –74.71 (t, 3F). 
+ 
+ 
+Supplementary Fig. 58. 1H-NMR of F6DEE (400 MHz, CDCl 3, δ/ppm): 3.92 ~ 3.86 (q, 4H), 3.80 (s, 4H).  
+ 
+F3C OO
+11
+F3C OO CF31 2
+CDCl312
+ 59  
+Supplementary Fig. 59. 13C-NMR of F6DEE (100 MHz, CDCl 3, δ/ppm): 128.28 ~ 119.95, 72.14, 69.53 ~ 68.52.  
+ 
+ 
+Supplementary Fig. 60. 19F-NMR of F6DEE (376 MHz, CDCl 3, δ/ppm): – 74.97 ~ –75.01 (t, 6F). 
+ 
+F3C OO CF3
+12 3
+13
+2CDCl3
+F3C OO CF31
+1
+ 60  
+Supplementary Fig. 61. 1H-NMR of F4DEE (400 MHz, CDCl 3, δ/ppm): 6.00 ~ 5.70 (tt, 2H), 3.73 ~ 3.68 (td, 4H), 3.69 (s, 
+4H). 
+ 
+ 
+Supplementary Fig. 62. 13C-NMR of F4DEE (100 MHz, CDCl 3, δ/ppm): 116.80 ~ 112.01, 71.35, 70.74 ~ 70.20.  
+HF2C OO CF2H
+12 3
+1
+23
+CDCl3
+HF2C OO CF2H
+12 3
+1 23
+CDCl3
+ 61  
+Supplementary Fig. 63. 19F-NMR of F4DEE (376 MHz, CDCl 3, δ/ppm): – 125.35 ~ –125.57 (dt, 4F). 
+ 
+ 
+Supplementary Fig. 64. 1H-NMR of F5DEE (400 MHz, CDCl 3, δ/ppm): 6.01 ~ 5.71 (tt, 1H), 3.92 ~ 3.85 (td, 2H), 3.79 ~ 
+3.67 (m, 6H).  
+HF2C OO CF2H
+11
+HF2C OO CF3
+12
+43
+5
+15
+2,3,4
+CDCl3
+ 62  
+Supplementary Fig. 65. 13C-NMR of F5DEE (100 MHz, CDCl 3, δ/ppm): 128.09 ~ 119.74, 116.74 ~ 111.94, 71.83, 71.41, 
+70.82 ~ 70.28, 69.21 ~ 68.19.  
+ 
+ 
+Supplementary Fig. 66. 19F-NMR of F5DEE (376 MHz, CDCl 3, δ/ppm): –74.53 ~ –74.58 (t, 3F), –125.37 ~ –125.59 (dt, 
+2F). 
+12
+43
+5HF2C OO CF36
+1243
+5
+6CDCl3
+1HF2C OO CF32
+12
+ 63 3. Supplementary References  
+1. Yu, Z. et al.  Molecular design for electrolyte solvents enabling energy- dense and long -cycling lithium metal 
+batteries. Nat. Energy  5, 526 –533 (2020).  
+2. Su, C. -C. et al.  Principle in developing novel fluorinated sulfone electrolyte for high voltage lithium -ion batteri es. 
+Energy Environ. Sci.  14, 3029 –3034 (2021).  
+3. Su, C. -C. et al.  Solvating power series of electrolyte solvents for lithium batteries. Energy Environ. Sci.  12, 1249 –
+1254 (2019).  
+4. Suo, L. et al.  Fluorine -donating electrolytes enable highly reversible 5 -V-class Li metal batteries. Proc. Natl. Acad. 
+Sci. 115, 1156 –1161 (2018).  
+5. Ren, X. et al.  Localized High -Concentration Sulfone Electrolytes for High -Efficiency Lithium -Metal Batteries. 
+Chem 4, 1877 –1892 (2018).  
+6. Chen, S. et al.  High -Voltage Lithium -Metal Batteries Enabled by Localized High- Concentration Electrolytes. Adv. 
+Mater.  30, 1706102 (2018).  
+7. Fan, X. et al.  Non-flammable electrolyte enables Li -metal batteries with aggressive cathode chemistries. Nat. 
+Nanotechnol.  13, 71 5–722 (2018).  
+8. Ren, X. et al.  Enabling High -Voltage Lithium -Metal Batteries under Practical Conditions. Joule 3, 1662 –1676 
+(2019).  
+9. Cao, X. et al.  Monolithic solid– electrolyte interphases formed in fluorinated orthoformate -based electrolytes 
+minimize Li depletion and pulverization. Nat. Energy  4, 796 –805 (2019).  
+10. Cao, X. et al.  Optimization of fluorinated orthoformate based electrolytes for pract ical high -voltage lithium metal 
+batteries. Energy Storage Mater.  34, 76 –84 (2021).  
+11. Xue, W. et al.  FSI-inspired solvent and “full fluorosulfonyl” electrolyte for 4 V class lithium -metal batteries. 
+Energy Environ. Sci.  13, 212 –220 (2020).  
+12. Xue, W. et al. Ultra -high- voltage Ni -rich layered cathodes in practical Li metal batteries enabled by a sulfonamide -
+based electrolyte. Nat. Energy  6, 495 –505 (2021).  
+13. Zhang, W. et al.  Engineering Wavy‐Nanostructured Anode Interphases with Fast Ion Transfer Kinetic s: Toward 
+Practical Li‐Metal Full Batteries. Adv. Funct. Mater.  30, 2003800 (2020).  
+14. Li, S. et al.  Synergistic Dual‐Additive Electrolyte Enables Practical Lithium‐Metal Batteries. Angew. Chemie  132, 
+15045– 15051 (2020).  
+15. Qian, J. et al.  Anode -Free Rec hargeable Lithium Metal Batteries. Adv. Funct. Mater.  26, 7094 –7102 (2016).  
+16. Qiu, F. et al.  A Concentrated Ternary‐Salts Electrolyte for High Reversible Li Metal Battery with Slight Excess Li. 
+Adv. Energy Mater.  9, 1803372 (2019).  
+17. Xu, R. et al.  Design and Demystify the Lithium Metal Interface towards Highly Reversible Batteries. Adv. Mater.  
+(2021) doi:10.1002/adma.202105962.  
+18. Hagos, T. T. et al.  Locally Concentrated LiPF 6 in a Carbonate -Based Electrolyte with Fluoroethylene Carbonate as 
+a Diluent for Anode -Free Lithium Metal Batteries. ACS Appl. Mater. Interfaces  11, 9955 –9963 (2019).  
+19. Weber, R. et al.  Long cycle life and dendrite -free lithium morphology in anode -free lithium pouch cells enabled by 
+a dual- salt liquid electrolyte. Nat. Energy  4, 683 –689 (2019).  
+20. Genovese, M. et al.  Hot Formation for Improved Low Temperature Cycling of  Anode -Free Lithium Metal Batteries. 
+J. Electrochem. Soc. 166, A3342 –A3347 (2019). 
+21. Louli, A. J. et al.  Diagnosing and correcting anode -free cell failure via electrolyte and morphological analysis. Nat. 
+Energy  5, 693 –702 (2020).  
+22. Yu, Z. et al.  A Dyna mic, Electrolyte -Blocking, and Single -Ion-Conductive Network for Stable Lithium- Metal 
+Anodes. Joule 3, 2761 –2776 (2019).  
+23. Jia, M. et al.  Fluorinated Bifunctional Solid Polymer Electrolyte Synthesized under Visible Light for Stable Lithium 
+Deposition and Dendrite‐Free All‐Solid‐State Batteries. Adv. Funct. Mater.  31, 2101736 (2021).  
+ 64 24. Wang, H. et al.  Dual‐Solvent Li‐Ion Solvation Enables High‐Performance Li‐Metal Batteries. Adv. Mater.  33, 
+2008619 (2021).  
+25. Zou, Y. et al.  Interfacial Model Deciphering  High‐Voltage Electrolytes for High Energy Density, High Safety, and 
+Fast‐Charging Lithium‐Ion Batteries. Adv. Mater.  (2021) doi:10.1002/adma.202102964.  
+26. Aurbach, D., Gofer, Y. & Langzam, J. The Correlation Between Surface Chemistry, Surface Morphology, and 
+Cycling Efficiency of Lithium Electrodes in a Few Polar Aprotic Systems. J. Electrochem. Soc. 136, 3198 –3205 
+(1989).  
+27. Adams, B. D., Zheng, J., Ren, X ., Xu, W. & Zhang, J. -G. Accurate Determination of Coulombic Efficiency for 
+Lithium Metal Anodes and Lithium Metal Batteries. Adv. Energy Mater.  8, 1702097 (2018).  
+28. Meddings, N. et al.  Application of electrochemical impedance spectroscopy to commercial Li-ion cells: A review. J. 
+Power Sources  480, 228742 (2020).  
+29. Guo, R. & Gallant, B. M. Li2O Solid Electrolyte Interphase: Probing Transport Properties at the Chemical Potential of Lithium. Chem. Mater.  32, 5525 –5533 (2020).  
+30. May, R., Fritzsching, K. J., Livitz, D., Denny, S. R. & Marbella, L. E. Rapid Interfacial Exchange of Li Ions 
+Dictates High Coulombic Efficiency in Li Metal Anodes. ACS Energy Lett.  6, 1162 –1169 (2021).  
+31. Wang, H. et al.  Efficient Lithium Metal Cycling over a Wide Range of Press ures from an Anion -Derived Solid -
+Electrolyte Interphase Framework. ACS Energy Lett.  6, 816 –825 (2021).  
+ 

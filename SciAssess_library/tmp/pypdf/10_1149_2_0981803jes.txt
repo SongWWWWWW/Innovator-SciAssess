@@ -1,0 +1,767 @@
+Journal of The
+Electrochemical Society
+      
+OPEN ACCESS
+A Study of the Transport Properties of Ethylene
+Carbonate-Free Li Electrolytes
+To cite this article: E. R. Logan et al 2018 J. Electrochem. Soc.  165 A705 
+ 
+View the article online  for updates and enhancements. You may also like 
+Gas Evolution during Unwanted Lithium 
+Plating in Li-Ion Cells with EC-Based or 
+EC-Free Electrolytes 
+Q. Q. Liu, D. J. Xiong, R. Petibon et al. -
+Electrolyte System for High Voltage Li-Ion 
+Cells
+Remi Petibon, Jian Xia, Lin Ma et al. -
+A Guide to Ethylene Carbonate-Free 
+Electrolyte Making for Li-Ion Cells 
+Lin Ma, S. L. Glazier, R. Petibon et al. -
+ 
+This content was downloaded from IP address 218.193.185.84 on 27/05/2025 at 08:28
+Journal of The Electrochemical Society ,165(3) A705-A716 (2018) A705
+A Study of the Transport Properties of Ethylene Carbonate-Free Li
+Electrolytes
+E. R. Logan,1Erin M. Tonita,1K. L. Gering,2Lin Ma,3,∗Michael K. G. Bauer,1Jing Li,
+1
+L. Y. Beaulieu,4and J. R. Dahn
+1,3,∗∗,z
+1Department of Physics and Atmospheric Science, Dalhousie University, Halifax, Nova Scotia B3H 3J5, Canada
+2Department of Biological & Chemical Processing, Idaho National Laboratory, Idaho Falls, Idaho 83415-3732, USA
+3Department of Chemistry, Dalhousie University, Halifax, Nova Scotia B3H 4R2, Canada
+4Department of Physics and Physical Oceanography, Memorial University, St. John’s, Newfoundland A1B 3X7,
+Canada
+Recently it has been found that Li-ion cells with organic carbonate-based electrolytes that do not contain ethylene carbonate (EC)can perform exceptionally well at high voltage. This work explores the transport properties of low-EC and EC-free Li electrolyteswith lithium hexaﬂuorophosphate (LiPF
+6) as the conducting salt. Conductivity and viscosity were measured for electrolytes with
+solvent compositions EC:linear carbonate in a weight ratio of x:(100-x), where linear carbonate ={ethyl methyl carbonate (EMC),
+dimethyl carbonate (DMC) },a n dx ={0, 10, 20, 30 }. While EC-free electrolytes have lower viscosities, the maximum conductivities
+of these electrolytes are lower as well. Walden analysis was employed to understand the loss in conductivity as EC is removed fromthe electrolyte. Electrolyte properties calculated from a theoretical model, the Advanced Electrolyte Model (AEM) show excellent
+agreement with most of the experimental data. Differential thermal analysis (DTA) was used to investigate the phase diagram of the
+ternary EC:DMC:LiPF
+6system. The addition of both EC and LiPF 6in the ranges studied lowered the liquidus transition temperature
+of the solution. Li[Ni 0.4Mn 0.4Co0.2]O2/graphite and single crystal Li[Ni 0.5Mn 0.3Co0.2]O2/graphite cells containing an EMC-based
+electrolyte showed good capacity retention and comparably low impedance growth when 5% w/w of ﬂuoroethylene carbonate (FEC)
+was added.
+© The Author(s) 2018. Published by ECS. This is an open access article distributed under the terms of the Creative CommonsAttribution 4.0 License (CC BY , http://creativecommons.org/licenses/by/4.0/ ), which permits unrestricted reuse of the work in any
+medium, provided the original work is properly cited. [DOI: 10.1149/2.0981803jes ]
+Manuscript submitted January 17, 2018; revised manuscript received February 21, 2018. Published March 12, 2018.
+As the widespread adoption of Li-ion batteries in electric vehi-
+cles (EVs) and other larger-scale applications continues, developingcells with larger energy densities, and longer cycle lives and calendarlives becomes crucial. Higher energy density must be achieved with-out sacriﬁcing long-term stability. Typical non-aqueous Li-ion batteryelectrolytes composed of ethylene carbonate (EC), ethyl methyl car-bonate (EMC), and/or dimethyl carbonate (DMC) may not be suitablein high voltage cells because oxidation of EC at the positive electrodeat high voltage can cause signiﬁcant gas generation and impedancegrowth.
+1EC has traditionally been considered an indispensable com-
+ponent of non-aqueous liquid electrolytes for Li-ion cells. This isdue to its high dielectric constant, which is crucial for dissociat-ing Li salts in solution.
+2Additionally, EC forms a passivating solid
+electrolyte interphase (SEI) on graphite negative electrodes, which isnecessary for long-term cycling.
+3Recently, it has been shown that
+alternative electrolyte systems that do not contain EC can be used forcharge-discharge cycling at high voltage with minimal capacity loss.Electrolytes composed primarily of linear carbonates (e.g. EMC) or
+aliphatic esters such as ethyl acetate (EA) or methyl propionate (MP)
+plus∼5% by weight of “enabling” additives such as ﬂuoroethylene
+carbonate (FEC) are promising electrolyte systems for cells operatingat high voltage.
+1,4–9Additionally, electrolytes containing relatively
+low concentrations of EC ( <30% by weight) have been shown to be
+promising for low-temperature applications.10,11
+There have been other novel approaches to EC-free electrolytes
+that will not be discussed and considered in this paper. For exam-ple, Wang et al. recently showed that electrolytes containing high(>3 M) concentrations of lithium bis(ﬂuorosulfonyl) imide (LiFSI)
+in trimethyl phosphate (TMP) can function well in Li-ion cells.
+12
+Yamada et al. showed that highly concentrated electrolytes con-taining acetonitrile as the sole solvent could also function well inLi-ion cells.
+13Petibon et al. showed that ethyl acetate could func-
+tion as the primary solvent in lithium ion cells when high con-centrations of LiFSI were used.
+5There have also been a number
+of other studies showing that highly concentrated electrolytes can
+∗Electrochemical Society Student Member.
+∗∗Electrochemical Society Fellow.
+zE-mail: jeff.dahn@dal.carender uncommon solvents effective in electrolytes for lithium-ion
+cells. However, this approach suffers from the high cost of the saltsrequired.
+Measuring the transport properties of an electrolyte is useful for
+screening its effectiveness for a given application. Common transportproperties such as ionic conductivity and viscosity are relatively easyto measure and can give some indication as to how well a Li-ioncell will perform, especially at high charge/discharge currents. Ionicconductivity has been reported for many carbonate-based electrolytes,including EC, EMC, DMC, diethyl carbonate (DEC), and propylenecarbonate (PC), and for many different Li salts.
+10,14–22Most of these
+studies on ionic conductivity have considered electrolytes with rela-tively high concentrations of EC. However, with the current interestin EC-free electrolytes, it is important to evaluate the transport prop-erties of these low-EC content and EC-free electrolytes. Previousstudies have considered the conductivity of lithium hexaﬂuoroarsen-ate (LiAsF
+6) electrolytes in low dielectric solvents such as DMC.23,24
+Recently, Xiong et al. reported the conductivity of electrolytes con-
+taining EMC as the sole solvent for a range of concentrations of
+lithium hexaﬂuorophosphate (LiPF 6).25
+The Advanced Electrolyte Model (AEM) is a theoretical model
+based on a statistical mechanics framework developed by Gering.26,27
+It uses molecular-scale solvent-solvent, solvent-ion, and ion-ion in-
+teractions to calculate many macroscopic transport properties of elec-trolytes including, but not limited to: conductivity, viscosity, diffu-sion coefﬁcients, transference numbers, and activity coefﬁcients. Themodel can also calculate microscopic properties of electrolyte sys-tems, such as solvated ion sizes, solvation numbers, solvent residencetimes, and populations of different species such as single ions (SI), ionpairs (IP), and triple ions (TI). The AEM can consider both aqueousand non-aqueous systems, and a number of different solvents and Lisalts. The AEM has previously been validated for several aqueousand non-aqueous systems, including electrolyte systems composed ofEC, EMC, DMC, and the ester methyl acetate (MA).
+26–28Most of the
+systems that have been validated contained considerable amounts ofEC. If the AEM can be validated for low-EC and EC-free electrolytes,it can be used to rapidly optimize these electrolytes for a given ap-plication. AEM version 2.17.5 was used for all calculations in thispaper.
+A706 Journal of The Electrochemical Society ,165(3) A705-A716 (2018)
+Figure 1. Relative solution permittivity as a function of LiPF 6concentration
+as calculated by the AEM. Solvent blends based on DMC containing up to30% EC by weight are shown.
+To support the emphasis on EC-lean and EC-free electrolytes, the
+AEM theory was adapted to consider low permittivity conditions oflinear carbonates and other classes of solvents, where, for examplethe pure solvent dielectric constant of DMC and EMC fall below 4 atroom temperature. Classical theory of ion association is not capableof correct interpretation of such extreme conditions because it viewsan electrolyte system as a continuum with a static dielectric “con-stant.” However, the AEM does not assert a dielectric constant forthe chosen solvents, but rather determines how the ionic ﬁelds andion pair dipoles inﬂuence the solvent permittivity (within a colligativecontext) in behavior broadly referred to as “dielectric depression”.
+29
+In short, solvent permittivity decreases in the presence of free ionsdue to ﬁeld effects on solvent dipoles and other aspects of molecularentropy. For most systems of modest to high permittivity (say, dielec-tric constant of 20 or higher), the dielectric depression is readily seenas salt is increased. For example, in Figure 1for the solvent blend
+EC:DMC 30:70, dielectric depression occurs more or less continu-ously for LiPF
+6concentrations between 0 and 1 mol/kg. However,
+for low-permittivity systems, the occurrence of dielectric depression
+is minor as salt is added, whereafter further salt addition causes per-
+mittivity to increase well past the pure solvent value, enabling greaterdissociation of salt into free ions. This is due to the presence of ionpairs, which function as dipoles and thereby add to the solution per-mittivity. Figure 1shows solution permittivity as a function of LiPF
+6
+concentration for solvent blends ranging from pure DMC to EC:DMC
+30:70 (wt. %), as calculated by the AEM. In the EC:DMC 30:70 elec-trolyte, dielectric depression as salt is added is clearly seen. In thelow-dielectric DMC electrolyte, an increase in the solution permittiv-ity is seen as more LiPF
+6is added. The AEM calculations that support
+simultaneous equilibrium-state determination of free ions, ion pairs(contact ion pairs (CIP), solvent shared ion pairs (SShIP), solventseparated ion pairs (SSIP)), triple ions (TI), solvent permittivity andsolution permittivity are very complex and require several levels ofiteration that must converge in concert. To our knowledge, the AEMis the only chemical physics computational tool that provides sufﬁ-cient theoretical rigor to predict property trends of low-permittivityelectrolytes.
+In this work, the transport properties of low-EC and EC-
+free electrolytes for use in high-voltage Li-ion cells are probed.Viscosity and ionic conductivity are measured for LiPF
+6-based
+electrolytes containing the binary solvent mixtures EC:EMC andEC:DMC, for a range of EC compositions. Calculations from theAEM are used to further understand the transport properties ofthese electrolytes. A phase diagram for the EC:DMC:LiPF
+6sys-
+tem was constructed using differential thermal analysis (DTA).Li[Ni 0.4Mn 0.4Co0.2]O2(NMC442)/graphite pouch cells and single
+crystal Li[Ni 0.5Mn 0.3Co0.2]O2(NMC532)/graphite pouch cells were
+cycled up to 4.4 V to test the effectiveness of EC-free electrolytes inhigh-voltage cells.
+Experimental
+Electrolyte preparation.— All electrolyte mixing was done in an
+Ar-ﬁlled glove box. All chemicals used in this work were receivedfrom BASF. These included: lithium hexaﬂuorophosphate (LiPF
+6)
+(purity 99.94%, water content 14 ppm), ethylene carbonate (EC) (pu-rity 99.95%, water content <10 ppm), ethyl methyl carbonate (EMC)
+(purity 99.92%, water content <6 ppm), dimethyl carbonate (DMC)
+(purity 99.95%, water content <20 ppm), and ﬂuoroethylene carbon-
+ate (FEC) (purity 99.94%). For conductivity and viscosity measure-ments, electrolytes containing solvent blends of the form EC:EMCx:(100-x) and EC:DMC x:(100-x) were prepared for x ={0, 10, 20,
+30}(wt. %). For each solvent composition, LiPF
+6was added in con-
+centrations of 0 molal (mol/kg solvent, denoted m), 0.5 m, 1.0 m,1.5 m, and 2.0 m. Three different solvent blends were used in the elec-trolytes for cycling tests: EMC, FEC:EMC 5:95 (wt. %), and EC:EMC30:70 (wt. %). For all electrolytes used in pouch cell cycling, an LiPF
+6
+concentration of 1.0 molar (M) was used.
+Cell ﬁlling and cycling.— The cells used for cycling tests were
+NMC442/graphite and single crystal NMC532/graphite 402035-sizepouch cells. These cells were obtained from LiFun Technology(Xinma Industry Zone, Golden Dragon Road, Tianyuan District,Zhuzhou City, Hunan Province, PRC, 412000). Detailed informa-tion about electrode materials can be found in Refs. 4,30. Pouch cells
+were obtained without electrolyte and were vacuum sealed for ship-ment. Before use in our laboratory, they were cut open and dried atapproximately 100
+◦C for 14 hours under vacuum to remove any ex-
+cess moisture. After drying, cells were moved to an Ar-ﬁlled glovebox for ﬁlling. Cells were ﬁlled with 0.9 g of electrolyte and sealedby a vacuum sealer (MSK-115 V , MTI Corp.) to -95.2 kPa gaugefor 4 seconds at 165
+◦C. All cells were cycled at 40◦C. The NMC442
+cells were cycled between 2.8 and 4.4 V at a charge/discharge rate ofC/2.5 in constant current- constant voltage (CCCV) mode. The cutoff
+current for CCCV cycling was C/20. The NMC532 cells were cycled
+between 3.0 and 4.4 V at a rate of C/2 for both charge and dischargecycles. A cycle at C/20 was done every 50 cycles. The cutoff currentfor the NMC532 cells was also C/20. All pouch cells were cycled withexternal clamps to ensure a ﬁrm stack pressure of about 25 kPa evenif gas was produced during cycling.
+Conductivity measurements.— Ionic conductivity was measured
+using a commercial conductivity meter (Hach model 3455) capable ofperforming four separate conductivity measurements using four sep-arate conductivity probes. Each probe had an integrated PT1000 RTDto monitor the temperature of the electrolyte. Probes were calibratedin air and to a known standard (12.88 mS/cm, Hanna InstrumentsHI70030C). Approximately 14.5 mL of electrolyte was added to acustom-made stainless-steel holder under a fume hood. The probewas then sealed to the holder by an O-ring to limit electrolyte-air con-tact. The seal was maintained by using custom-made stainless-steelclamps. Sealed sensors were then placed in a temperature controlledbath (VWR Scientiﬁc model 1151) ﬁlled with ethylene glycol. Thetemperature of the bath was varied between 0
+◦C and 40◦C, in incre-
+ments of 5◦C. The temperature of the bath was veriﬁed in this range us-
+ing an external thermocouple thermometer (Omega HH802U), foundto be accurate to ±0.5
+◦C between 0.0◦C and 100.0◦C. At each step,
+the electrolyte was allowed to equilibrate with the temperature of thebath for at least 40 minutes. Measurement accuracy was within ±2%
+of the measured conductivity value.
+Viscosity measurements.— Viscosity was measured using an Ost-
+wald viscometer (Sibata Scientiﬁc Technology, Japan). Two differ-
+ent sized viscometers were used in these experiments, with capillary
+Journal of The Electrochemical Society ,165(3) A705-A716 (2018) A707
+Table I. Melting points, boiling points and dynamic viscosities at 25◦C (unless otherwise speciﬁed) for the carbonate solvents used in this study.
+Name MP (◦C) BP (◦C) Dielectric constant at 25◦C Viscosity at 25◦C (cP) Structure
+Ethylene carbonate (EC) 36.4332483389.78 (40◦C)331.93 (40◦C)33
+Ethyl methyl carbonate (EMC) -5333110332.958590.6559
+Dimethyl carbonate (DMC) 4.65990593.1075590.5959
+diameters of 0.5 mm and 0.75 mm, respectively. The temperature of
+the electrolyte in the viscometer was controlled by a circulating bath
+(Thermo Scientiﬁc) ﬁlled with a water/ethylene glycol mixture. Theviscometer was placed inside a triple walled glass Dewar where themixture was circulated. A resistance temperature detector (RTD) at-tached to the surface of the viscometer measured the temperature ofthe electrolyte. Measurement of the viscosity was completed usingcomputer vision (CV) software developed by Beaulieu et al.
+31Vis-
+cosity measurements were taken for temperatures ranging from 10◦C
+to 40◦C with the exception pure DMC, which was measured between
+10◦C and 50◦C. Reproducibility of these measurements is typically
+within 1%. The raw data were interpolated to temperatures in 5 de-gree increments using a linear interpolation method in MATLAB. Thisroutine introduces some additional error. Total uncertainty after theinterpolation has been applied is taken to be 2%.
+Differential thermal analysis.— Differential thermal analysis
+(DTA) was used to do a preliminary investigation of the phase equi-libria of the ternary EC:DMC:LiPF
+6system. The solvent blends
+EC:DMC x:(100-x), x ={0, 10, 20, 30 }(wt. %) were used, and
+LiPF 6concentrations 0 m and 1.0 m were considered. On the DTA
+apparatus, cells were cooled at a rate of 3◦C/min to −100◦C, and
+heated at 1◦C/min to +25◦C. In some cells, an exothermic feature
+was observed in the DTA spectrum before the solidus transition. Inthis case, cells were cooled to −100
+◦C, heated to just beyond the
+exothermic peak, cooled, then heated to 25◦C to remove this feature
+from the spectrum. Cells were ﬁlled with 0.75 mL of solution in an
+Ar-ﬁlled glove box using the same ﬁlling and sealing procedure as de-scribed above. A full description of the Li-ion DTA apparatus can befound in Ref. 32. Analysis of the DTA spectra followed the procedure
+outlined by Ding et al.
+33
+Results and Discussion
+Conductivity and viscosity.— Table Ishows basic physical proper-
+ties for ethylene carbonate (EC), ethyl methyl carbonate (EMC), anddimethyl carbonate (DMC) at room temperature (unless otherwisenoted), including melting point (MP), boiling point (BP), dielectricconstant, dynamic viscosity ( η), and chemical structure. Note that the
+melting point, dielectric constant, and viscosity of EC are all muchhigher than those of EMC or DMC. EMC and DMC have very similarchemical structures, and correspondingly their physical properties aresimilar except for the melting point of DMC which is comparativelyvery high. Figure 2shows viscosity measured as a function of temper-
+ature for EMC and DMC without LiPF
+6added. The viscosity of EC
+shown at 40◦C comes from Ref. 34. Calculations from the AEM for all
+three solvents are shown as solid lines. EMC and DMC have compa-rable viscosities over a wide range of temperatures. AEM calculationshave excellent agreement with measured values.
+A series of electrolytes based on either EMC or DMC have been
+made with increasing EC content to investigate the inﬂuence of ECon electrolyte properties. The composition of these electrolytes are:EC:EMC x:(100-x) and EC:DMC x:(100-x) with x ={0, 10, 20,
+30}(wt. %) for both systems. Concentrations of LiPF
+6between 0 m
+and 2.0 m were considered. Figure 3shows viscosity as a functionFigure 2. Viscosity as a function of temperature for carbonate solvents EC,
+EMC, and DMC. Data for EC is from Ref. 33. Calculations from the AEM are
+shown as solid lines.
+Figure 3. Viscosity as a function of LiPF 6concentration for electrolytes with
+solvent blends (a) EMC, (b) EC:EMC 10:90, (c) EC:EMC 20:80, and (d)
+EC:EMC 30:70 (wt. %). Temperatures between 10◦C and 40◦Ca r es h o w n .
+Calculations from the AEM are displayed over the experimental data as solid
+lines for comparison.
+A708 Journal of The Electrochemical Society ,165(3) A705-A716 (2018)
+Figure 4. Viscosity as a function of LiPF 6concentration for electrolytes with
+solvent blends (a) DMC, (b) EC:DMC 10:90, (c) EC:DMC 20:80, and (d)
+EC:DMC 30:70 (wt. %) for temperatures between 10◦Ct o4 0◦C. Calculations
+from the AEM are shown as solid lines.
+of LiPF 6concentration for electrolytes containing solvent blends (a)
+x=0, (b) x =10, (c) x =20, and (d) x =30 for temperatures between
+10◦C and 40◦C. As may be expected from the high viscosity of EC
+s h o w ni nF i g u r e 2, adding EC increases the viscosity of the resulting
+electrolyte at all temperatures. This effect is most striking at highLiPF
+6concentrations. At 2.0 m LiPF 6, the viscosities of electrolytes
+with 30% EC (Fig. 3d) are double that of the corresponding EC-free
+electrolytes (Fig. 3a). Similar effects are seen at other concentrations
+of LiPF 6.Similar trends are observed for electrolytes with solvents of the
+form EC:DMC x:(100-x). Figure 4shows viscosity as a function of
+LiPF 6concentration for electrolytes containing solvent blends with
+(a) x=0, (b) x =10, (c) x =20, and (d) x =30 for tempera-
+tures between 10◦C and 40◦C. Notice that over both temperature and
+salt concentration, the viscosities of these electrolytes are universallylower than the corresponding electrolytes containing EMC shown inFigure 3. Since DMC has a lower viscosity than EMC at all tem-
+peratures considered (as seen in Figure 2), this is to be expected. As
+in the EC:EMC case shown in Figure 3, adding EC to DMC-based
+electrolytes signiﬁcantly increases the viscosity. At the most extreme
+conditions of 10
+◦C and 2.0 m LiPF 6, viscosity increases by 145%
+between 0% EC and 30% EC-containing, DMC-based electrolytes.At more moderate conditions such as 1.0 m LiPF
+6and 20◦C the in-
+crease in viscosity is still 69% over the same range of EC. Values forexperimental viscosity shown in Figures 3and4are also presented in
+Tables II–V.
+AEM calculations of viscosity for the EC:EMC-based and
+EC:DMC-based electrolytes are shown as solid lines in Figures 3and
+4. Generally, the agreement of AEM calculations with experiment
+is quite good; the average deviation from experiment over all solventcompositions, salt concentrations, and temperatures is 10.2%. As seenpreviously in different electrolyte systems,
+28the AEM’s viscosity pre-
+dictions can deviate further from experiment at high concentrationsof LiPF
+6, where the deviation can vary somewhat with the chosen
+system.26Here, the deviations of the AEM from experimental mea-
+surements for the EC:EMC and EC:DMC systems shown in Figures3and4are 4.6%, 9.0%, 12.7%, 12.6%, and 12.3% for LiPF
+6con-
+centrations of 0 m, 0.5 m, 1.0 m, 1.5 m, and 2.0 m, respectively. Onesystem that deserves particular attention is the case where DMC is thesole solvent. In this case, the agreement with AEM is less than that ofEC:DMC systems for all concentrations of LiPF
+6, with the exception
+of the salt-free case. For these DMC-only electrolytes, average devi-ations of the AEM from experiment are 0.8%, 17.9%, 29.5%, 33.4%,and 25.4% for 0 m, 0.5 m, 1.0 m, 1.5 m, and 2.0 m, respectively,over all temperatures. This larger deviation appears to stem from an
+issue with how the AEM interprets the structure-making interactions
+between solvated ion associated members formed within mixtures ofDMC and LiPF
+6, which would have plenteous amounts of ion pair
+and triple ion species. Presumably this artifact is also present in the
+Table II. Viscosity at 10◦C for EC:EMC and EC:DMC-based electrolytes for different concentrations of LiPF 6.
+Solvents Weight % solvent LiPF 6concentration (mol/kg)
+1 2 1 2 0 0.5 1.0 1.5 2.0
+EC DMC 0 100 0.71 1.17 2.05 3.43 5.48
+EC DMC 10 90 0.82 1.43 2.47 4.48 6.94
+EC DMC 20 80 0.96 1.69 3.01 5.20 7.64
+EC DMC 30 70 1.11 2.00 3.63 7.06 13.41
+EC EMC 0 100 0.80 1.33 2.29 4.13 7.06
+EC EMC 10 90 0.92 1.66 2.94 5.13 9.14E CE M C2 08 0 1 . 0 81 . 9 53 . 3 16 . 1 11 2 . 6 7
+E CE M C3 07 0 1 . 3 02 . 3 34 . 2 28 . 7 31 6 . 5 8
+Table III. Viscosity at 20◦C for EC:EMC and EC:DMC-based electrolytes for different concentrations of LiPF 6.
+Solvents Weight % solvent LiPF 6concentration (mol/kg)
+1 2 1 2 0 0.5 1.0 1.5 2.0
+EC DMC 0 100 0.62 1.02 1.69 2.66 3.80
+EC DMC 10 90 0.72 1.20 2.01 3.41 4.85
+EC DMC 20 80 0.83 1.31 2.37 3.92 5.71EC DMC 30 70 0.95 1.64 2.85 5.17 9.29
+EC EMC 0 100 0.70 1.12 1.82 3.25 5.25
+EC EMC 10 90 0.80 1.38 2.36 4.00 7.04
+EC EMC 20 80 0.93 1.62 2.63 4.59 8.85
+E CE M C3 07 0 1 . 1 11 . 9 13 . 3 16 . 2 51 1 . 4 0
+Journal of The Electrochemical Society ,165(3) A705-A716 (2018) A709
+Table IV. Viscosity at 30◦C for EC:EMC and EC:DMC-based electrolytes for different concentrations of LiPF 6.
+Solvents Weight % solvent LiPF 6concentration (mol/kg)
+1 21 2 00 . 51 . 01 . 52 . 0
+EC DMC 0 100 0.55 0.88 1.31 2.16 2.99
+EC DMC 10 90 0.64 1.03 1.65 2.70 3.66
+EC DMC 20 80 0.73 1.14 1.94 3.07 4.35
+EC DMC 30 70 0.83 1.38 2.30 3.63 6.61
+EC EMC 0 100 0.62 0.95 1.55 2.58 4.11
+EC EMC 10 90 0.71 1.17 1.93 3.14 5.07EC EMC 20 80 0.82 1.36 2.20 3.60 6.53
+EC EMC 30 70 0.97 1.60 2.64 4.75 8.18
+Table V . Viscosity at 40◦C for EC:EMC and EC:DMC-based electrolytes for different concentrations of LiPF 6.
+Solvents Weight % solvent LiPF 6concentration (mol/kg)
+1 21 2 00 . 51 . 01 . 52 . 0
+EC DMC 0 100 0.50 0.76 1.24 1.80 2.56
+EC DMC 10 90 0.58 0.89 1.40 2.21 3.03
+EC DMC 20 80 0.65 0.93 1.64 2.57 3.39EC DMC 30 70 0.73 1.18 1.92 3.21 5.10
+EC EMC 0 100 0.55 0.82 1.31 2.12 3.27
+EC EMC 10 90 0.64 1.01 1.63 2.60 4.15
+EC EMC 20 80 0.73 1.17 1.83 2.93 5.00
+EC EMC 30 70 0.87 1.36 2.18 3.75 6.25
+other DMC-containing electrolytes, however it becomes much less
+pronounced due to the increased presence of free ions enabled by thehigher permittivity of EC. If the pure DMC electrolytes were removedfrom the evaluation of the AEM, the average deviation over all pa-rameters becomes only 8.7%. Further efforts are underway to betterunderstand the solvated state of ion associated species and incorporatethose improved insights within the AEM.
+Figure 5shows ionic conductivity as a function of LiPF
+6concen-
+tration (molal) for electrolytes with solvent compositions EC:EMCx:(100-x) for (a) x =0, (b) x =10, (c) x =20, and (d) x =30.
+Experimental data taken at temperatures between 0
+◦C and 40◦Ca r e
+shown as closed circles with the color of each temperature indicatedin panel (b). The inset in panel (a) shows conductivity as a function ofmolar concentration of LiPF
+6for a lower concentration range. This
+data is reproduced from Ref. 25. Calculations from the AEM are
+shown as solid lines. As EC is added, the maximum conductivity (de-noted σ
+max) increases. As well, the LiPF 6concentration at maximum
+conductivity (denoted c max) decreases going from the EC-free elec-
+trolyte to 30% EC. The reason for this change in c maxas a function of
+EC content comes from the change in dielectric constant that is a resultof adding or removing EC. Recalling Figure 1, the impact of adding
+LiPF
+6on the overall dielectric constant of the solution depends on its
+EC content. Low-EC solutions see an increase in dielectric constant
+when salt is added, while 30% EC solutions experience dielectricdepression on the addition of salt. This will inﬂuence the value ofc
+max. For the EC-free electrolytes, a large amount of LiPF 6must be
+added before the dielectric constant of the electrolyte is high enoughfor signiﬁcant ion dissociation to occur. As a result, the maximumconductivity occurs at a higher salt concentration. Conversely, forhigh-EC electrolytes, the dielectric constant is reduced. This will leadto a larger ion pair population. This, combined with increasing vis-cosity, causes c
+maxto be lower when EC is present. At 20◦C,σmax
+(according to AEM calculations) for the electrolyte with EMC as the
+sole solvent is 5.2 mS/cm and occurs at approximately 1.75 m. For theelectrolyte with the solvent blend EC:EMC 30:70 at the same temper-ature, σ
+maxis considerably higher, around 11.8 mS/cm, and occurs at
+a much lower LiPF 6concentration of 1.1 m. The temperature of the
+electrolyte also impacts c max. The solubility of the solution and the vis-
+cosity are both temperature dependent. As temperature increases, forexample, the viscosity will decrease and the solubility will increase.
+This allows for more Li salt to be added to the solution before theincreasing viscosity overpowers the addition of more charge carriers.The impact of temperature on c
+maxwill be much less dramatic than
+the amount of EC added. Similar trends in c maxandσmaxare seen at
+higher compositions of EC in Ding et al.14
+Figure 5. Ionic conductivity as a function of molal concentration of LiPF 6for
+solvent combinations (a) EMC, (b) EC:EMC 10:90, (c) EC:EMC 20:80, and
+(d) EC:EMC 30:70 (wt. %). Temperatures between 0◦C and 40◦Ca r es h o w n ,
+and calculations from the AEM are given as solid lines. The inset Figure inpanel (a) shows conductivity as a function of molar concentration of LiPF
+6
+between 0 and 1.0 mol/L for electrolytes containing EMC as the sole solvent.This data is obtained from Ref. 25. AEM calculations are given as solid lines.
+A710 Journal of The Electrochemical Society ,165(3) A705-A716 (2018)
+Figure 6. Ionic conductivity as a function of LiPF 6concentration for elec-
+trolytes containing solvent mixtures (a) DMC, (b) EC:DMC 10:90, (c)
+EC:DMC 20:80, and (d) EC:DMC 30:70 (wt. %) for temperatures between0
+◦C and 40◦C. Calculations from the AEM are shown as solid lines.
+Figure 6shows ionic conductivity as a function of LiPF 6con-
+centration for temperatures between 0◦C and 40◦C for electrolytes
+composed of the solvent blend EC:DMC x:(100-x) for (a) x =0, (b)
+x=10, (c) x =20, and (d) x =30. The conductivities of DMC-
+containing electrolytes are universally higher than the correspondingEMC-containing electrolytes in Figure 5. Again, this must be due to
+the slightly lower viscosity of DMC compared to EMC. Similar trends
+in conductivity are seen between the two classes of electrolytes. As EC
+is added, σ
+maxincreases and c maxdecreases for the DMC-containingelectrolytes. Comparing to Figure 5,σmaxat 20◦C for the electrolyte
+containing DMC as the sole solvent is about 9.0 mS/cm and occursa t2 . 0mL i P F
+6. For the EC:DMC 30:70 electrolyte, σmaxat 20◦Ci s
+11.8 mS/cm at a concentration of 1.1 m. For EMC-containing elec-trolytes (Figure 5), the conductivity almost doubles between 0% EC
+and 30% EC, while in the DMC case the conductivity only increasesby about 30%. Measured ionic conductivity values can also be foundin Tables VI–X.
+The electrolytes containing only linear carbonate solvents EMC or
+DMC (Figures 5aand6a) show extremely low conductivities when
+[LiPF
+6]≤0.5 m. The electrolytes containing EC do not show this
+behavior. The non-linear increase in conductivity can be seen more
+closely in the inset in Figure 5a. This has been shown to be due to
+the low dielectric constants of EMC and DMC (see Table I). LiPF 6
+cannot dissociate into its constituent ions readily in the low dielectric
+environment of EMC or DMC, and instead remains as neutral ion pairs(IP) that do not contribute to the conductivity of the solution.
+23–25At
+higher concentrations of salt, the presence of ion pair dipoles causesan increase in permittivity of the solution enough to promote the exis-tence of charged single ions (SI) and triple ions (TI), and as a result theconductivity increases.
+23Higher concentrations of Li salt have also
+been shown to lead to lower impedance growth, and altered composi-tions of the SEI layer on both the cathode and the anode for cells withelectrolytes composed of EC:EMC 30:70 and different additives.
+35
+For cells containing only EMC in the electrolyte, a slight increase incell impedance is seen when salt concentration is increased.
+36Addi-
+tionally, the increased cost of using higher salt concentrations mustbe considered in potential industrial applications. When EC is presentin the electrolyte, the Li salt is able to dissociate at lower concen-trations. This has long been known, but with the increased interestin EC-free electrolytes, it is important to revisit the problems of lowdielectric solvents such as EMC and DMC and ensure that they areaddressed in any potential commercial EC-free electrolytes. The mod-est decrease in viscosity that is seen from removing EC in Figures 3
+and4does not make up for the conductivity “lost” by removing the
+high-dielectric solvent. For applications where high conductivity is
+absolutely necessary such as for high power cells, it may be necessary
+to operate cells with EC-free electrolytes at higher concentrations ofsalt, up to 1.5 m or even 2.0 m. Additionally, even when extremely
+Table VI. Ionic conductivity at 0◦C for EC:EMC and EC:DMC-based electrolytes for different concentrations of LiPF 6.
+Solvents Weight % solvent LiPF 6concentration (mol/kg)
+1 2 1 2 0.5 1.0 1.5 2.0
+EC DMC 0 100 5.73 6.09 6.19
+EC DMC 10 90 4.28 6.52 6.64 5.50
+EC DMC 20 80 5.96 7.32 6.45 5.19
+EC DMC 30 70 6.47 7.19 6.42 5.09
+EC EMC 0 100 1.12 2.99 3.46 3.38
+E CE M C1 09 0 2 . 5 53 . 5 84 . 2 23 . 6 1E CE M C2 08 0 3 . 6 84 . 8 44 . 8 63 . 2 1
+E CE M C3 07 0 4 . 7 55 . 1 34 . 3 63 . 2 7
+Table VII. Ionic conductivity at 10◦C for EC:EMC and EC:DMC-based electrolytes for different concentrations of LiPF 6.
+Solvents Weight % solvent LiPF 6concentration (mol/kg)
+1 2 1 2 0.5 1.0 1.5 2.0
+EC DMC 0 100 2.26 6.24 7.41 7.64
+EC DMC 10 90 5.15 7.80 8.32 7.27
+EC DMC 20 80 7.09 9.02 8.37 6.98EC DMC 30 70 7.69 9.05 8.43 7.06
+EC EMC 0 100 1.28 3.49 4.15 4.14
+E CE M C1 09 0 3 . 0 84 . 5 55 . 3 34 . 7 3
+E CE M C2 08 0 3 . 9 95 . 9 86 . 1 24 . 4 2
+E CE M C3 07 0 5 . 7 76 . 4 45 . 5 14 . 5 7
+Journal of The Electrochemical Society ,165(3) A705-A716 (2018) A711
+Table VIII. Ionic conductivity at 20◦C for EC:EMC and EC:DMC-based electrolytes for different concentrations of LiPF 6.
+Solvents Weight % solvent LiPF 6concentration (mol/kg)
+1 2 1 2 0.5 1.0 1.5 2.0
+EC DMC 0 100 2.53 7.17 8.78 9.20
+EC DMC 10 90 5.90 9.24 10.21 9.15
+EC DMC 20 80 8.22 10.80 10.46 8.98
+EC DMC 30 70 9.38 11.14 10.60 9.38
+EC EMC 0 100 1.42 4.00 4.90 4.96
+EC EMC 10 90 3.59 5.89 6.55 5.90EC EMC 20 80 4.94 7.22 7.54 5.83
+EC EMC 30 70 6.84 7.94 7.10 6.17
+Table IX. Ionic conductivity at 30◦C for EC:EMC and EC:DMC-based electrolytes for different concentrations of LiPF 6.
+Solvents Weight % solvent LiPF 6concentration (mol/kg)
+1 2 120 . 51 . 01 . 52 . 0
+EC DMC 0 100 2.70 7.92 10.15 10.71
+EC DMC 10 90 6.71 10.53 12.00 11.20
+EC DMC 20 80 9.03 12.09 12.37 10.93EC DMC 30 70 10.89 13.25 12.90 11.80
+EC EMC 0 100 1.52 4.45 5.58 5.72
+E C E M C 1 0 9 04 . 0 66 . 7 87 . 7 37 . 5 1
+E C E M C 2 0 8 06 . 1 68 . 2 88 . 9 77 . 4 1
+E C E M C 3 0 7 07 . 9 79 . 5 78 . 6 57 . 9 5
+high conductivity is not necessary, a higher salt concentration will
+ensure that a catastrophic drop in conductivity will not occur fromeither salt consumption or concentration gradients that form duringcycling.
+Conductivity calculations from the AEM are shown in Figures 5
+and6as solid lines. The AEM is able to capture the trends in conduc-
+tivity for low-EC and EC-free electrolytes. The average disagreementbetween AEM and experiment over all temperatures, salt concentra-tions, and solvent compositions is 11.1%. Unlike with the viscosity re-sults, the AEM’s conductivity calculations do not deviate further fromexperiment at high LiPF
+6concentration. The average deviations from
+experiment at 0.5 m, 1.0 m, 1.5 m, and 2.0 m are 18.5%, 9.1%, 4.8%,and 9.3%, respectively. In most cases the location of the conductivitymaxima are well predicted. The largest deviation from experiment isseen for the case of 0.5 m LiPF
+6in DMC, so a big contribution to the
+overall disagreement comes from situations with low salt content and
+low dielectric solvents. For low permittivity systems under conditionsof low salt concentration there is a profound change in the permittivitylandscape as the salt concentration is increased, and subtle changesin solution permittivity can make a relatively large change in free ionpopulations (starting from practically zero) and in the small values ofconductivity. These trends are captured by the AEM, which can furtherbe used to diagnose behavior of ion association in low-permittivityelectrolytes.Walden plots.— In previous publications, it has been shown that a
+simple model for conductivity can be derived assuming that the dragforce on migrating ions in the electrolyte obeys Stokes’ law.
+22,28,37The
+resulting expression for conductivity is
+σ=/summationdisplay
+iz2
+iFec i
+6πηri, [1]
+where ci,zi,a n d ridenote the concentration, charge, and Stokes radius
+of ionic species i, respectively, and ηis the dynamic viscosity of the
+electrolyte. Fandeare Faraday’s constant and the elementary charge,
+respectively. The Stokes radius represents the effective solvated radiusof ionic species iunder faradaic transport conditions. Assuming that
+a 1:1-salt is used (e.g. LiPF
+6), Equation 1can be simpliﬁed somewhat
+σ=Fec±
+6πη/parenleftbigg1
+r++1
+r−/parenrightbigg
+[2]
+Here, r+andr−represent the Stokes radii of the Li+and PF 6−ions,
+respectively. Both r+andr−will be close in magnitude, but not equal
+(see Figure 9, explained below). The new variable c±is the concentra-
+tion of positive ornegative ions in the solution, taking advantage of the
+fact that the concentrations of positive and negative ions should be thesame, not accounting for higher order charged structures such as tripleions or ionic clusters.
+21,27Simplifying the expression for conductivity
+Table X. Ionic conductivity at 30◦C for EC:EMC and EC:DMC-based electrolytes for different concentrations of LiPF 6.
+Solvents Weight % solvent LiPF 6concentration (mol/kg)
+1 2 120 . 51 . 01 . 52 . 0
+EC DMC 0 100 2.85 8.59 10.90 11.95
+EC DMC 10 90 7.28 11.63 13.59 13.30
+EC DMC 20 80 9.86 13.45 14.15 12.76EC DMC 30 70 12.38 14.97 15.35 13.93
+EC EMC 0 100 1.61 4.86 6.18 6.36
+E C E M C 1 0 9 04 . 4 87 . 5 98 . 9 08 . 6 9
+EC EMC 20 80 6.98 9.55 10.50 9.07
+EC EMC 30 70 9.05 11.05 10.14 9.75
+A712 Journal of The Electrochemical Society ,165(3) A705-A716 (2018)
+Figure 7. Walden plot for the different electrolyte systems considered in this
+work for different concentrations of LiPF 6. All data shown are at 20◦C. Solid
+lines are used to connect electrolytes of related composition. Different solvent
+mixtures are speciﬁed by plotting symbol. The dashed line is a linear ﬁt to allpoints with 30% EC by weight in the solvent mixture.
+even further, a composite Stokes radius is deﬁned as2
+R≡(1
+r++1
+r−),
+which is the harmonic mean of the Stokes radii of the cation and anion.
+Equation 2becomes
+σ=Fec±
+3πηR. [3]
+Now, dividing both sides of Equation 3by the molar concentration of
+salt added, c(not to be confused with c±),
+σ
+c=Fe
+3πηRc±
+c[4]
+/Lambda1η=Kf
+R[5]
+In Equation 5,K=Fe
+3πis a constant, /Lambda1is the molar conductivity,
+and f=c±/c is deﬁned to be the molar ratio of ionic species to salt
+species. For a fully dissociated electrolyte, f=1, again not taking
+triple ions or other larger charged structures into account. Taking thelogarithm of Equation 5, an expression is obtained that resembles the
+empirical Walden Rule
+log/Lambda1=logKf/R+log 1/η. [6]
+Walden plots have been used extensively to evaluate the ionicity
+(i.e. the degree of dissociation) of ionic liquids.
+37–43Less frequently,
+Walden analysis has been applied to non-aqueous electrolytes.44,45
+Figure 7shows log /Lambda1versus log 1 /ηfor electrolytes previously pre-
+sented in Figures 3–6. LiPF 6concentrations of 0.5 m, 1.0 m, and 2.0 m
+are shown, all at 20◦C. Solid lines are drawn between data points of
+related solvent composition for a given LiPF 6concentration. Different
+symbol types specify unique solvent compositions. The dashed line isa linear ﬁt to the points that have solvent blends containing 30% ECby weight (open and closed rhombi symbols). In a previous work itwas shown that electrolytes with solvent systems composed of 30%EC and different ratios of EMC, DMC, and methyl acetate (MA) hadroughly the same ionicity and Stokes’ radius independent of LiPF
+6
+concentration and temperature.28Therefore, the dashed line in Figure
+7speciﬁes a region in the Walden plot of constant ionicity and StokesFigure 8. Walden plots for (a) EC:EMC:LiPF 6electrolytes, and (b)
+EC:DMC:LiPF 6electrolytes as calculated by the AEM at 20◦C. The solid
+line represents the “ideal” KCl line.
+radius. Deviations from this line are indicative of a variation of one
+or both quantities. As EC is removed from the electrolyte, the pointsmove further away from the line of constant ionicity. This move ismost dramatic at lower concentrations of LiPF
+6(0.5 m), where the
+molar conductivity drops by almost an order of magnitude betweenthe 30% EC and EC-free electrolytes. Referring to Equation 6,t h i s
+drop represents a quantity of conductivity that is “lost” by changingthe ratio of solvents involved. Under circumstances where the ionicityand Stokes radius of the electrolyte are stable over different solvent
+compositions, a decrease in viscosity (or increase in ﬂuidity φ,w h e r e
+φ≡η
+−1) should correspond to an increase in molar conductivity.
+However, as has been discussed regarding Figures 5and6, replacing
+EC with low-dielectric solvents leads to signiﬁcantly more ion pairing,which in turn dramatically lowers the conductivity due to the result-ing lower populations of ionic species, even though the viscosity isdecreased (Figures 3and4). Electrolytes with low dielectric constants
+fall well below the expected conductivity due to the increase in ionassociation, and possibly also a change in Stokes’ radius. The Waldenplot explicitly illustrates how the composition of EC in the electrolyteimpacts the resultant conductivity of the electrolyte, and can act as aguide to explain the lower conductivity in low-EC electrolytes.
+Figures 8shows Walden plots using data calculated from the
+AEM for (a) EC:EMC-based and (b) EC:DMC-based electrolytes.The “ideal” KCl line with a slope of 1 and a y-intercept of 0 is shownin both (a) and (b) as a solid line for reference. Traditionally, this linehas been used in Walden plots to specify a region on the plot wherethe salt is fully dissociated.
+39,40,43,44For electrolytes containing high
+concentrations of EC in the solvent blend ( >20% by wt), the Walden
+rule is obeyed. These electrolytes have a slope of approximately 1 fora range of LiPF
+6concentrations between 0 and 3 m. As the fraction
+of EC is decreased, the data from the AEM begin to deviate from theWalden rule at low concentrations of salt. As well, for all concen-trations of LiPF
+6, as the fraction of EC is lowered, the data start to
+shift downwards, suggesting an overall lower iconicity in electrolytes
+with lower EC contents. For electrolytes containing solely EMC or
+Journal of The Electrochemical Society ,165(3) A705-A716 (2018) A713
+Figure 9. Solvated ion diameters of Li+and PF 6−as a function of EC content
+(wt. %) in an EC:DMC-based electrolyte as calculated by the AEM. Results
+are shown at 20◦Cf o rL i P F 6concentrations of 0.5 m, 1.0 m, and 2.0 m.
+DMC (x =0), the conductivity is extremely low at very low con-
+centrations of salt (refer to Figs. 5aand 6a), which corresponds to
+a sharp deviation from ideal Walden behavior. As discussed above,this deviation can be attributed to a high degree of ion pairing atlow LiPF
+6concentrations in low-dielectric solvents. As more LiPF 6
+is added, the relative solution permittivity of the electrolyte increasessufﬁciently for more salt species to dissociate, and the Walden rule isagain obeyed. These observations from the AEM agree with what hasbeen seen experimentally in Figure 7.
+From Equation 6, the drop in molar conductivity as EC is removed
+can be attributed either to a lower ionicity or an increased solvatedion size, or both. Without further information about the system, it isnot possible to distinguish between a change in Stokes radius or achange in iconicity, according to Equation 6. As seen in Figures 5and
+6, and discussed above, low-EC electrolytes will experience a signiﬁ-
+cant amount of ion pairing, especially at low concentrations of LiPF
+6.
+However, it remains to be seen how much impact the solvated ionsizes will have on the resultant conductivity of these electrolytes. The
+AEM provides calculations of solvated diameters for both the cations
+and anions in the electrolyte solution. Figure 9shows the solvated
+diameters of Li
++and PF 6−as a function of EC concentration in an
+electrolyte containing the solvents EC and DMC, as calculated by theAEM. LiPF
+6concentrations of 0.5 m, 1.0 m and 2.0 m are shown. The
+solvated diameters of both ions decrease as more salt is added. Thisis due to increased competition for solvent molecules when more saltis present. However, for a given concentration of LiPF
+6the solvated
+diameters are relatively unchanged as a function of EC content. Thisobservation is explained as follows: if the molecular volumes of differ-ent solvents are about the same and they have the same core moieties(e.g., carbonates), then the effective solvated diameter around lithiumwill be similar, but also may differ due to solvent conﬁguration to anion. The high surface charge density of the small lithium ion helpsdrive this general outcome. Lastly, based on the development in Eqs.1–6we would expect that placement of data on a Walden plot will de-
+pend somewhat on the solvated ion sizes. Although the size attributesin Fig. 9do not show signiﬁcant change over EC content and modest
+decrease over salt concentration, it is the extent of ion solvation pastthe bare ion baseline that partially contributes to the offset of the data
+from the ideal KCl line. Note that for aqueous KCl the constituentK
++and Cl−are sparingly solvated such that their effective transport
+diameters are close to the bare ion values.
+Figures 10shows AEM results for single ion (SI), ion pair (IP), and
+triple ion (TI) populations at 20◦C for (a) 0.5 m LiPF 6, (b) 1.0 m LiPF 6,
+and (c) 2.0 m LiPF 6as a function of the EC content (wt. %) in anFigure 10. AEM calculations for single ion (SI), ion pair (IP), and triple ion
+(TI) populations at 20◦C (given as a mole fraction) as a function of EC content
+in electrolytes containing EC and DMC. The SI populations shown are the sumof individual Li
++and PF 6−populations. LiPF 6concentrations of (a) 0.5 m,
+(b) 1.0 m, and (c) 2.0 m are shown.
+electrolyte with a solvent mixture of EC and DMC. The SI populations
+presented here are the sum of individual Li+and PF 6−populations.
+Overall, populations of triple ions are very low, making up no morethan 2% of the total population of salt over all conditions considered.The AEM predicts a large percentage of ion pairs for electrolytes withlow concentrations of EC. In the most extreme case, at 0.5 m LiPF
+6
+and 0% EC, the mole fraction of ion pairs in the electrolyte is 0.902.The population of ion pairs becomes insigniﬁcant as EC is added. TheAEM calculations in Figures 9and10suggest that ion association is
+the primary reason for the drop in conductivity in low EC electrolytesseen in Figures 7and8. The change in the Stokes radii of the ions in
+solution has little or no impact on the conductivity as a function of
+EC content.
+EC:DMC:LiPF
+6phase diagram.— Considerable progress has
+been made toward understanding the phase diagrams of electrolytesolutions containing Li salts such as LiFSI, Li bis(triﬂuoromethyl-sulfone)imide (LiTFSI), Li bis(perﬂuoroethanesulfonyl)-imide (LiBETI), Li perchlorate (LiClO
+4), Li tetraﬂuorobo-
+rate (LiBF 4), Li diﬂuoro(oxalato)borate (LiDFOB), and Li
+bis(perﬂuoroethanesulfonyl)imide (LiBETI). These salts have been
+studied in solvents such as acetonitrile (AN) and dimethoxyethane
+A714 Journal of The Electrochemical Society ,165(3) A705-A716 (2018)
+Figure 11. Differential thermal analysis (DTA) spectra for electrolytes con-
+taining solvent mixtures EC:DMC x:(100-x) (wt. %) with LiPF 6concentrations
+(a) 0 m and (b) 1.0 m. The spectra are shifted for clarity. For the three compo-
+nent system in panel (b), three distinct features are identiﬁed in the spectrumand are labelled for the EC:DMC 20:80 case.
+(glyme).46–50However, the liquid-solid equilibria of LiPF 6in
+carbonate solvents have not been considered in such detail. Recently,Xiong et al. determined the phase diagram of the DMC:LiPF
+6
+system using differential thermal analysis (DTA).51Here, differential
+DTA was used to investigate the phase behavior of the ternaryEC:DMC:LiPF
+6system. The phase equilibria of the salt-free system
+has been well-studied by Ding et al.,33,34,52–54and Ding et al. showed
+results for LiPF 6-containing solutions for a single composition
+of EC:EMC.33Okumura and Horiba demonstrated melting point
+depression when LiPF 6is added to the single solvent systems EC,
+EMC, and DMC, but two-solvent systems such as EC:DMC werenot considered.
+55Figure 11shows the raw DTA spectra for EC:DMC
+solutions with (a) 0 m, and (b) 1.0 m LiPF 6added. Converted to
+a weight percent, the 1.0 m electrolytes in panel (b) correspond to15.2% LiPF
+6. The curves in Figure 11aare typical of a binary eutectic
+system. The pure DMC curve shows a single peak correspondingto the melting point of DMC. As EC is added, a second featureemerges. For the EC:DMC 10:90 and 20:80 samples, solid DMCexists alongside liquid between the solidus and liquidus peaks. Thecomposition EC:DMC 30:70 is close to the eutectic point of thesystem, so only a single feature is observed. The ternary system inFigure 11bis much less simple. For solvent compositions away from
+the binary eutectic point (i.e. EC:DMC 10:90 and EC:DMC 20:80), athird feature emerges between the solidus and liquidus peaks. Thesethree features are labeled for the EC:DMC 20:80 +1mL i P F
+6DTA
+s p e c t r u mi nF i g u r e 11b. At this time it is unclear what this third
+feature represents, but it could involve the presence of solid solvates.A more complete study of the EC:DMC:LiPF
+6system is underway,
+which should help to elucidate the physical meaning of this feature.
+Figure 12 shows partial phase diagrams for the ternary
+EC:DMC:LiPF 6system for (a) 0 m LiPF 6, and (b) 1.0 m LiPF 6,
+plotted as a function of the weight percent of EC in the solution. InFigure 12a,r e s u l t sf r o mR e f . 33are also given for comparison. The
+three sections of the phase diagram in Figure 12b correspond to theFigure 12. Phase diagrams for the EC:DMC:LiPF 6system for (a) 0 m LiPF 6,
+and (b) 1.0 m LiPF 6. Results for the salt-free system are compared to differen-
+tial scanning calorimetry (DSC) results reproduced from Ref. 33. In panel (b)
+the three parts of the phase diagram reﬂect the three distinct features identiﬁedin Figure 11.
+three features of the DTA spectrum as labelled in Figure 11b.T h e
+phase diagram for the salt free system in Figure 12aagrees well with
+the results of Ding et al. The solidus line occurs slightly lower in thephase diagram in this work, but the melting point of pure DMC andthe EC:DMC eutectic point as determined here agree quite well withthe data from Ref. 33. In both the salt-free and 1.0 m LiPF
+6cases, the
+addition of EC depresses the liquidus point. In both cases the liquidus
+point drops by nearly 10◦C between solvent compositions with 0% EC
+and 30% EC. The addition of LiPF 6to the system further depresses
+the liquidus line in the phase diagram at compositions with low-ECcontent. This agrees with the results of Okumura and Horiba for sin-gle solvent systems.
+55For solutions close to the binary eutectic for
+the EC:DMC system ( ∼30% EC), the difference in the liquidus point
+between Figures 12aand12bis minimal. It should be of interest to ob-
+tain phase diagrams for a wider range of LiPF 6concentrations. During
+operation of a Li-ion cell, high currents can cause gradients in the Lisalt concentration in the cell, which will lead to local variations in thephase behavior of the electrolyte. The high melting point of DMC isparticularly worrying. For all combinations studied here, the liquidusline of the phase diagram is above -10
+◦C. Even for the salt-containing
+solutions, solid precipitates will exist at temperatures below this point.Today, many commercial cells use electrolyte formulations with highconcentrations of DMC. Commercial cells opened in this lab havebeen found to have electrolytes with solvent compositions contain-ing up to 80% DMC. Ambient temperatures of -10
+◦C or below are
+extremely common in the winter months in many locations aroundthe world. Operation of Li-ion batteries in EVs or other larger-scaleapplications may become difﬁcult in these climates when high-DMCcells are used. One solution may be to add a ternary or even quater-nary solvent to the electrolyte. It has been shown in previous studiesthat electrolytes containing ternary or quaternary mixtures of carbon-ates can operate well at low temperature.
+10,53,56–58It will be important
+to consider the relatively high melting points of high-DMC content
+Journal of The Electrochemical Society ,165(3) A705-A716 (2018) A715
+Figure 13. Normalized capacity versus cycle number for (a)
+Li[Ni 0.4Mn 0.4Co0.2]O2(NMC442)/graphite pouch cells, and (b) single
+crystal Li[Ni 0.5Mn 0.3Co0.2]O2(NMC532)/graphite cells, and voltage
+hysteresis versus cycle number for (c) NMC442/graphite cells and (d)NMC532/graphite cells. The NMC442 cells were cycled between 2.8 and
+4.4 V at a rate of C/2.5 for both charge and discharge. The NMC 532 cells
+were cycled between 4 and 4.4 V at a rate of C/2. Both types of cells had acycle at C/20 every 50 cycles. Different electrolyte solvent compositions areshown. For all cells the electrolyte contains 1.0 M LiPF
+6. Two identical cells
+were made for each unique electrolyte and electrode combination. In panels
+(b) and (d), only every 10thcycle is displayed.
+electrolytes in the future development of Li-ion cells, especially for
+automotive or grid-scale energy storage applications.
+Charge-discharge cycling data.— Ma et al. found that adding up
+to 5% of an enabling compound to EC-free electrolytes signiﬁcantlyimproves high voltage cycling of Li-ion cells.
+4These enabling com-
+pounds form passivating solid electrolyte interphase (SEI) layers onthe surface of the graphite negative electrode. Since EC has good SEI-forming properties as well, its suitability as an enabler was tested in a
+previous work.
+1However, it was found that it did not perform nearly
+as well as other enabler candidates.1,4One of the best enablers for
+EC-free electrolytes was found to be ﬂuoroethylene carbonate (FEC).Figures 13aand13bshow normalized capacity as a function of cycle
+number for NMC442/graphite, and single crystal NMC532/graphitecells, respectively. Figures 13cand13dshow voltage hysteresis ver-
+sus cycle number for NMC442/graphite, and NMC532/graphite cells,respectively. The NMC442 cells were charged/discharged at a rateof C/2.5, and the NMC532 cells were charged and discharged at C/2.Three different solvent formulations were considered: EC:EMC 30:70(wt. %), FEC:EMC 5:95 (wt. %), and pure EMC. Each electrolytecontained 1 M LiPF
+6. No additional electrolyte additives were used
+in these cells. Two cells were made for each electrolyte compositionto test for reproducibility. Figures 13b and13d only show NMC532
+cells with the FEC:EMC 5:95 electrolyte. The cycles with higher nor-malized capacity and lower voltage hysteresis correspond to the C/20cycles, as labeled in Figure 13. In Figure 13a, the capacity fade is
+comparable for cells with electrolytes containing EC:EMC 30:70 andEMC. For these cells, about 10% of their original capacity is lost afterless than 100 cycles. This is reproducible for the pair cells of eachtype. The cells containing the electrolyte with FEC:EMC 5:95 performmuch better at high voltage. Very little capacity fade is seen after over500 cycles. In Figure 13c, cells containing solvents EC:EMC 30:70
+and EMC show much higher impedance growth than the cells withFEC:EMC 5:95. For the NMC532 cells, almost 85% of the original
+capacity is retained after 3000 cycles, as seen in Figure 13b.T h e r eis some impedance growth in these cells, however it is comparable
+to the NMC442 cells after just 500 cycles. EC-free electrolytes cancycle extremely well at high voltage, and the addition of FEC or otherﬁlm-forming enablers is crucial for long-term operation of cells withEC-free electrolytes. The impact of FEC on the transport propertiesof EC-free electrolytes was not studied here. However, Reference 51gives a good evaluation of the conductivity of FEC:EMC 5:95 andFEC:EMC 10:90 electrolytes. Due to FEC’s high dielectric constant,it gives a boost to the electrolyte’s conductivity much like EC, butwithout the adverse effects on cycling performance at high voltage.
+Conclusions
+The transport properties of low-EC and EC-free carbonate-based
+Li electrolytes were considered. Ionic conductivity and viscosity weremeasured for electrolytes containing solvent blends EC:EMC x:(100-x) and EC:DMC x:(100-x) (wt. %) with a range of LiPF
+6concen-
+trations. Electrolytes with lower EC contents had lower viscosities,as expected. As well, low-EC electrolytes had lower maximum con-ductivities, with the maximum occurring at higher LiPF
+6concentra-
+tions. Extremely low conductivity seen at low LiPF 6concentration
+is due to signiﬁcant ion pairing. Calculations from the AdvancedElectrolyte Model (AEM) agree well with experimental data, with
+challenging cases noted in viscosity predictions for electrolytes with
+DMC or EMC as the sole solvent. Walden plots prove to be usefultools to describe the lower conductivity due to ion pairing in low-dielectric electrolytes. AEM results conﬁrmed that the contribution ofsolvated ion size to the change in conductivity in low-EC electrolytes isminimal.
+The phase behavior of electrolytes composed of the solvents EC
+and DMC was presented. A phase diagram was constructed for sys-tems containing LiPF
+6, which has been largely absent from the lit-
+erature. The liquidus transition for high DMC systems containingsalt is lower than the corresponding salt-free system, but it is stillhigh enough to cause concern for low temperature applications. Morework needs to be done to fully understand the ternary EC:DMC:LiPF
+6
+phase diagram.
+Cycling data for NMC442/graphite and single crystal
+NMC532/graphite cells charged to 4.4 V showed that cells contain-ing EC-free electrolytes can cycle well at high voltage, with verylittle capacity fade after many cycles. The best performing electrolytecontained 5% of the ﬁlm-forming enabler ﬂuoroethylene carbonate(FEC). NMC442 Cells containing EMC:FEC 95:5 showed less ca-pacity fade and lower impedance growth over ∼500 cycles than cells
+containing EC and cells without the enabler. NMC532 cells retained85% of their original capacity after 3000 cycles, with comparableimpedance growth to the NMC442 cells. The cycling data suggeststhat linear carbonates such as EMC and DMC have higher oxidative
+stability than cyclic carbonates EC or PC. However, it is presently
+not known why the linear carbonates are more stable at high voltage.More work should be done to elucidate the reason for the high-voltagestability of linear carbonates.
+Acknowledgments
+The authors thank NSERC and Tesla Canada for funding under
+the auspices of the Industrial Chairs program. E. L. thanks the NovaScotia graduate scholarship program for support and E. M. T. thanksNSERC for support under the USRA program.
+ORCID
+Jing Li
+https://orcid.org/0000-0003-3698-7102
+J. R. Dahn
+ https://orcid.org/0000-0002-6997-2436
+References
+1. J. Xia, R. Petibon, D. Xiong, L. Ma, and J. R. Dahn, J. Power Sources ,328, 124
+(2016).
+2. K. Xu, Chem. Rev. ,104(10), 4303 (2004).
+A716 Journal of The Electrochemical Society ,165(3) A705-A716 (2018)
+3. D. Aurbach, Y . Ein-Eli, B. Markovsky, and A. Zaban, J. Electrochem. Soc. ,142(9),
+2882 (1995).
+4. L. Ma, S. L. Glazier, R. Petibon, J. Xia, J. M. Peters, Q. Liu, J. Allen, R. N. C. Doig,
+and J. R. Dahn, J. Electrochem. Soc. ,164(1), A5008 (2017).
+5. R. Petibon, C. P. Aiken, L. Ma, D. Xiong, and J. R. Dahn, Electrochim. Acta ,154,
+287 (2015).
+6. R. Petibon, J. Harlow, D. B. Le, and J. R. Dahn, Electrochim. Acta ,154, 227 (2015).
+7. R. Petibon, J. Xia, L. Ma, M. K. G. Bauer, K. J. Nelson, and J. R. Dahn, J. Elec-
+trochem. Soc. ,163(13), A2571 (2016).
+8. A. J. Gmitter, I. Piltz, and G. G. Amatucci, J. Electrochem. Soc. ,159 (4), A370
+(2012).
+9. J. Xia, S. L. Glazier, R. Petibon, and J. R. Dahn, J. Electrochem. Soc. ,164(6), A1239
+(2017).
+10. L. F. Xiao, Y . L. Cao, X. P. Ai, and H. X. Yang, Electrochim. Acta ,49, 4857 (2004).
+11. M. C. Smart, J. F. Whitacre, B. V . Ratnakumar, and K. Amine, J. Power Sources ,
+168, 501 (2007).
+12. J. Wang, Y . Yamada, K. Sodeyama, E. Watanabe, K. Takada, Y . Tateyama, and
+A. Yamada, Nature Energy , (2017).
+13. Y . Yamada, K. Furukawa, K. Kikuchi, M. Yaegashi, Y . Tateyama, and A. Yamada,
+J. Am. Chem. Soc. ,136, 5039 (2014).
+14. M. S. Ding, K. Xu, S. S. Zhang, K. Amine, G. L. Henriksen, and T. R. Jow,
+J. Electrochem. Soc. ,148(10), A1196 (2001).
+15. M. S. Ding and T. R. Jow, J. Electrochem. Soc. ,150(5), A620 (2003).
+16. M. S. Ding and T. R. Jow, J. Electrochem. Soc. ,151(12), A2007 (2004).
+17. A. Nyman, M. Behm, and G. Lindbergh, Electrochim. Acta ,53, 6356 (2008).
+18. M. Dahbi, F. Ghamouss, F. Tran-Van, D. Lemordant, and M. Anouti, J. Power Sources ,
+196, 9743 (2011).
+19. L. O. Valøen and J. N. Reimers, J. Electrochem. Soc. ,152(5), A882 (2005).
+20. H. G. Schweiger, M. Multerer, M. Schweizer-Berberich, and H. J. Gores, J. Elec-
+trochem. Soc. ,152(3), A577 (2005).
+21. C. H. Yim, J. Tam, H. Soboleski, and Y . Abu-Lebdeh, J. Electrochem. Soc. ,164(6),
+A1002 (2017).
+22. J. T. Dudley, D. P. Wilkinson, G. Thomas, R. LeVae, S. Woo, H. Blom, C. Horvath,
+M. W. Juzkow, B. Denis, P. Juric, P. Aghakian, and J. R. Dahn, J. Power Sources ,35,
+59 (1991).
+23. M. Delsignore, H. Farber, and S. Petrucci, J. Phys. Chem. ,89, 4968 (1985).
+24. L. Doucey, M. Revault, A. Lauti ´e, A. Chauss ´e, and R. Messina, Electrochim. Acta ,
+44, 2371 (1999).
+25. D. J. Xiong, T. Hynes, and J. R. Dahn, J. Electrochem. Soc. ,164 (9), A2089
+(2017).
+26. K. L. Gering, Electrochim. Acta ,51, 3125 (2006).
+27. K. L. Gering, Electrochim. Acta ,225, 175 (2017).
+28. E. R. Logan, E. M. Tonita, K. L. Gering, J. Li, X. Ma, L. Y . Beaulieu, and J. R. Dahn,
+J. Electrochem. Soc. ,165(2), A21 (2018).
+29. J. M. G. Barthel, H. Krienke, and W. Kunz, Physical Chemistry of Electrolyte
+Soutions, Modern Aspects, Steinkopff-Springer, Darmstadt, 1998.
+30. J. Li, A. R. Cameron, H. Li, S. Glazier, D. Xiong, M. Chatzidakis, J. Allen,
+G. A. Botton, and J. R. Dahn, J. Electrochem. Soc. ,164(7), A1534 (2017).31. L. Y . Beaulieu, E. R. Logan, K. L. Gering, and J. R. Dahn, Rev. Sci. Instrum. ,88,
+095101 (2017).
+32. R. P. Day, J. Xia, R. Petibon, J. Rucska, H. Wang, A. T. B. Wright, and J. R. Dahn,
+J. Electrochem. Soc. ,162(14), A2577 (2015).
+33. M. S. Ding, K. Xu, and T. R. Jow, J. Electrochem. Soc. ,147(5), 1688 (2000).
+34. M. S. Ding, K. Xu, S. Zhang, and T. R. Jow, J. Electrochem. Soc. ,148 (4), A299
+(2001).
+35. R. Petibon, L. Madec, D. W. Abarbanel, and J. R. Dahn, J. Power Sources ,300, 419
+(2015).
+36. D. J. Xiong, T. Hynes, and J. R. Dahn, J. Electrochem. Soc. ,164(9), A2089 (2017).
+37. C. Schreiner, S. Zugmann, R. Hartl, and H. J. Gores, J. Chem. Eng. Data. ,55, 1784
+(2010).
+38. K. Ueno, H. Tokuda, and M. Watanabe, Phys. Chem. Chem. Phys. ,12, 1649
+(2010).
+39. M. Yoshizawa, W. Xu, and C. A. Angell, J. Am. Chem. Soc. ,125, 15411 (2003).
+40. W. Xu, E. I. Cooper, and C. A. Angell, J. Phys. Chem. B ,107, 6170 (2003).
+41. K. Ueno, J. Murai, K. Ikeda, S. Tsuzuki, M. Tsuchiya, R. Tatara, T. Mandai,
+Y . Umebayashi, K. Dokko, and M. Watanabe, J. Phys. Chem. C ,120, 15792 (2016).
+42. D. R. MacFarlane, M. Forsyth, E. I. Izgorodina, A. P. Abbott, G. Annat, and K. Fraser,
+Phys. Chem. Chem. Phys. ,11, 4962 (2009).
+43. W. Xu and C. A. Angell, Science ,302, 422 (2003).
+44. S. Lee, K. Ueno, and C. A. Angell, J. Phys. Chem. C ,116, 23915 (2012).
+45. A. Hofmann, M. Migeot, E. Thißen, M. Schulz, R. Heinzmann, S. Indris, T. Bergfeldt,
+B. Lei, C. Ziebert, and T. Hanemann, ChemSusChem ,8, 1892 (2015).
+46. D. Brouillette, D. E. Irish, N. J. Taylor, G. Perron, M. Odziemkowski, and
+J. E. Desnoyers, Phys. Chem. Chem. Phys. ,4, 6063 (2002).
+47. D. M. Seo, O. Borodin, S.-D. Han, Q. Ly, P. D. Boyle, and W. A. Henderson, J.
+Electrochem. Soc ,159(5), A553 (2012).
+48. S.-D. Han, O. Borodin, J. L. Allen, D. M. Seo, D. W. McOwen, S.-H. Yun, and
+W. A. Henderson, J. Electrochem. Soc ,160(11), A2100 (2013).
+49. S.-D. Han, O. Borodin, D. M. Seo, Z.-B. Zhou, and W. A. Henderson, J. Electrochem.
+Soc,161(14), A2042 (2014).
+50. W. A. Henderson, F. McKenna, M. A. Kahn, N. R. Brooks, and V . G. Young, Jr.,
+R. French, Chem. Mater. ,17, 2284 (2005).
+51. D. J. Xiong, M. Bauer, L. D. Ellis, T. Hynes, S. Hyatt, D. S. Hall, and J. R. Dahn, J.
+Electrochem. Soc. ,165(2), A126 (2018).
+52. M. S. Ding, J. Electrochem. Soc. ,149(8), A1063 (2002).
+53. M. S. Ding, J. Electrochem. Soc. ,151(5), A731 (2004).
+54. M. S. Ding and T. R. Jow, ECS Trans .,16(35), 183 (2009).
+55. T. Okumura and T. Horiba, J. Power Sources ,301, 138 (2016).
+56. M. C. Smart, B. V . Ratnakumar, S. Surampudi, Y . Wang, X. Zhang, S. G. Greenbaum,
+A. Hightower, C. C. Ahn, and B. Fultz, J. Electrochem. Soc. ,146(11), 3963 (1999).
+57. M. C. Smart, B. V . Ratnakumar, L. D. Whitcanack, K. B. Chin, S. Surampudi,
+H. Croft, D. Tice, and R. Staniewicz, J. Power Sources ,119–121 , 349 (2003).
+58. D. Yaakov, Y . Gofer, D. Aurbach, and I. C. Halalay, J. Electrochem. Soc. ,157(12),
+A1383 (2010).
+59. J. Barthel and H. J. Gores, in Handbook of Battery Materials , J. O. Besenhard, Editor,
+p.457, Wiley-VCH, New York (1998).

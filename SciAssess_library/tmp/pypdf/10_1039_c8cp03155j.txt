@@ -1,0 +1,552 @@
+This journal is ©the Owner Societies 2018 Phys. Chem. Chem. Phys., 2018, 20, 23433--23440 | 23433
+Cite this: Phys. Chem. Chem. Phys.,
+2018, 20, 23433Thermoelectrochemical cells based on Li+/Li
+redox couples in LiFSI glyme electrolytes †
+Kyunggu Kim and Hochun Lee
+ *
+Thermoelectrochemical cells (TECs) provide conspicuous advantages, including a high Seebeck coeﬃcient
+(Se), design flexibility, and low cost compared with conventional thermoelectric devices. Here, we
+investigated TECs employing Li metal electrodes (Li-TECs) and a series of glyme (CH 3O[CH 2CH 2O]nCH 3,
+n=1 – 4 , nG) solvents with 0.5–3.0 M lithium-imide salts (lithium bis [fluorosulfonyl]imide, LiFSI, and
+lithium bis[trifluoromethane sulfonyl]imide, LiTFSI). The Sevalue and power performance of Li-TECs
+markedly depend on the nature of glyme solvents and Li salt concentration. The dependency of Seon the
+solvation structure of the Li-ions is examined viaRaman measurements, and the internal resistance of
+Li-TECs is analyzed using electrochemical impedance spectroscopy. Notably, a Li-TEC with 1.0 M LiFSI 1Gdisplays about two times higher power density and about eight times higher conversion efficiency than aconventional Cu-TEC utilizing aqueous electrolytes, which is ascribed to the high S
+evalue and low
+thermal conductivity of the former. In addition, for a Li-TEC with 1.0 M LiFSI 1G, the low-temperature
+performance is examined to assess its practical feasibility.
+Introduction
+The global demand for sustainable clean energy is rapidly
+increasing due to the exhaustion of fossil fuels and the emissionof carbon dioxide. Low grade waste heat (0–200 1C) generated
+from power plants, automotive engines, geothermal sources, andthe human body are attractive clean energy sources due to their
+abundance and accessibility. Thermoelectric (TE) devices, repre-
+sentative systems for thermal energy harvesting, can directlyconvert waste heat to electricity based on the Seebeck effect ofsolid-state semiconductors.
+1However, insufficient performance
+at ambient temperatures and high material/manufacturing costof TEs are preventing their wide application.
+2Recently, thermo-
+electrochemical cells (TECs) are attracting much attention as apromising alternative to TE systems. TECs offer various advant-
+ages including high Seebeck coefficients ( S
+e), simple/flexible
+design, and low cost.3,4TECs consist of two identical electrodes
+immersed in an electrolyte, and generate electricity by utilizingthe temperature dependence of an electrochemical redox reac-tion. For an electrochemical reaction of the oxidized species Oand a reduced form R,
+O+ne
+/C02R (1)theSeis expressed as follows:
+Se¼@V
+@T¼SR/C0SO
+nF¼DSrxn
+nF(2)
+where Vis the electrode potential, Tis temperature, nis
+the number of electrons involved in the redox reaction, Fis
+Faraday’s constant, SRand SOare the partial molar entropies of
+R and O, respectively, and DSrxnis the entropy change of the
+redox reaction ( DSrxn=SR/C0SO).5,6
+TheDSrxnis determined mainly by the structural diﬀerence
+of the redox couple and the solvation reorganization energy
+around the redox species.7In addition, the power conversion
+eﬃciency ( Z) of TECs, the fraction of the output electrical power
+to the input thermal power, is expressed as below:
+Z¼0:25VocIsc
+AkDT
+d/C18/C19 (3)
+where Vocis the open circuit voltage, Iscis the short circuit
+current, Ais electrode area, dis the distance between the two
+electrodes, DTis the temperature diﬀerence between the two
+electrodes, and kis the thermal conductivity of the electrolyte.4
+Moreover, the power conversion eﬃciency relative to the Carnot
+cycle ( Zr) is given by eqn (4).4
+Zr¼Z
+DT
+Thot/C18/C19 (4)Department of Energy Science and Engineering, DGIST, Daegu 42988, Republic of
+Korea. E-mail: dukelee@dgist.ac.kr; Fax: +82-53-785-6409; Tel: +82-53-785-6411
+†Electronic supplementary information (ESI) available. See DOI: 10.1039/
+c8cp03155jReceived 18th May 2018,
+Accepted 29th August 2018
+DOI: 10.1039/c8cp03155j
+rsc.li/pccpPCCP
+PAPER
+Published on 29 August 2018. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:22:12 AM. 
+View Article Online
+View Journal
+ | View Issue
+23434 |Phys. Chem. Chem. Phys., 2018, 20, 23433--23440 This journal is ©the Owner Societies 2018To date, TEC research has focused on the redox couples of
+Fe(CN)63/C0/4/C0and Cu2+/Cu in aqueous solutions.6,8–10The for-
+mer case utilizes the large DSrxnassociated with the different
+hydration states of ferri/ferrocyanide: ferrocyanide (Fe(CN) 64/C0)
+is oxidized to ferricyanide (Fe(CN) 63/C0) in the hot electrode and
+the reverse reaction takes place in the cold electrode. Thissystem exhibits a fairly high S
+evalue ( ca./C01.4 mV K/C01),11and
+can continuously convert heat into electricity as long asa temperature difference is present. This system, however,utilizes costly Pt electrodes to maximize the interfacial
+charge-transfer rate, which restricts its commercial viability.
+Some recent reports suggested the use of functionalized carbonelectrodes, but the cost issue of the sophisticated carbonmaterials still remains.
+12–16More recent systems are based on
+the redox reaction between hydrated Cu2+i o n sa n dC um e t a l
+electrodes: Cu2+ion is deposited to the Cu electrode on the hot
+side and another Cu electrode on the cold side is oxidized to formCu
+2+ions. TECs employing Cu electrodes (hereafter Cu-TECs)
+provide significant cost advantages over ferri/ferrocyanide-based
+TECs using Pt electrodes. However, Cu-TECs exhibit a relativelylow S
+evalue ( ca.+0.89 mV K/C01),17and cannot be operated
+continuously, as the Cu electrode on the cold side will beeventually depleted unless the temperature gradient betweenthe two Cu electrodes is reversed periodically.
+TECs employing non-aqueous electrolytes have been studied
+much less than aqueous TECs,
+4despite formidable advantages
+of non-aqueous media. In detail, the thermal conductivity of
+non-aqueous solvents (0.10–0.20 W m/C01K/C01)18is usually lower
+than that of water (0.61 W m/C01K/C01),19which is beneficial for
+improving the Z(eqn (3)). Moreover, the use of non-aqueous
+solvents can expand the temperature limits of TECs below 0 1C
+and above 100 1C, and can exploit various redox couples
+unsuitable in aqueous solutions. In particular, ionic liquids(ILs) have been extensively studied as non-aqueous electrolytes
+for TECs.
+20–25IL-based TECs were first reported by Chum and
+Osteryoung.24Afterward, Pringle et al.21–23introduced various
+ILs containing the Co3+/2+tris(bipyridyl) redox couple as TEC
+electrolytes, which presented high Sevalues (1.5–1.9 mV K/C01)
+and high power density at elevated temperatures (100–200 1C).
+However, IL-based TECs suffer from poor performance atambient temperatures, due to the high viscosity of ILs, hamper-ing facile ion-transport. To address this issue, the co-use of an
+IL and a low-viscosity organic solvent was suggested,
+23but
+the presence of the volatile solvent exacerbates the inherentbenefits of ILs. Moreover, the solubility of most redox couplesin IL media is not high enough ( r0.1 M),
+21,25which limits the
+achievable current density. Also, ILs with suitably high purityare much more expensive than conventional organic solventsof a similar grade.
+To achieve high-power performance of TECs, S
+eneeds to be
+maximized and the internal resistance involved in the redox
+reactions needs to be minimized at the same time. In thiscontext, the Li
++/Li redox couple is an attractive candidate when
+considering its large DSrxn(165 J K/C01mol/C01)26and the well-
+established knowledge of the kinetic aspects of Li-ionbatteries.
+27Kuzminskii et al.28first reported a TEC based onthe Li+/Li couple, which employed Li-hosting LixTiS2electrodes
+and conventional Li-ion battery electrolytes. Later, Hudak
+et al.29reported TECs utilizing Li metal electrodes and alkyl
+carbonate electrolytes with lithium hexafluorophosphate(LiPF
+6) or lithium tetrafluoroborate (LiBF 4). More recently,
+Black et al.30demonstrated TECs consisting of Li metal electrodes
+and a glyme electrolyte (tetraethylene glycol dimethyl ether) withlithium bis(trifluoromethane sul fonyl)imide (LiTFSI). Although
+Li-based TECs demonstrate fairly high S
+evalues (0.9–1.5 mV K/C01),
+they suffer from rather poor power density compared to other types
+of TECs. Black et al.31also investigated the properties of various
+LiTFSI and glyme-based solvate ionic liquids and their dilutedsolutions using the Kamlet–Taft solvent parameters, NMR, andthermoelectrochemical measurements. Moreover, they revealed thatthe Kamlet–Taft parameters have a qualitative correlation to S
+e
+in the solvate ionic liquids.
+To improve the performance of Li-based TECs, it is critical to
+understand the delicate interplay between the composition and
+the electrochemical performance of the electrolytes. For example,
+as presented in Table 1, a series of glyme (CH 3O[CH 2CH 2O]nCH 3,
+n=1 – 4 , nG) solvents displays a wid e range of physicochemical
+properties including melting/boiling temperatures, viscosity anddonor number. Thus, the nature of the glymes greatly affectsthe ionic conductivity, the solvation structure of the Li-ions andthe interfacial charge transfer resistance.
+34Moreover, lithium
+bis(fluorosulfonyl)imide (LiFSI), compared to LiTFSI, exhibits
+enhanced ionic conductivity and superior compatibility with Li
+metal electrodes.35,36
+In this study, we investigated TECs employing Li metal
+electrodes (Fig. 1, hereafter Li-TECs). First, we examined theinfluence of the composition of LiFSI glyme electrolytes on theS
+eand power performance of Li-TECs over the temperature
+range 25–60 1C. Then, the correlation of Sewith the solvation
+structure of Li-ions was examined viaRaman measurements.
+Also, the internal resistance of Li-TECs was analyzed using
+electrochemical impedance spectroscopy. Finally, the perfor-mance at low temperature range ( /C025 to 0 1C) was examined for
+practical application.
+Experimental
+LiFSI was provided by Panaxetec (Korea). LiTFSI, copper( II)
+sulfate, 1,2-dimethoxyethane (1G), diethylene glycol dimethylether (2G), triethylene glycol dimethyl ether (3G), and diethylene
+Table 1 Physicochemical properties of the solvents used in this study
+1G 2G 3G 4G H 2O
+Melting pointa(1C) /C069 /C064 /C045 /C027 0
+Boiling pointa(1C) 85 162 216 275 100
+Flash pointa(1C) 0 70 110 140 NA
+Density (g cm/C03)a t2 5 1Cb0.86 0.94 0.98 1.01 0.99
+Viscosity (cP) at 25 1Ca0.46 0.98 3.80 4.05 0.89
+Donor numbera24.0 19.2 14.0 16.6 18.0
+Dielectric constant at 25 1Ca5.5 5.8 7.5 7.9 80.1
+aThe data are from ref. 32.bThe data are from ref. 33.Paper PCCP
+Published on 29 August 2018. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:22:12 AM. 
+View Article Online
+This journal is ©the Owner Societies 2018 Phys. Chem. Chem. Phys., 2018, 20, 23433--23440 | 23435glycol dimethyl ether (4G) were purchased from Sigma Aldrich
+(USA). All electrolyte solutions were prepared under argon in a glovebox (H
+2Or5p p m ,O 2r5 ppm, and temperature 25 /C611C).
+A cylindrical cell (Fig. S1, ESI †) was employed with two Li
+disc electrodes (20 mm diameter, 0.5 mm thick, Honjo metal,
+Japan) attached on stainless steel current collectors, and thedistance between the two electrodes was 4.8 cm. For compar-ison, Cu-TEC with two Cu disc electrodes (20 mm diameter,0.1 mm thick, Nilaco, Japan) and 0.7 M CuSO
+4+ 0.1 M H 2SO4
+aqueous solution was also examined using the same cylindricalcell as that employed for Li-TECs. The TEC performance wasmeasured by a potentiostat (SP-50, BioLogic). The temperatures
+of the two sides were adjusted by electric heating and water
+circulation cooling, and were measured by K-type thermo-couples. S
+ewas determined by measuring the Vocat the hot
+side temperature ( Thot) of 30, 40, 50, and 60 1C, and the cold
+side temperature ( Tcold)o f2 5 1C. Voltage measurements
+were taken after 20 min equilibration at each temperaturediﬀerence. The power performance was examined for T
+coldof
+251C and Thotof 50 1C. The low temperature performance was
+examined as Tcoldwas varied over the range /C025 to 10 1C and
+Thotwas fixed at 15 1C.
+Raman measurements were performed using a Raman
+spectrometer (Nicolet almeca XR, Thermo Fisher Scientific)with a 780 nm line argon ion laser. Electrochemical impedancespectroscopy (EIS) measurements were conducted with a poten-tiostat (SP-200, BioLogic) with a built-in EIS analyzer over afrequency range from 100 kHz to 100 mHz with an amplitude of
+10 mV. EIS measurements were carried out at 37.5 1C, the
+average temperature of the cold and hot sides employedfor power performance tests. The thermal conductivity wasmeasured using a KD2 Pro analyzer (Decagon device Inc.) at251C, which is based on the transient hot-wire method using a
+single needle sensor (1.3 mm diameter and 6 cm long).
+Results and discussion
+Eﬀects of the solvent nature and the salt concentration
+Fig. 2 compares the open circuit voltage ( Voc) and power
+performance of Li-TECs using a series of glyme solutions(1G–4G) of 1.0 M LiFSI salt. V
+ocwas measured as Thotwasvaried from 30 1Ct o6 0 1C and Tcoldwas fixed at 25 1C.
+As presented in Fig. 2a and Table 2, the highest Se(2.10 mV K/C01)
+is observed for a Li-TEC with 1G electrolyte, and the Semono-
+t o n o u s l yd e c r e a s e sa st h ec h a i nl e n g t ho fg l y m es o l v e n t si n c r e a s e s(from 2.10 mV K
+/C01in 1G to 1.51 mV K/C01in 4G). The highest power
+performance is observed also in 1G electrolyte (Fig. 2b). A Li-TEC
+with 1G exhibits the highest maximum power density ( Pmax)o f
+17.7 mW m/C02forTcoldof 25 1Ca n d Thotof 50 1C, which is a
+consequence of both a higher Vocand a larger the short circuit
+current ( Isc) than those of the other cells using longer glymes
+( F i g .S 2 a ,E S I †). These results indicate that the nature of glyme
+solvent greatly affects the performance of Li-TECs; the shorterthe chain length of glyme, the better the Li-TEC performance
+(1G42G43G44G). Compared to a conventional Cu-TEC with
+0.7 M CuSO
+4+0 . 1MH 2SO4aqueous solution, a Li-TEC with 1G
+exhibits about three times higher Se(2.10 mV K/C01vs.0.75 mV K/C01)
+and about two times higher Pmax(17.7 mW m/C02vs.8.6 mW m/C02).
+In addition, the Li-TEC with 1G displayed a value for Zabout eight
+times higher than for Cu-TEC (0.025% vs.0.003%), which is
+ascribed to the combined result of an enhanced Pmaxand the low
+thermal conductivity of the 1G electrolyte (0.137 W m/C01K/C01for
+1 . 0ML i F S I1 G vs.0.547 W m/C01K/C01for 0.7 M CuSO 4+0 . 1MH 2SO4
+aqueous solution). The Zof Li-TEC with 1G corresponds to 0.32%
+of Carnot efficiency as presented in Table 2. The Zrvalues ranged
+over 0.04–0.33% for the Li-TECs in this study, which is ratherhigher than the ones reported in the previous study.
+30The higher Zr
+value in this study is partly ascribed to the different cell geometry,
+Fig. 1 Schematic of the TEC based on Li deposition/dissolution reaction
+(Li-TEC).
+Fig. 2 (a)Vocchanges vs.temperature diﬀerence of Li-TECs using a series
+glyme solutions (1G–4G) of 1.0 M LiFSI salt. Thotwas varied over 30–60 1C
+and Tcoldwas fixed at 25 1C. (b) Power density vs.current density of the
+Li-TECs for Tcoldof 25 1C and Thotof 50 1C. The performances of a Cu-TEC
+with 0.7 M CuSO 4+0 . 1MH 2SO4aqueous electrolyte are presented for
+comparison.PCCP Paper
+Published on 29 August 2018. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:22:12 AM. 
+View Article Online
+23436 |Phys. Chem. Chem. Phys., 2018, 20, 23433--23440 This journal is ©the Owner Societies 2018in particular, the electrode separation (4.8 cm vs.1.9 mm). In
+general, TECs exhibit decreasing Pmaxbut increasing Z(and thus Zr)
+with increasing electrode separation.10
+For 1G electrolytes, the eﬀect of LiFSI concentration on the
+performance of Li-TECs was investigated. As seen in Fig. 3a andTable 2, S
+edecreases with increasing LiFSI concentration over
+the 0.5–3.0 M range (from 2.20 mV K/C01in 0.5 M LiFSI to
+1.60 mV K/C01in 3.0 M LiFSI). In terms of the power density, the
+optimum LiFSI concentration is found to be near 1.0 M. Voc
+decreases with the salt concentration over 0.5–3.0 M, but the Isc
+peaks at 1.5 M, which in turn gives the highest Pmaxat 1.0 M
+(Fig. 3b and Fig. S2b, ESI †). Similar dependency of TEC perfor-
+mance on the Li-salt concentration was reported in Li-TECsusing LiTFSI 4G electrolytes, where the highest Pmax was
+observed at 0.9 M LiTFSI solution.30When comparing two
+Li-imide salts (LiFSI and LiTFSI), the Li-TEC with LiFSI 1G or
+4G electrolyte exhibits consistently higher Seand Pmaxthan with
+LiTFSI 1G or 4G, respectively (Fig. S3, ESI †and Table 2), indicat-
+ing that LiFSI is a more suitable Li-salt than LiTFSI for Li-TECapplications.
+Correlation between Seebeck coeﬃcient and Li-solvation
+number
+As demonstrated in the previous section, S
+egreatly depends on
+the nature of the glyme solvents and the Li salt concentration,which is likely to reflect a change in the solvation structure ofthe Li-ions. According to eqn (2), S
+eis directly associated with
+DSrxn, andDSrxnof Li dissolution/deposition is dominated by
+the solvation/desolvation reaction of Li-ion as below:26
+Li+/C1AN+e/C02Li + NA (5)
+where A denotes solvent molecule and Nis the solvation
+number of Li-ion. Therefore, Seof Li-TEC is legitimately
+expected to be proportional to the solvation number. To confirmthis, the solvation numbers of Li-ion in the glyme electrolytes weremeasured using Raman spectroscopy (Fig. 4 and Fig. S4, S5, ESI †).
+Fig. 4a displays the Raman spectrum of 1.0 M LiFSI 1G. The
+peaks at 800–890 cm
+/C01are assigned to CH 2rocking and C–O–C
+stretching vibration for glyme solutions (800–860 cm/C01for dis-
+ordered conformations of the free solvent, and 860–895 cm/C01for
+ordered conformations of the Li-coordinating solvent).37
+The solvation number can be calculated based on the
+relative integrated intensities of free and Li-coordinating sol-vents as below:
+N¼CM/C1IS
+CS/C1ðISþIFÞ(6)
+where CSis the salt concentration, and ISand IFare the
+integrated Raman intensities of Li-coordinating and free solvent,
+respectively.38In the calculation of the solvation number based
+on eqn (6), it is assumed that all of the oxygen atoms of a glymemolecule bind to Li-ion unless the number of the binding oxygenatoms exceeds the maximum coordination number of the Li-ion.
+This assumption seems reasonable for short glymes
+(i.e., 1G and 2G), but becomes invalid as the chain length of
+ Fig. 3 (a)Vocchanges vs.temperature diﬀerence of Li-TECs with 1G
+electrolytes of 0.5–3.0 M LiFSI at Tcoldof 25 1C, and (b) power density vs.
+current density of the Li-TECs for Tcoldof 25 1Ca n d Thotof 50 1C.Table 2 Electrochemical performances of the Li-TECs measured for Tcoldof 25 1Ca n d Thotof 50 1C. The results of Cu-TEC 0.7 M CuSO 4+0 . 1MH 2SO4
+aqueous electrolyte are presented for comparison
+Se/mV K/C01Isc/mA m/C02Pmax/mW m/C02k/W m/C01K/C01Z/% Zr/%
+1.0 M LiFSI/1G 2.10 1347 17.7 0.137 0.025 0.32
+1.0 M LiFSI/2G 2.02 955 12.1 0.157 0.015 0.191.0 M LiFSI/3G 1.70 431 4.6 0.165 0.005 0.071.0 M LiFSI/4G 1.51 274 2.6 0.178 0.003 0.040.5 M LiFSI/1G 2.20 1209 16.6 0.141 0.023 0.291.5 M LiFSI/1G 1.96 1365 16.7 0.132 0.024 0.31
+2.0 M LiFSI/1G 1.89 1264 14.9 0.112 0.026 0.33
+3.0 M LiFSI/1G 1.60 1062 10.6 0.108 0.019 0.251.0 M LiTFSI/1G 2.01 1214 15.2 0.135 0.022 0.281.0 M LiTFSI/4G 1.47 264 2.4 0.145 0.003 0.040.7 M CuSO
+4/H2O 0.75 1839 8.6 0.547 0.003 0.04Paper PCCP
+Published on 29 August 2018. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:22:12 AM. 
+View Article Online
+This journal is ©the Owner Societies 2018 Phys. Chem. Chem. Phys., 2018, 20, 23433--23440 | 23437the glyme solvent increases, as demonstrated in recent
+reports.31,39However, the presence of the coordinative
+unsaturation would not significantly aﬀect the observed depen-dency of the solvation number on the electrolyte composition.For example, the number of the binding oxygens of four,instead of five, will give only 20% error in the solvation numberof 4G electrolytes.
+Fig. 4b shows the dependency of S
+eon the solvation number
+for a series of glymes (1G–4G) of 1.0 M LiFSI salt. Notably, Se
+increases with an increasing solvation number: as the solvation
+number increases from 1.4 in 4G to 3.1 in 1G, Seincreases
+concomitantly from 1.51 mV K/C01in 4G to 2.10 mV K/C01in 1G.
+In addition, the solvation number of Li-ion increases withdecreasing LiFSI concentration for 1G electrolytes from 1.8 at3.0 M to 4.3 at 0.5 M, which is accompanied by an increase in S
+e
+from 1.60 mV K/C01at 3.0 M to 2.20 mV K/C01at 0.5 M (Fig. 4c).The observed dependency of the solvation number on the
+electrolyte composition is consistent with the literature.37,40–42
+It was reported that the solvation number of Li-ion increases asthe chain length of glyme solvents decreases in LiTFSI–glymesolutions. This can be ascribed to the fact that short chainglymes have fewer numbers of ether oxygens that can coordinatewith Li-ions, and thus more of them will be needed for Li-ionsolvation. In addition, the solvation number generally tends todecrease with increasing salt concentration as a consequenceof the decreasing ratio of solvent molecules to the ionic
+species.
+43–45Moreover, at high salt concentration ( 41M ) ,
+Li-anion interaction becomes important to form various ionpairs including solvent shared ion pair (SSIP), contact ion pair(CIP), and higher-order agglomerate.
+46The ion association will
+lower the ionic conductivity to deteriorate the power perfor-mance of TECs, and should affect the solvation structure ofLi-ion and thus S
+e. However, the impact of the ion-pairing on Se
+is not trivial to predict at present, which deserves further study.
+In brief, these results support that the higher the solvation
+number, the more solvent molecules are freed upon Li deposi-tion (eqn (5)), which in turn leads to higher DS
+rxn,a n d Se.
+Internal resistance analysis
+As the next step, the influence of the electrolyte composition
+on the electrode reaction rate was examined. The internalresistance of a TEC consists of three parts: solution resistance(R
+sol), charge-transfer resistance ( Rct), and mass-transfer
+resistance.22,47Rintwas measured from the slope of voltage–
+current curves (Fig. S2, ESI †),Rsoland Rctwere obtained using
+EIS measurements. The EIS measurements were conducted at37.5 1C, the average temperature of T
+hot(50 1C) and Tcold(25 1C)
+employed for Li-TEC tests, and the fitting results are presentedin Fig. S6 and S7 (ESI †).
+Fig. 5 and Table 3 summarize the resistance values obtained
+for the various glyme solutions (1G–4G) of 1.0 M LiFSI and 1G
+solutions of different LiFSI concentrations (0.5–3.0 M). Notably,
+R
+intdecreases with decreasing chain length of the glyme from
+439.0Oin 4G to 123.9 Oin 1G (Fig. 5a), and Rintis minimized at
+1.5 M LiFSI concentration in 1G electrolyte (Fig. 5b). Remark-ably, the contribution of R
+soltoRintis larger than Rct, and the
+dependency of Rsolon the electrolyte composition is the
+same as that of Rint. This implies that the ohmic overpotential
+(i.e., ionic conductivity) is the main factor limiting the Li-TEC
+performance, which is also manifested in the linear relation of
+voltage and current (Fig. S2, ESI †).
+Rctdecreases by a factor of about 5 for a change in the glyme
+solvent from 67.6 Oin 4G to 12.5 Oin 1G of 1.0 M LiFSI. Rctfor
+the Li/Li+couple is associated with the exchange current
+density ( io) as below:48,49
+io¼RT
+Rct¼A
+tLﬃﬃﬃﬃﬃﬃﬃﬃ ﬃaLiþpexp/C0DG/C3
+RT/C18/C19
+(7)
+where Ris gas constant, Ais the solvent-independent pre-
+exponential factor, tLis the longitudinal relaxation time of
+the solvent, aLi+is the activity of Li-ion, and DG* is the Gibbs
+activation energy.
+Fig. 4 (a) Raman spectra of 1.0 M LiFSI 1G electrolyte. Sevs.solvation
+number (b) in 1G–4G electrolytes of 1.0 M LiFSI, and (c) in 1G electrolytes
+of 0.5–3.0 M LiFSI.PCCP Paper
+Published on 29 August 2018. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:22:12 AM. 
+View Article Online
+23438 |Phys. Chem. Chem. Phys., 2018, 20, 23433--23440 This journal is ©the Owner Societies 2018When assuming that aLi+is constant for 1G–4G electrolytes,
+Rctis mainly governed by tLandDG*. Notably, tL, known to be
+proportional to the electrolyte viscosity, is in the followingorder: 4G (7.8 ps) 43G (6.8 ps) 42G (6.1 ps) 41G (1.7 ps),
+50
+which is the same order as that of measured Rctvalues. The
+impact of the chain length of glyme solvent on the DG*f o r
+the Li/Li+couple is rather ambiguous.48,49,51,52Watanabe et al.51
+reported that the DG* in [Li(3G)]TFSI solvate ionic liquid is
+similar to that for [Li(4G)]TFSI (69 kJ mol/C01and 67 kJ mol/C01,
+respectively). On the other hand, it was claimed that the DG*i n
+1 M LiClO 4PC increases with glyme addition from 49 kJ mol/C01
+for 1G to 56 kJ mol/C01for 3G, to 60 kJ mol/C01for poly(ethylene
+glycol dimethyl ether) (MW = 1000).52Therefore, it is supposed
+thatDG* increases slightly as the chain length of glyme solventincreases from 1G to 3G but remains constant over 3G. Taken
+together, the Rctdependency on the glyme nature can be
+ascribed to the difference in tLand partly in DG*.
+Meanwhile, Rctis minimized at 1.5 M LiFSI concentration
+over the 0.5–3.0 M range, although its dependency on the saltconcentration is not significant. The R
+ctdependency on the
+salt concentration seems to be a combined consequence ofthe changes in t
+Land aLi+. Up to medium salt concentration
+(o1.5 M), the increase of aLi+leads to the decrease of Rct
+(eqn (7)). At higher concentration ( 41.5 M), however, the electrolyte
+viscosity rises rapidly with increasing salt concentration, and
+becomes a dominant factor to increase tLand thus Rct.
+As expected, Li-TEC with 1.0 M LiFSI 1G exhibited much
+higher resistance than Cu-TEC, mainly due to the unfavorablylarger R
+solin non-aqueous 1G solution. Therefore, the superior
+power performance of Li-TEC can be ascribed to its enhancedS
+evalue compared to Cu-TEC (2.10 mV K/C01vs.0.75 mV K/C01).
+When comparing two Li-imide salts, LiFSI displayed lower Rsol
+than LiTFSI for both 1G and 4G solvent, which again supports
+the view that LiFSI is more beneficial for Li-TECs.
+Low temperature performance
+Compared to aqueous solutions, non-aqueous electrolytes can
+markedly expand the temperature range of TEC operation. InFig. 6, the low temperature performance of the Li-TEC with
+1.0 M LiFSI 1G is examined as T
+coldis varied over the range
+/C0251Ct o1 0 1C and Thotis fixed at 15 1C. The performance of
+the Cu-TEC is also presented in Fig. 6 for comparison.
+A linear increase of Vocof 1.0 M LiFSI 1G was observed over
+Tcoldranges from 10 1Ct o/C0251C (from 11.21 mV to 75.13 mV),
+and Pmaxshowed the increase up to /C0101C and subsequently
+the decrease up to /C0251C, which is likely to reflect the interplay
+between Vocincrease and cell resistance increase. For tempera-
+ture diﬀerence of 20 1C, Li-TEC with 1.0 M LiFSI 1G exhibited
+six times higher Pmaxthan that of Cu-TEC (3.52 mW m/C02for
+Li-TEC vs.0.61 mW m/C02for Cu-TEC). Notably, the Li-TEC could
+be operated even at Tcoldof/C0251C, whereas Cu-TEC could only
+be operated down to /C051C, below which the aqueous
+Fig. 5 The charge transfer resistances ( Rct, black), solution resistances
+(Rsol, red), and internal resistance ( Rint, blue) of Li-TECs (a) with 1G–4G
+electrolytes of 1.0 M LiFSI and (b) with 1G electrolytes of 0.5–3.0 M LiFSI.
+The results of a Cu-TEC with 0.7 M CuSO 4+0 . 1MH 2SO4aqueous
+electrolyte is presented for comparison in (a).
+Table 3 The component analysis of the internal resistances of TECs
+Rct/O Rsol/O Rint/O
+1.0 M LiFSI/1G 12.5 78.9 123.9
+1.0 M LiFSI/2G 19.8 124.8 168.31.0 M LiFSI/3G 54.5 228.1 312.81.0 M LiFSI/4G 67.6 341.8 439.0
+0.5 M LiFSI/1G 14.3 128.3 145.1
+1.5 M LiFSI/1G 12.3 71.7 114.32.0 M LiFSI/1G 12.6 75.7 119.23.0 M LiFSI/1G 18.9 93.3 122.31.0 M LiTFSI/1G 17.7 104.9 131.61.0 M LiTFSI/4G 66.5 356.4 443.9
+0.7 M CuSO
+4/H2O 0.9 23.3 32.4
+Fig. 6 Vocand Pmaxof a Li-TEC with 1.0 M LiFSI 1G and a Cu-TEC with
+0.7 M CuSO 4+0 . 1MH 2SO4aqueous electrolyte. The Tcoldwas varied over
+/C025 to 10 1Ca n d Thotwas fixed at 15 1C.Paper PCCP
+Published on 29 August 2018. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:22:12 AM. 
+View Article Online
+This journal is ©the Owner Societies 2018 Phys. Chem. Chem. Phys., 2018, 20, 23433--23440 | 23439electrolyte used in the Cu-TEC was frozen. Although the Li-TEC
+with 1G electrolyte is expected to be operable at a temperature
+as low as the freezing point of 1G ( /C069 1C, Table 1), the
+measurement was carried out only as far as /C0251C, owing to
+the limited capability of the cooling system used in this study.
+Conclusions
+This study investigated Li-TECs employing a series of glymesolvents (1G–4G) with 0.5–3.0 M LiFSI and LiTFSI. It waselucidated that the nature of glyme solvent markedly affectsthe performance of Li-TECs; the shorter the chain length ofg l y m e ,t h eb e t t e rt h eL i - T E Cp e r f o r m a n c e( 1 G 42G43G44G).
+The optimum LiFSI salt concentration was determined to be1.0 M, and LiFSI exhibited superior Li-TEC performance toLiTFSI. Based on Raman and electrochemical impedance
+spectroscopy (EIS) analysis, it was revealed that S
+eof the
+Li-TEC is proportional to the solvation number of Li-ions,and the power performance of the Li-TEC is mainly limitedby the solution resistance. Remarkably, the Li-TEC with 1.0 MLiFSI 1G electrolyte displayed the best performance: about twotimes higher power density and about eight times higherconversion efficiency than a conventional Cu-TEC utilizingaqueous electrolytes, which is ascribed to the improved S
+e
+and low thermal conductivity of the Li-TEC. In addition,
+the Li-TEC with 1.0 M LiFSI 1G could operate even at Tcold
+of/C0251C.
+Conflicts of interest
+There are no conflicts to declare.
+Acknowledgements
+This research was financially supp orted by Mid-Career Researcher
+Program through the National Research Foundation of Korea
+(NRF) funded by the Ministry of Science and ICT (MSIT) (NRF-
+2017R1A2B4004470).
+Notes and references
+1 K. Biswas, J. He, I. D. Blum, C.-I. Wu, T. P. Hogan, D. N.
+Seidman, V. P. Dravid and M. G. Kanatzidis, Nature , 2012,
+489, 414–418.
+2 C. B. Vining, Nat. Mater. , 2009, 8, 83.
+3 S. K. Ratkje, T. Ikeshoji and K. Syverud, J. Electrochem. Soc. ,
+1990, 137, 2088–2095.
+4 T. Quickenden and Y. Mua, J. Electrochem. Soc. , 1995, 142,
+3985–3994.
+5 E. Eastman, J. Am. Chem. Soc. , 1928, 50, 292–297.
+6 T. Quickenden and C. Vernon, Sol. Energy , 1986, 36, 63–72.
+7 J. T. Hupp and M. J. Weaver, Inorg. Chem. , 1984, 23,
+3639–3644.
+8 E. Kuz’minskii, Russ. J. Electrochem. , 1995, 31, 600–602.
+9 T. Hirai, J. Electrochem. Soc. , 1996, 143, 1305.10 Y. Mua, J. Electrochem. Soc. , 1996, 143, 2558.
+11 R. Hu, B. A. Cola, N. Haram, J. N. Barisci, S. Lee,
+S. Stoughton, G. Wallace, C. Too, M. Thomas, A. Gestos,M. E. Cruz, J. P. Ferraris, A. A. Zakhidov and R. H. Baughman,Nano Lett. , 2010, 10, 838–846.
+12 T. J. Kang, S. Fang, M. E. Kozlov, C. S. Haines, N. Li,
+Y. H. Kim, Y. Chen and R. H. Baughman, Adv. Funct. Mater. ,
+2012, 22, 477–489.
+13 L. Zhang, T. Kim, N. Li, T. J. Kang, J. Chen, J. M. Pringle,
+M. Zhang, A. H. Kazim, S. Fang, C. Haines, D. Al-Masri,
+B. A. Cola, J. M. Razal, J. Di, S. Beirne, D. R. MacFarlane,
+A. Gonzalez-Martin, S. Mathew, Y. H. Kim, G. Wallace andR. H. Baughman, Adv. Mater. , 2017, 29, 1605652.
+14 H. Im, T. Kim, H. Song, J. Choi, J. S. Park, R. Ovalle-Robles,
+H. D. Yang, K. D. Kihm, R. H. Baughman, H. H. Lee,T. J. Kang and Y. H. Kim, Nat. Commun. , 2016, 7, 10600.
+15 P. F. Salazar, S. Kumar and B. A. Cola, J. Electrochem. Soc. ,
+2012, 159, B483–B488.
+1 6 M .S .R o m a n o ,S .G a m b h i r ,J .M .R a z a l ,A .G e s t o s ,G .G .W a l l a c e
+and J. Chen, J. Therm. Anal. Calorim. , 2012, 109, 1229–1235.
+17 A. Gunawan, C.-H. Lin, D. A. Buttry, V. Mujica, R. A. Taylor,
+R. S. Prasher and P. E. Phelan, Nanoscale Microscale Thermo-
+phys. Eng. , 2013, 17, 304–323.
+18 G. W. Kauﬀman and P. C. Jurs, J. Chem. Inf. Comput. Sci.
+,
+2001, 41, 408–418.
+19 E. McLaughlin, Chem. Rev. , 1964, 64, 389–428.
+20 T. J. Abraham, D. R. MacFarlane and J. M. Pringle, Chem.
+Commun. , 2011, 47, 6260–6262.
+21 T. J. Abraham, D. R. MacFarlane and J. M. Pringle, Energy
+Environ. Sci. , 2013, 6, 2639.
+22 T. J. Abraham, N. Tachikawa, D. R. MacFarlane and J. M.
+Pringle, Phys. Chem. Chem. Phys. , 2014, 16, 2527–2532.
+23 M. A. Lazar, D. Al-Masri, D. R. MacFarlane and J. M. Pringle,
+Phys. Chem. Chem. Phys. , 2016, 18, 1404–1410.
+24 H. L. Chum and R. A. Osteryoung, Review of thermally
+regenerative electrochemical systems , Solar Energy Research
+Institute, Golden, Colorado, 1981.
+25 V. Zinovyeva, S. Nakamae, M. Bonetti and M. Roger,
+ChemElectroChem , 2014, 1, 426–430.
+26 M. J. Schmid, K. R. Bickel, P. Nova ´k and R. Schuster, Angew.
+Chem., Int. Ed. , 2013, 52, 13233–13237.
+27 K. Xu, Chem. Rev. , 2014, 114, 11503–11618.
+28 Y. Kuzminskii, V. Zasukha and G. Kuzminskaya, J. Power
+Sources , 1994, 52, 231–242.
+29 N. S. Hudak and G. G. Amatucci, J. Electrochem. Soc. , 2011,
+158, A572–A579.
+30 J. J. Black, T. Murphy, R. Atkin, A. Dolan and L. Aldous, Phys.
+Chem. Chem. Phys. , 2016, 18, 20768–20777.
+31 J. J. Black, A. Dolan, J. B. Harper and L. Aldous, Phys. Chem.
+Chem. Phys. , 2018, 20, 16558–16567.
+32 S. Tobishima, H. Morimoto, M. Aoki, Y. Saito, T. Inose,
+T. Fukumoto and T. Kuryu, Electrochim. Acta , 2004, 49, 979–987.
+33 S. Tang and H. Zhao, RSC Adv. , 2014, 4, 11251–11287.
+34 C. Zhang, K. Ueno, A. Yamazaki, K. Yoshida, H. Moon,
+T. Mandai, Y. Umebayashi, K. Dokko and M. Watanabe,J. Phys. Chem. B , 2014, 118, 5144–5153.PCCP Paper
+Published on 29 August 2018. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:22:12 AM. 
+View Article Online
+23440 |Phys. Chem. Chem. Phys., 2018, 20, 23433--23440 This journal is ©the Owner Societies 201835 J. Qian, W. A. Henderson, W. Xu, P. Bhattacharya,
+M. Engelhard, O. Borodin and J.-G. Zhang, Nat. Commun. ,
+2015, 6, 6362.
+36 J. Hu, G. Long, S. Liu, G. Li and X. Gao, Chem. Commun. ,
+2014, 50, 14647–14650.
+37 D. Brouillette, D. E. Irish, N. J. Taylor, G. Perron,
+M. Odziemkowski and J. E. Desnoyers, Phys. Chem. Chem.
+Phys. , 2002, 4, 6063–6071.
+38 S.-K. Jeong, M. Inaba, R. Mogi, Y. Iriyama, T. Abe and
+Z. Ogumi, Langmuir , 2001, 17, 8281–8286.
+39 T. Murphy, S. K. Callear, N. Yepuri, K. Shimizu, M. Watanabe,
+J. N. Canongia Lopes, T. Darwish, G. G. Warr and R. Atkin,
+Phys. Chem. Chem. Phys. ,2 0 1 6 , 18, 17224–17236.
+40 W. A. Henderson, F. McKenna, M. A. Khan, N. R. Brooks,
+V. G. Young Jr and R. Frech, Chem. Mater. , 2005, 17, 2284–2289.
+41 Y. Choquette, G. Brisard, M. Parent, D. Brouillette,
+G. Perron, J. E. Desnoyers, M. Armand, D. Gravel andN. Slougui, J. Electrochem. Soc. , 1998, 145, 3500–3507.
+42 K. Ueno, J. Murai, K. Ikeda, S. Tsuzuki, M. Tsuchiya,
+R. Tatara, T. Mandai, Y. Umebayashi, K. Dokko and
+M. Watanabe, J. Phys. Chem. C , 2015, 120, 15792–15802.43 Z. Deng and D. E. Irish, Can. J. Chem. , 1991, 69, 1766–1773.
+44 X. Xuan, H. Zhang, J. Wang and H. Wang, J. Phys. Chem. A ,
+2004, 108, 7513–7521.
+45 H. Qiao, X. Fang, H. Luan, Z. Zhou, Y. Wu, W. Yao, X. Wang,
+J. Li and C. Chen, J. Mol. Liq. , 2008, 138, 69–75.
+46 Y. Yamada, K. Furukawa, K. Sodeyama, K. Kikuchi,
+M. Yaegashi, Y. Tateyama and A. Yamada, J. Am. Chem.
+Soc., 2014, 136, 5039–5046.
+47 A. J. Bard, L. R. Faulkner, J. Leddy and C. G. Zoski, Electro-
+chemical methods: fundamentals and applications , Wiley, New
+York, 1980.
+48 Y. Kato, T. Ishihara, Y. Uchimoto and M. Wakihara, J. Phys.
+Chem. B , 2004, 108, 4794–4798.
+49 J. Xu and G. C. Farrington, J. Electrochem. Soc. , 1995, 142,
+3303–3309.
+50 H. Zhang and R. W. Murry, J. Am. Chem. Soc. , 1993, 115,
+2335–2340.
+51 K. Yoshida, M. Tsuchiya, N. Tachikawa, K. Dokko and
+M. Watanabe, J. Phys. Chem. C
+, 2011, 115, 18384–18394.
+52 K. Naoi, M. Mori, M. Inoue, T. Wakabayashi and
+K. Yamauchi, J. Electrochem. Soc. , 2000, 147, 813–819.Paper PCCP
+Published on 29 August 2018. Downloaded by Shanghai Jiaotong University on 5/27/2025 8:22:12 AM. 
+View Article Online

@@ -1,0 +1,880 @@
+Energy Level Engineering of Donor Polymers via Inductive and
+Resonance E ﬀects for Polymer Solar Cells: E ﬀects of Cyano and
+Alkoxy Substituents
+Heung Gyu Kim,†Min Kim,†J. Arul Clement,†Jaewon Lee, Jisoo Shin, Hyeongjin Hwang, Dong Hun Sin,
+and Kilwon Cho *
+Department of Chemical Engineering, Pohang University of Science and Technology, Pohang 790-784, Korea
+*SSupporting Information
+ABSTRACT: Fine tuning the energy levels of donor polymers is a
+critically important step toward achieving high power conversioneﬃciencies in polymer solar cells (PSCs). We systematically
+controlled the energy levels of donor polymers by introducingcyano (CN) and alkoxy (OR) groups into the 4,4 ′-didodecyl-2,2 ′-
+bithiophene (BT) unit in a step-by-step fashion, thereby varying theinductive and resonance e ﬀects. The three monomer units (BT,
+BTC, and BTCox) were polymerized with benzo[1,2-b:4,5- b′]-
+dithiophene (BDT) as a counter unit to a ﬀord three polymers
+(PBDT-BT, PBDT-BTC, and PBDT-BTCox). The highest occupiedmolecular orbital and lowest unoccupied molecular orbital energylevels decreased signi ﬁcantly upon the introduction of CN groups,
+and these levels increased slightly upon attachment of the ORgroups, in good agreement with the measured open-circuit voltagesof the three polymer devices. The strong inductive and resonance e ﬀects present in PBDT-BTCox narrowed the polymer band
+gap to 1.74 eV to a ﬀord a power conversion e ﬃciency of 5.06%, the highest value achieved among the three polymers.
+■INTRODUCTION
+Polymer solar cells (PSCs) have attracted wide interest as
+possible candidates for realizing lightweight ﬂexible energy
+sources using low-cost large-area solution processes.1−3Until
+recently, bulk heterojunction (BHJ)-based PSCs prepared from
+blends of conjugated donor polymers and an acceptor, [6,6]-
+phenyl- C61-butyric acid methyl ester (PC 61BM) or [6,6]-
+phenyl- C71-butyric acid methyl ester (PC71BM), have yielded
+the best enhancements in the power conversion e ﬃciencies
+(PCEs).4,5Donor polymers with a narrow band gap and a deep
+highest occupied molecular orbital (HOMO) energy level areneeded to enhance light absorption and achieve a high short-
+circuit current density ( J
+sc) and high open circuit voltage ( Voc)
+because Vocis strongly related to the di ﬀerence between the
+HOMO energy level of the donor material and the lowest
+unoccupied molecular orbital (LUMO) energy level of the
+acceptor. Therefore, ﬁne-tuning the band gap and energy level
+of the donor polymer is critically important for achieving a highPCE.
+6To this end, three synthetic strategies have been
+developed to engineer the band gaps and control the energy
+levels of the donor polymers: (1) alternating donor −acceptor
+(D−A) structures, (2) aromaticity and bond length alternation
+in a polymer backbone (quinoid polymer), and (3)
+implementation of the inductive and resonance e ﬀects.7
+Among these strategies, the alternating D −A concept, in
+which electron-rich (donor) and electron-de ﬁcient (acceptor)units are combined, has thus far been most widely applied and
+examined in donor polymers. This concept enables the facile
+tuning of the band gap, absorption spectrum, and energy levelsof a donor polymer by varying the donor and acceptor units.
+Tremendous research e ﬀorts have been devoted to this strategy,
+and exceptional advances have been achieved, with high PCEs
+of up to 10%.
+8−14
+Quinoid polymers present another strategy for controlling
+the energy levels and band gaps. For instance, poly(thiophene)exhibits a relatively large band gap of 2.0 eV, whereas
+poly(benzo[ c]thiophene), which includes a benzene ring
+bound to a thiophene ring, provides an exceedingly smallband gap of 1.0 eV due to the resonance energy of the benzene
+ring.
+15,16Recently, the PTB7-Th quinoid polymer has been
+tested in PSCs, providing a high PCE (>10%) with a narrowband gap (1.59 eV).
+17,18
+Finally, inductive and resonance e ﬀects may be tuned by
+incorporating electron-donating or electron-withdrawing sub-stituents directly into the aromatic units of the main conjugated
+polymer backbone. The inductive and resonance e ﬀects are
+eﬀective in adjusting the energy levels and band gaps in the
+donor polymer. In general, electron-donating groups increase
+Received: August 21, 2015
+Revised: September 25, 2015
+Published: September 25, 2015Article
+pubs.acs.org/cm
+© 2015 American Chemical Society 6858 DOI: 10.1021/acs.chemmater.5b03256
+Chem. Mater. 2015, 27, 6858 −6868
+Downloaded via SHANGHAI JIAO TONG UNIV on May 27, 2025 at 08:10:01 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+the HOMO energy level, whereas electron-withdrawing groups
+reduce the LUMO energy level.19For instance, the cyano (CN)
+group is a typical electron-withdrawing group and can lowerboth the HOMO and the LUMO energy levels with respect tothe corresponding levels of the analogues prepared without theCN groups.
+20−23Alternatively, the HOMO energy level may be
+increased, and the band gap narrowed upon the introduction ofan alkoxy (OR) electron-donating group to the backbone of theconjugated polymer.
+24Therefore, the energy level and band gap
+of a donor polymer may be ﬁnely tuned by modulating the
+inductive and resonance e ﬀects. The synthetic strategy of
+mainly utilizing inductive and resonance e ﬀects has not yet
+been extensively studied for donor polymers in PSCs despitethe recognized e ﬀectiveness of inductive and resonance
+strategies for energy level control.
+This work primarily focused on the systematic study of
+inductive and resonance e ﬀects in an e ﬀort to engineer the
+energy levels and band gaps of donor polymers. To this end,three monomer units were designed and synthesized bysuccessively introducing CN and OR groups onto the 4,4 ′-
+didodecyl-2,2 ′-bithiophene (BT) unit. The BT moiety was used
+as a reference structure. First, we introduced CN groups aselectron-withdrawing groups into the BT unit to synthesize the4,4′-didodecyl-3,3 ′-dicyano-2,2 ′-bithiophene (BTC) unit. Sec-
+ond, an OR electron-donating group was introduced into theBTC unit to synthesize 4,4 ′-didodecyloxy-3,3 ′-dicyano-2,2 ′-
+bithiophene (BTCox). These monomer units were polymerizedwith benzo[1,2- b:4,5- b′]dithiophene (BDT) as a counter unit
+to aﬀord three polymers (PBDT-BT, PBDT-BTC, and PBDT-BTCox). The PBDT-BT reference polymer consisted only of
+donor units without any acceptor moieties, to exclude D −A
+alternating e ﬀects. We then investigated the e ﬀects of the CN
+and OR groups on the energy level, band gap, and deviceperformance in detail. The HOMO energy level wasdramatically lowered from −5.37 eV to −5.58 eV upon
+introduction of a CN group, and the band gap narrowedsigniﬁcantly from 2.1 to 1.74 eV upon introduction of both CN
+and OR groups due to inductive and resonance e ﬀects.
+Moreover, the crystallinity of the polymers changed consid-erably upon introduction of the substituents. PBDT-BTCoxyielded the highest crystallinity because the CN and OR groupsformed a strong resonance structure, and the S −O noncovalent
+interactions in the polymer backbone enhanced the planarity ofthe polymer backbone. The best PCE, 5.06%, was achieved inthe PBDT-BTCox-based single-junction device under AM 1.5G illumination. We demonstrated that the inductive andresonance e ﬀects o ﬀered a powerful synthetic strategy for ﬁne-
+tuning the energy levels and band gaps of the conjugatedpolymers.
+■RESULTS AND DISCUSSION
+Synthesis of Monomers and Polymers. The general
+synthetic route to the monomers is described in Scheme 1 . The
+BDT monomer was synthesized according to the procedurereported in the literature.254-Dodecyl-3-cyanothiophene ( 5)
+and 4-dodecyloxy-3-cyanothiophene ( 8) were synthesized
+according to methods described previously and were coupledto aﬀord the BTC monomer ( 6) and BTCox monomerScheme 1. Synthetic Route of Monomersa
+aReagents and conditions: (a) NBS, chloroform/acetic acid, 2 h, RT, 82%; (b) AgF, bis(benzonitrile)palladium(II) chloride, DMSO, 60 °C, 12 h,
+78%; (c) Br2, Fe, chloroform, RT, 2 h, 89%; (d) n-BuLi, Et2O,−5°C, 2 h, HCl, 92%; (e) CuCN, DMF, 120 °C, 38 h, 95%; (f) (1) NBS,
+chloroform, 50 °C, 10 h; (2) AgF, bis(benzonitrile)palladium(II) chloride, DMSO, 60 °C, 7 h, 40%; (g) dodecyl methanesulfonate, Cs2CO3, DMF,
+microwave, 80 °C, 10 min, 73%; (h) DDQ, THF/dichloromethane, 50 °C, 12 h, 84%; (i) NBS, chloroform, 50 °C, 10 h, 91%; (j) AgF,
+bis(benzonitrile)palladium(II) chloride, DMSO, 60 °C, 7 h, 55%.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.5b03256
+Chem. Mater. 2015, 27, 6858 −68686859
+
+(10).21,26As described in Scheme 2 , a Stille coupling
+polymerization between the BDT monomer and three
+monomers (BT, BTC, and BTCox) gave three new polymers
+(PBDT-BT, PBDT-BTC, and PBDT-BTCox) after standard
+puriﬁcation. The synthesized polymers were soluble in
+chlorinated solvents, such as chlorobenzene (CB), o-dichlor-
+obenzene (o-DCB), and chloroform. The number-average
+molecular weights ( Mn) and polydispersity indices (PDIs) of
+the polymers were evaluated by gel permeation chromatog-raphy (GPC) at 40 °C using CB as the eluent. The M
+nvalues of
+PBDT-BT, PBDT-BTC, and PBDT-BTCox were 14.8, 11.8,
+and 37.6 kDa, with PDIs of 1.93, 3.37, and 1.77, respectively.
+The polymers exhibited good thermal stability with a
+decomposition temperature ( Td) exceeding 390 °C, deter-
+mined using thermogravimetric analysis (TGA), as shown in
+Figure S1 andTable 1 . The thermotropic properties of the
+polymers were characterized by di ﬀerential scanning calorim-
+etry (DSC). DSC measurements did not reveal anyendothermic or exothermic behavior between 30 and 250 °C.
+Although there is a slight deviance of PDIs and Mn of the
+synthesized polymers, these di ﬀerences might not largely
+change intrinsic polymer properties such as absorption, energy
+level, crystallinity, and DFT calculation according to previous
+reports.27−29
+Optical Properties. The UV −visible absorption spectra of
+the polymers were obtained in chloroform solutions and in thin
+ﬁlms, as shown in Figure 1 a. The absorption spectra gradually
+red-shifted with the introduction of CN (PBDT-BTC) and OR
+groups (PBDT-BTCox). The maximum absorption wave-
+lengths ( λmax) of PBDT-BT, PBDT-BTC, and PBDT-BTCox,
+m e a s u r e di ns o l u t i o n ,w e r ea t4 6 8 ,4 4 8 ,a n d6 2 9n m ,respectively, whereas the corresponding values measured in
+the thin ﬁlms were 518, 529, and 635 nm. The absorption
+spectra of the polymers were red-shifted in the thin ﬁlms due to
+the increased π−πinterchain interactions upon aggregation.
+The optical band gaps (E
+gopt) of PBDT-BT, PBDT-BTC, and
+PBDT-BTCox were calculated from the absorption edges in the
+thinﬁlms and were found to be 2.10, 1.96, and 1.74 eV,
+respectively. The PBDT-BT reference polymer exhibited a large
+band gap of 2.10 eV, as expected. The PBDT-BTC polymerprepared with CN groups yielded a band gap that was slightly
+reduced, to 1.96 eV, because the CN groups slightly stabilized
+the quinoid structure of the BT unit via the inductive andresonance e ﬀects of the CN groups. The band gap of the
+PBDT-BTCox polymer, prepared with CN and OR groups,
+decreased signi ﬁcantly to 1.74 eV because the quinoid structure
+throughout the polymer backbone was strongly stabilized bythe inductive and resonance e ﬀects of the CN and OR groups.
+The measured λ
+maxand Egoptvalues are listed in Table 1 .
+Moreover, the e ﬀects of the optical absorption were
+investigated by measuring the absorption coe ﬃcients ( α)o f
+the polymers. PBDT-BTCox displayed the highest maximumScheme 2. Synthetic Route of New Conjugated Polymers
+Table 1. Intrinsic Properties of Polymers
+polymers Mn(kDa)/PDIaTd(°C) λmaxsol(nm) λmaxfilm(nm) Egopt(eV)bHOMO (eV)cLUMO (eV)cEgcv(eV)d
+PBDT-BT 14.85/1.93 399 468 518 2.10 −5.37 −3.25 2.12
+PBDT-BTC 11.82/3.37 389 448 529 1.96 −5.58 −3.53 2.05
+PBDT-BTCox 37.59/1.77 401 629 635 1.74 −5.50 −3.51 1.99
+aDetermined by GPC using polystyrene standards in chlorobenzene as the eluent at 40 °C.bEstimated from the onset of the UV −vis spectrum.
+cOnset potentials vs Fc/Fc+(EHOMO =−4.8 eV) as external reference.dEgcv=ELUMO−EHOMO .
+Figure 1. (a) Normalized UV −vis absorption spectra of polymers in
+solution and thin ﬁlms. (b) Energy level diagram of polymers.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.5b03256
+Chem. Mater. 2015, 27, 6858 −68686860
+
+among the polymers, an αof 635 nm, which was twice the value
+ofαfor PBDT-BTC ( Figure S2 ).
+Resonance Structures. The in ﬂuence of the substituents
+on the electronic structure of the polymer may be described interms of two e ﬀects: the inductive and resonance e ﬀects. The
+inductive e ﬀect involves the transmission of electrostatic charge
+through the σ-bonds, mediated by the electronegativity of the
+atoms, whereas the resonance e ﬀect involves the transmission
+of electron density through the π-system of the molecules via
+the electron-donating or -withdrawing properties of thesubstituents, as described using the relevant resonancestructures. Figure 2 shows the resonance structures of the
+respective monomer moieties. In the reference structure
+comprising the BT unit with alkyl groups, the carbon atomwas slightly more electronegative than the hydrogen atom inthe alkyl chain. The small dipole moment of this structurepulled electron density away from hydrogen and toward thecarbon in the alkyl chain. The slight buildup of electron densityon the carbon in the alkyl group induced a small degree ofelectron donation via the inductive e ﬀect (+I). The CN groups
+on the BTC unit withdrew electron density through inductive(−I) and resonance ( −R) eﬀects. The quinoid structure of the
+BTC unit was more stabilized than the BT unit as a result of
+the inductive and resonance e ﬀects of the CN groups. The
+oxygen atom on the BTCox unit bearing OR and CN groupswas more electronegative than the carbon atom, and theelectron density was withdrawn as a result of the inductiveeﬀect (−I). Simultaneously, the lone pair electrons of the
+oxygen atom could be donated back into the thiophene ringthrough the resonance e ﬀect (+R). In this case, the resonance
+eﬀect (+R) of the OR groups was more powerful than the
+inductive e ﬀect (−I). The quinoid structure of the BTC unitwas strongly stabilized by both the resonance e ﬀect (+R) of the
+OR groups and the resonance e ﬀect (−R) of the CN groups.
+Electrochemical Properties. The electrochemical proper-
+ties of the synthesized polymers were investigated using cyclic
+voltammetry (CV), as shown in Figure S3 . The HOMO/
+LUMO energy levels of PBDT-BT, PBDT-BTC, and PBDT-
+BTCox were calculated to be −5.37/−3.25,−5.58/−3.53, and
+−5.50/−3.51 eV, with ferrocene as a reference ( Table 1 and
+Figure 1 b). PBDT-BTC and PBDT-BTCox exhibited deep
+HOMO energy levels (< −5.5 eV) upon the addition of the CN
+groups, thereby ensuring good air stability and a high V
+ocin
+PSC applications. PBDT-BTC with PBDT-BT were compared,
+revealing that the HOMO energy level of PBDT-BTC
+dramatically decreased, from −5.37 to −5.58 eV, and that the
+LUMO energy level also decreased, from −3.25 to −3.53 eV, as
+a result of the inductive ( −I) and resonance e ﬀects (−R) of the
+CN groups. The band gap ( Egcv) decreased slightly, from 2.12
+to 2.05 eV, due to the inductive ( −I) and resonance e ﬀects
+(−R) of the CN groups. The PBDT-BTCox polymer bearing
+OR and CN groups yielded a HOMO energy level that slightly
+increased, from −5.58 to −5.50 eV, due to the resonance e ﬀect
+(+R) of the OR groups. In particular, PBDT-BTCox displayed
+both inductive and resonance e ﬀects in the thiophene units,
+thereby dramatically reducing the band gap ( Egcv) to 1.99 eV
+due to the strong stabilization of the quinoid structure.
+Molecular simulations of the polymers were performed using
+density functional theory (DFT) calculation at the B3LYP/6-
+31G*level to investigate the e ﬀects of the CN and OR groups.
+The alkyl groups in the structures were replaced with methyl
+groups that do not signi ﬁcantly a ﬀect the equilibrium
+geometries or electronic properties of the molecules. The
+calculated HOMO and LUMO levels were found to agree well
+with the energy levels measured using CV. Although DFT
+Figure 2. Resonance structures of (a) PBDT-BT, (b) PBDT-BTC, and (c) PBDT-BTCox.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.5b03256
+Chem. Mater. 2015, 27, 6858 −68686861
+
+calculations usually provide higher values than CV measure-
+ments, both methods revealed similar trends in the energylevels. The HOMO/LUMO energy levels of PBDT-BT were
+found to be −4.74/−2.22 eV. A comparison of PBDT-BTC
+with PBDT-BT revealed that the LUMO energy level decreaseddramatically from −2.22 to −2.92 eV and that the HOMO
+energy level also decreased from −4.74 to −5.35 eV as a result
+of the inductive ( −I) and resonance e ﬀects (−R) of CN
+groups. A comparison of PBDT-BTCox with PBDT-BTC
+revealed that the LUMO energy level decreased from −2.92 to
+−3.10 eV, whereas the HOMO energy level increased from
+−5.35 to −5.22 eV due to the strong resonance e ﬀect (+R) of
+the OR groups. The resulting theoretical (DFT) and
+experimental (CV) HOMO and LUMO levels agreed well, asillustrated in Figure 1 b.
+We further examined the structural properties of the
+polymers. Two dihedral angles, the ﬁrst between the BDT
+unit and the thiophene unit ( θ
+1) and the second between the
+two thiophene units ( θ2) in the polymers, were calculated, as
+shown in Figure 3 . The θ1andθ2values obtained from PBDT-
+BT were calculated to be 19.54 °and 13.42 °. The dihedral
+angles of PBDT-BTC ( θ1, 30.35 °;θ2, 19.72 °) became more
+twisted upon introduction of the CN groups into the BT
+moiety due to the increased steric hindrance relative to thehindrance introduced by hydrogen atoms. Interestingly, the
+dihedral angles ( θ
+1, 6.71; θ2, 0.29) of PBDT-BTCox were
+incredibly reduced due to the strong stabilization of the quinoidstructure of the polymer backbone via the inductive and
+resonance e ﬀects of both the CN and OR groups and the
+eﬀects of S −O noncovalent interactions (interlocking).30−32
+These results indicate that introducing substituents could
+considerably change the planarity of the polymer backbone in
+addition to changing the energy levels.
+X-ray Di ﬀraction Properties. Grazing incidence X-ray
+diﬀraction (GIXD) measurements were collected to investigatethe crystalline properties of the polymers.33−36The GIXD
+patterns obtained from the three neat polymer ﬁlms revealed
+distinct structural di ﬀerences, as shown in Figure 4 . The out-of-
+plane (OOP) GIXD pro ﬁle of the neat PBDT-BT ﬁlm
+displayed pronounced lamellar stacking (h00) peaks at 0.31
+Å−1and 0.62 Å−1arising from the alkyl chain packing, with a d-
+spacing of 20 Å. The in-plane (IP) pro ﬁle of the neat PBDT-
+BTﬁlm showed a weak (100) peak at 0.31 Å−1and a strong
+π−πstacking (010) peak at 1.54 Å−1, which corresponded to
+(010) π−πstacking with a d-spacing of 4.08 Å. These results
+suggested that the neat PBDT-BT ﬁlm was formed
+predominantly with an edge-on molecular orientation with
+respect to the substrate. The OOP pro ﬁles collected from the
+neat PBDT-BTC ﬁlm showed weak lamellar stacking (h00)
+peaks at 0.29 Å−1and a pronounced π−πstacking (010) peak
+at 1.54 Å−1. The IP pro ﬁle revealed a stronger (100) peak in the
+OOP pro ﬁle, indicating that a face-on molecular orientation
+dominated the neat PBDT-BTC ﬁlm. By comparison, the
+GIXD pro ﬁles of the neat PBDT-BTCox ﬁlm showed
+prominent (h00) and (010) peaks in both the OOP and IP
+proﬁles, suggesting that the PBDT-BTCox polymer assumed a
+bimodal orientation distribution containing both edge-on andface-on orientations. The GIXD patterns obtained from the
+neat PBDT-BTC ﬁlms revealed low-order and low-intensity
+lamellar stacking (h00) peaks compared to the correspondingpeaks collected from the PBDT-BT polymer. These resultsconﬁrmed that the steric hindrance of the CN groups in the BT
+unit disrupted molecular packing. However, the GIXD pattern
+of the neat PBDT-BTCox polymer exhibited prominent higher-order (h00) di ﬀraction peaks that were attributed to the
+enhanced planarity of the polymers due to stabilization of the
+quinoid structure of the polymer backbone and the e ﬀects of
+the S−O interaction, as fully supported by the DFT molecular
+simulations and circularly integrated XRD pro ﬁles (Figure S5 ).
+Interestingly, the molecular planarity and packing compactness
+Figure 3. Calculated optimized geometries and molecular orbitals for trimers of (a) PBDT-BT, (b) PBDT-BTC, and (c) PBDT-BTCox (B3LYP/6-
+31G*).Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.5b03256
+Chem. Mater. 2015, 27, 6858 −68686862
+
+of the polymers also re ﬂected the π−πstacking distance
+between polymer chains, revealing that the PBDT-BTCox
+molecules (3.80 Å) were shorter than the PBDT-BT molecules
+(4.08 Å). The presence of the fullerene (in a blend ﬁlm
+comprising PC 71BM) did not fully disrupt the crystal structures
+of the polymer, and the di ﬀraction peak of PC 71BM was clearly
+observed. The crystal structure of the PBDT-BTCox polymer
+was bene ﬁcial for charge transport in the photovoltaic devices
+because it assumed a face-on orientation and a reduced π−π
+stacking distance between the polymer backbones.37−39
+Solar Cell Performance. Polymer solar cells were
+fabricated using the three polymers as a donor material and
+PC71BM as an acceptor material. The device architecture was
+ITO/MoO3/polymer:PC71BM/LiF/Al, and the device area was
+0.055 cm2. The MoO 3layer was used as a hole transport layer
+with a high work function that was energetically aligned to the
+deep HOMO energy level (< −5.5 eV).40,41The thickness andblend weight ratios of the polymer/PC 71BM ﬁlm were
+optimized, as listed in Table 2 . The 1:2 weight blend ratio of
+the polymer/PC 71BMﬁlms processed from o-DCB exhibited
+the best performance for all three polymers. The addition of the
+solvent additive, 1,8-diiod ooctane (DIO), enhanced the
+photovoltaic performances only in the case of PBDT-BTCox
+and not in the cases of the PBDT-BT and PBDT-BTC
+polymers, as explained by the atomic force microscopy (AFM)
+morphological characterization images ( Figure 6 ).
+The current density versus voltage curves ( J−V) collected
+under AM 1.5 conditions with an intensity of 100 mW cm−2are
+presented in Figure 5 a, and the average device parameters are
+listed in Table 2 . Among the three polymer devices, the PBDT-
+BTCox device exhibited the highest power conversion
+eﬃciency, with Voc= 0.86 V, Jsc= 10.1 mA cm−2,F F=
+58.4%, and PCE = 4.80% (PCE max= 5.06%). The Vocvalues of
+PBDT-BT (0.82 V), PBDT-BTC (0.90 V), and PBDT-BTCox
+Figure 4. (a) 2D GIXD patterns of the polymer thin ﬁlms: (top) neat polymers and (bottom) polymers/PC71BM blend ﬁlms. (b) The
+corresponding GIXD di ﬀractogram pro ﬁles along the in-plane and out-of-plane directions.
+Table 2. Photovoltaic Properties of Polymers
+polymers solvent additive thickness (nm) Jsc(mA cm−2) Voc(V) FF (%) PC Emax(avg.) (%)
+PBDT-BT without 93 ±4.3 5.86 0.82 45.8 2.20 (2.01)
+DIO 1.5v% 91 ±4.0 1.70 0.89 46.4 0.77 (0.71)
+PBDT-BTC without 92 ±4.3 1.30 0.90 40.0 0.48 (0.46)
+DIO 1.5v% 94 ±6.0 1.27 0.98 41.4 0.55 (0.52)
+PBDT-BTCox without 111 ±5.7 9.97 0.86 50.1 4.30 (4.27)
+DIO 1.5v% 114 ±6.6 10.1 0.86 58.4 5.06 (4.90)Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.5b03256
+Chem. Mater. 2015, 27, 6858 −68686863
+
+(0.86 V) exactly corresponded to the di ﬀerences between the
+measured HOMO energy levels of the three polymers ( −5.37
+eV,−5.58 eV, and −5.50 eV, respectively) and the LUMO
+energy levels of PC 71BM. The external quantum e ﬃciencies(EQEs) of these devices are shown in Figure 5 b. The EQE
+spectra of the PBDT-BTC and PBDT-BTCox devices were red-
+shifted (29 and 86 nm, respectively) compared to those of the
+PBDT-BT device, in good agreement with the UV −vis
+absorption results ( Figure S7 ). Despite the red-shifted
+absorption maximum of the PBDT-BTC device, the maximum
+of EQE did not exceed 10% and resulted in a poor Jsc. This
+decrease relates to the largely phase-separated morphology on a
+length scale of hundreds of nanometers, as illustrated in theAFM images. However, the PBDT-BTCox device exhibited the
+highest EQE maximum ( ∼55%) and J
+sc(10.1 mA cm−2), with
+an absorption maximum that was red-shifted from 300 to 721
+nm and agreed well with the UV −vis spectrum.
+Insight into the ﬁll factors of the polymer/PC 71BM devices
+was sought by measuring the charge transport properties using
+the space-charge-limited current (SCLC) method.42−45The
+results were ﬁt to the model J= (9/8) εμ(V2/L3), where εis
+the static dielectric constant of the medium, and μis the carrier
+mobility, in hole-dominant devices with the structure ITO/
+MoO3/polymer: PC71BM/MoO3/Al.46,47Theﬁts to the J−V
+curve, based on the SCLC model, are shown in Figure S4 . The
+hole mobilities were calculated to be 3.34 ×10−6cm2V−1s−1
+for PBDT-BT/PC71BM, 1.23 ×10−8cm2V−1s−1for PBDT-
+BTC/PC 71BM, and 5.64 ×10−5cm2V−1s−1for PBDT-
+BTCox/PC 71BM (weight ratio of the donor versus acceptor is
+1:2), respectively. The hole mobilities were closely related to
+the molecular structures and crystallinities. The closely packed
+molecular structure of the PBDT-BTCox polymer particularly
+contributed to the high hole mobility and ﬁll factor (59%) of
+the PBDT-BTCox/PC 71BM device compared to the corre-
+sponding values measured from the PBDT-BT (46%) and
+PBDT-BTC (41%) devices. The di ﬀerences in hole mobilities
+of the three polymers agreed with the crystallinities of the
+polymers, as measured using GIXD.
+AFM images were collected to assess the morphological
+structures of the polymer/PC 71BM blend ﬁlms. The PBDT-
+Figure 5. (a)J−Vcurves of the BHJ solar cells based on PBDT-BT,
+PBDT-BTC, and PBDT-BTCox under illumination of AM 1.5 G, 100
+mA cm−2. (b) EQE curves of BHJ solar cells.
+Figure 6. AFM topography of PBDT-BT/PC71BM, PBDT-BTC/PC71BM, and PBDT-BTCox/PC71BM without DIO (a, b, and c) and with DIO (d,
+e, and f). Scale bar = 500 nm.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.5b03256
+Chem. Mater. 2015, 27, 6858 −68686864
+
+BT/PC 71BM blend ﬁlm assumed a phase-separated morphol-
+ogy on the ∼100 nm length scale ( Figure 6 a). This morphology
+was not bene ﬁcial for the BHJ structure due to the limited
+exciton di ﬀusion length, on the ∼10 nm length scale.48,49The
+AFM image obtained from the PBDT-BTC/PC 71BM blend
+ﬁlm also revealed signi ﬁcant phase separation, with PC 71BM
+aggregates about ∼200 nm in length ( Figure 6 b). This
+morphology clearly explained the low Jscvalue measured from
+the PBDT-BTC device. Unfortunately, the morphologies of thePBDT-BT and PBDT-BTC blend ﬁlms changed slightly when
+processed with DIO ( Figure 6 d,e). The addition of DIO did
+not improve the photovoltaic performances of the PBDT-BTand PBDT-BTC devices. On the contrary, the PBDT-BTCox/PC
+71BM blend ﬁlm revealed a nanoscale intermixed morphol-
+ogy in the well-developed BHJ structure ( Figure 6 c). When
+processed with DIO, the PBDT-BTCox blend morphology also
+revealed nanoscale phase se paration that improved the
+eﬃciency of charge separation ( Figure 6 f). The morphological
+diﬀerences among the polymer:PC 71BM blend ﬁlms could be
+explained by comparing the measured surface energies of thepolymers and PC
+71BM.50We con ﬁrmed that the observed
+severe phase separation in the PBDT-BT:PC 71BM and PBDT-
+BTC:PC 71BM blend ﬁlms corresponded to the large di ﬀerences
+among the surface energies of the polymer and fullerene(PBDT-BT, 21.78 mN m
+−1; PBDT-BTC, 16.51 mN m−1;
+PC71BM, 23.66 mN m−1). PBDT-BTCox displayed a surface
+energy (22.51 mN m−1) similar to that measured in PC 71BM,
+consistent with the observed nanoscale separated morphology(Figure S6 ).
+■CONCLUSIONS
+We systematically studied the energy levels and band gaps of
+the donor polymers in which the inductive and resonanceeﬀects had been tuned through synthetic engineering. Three
+monomer units were designed and synthesized by introducingthe CN and OR groups onto the BT unit in a step-by-stepmanner. The synthesized monomers were polymerized with theBDT unit as a counter monomer to a ﬀord three polymers
+(PBDT-BT, PBDT-BTC, and PBDT-BTCox). We investigatedthe eﬀects of the CN and OR groups on the energy level, band
+gap, and device performance. The HOMO energy leveldecreased dramatically, from −5.37 to −5.58 eV, upon the
+introduction of CN groups, and the band gap ( E
+gopt) narrowed
+signiﬁcantly, from 2.1 to 1.74 eV, upon introduction of both
+CN and OR groups via the strong inductive and resonanceeﬀects. The resultant photovoltaic performances were charac-
+terized by high open-circuit voltages ( V
+oc) ranging from 0.82 to
+0.98 V. In the polymer series, the polymer solar cell based on a
+blend of PBDT-BTCox and PC 71BM gave the best photovoltaic
+performance, with a Vocof 0.86 V and a PCE of 5.06%. We
+demonstrated that synthetically tuning the inductive andresonance e ﬀects provided a powerful strategy for ﬁne-tuning
+the energy levels and band gaps of the donor polymers.
+■EXPERIMENTAL SECTION
+Materials. All reagents were purchased from Aldrich, TCI, and
+Acros, and used without further puri ﬁcation. All anhydrous organic
+solvents for synthesis and device fabrication such as tetrahydrofuran
+(THF), chloroform, toluene, N,N-dimethylformamide (DMF), chlor-
+obenzene (CB), and o-dichlorobenzene (o-DCB) were purchased
+form Aldrich. The compounds, 5,5 ′-dibromo-4,4 ′-didodecyl-2,2 ′-
+bithiophene, 3-cyano-4-dodecylthiophene, and BDT monomer weresynthesized according to literature procedures.21,25,26Characterization.1H and13C NMR spectra were recorded on a
+Bruker AVANCE 400 operating at 400 and 100 MHz, respectively, in
+chloroform- dsolutions with tetramethylsilane (TMS) as the internal
+standard. Number-average ( Mn) and weight-average ( Mw) molecular
+weights were measured by gel permeation chromatography (GPC)using a Shimadzu LC solution with CB as the eluent and a calibration
+curve of polystyrene standards at 40 °C. UV −vis absorption spectra
+were obtained with a Varian CARY 5000 UV/Visible Spectropho-
+tometer. Di ﬀerential scanning calorimetry (DSC) and thermogravi-
+metric analysis (TGA) were performed by using a DSC 2910 (TAInstruments) and a TGA 2050 (TA Instruments) under a nitrogen
+atmosphere at a heating and cooling rate of 10 °C min
+−1. Cyclic
+voltammograms were recorded using a PowerLab/AD Instrumentsmodel system. A 0.1 M tetrabutylammonium hexa ﬂuorophosphate
+(Bu
+4NPF6) solution in acetonitrile was used as the electrolyte solution.
+The three electrode system consisted of an Ag/AgCl reference
+electrode, a glassy carbon working electrode, and a platinum counter
+electrode. Polymer thin ﬁlms were prepared by drop casting polymer
+solutions in chloroform onto the working electrode. The potential of
+the Ag/AgCl reference electrode was internally calibrated by using the
+ferrocene/ferrocenium redox couple (Fc/Fc+). The energy levels were
+estimated with the following equations: EHOMO =−(4.80 + Eonset, ox ),
+and ELUMO =−(4.80 + Eonset, red ). The ﬁlm morphologies were
+characterized with atomic force microscopy (AFM, Digital Instruments
+Multimode). The thicknesses of the polymer ﬁlms were measured by
+using an ellipsometer (M-2000 V, J. A. Woollam Co., Inc.). 2D grazingincidence X-ray di ﬀraction (GIXD) was performed by using the
+synchrotron source at the Pohang Accelerator Laboratory (PAL) in
+Korea. 2D GIXD patterns were recorded with a 2D CCD detector
+(Rayonix SX165), and the X-ray irradiation time was 1 −10 s
+depending on the saturation level of the detector.
+Computational Details. Density functional theory (DFT)
+calculations were performed using the Gaussian 09 package with the
+nonlocal hybrid Becke three-parameter Lee −Yang−Parr (B3LYP)
+function and the 6-31G *basis set after optimizing the geometry of
+oligomers.
+Monomer Synthesis. 2-Bromo-3-dodecylthiophene ( 1).3-
+Dodecylthiophene (5 g, 19.8 mmol) was added to a dry chloroform(30 mL) and acetic acid (30 mL) solution. NBS (3.53 g, 19.8 mmol)
+was added slowly and then stirred for 2 h at room temperature. After
+the addition of water (50 mL), the organic phase was separated andextracted with chloroform (2 ×20 mL). The combined extracts were
+dried over anhydrous MgSO
+4andﬁltered, and the solvent was distilled
+under reduced pressure. The oily residue was puri ﬁed by column
+chromatography using hexane as the eluent to a ﬀord 5.4 g of
+compound 1(82% yield) as a colorless oily liquid.1H NMR (400
+MHz, CDCl3,ppm) δ: 7.19 (d, 1H, J= 5.6 Hz), 6.81 (d, 1H, J= 5.6
+Hz), 2.58 (t, 2H, J= 7.8 Hz), 1.58 (m, 2H, J= 7.5 Hz), 1.36 −1.30 (m,
+18H), 0.91 (t, 3H, J= 7.0 Hz).13C NMR (100 MHz, CDCl3,ppm) δ:
+141.9, 128.2, 125.1, 108.8, 31.9, 29.8, 29.7, 29.6, 29.5, 29.4, 29.3, 29.2,
+22.7, 14.1.
+5,5′-Dibromo-4,4 ′-didodecyl-2,2 ′-bithiophene ( 2).The mixture of
+bis(benzonitrile)palladium(II) chloride (0.09 g, 0.24 mmol), 20 mL of
+DMSO, and 2-bromo-3-dodecylthiophene (5 g, 15.09 mmol) was
+stirred. To the resulting mixture, silver(I) ﬂuoride (3.82 g, 2 equiv)
+was added and heated at 60 °C for 12 h. Then, the mixture was cooled
+to room temperature and passed through a Celite pad, which was
+successively washed with chloroform. The ﬁltrate was washed with
+water, and the combined organic layer was dried over anhydrous
+MgSO4and concentrated under reduced pressure. The crude residue
+was puri ﬁed by column chromatography using hexane as the eluent.
+Recrystallization of the crude product using dichloromethane and
+methanol gave 3.9 g of compound 2(78% yield) as a yellow solid.1H
+NMR (400 MHz, CDCl 3,ppm) δ: 6.79 (s, 2H), 2.52 (t, 4H, J= 7.8
+Hz), 1.56 (m, 4H, J= 7.3 Hz), 1.34 −1.28 (m, 36H), 0.89 (t, 6H, J=
+7.0 Hz).13C NMR (100 MHz, CDCl3,ppm) δ: 142.9, 136.1, 124.4,
+107.8, 31.9, 29.7, 29.6, 29.5, 29.4, 29.3, 29.2, 22.7, 14.1.
+2,3,5-Tribromo-4-dodecylthiophene ( 3).Bromine (5.12 mL, 100
+mol) was added dropwise over a period of 1.5 h to a solution of 3-dodecylthiophene (8 g, 31.68 mmol) in anhydrous chloroform (50Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.5b03256
+Chem. Mater. 2015, 27, 6858 −68686865
+
+mL) in the presence of a catalytic amount of Fe powder. The reaction
+mixture was stirred for 2 h. After careful addition of water (50 mL),
+the mixture was slowly neutralized by an aqueous solution of 2 M
+NaOH (40 mL). The aqueous phase was extracted with dichloro-
+methane (2 ×50 mL). The organic layer was collected and washed
+with a saturated aqueous solution of Na2S2O3, dried over MgSO4, and
+concentrated under reduced pressure. The crude residue was puri ﬁed
+by column chromatography using hexane as the eluent to a ﬀord 13.8 g
+of compound 3 (89% yield) as an orange oil.1H NMR (400 MHz,
+CDCl3,ppm) δ: 2.68 (t, 2H, J= 7.8 Hz), 1.58 (m, 2H, J= 7.5 Hz),
+1.36−1.30 (m, 18H), 0.91 (t, 3H, J= 7.0 Hz).13C NMR (100 MHz,
+CDCl 3,ppm) δ: 141.7, 118.2, 109.1, 108.8, 31.9, 29.8, 29.7, 29.6, 29.5,
+29.4, 29.3, 29.2, 22.7, 14.1.
+3-Bromo-4-dodecylthiophene ( 4).n-BuLi (2.5 M in hexane, 21.3
+mL, 53.25 mmol) was slowly added over a period of 2 h to a solution
+of 2,3,5-tribromo-4-dodecyl thiophene (13 g, 26.57 mmol) in
+anhydrous Et2O (100 mL) cooled to −5°C. After 20 min of
+additional stirring at −5°C, the reaction mixture was carefully
+hydrolyzed at −5°C with vigorous stirring by the addition of an
+aqueous solution of 4 M HCl (20 mL). The mixture was diluted with
+Et2O (50 mL) and slowly warmed to room temperature. The aqueous
+phase was separated and extracted with Et2O( 2 ×50 mL). The
+organic phase was separated and washed with water (2 ×150 mL),
+dried over MgSO4, and evaporated. The oily residue was puri ﬁed by
+column chromatography on silica gel using hexane as the eluent to
+aﬀord 8.1 g of compound 4 (92% yield) as a slightly yellow oil.1H
+NMR (400 MHz, CDCl3,ppm) δ: 7.24 (d, 1H, J= 3.5 Hz), 6.98 (d,
+1H, J= 3.4 Hz), 2.60 (t, 2H, J= 7.5 Hz), 1.58 (m, 2H, J= 7.5 Hz),
+1.36−1.31 (m, 18 H), 0.91 (t, 3H, J= 7.02 Hz).13C NMR (100 MHz,
+CDCl3,ppm) δ: 128.3, 122.6, 120.5, 112.7, 31.9, 29.9, 29.7, 29.4, 29.3,
+29.2, 22.7, 14.1.
+4-Dodecyl-3-cyanothiophene ( 5).A mixture of 3-bromo-4-
+dodecylthiophene (8 g, 24.1 mmol) and CuCN (2.5 g, 27.9 mmol)
+in anhydrous DMF (50 mL) was re ﬂuxed for 38 h. The reaction
+mixture was cooled to 60 °C before a solution of FeCl 3(7.8 g, 48.3
+mmol) in an aqueous solution of 8 M HCl (40 mL) was added. Themixture was then cooled to room temperature and extracted with
+dichloromethane. The organic layer was washed with water, dried over
+MgSO
+4, and evaporated under reduced pressure. The oily residue was
+puriﬁed by column chromatography on silica gel using dichloro-
+methane and hexane (1:4) to a ﬀord 6.4 g of compound 5 (95% yield)
+as an orange oil.1H NMR (400 MHz, CDCl3,ppm) δ: 7.86 (d, 1H, J=
+3.3 Hz), 7.01 (d, 1H, J= 3.2 Hz), 2.75 (t, 2H, J= 7.7 Hz), 1.63 (m,
+2H), 1.41 −1.31 (m, 18 H), 0.90 (t, 3H, J= 7.01 Hz).13C NMR (100
+MHz, CDCl3,ppm) δ: 145.5, 134.4, 122.8, 116.1, 112.9, 31.8, 29.7,
+29.4, 29.2, 29.1, 29.0, 22.6, 14.1.
+5,5′-Dibromo-4,4 ′-didodecyl-3,3 ′-dicyano-2,2 ′-bithiophene ( 6).
+To a dry chloroform solution (25 mL) containing 4-dodecyl-3-
+cyanothiophene (1 g, 3.61 mmol), a catalytic amount of Fe powder
+was added. Bromine (0.63 g, 3.97 mmol) was added slowly and thenstirred for 12 h at room temperature. The organic phase was separated
+and extracted with chloroform (2 ×20 mL). The combined extracts
+were dried over anhydrous MgSO
+4andﬁltered, and the solvent was
+distilled under reduced pressure. The crude product was used in the
+next step without further puri ﬁcation. The mixture of a bis-
+(benzonitrile)palladium(II) chloride (0.03 g, 0.08 mmol), 20 mL of
+DMSO, and 5-bromo-4-dodecylthiophene-3-carbonitrile (1 g, 2.80
+mmol) was stirred. To the resulting mixture, silver(I) ﬂuoride (0.70 g,
+2 equiv) was added and heated at 60 °C for 12 h. Then, the mixture
+was cooled to room temperature and passed through a Celite pad,
+which was successively washed with chloroform. The ﬁltrate was
+washed with water, and the aqueous layer was extracted with
+chloroform (3 ×50 mL). The combined organic layer was dried
+over MgSO4and concentrated under reduced pressure to give a crude
+solid. The crude solid was puri ﬁed by column chromatography on
+silica gel using dichloromethane and hexane (1:2) as the eluent.Recrystallization of the product using dichloromethane and methanol
+gave 0.4 g of compound 6(40% yield) as a yellow solid.
+1H NMR (400
+MHz, CDCl3,ppm) δ: 2.36 (t, 4H, J= 7.4 Hz), 1.68 −1.63 (m, 4H),
+1.32−1.27 (m, 36H), 0.90 (t, 6H, J= 6.8 Hz).13C NMR (100 MHz,CDCl3,ppm) δ: 144.8, 140.3, 113.6, 112.8, 110.8, 31.9, 29.6, 29.4,
+29.3, 29.2, 29.1, 22.7, 14.1. Elemental analysis: calcd. forC
+34H50Br2N2S2, C, 57.46; H, 7.09; N, 3.94; S 9.02. Found: C, 57.54;
+H, 7.03; N, 3.86; S, 9.08%.
+4-Dodecyloxy-3-cyano-2,5-dihydrothiophene ( 7).To a solution of
+3-cyano-4-oxotetrahydrothiophene (2 g, 15.73 mmol) in 15 mL of
+DMF, Cs2CO3(6.14 g, 1.2 equiv) and dodecyl methanesulfonate (5 g,
+1.2 equiv) were added. The solution was irradiated in a CEM
+microwave oven ( T=8 0°C) for 10 min. After the completion of the
+reaction, the mixture was poured into water and extracted with
+dichloromethane (3 ×50 mL). The combined organic layer was
+washed several times with water and dried with MgSO4. After
+evaporation of the solvent, the residue was puri ﬁed through column
+chromatography using hexane and ethyl acetate (10:1) as the eluent to
+aﬀord 3.4 g of compound 7(73% yield) as a pale yellow oily liquid.1H
+NMR (400 MHz, CDCl 3,ppm) δ: 4.30 (t, 2H, J= 6.4 Hz), 3.76 (s,
+4H), 1.74 −1.67 (m, 2H), 1.29 −1.23 (m, 18H), 0.86 (t, 3H, J= 6.8
+Hz).13C NMR (100 MHz, CDCl3,ppm) δ: 168.9, 115.7, 80.6, 72.3,
+36.0, 34.1, 31.9, 29.6, 29.5, 29.4, 29.3, 29.2, 25.6, 22.7, 14.1.
+4-Dodecyloxy-3-cyanothiophene ( 8).A solution of 4-dodecyloxy-
+3-cyano-2,5-dihydrothiophene (3 g 10.15 mmol) in dichloromethane
+(50 mL) was stirred at 50 °C, then a solution of DDQ (2.77 g, 1.2
+equiv) in THF (20 mL) was slowly added. After addition, the reaction
+mixture was stirred for 12 h. After the addition of water (100 mL), the
+mixture was extracted with dichloromethane (3 ×50 mL). The
+organic phase was dried over MgSO4and evaporated under reduced
+pressure. The resulting oil was puri ﬁed by column chromatography on
+silica gel using hexane and ethyl acetate (10:1) as the eluent to a ﬀord
+2.5 g of compound 8 (84% yield) as a colorless solid.1H NMR (400
+MHz, CDCl3,ppm) δ: 7.77 (s, 1H, ArH), 6.27 (s, 1H, ArH), 4.0 (t,
+2H, J= 6.6 Hz), 1.86 −1.79 (m, 2H), 1.48 −1.43 (m, 2H), 1.28 (m,
+16H), 0.89 (t, 3H, J= 6.8 Hz).13C NMR (100 MHz, CDCl 3,ppm) δ:
+157.6, 134.1, 113.4, 104.1, 97.9, 71.3, 31.9, 29.6, 29.5, 29.4, 29.3, 28.9,
+25.9, 22.7, 14.1.
+5-Bromo-4-dodecyloxy-3-cyanothiophene ( 9).NBS (1.82 g, 1.2
+equiv) was slowly added to a solution of 4-dodecyloxy-3-
+cyanothiophene (2.5 g, 8.51 mmol) in chloroform (30 mL). The
+reaction mixture was heated at 50 °C for 10 h in the dark. After the
+addition of water (30 mL), the mixture was extracted with
+dichloromethane (3 ×50 mL). The organic phase was dried over
+MgSO4and evaporated under reduced pressure. The resulting oil was
+puriﬁed by column chromatography on silica gel using hexane and
+ethyl acetate (10:1) as the eluent to a ﬀord 2.9 g of compound 9(91%
+yield) as a pale yellow liquid.1H NMR (400 MHz, CDCl3,ppm) δ:
+7.79 (s, 1H, ArH), 4.24 (t, 2H, J= 6.6 Hz), 1.84 −1.77 (m, 2H), 1.53 −
+1.48 (m, 2H), 1.33 −1.28 (m, 16H), 0.90 (t, 3H, J= 6.8 Hz).13C NMR
+(100 MHz, CDCl3,ppm) δ: 154.5, 133.8, 112.9, 106.6, 98.2, 75.0, 31.9,
+29.9, 29.7, 29.6, 29.5, 29.4, 29.3, 25.7, 22.7, 14.1.
+5,5′-Dibromo-4,4 ′-didodecyloxy-3,3 ′-dicyano-2,2 ′-bithiophene
+(10).The mixture of a bis(benzonitrile)palladium(II) chloride (0.06 g,
+0.16 mmol), 30 mL of DMSO, and 5-bromo-4-dodecyloxy-3-
+cyanothiophene (2.9 g, 7.79 mmol) was stirred. To the resulting
+mixture, silver(I) ﬂuoride (2.17 g, 2.2 equiv) was added and heated at
+60°C for 7 h. Then, the mixture was cooled to room temperature and
+passed through a Celite pad, which was successively washed with
+chloroform. The ﬁltrate was washed with water and extracted with
+chloroform (3 ×50 mL). The combined organic layer was dried over
+MgSO4and concentrated under reduced pressure to give a crude solid.
+The crude solid was puri ﬁed by column chromatography on silica gel
+using dichloromethane and hexane (1:2) as the eluent. Recrystalliza-
+tion of the product using dichloromethane and methanol gave 1.6 g of
+compound 10(55% yield) as a yellow solid.1H NMR (400 MHz,
+CDCl 3,ppm) δ: 4.28 (t, 4H, J= 6.6 Hz), 1.86 −1.79 (m, 4H), 1.55 −
+1.47 (m, 4H), 1.28 (m, 32H), 0.90 (t, 6H, J= 6.8 Hz).13C NMR (100
+MHz, CDCl3,ppm) δ: 155.4, 138.2, 112.3, 105.2, 100.3, 75.5, 31.9,
+29.9, 29.7, 29.6, 29.5, 29.4, 29.3, 25.6, 22.7, 14.1. Elemental analysis:
+calcd. for C34H50Br2N2O2S2, C, 54.98; H, 6.79; N, 3.77; S 8.63. Found:
+C, 54.88; H, 6.69; N, 3.78; S, 8.78%.
+Polymer Synthesis. PBDT-BT. Compound 2(0.26 g, 0.39 mmol),
+the BDT monomer (0.30 g, 0.39 mmol), and Pd(PPh 3)4(9 mg) wereChemistry of Materials Article
+DOI: 10.1021/acs.chemmater.5b03256
+Chem. Mater. 2015, 27, 6858 −68686866
+
+dissolved in a mixture of toluene (13 mL) and DMF (1 mL). The
+reaction ﬂask was purged with nitrogen for 1 h. The solution was
+reﬂuxed for 3 days at 120 °C and then cooled to room temperature.
+The polymer solution was poured into methanol (200 mL). The
+resulting solid was ﬁltered and Soxhlet extracted with methanol,
+acetone, hexane, and chloroform until the wash solution of each
+extraction was colorless. The chloroform fraction was concentrated
+and poured into methanol, ﬁltered, and dried under vacuum to a ﬀord
+0.26 g (72% yield) of red solid.1H NMR (400 MHz, CDCl3),δ
+(ppm): 7.67 −7.07 (m, 4H), 4.31 −4.21 (br, 4H), 2.96 −2.52 (br, 4H),
+1.95−0.84 (br, 76H). GPC (CB, 40 °C):Mn= 14.85 kDa, Mw= 28.63
+kDa, PDI = 1.93. Elemental analysis: calcd. for C58H88O2S4, C, 73.67;
+H, 9.38; S 13.56. Found: C, 73.26; H, 9.24; S, 13.83%.
+PBDT-BTC. Compound 6(0.184 g, 0.26 mmol) and the BDT
+monomer (0.20 g, 0.26 mmol) were used as the monomers. Yield: 0.17
+g (66%).1H NMR (400 MHz, CDCl3),δ(ppm): 7.72 −6.94 (m, 2H),
+4.32−4.16 (br, 4H), 3.14 −2.97 (br, 4H), 1.94 −0.75 (br, 76H). GPC
+(CB, 40 °C):Mn= 11.82 kDa, Mw= 39.83 kDa, PDI = 3.37. Elemental
+analysis: calcd. for C 60H86N2O2S4, C, 72.38; H, 8.71; N, 2.81; S 12.88.
+Found: C, 72.13; H, 8.48; N, 2.61; S, 13.02%.
+PBDT-BTCox. Compound 10(0.25 g, 0.337 mmol) and the BDT
+monomer (0.26 g, 0.337 mmol) were used as the monomers. Yield:
+0.31 g (89%).1H NMR (400 MHz, CDCl3),δ(ppm): 8.70 −6.71 (m,
+2H), 4.68 −3.79 (br, 8H), 1.97 −0.74 (br, 76H). GPC (CB, 40 °C):Mn
+= 37.59 kDa, Mw= 66.73 kDa, PDI = 1.77. Elemental analysis: calcd.
+for C60H86N2O4S4, C, 70.13; H, 8.44; N, 2.73; S 12.48. Found: C,
+70.17; H, 8.24; N, 2.62; S, 12.59%.
+Fabrication and Characterization of the Polymer Solar Cells.
+OPV Fabrication. An ITO patterned glass (15 Ωsq−1) was cleaned by
+sonication with warm acetone and isopropyl alcohol followed by UV-ozone treatment. After ITO cleansing, a 9 nm MoO
+3ﬁlm was formed
+by thermal evaporation of MoO3powder. PC71BM (99.5%, Solenne,
+Inc.) were used as acceptor materials in this study. Thepolymer:PC
+71BM blend solutions were prepared in 1,2-dichloroben-
+zene solution at 70 °C for 1 day. 1,8-Diiodooctane (DIO) was added
+into the solution (1.5 v%) and stirred for 20 min before spin-coating.
+The DIO-added blend solutions were then spin-cast onto the MoO3
+coated ITO glasses and dried for 1 h in a N2environment, giving total
+thickness of 90 −110 nm depending on optimum thicknesses at
+respective conditions. The blend ﬁlms were dried under high vacuum
+(<10−6Torr) for 12 h to completely remove the residual solvent. On
+the tops of these ﬁlms, 6 Å of LiF and 120 nm of Al were formed by
+thermal evaporation at the cathode. The working areas for devices
+were 0.055 cm2.
+Electrical Characterization. The current −voltage ( J−V) character-
+istics were measured using a Keithley 4200 power source under AM1.5 G illumination at an intensity of 100 mW cm
+−2(Oriel 1 kW solar
+simulator) with a PVM 132 reference cell certi ﬁed by NREL. All
+electrical measurements and fabrication processes were performedunder an inert N
+2environment. The external quantum e ﬃciency
+(EQE) was measured using a photomodulation spectroscopy setup
+(Merlin, Oriel) with monochromatic light from a xenon lamp. The
+power density of the monochromatic light was calibrated using a Si
+photodiode certi ﬁed by the National Institute for Standards and
+Technology (NIST).■ASSOCIATED CONTENT
+*SSupporting Information
+The Supporting Information is available free of charge on the
+ACS Publications website at DOI: 10.1021/acs.chemma-
+ter.5b03256 .
+Detailed characterization of polymers (TGA, CV,
+absorption coe ﬃcient, and XRD), SCLC, contact angle,
+and normalized EQE curves ( PDF)
+■AUTHOR INFORMATION
+Corresponding Author
+*E-mail: kwcho@postech.ac.kr .Author Contributions
+†H.G.K., M.K., and J.A.C. contributed equally to this work.
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+This work was supported by a grant (Code No. 2011-0031628)
+from the Center for Advanced Soft Electronics under theGlobal Frontier Research Program of the Ministry of Science,ICT and Future Planning, Korea. We thank the PohangAccelerator Laboratory for providing the synchrotron radiationsources at the 3C and 9A beamlines used in this study.
+■REFERENCES
+(1) Günes, S.; Neugebauer, H.; Sariciftci, N. S. Conjugated Polymer-
+Based Organic Solar Cells. Chem. Rev. 2007 ,107, 1324.
+(2) Thompson, B. C.; Fre ́c h e t ,J .M .J .P o l y m e r −Fullerene
+Composite Solar Cells. Angew. Chem., Int. Ed. 2008 ,47, 58.
+(3) Brabec, C. J.; Sariciftci, N. S.; Hummelen, J. C. Plastic Solar Cells.
+Adv. Funct. Mater. 2001 ,11, 15.
+(4) Park, J. H.; Kim, J. S.; Lee, J. H.; Lee, W. H.; Cho, K. Effect of
+Annealing Solvent Solubility on the Performance of Poly(3-
+hexylthiophene)/Methanofullerene Solar Cells. J. Phys. Chem. C
+2009 ,113, 17579.
+(5) Kim, J.-H.; Park, J. H.; Lee, J. H.; Kim, J. S.; Sim, M.; Shim, C.;
+Cho, K. Bulk Heterojunction Solar Cells Based on Preformed
+Polythiophene Nanowires via Solubility-Induced Crystallization. J.
+Mater. Chem. 2010 ,20, 7398.
+( 6 )Z h o u ,H . ;Y a n g ,L . ;Y o u ,W .R a t i o n a lD e s i g no fH i g h
+Performance Conjugated Polymers for Organic Solar Cells. Macro-
+molecules 2012 ,45, 607.
+(7) Cheng, Y.-J.; Yang, S.-H.; Hsu, C.-S. Synthesis of Conjugated
+Polymers for Organic Solar Cell Applications. Chem. Rev. 2009 ,109,
+5868.
+(8) Coffin, R. C.; Peet, J.; Rogers, J.; Bazan, G. C. Streamlined
+Microwave-Assisted Preparation of Narrow-Bandgap Conjugated
+Polymers for High Performance Bulk Heterojunction Solar Cells.Nat. Chem. 2009 ,1, 657.
+(9) Zhang, Y.; Hau, S. K.; Yip, H.-L.; Sun, Y.; Acton, O.; Jen, A. K.-Y.
+Efficient Polymer Solar Cel ls Based on the Copolymers of
+Benzodithiophene and Thienopyrroledione. Chem. Mater. 2010 ,22,
+2696.
+(10) Zhou, N.; Guo, X.; Ortiz, R. P.; Li, S.; Zhang, S.; Chang, R. P.
+H.; Facchetti, A.; Marks, T. J. Bithiophene Imide and Benzodithio-
+phene Copolymers for Efficient Inverted Polymer Solar Cells. Adv.
+Mater. 2012 ,24, 2242.
+(11) Lee, J.; Jo, S. B.; Kim, M.; Kim, H. G.; Shin, J.; Kim, H.; Cho, K.
+Donor −Acceptor Alternating Copolymer Nanowires for Highly
+Efficient Organic Solar Cells. Adv. Mater. 2014 ,26, 6706.
+(12) Nguyen, T. L.; Choi, H.; Ko, S.-J.; Uddin, M. A.; Walker, B.;
+Yum, S.; Jeong, J.-E.; Yun, M. H.; Shin, T. J.; Hwang, S.; Kim, J. Y.;
+Woo, H. Y. Semi-Crystalline Photovoltaic Polymers with Efficiency
+Exceeding 9% in a ∼300 nm Thick Conventional Single-Cell Device.
+Energy Environ. Sci. 2014 ,7, 3040.
+(13) Ho, C.-C.; Chen, C.-A.; Chang, C.-Y.; Darling, S. B.; Su, W.-F.
+Isoindigo-Based Copolymers for Polymer Solar Cells with Efficiency
+over 7%. J. Mater. Chem. A 2014 ,2, 8026.
+(14) Liu, Y.; Zhao, J.; Li, Z.; Mu, C.; Ma, W.; Hu, H.; Jiang, K.; Lin,
+H.; Ade, H.; Yan, H. Aggregation and Morphology Control Enables
+Multiple Cases of High-Efficiency Polymer Solar Cells. Nat. Commun.
+2014 ,5, 5293.
+(15) Roncali, J. Molecular Engineering of the Band Gap π-
+Conjugated Systems: Facing Technological Applications. Macromol.
+Rapid Commun. 2007 ,28, 1761.
+(16) Chen, H. Y.; Hou, J. H.; Zhang, S. Q.; Liang, Y. Y.; Yang, G. W.;
+Yang, Y.; Yu, L. P.; Wu, Y.; Li, G. Polymer Solar Cells with Enhanced
+Open-Circuit Voltage and Efficiency. Nat. Photonics 2009 ,3, 649.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.5b03256
+Chem. Mater. 2015, 27, 6858 −68686867
+
+(17) He, Z.; Xiao, B.; Liu, F.; Wu, H.; Yang, Y.; Xiao, S.; Wang, C.;
+Russell, T. P.; Cao, Y. Single-Junction Polymer Solar Cells with HighEfficiency and Photovoltage. Nat. Photonics 2015 ,9, 174.
+(18) Chen, J.-D.; Cui, C.; Li, Y.-Q.; Zhou, L.; Ou, Q.-D.; Li, C.; Li,
+Y.; Tang, J.-X. Single-Junction Polymer Solar Cells Exceeding 10%Power Conversion Efficiency. Adv. Mater. 2015 ,27, 1035.
+(19) Zhang, Q. T.; Tour, J. M. Alternating Donor/Acceptor Repeat
+Units in Polythiophenes. Intramolecular Charge Transfer for ReducingBand Gaps in Fully Substituted Conjugated Polymers. J. Am. Chem.
+Soc.1998 ,120, 5355.
+(20) Thompson, B. C.; Kim, Y.-G.; McCarley, T. D.; Reynolds, J. R.
+Soluble Narrow Band Gap and Blue Propylenedioxythiophene-Cyanovinylene Polymers as Multifunctional Materials for Photovoltaicand Electrochromic Applications. J. Am. Chem. Soc. 2006 ,128, 12714.
+(21) Hergue ́, N.; Mallet, C.; Savitha, G.; Allain, M.; Fre ́re, P.; Roncali,
+J. Facile Synthesis of 3-Alkoxy-4-cyanothiophenes as New BuildingBlocks for Donor-Acceptor Conjugated Systems. Org. Lett. 2011 ,13,
+1762.
+(22) Rudenko, A. E.; Khlyabich, P. P.; Thompson, B. C. Random
+Poly(3-hexylthiophene- co-3-cyanothiophene) Copolymers via Direct
+Arylation Polymerization (DArP) for Organic Solar Cells with HighOpen-Circuit Voltage. ACS Macro Lett. 2014 ,3, 387.
+(23) Casey, A.; Han, Y.; Fei, Z.; White, A. J. P.; Anthopoulos, T. D.;
+Heeney, M. Cyano substituted benzothiadiazole: a novel acceptorinducing n-type behaviour in conjugated polymers. J. Mater. Chem. C
+2015 ,3, 265.
+(24) Huo, L.; Zhang, S.; Guo, X.; Xu, F.; Li, Y.; Hou, J. Replacing
+Alkoxy Groups with Alkylthienyl Groups: A Feasible Approach toImprove the Properties of Photovoltaic Polymers. Angew. Chem., Int.
+Ed.2011 ,50, 9697.
+(25) Hou, J.; Park, M.-H.; Zhang, S.; Yao, Y.; Chen, L.-M.; Li, J.-H.;
+Yang, Y. Bandgap and Molecular Energy Level Control of ConjugatedPolymer Photovoltaic Materials Based on Benzo[1,2- b:4,5- b′]-
+dithiophene. Macromolecules 2008 ,41, 6012.
+(26) Blanchard, P.; Verlhac, P.; Michaux, L.; Fre ́re, P.; Roncali, J. Fine
+Tuning of the Electronic Properties of Linear π-Conjugated Oligomers
+by Covalent Bridging. Chem. - Eur. J. 2006 ,12, 1244.
+(27) Lee, H. K. H.; Li, Z.; Constantinou, I.; So, F.; Tsang, S. W.; So,
+S. K. Batch-to-Batch Variation of Polymeric Photovoltaic Materials: itsOrigin and Impacts on Charge Carrier Transport and DevicePerformances. Adv. Energy Mater. 2014 ,4, 1400768.
+(28) Liu, C.; Wang, K.; Hu, X.; Yang, Y.; Hsu, C.-H.; Zhang, W.;
+Xiao, S.; Gong, X.; Cao, Y. Molecular Weight Effect on the Efficiencyof Polymer Solar Cells. ACS Appl. Mater. Interfaces
+2013 ,5, 12163.
+(29) Bartelt, J. A.; Douglas, J. D.; Mateker, W. R.; Labban, A. E.;
+Tassone, C. J.; Toney, M. F.; Fre ́chet, J. M. J.; Beaujuge, P. M.;
+McGehee, M. D. Controlling Solution-Phase Polymer Aggregationwith Molecular Weight and Solvent Additives to Optimize Polymer-Fullerene Bulk Heterojunction Solar Cells. Adv. Energy Mater. 2014 ,4,
+1301733.
+(30) Hwang, H.; Khim, D.; Yun, J.-M.; Jung, E.; Jang, S.-Y.; Jang, Y.
+H.; Noh, Y.-Y.; Kim, D.-Y. Quinoidal Molecules as a New Class ofAmbipolar Semiconductor Originating from Amphoteric RedoxBehavior. Adv. Funct. Mater. 2015 ,25, 1146.
+(31) Kim, H. G.; Kang, B.; Ko, H.; Lee, J.; Shin, J.; Cho, K. Synthetic
+Tailoring of Solid-State Order in Diketopyrrolopyrrole-BasedCopolymers via Intramolecular Noncovalent Interactions. Chem.
+Mater. 2015 ,27, 829.
+(32) Jackson, N. E.; Savoie, B. M.; Kohlstedt, K. L.; de la Cruz, M.
+O.; Schatz, G. C.; Chen, L. X.; Ratner, M. A. ControllingConformations of Conjugated Polymers and Small Molecules: TheRole of Nonbonding Interactions. J. Am. Chem. Soc. 2013 ,135, 10475.
+(33) Baker, J. L.; Jimison, L. H.; Mannsfeld, S.; Volkman, S.; Yin, S.;
+Subramanian, V.; Salleo, A.; Alivisatos, A. P.; Toney, M. F.Quantification of Thin Film Crystallographic Orientation Using X-ray Diffraction with an Area Detector. Langmuir 2010 ,26, 9146.
+(34) Rivnay, J.; Mannsfeld, S. C. B.; Miller, C. E.; Salleo, A.; Toney,
+M. F. Quantitative Determination of Organic Semiconductor Micro-structure from the Molecular to Device Scale. Chem. Rev. 2012 ,112,
+5488.
+(35) Olivier, Y.; Niedzialek, D.; Lemaur, V.; Pisula, W.; Mullen, K.;
+Koldemir, U.; Reynolds, J. R.; Lazzaroni, R.; Cornil, J.; Beljonne, D.
+High-Mobility Hole and Electron Transport Conjugated Polymers:How Structure Defines Function. Adv. Mater. 2014 ,26, 2119.
+(36) Chen, M. S.; Niskala, J. R.; Unruh, D. A.; Chu, C. K.; Lee, O. P.;
+Fréchet, J. M. J. Control of Polymer-Packing Orientation in Thin
+Films through Synthetic Tailoring of Backbone Coplanarity. Chem.
+Mater. 2013 ,25, 4088.
+(37) Kim, K.-H.; Park, S.; Yu, H.; Kang, H.; Song, I.; Oh, J. H.; Kim,
+B. J. Determining Optimal Crystallinity of Diketopyrrolopyrrole-Based
+Terpolymers for Highly Efficient Polymer Solar Cells and Transistors.Chem. Mater. 2014 ,26, 6963.
+(38) Rand, B. P.; Cheyns, D.; Vasseur, K.; Giebink, N. C.; Mothy, S.;
+Yi, Y.; Coropceanu, V.; Beljonne, D.; Cornil, J.; Bredas, J.-L.; Genoe, J.
+The Impact of Molecular Orientation on the Photovoltaic Properties
+of a Phthalocyanine/Fullerene Heterojunction. Adv. Funct. Mater.
+2012 ,22, 2987.
+(39) Tumbleston, J. R.; Collins, B. A.; Yang, L.; Stuart, A. C.; Gann,
+E.; Ma, W.; You, W.; Ade, H. The Influence of Molecular Orientation
+on Organic Bulk Heterojunction Solar Cells. Nat. Photonics 2014 ,8,
+385.
+(40) Jasieniak, J. J.; Seifter, J.; Jo, J.; Mates, T.; Heeger, A. J. A
+Solution-Processed MoO
+xAnode Interlayer for Use within Organic
+Photovoltaic Devices. Adv. Funct. Mater. 2012 ,22, 2594.
+(41) Kroger, M.; Hamwi, S.; Meyer, J.; Riedl, T.; Kowalsky, W.;
+Kahn, A. Role of the Deep-Lying Electronic States of MoO3in the
+Enhancement of Hole-Injection in Organic Thin Films. Appl. Phys.
+Lett. 2009 ,95, 123301.
+(42) Bartesaghi, D.; Perez, I. C.; Kniepert, J.; Roland, S.; Turbiez, M.;
+Neher, D.; Koster, L. J. A. Competition Between Recombination and
+Extraction of Free Charges Determines the Fill Factor of Organic SolarCells. Nat. Commun. 2015 ,6, 7083.
+(43) Proctor, C. M.; Love, J. A.; Nguyen, T.-Q. Mobility Guidelines
+for High Fill Factor Solution-Processed Small Molecule Solar Cells.Adv. Mater. 2014 ,26, 5957.
+(44) Kim, M.; Park, J. H.; Kim, J. H.; Sung, J. H.; Jo, S. B.; Jo, M.-H.;
+Cho, K. Lateral Organic Solar Cells with Self-Assembled Semi-
+conductor Nanowires. Adv. Energy Mater. 2015 ,5, 1401317.
+(45) Li, W.; Albrecht, S.; Yang, L.; Roland, S.; Tumbleston, J. R.;
+McAfee, T.; Yan, L.; Kelly, M. A.; Ade, H.; Neher, D.; You, W.
+Mobility-Controlled Performance of Thick Solar Cells Based on
+Fluorinated Copolymers. J. Am. Chem. Soc. 2014 ,136, 15566.
+(46) Lampert, M. A. et al. Current Injection in Solids ; Academic Press:
+New York, 1970.
+(47) Mihailetchi, V. D.; Koster, L. J. A.; Blom, P. W. M.; Melzer, C.;
+Boer, B.; Duren, J. K. J.; Janssen, R. A. J. Compositional Dependence
+of the Performance of Poly(p-phenylene vinylene): Methanofullerene
+Bulk-Heterojunction Solar Cells. Adv. Funct. Mater. 2005 ,15, 795.
+(48) Sim, M.; Shin, J.; Shim, C.; Kim, M.; Jo, S. B.; Kim, J. H.; Cho,
+K. Dependence of Exciton Diffusion Length on Crystalline Order in
+Conjugated Polymers. J. Phys. Chem. C 2014 ,118, 760.
+(49) Markov, D. E.; Amsterdam, E.; Blom, P. W. M.; Sieval, A. B.;
+Hummelen, J. C. Accurate Measurement of the Exciton Diffusion
+Length in a Conjugated Polymer Using a Heterostructure with a Side-
+Chain Cross-Linked Fullerene Layer. J. Phys. Chem. A 2005 ,109, 5266.
+(50) Kim, J. S.; Lee, Y.; Lee, J. H.; Park, J. H.; Kim, J. K.; Cho, K.
+High-Efficiency Organic Solar Cells Based on End-Functional-Group-Modified Poly(3-hexylthiophene). Adv. Mater. 2010 ,22, 1355.Chemistry of Materials Article
+DOI: 10.1021/acs.chemmater.5b03256
+Chem. Mater. 2015, 27, 6858 −68686868
+

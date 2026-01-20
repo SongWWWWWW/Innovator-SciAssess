@@ -1,0 +1,366 @@
+ARTICLE
+Received 13 Feb 2014 |Accepted 30 Apr 2014 |Published 30 May 2014
+High-efﬁciency organic light-emitting
+diodes with ﬂuorescent emitters
+Hajime Nakanotani1,2, T akahiro Higuchi1, T aro Furukawa1, Kensuke Masui1,3, Kei Morimoto1,
+Masaki Numata1, Hiroyuki Tanaka1, Yuta Sagara1, T akuma Yasuda1,4& Chihaya Adachi1,2,4
+Fluorescence-based organic light-emitting diodes have continued to attract interest because
+of their long operational lifetimes, high colour purity of electroluminescence and potential tobe manufactured at low cost in next-generation full-colour display and lighting applications. Inﬂuorescent molecules, however, the exciton production efﬁciency is limited to 25% due to thedeactivation of triplet excitons. Here we report ﬂuorescence-based organic light-emittingdiodes that realize external quantum efﬁciencies as high as 13.4–18% for blue, green, yellowand red emission, indicating that the exciton production efﬁciency reached nearly 100%.
+The high performance is enabled by utilization of thermally activated delayed ﬂuorescence
+molecules as assistant dopants that permit efﬁcient transfer of all electrically generatedsinglet and triplet excitons from the assistant dopants to the ﬂuorescent emitters.Organic light-emitting diodes employing this exciton harvesting process provide freedom forthe selection of emitters from a wide variety of conventional ﬂuorescent molecules.DOI: 10.1038/ncomms5016
+1Center for Organic Photonics and Electronics Research (OPERA), Kyushu University, 744 Motooka, Nishi, Fukuoka 819-0395, Japan.2Innovative Organic
+Device Laboratory, Institute of Systems, Information Technologies and Nanotechnologies (ISIT), 744 Motooka, Nishi, Fukuoka 819-0395, Japan.3Advanced
+Research Laboratories, Fujiﬁlm Co., 577 Ushijima, Kaisei, Ashigarakami, Kanagawa 258-8577, Japan.4International Institute for Carbon Neutral Energy
+Research (WPI-I2CNER), Kyushu University, 744 Motooka, Nishi, Fukuoka 819-0395, Japan. Correspondence and requests for materials should be addre ssed
+to C.A. (email: adachi@cstf.kyushu-u.ac.jp).
+NATURE COMMUNICATIONS | 5:4016 | DOI: 10.1038/ncomms5016 | www.nature.com/naturecommunications 1
+&2014 Macmillan Publishers Limited. All rights reserved.
+Spin statistics states that one singlet exciton is generated for
+every three triplet excitons after the recombination of
+holes and electrons in organic semiconductor materials1.
+Light emission can be extracted through ﬂuorescence orphosphorescence by the decay of these excitons from a singlet
+(S
+1) or triplet (T 1) excited state to a ground state. By utilizing
+efﬁcient radiative decay of electrically generated excitons, organic
+light-emitting diodes (OLEDs) are attracting intense attention for
+use as advanced displays and lighting sources.
+The external electroluminescence (EL) quantum efﬁciency
+(ZEQE) of OLEDs is a key parameter and is described by the well-
+known equation
+ZEQE¼Zint/C2Zout¼ðg/C2Zg/C2FPLÞ/C2Zout ð1Þ
+where Zintis the internal EL quantum efﬁciency and Zoutis the
+light-out-coupling efﬁciency. According to equation (1), Zintis
+limited by the following three factors: (i) charge balance of
+injected holes and electrons ( g), (ii) efﬁciency of radiative exciton
+production ( Zg) and (iii) photoluminescence (PL) quantum yield
+of the emitter molecules ( FPL). The ideal gcan be achieved by
+circumspect design of OLED structures with the appropriate
+selection of charge transport layers, host–guest system, and
+anode and cathode materials. In addition, based on a proper
+molecular design for light emission, FPLof nearly 100% has been
+demonstrated in a wide variety of ﬂuorescent and phosphorescent
+materials. However, Zgcan severely limit Zintif the 75% of
+electrically generated excitons formed in triplet states are not
+harvested.
+Several routes have been proposed to obtain a high Zintthrough
+the efﬁcient harvesting of triplet excitons in OLEDs. While the
+very ﬁrst trials of ketone derivatives showing intense phosphor-
+escence at low temperature opened a new method for triplet
+harvesting, the ZEQEwas limited to a low value2. Rare metal
+complexes containing Eu and Tb established intramolecular
+cascade energy transfer as another route to harvest triplet excitons
+but did not show promising ZEQE3–5. Later, a successful strategy
+was realized using room temperature phosphorescent emitters
+such as platinum and iridium complexes. In this case, according
+to the mixing of the spin orbitals of S 1and T 1states due to the
+presence of a heavy atom, the radiative decay rate from a T 1state
+to a ground state is signiﬁcantly accelerated, resulting in the
+radiative decay of nearly 100% of triplet excitons6–10. In addition,
+the utilization of phosphorescence emitters as a triplet sensitizer
+has been proposed11,12. Using this process, triplet harvesting
+realized by energy transfer from the T 1state of a phosphorescent
+emitter such as an iridium 2-phenylpyridine complex to the S 1
+state of a ﬂuorescent emitter via dipole–dipole coupling (that is,Fo¨rster energy transfer, FRET) resulted in an Z
+intofB45%
+(ref. 12). However, the rather limited Zintis due to the presence of
+the competitive deactivation process of triplet–triplet energy
+transfer.
+Although OLEDs based on ﬂuorescent molecules, which are
+composed of simple aromatic compounds, have continued to
+attract interest because of their longer operational lifetimes in
+blue OLEDs, higher colour purity (narrow spectral width) EL and
+broader freedom of molecular design compared with phosphor-
+escence-based OLEDs13–15, the Zintof traditional ﬂuorescence-
+based OLEDs is limited to less than 25% even in the ideal case.
+Therefore, the enhancement of Zintin OLEDs using conventional
+ﬂuorescence-based emitters is still obviously a major concern for
+the development of future OLEDs.
+To achieve this, singlet exciton generation via a triplet–triplet
+annihilation (TTA) process is one possible route16,17. However,
+the theoretical upper limit of the singlet exciton production ratio
+when the TTA process is included is still less than 62.5%,
+corresponding to an ZEQEof 12.5% in the ideal case18. Recently,we demonstrated an alternative route for increasing Zintby using
+a thermally activated delayed ﬂuorescence (TADF) process19–23.
+In the TADF process, light emission can be extracted as
+delayed ﬂuorescence after intersystem crossing (ISC) from theT
+1to the S 1states in TADF emitters, resulting in efﬁcient
+radiative decay from the S 1state. In fact, after comprehensive
+development of TADF materials, an Zintof nearly 100% was
+realized in green OLEDs21.
+In addition to the use of the TADF process for emitters in
+OLEDs, we propose a promising route for triplet harvesting by
+applying TADF molecules as an assistant dopant in OLEDs.
+Thus, the OLED is composed of a double-dopant system—that is,
+a wide-energy-gap host, a TADF-assistant dopant and a
+ﬂuorescent emitter dopant—that leads to Zg¼100%. In this
+system, triplet excitons created on an assistant TADF molecule
+(TA
+1) by electrical excitation are upconverted to the S 1state of the
+TADF molecule (SA
+1), and all SA1excitons are transferred to the S 1
+state of a ﬂuorescent emitter molecule (SE1) via a FRET process,
+which results in efﬁcient radiative decay from SE
+1of the
+ﬂuorescent emitter.
+On the basis of this cascade energy transfer, we demonstrate
+highly efﬁcient OLEDs with ZEQEas high as 13.5, 15.8, 18 and
+17.5% for blue, green, yellow and red colours, respectively. We
+use the TADF molecules 10-phenyl-10H, 100H-spiro[acridine-9,
+90-anthracen]-100-one (ACRSA)23, 3-(9,9-dimethylacridin-10
+(9H)-yl)-9H-xanthen-9-one (ACRXTN), 2-phenoxazine-4,
+6-diphenyl-1,3,5-triazine (PXZ-TRX)20and 2,4,6-tri(4-(10H-
+phenoxazin-10H-yl)phenyl)-1,3,5-triazine (tri-PXZ-TRZ)22as
+assistant dopants and 2,5,8,11-tetra-tert-butylperylene (TBPe),
+9,10-Bis[N,N-di-(p-tolyl)-amino]anthracene (TTPA), 2,8-di-
+tert-butyl-5,11-bis(4-tert-butylphenyl)-6,12-diphenyltetracene
+(TBRb) and tetraphenyldibenzoperiﬂanthene (DBP) as ﬂuo-
+rescent emitter dopants (Fig. 1a). These ﬂuorescent molecules
+have been widely used as conventional ﬂuorescent emitters in
+OLEDs and are commercially available24–27. As host materials,
+we use bis-(2-(diphenylphosphino)phenyl)ether oxide (DPEPO),
+1,3-Bis(N-carbazolyl)benzene (mCP), 3,3-di(9H-carbazol-9-yl)biphenyl (mCBP) and 4,4
+0-bis(9-carbazolyl)-1,10-biphenyl
+(CBP) for the blue, green, yellow and red OLEDs, respectively.
+In this double-dopant system, the assistant dopant does not itself
+emit light but passes all of the electrically generated excitons to
+ﬂuorescent emitter molecules for radiative decay.
+Results
+Energy transfer process . Figure 1a shows an energy transfer
+diagram for the emitter layers (EMLs) in our cascade-type EL
+devices. The emitter and assistant dopant molecule combinations
+and concentrations studied as EMLs here are listed in Table 1.
+In the case of an EML without any assistant dopant, the injected
+carriers are transported on the host molecules, and the carriers
+are eventually trapped on an emitter dopant due to its shallower
+highest occupied molecular orbital and deeper lowest unoccupied
+molecular orbital compared with those of the host material. This
+results in direct carrier recombination dominantly on the emitter
+dopants. Therefore, no triplet excitons contribute to the total
+EL efﬁciency.
+On the other hand, when assistant dopants are doped into
+these EMLs, exciton formation mainly on the assistant molecules
+is desired. Here to reduce the effect of direct carrier trapping on
+the emitter molecules in the EMLs, the doping concentration of
+the emitter dopants was held at 1 wt%. Conversely, assistant
+dopants were doped into the EMLs in doping concentrations
+ranging between 15 and 50 wt%, which ensures that the assistant
+dopants act as the main carrier recombination centres in the
+EMLs. Thus, after both singlet (SA
+1) and triplet (TA
+1) excitonARTICLE NATURE COMMUNICATIONS | DOI: 10.1038/ncomms5016
+2 NATURE COMMUNICATIONS | 5:4016 | DOI: 10.1038/ncomms5016 | www.nature.com/naturecommunications
+&2014 Macmillan Publishers Limited. All rights reserved.
+formation on the assistant dopants, the formed triplet excitons
+are upconverted to the SA
+1state through ISC because of the rather
+small energy gap between the SA
+1and TA
+1levels ( DEST), as
+summarized in Table 1. Then, according to the spectral overlap
+between the absorption spectra of the emitter molecules and the
+PL spectra of the assistant dopants (Fig. 1b–e), the SA
+1exciton
+energies are resonantly transferred to the SE
+1states of emitter
+molecules based on a FRET process. Finally, light can be emitted
+as delayed ﬂuorescence from the SE
+1state of the emitter molecules.
+If conventional ﬂuorescence molecules were used as the assistant
+dopant, triplet excitons would non-radiatively decay from TA
+1to
+the ground state and would not contribute to light emissionbecause of the large DESTof conventional ﬂuorescence molecules
+as shown in Fig. 1a. Thus, the created triplet excitons would not
+contribute to the energy transfer processes if the assistant dopant
+is a conventional ﬂuorescence material.
+The proposed inﬂuence of concentration on carrier trapping
+and recombination is well supported by the dependence of ZEQE
+on the concentration of the assistant dopant as shown in
+Supplementary Figs 1–3 and Supplementary Note 1. Here we
+observed the best ZEQE-luminance ( L) characteristics with the
+assistant dopant concentration of 15%. In the case of assistant
+dopant concentrations less than 15%, carrier recombination may
+not perfectly occur on the assistant dopants, while Dexter energyISCFRET
+S1T1h+e–
+25% 75%
+Host Assistant dopantDBPT1S1Exciton formation a
+TBPe TTPA TBRb
+b c
+deTBPe
+400 500 600 700
+Wavelength (nm)800
+400 500 600 700
+Wavelen gth (nm)800400 500 600 700
+Wavelength (nm)800ACRSA
+TTPAACRXTN
+TBRbPXZ-TRZ
+DBPtri-PXZ-
+TRZACRSAEmission intensity
+and absorbance (a.u.)Emission intensity
+and absorbance (a.u.)
+Emission intensity
+and absorbance (a.u.)
+400 500 600 700
+Wavelen gth (nm)800Emission intensity
+and absorbance (a.u.)ACRXTN PXZ-TRZTri-PXZ-
+TRZAssistant dopantH
+H
+A
+A
+S1E S1E S1E
+S1E
+ON
+NNN
+ON
+NNNN
+NO
+OO N
+ON
+O
+Figure 1 | Energy transfer mechanism. (a) Schematic illustration of proposed energy transfer mechanism in the emitter dopant:assistant dopant:host
+matrix under electrical excitation and chemical structures of the assistant dopants used in this study. ( b–e) Fluorescence spectra of assistant dopant:host
+co-deposited ﬁlm (upper), and absorption (dashed line) and ﬂuorescence (solid line) spectra of emitter dopant in solution (10/C05mol l/C01in CH 2Cl2)
+(bottom). Rather large Fo ¨rster transfer radii of B2.2,B7.3,B6.9 andB10 nm were estimated for blue, green, yellow and red EML matrices based on
+the spectral overlap between the absorption spectrum of the acceptor and the PL spectrum of the donor, suggesting that efﬁcient FRET is possible.NATURE COMMUNICATIONS | DOI: 10.1038/ncomms5016 ARTICLE
+NATURE COMMUNICATIONS | 5:4016 | DOI: 10.1038/ncomms5016 | www.nature.com/naturecommunications 3
+&2014 Macmillan Publishers Limited. All rights reserved.
+transfer from the assistant dopants to the triplet level of a
+ﬂuorescent emitter (TE
+1) or concentration quenching of the
+assistant dopants may happen in the case of the concentrations
+over 15%. The optimum concentration would change for different
+combinations of host and guest molecules having different carrier
+transport and photophysical characteristics. We note that the host
+layers have both higher singlet (SH
+1) and triplet (TH
+1) energy levels
+than those of the assistant molecules, SA
+1and TA
+1. Therefore, back
+energy transfer from the SA
+1state of the assistant dopants to the
+SH
+1state of the host layers is inhibited. In addition, dispersing the
+assistant dopants in a host matrix can additionally prevent direct
+energy transfer from TA
+1to TE1—that is, minimize a Dexter energy
+transfer process that would result in losses11.
+OLED characteristics . On the basis of the optimized conﬁgura-
+tion of EMLs for blue, green, yellow and red EL, full-colour
+OLEDs were fabricated to demonstrate the impact of this triplet
+harvesting process on OLED performance. The ZEQE-Lcurves of
+the four OLEDs are shown in Fig. 2a–d, and Table 2 summarizes
+their device performance. Although the OLEDs without assistant
+dopants, which use only conventional single doping by ﬂuor-
+escent dopants, show low device performance as shown by the
+open circles ( ZEQEo5%), remarkably high ZEQEof 13.4, 15.8, 18
+and 17.5% for blue, green, yellow and red EL were achieved by
+including the assistant dopants. In addition, the magnitudes of
+the slopes of the ZEQE-Lcurves of the double-dopant systems
+are much lower than those of the corresponding single-dopant
+systems at similar luminance, indicating that the efﬁciency roll-
+off characteristics are well suppressed in the double-dopant
+system. The reduced roll-off is probably because of the expansion
+of the carrier recombination site or the reduction of the inter-
+action between excitons and polarons (that is, exciton–polaron
+annihilation) as a result of rapid energy transfer from the carrier
+recombination centre (TADF assistant dopants) to the emission
+centre (ﬂuorescent emitter dopants).
+The EL spectra of the OLEDs are presented in Fig. 2e,
+Supplementary Fig. 4 and Supplementary Note 2. These OLEDs
+emit a full range of visible colours from blue (462 nm) to red
+(610 nm). Although a weak emission originating from the
+assistant dopant is observed in the red OLED, other OLEDs
+showed pure emission originating from the emitter dopants that
+is in good accordance with the PL spectrum of the emitter
+dopants in solution. Here FPLof 80±2, 81±2, 90±2 and
+88±2% were obtained for the blue, green, yellow and red emitter
+dopants when doped with assistant dopants in ﬁlms (Table 1).
+Thus, we can estimate Zgof 55–84%, 65–97%, 66–100% and66–99%, respectively, assuming a charge carrier balance factor of
+1 and a light-out-coupling efﬁciency of 20–30% (refs 28,29).
+These results clearly indicate that the devices overcame the
+theoretical limit of 25% for the singlet exciton production
+efﬁciency that is assumed for ﬂuorescence-based OLEDs and even
+that of 62.5% in the case of TTA18.
+Transient EL analysis . In order to conﬁrm the contribution of
+singlet exciton generation via energy transfer from the assistant
+dopants to the emitter dopants after harvesting triplet excitons on
+the assistant dopants under electrical excitation, transient EL wasmeasured with an electrical excitation pulse width of 1 msa t
+300 K. Figure 3a shows the streak image and the transient EL
+decay curve obtained from the red OLED with an EML of 1
+wt% DBP and 15 wt% tri-PXZ-TRZ in a CBP host matrix.
+After turning off the electrical pulse excitation, a clear delayed
+component with emission bands centred at 610 nm was observed.
+In addition, the emission spectrum of the delayed ﬂuorescence is
+consistent with that of the prompt component, which
+is consistent with the described mechanism of triplet to singlet
+exciton upconversion in tri-PXZ-TRZ followed by successive
+resonant singlet energy transfer to the S
+E
+1states of DBP
+emitters.
+Here we describe the exciton formation process in the double-
+dopant system under either optical or electrical excitation. In the
+case of optical excitation, singlet excitons are mainly generated in
+the SH
+1state of a CBP host molecule by photoabsorption, and
+nearly all of the singlets are then resonantly transferred to the SA
+1
+state of tri-PXZ-TRZ molecules because of the large concentra-
+tion of the assistant dopants. In addition, a number of singlet
+excitons in tri-PXZ-TRZ would also be formed by direct
+absorption. Next, a fraction of the singlet excitons is transferred
+into the SE
+1state of DBP through a FRET process, producing the
+prompt ﬂuorescence decay of DBP. Simultaneously, singlet
+excitons on tri-PXZ-TRZ also decay to the TA
+1state internally
+through ICS and are successively upconverted into the SA
+1state
+again by thermal conversion, followed by energy transfer via
+FRET to the SE
+1state of DBP that produces the delayed emission.
+Here we can ignore the direct formation of excitons on DBP
+because of the dilute concentration of 1 wt%. Under electrical
+excitation, on the other hand, since the singlet and triplet excitons
+are directly created on the SA
+1and TA
+1states of the tri-PXZ-TRZ
+molecules based on the exciton branching ratio of 25–75%,
+respectively, the contribution of the delayed ﬂuorescence in
+the total emission is signiﬁcantly larger compared with that
+of the optical excitation, as shown in Fig. 3b.Table 1 | Components of the emitter layers of the four colour OLEDs.
+EL colour Host Assistant
+dopantAssistant dopant
+concentration (wt%)DEST
+(eV)Emitter
+dopantEmitter dopant
+concentration (wt%)UPL(%)
+(SH
+1,TH
+1)*(eV) (SA
+1,TA
+1)*(eV) SE
+1*(eV)
+Blue DPEPO
+(3.50, 3.00)ACRSA
+(2.55, 2.52)15 0.03 TBPe
+(2.69)18 0 ±2
+Green mCP
+(3.40, 2.90)ACRXTN
+(2.53, 2.47)50 0.06 TTPA
+(2.34)18 1 ±2
+Yellow mCBP
+(3.37, 2.90)PXZ-TRZ
+(2.30, 2.23)25 0.07 TBRb
+(2.18)19 0 ±2
+Red CBP
+(3.36, 2.55)tri-PXZ-TRZ
+(2.27, 2,16)15 0.11 DBP
+(2.03)18 8 ±2
+ACRSA, 10-phenyl-10H,100H-spiro[acridine-9,90-anthracen]-100-one; ACRXTN, 3-(9,9-dimethylacridin-10(9H)-yl)-9H-xanthen-9-one; CBP, 4,40-bis(9-carbazolyl)-1,10-biphenyl; DBP,
+tetraphenyldibenzoperiﬂanthene; DPEPO, bis-(2-(diphenylphosphino)phenyl)ether oxide; EL, electroluminescence; mCBP, 3,3-di(9H-carbazol -9-yl)biphenyl; mCP, 1,3-bis(N-carbazolyl)benzene; PXZ-
+TRZ, 2-phenoxazine-4,6-diphenyl-1,3,5-triazine; OLED, organic light-emitting diode; TBPe, 2,5,8,11-tetra-tert-butylperylene; TBRb, 2,8-d i-tert-butyl-5,11-bis(4-tert-butylphenyl)-6,12-diphenyltetracene; tri-
+PXZ-TRZ, tri-PXZ-TRZ, 2,4,6-tri(4-(10H-phenoxazin-10H-yl)phenyl)-1,3,5-triazine; TTPA, 9,10-bis[N,N-di-(p-tolyl)-amino]anthracene.*The S
+1and T 1energies were estimated from the peak wavelengths of ﬂuorescence and phosphorescence emission, respectively.ARTICLE NATURE COMMUNICATIONS | DOI: 10.1038/ncomms5016
+4 NATURE COMMUNICATIONS | 5:4016 | DOI: 10.1038/ncomms5016 | www.nature.com/naturecommunications
+&2014 Macmillan Publishers Limited. All rights reserved.

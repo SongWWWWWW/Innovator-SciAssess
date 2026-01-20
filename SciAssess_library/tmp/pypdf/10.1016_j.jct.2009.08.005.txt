@@ -1,0 +1,661 @@
+Solubility of water in ﬂuorocarbons: Experimental and COSMO-RS prediction results
+Mara G. Freirea, Pedro J. Carvalhoa, Luís M.N.B.F. Santosb, Lígia R. Gomesc, Isabel M. Marruchoa,
+João A.P. Coutinhoa,*
+aCICECO, Departamento de Química, Universidade de Aveiro, 3810-193 Aveiro, Portugal
+bCIQ, Departamento de Química, Faculdade de Ciências da Universidade do Porto, R. Campo Alegre 687, 4169-007 Porto, Portugal
+cREQUIMTE, Departamento de Química, Faculdade de Ciências, Universidade do Porto, Rua do Campo Alegre, P-4169-007 Porto, Portugal
+article info
+Article history:
+Received 27 March 2009Received in revised form 6 August 2009Accepted 11 August 2009Available online 15 August 2009
+Keywords:
+FluorocarbonsWaterSolubilitySolvation
+Thermodynamic functions
+COSMO-RSabstract
+This work aims at providing experimental and theoretical information about the water–perﬂuorocarbon
+molecular interactions. For that purpose, experimental solubility results for water in cyclic and aromaticperﬂuorocarbons (PFCs), over the temperature range between (288.15 and 318.15) K, and at atmospheric
+pressure, were obtained and are presented. From the experimental solubility dependence on tempera-
+ture, the partial molar solution and solvation thermodynamic functions such as Gibbs free energy,enthalpy and entropy were determined and are discussed. The process of dissolution of water in PFCsis shown to be spontaneous for cyclic and aromatic compounds. It is demonstrated that the interactions
+between the non-aromatic PFCs and water are negligible while those between aromatic PFCs and water
+are favourable. The COSMO-RS predictive capability was explored for the description of the water solu-bility in PFCs and others substituted ﬂuorocompounds. The COSMO-RS is shown to be a useful model to
+provide reasonable predictions of the solubility values, as well as to describe their temperature and struc-
+tural modiﬁcations dependence. Moreover, the molar Gibbs free energy and molar enthalpy of solution ofwater are predicted remarkably well by COSMO-RS while the main deviations appear for the prediction of
+the molar entropy of solution.
+/C2112009 Elsevier Ltd. All rights reserved.
+1. Introduction
+Perﬂuorocarbons (PFCs) are synthetic and completely ﬂuori-
+nated halocarbons while ﬂuorocarbons (FCs) are partially ﬂuori-
+nated hydrocarbons. The substitution of hydrogen for ﬂuorine in
+hydrocarbons has a dramatic inﬂuence on the compound’s chemi-
+cal and physical properties [1,2] . The high ionization potential of
+ﬂuorine and relatively low polarizability lead to weak intermolec-ular forces [1,2] . By contrast, the carbon–ﬂuorine bond creates
+strong intramolecular forces [1,2] . As a result, PFCs and FCs present
+unusual and interesting properties, as for example, large solubility
+for gases, exceptional chemical and biological inertness, excellent
+spreading characteristics, low surface tension and refractive index,density higher than water, and high isothermal compressibility [3–
+7]. Due to their intrinsic properties, PFCs and FCs are commonly
+used in the most diverse commercial and industrial applications
+ranging from cleaning solvents, ﬁre suppression agents, heat trans-
+fer ﬂuids, surfactants in supercritical solvents, in uranium enrich-
+ment, and as aerosol solvents [8]. On the other hand, PFCs and
+FCs are also exploited in biomedical purposes as aspirants for drugdelivery, anti-tumour, and diagnostic imaging agents, and particu-larly, as in vivo gas carriers in liquid ventilation or blood substitute
+formulations [9].
+The determination of mutual solubilities between water and
+PFCs or FCs has a particular interest as the solubility determinestheir fate in biological, medical, industrial and environmental
+applications and provides useful information about the cross-con-
+tamination of (water + PFCs/FCs) systems. Furthermore, such solu-
+bility supports the PFC-in-water or reversed emulsion formation
+and preferred aging mechanisms [10,11] and the oxygen solubility
+decrease in PFC-based emulsions when compared to the oxygensolubility of the pure liquid phases [12]. In spite of the importance
+regarding the knowledge of the mutual solubilities between water
+and PFCs/FCs, such solubilities are so small that accurate experi-
+mental measurements are often limited by the experimental tech-
+niques available. So, the development of reliable correlations and
+predictive methods is the most viable way to overcome this lack
+of experimental results.
+Experimental values for phase equilibrium covering PFCs/FCs
+and water systems are particularly scarce in the literature [13–
+17]. Adding to our previous contributions [16,17] , in this work,
+new experimental results for the solubility of water in cyclic and
+aromatic PFCs are presented. Moreover, the experimental solubil-
+ity values for water in saturated PFC-rich phases were obtained
+0021-9614/$ - see front matter /C2112009 Elsevier Ltd. All rights reserved.
+doi:10.1016/j.jct.2009.08.005*Corresponding author. Tel.: +351 234 370200; fax: +351 234 370084.
+E-mail address: jcoutinho@ua.pt (J.A.P. Coutinho).J. Chem. Thermodynamics 42 (2010) 213–219
+Contents lists available at ScienceDirect
+J. Chem. Thermodynamics
+journal homepage: www.elsevier.com/locate/jct
+
+over a large temperature range allowing the determination of the
+thermodynamic functions associated with the water solvation.
+Some approaches to the modelling of ﬂuorocarbon (liquid + li-
+quid) systems can be found in the open literature [18–21]. The
+description of the liquid–liquid phase behaviour of (ﬂuorocar-bon + alkane) [18,19] and (ﬂuoroalcohol + perﬂuoroalkane) [20]
+mixtures was already performed using the soft-SAFT EoS and modi-ﬁed UNIFAC model. Recently, Oliveira et al.[21] applied with success
+the cubic-plus-association equation of state (CPA EoS) to thedescription of binary mixtures of water and several linear, cyclic,
+aromatic, and substituted PFCs. In spite of their interest,
+(water + PFCs/FCs) systems behaviour cannot be simply described
+by molecular modelling due to the extremely strong electrostatic
+and hydrogen-bonding interactions present in water, which in
+(water + organic) mixtures results in the water hydrogen-bondingnetwork reorganization around non-polar surfaces. Thus, COSMO-
+RS, Conductor-like Screening Model for Real Solvents, a method for
+the prediction of thermophysical properties of ﬂuids based on
+unimolecular quantum calculations [22–25] , can be undoubtedly
+applied to predict the solubility of water in PFCs and FCs and itsdependence with temperature. Klamt [26] already showed the high
+potential of COSMO-RS to predict mutual solubilities betweenwater and hydrocarbons. Nevertheless, no reports for PFCs or FCs
+(liquid + liquid) phase equilibrium systems using COSMO-RS were
+previously attempted. Therefore, the performance of this predictive
+method is analyzed here for water solubility in PFCs/FCs showing to
+provide a satisfactory description of the experimental results.
+2. Experimental
+2.1. Materials
+The PFCs studied with respect to their solubility of water were
+the cyclic perﬂuoromethylcyclohexane, C
+7F14, and perﬂuorodecalin
+(mixture of cisand trans isomers), C 10F18, from Apollo Scientiﬁc andfrom Flutec with mass fraction purities of 0.9998 and 0.9988,
+respectively. The aromatics hexaﬂuorobenzene, C 6F6, and octaﬂu-
+orotoluene, C 7F8, were obtained from Fluorochem and Apollo Sci-
+entiﬁc with mass fraction purities of 0.9999 and 0.9990,
+respectively. All the perﬂuorocarbons, with the exception of perﬂu-
+orodecalin, were used as received without any further puriﬁcation.
+The perﬂuorodecalin was puriﬁed by passage through a silica col-
+umn (circa 10 times) according to the suggestions of Gaonkar
+and Newman [27] and Goebel and Lunkenheimer [28]. The purity
+of each compound was analyzed by gas chromatography as previ-
+ously described [17]. The molecular structure of the studied PFCs is
+presented in ﬁgure 1 .
+The water used was double distilled, passed by a reverse osmo-
+sis system and further treated with a Milli-Q plus 185 water puri-ﬁcation apparatus. Hydranal
+/C210– Coulomat AG from Riedel-de Haën
+was used as the analyte in the coulometric Karl–Fischer titration.
+2.2. Procedure
+The solubility of water in the PFC-rich phase was determined
+for the cyclic and aromatic compounds described above over the
+temperature range from (288.15 to 318.15) K with a MetrohmKarl–Fischer (KF) coulometer, model 831. The two phases were
+placed in 22 cm
+3glass vials, vigorously agitated, and allowed to
+reach equilibrium for a minimum of 24 h. This period was the min-imum time period found for equilibration, where a complete sepa-
+ration of the two phases was achieved and no further variations in
+the water mole fraction solubility were observed. The temperature
+was kept constant within ±0.01 K using an air bath. Further details
+can be found elsewhere [17]. Five precise independent PFC-rich
+phase extractions were carried for each compound at every tem-perature, and the respective mole fraction solubility and associated
+standard deviations were determined. The experimental method-
+ology adopted was validated previously [17] with water solubility
+inn-heptane and respective comparison with the literature data.
+F
+F FFFF
+C6F6F
+FF
+FF
+F
+F
+FC7F8F
+F
+F FFFFFFF F
+F
+F
+FF
+FF
+F
+C10F18F
+FF
+FFF
+F
+FFFFFF
+F
+C7F14
+F
+F FF F
+FF
+FF
+F
+F
+FF
+F
+F FFFFFFF F
+F
+F
+FF
+FF
+FF
+FF
+FFF
+F
+FFFFFF
+F
+FIGURE 1. Molecular structure of the studied PFCs: C 7F14(perﬂuoromethylcyclohexane); C 10F18(perﬂuorodecalin); C 6F6(hexaﬂuorobenzene); and C 7F8(octaﬂuorotoluene).214 M.G. Freire et al. / J. Chem. Thermodynamics 42 (2010) 213–219
+3. Thermodynamic functions
+The solvation process and the dependency of the solvation equi-
+libria with temperature, are associated with several variations in
+their thermodynamic functions, namely, the standard molar Gibbs
+free energy of solution, DsolG/C14
+mðTÞ, the standard molar enthalpy of
+solution, DsolH/C14
+mðTÞ, and the standard molar entropy of solution,
+DsolS/C14
+mðTÞ. These thermodynamic functions describing the solvation
+process can be obtained directly or from the temperature depen-
+dence of the experimental solute solubility values. The thermody-
+namic parameters noted above reﬂect the transference of thesolute molecules to a hypothetical dilute ideal solution where
+the mole fraction of the solvent is equal to one (and thus the mole
+fraction of the solute is at inﬁnite dilution), and can be calculated
+according to equations (1) to (3) [29]
+DsolH/C14
+mðTÞ
+RT2¼@lnxi
+@T/C18/C19
+p; ð1Þ
+DsolG/C14
+mðTÞ¼/C0 RTlnðxiÞp; ð2Þ
+DsolS/C14
+mðTÞ¼R@lnxi
+@T/C2Tþlnxi/C18/C19
+p; ð3Þ
+where xiis the mole fraction solubility of the solute i,Ris the ideal
+gas constant, and Tis the temperature at a constant pressure, p.
+The integration of equation (1), assuming that DsolH/C14
+mðTÞover a
+speciﬁc temperature interval is temperature independent leads to
+equation (4), valuable for the correlation of the experimental data,
+lnðxi=x0Þ¼AþB
+T; ð4Þ
+where x0is taken by convention as one unit mole fraction, and Aand
+Bare constants related with DsolH/C14
+mðTÞ;DsolS/C14
+mðTÞ, and the ideal gas
+constant ( R).
+On the other hand, the standard molar enthalpy of solution of
+the solute, DsolH/C14
+mðTÞ, can be split into two contributions: the stan-
+dard molar enthalpy of vaporization of the solute, Dg
+lH/C14
+m, and the
+standard molar enthalpy of solvation, DsvtH/C14mðTÞ,
+DsolH/C14
+mðTÞ¼DsvtH/C14mðTÞþDg
+lH/C14
+m: ð5Þ
+The standard molar Gibbs free energy of solvation, DsvtG/C14
+mðTÞ, can be
+derived for a temperature Tusing the hypothetical reference state
+for water in the gas phase and at the pressure p/C176=1 05Pa,
+DsvtG/C14
+mðTÞ¼DsolG/C14mðTÞþRTlnpðsi;TÞ
+p/C14/C18/C19
+; ð6Þ
+and therefore,
+DsvtS/C14mðTÞ¼DsvtH/C14
+mðTÞ/C0DsvtG/C14
+mðTÞ
+T; ð7Þ
+where p(si,T) is the vapour pressure of the solute iat the tempera-
+ture T.
+Another approach to deﬁne a standard state could be based on
+statistical mechanical methods as proposed by Ben-Naim [30]. The
+changes that occur in the solute neighbourhood during the dissolu-
+tion process due to the transfer of one solute molecule from a ﬁxed
+position in an ideal gas phase into a ﬁxed position in the ﬂuid, at a
+constant temperature, T, and constant pressure, p, with the compo-
+sition of the system unchanged, are represented by the molar localstandard Gibbs free energy,
+DsvtG/C3
+mðTÞ, the molar local standard en-
+thalpy, DsvtH/C3
+mðTÞ, and the molar local standard entropy, DsvtS/C3
+mðTÞ,
+of solvation [30–32] . Moreover, these local thermodynamic func-
+tions can be related to the conventional thermodynamic functions
+described in equations (5) to (7) using the following equations (8)
+to (10) :DsvtG/C3
+mðTÞ¼DsvtG/C14mðTÞ/C0RTlnRT
+p/C14Vj;m/C18/C19
+; ð8Þ
+DsvtH/C3
+mðTÞ¼DsvtH/C14mðTÞ/C0RTðTaj/C01Þ; ð9Þ
+DsvtS/C3
+mðTÞ¼DsvtS/C14mðTÞþRlnRT
+p/C14Vj;m/C18/C19
+/C0RðTaj/C01Þ; ð10Þ
+where Vj,mis the molar volume of the solvent jandajis the isobaric
+thermal expansibility of the solvent derived from experimental
+density data.
+4. The model COSMO-RS
+The COSMO-RS (Conductor-like Screening Model for Real Sol-
+vents) was proposed by Klamt and co-workers [22–26] . It com-
+bines the electrostatic advantages and the computational
+efﬁciency of the quantum chemical dielectric continuum solvation
+model, COSMO, with a statistical thermodynamic approach for lo-
+cal interaction of surfaces, where the local deviations from dielec-
+tric behaviour as well as hydrogen-bonding are considered. The
+standard procedure of COSMO-RS calculations consists essentially
+in two major stages: quantum chemical COSMO calculations for
+the molecular species involved and COSMO-RS statistical thermo-
+dynamic calculations performed within the COSMOtherm program
+[33,34] .
+In the COSMO calculations, the solute molecules are assumed to
+be in a virtual conductor environment, where the solute molecule
+induces a polarization charge density, r, on the interface between
+the molecule and the conductor. In the quantum chemical self-con-sistency algorithm cycle, the solute molecule is converged to its
+energetically optimal state in a conductor with respect to electron
+density. The calculations end up with the self-consistent state of
+the solute in the presence of a virtual conductor that surrounds
+the solute outside the cavity. The polarization density distributionon the surface of each molecule X
+iis converted into a distribution
+function, the r-proﬁle, pX
+i(r), that describes the polarity of each
+surface segment on the overall surface of the molecule. If a mixture
+is considered, the r-proﬁle of a solvent j,pj(r), is the result of add-
+ing the individual pX
+i(r) weighed by their mole fractions, xi, as ex-
+pressed in the following equation:
+pjðrÞ¼X
+i2jxipXiðrÞ: ð11Þ
+For the statistical thermodynamics, it is convenient to account with
+a normalized ensemble. The integral of pX
+iðrÞover the entire r-
+range is the total surface area, AXi,of a compound Xi.Thus the nor-
+malised r-proﬁle, p0jðrÞ, of the overall system is deﬁned as follows:
+p0
+jðrÞ¼pjðrÞ
+Aj¼pjðrÞ
+P
+i2jxiAXi: ð12Þ
+The electrostatic misﬁt energy ( Emisﬁt) and hydrogen-bonding ( EHB)
+are described as functions of the polarization charges of two inter-
+acting segments, randr0orracceptor andrdonor, if the segments are
+located in a hydrogen bond donor or acceptor atom, as described inequations (13) and (14) . On the other hand, the van der Waals en-
+ergy ( E
+vdW) is only dependent on the elements of the atoms in-
+volved (equation (15)):
+Emisfitðr;r0Þ¼aeffa0
+2ðrþr0Þ2; ð13Þ
+EHB¼aeffcHBminð0;minð0;rdonorþrHBÞmaxð0;racceptor /C0rHBÞÞ;
+ð14Þ
+EvdW¼aeffðsvdWþs0
+vdWÞ; ð15Þ
+where a0is the coefﬁcient for electrostatic misﬁt interactions, aeffis
+the effective contact area between two surface segments, cHBis theM.G. Freire et al. / J. Chem. Thermodynamics 42 (2010) 213–219 215
+coefﬁcient for hydrogen bond strength, rHBis the threshold for
+hydrogen-bonding and svdW ands0
+vdWare element-speciﬁc vdWs
+coefﬁcients.
+The solubility of water in PFCs or FCs was studied as a function
+of temperature using the quantum chemical COSMO calculation
+performed in the Turbomole program package [33,34] using the
+BP density functional theory and the Ahlrichs-TZVP (triple- fva-
+lence polarized large basis set) [35–37] . The fully optimized geom-
+etries at the same level of theory for the lower energy conformers
+of the molecules (when several conformers exist) and with the
+parameter ﬁle BP_TZVP_C21_0105 were employed.
+5. Results and discussion
+The solubility of water in the cyclic (C 7F14and C 10F18) and in the
+aromatic (C 6F6and C 7F8) PFCs was measured from T=(288.15 to
+318.15) K at atmospheric pressure. Experimental values for the sol-
+ubility of water in the studied PFCs and the respective standard
+deviations are reported in table 1 and, for a better perspective, pre-
+sented in ﬁgure 2 .
+From the inspection of table 1 , it is noticeable that the water
+solubility in PFCs, expressed in terms of water mole fraction, isstrongly dependent on the temperature and only weakly depen-
+dent on the number of carbons within the same family. Moreover,
+within the same family, the available results suggest an increase of
+water solubility with the rise in the carbon atoms number of the
+PFC. They also point out that the water solubility rises from cyclic
+PFCs to n-perﬂuoroalkanes [17] to aromatic PFCs (considering
+structures of the type C
+7Fn). In addition, a signiﬁcant increase in
+the water solubility, of one order of magnitude, is veriﬁed for the
+aromatic PFC family that can be attributed to the interaction of
+water with the PFC psystem [38] arising from the decrease of
+thepelectron density in the perﬂuorinated aromatic ring.
+In order to determine the associated thermodynamic functions
+of solution of water, equation (4)was used to correlate the temper-
+ature dependence of the solubility data for the systems studied
+(graphically represented in ﬁgure 2 ). The ﬁtted parameters Aand
+B, as well as their standard deviations [39], are reported in table
+2. The conventional standard molar enthalpy, Gibbs free energy
+and entropy of solution and solvation of water were determinedfrom equations (1) to (3) and from equations (5) to (7) , respec-
+tively, and are reported in table 3 . The conventional standard molar
+enthalpies of solvation,
+DsvtH/C14
+mðTÞ, were derived using the reported
+standard molar enthalpy of vaporization of H 2Oa t T=298.15 K of
+43.99 kJ /C1mol/C01[40].
+It has been previously demonstrated that the standard molar
+enthalpies of solution and solvation of water in n-perﬂuoroalkanes
+[17] do not show any dependence on the carbon number. This fact
+is additionally corroborated by the results obtained in this work
+with both aromatic and cyclic PFCs. Moreover, the standard molar
+enthalpies of solution of water in n-perﬂuoroalkanes, (39.3 ± 0.2)
+kJ/C1mol/C01, were veriﬁed to be somewhat higher than in the corre-sponding n-alkanes ((34.9 ± 0.5) kJ /C1mol/C01for n-heptane [17]).
+Nevertheless, a decrease in the standard molar enthalpy of solutionof water in cyclic (31.0 and 33.1) kJ /C1mol
+/C01and aromatic (27.5 and
+28.1) kJ /C1mol/C01PFCs was observed when compared with those of
+water in n-perﬂuoroalkanes (/C25 39.3 kJ /C1mol/C01[17]), the decrease
+being more pronounced for the aromatic family and close to themolar enthalpy of solution of water in the substituted ﬂuoroalk-
+anes ( /C2524.9 kJ /C1mol
+/C01[17]). These low molar enthalpies of solu-
+tion/solvation indicate that the enthalpic energetic balanceinvolved in the dissolution/solvation of water in an aromatic PFC
+is favourable, when compared with the cyclic PFC or with the n-
+perﬂuoroalkanes. The general low solubility of water in PFCs, arisesmainly from the signiﬁcant difference between the standard molar
+enthalpies of solvation,
+DsvtH/C14
+mðT¼298 :15 K Þ, between water–water
+(/C043.99 kJ /C1mol/C01)[40] and water–PFCs ( /C010 to /C020 kJ /C1mol/C01)
+[17].
+The Ben-Naim standard quantities of solvation were derived
+using the molar volume and the isobaric thermal expansivity of
+the solvents derived from experimental density values [5,41] . The
+Ben-Naim local standard Gibbs free energy, enthalpy and entropychanges along with the molar volume and the thermal expansion
+coefﬁcient of the liquids, at T=298.15 K, are reported in table 4 .
+The Ben-Naim local standard thermodynamic functions of solva-tion for the (water + water) system, as well as the molar volume
+and thermal expansion coefﬁcient of water, at T=298.15 K, are
+additionally reported in table 4 for comparison purposes [42].
+The uncertainty interval quoted is the standard deviation of each
+independent function determination [39]. The values reported
+show that the standard molar Gibbs free energy of solvation is al-ways negative, thus the solvation process is spontaneous at the
+Ben-Naim local standard conditions. In addition, regarding the
+enthalpies of solvation, at the Ben-Naim local standard conditions,
+this property shows itself to be less signiﬁcant for the n-perﬂu-
+oroalkanes (/C25/C0 3.4 kJ /C1mol
+/C01[17]) and cyclic PFCs (/C25/C0 10.5 kJ /C1
+mol/C01) when compared with the values obtained for the aromaticTABLE 1
+Experimental mole fraction solubility of water in the studied PFCs.
+T/K C 7F14 C10F18 C6F6 C7F8
+104(x±ra)1 04(x±ra)1 03(x±ra)1 03(x±ra)
+288.15 2.10 ± 0.05 2.41 ± 0.08 1.28 ± 0.01 1.57 ± 0.01
+293.15 2.48 ± 0.06 3.04 ± 0.14 1.56 ± 0.01 1.86 ± 0.01
+298.15 3.00 ± 0.09 3.84 ± 0.17 1.92 ± 0.01 2.30 ± 0.01
+303.15 4.07 ± 0.07 4.58 ± 0.18 2.23 ± 0.02 2.72 ± 0.01308.15 4.64 ± 0.09 5.94 ± 0.06 2.73 ± 0.01 3.42 ± 0.05
+313.15 5.81 ± 0.07 7.27 ± 0.02 3.15 ± 0.07 4.06 ± 0.03318.15 6.84 ± 0.09 8.84 ± 0.02 3.84 ± 0.03 4.54 ± 0.04
+aStandard deviation.-9.0-8.0-7.0-6.0-5.0
+3.1 3.2 3.3 3.4 3.5(1000 / T) . (K-1)ln(x/x0)
+FIGURE 2. Plot of mole fraction of water ( x) as a function of reciprocal temperature
+to illustrate solubility in the PFCs: /C7,C7F14;h,C10F18;N,C6F6;s,C7F8. The solid
+lines represent the correlation of the experimental results using equation (4).
+TABLE 2
+Correlation parameters obtained from equation (4)for the mole fraction solubility of
+water in PFCs dependent on temperature.
+PFC A±ra10/C03(B±ra)/K
+C7F14 4.44 ± 0.60 /C03.73 ± 0.18
+C10F18 5.47 ± 0.21 /C03.98 ± 0.06
+C6F6 4.81 ± 0.22 /C03.30 ± 0.06
+C7F8 5.25 ± 0.35 /C03.38 ± 0.11
+aStandard deviation.216 M.G. Freire et al. / J. Chem. Thermodynamics 42 (2010) 213–219
+PFCs (/C25/C0 14.8 kJ /C1mol/C01) and previously with the a-(x)substituted
+n-ﬂuorooctanes (/C25/C0 17.5 kJ /C1mol/C01[17]). These results indicate
+that the interactions between the non-aromatic fully ﬂuorinatedcompounds and water are smaller than to those observed between
+the aromatic PFCs and water. Moreover, considering the results ob-
+tained for the molar enthalpies and entropies of solvation, the Ben-
+Naim local standard and in the standard state conditions, it is clear
+that the enthalpy contribution is ruling the increase of solubility of
+water in aromatic PFC systems.
+The quantum chemical COSMO calculations for the water and
+the PFCs and FCs under study and those previously reported [17]
+were performed with the Turbomole program package [33,34]
+using the BP density functional theory and the triple-f valence
+polarized large basis set (TZVP) [35–37]. Water solubility experi-
+mental data and COSMO-RS predictions are presented in the formof ln(x/x
+0)=f(1000/ T) for each binary mixture experimentally
+investigated and the results obtained are compared in ﬁgures 3
+to 5.
+Analysing ﬁgure 3 it can be seen that the COSMO-RS results de-
+scribe well the increasing solubility of water with the carbon num-
+ber, although the predicted differences in solubility are much
+smaller than the observed experimentally. From ﬁgure 4 it is
+shown that, besides the carbon number dependence within thesame family, COSMO-RS is also able to predict the solubility differ-
+ences observed between the different FCs families. Figure 5 shows-9.0-8.0-7.0-6.0
+3.1 3.2 3.3 3.4 3.5
+(1000 / T) . (K-1)ln(x/x0)
+-7.20-7.19-7.18
+3.26 3.25
+(1000 / T) . (K-1)ln(x/x0)
+T/0)
+FIGURE 3. Plot of mole fraction of water ( x) as a function of reciprocal to illustrate
+solubility in n-perﬂuoroalkanes: ( /C7)(
+ ), C 6F14;(h)(
+ ), C 7F16;(N) ( ------- ) ,
+C8F18;(s)(
+ ), C 9F20. The single symbols and the lines represent, respectively, the
+experimental results [17] and the COSMO-RS predictions.
+-9.0-7.0-5.0-3.0
+3.1 3.2 3.3 3.4 3.5
+(1000 / T) . (K-1)ln(x/x0)
+FIGURE 5. Plot of mole fraction of water ( x) against reciprocal temperature to
+illustrate solubility in n-perﬂuorooctane and in a-(x-) substituted n-ﬂuorooctanes:
+(N) ( ------- ) ,C 8F18;(/C7)(
+), C 8F17Br; (h)(
+), C 8F17I; (d)(
+ ), C 8F17H; (s)(
+ ),
+C8F16H2;(e)(
+), C 8F16Cl2. The single symbols and the lines represent, respectively,
+the experimental results [17] and the COSMO-RS predictions.TABLE 4
+Molar volume and isobaric thermal expansivity of the PFC solvents and experimental thermodynamic local standard properties of the solvation of watera t T=298.15 K
+determined from experimental data.
+Fluid 104Vm/(m3/C1mol/C01) 103a/K/C01DsvtG/C3
+mðTÞ/C6ra/(kJ/C1mol/C01) DsvtH/C3
+mðTÞ/C6ra/(kJ/C1mol/C01) DsvtS/C3
+mðTÞ/C6ra/(J/C1K/C01/C1mol/C01)
+H2O 0.181 [42] 0.201 [42] /C026.468 [30] /C041.771 [30] /C051.33 [30]
+C7F14 1.96 [41] 1.44 [41] /C00.45 ± 0.08 /C011.6 ± 1.5 /C037.3 ± 5.3
+C10F18 2.39 [5] 1.28 [5] /C00.57 ± 0.11 /C09.4 ± 0.5 /C029.6 ± 2.1
+C6F6 1.16 [5] 1.43 [5] /C06.35 ± 0.01 /C015.1 ± 0.5 /C029.4 ± 1.9
+C7F8 1.42 [5] 1.29 [5] /C06.29 ± 0.01 /C014.4 ± 0.9 /C027.2 ± 2.9
+aStandard deviation.TABLE 3
+Conventional thermodynamic properties of solution and solvation of water in the PFCs studied at T=298.15 K determined from experimental results.
+PFC DsolG/C14
+mðTÞ/C6ra/
+(kJ/C1mol/C01)DsolH/C14
+mðTÞ/C6ra/
+(kJ/C1mol/C01)DsolS/C14
+mðTÞ/C6ra/
+(J/C1K/C01/C1mol/C01)DsvtG/C14mðTÞ/C6ra/
+(kJ/C1mol/C01)DsvtH/C14
+mðTÞ/C6ra/
+(kJ/C1mol/C01)DsvtS/C14
+mðTÞ/C6ra/
+(J/C1K/C01/C1mol/C01)
+C7F14 20.11 ± 0.08 31.0 ± 1.5 36.5 ± 5.3 11.55 ± 0.08 /C013.0 ± 1.5 /C082.3 ± 5.3
+C10F18 19.50 ± 0.11 33.1 ± 0.5 45.5 ± 2.1 10.94 ± 0.11 /C010.9 ± 0.5 /C073.3 ± 2.1
+C6F6 15.51 ± 0.01 27.5 ± 0.5 40.1 ± 1.9 6.95 ± 0.01 /C016.5 ± 0.5 /C078.7 ± 1.9
+C7F8 15.06 ± 0.01 28.1 ± 0.9 43.6 ± 2.9 6.51 ± 0.01 /C015.9 ± 0.9 /C075.2 ± 2.9
+aStandard deviation.
+-9.0-8.0-7.0-6.0-5.0
+3.1 3.2 3.3 3.4 3.5(1000 / T) . (K-1)ln(x/x0)
+FIGURE 4. Plot of mole fraction of water ( x) against reciprocal temperature to
+illustrate solubility in cyclic and aromatic PFCs: ( /C7)(
+), C 7F14;(h)(
+), C 10F18;(N)
+( ------- ) , C 6F6;(s)(
+ ), C 7F8. The single symbols and the lines represent,
+respectively, the experimental results (this work) and the COSMO-RS predictions.M.G. Freire et al. / J. Chem. Thermodynamics 42 (2010) 213–219 217
+that the overall trend in the solubility of water is also well
+predicted for all the substituted FCs, with their hydrophobic
+character increasing from C 8F16H2<C8F16H<C 8F17I<C 8F16Cl2<
+C8F17Br < C 8F18, as experimentally veriﬁed [17]. In spite of the devi-
+ations observed, it is unambiguous that the COSMO-RS predictive
+method can be used to predict the water solubility and the hydro-
+phobic character of others a-(x-)substituted ﬂuoroalkanes and
+PFCs not experimentally available.
+For water solubility in all the PFCs and FCs studied, it is further
+revealed that COSMO-RS is capable of predicting the correct tem-perature dependence, and intrinsically, a correct description of
+the molar enthalpies of solution of water in PFCs and FCs is at-
+tained, as shown in table 5 . The COSMO-RS is also able to provide
+an acceptable description of the solubility values despite their ex-tremely small values. The major deviations seem to be related to a
+poor description of the entropies of solution that may in turn be re-
+lated to the combinatorial term used by COSMO-RS. In table 5 ,i ti s
+evident that the deviations between the molar functions of solu-tion predicted from COSMO-RS and the determined from experi-
+mental results are higher for the molar entropy of solution, while
+the molar Gibbs free energy and the molar enthalpy of solution
+present small deviations. Curiously for the molar Gibbs free energy
+function, the COSMO-RS prediction results, either by excess or de-
+fault, seem to be divided by PFCs/FCs families.
+In general, the water solubility results obtained from COSMO-
+RS calculations show an acceptable agreement with the experi-mental data available, describing well the water solubility in both
+PFCs and FCs including the structural effects and temperature
+dependence, allowing thus a reasonable prediction of the molar
+enthalpy of solution of water.
+6. Conclusions
+Original experimental results for the solubility of water in cyclic
+and aromatic PFCs at temperatures ranging between (288.15 and
+318.15) K and at atmospheric pressure are presented. From the
+temperature dependence of the water solubility, the thermody-
+namic properties of solution and solvation have been determined.
+The process of water dissolution in PFCs was found to be spontane-
+ous under the Ben-Naim standard conditions as reported by nega-
+tive standard local Gibbs free energy changes. In addition, the low
+values of local enthalpies of solvation indicate a weak interaction
+between water and the cyclic PFCs while the higher values ob-
+served for the aromatic PFCs indicate that favourable interactions
+are present.Quantum chemical calculations based on the
+rproﬁles of sev-
+eral PFCs, FCs and water were used for the prediction of the solu-
+bility of water in those organic compounds (both for literature
+values [17] and the ones presented in this work). The COSMO-RS
+and its implementation in the program COSMOtherm are capableof providing qualitative predictions of the solubility. The predicted
+values of water solubility correctly describe all the PFCs and FCs
+structural modiﬁcations and temperature dependence. This ap-
+proach proved to be a potential alternative for providing values
+of the solubility of water and molar Gibbs free energy and enthal-
+pies of solution of water in PFCs or FCs when no experimental val-
+ues are available.
+Acknowledgments
+The authors thank ﬁnancial support from Fundação para a Ciên-
+cia e a Tecnologia through the Ph.D. Grant SFRH/BD/41562/2007 of
+Pedro J. Carvalho.
+References
+[1] J.W. Sargent, R.J. Sefﬂ, Fed. Proc. 29 (1970) 1699–1703.
+[2] F.G. Drakesmith, Top. Curr. Chem. 193 (1997) 197–242.
+[3] A.M.A. Dias, M.G. Freire, J.A.P. Coutinho, I.M. Marrucho, Fluid Phase Equilibr.
+222-223 (2004) 325–330.
+[4] A.M.A. Dias, C.M.B. Gonçalves, J.L. Legido, J.A.P. Coutinho, I.M. Marrucho, Fluid
+Phase Equilibr. 238 (2005) 7–12.
+[5] A.M.A. Dias, C.M.B. Gonçalves, A.I. Caco, L.M.N.B.F. Santos, M.M. Piñeiro, L.F.
+Vega, J.A.P. Coutinho, I.M. Marrucho, J. Chem. Eng. Data 50 (2005) 1328–1333.
+[6] M.G. Freire, P.J. Carvalho, A.J. Queimada, I.M. Marrucho, J.A.P. Coutinho, J.
+Chem. Eng. Data 51 (2006) 1820–1824.
+[7] M.G. Freire, A.G.M. Ferreira, I.M.A. Fonseca, I.M. Marrucho, J.A.P. Coutinho, J.
+Chem. Eng. Data 53 (2008) 538–542.
+[8] W.-T. Tsai, Environ. Int. 35 (2009) 418–424.
+[9] J.G. Riess, Chem. Rev. 101 (2007) 2797–2920.
+[10] M.G. Freire, A.M.A. Dias, M.A.Z. Coelho, J.A.P. Coutinho, I.M. Marrucho, J. Colloid
+Interf. Sci. 286 (2005) 224–232.
+[11] J.R. Trindade, M.G. Freire, P.F.F. Amaral, M.A.Z. Coelho, J.A.P. Coutinho, I.M.
+Marrucho, Colloids Surf. A 324 (2008) 149–154.
+[12] M.G. Freire, A.M.A. Dias, J.A.P. Coutinho, M.A.Z. Coelho, I.M. Marrucho, Fluid
+Phase Equilibr. 231 (2005) 109–113.
+[13] R.R. Shields, J. Electrochem. Soc. (1976) 254 C.
+[14] E. Albrecht, G. Baum, T. Bellunato, A. Bressan, S.D. Torre, C. D’Ambrosio, M.
+Davenport, M. Dragicevic, S.D. Pinto, P. Fauland, S. Ilie, G. Lenzen, P. Pagano, D.
+Piedigrossi, F. Tessarotto, O. Ullaland, Nucl. Instr. Meth. Phys. Res. A 510 (2003)
+262–272.
+[15] G.J. Rotariu, D.W. Fraga, J.H. Hildebrand, J. Am. Chem. Soc. 74 (1952). 5783.[16] M.G. Freire, A. Razzouk, I. Mokbel, J. Jose, I.M. Marrucho, J.A.P. Coutinho, J.
+Chem. Eng. Data 50 (2005) 237–242.
+[17] M.G. Freire, L. Gomes, L.M.N.B.F. Santos, I.M. Marrucho, J.A.P. Coutinho, J. Phys.
+Chem. B 110 (2006) 22923–22929.
+[18] M.J.P. Melo, A.M.A. Dias, M. Blesic, L.P.N. Rebelo, L.F. Vega, J.A.P. Coutinho, I.M.
+Marrucho, Fluid Phase Equilibr. 242 (2006) 210–219.TABLE 5
+Mole fraction solubility, correlation parameters obtained from equation (4), thermodynamic conventional properties of solution predicted by COSMO-RS at 298.15 k, and
+respective deviation from the thermodynamic properties determined from experimental results.
+PFC 104xA 10/C03B DsolG/C14
+mðTÞ/C6ra/
+(kJ/C1mol/C01)DsolH/C14
+mðTÞ/C6ra/
+(kJ/C1mol/C01)DsolS/C14
+mðTÞ/C6ra/
+(J/C1K/C01/C1mol/C01)DðDsolG/C14mðTÞÞ/
+(kJ/C1mol/C01)DðDsolH/C14
+mðTÞÞ/
+(kJ/C1mol/C01)DðDsolS/C14
+mðTÞÞ/
+(J/C1K/C01/C1mol/C01)
+C7F14a4.67 8.83 /C04.92 19.01 40.9 73.4 /C01.10 9.9 36.9
+C10F18a4.76 8.91 /C04.94 19.96 41.1 74.1 /C00.53 8.0 28.6
+C6F6a10.52 7.98 /C04.42 17.00 36.8 66.3 1.49 9.3 26.2
+C7F8a11.36 7.94 /C04.39 16.81 36.5 66.3 1.74 8.4 22.4
+C6F14b4.56 8.78 /C04.91 19.07 40.9 73.1 /C00.96 1.6 8.5
+C7F16b4.59 8.80 /C04.92 19.05 40.9 73.2 /C00.49 1.8 7.6
+C8F18b4.61 8.82 /C04.92 19.04 40.9 73.3 /C00.36 1.6 6.5
+C9F20b4.62 8.83 /C04.92 19.04 40.9 73.4 /C00.06 1.3 4.7
+C8F17Brb5.15 8.64 /C04.84 18.77 40.2 71.9 0.78 11.4 35.5
+C8F17Hb64.26 3.20 /C02.46 12.51 20.4 26.6 /C02.04 /C04.2 /C07.1
+C8F16H2b153.12 3.20 /C02.20 10.36 18.3 26.6 /C01.85 /C04.5 /C08.8
+C8F16Cl2b5.53 8.67 /C04.82 18.59 40.1 72.1 1.55 14.1 42.0
+C8F17Ib6.51 8.26 /C04.65 15.50 38.7 77.7 0.00 16.3 54.7
+aPFCs studied in this work.
+bFCs studied elsewhere [17].218 M.G. Freire et al. / J. Chem. Thermodynamics 42 (2010) 213–219
+[19] F.R. Varanda, L.F. Vega, J.A.P. Coutinho, I.M. Marrucho, Fluid Phase Equilibr. 268
+(2008) 85–89.
+[20] J.R. Trindade, A.M.A. Dias, M. Blesic, L.P.N. Rebelo, L.F. Vega, J.A.P. Coutinho, I.M.
+Marrucho, Fluid Phase Equilibr. 251 (2007) 33–40.
+[21] M.B. Oliveira, M.G. Freire, I.M. Marrucho, G.M. Kontogeorgis, A.J. Queimada,
+J.A.P. Coutinho, Ind. Eng. Chem. Res. 46 (2007) 1415–1420.
+[22] A. Klamt, J. Phys. Chem. 99 (2005) 2224–2235.
+[23] A. Klamt, F. Eckert, Fluid Phase Equilibr. 172 (2000) 43–72.
+[24] F. Eckert, A. Klamt, AIChE J. 48 (2002) 369–385.
+[25] A. Klamt, COSMO-RS from Quantum Chemistry to Fluid Phase
+Thermodynamics and Drug Design, ﬁrst ed., Elsevier, Amsterdam, 2005.
+[26] A. Klamt, Fluid Phase Equilibr. 206 (2003) 223–235.[27] A. Gaonkar, R. Newman, J. Colloid Interf. Sci. 98 (1984) 112–119.
+[28] A. Goebel, K. Lunkenheimer, Langmuir 13 (1997) 369–372.
+[29] C.J. Adkins, Equilibrium Thermodynamics, ﬁrst ed., McGraw Hill, London,
+1968.
+[30] A. Ben-Naim, Solvation Thermodynamics, Plenum Press, New York, 1987.
+[31] A. Ben-Naim, J. Solut. Chem. 30 (2001) 475–487.[32] A. Ben-Naim, Y. Marcus, J. Chem. Phys. 81 (1984) 2016–2027.
+[33] F. Eckert, A. Klamt, COSMOtherm. Version C2.1, Release 01.05; COSMOlogic
+GmbH & Co. Kg: Leverkusen, Germany, 2005.[34] F. Eckert, COSMOtherm user’s manual version C2.1, Release 01.05, COSMOlogic
+GmbH & Co. Kg: Leverkusen, Germany, 2005.
+[35] R. Ahlrichs, M. Bär, M. Häser, H. Horn, C. Kölmel, Chem. Phys. Lett. 162 (1989)
+165–169.
+[36] A. Schäfer, A. Klamt, D. Sattel, J.C.W. Lohrenz, F. Eckert, Phys. Chem. Chem.
+Phys. 2 (2000) 2187–2193.
+[37] A. Schäfer, C. Huber, R. Ahlrichs, J. Chem. Phys. 100 (1994) 5829–5835.[38] T. Korenaga, H. Tanaka, T. Ema, T. Sakai, J. Fluorine Chem. 122 (2003) 201–205.
+[39] J.C. Miller, J.N. Miller, Statistics for Analytical Chemistry, third ed., Prentice
+Hall, Chichester, 1993.
+[40] K.N. Marsh (Ed.), Recommended Reference Materials for the Realization of
+Physicochemical Properties, Blackwell, Oxford, 1987.
+[41] A.M.A. Dias, Thermodynamic properties of blood substituting liquid mixtures,
+PhD Thesis, University of Aveiro, Portugal, 2005.
+[42] H.Y. Afeefy, J.F. Liebman, S.E. Stein, in: P.J. Linstrom, W.G. Mallard (Eds.),
+Neutral Thermochemical Data in NIST Chemistry WebBook, NIST Standard
+Reference Database Number 69, National Institute of Standards and
+Technology, Gaithersburg MD, 20899 <http://webbook.nist.gov> , June 2005.
+JCT 09-107M.G. Freire et al. / J. Chem. Thermodynamics 42 (2010) 213–219 219

@@ -1,0 +1,3255 @@
+Subscriber access provided by United Arab Emirates University | Libraries Deanship
+The Journal of Organic Chemistry is published by the American Chemical Society.
+1155 Sixteenth Street N.W., Washington, DC 20036
+Published by American Chemical Society. Copyright © American Chemical Society.
+However, no copyright claim is made to original U.S. Government works, or works
+produced by employees of any Commonwealth realm Crown government in the course
+of their duties.Article
+Tunable Metal-Catalyzed Heterocyclization Reactions of Allenic
+Amino Alcohols: An Experimental and Theoretical Study
+Benito Alcaide, Pedro Almendros, Cristina Aragoncillo, Gonzalo
+Gómez-Campillos, M. Teresa Quirós, and Elena Soriano
+J. Org. Chem. , Just Accepted Manuscript  • DOI: 10.1021/acs.joc.6b00934 • Publication Date (Web): 27 Jul 2016
+Downloaded from http://pubs.acs.org on August 4, 2016
+Just Accepted
+“Just Accepted” manuscripts have been peer-reviewed and accepted for publication. They are posted
+online prior to technical editing, formatting for publication and author proofing. The American Chemical
+Society provides “Just Accepted” as a free service to the research community to expedite the
+dissemination of scientific material as soon as possible after acceptance. “Just Accepted” manuscripts
+appear in full in PDF format accompanied by an HTML abstract. “Just Accepted” manuscripts have been
+fully peer reviewed, but should not be considered the official version of record. They are accessible to all
+readers and citable by the Digital Object Identifier (DOI®). “Just Accepted” is an optional service offered
+to authors. Therefore, the “Just Accepted” Web site may not include all articles that will be published
+in the journal. After a manuscript is technically edited and formatted, it will be removed from the “Just
+Accepted” Web site and published as an ASAP article. Note that technical editing may introduce minor
+changes to the manuscript text and/or graphics which could affect content, and all legal disclaimers
+and ethical guidelines that apply to the journal pertain. ACS cannot be held responsible for errors
+or consequences arising from the use of information contained in these “Just Accepted” manuscripts.
+ 
+1 
+ Tunable Metal-Catalyzed Heterocyclization 
+Reactions of Allenic Amino Alcohols: An 
+Experimental and Theoretical Study 
+Benito Alcaide,*,† Pedro Almendros,*,‡ Cristina Aragoncillo,† Gonzalo 
+Gómez2Campillos,† M. Teresa Quirós,† and Elena Soriano ‡ 
+†Grupo de Lactamas y Heterociclos Bioactivos, Depart amento de Química Orgánica I, 
+Unidad Asociada al CSIC, Facultad de Química, Unive rsidad Complutense de Madrid, 
+280402Madrid, Spain  
+‡Instituto de Química Orgánica General, IQOG2CSIC, J uan de la Cierva 3, 280062
+Madrid, Spain 
+ 
+E2mail: alcaideb@quim.ucm.es; Palmendros@iqog.csic. es 
+ 
+ABSTRACT 
+Controlled preparation of 2,52dihydro21 H2pyrroles, 3,62dihydro22 H2pyrans, and 
+pyrroles has been achieved through switchable chemo 2 and regioselectivity in the metal2
+catalyzed heterocyclization reactions of allenic am ino alcohols. The gold2catalyzed 
+cycloisomerization reaction of α2amino2β2hydroxyall enes was effective as 52 endo  
+cyclization by addition of the amino functionality to the distal allene carbon to yield 
+enantiopure 2,52dihydro21 H2pyrroles; whereas their palladium2catalyzed cycliz ative 
+coupling reactions furnished 3,62dihydro22 H2pyrans through a chemo2 and 
+regioselective 62 endo  cycloetherification. In opposition, the gold2catal yzed 
+heterocyclization reaction of β2amino2γ2hydroxyalle nes exclusively generated pyrrole Page 1 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+2 
+ derivatives. These results could be explained throu gh a chemo2 and regioselective 52 exo  
+aminocyclization to the central allene carbon, foll owed by aromatization. Chemo2 and 
+regioselectivity depend on both the linker elongati on as well as the type of catalyst. This 
+behaviour can be justified by means of Density Func tional Theory calculations. 
+Table of Contents (TOC) 
+ZHNHO
+•
+ONHZ
+ONHZRNHO
+ZNHO
+Z
+NHO
+ZR( )n
+or
+orpalladium salt/
+cross-coupling reagentor gold salt
+or
+or
+ 
+INTRODUCTION 
+Cycloisomerization reactions have been developed as  the most efficient, atom2
+economical synthetic strategy to build up heterocyc les. In particular, catalytic 
+intramolecular addition of a pendant Y–H group to a n allene moiety avoids by2product 
+formation of classical substitution reactions. 1 How to control chemoselectivity to get the 
+desired adducts over unwanted isomers is the princi pal issue in these cyclization 
+reactions. 
+ Despite that this performance has previously been reported for allenols and 
+allenamines, related transformations for hydroxy al lenamines are undeveloped; 
+probably because of additional chemoselectivity pro blems. An interesting case of Page 2 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+3 
+ selectivity arises in allenic amino alcohols, becau se two potentially reactive moieties, 
+namely, alcohol and amine, are present in the same substrate. In 2009, the Krause group 
+reported the gold2catalyzed 2 52endo  cycloisomerization of N2(buta22,32
+dienyl)hydroxylamines to give N2hydroxypyrrolines.3 Apart from the above mentioned 
+aminocyclization reaction, there exist too few repo rts on the heterocyclization reactions 
+of allenic amino alcohols. Even so, the switchable 4 synthesis of different heterocycles 
+from the same starting allenic amino alcohol is ver y attractive, but very difficult because 
+each moiety could react to afford diversely sized o xa2 or azacycles. Besides, it may also 
+benefit the understanding of the reaction mechanism s.5 We envisioned that a metal2
+catalyzed heterocyclization reaction of α2amino2β2h ydroxyallenes would produce 
+different 32, 42, 52 or 62membered heterocycles. De pending on both the 
+chemoselectivity (aminocyclization versus oxycycliz ation) as well as the 
+regioselectivity ( endo-trig  versus endo-dig  versus exo-dig  versus exo-trig attack) either 
+of the eight possible cycloisomerization adducts co uld be the reaction products (Scheme 
+1). In consideration of the importance of both amin ocyclization and cycloetherification 
+reactions, we decided to examine the influence of d ifferent metal activators on the 
+heterocyclization reaction.  
+ 
+ 
+ 
+ 
+ 
+ Page 3 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+4 
+ Scheme 1. Possible Cycloisomerizations that Can Tak e Place in αuAminouβu
+hydroxyallenes 
+N
+ZHOONHZ
+N
+ZHO
+ZNHOZNHO
+ZHN•HOO
+O
+ONHZ
+NHZ
+NHZ
+ 
+ 
+RESULTS AND DISCUSSION 
+To explore the effects of various complexes on the metal2catalyzed heterocyclization 
+reaction of allenic amino alcohols, α2amino2β2hydro xyallene 1a  and β2amino2γ2
+hydroxyallenes 2a,b  were synthesized in optically pure form. Starting allene 3 was 
+made from the corresponding alkyne by treatment wit h paraformaldehyde in the 
+presence of diisopropylamine and copper(I) bromide (Crabbé reaction) using our 
+previously described methodology.6 Starting allenes 4a,b  were obtained from Garner’s 
+aldehyde via the coupling with propargyl bromides p romoted by indium, followed by 
+protection of the hydroxyl functionality in the for m of methyl ether. 7 Precursors for the 
+heterocycle formation, enantiopure allenic amino al cohols 1a  and 2a,b  were smoothly Page 4 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+5 
+ obtained in excellent yields by BiCl 32catalyzed aminal cleavage (Scheme 2). 
+Unfortunately, we faced significant difficulties at  the purification stage in the case of 
+highly polar substrates 2a,b . Chromatography, even with neutralized silica gel or 
+alumina, resulted in decomposition products. Conseq uently, we devised a one2pot 
+sequence from oxazolidine2derived allenes 4a,b  avoiding the purification of β2amino2γ2
+hydroxyallenes 2a,b . Thus, it was our hope that the resulting crude pr oducts displayed 
+sufficient purity to be engaged in the metal2cataly zed cyclization step. 
+Scheme 2. Preparation of Enantiopure Allenic Amino Alcohols 1 and 2 
+NHHOMeO
+•R
+BocN
+BocO•
+HN
+Boc•HO
+(–)-2a(quantitativeyield)
+(–)-2b(quantitativeyield)BiCl3(20mol%)
+CH3CN:H2O(10:1)
+RT,24h
+(–)-3 (–)-1a(quantitativeyield)
+BiCl3(20 mol%)
+CH3CN:H2O(10:1)
+RT,24href.3
+NBocOHO
+•R
+NBocOMeO
+•R
+RBrNBocOCHO
+(–)-4a-OHR=Me(44%)
+(–)-4b-OHR=Ph(54%)THF/NH4Cl(aq.sat.)
+0ºCtoRT
+(–)-4aR=Me(67%)
+(–)-4bR=Ph(61%)CH2Cl2,RTMe2SO4,TBAI
+NaOH (aq.50%),In
+ 
+Next, we targeted on the use of metal catalysis to the selective preparation of 
+heterocycles starting from allenic amino alcohols. Initially, it was hoped that a catalytic 
+activation strategy could be developed through the use of noble metal salts. In the 
+investigation of the reaction conditions, α2amino2β 2hydroxyallene 1a  was chosen as the 
+model substrate. Firstly, the effect of the catalys t on the model reaction was examined. 
+Fortunately, a variety of gold and platinum catalys ts were applied with success to α2
+amino2β2hydroxyallene 1a . These reactions were completely selective for the  formation 
+of 2,52dihydro21 H2pyrrole 5a  (Table 1). When the reaction was catalyzed by 
+[PtCl 2(CH 2=CH 2)] 2 or PtCl 2/AgOTf, comparable results of azacycle 5a  were obtained 
+(Table 1). However, the addition of Gagosz’ catalys t [(Ph 3P)AuNTf 2] provided lower 
+yield of the cycloisomerization product (Table 1). To our delight, the use of a gold(III)2Page 5 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+6 
+ based catalyst, such as AuCl 3, enhanced the hydroamination reaction.  Thus, 2,52
+dihydro21 H2pyrrole 5a  could be isolated after purification by column chr omatography 
+in 77% yield after AuCl 3 treatment. A screening of solvents (toluene, polye thylene 
+glycol 400, 1,22dichloroethane) revealed that the r eaction is best performed in 
+dichloromethane. The above outcome could be rationa lized invoking a 52 endo  
+cycloisomerization by chemo2 and regiospecific addi tion of the amino group to the 
+terminal allene carbon.8 
+Table 1 Selective aminocyclization reaction of αuam inouβuhydroxyallene 1a under 
+modified metalucatalyzed conditions 
+HN
+BocHO•
+NHO
+Boc
+(–)-1a (–)-5aXmol%metalprecatalyst
+Ymol%additive
+solvent,t,20oC
+ 
+entry metallic salt (X mol%) additive (Y 
+mol%) solvent/t (h) yield d 
+1 PtCl 2 (5) AgOTf  (5) CH 2Cl 2 /23 59 
+2 [PtCl 2(CH 2=CH 2)] 2 (5)  
+ TDMPP a 
+(10) 
+ CH 2Cl 2/23  
+ 52  
+3 [(Ph 3P)AuNTf 2] (5) 2 DCE b/3 
+ 20 
+4 AuCl 3 (5) 
+ 2 toluene/5 
+ 68 
+5 AuCl 3 (5) 
+ 2 PEG2400 c/4 
+ 49 
+6 AuCl 3 (5)  
+ 2 DCE /3  
+ 75  
+7 AuCl 3 (5)  
+ 2 CH 2Cl 2/3  77  
+aTDMPP = tris(2,62dimethoxyphenyl)phosphine. bDCE = 1,22Dichloroethane. cPEG = Polyethylene 
+glycol 400. dYield of pure, isolated product with correct analyt ical and spectral data. 
+A need of modern organic synthesis is to investigat e how different types of 
+molecules can be created from the same starting mat erial merely through catalyst choice. Page 6 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+7 
+ Thus, having found a solution for the selective all enic aminocyclization, our next aim 
+was to study the catalyst2controlled chemoselective  heterocyclization of allenic amino 
+alcohols in order to obtain oxacycles. Our initial investigations on Pd2catalyzed 
+chemodifferentiation reactions focused on the heter ocyclization of α2amino2β2
+hydroxyallene 1a  with allyl bromide. 9 Worthy of note, under PdCl 2 catalysis the 
+reaction took place, affording 3,62dihydro22 H2pyran232amine derivative 6a  in fair yield 
+(Scheme 3). Disappointingly, along with cyclic ethe r 6a , dihydropyrrole 7a  was also 
+obained as minor product. Fortunately, isomeric het erocycles 6a  and 7a  could be easily 
+separable by flash chromatography. The formation of  dihydropyran 6a  can be somehow 
+explained through a chemoselective 62e ndo 2trig  allenic oxycyclization followed by 
+cross2coupling. 
+Scheme 3. PalladiumuCatalyzed Preparation of Dihydr opyran 6a and 
+Dihydropyrrole 7a 
+HN
+BocHO•
+NHO
+Boc5mol%PdCl2Br
+DMF,RT,2hONHBoc
+(+)-7a(21%) (–)-6a(45%) (–)-1a+
+ 
+We thought it would be of interest to apply to α2am ino2β2hydroxyallene 1a  our 
+previously developed palladium2catalyzed heterocycl ization/cross2coupling sequence 
+between α2allenols and α2allenic esters. 10  Gratifyingly, it was observed that these 
+reaction conditions using α2allenic esters 8 were compatible with substrate 1a , resulting 
+in the formation of the desired oxacycles 9 in fair yields with complete regio2 and 
+chemoselectivity (Scheme 4). The 1H NMR spectra of the crude reaction mixtures show 
+the presence of oligomeric material but did not rev eal the formation of any 
+cyclization/cross2coupling adducts different to pro ducts 9. Page 7 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+8 
+ Scheme 4.  PalladiumuCatalyzed Preparation of Dihydropyrans 9.  PMP = 4u
+MeOC 6H4 
+HN
+BocHO•
+ROAc
+•
+ONHBocR
+(–)-1a(–)-9aR=Ph(44%)
+(–)-9bR=PMP(47%)8aR=Ph
+8bR=PMP5mol%PdCl 2
+DMF,RT,26h+
+ 
+Lanthanide amido complexes have shown remarkable su ccess in catalyzing both 
+hydroamination 11  and hydroalkoxylation reactions. 12  The above precedents suggest that 
+lanthanide2based catalysts may be effective for the  cycloisomerization reaction of 
+allenic amino alcohols. In marked contrast, it was found that the N2Boc cleavage of α2
+amino2β2hydroxyallene 1a  occurred using lanthanum bis(trimethylsilyl)amide as 
+promoter  (Scheme 5). Of note, the allene moiety in product 1b  remained intact despite 
+its inherent reactivity. To the best of our knowled ge, such controlled reactivity has not 
+been reported before. 
+Scheme 5. Lanthanum 2Catalyzed Preparation of αuAminouβuhydroxyallene 1b  
+HN
+BocHO•
+H2NHO•
+(–)-1a (+)-1b(quantitativeyield)5mol%La[N(SiMe3)2]3
+Toluene,reflux,2h
+ 
+To address the selectivity issue on the metal2catal yzed heterocyclization reaction of 
+allenic amino alcohols, we further investigated add itional substrate 1b . We were pleased 
+to observe that α2amino2β2hydroxyallene 1b  also worked well under the above 
+optimized catalytic conditions of Table 1 and Schem es 3 and 4. Thus, gold2catalyzed 
+cycloisomerization and palladium2catalyzed cyclizat ion/coupling reactions lead to the 
+controlled formation of heterocycles 5b–7b  and 10a,b  in slightly higher yields (Scheme Page 8 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+9 
+ 6). Dendralenic products 10  are potential precursors for more complex structur es 
+through the diene2transmissive Diels–Alder reaction . 13  
+Scheme 6. Chemou and Regiocontrol in the MetaluCata lyzed Heterocyclization 
+Reactions of αuAminouβuhydroxyallene 1b  
+H2NHO•
+N
+HHO
+(+)-1b (+)-5b(81%)
+N
+HHO5mol%PdCl 2Br
+DMF,RT,2hONH2
+(+)-7b(39%) (–)-6b(53%)+
+ROAc
+•
+ONH2R
+(–)-10aR=Ph(56%)
+(–)-10bR=PMP(52%)8aR=Ph
+8bR=PMP5mol%PdCl 2
+DMF,RT,26h+5mol%AuCl3
+CH2Cl2,RT,2h
+H2NHO•
+(+)-1b
+H2NHO•
+(+)-1b
+ 
+Next, we focused on finding a heterocyclization pro cedure for functionalized 
+allenes 2a,b  that could be both regio2 and chemoselective. β2Am ino2γ2hydroxyallenes 
+2a,b  have diverse reactive sites, at which two differen t transformations ( N2cyclization 
+versus  O2cyclization) can take place. Gold(I)2based complex es were the best catalysts 
+among several complexes screened (AuCl 3, PtCl 2, PdCl 2, PtCl 2(CH 2=CH 2)] 2). A number 
+of   gold(I) catalysts were tested to reveal that [ (Ph 3P)AuNTf 2] was the catalyst of 
+choice. The best result was obtained from a reactio n of 2a  using [(Ph 3P)AuNTf 2] (5 
+mol %) in dichloromethane, producing tert 2butyl 52(hydroxymethyl)22,32dimethyl21 H2
+pyrrole212carboxylate 11a  in 53% isolated yield (Scheme 7). When the present  reaction 
+was conducted with allenic amino alcohol 2b , pyrrole derivative 11b  was also Page 9 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+10 
+ exclusively produced (Scheme 7). Unfortunately, ext ensive decomposition was 
+observed on sensitive pyrroles 11  during purification by flash chromatography, which  
+may be responsible for the moderate isolated yields . The gold2catalyzed 
+heterocyclization reaction of β2amino2γ2hydroxyalle nes 2 shows the same 
+chemoselectivity but different regioselectivity as that observed under gold catalysis for 
+α2amino2β2hydroxyallenes 1, that is, the initial cyclization takes place by s elective 
+nucleophilic addition of the amino group to the act ivated central allene carbon. By 
+contrast, the cyclization of β2amino2γ2hydroxyallen es 2a,b  was not as rewarding when 
+they were treated with allyl bromide using a Pd–bas ed catalytic system. Palladium salts, 
+which were effective for the oxycyclization reactio n of allenic amino alcohols 1a,b , 
+gave rise to complex reaction mixtures. These resul ts clearly show that the metal2
+catalyzed aminocyclization is preferred over cycloe therification for β2amino2γ2
+hydroxyallenes 2. Pyrrole formation could be explained through a 52 exo  cyclization by 
+chemo2 and regioselective attack of the amino group  to the central allene carbon, 
+followed by elimination of methanol with concomitan t aromatization. 
+Scheme 7.  GolduCatalyzed Preparation of Pyrroles 11  
+NHHOMeO
+•R
+Boc
+(–)-2a
+(–)-2b11aR=Me(53%)
+11bR=Ph(40%)NHO5mol%[(Ph3P)AuNTf2]
+CH2Cl2,RT,2h
+BocR
+ 
+A possible mechanism for the catalytic achievement of 2,52dihydro21 H2pyrroles 5 
+involving a gold2based carbophilic π2acid may proceed through initial coordination of 
+the metal to the distal double bond of α2amino2β2hy droxyallenes 1 leading to species 1u
+Au . Next, chemo2 and regioselective 52 endo 2trig allenic aminoauration forms Page 10 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+11 
+ zwitterionic dihydropyrroles 12 . Loss of HCl in intermediates 12  generates neutral 
+alkenylmetal species 13 . Protonolysis of the carbon–gold bond of 13  liberates 2,52
+dihydro21 H2pyrroles 5 with concomitant regeneration of the Au(III) catal ytic species 
+(Scheme 8). 
+Scheme 8. Mechanistic Explanation for the GolduCata lyzed Cycloisomerization 
+Reaction of αuAminouβuhydroxyallenes 1  
+protonolysisAuCl3
+–HClHCl1
+5-endo-trig
+aminoauration1-Au5
+1213HNHO•
+R
+HNHO•
+RAuCl3
+NHOAuCl3
+RHNHOAuCl2
+RNHO
+R
+ 
+A mechanistic hypothesis for the achievement of 3,6 2dihydro22 H2pyrans 9 and 10  
+from α2amino2β2hydroxyallenes 1 is outlined in Scheme 9. Chemo2 and regiocontrolle d 
+palladium(II)2catalyzed oxypalladacyclization of th e amino2β2hydroxyallene molecule 1 
+produces a palladadihydropyran species 14 , which then suffers a cross2coupling reaction 
+with the α2allenic ester 8. Alkenyl palladium(II) species 14  reacted with the central 
+allene carbon of 8 in a regioselective fashion giving rise to interme diates 15 . 
+Subsequently, buta21,32dienyl 3,62dihydro22 H2pyran232amines 9 and 10  are formed as Page 11 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+12 
+ single E2isomers through trans 2β2deacetoxypalladation. The metal catalyst is reform ed 
+at the same time.  Notably, the heteropalladation o f α2amino2β2hydroxyallenes 1 to form 
+the corresponding 3,62dihydropyranyl palladium spec ies 14  is totally chemoselective 
+toward the allenol functionality. We did not observ e the formation of azacycles from the 
+aminocyclization of the allenamine functionality in  1. 
+Scheme 9.  Mechanistic Explanation for the PalladiumuCatalyzed  
+Oxycyclization/CrossuCoupling Sequence between αuAm inouβuhydroxyallenes 1 
+and αuAllenic esters 
+PdIICl2
+HCl1
+14HNHO•
+R
+ONHRR
+MeONHR ClPdII
+15ClPdII
+MeH
+ROAcONHR
+8ROAc
+•
+Me9, 10ClPd(OAc)AcOH
+ 
+Scheme 10 outlines a mechanistic proposal for the a chievement of pyrroles 11  from 
+allenic amino alcohols 2. Initial Au I2coordination to the 1,22diene moiety gave an 
+allenegold complex 2uAu , which suffers a chemo2 and regioselective 52 exo  
+aminocyclization reaction to give the intermediate auradihydropyrrolium 16 . Loss of 
+proton generates neutral species 17 , which followed by protonolysis of the carbon–gold  
+bond afforded dihydropyrroles 18  with concurrent regeneration of the gold catalyst.  
+Heterocycles 18  then suffer a methanol elimination to give the pyr role products 11 . Page 12 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+13 
+ Scheme 10.  Mechanistic Explanation for the GolduCatalyzed Amin ocyclization 
+reaction of βuAminouγuhydroxyallenes 2   
+protonolysis
+–HNTf2HNTf22
+5-exo-dig
+aminoauration2-Au18
+1617
+NHOR
+BocHNHOR
+BocNHHOMeO
+•R
+BocAuPPh3NTf2
+NHHOMeO
+•R
+BocAuPPh3
+MeO
+AuPPh3MeO
+AuPPh3NHO
+BocRMeO
+NHO
+BocR
+11–MeOH
+ 
+In order to get further insights into the chemo2 an d regioselectivity, as well as the 
+reaction pathway, a density functional theory (DFT)  study has been performed. 
+ As a model reaction, we have selected precursor 1b . Table 2 summarizes the 
+activation barriers and relative energies for the p ossible heterocyclization steps for both 
+the amino and alcohol functionalities, from the all ene–metal complexes 1b 2Au D and the 
+less stable 1buAu P. These complexes are formed by coordination of the  distal and 
+proximal alkene bonds of the allene to the catalyst , respectively. 
+ 
+Table 2.  Relative free2energy values [M06/def22QZVP/PCM, in  kcal mol 21] for the 
+possible Au2catalyzed heterocyclization steps of 1b . Page 13 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+14 
+ Complex   Mode ∆G# ∆G 
+1b 2Au D aminocyclizations 42 exo-dig 2 3.7  213.4  
+  52 endo-trig 2 2.6  217.7  
+ oxycyclizations 52 exo-dig-  8.6  212.2  
+  62 endo-trig 2 6.1  22.3  
+1buAu P aminocyclizations 32 exo-trig-  7.8  215.0  
+  42 endo-dig 2 13.3  29.1  
+ oxycyclization s 52endo -dig 2 10.8  210.5  
+  4 exo -trig - 12.8  6.8  
+ 
+According to the calculated values, the lowest2ener gy transition structure for the 
+Au(III)2catalyzed heterocyclization is found for TS1 5uendoutrig , which belongs to the 52
+endo-trig  cyclization.1,14  Moreover, it drives to the most stable Au σ2alkeny l 
+zwitterionic intermediate I5uendoutrig . Other plausible transition structures for the 
+intramolecular nucleophilic attack of the alcohol o r amine on the triggered allene, show 
+higher barriers than TS1 5uendoutrig  (∆∆G# = 1.1–10.7 kcal mol 21). The formation of the 
+heterocyclization intermediates is exergonic for al l; only one exception is found, as the 
+strained attack of the β2allenol group onto the cen tral allene position, 42 exo-trig  
+cyclization, is slightly endergonic. In fact, the f ormation of the most stable Au σ2alkenyl 
+intermediate I5uendoutrig  is the most exergonic process (–17.7 kcal mol –1), pointing to a 
+moderately irreversible character of this heterocyc lization mode. 
+These results agree with the experimentally observe d selective formation of 32
+pyrroline 5b  and would propose a kinetic and thermodynamic cont rol of the chemo2 and 
+regioselective intramolecular aminocyclization. How ever, according to previous 
+estimation of the reaction mechanism by us 15 and others, 16 the rate2determining step 
+would be the 1,32H migration to form the product wh ich is assisted by the metal2
+complex and proceeds stepwise: release of HCl and A u–C bond excision by 
+protonolysis with HCl to end the cycle and restore the active catalyst.17 Page 14 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+15 
+ For the formation of 5b , the loss of HCl from I5uendoutrig  produces the neutral 
+complex I2 5N uAu  in an endergonic process ( ∆G = +16.2 kcal mol 21). To end, 
+protonolysis of the C2Au bond yields 5buAu  via the transition state TS3 5N uAu  with an 
+activation energy of ∆G# = +4.9 kcal mol 21. Thus, according to the calculated higher 
+energy barriers, the 1,32H migration would be the b ottleneck of the Au2catalyzed 
+formation of 5b  (Figure 1). 
+ 
+Figure 1.  Calculated free2energy profile [M06/def22QZVP/PCM,  in kcal mol 21] for 
+some plausible Au2catalyzed reactions of 1b . 
+ 
+For the Pd2catalyzed process, the calculations also  suggest that, the 52 endo-trig  
+heterocyclization by nucleophilic attack of the α2a mino moiety to the terminal allene 
+carbon of the most stable complex, 1buPd D (by 0.8 kcal mol 21) (via  TS1 5uendoutrig ) (Table 
+3), is the favored ring2closure step both from the kinetic and thermodynamic 
+perspectives, in view of the higher activation ener gy barriers ( ∆∆G# = 4.8–18.1 kcal 
+mol 21) and the lower exergonicity ( ∆∆G = 3.7–25.7 kcal mol 21) computed for other 
+plausible heterocyclizations. Notably, the endo-trig  cyclization by nucleophilic attack of 
+Page 15 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+16 
+ the β2alcohol on the terminal allene carbon, throug h TS1 6uendoutrig , also shows a low 
+activation barrier, although 4.8 kcal/mol higher, w hich unfortunately contrasts with the 
+experimental observations. 
+Table 3.  Relative free2energy values [M06/def22QZVP/PCM, in  kcal mol 21] for the 
+possible Pd2catalyzed heterocyclization steps of 1b . 
+Complex   Mode ∆G# ∆G 
+1b 2Pd D aminocyclizations 42 exo-dig 2 9.7  29.2  
+  52 endo-trig 2 2.3  212.9  
+ oxycyclizations 52 exo-dig-  15.8  28.1  
+  62 endo-trig 2 7.1  4.1  
+1buPd P aminocyclizations 32 exo-trig-  11.7  28.1  
+  42 endo-dig 2 19.9  27.7  
+ oxycyclization s 52endo -dig 2 19.0  23.0  
+  4 exo -trig - 20.4  12.8  
+ 
+On other hand, the results depicted in Scheme 6 sug gest that the selectivity of the 
+Pd2catalyzed process depends on the nature of the c oupling alkene. Thus, in the 
+presence of allyl bromide, the kinetically favored formation of the I5uendoutrig  and I6uendou
+trig  alkenyl intermediates would undergo a cross2coupli ng reaction to form 7b  and 6b , 
+respectively, while in the presence of α2allenic es ter, the formation of the oxacycles 10  
+takes place with complete regio2 and chemoselectivi ty. To account for these 
+observations and apparent discrepancies, we have pe rformed a deeper analysis. 
+The cross2coupling with allyl bromide from the alke nyl intermediate I6uendoutrig  takes 
+place as follows (Figure 2). After loss of HCl thro ugh TS2 6 (+6.0 kcal mol 21 above 1bu
+Pd D), the Pd2coordinated HCl is easily moved by the en tering allyl bromide in a 
+probable fast ligand2interchange displacement mecha nism to yield the palladium 
+complex I3 6Br . This step is slightly endergonic ( ∆G = –0.9 kcal mol 21) and has a low 
+activation barrier (1.2 kcal mol 21). This species evolves into complex I4 6Br  via  the nearly Page 16 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+17 
+ planar four2membered transition structure TS4 6Br , a saddle point related to the insertion 
+of the allylic halide C=C bond into the Pd2alkenyl bond to yield a σ2C–Pd intermediate 
+I4 6Br  and the formation of a new carbon–carbon bond. Thi s intermediate is formed in a 
+highly exergonic step (–30.1 kcal mol 21) with a low activation barrier (2.8 kcal mol 21). A 
+final elimination step yields the complexed dihydro pyran 6buPd  in a exergonic step (by 
+–8.8 kcal mol 21) through TS5 6Br  (–18.0 kcal mol 21). Overall, the reaction is highly 
+exergonic and the cyclization and coupling steps co nstitute the bottleneck of the 
+transformation. 
+Earlier computational results on palladium2catalyze d reactions have revealed that, 
+in presence of an unsaturated reactant, the cross2c oupling from the alkenyl intermediate 
+is favored over a proton shift process to yield pro tonolysis products. 12d,18 Expectedly, 
+the competitive protonolysis step from I2 6 involves a less favored process both from 
+kinetic and thermodynamic viewpoints, since our cal culations reveal a higher activation 
+barrier (transition structure 11.9 kcal mol 21 above 1buPd D) and less exergonicity (–14.4 
+kcal/mol) than the coupling2process, in agreement w ith the experimental absence of the 
+protonolysis product. 
+The formation of the 32pyrroline 7b  follows the equivalent pathway after azacyclizatio n 
+(Figure 2), namely, loss of HCl, ligand displacemen t from the metal coordination sphere, 
+insertion of the C=C bond of the allylic halide int o Pd–alkyl bond to yield a σ2C–Pd 
+intermediate, and finally, a β2elimination step. Fi rstly, the lower activation barrier for 
+the HCl release is likely due to the lower steric d istortion needed to attain the transition 
+state, whereas the higher stability of I2 5 is due to the strong H2bond of the formed HCl 
+with the amine group. This complex can coordinate t he allyl bromide to produce the 
+allyl2palladium complex I3 5Br , 0.5 kcal mol 21 less stable than I3 6Br , through a transition 
+structure TS3 5Br  showing an energy 0.4 kcal mol 21 higher than the dihydropyran Page 17 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+18 
+ counterpart ( TS3 6Br ). This intermediate species evolves into complex I4 5Br  by formation 
+of the new carbon–carbon bond via the transition st ate TS4 5Br , 0.4 kcal mol 21 less stable 
+than TS4 6Br . Finally, the elimination step leads to the comple xed 32pyrroline 7buPd  in a 
+exergonic step (by –11.7 kcal mol 21) by overcoming a low activation barrier. 
+If we compare the free energy profiles for the form ation of 6b  and 7b , a similar profile 
+for the cross2coupling process is found. However, t he rate2determining step for 6b  is the 
+cyclization, although very close to the coupling ev ent, while for 7b  the cross2coupling is 
+proposed as the rate determining step, involving a transition structure only 0.1 kcal mol 2
+1 higher than the heterocyclization for 6b . These results are supported by the 
+competitive formation of 6b  and 7b . 
+ 
+Figure 2.  Calculated free2energy profile [M06/def22QZVP/PCM,  in kcal mol 21] for the 
+Pd2catalyzed heterocyclization/cross2coupling react ion of 1b  with allyl bromide to form 
+6b  (blue) and 7b  (black). 
+Page 18 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+19 
+ Following the same analysis for the cross2coupling reaction with the α2allenic esters 
+8 to afford the dihydropyrans 10  (R = Ph), the calculations reveal critical differe nces 
+between the formation of the dihydropyran and 32pyr roline frameworks. 
+Recently, results on the palladium2catalyzed cross2 coupling process between two 
+different allenes (allenol and α2allenic ester) to form dihydropyrans were reported. 18 
+The computational analysis of the reaction mechanis ms suggested a kinetic control of 
+the chemo2 and regioselective intramolecular cycliz ation. Moreover, the calculations 
+accounted for the absence of the plausible homo2cou pling, other cross2coupling modes 
+or Pd–C protonolysis products. 
+The alkenyl palladium(II) intermediate I2 6 can coordinate an α2allenic ester ligand 
+to form the allene2Pd complex I3 6Al  (Figure 3) through an associative mechanism step 
+involving a very low energy barrier (0.9 kcal mol 21) via  TS3 6Al . This species evolves 
+into complex I4 6Al  via  the transition state TS4 6Al , which shows the incipient formation 
+of a C2C bond with the central carbon of the allene  (C–C distance = 2.107 Ǻ). This step 
+proceeds with a low energy barrier ( ∆G# = 2.7 kcal mol 21) and is strongly exergonic ( ∆G 
+= –37.7 kcal mol 21), thus suggesting an irreversible process. It shou ld be noted that 
+TS4 6Al  shows a C(sp 2)2H…π interaction 19 with the aromatic core (2.504 Ǻ). Other 
+conformations for TS4 6Al  and I4 6Al  lacking this interaction are 2.8 and 2.7 kcal mol 21 
+higher in energy, respectively (see additional comp utational results in the Supporting 
+Information). 
+Finally, a trans 2β2deacetoxypalladation step drives to the formation of the trans 2
+buta21,32dienyl2dihydropyran 10auPd , η42coordinated to Pd II . This step takes place 
+through the transition structure TS5 6Al , which shows a C–O cleavage (2.146 Ǻ) and the 
+initial coordination of the ester to the metal (2.9 51 Ǻ), with an energy 19.8 kcal mol 21 
+below 1buPd D. The overall process is highly exergonic (–30.1 kc al mol 21). Page 19 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+20 
+ A close inspection of the cross2coupling process fr om de azacyclic intermediate I2 5 
+reveals crucial differences. The corresponding comp uted reaction profiles are depicted 
+in Fig. 3, which collects the relative free energy values calculated at 298 K ( ∆G298 ). 
+Thus, our calculations put forward that the formati on of I3 5Al  is kinetic (by 1.9 kcal mol 2
+1) and thermodynamically disfavored (by 5.3 kcal mol21) over the formation of the 
+oxacycle I3 6Al . Then, the coupling step occurs via  the transition state TS4 5Al , involving 
+the C2C bond formation (2.043 Ǻ), with a free energ y 5.5 kcal mol 21 higher in energy 
+than TS4 6Al  in a strong exergonic transformation ( ∆G298 = –39.0 kcal mol 21). It should 
+be noted that TS4 5Al  shows a C(sp 3)2H…π (2.798, 3.211 Ǻ), weaker than a C(sp 2)2H…π 
+in TS4 6Al , which could account for, in part, the higher ener gy. Finally, we locate the 
+transition state TS5 5Al , a saddle point associated with the trans 2β2deacetoxypalladation 
+step, which leads to the complexed dihydropyrrole p roduct, 21uPd . Therefore, based on 
+the computed data, it can be concluded that the for mation of 10a  seems to be the most 
+favored process for the palladium2catalyzed heteroc yclization/cross2coupling sequence 
+between α2allenols and α2allenic esters, taking pla ce with regio2 and chemoselectivity, 
+which nicely agrees with the experimental findings.  Page 20 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+21 
+  
+Figure 3.  Comparison of the free2energy profiles [M06/def22Q ZVP/PCM, in kcal mol 2
+1] for the Pd2catalyzed heterocyclization/cross2coup ling reaction of 1b  with α2allenic 
+acetate  8a  to yield 10a  (blue) and the undetected dihydropyrrole product 21  (black). 
+ 
+To account for the differences found between the co upling reagents, we have 
+performed a NBO analysis of the coupling processes of allyl bromide and α2allenic 
+acetates. In the intermediate complexes I3 , the σ2donating (from the endocyclic C C sp 2 
+lone pair partially overlapping the 5s orbital on p alladium) and π2backdonating (a 
+highly polarized d π2to2pπ donation from the metal to the empty p π orbital on C C) 
+interactions between the heterocyclic scaffold and the catalyst generate a short 
+Pd −endocyclic carbon bond and a high Wiberg bond orde r (these values exceed the 
+maximum value of 0.5 for a σ bond, see additional c omputational results in the 
+Supporting Information). This effect is also reflec ted in the analysis of partial NPA 
+charges, which shows a less NPA negative charge at the PdCl fragment with increasing 
+Page 21 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+22 
+ CC2Pd bond order. Hence, the charge flow from the π–backbonding interaction of the 
+metal to the alkene/allene moiety should be lower a nd the interaction weaker. For the 
+coupling process with α2allenic acetate, a comparis on of the NBO analysis for I3 6Al  and 
+I3 5Al , reveals a higher NPA charge at the catalyst (–0.1 0 vs +0.01 e), a lower NPA 
+positive charge at the allene fragment (+0.13 vs +0 .03 e, respectively), and  lower 
+Wiberg bond orders for the Pd–C2allene interactions  for I3 5Al  (0.222 and 0.198 vs 0.186 
+and 0.155, respectively), which is also confirmed b y the lower interaction energy for 
+I3 5Al  than for I3 6Al  (∆E2 = 7.7 kcal mol 21). Additionally, in the coupling transition state, 
+TS4 5Al , the analysis also reveals a weaker interaction en ergy than for TS4 6Al  (∆E2 = 6.2 
+kcal mol 21) between the donor π orbital and the empty developing orbital on the 
+endocyclic C C atom. 
+In contrast, a comparison of the NBO analysis for I3 6Br  and I3 5Br , shows a 
+similar negative NPA charge at the catalyst (–0.11 vs –0.12 e), an analogous NPA 
+positive charge at the incoming alkene fragment (+0 .17 vs +0.19 e, respectively), and 
+equivalent Wiberg bond orders for the Pd2alkene int eraction (0.246 and 0.218 vs 0.264 
+and 0.244, respectively). This similarity is reflec ted by the small difference of 
+interaction energy (slightly lower for I3 5Br , ∆E2 = 1.3 kcal mol 21). Expectedly, the 
+coupling transition structures also reveal similar values for the interaction energy 
+between the donor orbital and the empty developing orbital on the endocyclic C atom. 
+In summary, the results suggest that the interplay of electronic effects at the heterocycle 
+and coupling reagent controls the competitive forma tion of dihydropyrans and 
+dihydropyrroles in the Pd2catalized heterocyclizati on/cross2coupling reactions of allenic 
+amino alcohols. 
+CONCLUSIONS Page 22 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+23 
+ In conclusion, the controlled preparation of 2,52di hydro21H2pyrroles, 3,62dihydro22 H2
+pyrans, and pyrroles has been achieved through swit hchable chemo2 and regioselectivity 
+in the metal2catalyzed heterocyclization reactions of allenic amino alcohols. Chemo2 
+and regioselectivity depend on both the linker elon gation as well as the type of catalyst. 
+Furthermore, in order to justify this different dem eanor, Density Functional Theory 
+calculations have been implemented. 
+EXPERIMENTAL SECTION 
+General Methods.  1H NMR and 13 C NMR spectra were recorded on 300 MHz 
+spectrometers. NMR spectra were recorded in CDCl 3 solutions, except otherwise stated. 
+Chemical shifts are given in ppm relative to TMS ( 1H, 0.0 ppm) or CDCl 3 (13 C, 77.0 
+ppm). Low and high resolution mass spectra were per formed on a QTOF LC–MS 
+spectrometer using the electrospray mode (ES) unles s otherwise stated. Specific rotation 
+[α] D is given in 10 –1 deg cm 2 g–1 at 20 °C, and the concentration ( c) is expressed in 
+grams per 100 mL. All commercially available compou nds were used without further 
+purification. Flash chromatography was performed by  using silica gel 60 (230−400 
+mesh) or neutral alumina. Products were identified by TLC (silica gel). UV light (λ = 
+254nm) and a solution of phosphomolybdic acid in Et OH (1 g of phosphomolybdic acid 
+hydrate, 100 mL EtOH) was used to develop the plate s. 
+Computational Details.  The calculations were performed with the Gaussian 09 
+suite of programs. 20  The structures were optimized with Truhlar´s dispe rsion2corrected 
+meta hybrid exchange2correlation functional M06. Th is hybrid functional has been 
+recommend for structures involving transition metal s.21,22 The quadruple2ζ quality plus 
+polarization def22QZVP basis set of Ahlrichs and co workers 23 have been applied for all 
+atoms except Au and Pd, which were treated with the  SDD ECPs. 24 The stationary Page 23 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+24 
+ points were characterized by means of harmonic anal ysis. For all the transition 
+structures, the normal mode related to the imaginar y frequency corresponds to the 
+nuclear motion along the reaction coordinates under  study. Additionally, in some cases, 
+we carried out intrinsic reaction coordinate calcul ations (IRC) to verify that the 
+transition structures connect with reactants and pr oducts. The Polarizable Continuum 
+Model (PCM) 25  was applied to consider the solvents effects. Fina lly, to estimate the 
+changes in the Gibbs energies in the presence of CH 2Cl 2 or DMF as solvent, single2
+point calculations on the optimized geometries were  carried out. The natural bond 
+orbital analysis (NBO) 26 were performed on the optimized structures. 
+General Procedure for the Deprotection of Allenylox azolidine s 3,  4a,  and  4b. 
+Preparation of NuBoc Allenic Amino Alcohols  1a, 2a, and 2b.  The corresponding 
+allenyloxazolidine 3, 4a , or 4b  (1.00 mmol) was dissolved in acetonitrile/water (1 0 mL, 
+95:5) and the solution was cooled to 0 °C. BiCl 3 (0.05 mmol) was added and the 
+mixture was stirred at RT until disappearance of th e starting material (TLC, typically 
+14–24 h). The reaction mixture was poured into a sa td. aq. solution of NaHCO 3. The 
+aqueous layer was extracted with ethyl acetate (3 x  20 mL), and the combined organic 
+extracts were dried (MgSO 4) and concentrated in vacuo to afford allenic amino  alcohols 
+1a , 2a , and 2b . Further purification was not necessary. Spectrosc opic and analytical 
+data for compounds 1a , 2a , and 2b  follow.  
+NuBoc Allenic Amino Alcohol (–)u1a. From 100 mg (0.42 mmol) of 
+allenyloxazolidine (–)2 3, compound (–)2 1a  (87 mg, quantitative yield) was obtained as a 
+colorless oil; [ α]D = –16.2 ( c 1.2, CHCl 3); 1H2NMR (300 MHz, CDCl 3, 25 oC) δ: 1.43 (s, 
+9H), 2.86 (br s, 1H), 3.62 (dd, 1H, J =  11.1, 5.5 Hz), 3.70 (dd, 1H, J =  11.1, 4.1 Hz), 
+4.23 (br s, 1H), 4.90 (dd, 2H,  J =  6.7, 3.4 Hz), 4.99 (d, J =  7.5 Hz), 5.23 (dd, 1H, J =  Page 24 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+25 
+ 12.0, 6.5 Hz); 13 C2NMR (75 MHz, CDCl 3, 25 oC) δ: 207.2, 156.0, 89.8, 79.8, 78.5, 65.4, 
+50.7, 28.3; IR (CHCl 3, cm –1): ν 3401, 3343, 1959, 1692, 1170; HRMS (ES): calcd for  
+C10 H17 NO 3 [M]+: 199.1208; found: 199.1212. 
+NuBoc Allenic Amino Alcohol (–)u2a. From 100 mg (0.34 mmol) of 
+allenyloxazolidine (–)2 4a , compound (–)2 2a  (86 mg, quantitative yield) was obtained as 
+a colorless oil; [ α]D = –85.5 ( c 0.5, CH 2Cl 2); 1H2NMR (300 MHz, C 6D6, 25 oC) δ: 1.43 
+(s, 9H), 1.66 (t, J = 3.1 Hz, 3H), 2.98 (s, 3H), 3.60 (dd, J = 11.4, 4.0 Hz, 1H), 3.73 (d, J 
+= 6.5 Hz, 1H), 3.88 (m, 2H), 4.56 (d, J = 1.8 Hz, 2H), 5.02 (d, J = 8.5 Hz, 1H); 13 C2
+NMR (75 MHz, C 6D6, 25 oC) δ: 207.8, 155.9, 96.5, 83.9, 79.1, 74.8, 62.5, 56.8,  53.3, 
+28.5 (3C), 13.5; IR (CHCl 3, cm –1): ν 3447, 1958, 1695, 1172; HRMS (ES): calcd for 
+C13 H23 NO 4 [M]+: 257.1627; found: 257.1628.  
+NuBoc Allenic Amino Alcohol (–)u2b. From 100 mg (0.28 mmol) of 
+allenyloxazolidine (–)2 4b , compound (–)2 2b  (89 mg, quantitative yield) was obtained as 
+a colorless oil; [ α]D = –23.5 ( c 0.8, CH 2Cl 2); 1H2NMR (300 MHz, C 6D6, 25 oC) δ: 1.44 
+(s, 9H), 2.98 (s, 3H), 3.49 (dd, J = 11.3, 2.7 Hz, 1H), 3.99 (m, 2H), 4.67 (br s, 1H) ,  4.88 
+(m, 2H), 5.53 (d, J = 7.6 Hz, 1H), 7.02 (t, J = 7.3 Hz, 1H), 7.21 (t, J = 7.7 Hz, 2H), 7.72 
+(d, J = 7.6 Hz, 2H); 13 C2NMR (75 MHz, C C 6D6, 25 oC) δ: 208.8, 156.0, 134.4, 129.0 
+(2C), 127.5, 127.1 (2C), 104.6, 82.4, 80.0, 79.1, 6 1.8, 57.6, 54.0, 28.5 (3C); IR (CHCl 3, 
+cm –1): ν 3437, 1940, 1703, 1174; HRMS (ES): calcd for C 18 H25 NO 4 [M]+: 319.1784; 
+found: 319.1773. 
+Procedure for the La III uCatalyzed Cleavage of NuBoc Allene 1a. Preparation 
+of Allenic Amino Alcohol  1b. La[N(SiMe 3)2]3 (0.05 mmol) was added to a stirred 
+solution of the N2Boc  allenic amino alcohol 1a  (200 mg, 1.0 mmol) in toluene (10.0 
+mL) under argon. The resulting mixture was stirred at reflux temperature until Page 25 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+26 
+ disappearance of the starting material (TLC, 2 h). The reaction was then filtered through 
+a celite plug before being concentrated under reduc ed pressure. Chromatography of the 
+residue eluting with ethyl acetate/hexanes (1:2) ga ve analytically pure adduct 1b . 
+Allenic Amino Alcohol (+)u1b. From 200 mg (1.0 mmol) of N2Boc allenic 
+amino alcohol (–)2 1a , compound (+)2 1b  (99 mg, quantitative yield) was obtained as a 
+colorless oil; [ α]D = +9.4 ( c 0.5, CHCl 3); 1H2NMR (300 MHz, CDCl 3, 25 oC) δ: 4.19 
+(dd, 1H, J =  8.5, 5.6 Hz), 4.42 (dd, 1H, J =  13.7, 6.9 Hz), 4.57 (t, 1H, J =  8.3 Hz), 4.97 
+(dt, 2H,  J =  6.4, 1.7 Hz), 5.22 (dd, 1H, J =  13.3, 6.7 Hz), 5.32 (br s, 1H); 13 C2NMR (75 
+MHz, CDCl 3, 25 oC) δ: 208.1, 90.6, 78.8, 70.1, 51.6; IR (CHCl 3, cm –1): ν 3279, 1956, 
+1228; HRMS (ES): calcd for C 5H9NO [ M]+: 99.0684; found: 99.0688. 
+ General Procedure for the IndiumuPromoted Reaction  between 3u
+Substituted Propu2uynyl Bromides and Garner’s Aldeh yde. Preparation of αu
+Allenic Alcohols 4auOH  and 4buOH. 12Bromo222butyne or 12bromo232phenyl222
+propyne (3.0 mmol) was added to a well stirred susp ension of Garner’s aldehyde (1.0 
+mmol) and indium powder (6.0 mmol) in THF/NH 4Cl (aq. sat.) (1:5, 5 mL) at 0 oC. 
+After disappearance of the starting material (TLC) the mixture was extracted with ethyl 
+acetate  (3 x 5 mL). The organic extract was washed with bri ne, dried (MgSO 4) and 
+concentrated under reduced pressure. Flash chromato graphy of the residue on 
+deactivated silica gel using ethyl acetate/hexanes mixtures gave analytically pure 
+compounds.  
+ αuAllenol (–)u4auOH.  From 680 mg (2.96 mmol) of Garner’s aldehyde, and after 
+chromatography of the residue using hexanes/ethyl a cetate (4:1) as eluent gave 
+compound (–)2 4auOH  (374 mg, 44%) as a colorless oil; [α] D = –41.3 ( c 1.2, CH 2Cl 2); 
+1H2NMR (300 MHz, C 6D6, 25 oC) δ: 4.63 (m, 2H), 3.70 (m, 4H), 3.36 (t, J = 9.8 Hz, 
+1H), 1.85 (t, J = 3.1 Hz, 3H), 1.36 (m, 15H); 13 C2NMR (75 MHz, C 6D6, 25 oC) δ: 207.9, 
+155.2, 98.8, 97.4, 79.0, 75.0,  74.8, 63.2, 46.8, 2 8.8, 28.5 (3C), 19.9, 13.7; IR (CHCl 3, Page 26 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+27 
+ cm –1): ν 3478, 1957, 1738; HRMS (ES): calcd for C 15 H25 NO 4 [M]+: 283.1784; found: 
+283.1771. 
+αuAllenol (–)u4buOH.  From 500 mg (2.18 mmol) of Garner’s aldehyde, and 
+after chromatography of the residue using hexanes/e thyl acetate (5:1) as eluent gave 
+compound (–)2 4buOH  (411 mg, 54%) as a colorless oil; [α] D = –39.1 ( c 1.0, CH 2Cl 2); 
+1H2NMR (300 MHz, C 6D6, 25 oC) δ: 7.35 (m, 2H), 7.17 (m, 3H), 5.16 (m, 2H), 3.99 (m , 
+4H), 1.43 (m, 15H); 13 C2NMR (75 MHz, C 6D6, 25 oC) δ: 208.1, 154.9, 132.0, 128.7 
+(2C), 128.2, 127.2 (2C), 109.1, 99.4 (2C), 80.0, 72 .0, 63.3, 48.0, 28.5, 28.4 (3C), 20.2; 
+IR (CHCl 3, cm –1): ν 3476, 1971, 1735; HRMS (ES): calcd for C 20 H27 NO 4 [M]+: 
+345.1940; found: 345.1929. 
+General Procedure for the Synthesis of Methoxy Alle nes  4. Tetrabutyl 
+ammonium iodide (cat), 50% aqueous sodium hydroxide  (18 mL) and dimethyl sulfate 
+(0.60 mmol) were sequentially added at room tempera ture to a solution of the 
+corresponding α2allenol (0.92 mmol) in dichlorometh ane (18 mL). The reaction was 
+stirred until disappearance of the starting materia l (TLC). Then aqueous ammonia 
+(30%) was added (2.5 mL), before being partitioned between dichloromethane and 
+water. The aqueous phase was extracted with dichlor omethane  (3 x 15 mL), the 
+combined organic extracts were dried (MgSO 4) and concentrated under reduced 
+pressure. Flash chromatography of the residue on de activated silica gel  using ethyl 
+acetate/hexanes mixtures gave analytically pure com pounds. 
+Methoxy Allene (–)u4a.  From 175 mg (0.62 mmol) of α2allenol (–)2 4auOH , and 
+after chromatography of the residue using hexanes/e thyl acetate (6:1) as eluent gave 
+compound (–)2 4a  (124 mg, 67%) as a colorless oil; [α] D = –38.9 ( c 0.9, CH 2Cl 2); 1H2
+NMR (300 MHz, C 6D6, 25 oC) δ: 4.54 (m, 2H), 3.79 (m, 4H), 3.21 (s, 3H), 1.49 (m , 
+18H); 13 C2NMR (75 MHz, C 6D6, 25 oC) δ: 207.9, 155.1, 98.8, 97.4, 79.0, 74.9,  75.0, Page 27 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+28 
+ 63.2, 56.8, 46.8, 28.8, 28.4 (3C), 19.8, 13.7; IR ( CHCl 3, cm –1): ν 1956, 1737; HRMS 
+(ES): calcd for C 16 H27 NO 4 [M]+: 297.1940; found: 297.1921.  
+Methoxy Allene (–)u4b.  From 170 mg (0.49 mmol) of α2allenol (–)2 4buOH , and 
+after chromatography of the residue using hexanes/e thyl acetate (5:1) as eluent gave 
+compound (–)2 4b  (107 mg, 61%) as a colorless oil; [α] D = –37.1 ( c 1.5, CH 2Cl 2); 1H2
+NMR (300 MHz, C 6D6, 25 oC) δ: 7.43 (m, 2H), 7.22 (m, 3H), 5.14 (m, 2H), 4.04 (m , 
+4H), 3.30 (d, J = 9.3 Hz, 3H), 1.37 (m, 15H); 13 C2NMR (75 MHz, C 6D6, 25 oC) δ: 208.0, 
+154.9, 131.9, 128.6 (2C), 128.2, 127.2 (2C), 109.0,  99.3 (2C), 79.9, 71.9, 63.2, 57.3, 
+48.0, 28.4, 28.3 (3C), 20.2; IR (CHCl 3, cm –1): ν 1955, 1739; HRMS (ES): calcd for 
+C21 H29 NO 4 [M]+: 359.2097; found: 359.2077. 
+General Procedure for the Au III uCatalyzed Cyclization of αuAminouβu
+hydroxyallenes  1. Preparation of 2,5uDihydrou1 Hupyrroles  5.  AuCl 3 (0.025 mmol) 
+was added to a stirred solution of the appropriate allenic amino alcohol 1 (0.50 mmol) 
+in dichloromethane (5 mL) under argon. The resultin g mixture was stirred at RT until 
+disappearance of the starting material (TLC, typica lly 3 hours). The reaction was then 
+quenched with brine (0.5 mL), the mixture was extra cted with ethyl acetate (3 x 5 mL), 
+and the combined extracts were washed twice with br ine. The reaction was concentrated 
+under reduced pressure. Chromatography of the resid ue eluting with hexanes/ethyl 
+acetate mixtures gave adducts 5. Spectroscopic and analytical data for pure forms of 5 
+follow. 
+2,5uDihydrou1 Hupyrrole (–)u5a. From 44 mg (0.221 mmol) of N2Boc allenic 
+amino alcohol (–)2 1a , and after chromatography of the residue using hex anes/ethyl 
+acetate (4:1) as eluent gave compound (–)2 5a  (34 mg, 77%) as a colorless oil; [ α]D = –
+58.1 (c 0.7, CHCl 3); 1H2NMR (300 MHz, CDCl 3, 25 oC) δ: 1.50 (s, 9H), 3.11 (br s, 1H), 
+3.58 (dd, 1H, J =  11.2, 7.0 Hz), 3.79 (dd, 1H, J =  11.4, 2.3 Hz), 4.09 (ddt, 1H, J =  15.6, Page 28 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+29 
+ 5.4, 2.2 Hz), 4.21 (d, 1H, J =  15.4 Hz), 4.71 (br s, 1H), 5.63 (d, 1H,  J =  4.4 Hz), 5.83 (s, 
+1H); 13 C2NMR (75 MHz, CDCl 3, 25 oC) δ: 156.6, 126.7, 126.6, 80.6, 67.6, 67.3, 54.2, 
+28.4 (3C); IR (CHCl 3, cm –1): ν 3247, 1748, 1207; HRMS (ES): calcd C 10 H17 NO 3 [M]+: 
+199.1208; found: 199.1205. 
+2,5uDihydrou1 Hupyrrole (+)u5b. From 31 mg (0.31 mmol) of α2amino2β2
+hydroxyallene (+)2 1b , and after chromatography of the residue using hex anes/ethyl 
+acetate (2:1) as eluent gave compound (+)2 5b  (25 mg, 81%) as a colorless oil; [ α]D = 
++5.4 (c 0.5, CHCl 3); 1H2NMR (300 MHz, CDCl 3, 25 oC) δ: 3.83 (m, 1H), 4.25 (dd, 1H, 
+J =  8.5, 5.1 Hz), 4.40 (ddt, 1H, J =  15.6, 3.0, 2.1 Hz), 4.61 (t, 1H, J =  8.6 Hz), 4.74 (m, 
+1H), 5.91 (dt, 1H,  J =  5.9, 2.9 Hz), 6.06 (ddd, 1H, J =  5.9, 3.7, 2.1 Hz); 13 C2NMR (75 
+MHz, CDCl 3, 25 oC) δ: 130.9, 128.9, 68.7, 64.6, 54.8; IR (CHCl 3, cm–1): ν 3325, 1247; 
+HRMS (ES): calcd C 5H9NO [ M]+: 99.0684; found: 99.0687. 
+General Procedure for the Pd II uCatalyzed Cyclization of αuAminouβu
+hydroxyallenes  1 in Presence of Allyl bromide. Preparation of Dihy dropyrans  6 
+and Dihydropyrroles  7. Palladium(II) chloride (0.005 mmol) was added to a  stirred 
+solution of the corresponding allenic amino alcohol  1 (0.10 mmol) and allyl bromide 
+(0.25 mmol)  in N,N2dimethylformamide (1.0 mL). The reaction was stirr ed under argon 
+atmosphere until disappearance of the starting mate rial (TLC, 2 h). Water (0.5 mL) was 
+added before being extracted with ethyl acetate  (3 x 4 mL). The organic phase was 
+washed with water (2 x 2 mL), dried (MgSO 4) and concentrated under reduced pressure. 
+Chromatography of the residue eluting with hexanes/ ethyl acetate mixtures gave 
+analytically pure adducts 6 and 7. 
+Preparation of Dihydropyran  (–)u6a  and Dihydropyrrole  (+)u7a. From 40 mg 
+(0.20 mmol) of α2amino2β2hydroxyallene (–)2 1a , and after chromatography of the Page 29 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+30 
+ residue using hexanes/ethyl acetate (4:1) as eluent , 22 mg (45%) of the less polar 
+compound (–)2 6a  and 10 mg (21%) of the more polar compound (+)2 7a  were obtained. 
+Dihydropyran  (–)u6a. Colorless oil; [ α]D = –47.8 ( c 0.7, CHCl 3); 1H2NMR (300 
+MHz, CDCl 3, 25 oC) δ: 1.45 (s, 9H), 2.67 (d, 2H, J =  6.8 Hz), 3.66 (dd, 1H, J =  11.4, 
+3.0 Hz), 3.79 (d, 1H, J =  12.0 Hz), 4.01 (m, 2H), 4.78 (d, 1H, J =  8.2 Hz), 5.08 (m, 2H), 
+5.59 (s, 1H), 5.75 (ddt, 1H, J =  16.4, 9.4, 6.9 Hz); 13 C2NMR (75 MHz, CDCl 3, 25 oC) δ: 
+155.1, 139.6, 134.5, 119.6, 117.2, 79.4, 69.4, 67.6 , 44.2, 37.3, 28.4 (3C); IR (CHCl 3, 
+cm –1): ν 3301, 1737, 1215; HRMS (ES): calcd C 13 H21 NO 3 [M]+: 239.1521; found: 
+239.1531. 
+Dihydropyrrole  (+)u7a. Colorless oil; [ α]D = +26.7 ( c 0.4, CHCl 3); 1H2NMR 
+(300 MHz, CDCl 3, 25 oC) δ: 1.49 (s, 9H), 2.84 (d, 2H, J =  6.6 Hz), 3.56 (dd, 1H, J =  
+11.4, 7.2 Hz), 3.75 (dd, 1H, J =  11.4, 2.2 Hz), 4.04 (m, 2H), 4.70 (br s, 1H), 5.09  (s, 
+1H), 5.14 (m, 1H), 5.30 (m, 1H), 5.81 (m, 1H); 13 C2NMR (75 MHz, CDCl 3, 25 oC) δ: 
+156.6, 139.2, 134.1, 120.4, 117.2, 80.6, 68.1, 67.6 , 55.8, 33.2, 28.5; IR (CHCl 3, cm –1): ν 
+2992, 1754, 1188; HRMS (ES): calcd C 13 H21 NO 3 [M]+: 239.1521; found: 239.1523. 
+Preparation of Dihydropyran  (–)u6b  and Dihydropyrrole  (+)u7b. From 50 
+mg (0.50 mmol) of α2amino2β2hydroxyallene (+)2 1b , and after chromatography of the 
+residue using hexanes/ethyl acetate (4:1) as eluent , 37 mg (53%) of the less polar 
+compound (–)2 6b  and 28 mg (39%) of the more polar compound (+)2 7b  were obtained. 
+Dihydropyran  (–)u6b. Colorless oil; [ α]D = –16.2 ( c 0.4, CHCl 3); 1H2NMR (300 
+MHz, CDCl 3, 25 oC) δ: 2.90 (d, 2H, J = 6.6 Hz), 3.77 (m, 1H), 4.22 (dd,  1H, J =  8.5, 5.2 
+Hz), 4.25 (m, 1H), 4.57 (t, 1H, J =  8.6 Hz), 4.74 (m, 1H), 5.13 (m, 2H), 5.53 (m, 1H),  
+5.81 (m, 1H); 13 C2NMR (75 MHz, CDCl 3, 25 oC) δ: 144.3, 133.6, 122.7, 117.5, 69.0, Page 30 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+31 
+ 64.8, 56.5, 33.1; IR (CHCl 3, cm –1): ν 3278, 1231; HRMS (ES): calcd C 8H13 NO [ M]+: 
+139.0997; found: 139.0998. 
+Dihydropyrrole  (+)u7b. Colorless oil; [ α]D = +10.4 ( c 0.3, CHCl 3); 1H2NMR 
+(300 MHz, CDCl 3, 25 oC) δ: 2.99 (d, 2H, J = 6.2 Hz), 4.03 (m, 1H), 4.05 (dd,  1H, J =  
+8.5, 7.0 Hz), 4.54 (t, 1H, J =  8.5 Hz), 4.70 (m, 1H), 5.10 (m, 2H), 5.19 (m, 1H),  5.70 (m, 
+1H), 5.76 (m, 1H); 13 C2NMR (75 MHz, CDCl 3, 25 oC) δ: 139.3, 134.3, 128.8, 117.1, 
+69.8, 50.0, 48.2, 32.7; IR (CHCl 3, cm –1): ν 2920, 1188; HRMS (ES): calcd C 8H13 NO 
+[M]+: 139.0997; found: 139.1006. 
+General Procedure for the Pd II uCatalyzed Cyclization of αuAminouβu
+hydroxyallenes  1 in Presence of αuAllenic Acetates 8. Preparation of 
+Dihydropyrans  9 and 10.  Palladium(II) chloride (0.005 mmol) was added to a  stirred 
+solution of the appropriate allenic amino alcohol 1 (0.10 mmol) and the correspondinge 
+α2allenic acetate  8 (0.30 mmol) in N,N2dimethylformamide (1.0 mL). The reaction was 
+stirred under argon atmosphere until disappearance of the starting material (TLC). 
+Water (0.5 mL) was added before being extracted wit h ethyl acetate  (3 x 4 mL). The 
+organic phase was washed with water (2 x 2 mL), dri ed (MgSO 4) and concentrated 
+under reduced pressure. Chromatography of the resid ue eluting with hexanes/ethyl 
+acetate mixtures gave analytically pure 3,62dihydro 22H2pyran232amine derivatives 9 and 
+10 . 
+Dihydropyran  (–)u9a. From 50 mg (0.25 mmol) of N2Boc allenic amino alcohol 
+(–)21a , and after chromatography of the residue using hex anes/ethyl acetate (5:1) as 
+eluent gave compound (–)2 9a  (38 mg, 44%) as a colorless oil; [ α]D = –1.2 ( c 1.3, 
+CHCl 3); 1H2NMR (300 MHz, CDCl 3, 25 oC) δ: 1.46 (s, 9H), 2.01 (d, 3H, J =  1.3 Hz), 
+3.79 (m, 2H), 4.22 (m, 2H), 4.85 (d, 1H,  J =  8.1 Hz), 5.01 (d, 1H, J =  1.0 Hz), 5.17 (d, Page 31 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+32 
+ 1H,  J =  1.12 Hz), 5.84 (d, 1H, J =  4.3 Hz), 6.52 (s, 1H), 7.30 (m, 5H); 13 C2NMR (75 
+MHz, CDCl 3, 25 oC) δ: 155.2, 150.0, 140.2, 137.6, 136.5, 129.7, 129.1 ( 2C), 128.1 (2C), 
+126.7, 123.2, 112.5, 79.6, 69.4, 67.3, 44.2, 28.4 ( 3C), 17.0; IR (CHCl 3, cm –1): ν 3343, 
+1709, 1236; HRMS (ES): calcd C 17H19 NO 3 [M – isobutene + H] +: 286.1443; found: 
+286.1451. 
+Dihydropyran  (–)u9b. From 50 mg (0.25 mmol) of N2Boc allenic amino alcohol 
+(–)21a , and after chromatography of the residue using hex anes/ethyl acetate (4:1) as 
+eluent gave compound (–)2 9b  (44 mg, 47%) as a colorless oil; [ α]D = –17.1 ( c 0.6, 
+CHCl 3); 1H2NMR (300 MHz, CDCl 3, 25 oC) δ: 1.45 (s, 9H), 2.00 (d, 3H, J =  1.2 Hz), 
+3.81 (m, 2H), 3.83 (s, 3H), 4.24 (m, 2H), 4.85 (d, 1H,  J =  8.3 Hz), 4.99 (s, 1H), 5.14 (s, 
+1H), 5.82 (d, 1H, J =  4.1 Hz), 6.45 (s, 1H), 6.90 (d, 2H, J =  8.8Hz), 7.25 (d, 2H, J =  8.7 
+Hz); 13 C2NMR (75 MHz, CDCl 3, 25 oC) δ: 159.3, 158.3, 150.2, 134.9, 131.7, 130.3 
+(2C), 129.2, 127.1, 123.1, 113.6 (2C), 112.2, 81.4,  69.0, 67.4, 55.3, 44.2, 28.4 (3C), 
+17.0; IR (CHCl 3, cm –1): ν 3237, 1718, 1195; HRMS (ES): calcd C 22 H29 NO 4 [M]+: 
+371.2097; found: 371.2099. 
+Dihydropyran  (–)u10a. From 50 mg (0.5 mmol) of α2amino2β2hydroxyallene 
+(+)21b , and after chromatography of the residue using hex anes/ethyl acetate (5:1) as 
+eluent gave compound (–)2 10a  (68 mg, 56%) as a colorless oil; [ α]D = –5.7 ( c 1.4, 
+CHCl 3); 1H2NMR (300 MHz, CDCl 3, 25 oC) δ: 1.98 (d, 3H, J =  1.4 Hz 3), 4.02 (ddd, 1H, 
+J =  14.7, 4.2, 2.3 Hz), 4.28 (dd, 1H, J =  8.6, 5.0 Hz), 4.58 (ddd, 1H, J =  14.7, 2.7, 1.6 
+Hz), 4.62 (t, 1H, J =  8.7 Hz), 4.87 (m, 1H), 5.11 (s, 1H), 5.27 (s, 1H),  5.83 (q, 1H, J =  
+1.7 Hz), 6.48 (s, 1H), 7.32 (m, 5H); 13 C2NMR (75 MHz, CDCl 3, 25 oC) δ: 146.1, 143.4, 
+137.4, 136.7, 129.3, 129.0 (2C), 128.2 (2C), 126.8,  125.9, 115.1, 68.6, 65.2, 55.1, 18.1; Page 32 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+33 
+ IR (CHCl 3, cm–1): ν 3454, 1236; HRMS (ES): calcd C 16 H19 NO [ M]+: 241.1467; found: 
+241.1475. 
+Dihydropyran  (–)u10b. From 50 mg (0.5 mmol) of α2amino2β2hydroxyallene 
+(+)21b , and after chromatography of the residue using hex anes/ethyl acetate (4:1) as 
+eluent gave compound (–)2 10b  (71 mg, 52%) as a colorless oil; [ α]D = –1.8 ( c 1.2, 
+CHCl 3); 1H2NMR (300 MHz, CDCl 3, 25 oC) δ: 1.05 (d, 3H, J =  1.3 Hz), 3.83 (s, 3H), 
+4.01 (ddd, 1H, J =  14.7, 4.2, 2.3 Hz), 4.28 (dd, 1H, J =  8.6, 5.1 Hz), 4.57 (ddd, 1H, J =  
+14.7, 2.7, 1.6 Hz), 4.61 (t, 1H, J =  8.7 Hz), 4.86 (m, 1H), 5.09 (s, 1H), 5.24 (s, 1H),  5.81 
+(q, 1H, J =  1.7 Hz), 6.41 (s, 1H), 6.90 (d, 2H, J =  8.8 Hz), 7.26 (d, 2H, J =  7.1 Hz); 
+13 C2NMR (75 MHz, CDCl 3, 25 oC) δ: 163.2, 146.3, 143.6, 135.0, 130.2 (2C), 130.0, 
+128.8, 125.8, 114.8, 113.7 (2C), 68.7, 65.2, 55.3, 55.2, 18.0; IR (CHCl 3, cm–1): ν 3461, 
+1228; HRMS (ES): calcd C 17 H21 NO 2 [M]+: 271.1572; found: 271.1580. 
+General Procedure for the Au IuCatalyzed Cyclization of βuAminouγu
+hydroxyallenes  2. Preparation of Pyrroles  11.  [(Ph 3P)AuNTf 2] (0.05 mmol) was 
+added to a stirred solution of the corresponding al lenic amino alcohol 2 (1.0 mmol) in 
+dichloromethane (4.0 mL) under argon. The resulting  mixture was stirred at room 
+temperature until disappearance of the starting mat erial (TLC, typically 2 h). After 
+filtration through a pad of Celite, the mixture was  extracted with dichloromethane (3 x 
+10 mL), and the combined extracts were washed twice  with brine. The organic layer 
+was dried (MgSO 4) and concentrated under reduced pressure. Chromato graphy 
+(deactivated silica gel or neutral alumina) of the residue eluting with ethyl 
+acetate/hexanes mixtures gave adducts 11 . 
+Pyrrole  11a. From 70 mg (0.27 mmol) of β2amino2γ2hydroxyallene 2a , and after 
+chromatography of the residue using hexanes/ethyl a cetate (3:1) as eluent gave Page 33 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+34 
+ compound 11a  (32 mg, 53%) as a colorless oil; 1H2NMR (300 MHz, C 6D6, 25 oC) δ: 
+5.85 (s, 1H), 4.68 (s, 2H), 3.47 (br s, 1H), 2.11 ( s, 3H), 1.82 (s, 3H), 1.22 (s, 9H); 13 C2
+NMR (75 MHz, C 6D6, 25 oC) δ: 151.3, 134.9, 127.4, 118.3, 115.4, 83.5, 58.8, 27 .7 (3C), 
+13.6, 11.2 (CH 3); IR (CHCl 3, cm –1): ν 3441, 2927, 1733, 1366, 1327, 1139; HRMS 
+(ES): calcd C 12 H19 NO 3 [M]+: 225.1365; found: 225.1368. 
+Pyrrole  11b. From 85 mg (0.18 mmol) of β2amino2γ2hydroxyallene 2b , and 
+after chromatography of the residue using hexanes/e thyl acetate (3:1) as eluent gave 
+compound 11a  (20 mg, 40%) as a colorless oil; 1H2NMR (300 MHz, C 6D6, 25 oC) δ: 
+7.35 (m, 2H),7.26 (m, 3H), 6.16 (s, 1H), 4.67 (s, 2 H), 2.27 (s, 3H), 1.22 (s, 9H); 13 C2
+NMR (75 MHz, C 6D6, 25 oC) δ: 151.3, 136. 5, 135.6, 129.2 (2C), 128.9, 128.8 (2 C), 
+126.7, 125.8, 114.1, 84.0, 58.7, 27.7 (3C), 14.7; I R (CHCl 3, cm –1): ν 3394, 2977, 1737, 
+1366, 1327, 1132; HRMS (ES): calcd C 17 H21 NO 3 [M]+: 287.1521; found: 287.1535. 
+ 
+ 
+ASSOCIATED CONTENT 
+Supporting Information. Copies of NMR spectra of new compounds, additional 
+computational results, and Cartesian coordinates. T his material is available free of 
+charge via the Internet at http://pubs.acs.org. 
+ACKNOWLEDGEMENTS 
+Financial support for this work from MINECO and FED ER (Projects CTQ20122336642
+C02201, CTQ20122336642C02202, CTQ20152650602C2212P,  and CTQ20152650602C22Page 34 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+35 
+ 22P) is gratefully acknowledged. ES thanks CESGA (U SC) and CTI2CSIC for 
+supercomputing time. 
+REFERENCES 
+(1)  For recent reviews on allene chemistry, see: ( a) Yang, W.; Hashmi, A. S. K. Chem. Soc. Rev . 2014 , 
+43 , 2941. (b) Lechel, T.; Pfrengle, F.; Reissig, H.2U .; Zimmer, R. ChemCatChem  2013 , 5, 2100. (c) 
+Yu, S.; Ma, S. Angew. Chem. Int. Ed.  2012 , 51 , 3074. (d) Hashmi, A. S. K. Angew. Chem. Int. Ed.  
+2000 , 39 , 3590. 
+(2) For the first gold2catalyzed conversion of alle nes, see: Hashmi, A. S. K.; Schwarz, L.; Choi, J. H .; 
+Frost, T. M. Angew. Chem. Int. Ed.  2000 , 39 , 2285. 
+(3) Winter, C.; Krause, N. Angew. Chem. Int. Ed.  2009 , 48 , 6339. 
+(4) For other selectivity switches in transition me tal catalysis, see for example: (a) Hashmi, A. S. K .; 
+Schwarz, L.; Bats, J. W. J. Prakt. Chem.  2000 , 342 , 40. For competing nucleophiles in similar 
+distance, see: (b) A. S. K. Hashmi, P. Haufe, C. Sc hmid, A. R. Nass, W. Frey, Chem. Eur. J. 2006 , 12 , 
+5376. (c) A. S. K. Hashmi, A. M. Schuster, S. Gaill ard, L. Cavallo, A. Poater, S. P. Nolan, 
+Organometallics  2011 , 30 , 6328. 
+(5) Hashmi, A. S. K. Angew. Chem. Int. Ed.  2010 , 49 , 5232. 
+(6) Alcaide, B.; Almendros, P.; Quirós, M. T.; Fern ández, I. Beilstein J. Org. Chem.  2013 , 9, 818. 
+(7) Alcaide, B.; Almendros, P.; Cembellín, S.; Mart ínez del Campo, T.; Fernández, I. Chem. Commun.  
+2013 , 49 , 1282. 
+(8) For the gold2catalyzed cycloisomerization of α2aminoallenes to pyrrolines, see: (a) Morita, N.; 
+Krause, N. Eur. J. Org. Chem.  2006 , 4634. (b) Morita, N.; Krause, N. Org. Lett.  2004 , 6, 4121.  
+(9) For the palladium2catalyzed cyclization of hete ro2substituted allenes in the presence of allylic h alides, 
+see: (a) Ma, S.; Yu, F.; Gao, W . J. Org. Chem.  2003 , 68 , 5943. (b) Ma, S.; Gao, W. J. Org. Chem.  
+2002 , 67 , 6104. (c) Ma, S.; Gao, W. Tetrahedron Lett.  2000 , 41 , 8933.  
+(10) Alcaide B.; Almendros, P.; Martínez del Campo,  T. Angew. Chem. Int. Ed.  2006 , 45 , 4501. 
+(11) (a) Arredondo, V.M.; McDonald, F.E.; Marks, T. J. J. Am. Chem. Soc.  1998 , 120 , 4871. (b) Kim, 
+Y.K.; Livinghouse, T.; Bercaw, J.E. Tetrahedron Lett.  2001 , 42 , 2933. (c) Burgstein, M.R.; 
+Berberich, H.; Roesky,  P.W. Chem. Eur. J.  2001 , 7, 3078. (d) Hong, S.; Marks,  T.J. Acc. Chem. Res.  
+2004 , 37 , 673. (e) Tobisch, S. Chem. Eur. J.  2006 , 12 , 2520. 
+(12)(a) Yu, X.; Seo, S.; Marks, T.J. J. Am. Chem. Soc.  2007 , 129 , 7244. (b) Seo, S.; Yu, X.; Marks, T.J. J. 
+Am. Chem. Soc.  2009 , 131 , 263. (c) Alcaide, B.; Almendros, P.; Martínez del  Campo, T.; Soriano, E.; 
+Marco2Contelles, J.L. Chem. Eur. J. 2009 , 15 , 1901. (d) Alcaide, B.; Almendros, P.; Martínez de l 
+Campo,T.; Soriano, E.; Marco2Contelles, J.L. Chem. Eur. J. 2009 , 15 , 1909. 
+(13) (a) Tan, S. M.; Willis, A. C.; Paddon2Row, M. N.; Sherburn, M. S. Angew. Chem. Int. Ed.  2016 , 55 , 
+3081. (b) Kobayashi, S.; Kudo, K.; Ito, A.; Hirama,  S.; Otani, T.;  
+Saito, T. Org. Biomol. Chem.  2014 , 12 , 4061. (c) Kobayashi, S.; Furuya, T.; Otani, T.; S aito, T. 
+Tetrahedron Lett.  2008 , 49 , 4513. (d) Dion, A.; Dubé, P.; Spino, C. Org Lett.  2005 , 7, 5601. 
+(14) (a) Marshall, J.A.; Wang, X.2J. J. Org. Chem . 1990 , 55 , 2995. (b) Schierle, K.; Vahle, R.; Steckhan, 
+E. Eur. J. Org. Chem.  1998 , 509. (c) Billet, M.; Schoenfelder, A.; Klotz, P.;  Mann, A. Tetrahedron 
+Lett . 2002 , 43 , 1453. (d) Hashmi, A. S. K.; Blanco, M. C.; Fische r, D.; Bats, J.W. Eur. J. Org. Chem ., 
+2006 , 1387. (e) Gockel, B.; Krause, N. Org. Lett. 2006 , 8, 4485. (f) Asikainen, M.; Krause, N. Adv. 
+Synth. Catal ., 2009 , 351 , 2305. (g) Eom, D.; Kang, D.; Lee, P.H. J. Org. Chem ., 2010 , 75 , 7447. 
+(15) Alcaide, B.; Almendros, P.; Martínez del Campo , T.; Quirós, M. T.; Soriano, E.; Marco2Contelles, 
+J.L. Chem. Eur. J. 2009 , 15 , 9127. 
+(16) Zhu, R.2X.; Zhang, D.2J.; Guo, J.2X.; Mu, J.2L .; Duan, C.2G.; Liu , C.2B. J. Phys. Chem. A  2010 , 114 , 
+4689. Page 35 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+ 
+36 
+ (17)The participation of the chloride ligands has b een described previously, see: (a) Lemière, G.; Gan don, 
+V.; Agenet, N.; Goddard, J.2P2; de Kozak, A.; Auber t, C.; Fensterbank, L.; Malacria, M. Angew.  
+Chem. Int. Ed.  2006 , 45, 7596. (b) Xia, Y.; Dudnik, A. S.; Gevorgyan, V.; Li, Y. J. Am. Chem. Soc.  
+2008 , 130 , 6940. 
+(18) Alcaide, B.; Almendros, P.; Martínez del Campo , T.; Soriano, E.; Marco2Contelles, J.L. Chem. 
+Eur. J. 2013 , 19 , 14233. 
+(19) Scheiner, S. Hydrogen Bonding: A Theoretical Perspective , Oxford University Press, 1997. 
+(20) Gaussian 09, Revision D.01,Frisch, M. J.; Truc ks, G. W.; Schlegel, H. B.; Scuseria, G. E.; Robb, M. 
+A.; Cheeseman, J. R.; Scalmani, G.; Barone, V.; Men nucci, B.; Petersson, G. A.; Nakatsuji, H.; 
+Caricato, M.; Li, X.; Hratchian, H. P.; Izmaylov, A . F.; Bloino, J.; Zheng, G.; Sonnenberg, J. L.; 
+Hada, M.; Ehara, M.; Toyota, K.;  Fukuda, R.; Haseg awa, J.; Ishida, M.; Nakajima, T.; Honda, Y.;  
+Kitao, O.; Nakai, H.; Vreven, T.; Montgomery, J. A. ; Peralta, Jr., J. E.;  Ogliaro, F.; Bearpark, M.; 
+Heyd, J. J.; Brothers, E.; Kudin, K. N.; Staroverov , V. N.; Keith, T.; Kobayashi, R.; Normand, J.;  
+Raghavachari, K.; Rendell, A.; Burant, J. C.; Iyeng ar, S. S.; Tomasi, J.; Cossi, M.; Rega, N.; Millam,  
+J. M.;  Klene, M.; Knox, J. E.; Cross, J. B.; Bakke n, V.; Adamo, C. Jaramillo, J.; Gomperts, R.; 
+Stratmann, R. E.; Yazyev, O.; Austin, A. J.; Cammi,  R.; Pomelli, C.; Ochterski, J. W.; Martin, R. L.; 
+Morokuma, K.; Zakrzewski, V. G.; Voth, G. A.; Salva dor, P.; Dannenberg, J. J.; Dapprich, S.; 
+Daniels, A. D.; Farkas, O.; Foresman, J. B.; Ortiz,  J. V.; Cioslowski, J.; Fox, D. J. Gaussian, Inc., 
+Wallingford CT, 2013. 
+(21) (a) Zhao, Y.; Truhlar, D.G. Acc. Chem. Res.  2008 , 41 , 157. (b) Zhao, Y.; Truhlar, D.G. Theor. Chem. 
+Acc . 2008 , 120, 215.  
+(22) (a) Faza O. N.; López, C. S. Top. Curr. Chem.  2015 , 357 , 213. (b) Nieto2Faza, O.; Álvarez2
+Rodríguez, R.; Silva2López, C. Teor. Chem. Acc.  2011 , 128 , 647. (c) Kang, R.; Chen, H.; Shaik, S.; 
+Yao, J. J. Chem. Theory Comput . 2011 , 7, 4002. 
+(23) Weigend, F.; Ahlrichs, R. Phys. Chem. Chem. Phys ., 2005 , 7, 3297. 
+(24) Andrae, D.; Haeussermann, U.; Dolg, M.; Stoll,  H.; Preuss, H. Theor. Chim. Acta , 1990 , 77 , 123. 
+(25) (a) Miertus, S.; Scrocco, E.; Tomasi, J. Chem. Phys.  1981 , 55 , 117. (b) Pascual2Ahuir, J.L.; Silla, E.; 
+Tuñón, I. J. Comput. Chem . 1994 , 15 , 1127. (c) Barone, V.; Cossi, M. J. Phys. Chem. A  1998 , 102 , 
+1995. 
+(26) (a) Reed, A. E.; Weinhold, F. J. Chem. Phys . 1985 , 83 , 1736. (b) Reed, A. E.; Weinstock,R.B.; 
+Weinhold, F. J. Chem. Phys . 1985 , 83 , 735. (c) Reed, A. E.; Curtiss, L.A.; Weinhold, F.  Chem. Rev.  
+1988 , 88 , 899. 
+ 
+ Page 36 of 36
+ACS Paragon Plus EnvironmentThe Journal of Organic Chemistry 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60

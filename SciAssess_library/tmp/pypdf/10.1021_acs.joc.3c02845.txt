@@ -1,0 +1,546 @@
+Benzoxaborole Catalyst Embedded with aLewis Base: AHighly
+Active and Selective Catalyst forcis-1,2-diol Modification
+ShuheiKusano,* YujiYamada,andShinyaHagihara
+Cite This:J.Org.Chem.2024,89,6714−6722
+ Read Online
+ACCESS
+ Metrics &More
+ Article Recommendations +sıSupporting Information
+ABSTRACT: Theregioselective modification ofpolyols allows rapidaccess totheirderivatives, thereby accelerating thepolyol-
+related biology anddrugdiscovery. Wepreviously reported thatbenzoxaborole isapotent catalyst fortheregioselective modification
+ofpolyols containing acis-1,2-diol structure. Inthisstudy, wedeveloped abifunctional benzoxaborole catalyst embedded witha
+Lewis base.Benzoxaborole andLewis basegroups weredesigned tocooperatively activate asubstrate (cis-1,2-diol) andreactant
+(electrophile), respectively, hence lowering thereaction barrier forthecis-1,2-diol moiety. Thebifunctional catalyst indeed exhibited
+asignificantly higher catalytic activity andselectivity forcis-1,2-diol modifications rather thanabenzoxaborole catalyst without a
+Lewis basegroup. Mechanistic analyses, usingbothexperimental andtheoretical methods, supported thedesign ofourcatalyst. The
+bifunctional catalyst reported herein would beanewtoolforthestraightforward synthesis ofpolyol derivatives.
+■INTRODUCTION
+Over 50polyol derivatives ofnatural products and
+carbohydrates havebeen approved asdrugs andclinical
+diagnostic agents since2000.1Intheirdevelopment processes,
+diverse derivatives ofpolyols havebeensynthesized toexplore
+newandpromising candidates forpharmaceutical agents.
+However, thechemical modification ofpolyols isalaborious
+tasksince theyhavemultiple hydroxyl groups, showing a
+similar reactivity. Protecting groups aretypically required to
+modify aspecific siteandsuppress thesidereactions. The
+synthetic strategy depending onprotecting groups hasan
+inherent drawback: tedious protection−deprotection sequen-
+cesresult inlengthy andinefficient synthetic processes.2,3
+Apromising approach forrapidaccess topolyol derivatives
+isacatalyst-controlled reaction thatenables thedirect and
+regioselective modification ofpolyols without protecting
+groups (orwithaminute usage).4−7Organotin catalysts
+(Me 2SnCl 2,Bu2SnCl 2,andBu2SnO) regioselectively activate a
+hydroxyl group oncarbohydrates viathestannylene acetal
+formation, thereby enabling thedirect acylation, sulfonylation,
+andalkylation.8,9Transition metal catalysts withchiral ligands
+alsocanmediate regioselective modifications ofcarbohy-
+drates.10,11Various organic catalysts, including chiral phos-
+phoric acids,12chiral carbenes,13chiral Lewis bases,14−16andpeptides,17−19havebeensuccessfully applied forthedirect and
+regioselective modification ofpolyols.
+Organoboron acids arealsopotent catalysts forthe
+regioselective modification ofpolyols.20−23Acommon
+mechanism involves theselective recognition andactivation
+ofthecis-1,2-diol structure ofpolyolsviatetra-coordinated
+boronate formation, which isacatalytically active intermediate
+(Figure 1).Thisconcept ofdiolactivation waspioneeringly
+established byAoyama andco-workers withastoichiometric
+amount ofboronic acids (Figure 1A).24,25Currently, this
+reaction strategy hasbeenelaborated asacatalytic reaction
+(Figure 1B).Taylor andco-workers devised borinic acidsthat
+catalyzed theregioselective acylation, alkylation, sulfonylation,
+sulfamoylation, sulfation, andglycosylation ofpolyols.26−30
+Araiandco-workers developed achiralbenzazaborole catalyst
+andused itforregioselective sulfonylation usingN-
+methylimidazole asacocatalyst.31Shimada andco-workers
+exploited aboronic acidcatalyst, bearing amethyl imidazole
+Received: December 13,2023
+Revised: March 29,2024
+Accepted: April18,2024
+Published: April26,2024
+Article pubs.acs.org/joc
+©2024American Chemical Society
+6714https://doi.org/10.1021/acs.joc.3c02845
+J.Org.Chem.2024,89,6714−6722
+Downloaded via HUNAN NORMAL UNIV on May 20, 2024 at 15:47:56 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+group thatpromotes thecatalytic active boronate formation by
+generating aninternal B−Ndative bond.32,33Concurrently, we
+havereported benzoxaborole (BO) catalysts (Figure 2A).34
+Theoutstanding cis-1,2-diol affinity ofBO35,36offers good
+activity andregioselectivity inthecatalyst-controlled mod-
+ifications ofcarbohydrates. Intherecent studybyGademann
+etal.,theyemployed anorganoboron acidcatalyst and
+concisely prepared derivatives offidaxomicin antibiotics via
+regioselective acylations. Theysuccessfully discovered anew
+drugcandidate withpromising antibiotic activity fromthe
+derivatives.37
+Improvements inbothcatalytic activity andselectivity are
+required forfurther application oforganoboron acidsinpolyol
+modifications. Wepreviously showed thattheelectronic
+perturbation oftheboron atomcenter ofBOimproved thecatalytic activity andselectivity (Figure 2A).34Theinstallation
+ofelectron-withdrawing groups, suchasfluoro- andtrifluor-
+omethyl groups, waseffective inimproving thecatalytic
+performance. Seeking amorepotent BOcatalyst, weenvisaged
+thebifunctionalization ofBOanddesigned aLewis base(LB)
+group-attached BO−LB catalyst (Figure 2B).BOandLB,two
+independent catalytic sites, aresupposed toactivate the
+substrate viaboronate formation andelectrophiles via
+nucleophilic addition, respectively. Weanticipated thatthe
+cooperative activation should lower therequired freeenergy
+formodification ofthecis-1,2-diol moiety andhence confer
+improved catalytic activity andselectivity. Enzymes innature
+utilize theconcerted catalytic machinery andachieve thesite-
+selective modification ofdensely functionalized natural
+products, including apolyol.38Again, thebifunctionalization
+oforganocatalysts hasbeenbroadly accepted asaneffective
+approach forincreasing thecatalytic potential.39Thenewly
+developed bifunctional BO−LB catalyst exhibited significantly
+improved catalytic activity andselectivity incis-1,2-diol
+modification reactions. Mechanistic studies weresupportive
+forthedesign ofourcatalyst. Herein, wepresent the
+development, scope, limitations, andmechanistic details of
+BO−LB catalysts.■RESULTS AND DISCUSSION
+WechoseN,N-dimethylamino, pyrrolidinyl, andimidazolyl
+groups asLBmoieties40−43andinstalled thematthe6-or7-
+position oftheBOskeleton viaamethylene linkage (1and2,
+Table 1).Catalysts1and2wereconcisely synthesized from3
+and4,respectively, ascommon intermediates (Schemes S1and
+S2).Thechemical structures of1and2werecharacterized by
+NMR andhigh-resolution massspectroscopy. Thesynthetic
+details aredescribed intheSupporting Information.
+Weinitially evaluated thecatalytic activity andselectivity of
+1−4byemploying thecompetitive benzoylation ofcis-and
+Figure1.Cis-1,2-diol activation byorganoboron acidderivatives. (A)Aoyama’s strategy withboronic acids. (B)Recently reported boronic and
+borinic acidcatalysts.
+Figure2.(A)Previous work: BOcatalyzed-diol modification. (B)
+Thiswork: bifunctional BOcatalyst embedded withaLewis base.The Journal ofOrganic Chemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c02845
+J.Org.Chem.2024,89,6714−67226715
+
+trans-1,2-cyclohexanediols (cis-5 andtrans-5) asamodel
+reaction. Allreactions wereperformed inthepresence of5
+mol%catalyst (Table 1andFigure S1).Theproduct yields of
+6-substituted catalysts1aand1bwerecomparable withthose
+of3without theLBgroup (entries 1,2,and7).Incontrast,cis-
+diolselectivity (cis-6a vstrans-6a) wasaltered. Catalyst1a
+showed anincrease ofcis-selectivity (17:1), whereas1b
+showed comparable selectivity. Thispositive effect ofthe
+N,N-dimethylamino group onselectivity wasmorepronounced
+for7-substituted 2a.Theselectivity forcis-6aovertrans-6a was
+>20:1 (entry 4).Catalyst2aalsoexhibited animprovement in
+theproduct yield.Theproximity oftheboron atomandtheLB
+group on2amight allow them toeffectively function ina
+cooperative manner, asinourcatalyst design. Thisspeculation
+issupported bycontrol experiments usingN,N-dimethylben-
+zylamine, which isthought tobetheLBmoiety of2a.While
+N,N-dimethylbenzylamine slightly promotes thebenzyolation
+(entries 9and11),thecocatalyst system of4andN,N-
+dimethylbenzylamine (entry 12)didnotshow anoticeable
+improvement oftheproduct yieldandselectivity suchasobserved for2a,rather slightly decreasing cis-selectivity. These
+results suggest thatN,N-dimethylbenzylamine possibly acti-
+vatesBzClandthatthecloselocation ofbothBOandLB
+catalytic centers isimportant for2a,exerting highcatalytic
+activity. Further detailofthecatalytic mechanism isdiscussed
+inalaterparagraph. Catalyst2bafforded theincreased yield
+andselectivity compared to4(entries 5and8),buttoalesser
+extent than1a.Both1cand2cbearing imidazolyl groups
+showed diminished cis-selectivity (entries 3and6).Thiscanbe
+explained bytheimidazolyl group independently mediating the
+benzoylation ofbothcis-5andtrans-5 asabackground
+reaction, suchas1-methylimidazole, mediating anonselective
+reaction (entry 10).Thus,2awasselected asasignificantly
+active andselective catalyst.
+Next, weoptimized thereaction conditions, including the
+solvent andthecatalyst amount. Among thefiveexamined
+solvents (Table S1),2ashowed thehighyield andcis-
+selectivity inCH3CNandCH2Cl2.
+Thecatalytic activity andtheselectivity decreased inTHF
+and1,4-dioxane. Theproduct yieldincreased upto79%withTable1.Competitive Benzoylation ofcis-5andtrans-5a
+entry catalyst yield(%) cis-6a/trans-6a
+1 1a·HCl 40 17:1
+2 1b·HCl 40 12:1
+3 1c 63 3.0:1
+4 2a·HCl 72 >20:1
+5 2b·HCl 47 12:1
+6 2c 44 1:1
+7 3 35 11:1
+8 4 31 7.0:1
+9 none 4 1:1
+10 1-methylimidazole 73 1:1
+11 N,N-dimethylbenzylamine 13 0.8:1
+12b4+N,N-dimethylbenzylamine 36 3.7:1
+a
+When using1·HCl and2·HCl ascatalysts, 0.315mmol ofDIPEA wasadded. These yields andproduct ratiosweredetermined by1HNMR using
+mesitylene asaninternal standard. These values aretheaverage oftheindependent twoexperiments.bCatalyst4(5mol%)andN,N-
+dimethylbenzylamine (5mol%)wereused.The Journal ofOrganic Chemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c02845
+J.Org.Chem.2024,89,6714−67226716
+
+highcis-selectivity byremoving water using 3Åmolecular
+sieves (MS3Å) fromthereaction medium (CH 3CN)(Table
+S1).Notably, the2a-catalyzed benzoylation ofcis-5was
+remarkedly rapid(Table S2).Thebenzoylation wascompleted
+within 15mininthepresence of5mol%catalyst. Only1mol
+%catalyst wassufficient toobtain over80%yieldofcis-6a
+within 60min.
+Weexplored thetolerance ofelectrophiles under the
+optimized condition using 1mol%catalyst inCD3CNand
+MS3Å (Table 2andFigures S2−S5). Acylation reactions with
+various aryl-andalkylacylchlorides proceeded ingoodyields
+(6a−6e, 83−98%) andshort reaction times (13−65 min),
+except pivaloyl chloride (6f)(Table 2A).Carbonate formation
+withchloroformates alsoproceeded wellandproduced the
+corresponding carbonates 6gand6hingoodyields (Table
+2B).Thiocarbonate formation withphenyl chlorothioformate
+wasnegligible (6i).These2a-catalyzed acylation andcarbonate
+formation proceeded inashorttimeandwithgoodyields ona
+largescale(Table 2E).Catalyst2aaccelerated tosylation (6j),
+butthereaction ratewascomparable withthatof4without an
+LBgroup (Table 2C).Catalyst2ashowed inferior catalytic
+activity than4forthecarbamate formation withphenyl
+isocyanate (6k) (Table 2D). Given those tolerances of
+electrophiles, thecoincidence between thenucleophilicity of
+theN,N-dimethylamino group andtheinherent reactivity of
+electrophiles might becrucial for2atoexerthighcatalytic
+activity. Theelectrophiles, Piv−Cl, Ts−Cl, andPh−NCO,
+werepresumably incompatible for2aowing totheirstericor
+electronic natures.44,45Indeed, weobserved thatPiv−Cl
+remained intactinthereaction mixture (Figure S3),suggestive
+ofthesterichindrance ofPiv−Cl, preventing theactivation by
+theN,N-dimethylamino group.
+Ourcatalyst system wastolerated formany other diol
+compounds (Table 3andFigures S6−S9). Catalyst2a
+accelerated thebenzoylation offive-andeight-membered
+cycliccis-1,2-diols andafforded mono-benzoylated adducts8a
+and8bingoodyields. Likewise,2ashowed excellent catalytic
+activity forbothlinear 1,2-and1,3-diol andprovided8cand
+8dingoodyields. Intriguingly, thebenzoylation of1,4-linear
+diol7ewasalsopromoted inthepresence of2a.Since the
+seven-membered boronate formation isthermodynamically
+disfavored,46wespeculate thatthebenzoylation of7ewas
+mostly mediated viathemonodentate coordination of7e
+(Figure S10). Thiswould beinlinewiththeformation of
+bisbenzoylated 8e′(4%). Wefurther explored thesubstrate
+scope of2abyusingotherelectrophiles (Table 3B).Forallof
+thetested reactions, including acylation andcarbonate
+formation, monofunctionalized products (9a−9d) were
+obtained inrapid andgood yields. Catalyst2awasalso
+tolerated onthelarge-scale synthesis andprovided the
+products (9cand9d)inhighyields (Table 3C).However,
+whenTroc-Cl wasusedasanelectrophile, 9bwasobtained in
+amoderate yield.Thisisduetothegeneration ofbyproduct
+9b’,presumably formed viatheintramolecular cyclization of
+9b.
+Withthesescopes andlimitations inourmind, weexplored
+thecatalyst-controlled modification ofacarbohydrate. We
+chose non-orpartially protected carbohydrates having thecis-
+1,2-diol structure, including mannopyranoside 10a,galactopyr-
+anoside10b,fucopyranoside 10c,andrhamnopyranoside 10d.
+Weused2.5mol%2abecause ofthelowerconversion inthe
+presence ofa1mol%catalyst. Asshown inTable 4,the
+benzoylation proceeded preferentially at3-OH inmoderate togoodyields (50−87%). Likewise,2amediated otheracylation
+reactions andcarbonate formations inthe3-OH selectiveTable2.Tolerance ofElectrophilesa
+aReactions wereperformed ona0.100 mmol scale. Yields were
+determined by1HNMR using mesitylene asaninternal standard.
+Product yieldwithout catalysts isshown intheparentheses.b0.21
+equivofDIPEA wasused.cReactions wereperformed ona1.00mmol
+scaleinCH3CN.Isolated yields areshown.The Journal ofOrganic Chemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c02845
+J.Org.Chem.2024,89,6714−67226717
+
+manner andgavetheproducts12a−12d in60−94% yields. We
+observed relatively lower conversions inthecarbonate
+formation of10candthebenzoylation of10d.There might
+beadisfavored pairofcarbohydrate substrates andelectro-
+philes for2alikelyduetostericorotherreasons.
+Wethenturned ourattention toelucidate theunderlying
+catalytic mechanism of2aandstudied howtheN,N-
+dimethylamino group participates inthecatalytic cycleand
+endows theremarkable catalytic activity andselectivity. Atthe
+outset, weconfirmed that2aforms thetetra-coordinatedboronate withcis-1,2-diol thatispostulated tobean
+intermediate fordiolactivation. Inthe11BNMR spectra of
+2a(Figure S11),weobserved anewsignalat11ppmuponthe
+addition ofcis-5.Thisupfield shiftof11Bresonance inthe
+presence ofcis-5indicates thetetra-coordinated boronate
+formation between2aandcis-5.47Wethenassessed the
+possibility thattheN,N-dimethylamino group nucleophilically
+activates theelectrophiles inourinitial catalyst design. We
+prepared 13asanon-nucleophilic control catalyst and
+compared thecatalytic activities of2aand13(Figure 3).Table3.Substrate Scopeof2aa
+aReactions wereperformed ona0.100 mmol scale.Yields weredetermined by1HNMR usingmesitylene asaninternal standard. Product yield
+without catalysts isshown intheparentheses.bNotdetermined duetoaquitelowyield.cReactions wereperformed ona1.00mmol scalein
+CH3CN.Isolated yields areshown.The Journal ofOrganic Chemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c02845
+J.Org.Chem.2024,89,6714−67226718
+
+Thereaction rateof13wasmuch slower thanthatof2abut
+comparable tothatof4.Thus, thenucleophilic nature ofthe
+N,N-dimethylamino group might berequired forthe
+remarkable catalytic reactivity of2a.Asanalternative
+possibility, weevaluated whether theN,N-diemthylamino
+group facilitates catalytically active boronate formation. To
+thisend,wecompared theassociation constants (Ka)of2aand
+4forcis-5.TheKavalues of2a−cis-5 and4−cis-5 complexes
+wereacquired from1HNMR titrations as14and29M−1,
+respectively (Figures S12andS13). Catalyst2aexhibited asubstrate (diol) affinity lower thanthatof4.Collectively, the
+N,N-dimethylamino group presumably modulates thenucleo-
+philic steprather thanfacilitating thecatalytically active
+intermediate formation.
+Tofurther elucidate thecatalytic mechanism, density
+functional theory (DFT) calculations wereperformed forthe
+2a-and4-catalyzed benzoylation ofcis-5.Weacquired the
+DFT-computed freeenergies attheB3LYP-D3BJ/6-311+
++G(d,p) leveloftheory inCH3CN(Figure 4,pathsA−C). For
+the2a-catalyzed reaction, wecalculated twopossible paths: (i)Table4.Catalyst-Controlled Modifications ofNon-orPartiallyProtected Carbohydratesa
+aReactions wereperformed ona0.200 mmol scale.Isolated yields areshown. Product yieldwithout catalysts isshown inparentheses, which is
+determined by1HNMR usingmesitylene asaninternal standard.b5mol%2awasused.
+Figure3.Comparison ofthecatalytic activity of2a,4,and13.The Journal ofOrganic Chemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c02845
+J.Org.Chem.2024,89,6714−67226719
+
+thenucleophilic activation ofBzClbytheN,N-dimethylamino
+group isinvolved inpathAand(ii)thenucleophilic activation
+ofBzClbytheN,N-dimethylamino group isnotinvolved in
+pathB.Inaddition, weperformed thetransition state(TS)
+calculations forthenucleophilic stepoftheboronate
+intermediate inpaths AandC.Asshown inFigure 4,path
+Aisenergetically favored overpaths BandCthrough the
+whole catalytic process. Ofnote,theTSenergy inpathAwas
+10.5kcal/mol lowerthanthatinpathC.While thefreeenergy
+inpathBwithout theactivation ofBzClwascomparable with
+thatinpathC.Thus, theintramolecular acyltransfer reaction
+fromtheN,N-dimethylamino group toboronate would be
+feasible andmore favored pathway rather than the
+intermolecular acylation between boronate andBzCl. Alto-
+gether, mechanical studies byexperimental andtheoretical
+analyses support ourideathattheN,N-dimethylamino group
+nucleophilically activates theelectrophiles andlowers the
+acquired reaction barrier inconcert withthediolactivation of
+BO.Further mechanical studies tocomprehensively explain the
+catalytic performance of2aareunderway.■CONCLUSIONS
+Inconclusion, thisstudypresents thedevelopment ofBO−LB
+catalysts1and2toimprove thecatalytic activity andselectivity
+ofBO.Thekeytooursuccess indeveloping thesignificantly
+active catalyst2awasthesimple introduction oftheN,N-
+dimethylamino group viathemethylene linkage atthe7-
+position oftheBOskeleton. Mechanistic studies were
+supportive forourcatalyst design thatBOandLBgroupscooperatively activate thesubstrate andreactant, respectively.
+Catalyst2awould beanewavenue forfacilitating polyol
+derivatizations. Wealsoshowed thatthebifunctionalization of
+BOisapromising approach forexpanding thecatalytic
+properties ofBO.Ledbythissuccess, wearecurrently
+enthusiastic about developing novel bifunctional BOcatalysts
+thatcanenable avariety ofdiolmodification reactions thatare
+difficult viadiolactivation byBO.
+■ASSOCIATED CONTENT
+Data Availability Statement
+Thedataunderlying thisstudy areavailable inthepublished
+article anditsSupporting Information.
++sıSupporting Information
+TheSupporting Information isavailable freeofcharge at
+https://pubs.acs.org/doi/10.1021/acs.joc.3c02845.
+Experimental details, NMR spectra, andDFT calcu-
+lations (PDF)
+■AUTHOR INFORMATION
+Corresponding Author
+ShuheiKusano −RIKENCenterforSustainable Resource
+Science,Wako,Saitama351-0198, Japan;
+ orcid.org/
+0000-0002-0787-7118; Email: shuhei.kusano@riken.jp
+Figure4.DFT-calculated energy diagram for2a-and4-catalyzed benzoylation ofcis-5.PathA(blue):2a-catalyzed reaction withthenucleophilic
+activation ofthedimethylamino group. PathB(green):2-catalyzed reaction without thenucleophilic activation ofthedimethylamino group. Path
+C(red):4-catalyzed reaction. Thecalculations wereperformed attheB3LYP-D3BJ/6-311++G(d,p)-PCM(CH3CN)level.The Journal ofOrganic Chemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c02845
+J.Org.Chem.2024,89,6714−67226720
+
+Authors
+YujiYamada −Department ofChemistry, FacultyofScience,
+FukuokaUniversity, Fukuoka814-0180, Japan;
+orcid.org/0000-0002-9977-0755
+ShinyaHagihara −RIKENCenterforSustainable Resource
+Science,Wako,Saitama351-0198, Japan
+Complete contact information isavailable at:
+https://pubs.acs.org/10.1021/acs.joc.3c02845
+Author Contributions
+S.K.conceived theideaanddirected theproject withsupport
+from S.H.S.K.performed thecatalyst synthesis andthe
+evaluation. Y.Y.performed DFTcalculations. Thismanuscript
+wasprepared through contributions fromallauthors. Allofthe
+authors haveapproved thefinalversion ofthemanuscript.
+Notes
+Theauthors declare nocompeting financial interest.
+■ACKNOWLEDGMENTS
+Theauthors thank theMolecular Structure Characterization
+Unit(RIKEN CSRS) fortheirtechnical support inmass
+spectroscopy. Thisresearch wassupported byJSPSKAKENHI
+Grant Number JP21K14636 (S.K.).
+■REFERENCES
+(1)Cao,X.;Du,X.J.;Jiao,H.;An,Q.L.;Chen, R.X.;Fang,P.F.;
+Wang, J.;Yu,B.Carbohydrate-based drugs launched during 2000−
+2021.ActaPharm.Sin.B2022,12,3783−3821.
+(2)Wang, T.;Demchenko, A.V.Synthesis ofcarbohydrate building
+blocks viaregioselective uniform protection/deprotection strategies.
+Org.Biomol.Chem.2019,17,4934−4950.
+(3)Ghosh, B.;Kulkarni, S.S.Advances inProtecting Groups for
+Oligosaccharide Synthesis. Chem. −AsianJ.2020,15,450−462.
+(4)Huang, Z.;Dong, G.Site-Selectivity Control inOrganic
+Reactions: AQuest ToDifferentiate Reactivity among theSame
+KindofFunctional Groups.Acc.Chem.Res.2017,50(3),465−471.
+(5)Loh,C.C.J.Exploiting non-covalent interactions inselective
+carbohydrate synthesis. Nat.Rev.Chem.2021,5,792−815.
+(6)Kulkarni, S.S.;Wang, C.-C.; Sabbavarapu, N.M.;Podilapu, A.
+R.;Liao,P.-H.; Hung, S.-C.One-Pot” Protection, Glycosylation, and
+Protection−Glycosylation Strategies ofCarbohydrates. Chem.Rev.
+2018,118,8025−8104.
+(7)Dimakos, V.;Taylor, M.S.Site-Selective Functionalization of
+Hydroxyl Groups inCarbohydrate Derivatives. Chem.Rev.2018,118,
+11457−11517.
+(8)Demizu, Y.;Kubo, Y.;Miyoshi, H.;Maki, T.;Matsumura, Y.;
+Moriyama, N.;Onomura, O.Regioselective Protection ofSugars
+Catalyzed byDimethyltin Dichloride. Org.Lett.2008,10,5075−5077.
+(9)Martinelli, M.J.;Vaidyanathan, R.;Pawlak, J.M.;Nayyar, N.K.;
+Dhokte, U.P.;Doecke, C.W.;Zollars, L.M.H.;Moher, E.D.;Khau,
+V.V.;Košmrlj, B.Catalytic Regioselective Sulfonylation ofα-
+Chelatable Alcohols: Scope andMechanistic Insight.J.Am.Chem.Soc.
+2002,124,3578−3585.
+(10)Chen, I.-H.;Kou,K.G.M.;Le,D.N.;Rathbun, C.M.;Dong,
+V.M.Recognition andSite-Selective Transformation ofMono-
+saccharides byUsing Copper(II) Catalysis. Chem. −Eur.J.2014,20,
+5013−5018.
+(11)Allen, C.L.;Miller, S.J.Chiral Copper(II) Complex-Catalyzed
+Reactions ofPartially Protected Carbohydrates. Org.Lett.2013,15,
+6178−6181.
+(12)Mensah, E.;Camasso, N.;Kaplan, W.;Nagorny, P.Chiral
+Phosphoric Acid-Directed Regioselective Acetalization ofCarbohy-
+drate-Derived 1,2-Diols. Angew.Chem.,Int.Ed.2013,52,12932−
+12936.(13)Cramer, D.L.;Bera, S.;Studer, A.Exploring Cooperative
+Effects inOxidative NHC Catalysis: Regioselective Acylation of
+Carbohydrates. Chem. −Eur.J.2016,22,7403−7407.
+(14)Sun,X.;Lee,H.;Lee,S.;Tan,K.L.Catalyst Recognition of
+Cis-1,2-Diols Enables Site-Selective Functionalization ofComplex
+Molecules. Nat.Chem.2013,5,790−795.
+(15)Kawabata, T.;Muramatsu, W.;Nishio, T.;Shibata, T.;Schedel,
+H.ACatalytic One-step Process fortheChemo- andRegioselective
+Acylation ofMonosaccharides. J.Am.Chem.Soc.2007,129,12890−
+12895.
+(16)Xiao,G.;Cintron-Rosado, G.A.;Glazier, D.A.;Xi,B.M.;Liu,
+C.;Liu,P.;Tang, W.Catalytic Site-Selective Acylation of
+Carbohydrates Directed byCation−n Interaction. J.Am.Chem.Soc.
+2017,139,4346−4349.
+(17)Griswold, K.S.;Miller, S.J.Apeptide-based catalyst approach
+totheregioselective functionalization ofcarbohydrates. Tetrahedron
+2003,59,8869−8875.
+(18)Fiori,K.W.;Puchlopek, A.L.A.;Miller, S.J.Enantioselective
+sulfonylation reactions mediated byatetrapeptide catalyst.Nat.Chem.
+2009,1,630−634.
+(19)Sánchez-Roselló, M.;Puchlopek, A.L.A.;Morgan, A.J.;Miller,
+S.J.Site-Selective Catalysis ofPhenyl Thionoformate Transfer asa
+ToolforRegioselective Deoxygenation ofPolyols.J.Org.Chem.2008,
+73,1774−1782.
+(20) Taylor, M.S.Catalysis Based onReversible Covalent
+Interactions ofOrganoboron Compounds. Acc.Chem.Res.2015,48,
+295−305.
+(21)Hall,D.G.Boronic acidcatalysis. Chem.Soc.Rev.2019,48,
+3475−3496.
+(22)Estrada, C.D.;Ang,H.T.;Vetter, K.-M.; Ponich, A.A.;Hall,
+D.G.Enantioselective Desymmetrization of2-Aryl-1,3-propanediols
+byDirect O-Alkylation withaRationally Designed Chiral Hemi-
+boronic AcidCatalyst That Mitigates Substrate Conformational
+Poisoning. J.Am.Chem.Soc.2021,143,4162−4167.
+(23)Song, J.;Zheng, W.-H. Synthesis ofC2-Symmetric Chiral
+Borinic AcidandItsApplication inCatalytic Desymmetrization of
+2,2-Disubstituted-1,3-Propanediols. J.Am.Chem.Soc.2023,145,
+8338−8348, DOI:10.1021/jacs.3c02331.
+(24) Oshima, K.;Aoyama, Y.Regiospecific Glycosidation of
+Unprotected Sugars viaArylboronic Activation. J.Am.Chem.Soc.
+1999,121,2315−2316.
+(25)Oshima, K.;Yamauchi, T.;Shimomura, M.;Miyauchi, S.;
+Aoyama, Y.Selective 3-O-and/or 6-O-Glycosidation ofUnprotected
+O-andS-Glycosides Promoted byanIntramolecularly Coordinated
+Arylboronic Compound. Bull.Chem.Soc.Jpn.2002,75,1319−1324.
+(26)McClary, C.A.;Taylor, M.S.Application oforganoboron
+compounds incarbohydrate chemistry andglycobilogy: analysis,
+separation, protection, andactivation. Carbohydr. Res.2013,381,
+112−122.
+(27) Lee,D.;Williamson, C.L.;Chan, L.;Taylor, M.S.
+Regioselective, Borinic Acid-Catalyzed Monoacylation, Sulfonylation
+andAlkylation ofDiolsandCarbohydrates: Expansion ofSubstrate
+Scope andMechanistic Studies.J.Am.Chem.Soc.2012,134,8260−
+8267.
+(28)Dimitrijevic ́,E.;Taylor, M.S.9-Hetero-10-boraanthracene-
+derived borinic acidcatalysts forregioselective activation ofpolyols.
+Chem.Sci.2013,4,3298−3303.
+(29)Gorelik, D.J.;Turner, J.A.;Taylor, M.S.Catalyst-Controlled,
+Site-Selective Sulfamoylation ofCarbohydrate Derivatives. Org.Lett.
+2022,24,5249−5253.
+(30)Gorelik, D.;Lin,Y.C.;Briceno-Strocchia, A.I.;Taylor, M.S.
+Diarylborinic Acid-Catalyzed, Site-Selective Sulfation ofCarbohydrate
+Derivatives. J.Org.Chem.2019,84,900−908.
+(31) Kuwano, S.;Hosaka, Y.;Arai, T.Chiral Benzazaborole-
+Catalyzed Regioselective Sulfonylation ofUnprotected Carbohydrate
+Derivatives. Chem. −Eur.J.2019,25,12920−12923.
+(32)Shimada, N.;Nakamura, Y.;Ochiai, T.;Makino, K.Catalytic
+Activation ofCis-Vicinal Diols byBoronic Acids: Site-Selective
+Acylation ofCarbohydrates. Org.Lett.2019,21,3789−3794.The Journal ofOrganic Chemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c02845
+J.Org.Chem.2024,89,6714−67226721
+
+(33) Shimada, N.;Sugimoto, T.;Noguchi, M.;Ohira, C.;
+Kuwashima, Y.;Takahashi, N.;Sato,N.;Makino, K.Boronic Acid-
+Catalyzed Regioselective Koenigs−Knorr-Type Glycosylation. J.Org.
+Chem.2021,86,5973−5982.
+(34)Kusano, S.;Miyamoto, S.;Matsuoka, A.;Yamada, Y.;Ishikawa,
+R.;Hayashida, O.Benzoxaborole Catalyst forSite-Selective
+Modification ofPolyols.Eur.J.Org.Chem.2020,2020, 1598−1602.
+(35)Dowlut, M.;Hall,D.G.AnImproved ClassofSugar-Binding
+Boronic Acids, Soluble andCapable ofComplexing Glycosides in
+Neutral Water.J.Am.Chem.Soc.2006,128,4226−4227.
+(36)Kusano, S.;Konishi, S.;Yamada, Y.;Hayashida, O.Synthesis of
+water-soluble anthracene-appended benzoxaboroles andevaluation of
+theircis-1,2-diol recognition properties. Org.Biomol.Chem.2018,16,
+4619−4622.
+(37)Dailler, D.;Dorst, A.;Schäfle, D.;Sander, P.;Gademann, K.
+Novel fidaxomicin antibiotics through site-selective catalysis.
+Commun. Chem.2021,4,59.
+(38) Breton, C.;Fournel-Gigleux, S.;Palcic, M.M.Recent
+structures, evolution andmechanisms ofglycosyltransferases. Curr.
+Opin.Struct.Biol.2012,22,540−549.
+(39)Han,B.;He,X.-H.; Liu,Y.-Q.; He,G.;Peng, C.;Li,J.-L.
+Asymmetric Organocatalysis: anEnabling Technology forMedicinal
+Chemistry. Chem.Soc.Rev.2021,50,1522−1586.
+(40)Hubbard, P.;Brittain, W.J.Mechanism ofAmine-Catalyzed
+EsterFormation fromanAcidChloride andAlcohol.J.Org.Chem.
+1998,63,677−683.
+(41)Oosthoek-de Vries, A.J.;Nieuwland, P.J.;Bart,J.;Koch, K.;
+Janssen, J.W.G.;vanBentum, P.J.M.;Rutjes, F.P.J.T.;Gardeniers,
+H.J.G.E.;Kentgens, A.P.M.Inline Reaction Monitoring ofAmine-
+Catalyzed Acetylation ofBenzyl Alcohol Using aMicrofluidic
+Stripline Nuclear Magnetic Resonance Setup.J.Am.Chem.Soc.
+2019,141,5369−5380.
+(42)Aquino, E.C.;Brittain, W.J.;Brunelle, D.J.Kinetics ofAcyl
+ammonium saltformation: mechanistic implications forcarbonate
+macrocyclization. Macromolecules 1992,25,3827−3828.
+(43)Okabe, R.;Sugisawa, N.;Fuse, S.Amicro-flow rapid dual
+activation approach forurethane-protected α-amino acidN-
+carboxyanhydride synthesis. Org.Biomol.Chem.2022,20,3303−
+3310.
+(44)Kuwano, S.;Hosaka, Y.;Arai,T.Chiral Benzazaboroles as
+Catalysts forEnantioselective Sulfonylation ofcis-1,2-Diols. Org.
+Biomol.Chem.2019,17,4475−4482.
+(45)Delebecq, E.;Pascault, J.P.;Boutevin, B.;Ganachaud, F.On
+theVersatility ofUrethane/Urea Bonds: Reversibility, Blocked
+Isocyanate, andNon-Isocyanate Polyurethane. Chem.Rev.2013,
+113,80−118.
+(46)Fang,G.;Wang, H.;Bian,Z.;Sun,J.;Liu,A.;Fang,H.;Liu,B.;
+Yao,Q.;Wu,Z.Recent development ofboronic acid-based
+fluorescent sensors.RSCAdv.2018,8,29400−29427.
+(47)Valenzuela, S.A.;Howard, J.R.;Park,H.M.;Darbha, S.;
+Anslyn, E.V.11BNMR Spectroscopy: Structural Analysis ofthe
+Acidity andReactivity ofPhenyl Boronic Acid-Diol Condensations. J.
+Org.Chem.2022,87,15071−15076.The Journal ofOrganic Chemistry pubs.acs.org/joc Article
+https://doi.org/10.1021/acs.joc.3c02845
+J.Org.Chem.2024,89,6714−67226722
+

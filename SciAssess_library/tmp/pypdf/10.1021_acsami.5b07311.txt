@@ -1,0 +1,659 @@
+Dialkylthio Substitution: An E ﬀective Method to Modulate the
+Molecular Energy Levels of 2D-BDT Photovoltaic Polymers
+Huifeng Yao, Hao Zhang, Long Ye, Wenchao Zhao, Shaoqing Zhang, and Jianhui Hou *
+Beijing National Laboratory for Molecular Sciences, State Key Laboratory of Polymer Physics and Chemistry, Institute of Chemistry,
+Chinese Academy of Sciences, Beijing 100190, China
+*SSupporting Information
+ABSTRACT: Dialkylthio-substituted thienyl-benzodithio-
+phene (BDT-DST) was designed and synthesized as a buildingblock to modulate the molecular levels of the conjugatedpolymers, and three copolymers named PDST-BDD, PDST-TT and PDST-DPP were prepared and applied in polymersolar cells (PSCs). Theoretical calculations and electro-chemical cyclic voltammetry (CV) measurement suggested
+that the dialkylthio group could decrease the molecular energy
+levels of the resulting polymers distinctly. The open-circuitvoltage ( V
+OC) of PSC devices based on PDST-BDD, PDST-
+TT, and PDST-DPP are as high as 1.0, 0.98, and 0.88 V,respectively, which are ∼0.15 V higher than those of the
+corresponding alky-substituted analogues. Moreover, the in ﬂuence of the dialkylthio group on the absorption spectra, crystalline
+properties, hole mobilities, and blend morphologies of the polymers was also investigated. The results indicate that the dialkythiosubstitution is an e ﬀective method to modulate the molecular energy levels and that the BDT-DST unit has potential for
+constructing high-e ﬃciency photovoltaic polymers.
+KEYWORDS: conjugated polymer, polymer solar cell, photovoltaic polymer, molecular energy levels, dialkylthio substitution
+■INTRODUCTION
+Conjugated polymers have been successfully used as the
+semiconductors in organic electronic devices like organic light-emitting diodes (OLEDs), organic ﬁeld-eﬀect transistors
+(OFETs), and organic photovoltaic (OPV).1−6Unlike the
+devices based on conventional inorganic semiconductors, theperformances of the organic electronic devices are associated
+with the πelectron behaviors of organic semiconductors.
+Therefore, the modulation of the πorbits of conjugated
+polymers has become an important topic in the ﬁeld of organic
+semiconductors. For instance, the mobility of an organic
+semiconductor can be tuned by changing the electron transfer
+integral and reorganization energy, which highly depend on the
+electron density distributions and energy levels of the highestoccupied molecular orbit (HOMO) of and/or the lowest
+unoccupied molecular orbit (LUMO);
+7for OPV devices, the
+three key parameters including open circuit voltage ( VOC),
+short circuit current density ( JSC), and ﬁll factor (FF) are all
+closely correlated to the HOMO and LUMO levels of the
+photovoltaic materials used in their photoactive layers.8−19
+Therefore, several strategies have been exploited to manipulate
+the molecular energy levels of conjugated polymers.
+Generally, VOCof the polymer −fullerene solar cells is directly
+proportional to the gap between the HOMO level of the
+polymer donor and the LUMO level of the PCBM used in their
+photoactive layers.20,21Hence, the decrease of the HOMO level
+of the conjugated polymer is bene ﬁcial for the enhancement ofVOC.22−31Several molecular design strategies have been
+developed to tune the HOMO levels of conjugated polymers.
+For example, changing the steric hindrance of the conjugated
+backbones26,32,33or introducing functional groups with varied
+electronegativity like ester,23carbonyl,34andﬂuorine28could
+aﬀect the HOMO levels of the polymers. When alky chains
+were introduced onto the di ﬀerent positions of the thienyl-
+substituted benzodithiophene (BDT-T), the HOMO levels of
+the copolymers based on BDT -T and 4,7-bis-thienyl-
+benzothiadiazole (DTBT) could be tuned from −5.09 to
+−5.31 eV26by the varied steric hindrance of the alkyl side
+chains; when three “F”atoms were introduced to the
+copolymers based on BDT-T and thieno[3,4- b]thiophene
+(TT), the HOMO levels were decreased from −4.90 to
+−5.20 eV and thus the power convention e ﬃciency (PCE)
+could be improved from 4.5 to 8.6%.28Beneﬁting from the
+deep HOMO levels, the PCEs of the devices based on PTB7,35
+PTB7-Th36and PBDT-TS137have reached over 10%; however,
+their VOCwere still relatively low (around 0.8 V). Hence,
+developing new methods for reducing the HOMO levels is still
+Special Issue: Applied Materials and Interfaces in China
+Received: August 7, 2015
+Accepted: September 2, 2015Forum Article
+www.acsami.org
+© XXXX American Chemical Society A DOI: 10.1021/acsami.5b07311
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX
+Downloaded by UNIV OF CAMBRIDGE on September 12, 2015 | http://pubs.acs.org 
+ Publication Date (Web): September 11, 2015 | doi: 10.1021/acsami.5b07311
+
+crucial for the improvement of photovoltaic properties of the
+conjugated polymers.
+Recently, alkylthio groups have been utilized in molecular
+design of organic photovoltaic materials.38−43For instance,
+when the homopolymer based on alkylthio substituted BDT(S-BDT) was applied in PSC, the V
+OCof the device reached
+0.99 V;38a small molecule DR3TSBDT based on the S-BDT
+unit also achieved an impressive PCE of 9.9% with a VOCof
+0.91 V.40Alkylthio groups were also used to modify the BDT-T
+units, and the resulting polymer yielded a high VOCof 0.84 V,
+which was a remarkable VOCfor the PBDT-TT polymers;44
+moreover, for the PBDT-TT-based polymer with linear
+akylthio groups, a high PCE of 10.2% with a VOCof 0.84 V
+was obtained,12. Overall, the results demonstrated that although
+the applications of alkylthio groups show great potentials in
+molecular design of the PBDT-TT polymers, the VOCof the
+corresponding devices are still not as high as that obtained fromthe homopolymer based on alkylthio substituted BDT or thesmall molecular DR3TSBDT. Moreover, to gain furtherunderstanding of the e ﬀect of alkylthio group is an interesting
+and also a very important topic for molecular design ofconjugated polymers.
+In this work, a dialkylthio substituted thienyl-benzodithio-
+phene (BDT-DST) unit was designed and synthesized. Thisnew building block was copolymerized with 1,3-bis(thiophen-2-yl)-5,7-bis(2-ethylhex yl)benzo-[1,2-c:4,5-c ′]dithiophene-4,8-
+dione (BDD), TT and 2,5-dialkyl-3,6-dithiophene-2-yldropyrrolo[3,4- c]pyrrole-1,4-dione (DPP) units, respectively,
+and three new copolymers named as PDST-BDD, PDST-TTand PDST-DPP as shown in Scheme 1 were prepared. The new
+polymers showed much lower HOMO levels than the analogue
+polymers based on alkylthio-substituted BDT, i.e. PBDT-BDD,
+PBDT-TT and PBDT-DPP as shown in Scheme 1 . The PSC
+devices based on the PDST-BDD, PDST-TT and PDST-DPPgave remarkable V
+OCvalues of 1.0, 0.98, and 0.88 V,
+respectively, which were all the highest values for the devicesbased on the similar backbone conjugated polymers. Theresults indicated that the use of dialkythio group is a veryeﬀective method to reduce the HOMO levels of the conjugatedpolymers based on BDT-T units, and it can be potentially used
+in other low V
+OCpolymer systems.
+■RESULTS AND DISCUSSION
+Synthesis. The synthetic routes of BDT-DST unit and the
+three new polymers are demonstrated in Scheme 2 . Starting
+with 3-bromothiophene, the ﬁrst alkylthio group was
+introduced onto the 2-position of thiophene; then, the 5-position of the thiophene unit was protected by thetrimethylsilyl group. The second alkylthio group wasintroduced with a yield of 95%. After removal of thetrimethylsilyl group, the dialkylthio substituted thiophene unitwas introduced onto the BDT unit via the similar method asreported in our previous work.
+45The three polymers, PDST-
+BDD, PDST-TT, and PDST-DPP, were prepared though aStille coupling reaction. The detailed synthetic procedures aregiven in the Experimental Section . Gel permeation chromatog-
+raphy (GPC) was used to determine the molecular weights ofthe new polymers by using chloroform as the eluent andmonodispersed polystyrene as the standard at room temper-ature. The number-average molecular weights ( M
+n) of PDST-
+BDD, PDST-TT, and PDST-DPP are 53, 12, and 95 K withpolydispersity index (PDI) of 1.73, 2.76, and 2.32, respectively.
+As shown in Figure 1 , thermogravimetric analysis (TGA) was
+used to evaluate the thermal stability of the polymers, and thethermal decomposition temperature ( T
+d) at 5% weight loss of
+the three polymers are all above 350 °C.
+Absorption Spectra. The absorption spectra of the three
+new polymers and their counterparts based on BDT-T areshown in Figure 2 , and the detailed parameters are collected in
+Table 1 . The absorption peaks of PDST-BDD, PDST-TT and
+PDST-DPP are located at 600, 685, and 773 nm, respectively,and in comparison with their counterparts based on BDT-T,the absorption spectra of the new polymers are slightly blue-shifted. In detail, compared to PBDT-BDD, the absorptionpeak and edge of PDTS-BDD were blue-shifted by ∼20 nm; for
+PDTS-TT, the absorption peak and edge were blue-shifted byca. 17 nm compared to PBDT-TT; and in comparison withPBDT-DPP, PDTS-DPP showed the minimum blue shift (3nm for the absorption peak). Moreover, the optical band gapsof PDTS-BDD, PDTS-TT and PDTS-DPP are 1.83, 1.63, and1.46 eV, respectively, and these values are all slightly larger thanthose of their counterparts. The blue shift of absorptionspectrum of the PDSTs should be ascribed to the larger sterichindrance e ﬀect caused by the side chains on the polymers,
+26
+which is consistent with the theoretical calculation results.
+Molecular Energy Levels. Theoretical calculation was
+performed to investigate the in ﬂuence of the dialkylthio groups
+on the molecular energy levels and geometries of the polymersby employing the density functional theory (DFT) with theB3LYP/6-31G **basis set (Gaussian 09).
+46Herein, the
+molecular structures of the polymers were simpli ﬁed to dimer
+and the alkyls were replaced by methyl groups to reduce thecost of calculation. The frontier molecular orbitals, optimizedgeometries and energy levels the polymers are summarized inTable 2 . Clearly, the three new polymers show much deeper
+HOMO and LUMO levels than their counterparts based on
+BDT-T. Moreover, the dihedral angels of θ
+1andθ2in the new
+polymers are larger than those in the analogue polymers,implying that the BDT-DTS units show di ﬀerent steric
+hindrance in polymer compared to the BDT-T units.
+Electrochemical cyclic voltammetry (CV) was used to
+determine the HOMO and LUMO levels of the new polymersScheme 1. Molecular Structures of PDSTs and PBDTs
+ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b07311
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXB
+Downloaded by UNIV OF CAMBRIDGE on September 12, 2015 | http://pubs.acs.org 
+ Publication Date (Web): September 11, 2015 | doi: 10.1021/acsami.5b07311
+
+and their counterparts. As shown in Figure 3 , the three new
+polymers show higher n- and p-doping potentials than theircounterparts. According to the equation of HOMO = −e(φ
+OX
++ 4.80) (eV),37the HOMO levels of the polymers were
+calculated and listed in Table 1 . From PBDT-BDD to PDTS-
+BDD and from PBDT-TT to PDTS-TT, the HOMO levels aredownshifted for more than 0.2 eV; from PBDT-DPP to PDTS-DPP, the HOMO levels are downshifted for 0.13 eV. Clearly,
+the molecular energy levels obtained from the CV measure-
+ments are coincident with the results obtained from the
+theoretical calculations.
+X-ray Di ﬀraction (XRD) Analysis. XRD measurement was
+performed to investigate the impact of the dialkylthio groups
+on interchain packing properties of the polymers. As shown in
+Figure 4 , for PDST-BDD and PBDT-BDD ﬁlms, (100) and
+(010) di ﬀraction singles could be observed clearly; the
+distances of laminar packing of PDST-BDD and PBDT-BDD
+are 18.1 and 18.7 Å, respectively, and the π−πstacking
+distances of them are 3.79 and 3.64 Å. The di ﬀerent laminar
+packing distances of the two polymers should be ascribed to the
+varied lengths of the alkyl chains in the polymers, and the larger
+π−πstacking distance in PDST-BDD than in PBDT-BDD
+indicates the dialkythio group has stronger steric hindrance forthe intermolecular π−πstacking. PDST-TT and PBDT-TT
+ﬁlms show similar (010) di ﬀraction peaks, suggesting these two
+polymers have same π−πstacking distances. For PDST-DPP
+and PBDT-DPP ﬁlms, the former shows much weaker laminarScheme 2. Molecular Structures and Synthetic Routes of the Polymers
+Figure 1. TGA plots of the polymers under a nitrogen atmosphere
+with a heating rate of 10 °C/min.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b07311
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXC
+Downloaded by UNIV OF CAMBRIDGE on September 12, 2015 | http://pubs.acs.org 
+ Publication Date (Web): September 11, 2015 | doi: 10.1021/acsami.5b07311
+
+packing but enhanced π−πstacking e ﬀect than the latter.
+Overall, the XRD results indicate that the introduction ofdialkylthio has di ﬀerent in ﬂuence on the interchain packing
+eﬀect for the three polymer systems.
+Hole Mobility. In order to investigate the in ﬂuence of the
+dialkylthio group on the transport properties of carriers, thehole mobilities of PDSTs and PBDTs were measured in parallelby Space-Charge-Limited-Current (SCLC) method.
+47A hole
+only device structure of ITO/PEDOT:PSS/Polymer/Au wasadopted here. The hole mobilities of the three pairs of polymerswere calculated from Figure S2 and the results are listed in
+Table 1 . For PDST-BDD, PDST-TT and PDST-DPP, the hole
+mobilities are 1.28 ×10
+−3, 2.36 ×10−4, and 3.86 ×10−4cm2/
+(V s), respectively, which are all lower than that of thecounterparts based on BDT-T.
+Photovoltaic Properties. PSC devices with a structure of
+ITO/PEDOT:PSS/Polymer:PC
+71BM/Mg/Al were fabricated
+to investigate the photovoltaic properties of the three newpolymers. The same device fabrication conditions as those formaking the devices based on the analogue polymers
+48−50were
+used to fabricate the PSCs: the donor/acceptor weight ratiosare 1:1, 1:1.5, and 1:2 for PDST-BDD:PC
+71BM, PDST-
+TT:PC71BM, and PDST-DPP:PC71BM, respectively, and the
+mixture of chlorobenzene and 3% (v/v) 1,8-diiodooctane(DIO) was used as the processing solvent for spin-coating. Thecurrent −voltage ( J−V) curves are demonstrated in Figure 5
+and the corresponding device parameters are collected in Table
+3. The PSC device based on PDST-BDD:PC
+71BM shows a high
+VOCof 1.0 V, which is 0.14 V higher than that of the PBDT-
+BDD-based PSC. The device of PDST-TT:PC 71BM shows a
+VOCof 0.98 V, which is the highest value for the PSC devices
+based on the polymers with BDT and TT backbones. A VOCof
+0.88 V was obtained from the PDST-DPP:PC 71BM-based
+device, which is 0.15 V higher than the device based on PBDT-DPP:PC 71BM and also the highest one for the devices based on
+DPP-based polymers. However, because the devices based on
+the three new polymers showed comparatively lower JSCand
+FF, their PCEs are still lower than the PSCs based on their
+counterparts. Because the FF is primarily depressed by the
+carrier recombination, the decreased FF of PSC devices might
+be due to the relatively low hole mobilities of PDSTs, which
+may cause stronger bimolecular recombination in device.51,52
+On the other hand, from the point of view of molecular design
+and device physics, the length of the alkyls and the device
+fabrication conditions for the new polymers have not been fully
+optimized, which may be another reason for the low PCEs of
+the devices. However, the photovoltaic results clearly
+demonstrate that the polymers based on DST unit show
+great potential in achieving high VOCin device.
+Morphology. The surface and bulk morphologies of the
+blends of polymer:PC71BM were respectively studied by atomic
+force microscopy (AFM) and transmission electron microscopy
+(TEM). As shown in Figure 6 a−c, the mean square surface
+roughness ( Rq) of the blends ﬁlms of PDST-BDD:PC 71BM,
+PDST-TT:PC71BM and PDST-DPP:PC71BM are 0.58, 1.91,
+and 2.46 nm, respectively. All the ﬁlms show similar phase
+separation features to the blend ﬁlms based on their
+corresponding BDT-T polymers,48−50as illustrated in Figure
+6d−f. In addition, as can be clearly observed in TEM images
+(Figure 6 g−6i, both of the PDST-BDD:PC 71BM and PDST-
+TT:PC71BM ﬁlms showed uniform and relatively small
+domains with the length scale of a few tens of nanometers.
+For PDST-DPP:PC71BMﬁlm, long ﬁbril domains can be
+clearly observed, which is a typical character for copolymer
+based on DPP moiety.50,52As a result, the morphological
+details of BDT-DST polymers exhibited favorable phase
+separation as well as the previous reported BDT-T polymers
+with the identical backbones, which revealed that nanoscale
+morphology is not the main reason for the relatively low
+eﬃciency of PDST cases.
+■CONCLUSION
+In summary, a new conjugated building block, dialkylthio-
+substituted BDT-T, was designed for the ﬁrst time and three
+new polymers were synthesized. The theoretical calculation and
+CV measurements demonstrated that the HOMO levels of
+PDST-BDD, PDST-TT, and PDST-DPP are all much deeper
+than that of the analogue polymers based on BDT-T.
+Absorption spectra for the polymers are slightly blue-shifted
+by introducing the DST units and also their crystallinity in thin
+ﬁlm can be a ﬀected. The VOCof PSC devices based on PDST-
+BDD/PC 71BM, PDST-TT/PC 71BM, and PDST-DPP/PC 71BM
+are as high as 1.0, 0.98, and 0.88 V, respectively, which are the
+Figure 2. Absorption spectra of the PBDTs and PDSTs in thin solid ﬁlms: (a) PBDT-BDD and PDST-BDD, (b) PBDT-TT and PDST-TT, (c)
+PBDT-DPP and PDST-DPP.
+Table 1. Optical and Electrochemical Parameters of the
+PDSTs and PBDTs
+polymersλmaxﬁlm
+(nm)Egopt
+(eV)HOMO
+(eV)HOMOa
+(eV)μhole
+(cm2/(V s))
+PDST-
+BDD600 1.83 −5.52 −5.01 1.28 ×10−3
+PBDT-
+BDD620 1.80 −5.30 −4.87 2.71 ×10−3
+PDST-TT 685 1.63 −5.50 −5.13 2.36 ×10−4
+PBDT-TT 702 1.58 −5.29 −4.93 4.89 ×10−3
+PDST-
+DPP773 1.46 −5.47 −4.84 3.86 ×10−4
+PBDT-
+DPP776 1.45 −5.34 −4.73 1.35 ×10−3
+aResults of theoretical calculation by density functional theory (DFT).ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b07311
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXD
+Downloaded by UNIV OF CAMBRIDGE on September 12, 2015 | http://pubs.acs.org 
+ Publication Date (Web): September 11, 2015 | doi: 10.1021/acsami.5b07311
+
+highest values for the PSC devices based on the polymers with
+similar backbones. Overall, this work provides a new andeﬀective method to reduce HOMO and LUMO levels for the
+BDT-based polymers, which can be potentially employed toTable 2. Electron Density Distributions and Molecular Energy Levels of the Polymers Calculated by DFT with the B3LYP/6-31G**Basis
+Figure 3. CV plots of the polymers in thin ﬁlms measured in 0.1 M Bu4NPF6acetonitrile solution at a scan rate of 50 mV/s: (a) PBDT-BDD and
+PDST-BDD, (b) PBDT-TT and PDST-TT, (c) PBDT-DPP and PDST-DPP.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b07311
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXE
+Downloaded by UNIV OF CAMBRIDGE on September 12, 2015 | http://pubs.acs.org 
+ Publication Date (Web): September 11, 2015 | doi: 10.1021/acsami.5b07311
+
+design new polymers with high VOCand thus high photovoltaic
+performance.■EXPERIMENTAL SECTION
+Materials. The monomers, TT, BDD, DPP as well as the polymer
+PBDT-TT and the PC71BM were obtained from Solarmer Material
+Inc. The polymers PBDT-BDD48and PBDT-DPP50were synthesized
+according the reported literatures. Fresh tetrahydrofuran (THF) wasobtained through distillation, dried over the Na/benzophenone. Other
+chemicals, solvents, and materials used in this work were all
+commercial available and used as received.
+Synthesis. 3-Bromo-2-(hexylthio)thiophene (compound 1).
+Under the protection of argon, 10 mL of lithium diisopropylamide
+(LDA) (2.0 M, 20 mmol) was added dropwise to the solution of 3-
+bromothiophene (4.89 g, 30 mmol) in distilled THF (60 mL) at 0 °C.
+After 2 h of stirring, the sulfur power (0.77 g, 24 mmol) was addedinto the reaction and stirred for 1 h. Then the 1-bromohexane (4.95 g,
+30 mmol) was injected into the reaction and stirred overnight. Water
+(50 mL) was added to quench the reaction, and the mixture wasextracted by diethyl ether. The solvent was removed by rotary
+evaporation. Four grams (14.34 mmol, yield 72%) of compound 1was
+obtained by distillation. GC-MS: m/z= 280.
+1H NMR (CDCl3, 400 MHz), δ(ppm): δ7.29 (d, 1H), δ6.99 (d,
+1H), δ2.82 (t, 2H), δ1.56 (m, 2H), δ1.37 (m, 2H), δ1.25 (m, 4H), δ
+0.86 (m, 3H).(4-Bromo-5-(hexylthio)thiophen-2-yl)trimethylsilane (compound
+2).To a solution of compound 1(2.79 g, 10 mmol) in THF (20 mL)
+was added dropwise LDA (6 mL, 12 mmol) at −78°C under the
+protection of argon. After 0.5 h of stirring, we added trichlorome-
+thylsilane (1.63 g, 15 mmol) and stirred for 0.5 h. Then the cooling
+bath was removed and the reactant was stirred overnight. The reaction
+was quenched by water and the reactant was extracted by diethyl ether
+for three times, and the organic layers were collected and then
+concentrated. The crude product was puri ﬁed by silica gel column
+chromatography using petroleum ether as the eluent; 3.16 g of
+compound 2was obtained, yield 90%. GC-MS: m/z= 352.
+1H NMR (CDCl3, 400 MHz), δ(ppm): δ7.09 (s, 1H), δ2.85 (t,
+2H), δ1.61 (m, 2H), δ1.40 (m, 2H), δ1.26 (m, 4H), δ0.87 (m, 3H),
+δ0.30 (s, 9H).
+(4-(Butylthio)-5-(hexylthio)thiophen-2-yl)trimethylsilane (Com-
+pound 3).Under the protection of argon, 3 mL of n-butyllithium
+(2.5 M, 7.5 mmol) was added dropwise to the solution of compound 2
+(2.11 g, 6 mmol) in THF (20 mL) at −78°C. After 0.5 h of stirring at
+low temperature, 1,2-dibutyldisulfane (1.6 g, 9 mmol) was injected
+into the reaction and stirred for 0.5 h. Water was then added into the
+reaction, and the mixture was extracted by diethyl ether. The
+combined organic layers were concentrated and puri ﬁed by ﬂash silica
+gel column chromatography with petroleum ether as eluent; 2.05 g of
+compound 3was obtained as yellow oil (5.7 mmol, yield 95%). GC-
+MS: m/z= 360.
+1H NMR (CDCl3, 400 MHz), δ(ppm): δ7.07 (s, 1H), δ2.85 (m,
+4H), δ1.58 (m, 4H), δ1.40 (m, 4H), δ1.27 (m, 4H), δ0.84 (m, 6H),
+δ0.30 (s, 9H).
+3-(Butylthio)-2-(hexyl thio)thiophene (Compound 4).To a
+solution of compound 3(2.05 g, 5.7 mmol) in THF (30 mL) was
+added 2 mL of tri ﬂuoroacetic acid (TFA) and it was stirred for 2 h.
+The mixture was then extracted by water and diethyl ether. After the
+combined organic layer was concentrated, 1.44 g of pure compound 4
+(5 mmol, yield 88%) was obtained by silica gel column
+chromatography with petroleum ether as the eluent. GC-MS: m/z=
+288.
+1H NMR (CDCl 3, 400 MHz), δ(ppm): δ7.28 (d, 1H), δ6.97 (d,
+1H), δ2.81 (m, 4H), δ1.56 (m, 4H), δ1.38 (m, 4H), δ1.26 (m, 4H),
+δ0.85 (s, 6H).
+Figure 4. XRD patterns of the PDSTs and PBDTs ﬁlms on si substrates: (a) PBDT-BDD and PDST-BDD, (b) PBDT-TT and PDST-TT, (c)
+PBDT-DPP and PDST-DPP.
+Figure 5. (a)J−Vand (b) EQE curves of the PDST-based solar cell devices.
+Table 3. Photovoltaic Parameters of PSC Devices Based on
+the Polymers/PC71BM
+polymers VOC(V) JSC(mA/cm2) FF (%) PCE (%)
+PDST-BDD 1.00 10.80 55.1 5.95
+PBDT-BDDa0.86 10.68 72.3 6.67
+PDST-TT 0.98 10.15 45.0 4.48PBDT-TT
+a0.78 16.86 68.2 9.00
+PDST-DPP 0.88 6.59 54.1 3.14PBDT-DPP
+a0.73 8.44 68.0 4.23
+aData collocated from refs 48−50.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b07311
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXF
+Downloaded by UNIV OF CAMBRIDGE on September 12, 2015 | http://pubs.acs.org 
+ Publication Date (Web): September 11, 2015 | doi: 10.1021/acsami.5b07311
+
+4,8-Bis(4-(butylthio)-5-(hexylthio)thiophen-2-yl)benzo[1,2-b:4,5-
+b′]dithiophene (Compound 5).Under protection of argon, 2 mL of
+n-butyllithium (2.5 M, 5 mmol) was added into the solution of
+compound 4(1.15 g, 4 mmol) in distilled THF (20 mL) at 0 °C. After
+10 min of stirring at 0 °C, the mixture was warmed to 50 °C and
+stirred for another 0.5 h. The mixture was then removed from the oil
+bath, and benzo[1,2-b:4,5-b ′]dithiophene-4,8-dione (0.44 g, 2 mmol)
+was added into the ﬂask at room temperature and stirred for 1 h. Ten
+minutes later, the reaction was warmed to 50 °C again and stirred for 1
+h. After cooling to the room temperature, a solution of SnCl2·2H2O
+(3.16 g, 14 mmol) in 10% HCl was added and stirred for another 2 h.
+The mixture was extracted by water and diethyl ether and
+concentrated by rotary evaporation, then the raw product was puri ﬁed
+by column chromatography with petroleum ether as the eluent; 1.14 gof compound 5(1.5 mmol, yield 75%) was obtained as sticky yellow
+oil.
+1H NMR (CDCl3, 400 MHz), δ(ppm): δ7.62 (d, 2H), δ7.50 (d,
+2H), δ7.36 (s, 2H), δ2.95 (t, 8H), δ1.68 (m, 8H), δ1.47 (m, 8H), δ
+1.32 (m, 8H), δ0.88 (m, 12H).
+(4,8-bis(4-(Butylthio)-5-(hexylthio)thiophen-2-yl)benzo[1,2-b:4,5-
+b′]dithiophene-2,6-diyl)bis(trimethylstannane) (BDT-DST). At−78
+°C,n-butyllithium (1.5 mL, 3.75 mmol) was added dropwise into the
+solution of compound 5(1.14 g, 1.5 mmol) in THF (10 mL) under
+the protection of argon. After reaction for 1 h at this temperature, 4.5
+mL of trimethyltin chloride solution (1.0 M, 4.5 mmol) was added and
+stirred for 0.5 h. The cooling bath was removed, and the mixture was
+stirred for another 2 h before being quenched by water. The mixturewas extracted by diethyl ether, and the combined organic layers were
+concentrated and puri ﬁed by recrystallization. The pure BDT-DST
+(1.1 g, 1 mmol) was obtained as a yellow solid.
+1H NMR (CDCl3, 400 MHz), δ(ppm): δ7.67 (s, 2H), δ7.38 (s,
+2H), δ2.94 (m, 8H), δ1.69 (m, 8H), δ1.47 (m, 8H), δ1.31 (m, 8H),
+δ0.87 (m, 8H), δ0.51 (t, 18H).13C NMR (CDCl3, 400 MHz), δ(ppm): 143.37, 143.25, 141.41,
+137.21, 136.77, 132.51, 130.63, 130.02, 121.65, 37.54, 34.57, 31.84,
+31.44, 29.41, 28.34, 22.56, 21.96, 14.07, 13.76, −8.28.
+Synthesis of the Polymers. DST (0.3 mmol) and an equal quantity
+of BDD, TT, or DPP were dissolved in 8 mL of toluene (addition of
+1.5 mL of DMF for TT and DPP), and the ﬂask was ﬂushed with
+argon for 5 min before 15 mg of Pd(PPh3)4was added. The mixture
+wasﬂushed with argon for another 15 min, after which the reaction
+mixture was placed in 110 °C and stirred for 20 h. After cooling to
+ambient temperature, the polymer was precipitated by addition of 100
+mL of methanol. The polymer was collected by ﬁltration and extracted
+by methanol, hexanes and chloroform, successively, via Soxhlet
+extractor. The polymer solution in chloroform was precipitated from
+a large amount of methanol, and the polymer was collected by
+ﬁltration with a yield about 50%.
+1H NMR (CDCl 3, 400 MHz) spectra of PDST-BDD, PDST-TT
+and PDST-DPP are provided in the Supporting Information .
+PDST-BDD: Calcd for C72H86O2S12: C 63.20, H 6.34. Found: C
+63.28, H 6.87.
+PDST-TT: Calcd for C53H65FO2S10: C 59.29, H 6.10. Found: C
+58.97, H 6.14.
+PDST-DPP: Calcd for C84H118N2O2S10: C 66.88, H 7.88, N 1.86.
+Found: C 66.82, H 7.94, N 1.82.
+Instruments and Measurements. NMR spectra were obtained
+from a Bruker AVANCE 400 MHz spectrometer at room temperature.
+Gel permeation chromatography (GPC) was used to estimate the
+molecular weights and polydispersity (PDI) of the polymers by using
+polystyrene as standard and chloroform as eluent at room temperature.
+Elemental analysis results were recorded on a ﬂash EA1112 analyzer.
+Absorption spectra of polymers were taken on a Hitachi U-3100 UV −
+vis spectrophotometer. The electrochemical molecular levels were
+measured on a CHI650D Electrochemical Workstation, in which
+glassy carbon, platinum wire, and Ag/Ag+electrode were used as
+working electrode, counter elec trode, and reference electrode,
+Figure 6. AFM and TEM images of the PDSTs/PC71BM: (a −c) AFM height images of PDST-BDD/PC71BM, PDST-TT/PC71BM, and PDST-
+DPP/PC71BM; (d −f) AFM phase images of PDST-BDD/PC71BM, PDST-TT/PC71BM, and PDST-DPP/PC71BM; (g −i) TEM images of PDST-
+BDD/PC 71BM, PDST-TT/PC 71BM, and PDST-DPP/PC 71BM.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b07311
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXG
+Downloaded by UNIV OF CAMBRIDGE on September 12, 2015 | http://pubs.acs.org 
+ Publication Date (Web): September 11, 2015 | doi: 10.1021/acsami.5b07311
+
+respectively, and 0.1 M tetrabutylammonium hexa ﬂuorophosphate
+(Bu4NPF6) acetonitrile solution was used as electrolyte solution. XRD
+measurement was conducted on a Rigaku D/max 2500 X-ray
+diﬀractometer by using thick polymer ﬁlms drop coated from
+chloroform solutions. Density −voltage ( J−V) measurement were
+performed under 100 mW/cm2standard AM 1.5 G spectrum, and a
+Class AAA solar simulator along with a NIM calibrated KG3- ﬁltered
+reference cells were used to get reliable results.53An integrated IPCE
+system, QE-R3011 (Enli Technology Co. Ltd., Taiwan), was used to
+obtain the EQE spectra. The AFM images were obtained from aNanoscope V AFM on tapping mode, and the bright- ﬁeld TEM
+images were obtained from a JEOL 2200FS instrument with an
+accelerating voltage of 160 kV.
+Fabrication of the PSC Devices. A device structure of ITO/
+PEDOT:PSS/polymer:acceptor/Mg/Al was used to evaluate the
+photovoltaic performance of the polymers, and the devices fabricated
+under the following conditions: ﬁrst, the ITO glasses were cleaned by a
+surfactant scrub, deionized water, acetone, and isopropanol,successively. The ITO glasses went through 15 min of UV-ozone
+treatment before 35 nm thick of PEDOT:PSS was spin-coated. The
+ITO substrate was then dried for 15 min at 150 °C. Blend solutions of
+PDST-BDD/PC
+71BM (1:1), PDST-TT/PC 71BM (1:1.5), or PDST-
+DPP/PC71BM (1:2) (10 mg/mL for PDST-BDD and PDST-TT, 8
+mg/mL for PDST-DPP, based on polymer weight concentration) in
+chlorobenzene and 3% (v/v) of DIO were spin-coated on
+PEDOT:PSS. Then 60 uL of methanol was spin-coated on the activelayer to remove the residual additives.54In the end, 20 nm of Mg and
+80 nm of Al were deposited onto the active layer under high vacuum,
+forming a working area of 4.15 mm2. The spin-coating of PEDOT:PSS
+was performed in a fume hood, and the other processes were all
+conducted in a glovebox of nitrogen atmosphere.■ASSOCIATED CONTENT
+*SSupporting Information
+The Supporting Information is available free of charge on the
+ACS Publications website at DOI: 10.1021/acsami.5b07311 .
+Absorption spectra of PBDTs and PDSTs in chloroform
+solutions, mobility measurement plots, and NMR spectraof the intermediates and the polymers ( PDF)
+■AUTHOR INFORMATION
+Corresponding Author
+*E-mail: hjhzlz@iccas.ac.cn .
+Notes
+The authors declare no competing ﬁnancial interest.■ACKNOWLEDGMENTS
+The authors acknowledge the ﬁnancial support from Ministry
+of Science and Technology of China (2014CB643501), NSFC
+(21325419, 51373181, 91333204), the Chinese Academy of
+Science (XDB12030200, KJZD-EW-J01).■REFERENCES
+(1) Facchetti, A. Pi-Conjugated Polymers for Organic Electronics and
+Photovoltaic Cell Applications. Chem. Mater. 2011 ,23, 733−758.
+(2) Tang, C. W.; Vanslyke, S. A. Organic Electroluminescent Diodes.
+Appl. Phys. Lett. 1987 ,51, 913−915.
+(3) Li, G.; Zhu, R.; Yang, Y. Polymer solar cells. Nat. Photonics 2012 ,
+6, 153−161.
+(4) Kelley, T. W.; Baude, P. F.; Gerlach, C.; Ender, D. E.; Muyres, D.;
+Haase, M. A.; Vogel, D. E.; Theiss, S. D. Recent Progress in Organic
+Electronics: Materials, Devices, and Processes. Chem. Mater. 2004 ,16,
+4413−4422.
+(5) Li, Y. Molecular Design of Photovoltaic Materials for Polymer
+Solar Cells: Toward Suitable Electronic Energy Levels and Broad
+Absorption. Acc. Chem. Res. 2012 ,45, 723−733.(6) Gu ̈nes, S.; Neugebauer, H.; Sariciftci, N. S. Conjugated Polymer-
+Based Organic Solar Cells. Chem. Rev. 2007 ,107, 1324−1338.
+(7) Wang, C.; Dong, H.; Hu, W.; Liu, Y.; Zhu, D. Semiconducting Pi-
+conjugated Systems in Field-effect Transistors: A Material Odyssey ofOrganic Electronics. Chem. Rev. 2012 ,112, 2208−2267.
+(8) Liu, Y.; Zhao, J.; Li, Z.; Mu, C.; Ma, W.; Hu, H.; Jiang, K.; Lin,
+H.; Ade, H.; Yan, H. Aggregation and Morphology Control EnablesMultiple Cases of High-Efficiency Polymer Solar Cells. Nat. Commun.
+2014 ,5, 5293.
+(9) Chen, J. D.; Cui, C.; Li, Y. Q.; Zhou, L.; Ou, Q. D.; Li, C.; Li, Y.;
+Tang, J. X. Single-Junction Polymer Solar Cells Exceeding 10% Power
+Conversion Efficiency. Adv. Mater. 2015 ,27, 1035−1041.
+(10) He, Z.; Xiao, B.; Liu, F.; Wu, H.; Yang, Y.; Xiao, S.; Wang, C.;
+Russell, T. P.; Cao, Y. Single-Junction Polymer Solar Cells with HighEfficiency and Photovoltage. Nat. Photonics 2015 ,9, 174−179.
+(11) Liu, S. H.; You, P.; Li, J. H.; Li, J.; Lee, C. S.; Ong, B. S.; Surya,
+C.; Yan, F. Enhanced Efficiency of Polymer Solar Cells by Adding aHigh-Mobility Conjugated Polymer. Energy Environ. Sci. 2015 ,8,
+1463−
+1470.
+(12) Zhang, S.; Ye, L.; Zhao, W.; Yang, B.; Wang, Q.; Hou, J.
+Realizing over 10% Efficiency in Polymer Solar Cell by DeviceOptimization. Sci. China: Chem. 2015 ,58, 248−256.
+(13) Zhou, H.; Zhang, Y.; Mai, C.-K.; Collins, S. D.; Bazan, G. C.;
+Nguyen, T.-Q.; Heeger, A. J. Polymer Homo-Tandem Solar Cells with
+Best Efficiency of 11.3%. Adv. Mater. 2015 ,27, 1767−1773.
+(14) Chen, C. C.; Chang, W. H.; Yoshimura, K.; Ohya, K.; You, J.;
+Gao, J.; Hong, Z.; Yang, Y. An Efficient Triple-junction Polymer SolarCell Having a Power Conversion Efficiency exceeding 11%. Adv.
+Mater. 2014 ,26, 5670−5677.
+(15) You, J.; Chen, C. C.; Hong, Z.; Yoshimura, K.; Ohya, K.; Xu, R.;
+Ye, S.; Gao, J.; Li, G.; Yang, Y. 10.2% Power Conversion EfficiencyPolymer Tandem Solar Cells Consisting of Two identical Sub-Cells.Adv. Mater. 2013 ,25, 3973−3978.
+(16) You, J.; Dou, L.; Yoshimura, K.; Kato, T.; Ohya, K.; Moriarty,
+T.; Emery, K.; Chen, C.-C.; Gao, J.; Li, G.; Yang, Y. A PolymerTandem Solar Cell with 10.6% Power Conversion Efficiency. Nat.
+Commun. 2013 ,4, 1446.
+(17) Liao, S. H.; Jhuo, H. J.; Yeh, P. N.; Cheng, Y. S.; Li, Y. L.; Lee, Y.
+H.; Sharma, S.; Chen, S. A. Single Junction Inverted Polymer Solar
+Cell Reaching Power Conversion Efficiency 10.31% by EmployingDual-Doped Zinc Oxide Nano-Film as Cathode Interlayer. Sci. Rep.
+2014 ,4, 6813.
+(18) Duan, C.; Huang, F.; Cao, Y. Recent Development of Push-pull
+Conjugated Polymers for Bulk-heterojunction Photovoltaics: Rational
+Design and Fine Tailoring of Molecular Structures. J. Mater. Chem.
+2012 ,22, 10416 −10434.
+(19) Ye, L.; Zhang, S.; Huo, L.; Zhang, M.; Hou, J. Molecular Design
+toward Highly Efficient Photovoltaic Polymers Based on Two-
+Dimensional Conjugated Benzodithiophene. Acc. Chem. Res. 2014 ,
+47, 1595−1603.
+(20) Scharber, M. C.; Mu ̈hlbacher, D.; Koppe, M.; Denk, P.;
+Waldauf, C.; Heeger, A. J.; Brabec, C. J. Design Rules for Donors inBulk-Heterojunction Solar Cells Towards 10% Energy-Conversion
+Efficiency. Adv. Mater. 2006 ,18, 789−794.
+(21) Brabec, C. J.; Cravino, A.; Meissner, D.; Sariciftci, N. S.;
+Fromherz, T.; Rispens, M. T.; Sanchez, L.; Hummelen, J. C. Origin ofthe Open Circuit Voltage of Plastic Solar Cells. Adv. Funct. Mater.
+2001 ,11, 374−380.
+(22) Hou, J.; Chen, T. L.; Zhang, S.; Huo, L.; Sista, S.; Yang, Y. An
+Easy and Effective Method To Modulate Molecular Energy Level ofPoly(3-alkylthiophene) for High-VocPolymer Solar Cells. Macro-
+molecules
+2009 ,42, 9217−9219.
+(23) Zhang, M.; Guo, X.; Ma, W.; Ade, H.; Hou, J. A Polythiophene
+Derivative with Superior Properties for Practical Application inPolymer Solar Cells. Adv. Mater. 2014 ,26, 5880−5885.
+(24) Zhang, H.; Ye, L.; Hou, J. Molecular Design Strategies for
+Voltage Modulation in Highly Efficient Polymer Solar Cells. Polym. Int.
+2015 ,64, 957−962.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b07311
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXH
+Downloaded by UNIV OF CAMBRIDGE on September 12, 2015 | http://pubs.acs.org 
+ Publication Date (Web): September 11, 2015 | doi: 10.1021/acsami.5b07311
+
+(25) Yao, H.; Zhang, H.; Ye, L.; Zhao, W.; Zhang, S.; Hou, J.
+Molecular Design and Application of a Photovoltaic Polymer with
+Improved Optical Properties and Molecular Energy Levels. Macro-
+molecules 2015 ,48, 3493−3499.
+(26) Yao, H.; Ye, L.; Fan, B.; Huo, L.; Hou, J. Influence of The Alkyl
+Substitution Position on Photovoltaic Properties of 2D-BDT-Based
+Conjugated Polymers. Sci. China Mater. 2015 ,58, 213−222.
+(27) Zhang, M.; Guo, X.; Ma, W.; Zhang, S.; Huo, L.; Ade, H.; Hou,
+J. An Easy and Effective Method to Modulate Molecular Energy Levelof the Polymer Based on Benzodithiophene for the Application inPolymer Solar Cells. Adv. Mater. 2014 ,26, 2089−2095.
+(28) Zhang, M.; Guo, X.; Zhang, S.; Hou, J. Synergistic Effect of
+Fluorination on Molecular Energy Level Modulation in HighlyEfficient Photovoltaic Polymers. Adv. Mater. 2014 ,26, 1118−1123.
+(29) Kularatne, R. S.; Sista, P.; Nguyen, H. Q.; Bhatt, M. P.; Biewer,
+M. C.; Stefan, M. C. Donor −Acceptor Semiconducting Polymers
+Containing Benzodithiophene with Bithienyl Substituents. Macro-
+molecules 2012 ,45, 7855−7862.
+(30) Liu, Q.; Bao, X.; Han, L.; Gu, C.; Qiu, M.; Du, Z.; Sheng, R.;
+Sun, M.; Yang, R. Improved Open-circuit Voltage of Benzodithio-
+phene Based Polymer Solar Cells Using Bulky Terthiophene Side
+Group. Sol. Energy Mater. Sol. Cells 2015 ,138,2 6−34.
+(31) Kranthiraja, K.; Gunasekar, K.; Cho, W.; Song, M.; Park, Y. G.;
+Lee, J. Y.; Shin, Y.; Kang, I.-N.; Kim, A.; Kim, H.; Kim, B.; Jin, S.-H.Alkoxyphenylthiophene Linked Benzodithiophene Based Medium
+Band Gap Polymers for Organic Photovoltaics: Efficiency Improve-
+ment upon Methanol Treatment Depends on the Planarity ofBackbone. Macromolecules 2014 ,47, 7060−7069.
+(32) Mei, J.; Bao, Z. Side Chain Engineering in Solution-Processable
+Conjugated Polymers. Chem. Mater. 2014 ,26, 604−615.
+(33) Zhang, Z.-G.; Li, Y. Side-Chain Engineering of High-Efficiency
+Conjugated Polymer Photovoltaic Materials. Sci. China: Chem. 2015 ,
+58, 192−209.
+(34) Chen, H. Y.; Hou, J. H.; Zhang, S. Q.; Liang, Y. Y.; Yang, G. W.;
+Yang, Y.; Yu, L. P.; Wu, Y.; Li, G. Polymer Solar Cells with Enhanced
+Open-Circuit Voltage and Efficiency. Nat. Photonics 2009 ,3, 649−
+653.
+(35) Liang, Y.; Xu, Z.; Xia, J.; Tsai, S.-T.; Wu, Y.; Li, G.; Ray, C.; Yu,
+L. For the Bright Future Bulk Heterojunction Polymer Solar Cells
+with Power Conversion Efficiency of 7.4%. Adv. Mater. 2010 ,22,
+E135−E138.
+(36) Liao, S.-H.; Jhuo, H.-J.; Cheng, Y.-S.; Chen, S.-A. Fullerene
+Derivative-Doped Zinc Oxide Nanofilm as the Cathode of InvertedPolymer Solar Cells with Low-Bandgap Polymer (PTB7-Th) for HighPerformance. Adv. Mater. 2013 ,25, 4766−4771.
+(37) Ye, L.; Zhang, S.; Zhao, W.; Yao, H.; Hou, J. Highly Efficient
+2D-Conjugated Benzodithiophene-Based Photovoltaic Polymer withLinear Alkylthio Side Chain. Chem. Mater. 2014 ,26, 3603−3605.
+(38) Lee, D.; Stone, S. W.; Ferraris, J. P. A Novel Dialkylthio
+Benzo[1,2-b:4,5-b ′]dithiophene Derivative for High Open-circuit
+Voltage in Polymer Solar Cells. Chem. Commun. 2011 ,47, 10987 −
+10989.
+(39) Li, K.; Li, Z.; Feng, K.; Xu, X.; Wang, L.; Peng, Q. Development
+of Large Band-Gap Conjugated Copolymers for Efficient Regular
+Single and Tandem Organic Solar Cells. J. Am. Chem. Soc. 2013 ,135,
+13549−13557.
+(40) Kan, B.; Zhang, Q.; Li, M.; Wan, X.; Ni, W.; Long, G.; Wang, Y.;
+Yang, X.; Feng, H.; Chen, Y. Solution-Processed Organic Solar CellsBased on Dialkylthiol-Substitu ted Benzodithiophene Unit with
+Efficiency near 10%. J. Am. Chem. Soc. 2014 ,136, 15529 −15532.
+(41) Uy, R. L.; Yan, L.; Li, W.; You, W. Tuning Fluorinated
+Benzotriazole Polymers through Alkylthio Substitution and Seleno-phene Incorporation for Bulk Heterojunction Solar Cells. Macro-
+molecules 2014 ,47, 2289−2295.
+(42) Huo, L.; Zhou, Y.; Li, Y. Alkylthio-Substituted Polythiophene:
+Absorption and Photovoltaic Properties. Macromol. Rapid Commun.
+2009 ,30, 925−931.
+(43) Lee, D.; Hubijar, E.; Kalaw, G. J. D.; Ferraris, J. P. Enhanced and
+Tunable Open-Circuit Voltage using Dialkylthio Benzo[1,2-b:4,5-b′]dithiophene in Polymer Solar Cells. Chem. Mater. 2012 ,24, 2534−
+2540.
+(44) Cui, C.; Wong, W.-Y.; Li, Y. Improvement of Open-Circuit
+Voltage and Photovoltaic Properties of 2D-conjugated Polymers by
+Alkylthio Substitution. Energy Environ. Sci.
+2014 ,7, 2276−2284.
+(45) Huo, L.; Zhang, S.; Guo, X.; Xu, F.; Li, Y.; Hou, J. Replacing
+Alkoxy Groups with Alkylthienyl Groups: A Feasible Approach to
+Improve the Properties of Photovoltaic Polymers. Angew. Chem., Int.
+Ed.2011 ,50, 9697−9702.
+(46) Frisch, M. J.; Trucks, G. W.; Schlegel, H. B.; Scuseria, G. E.;
+Robb, M. A.; Cheeseman, J. R.; Scalmani, G.; Barone, V.; Mennucci,
+B.; Petersson, G. A.; Nakatsuji, H.; Caricato, M.; Li, X.; Hratchian, H.
+P.; Izmaylov, A. F.; Bloino, J.; Zheng, G.; Sonnenberg, J. L.; Hada, M.;Ehara, M.; Toyota, K.; Fukuda, R.; Hasegawa, J.; Ishida, M.; Nakajima,
+T.; Honda, Y.; Kitao, O.; Nakai, H.; Vreven, T.; Montgomery Jr., J. A.;
+Peralta, J. E.; Ogliaro, F.; Bearpark, M. J.; Heyd, J.; Brothers, E. N.;
+Kudin, K. N.; Staroverov, V. N.; Kobayashi, R.; Normand, J.;
+Raghavachari, K.; Rendell, A. P.; Burant, J. C.; Iyengar, S. S.;Tomasi, J.; Cossi, M.; Rega, N.; Millam, N. J.; Klene, M.; Knox, J. E.;
+Cross, J. B.; Bakken, V.; Adamo, C.; Jaramillo, J.; Gomperts, R.;
+Stratmann, R. E.; Yazyev, O.; Austin, A. J.; Cammi, R.; Pomelli, C.;
+Ochterski, J. W.; Martin, R. L.; Morokuma, K.; Zakrzewski, V. G.;
+Voth, G. A.; Salvador, P.; Dannenberg, J. J.; Dapprich, S.; Daniels, A.D.; Farkas, O ̈.; Foresman, J. B.; Ortiz, J. V.; Cioslowski, J.; Fox, D. J.
+Gaussian 09 ; Gaussian, Inc.: Wallingford, CT, 2009.
+(47) Rose, A. Space-Charge-Limited Currents in Solids. Phys. Rev.
+1955 ,97, 1538−1544.
+(48) Qian, D.; Ye, L.; Zhang, M.; Liang, Y.; Li, L.; Huang, Y.; Guo,
+X.; Zhang, S.; Tan, Z. a.; Hou, J. Design, Application, and Morphology
+Study of a New Photovoltaic Polymer with Strong Aggregation in
+Solution State. Macromolecules 2012 ,45, 9611−9617.
+(49) Zhang, S.; Ye, L.; Zhao, W.; Liu, D.; Yao, H.; Hou, J. Side Chain
+Selection for Designing Highly Efficient Photovoltaic Polymers with2D-Conjugated Structure. Macromolecules 2014 ,47, 4653−4659.
+(50) Zhang, S.; Ye, L.; Wang, Q.; Li, Z.; Guo, X.; Huo, L.; Fan, H.;
+Hou, J. Enhanced Photovoltaic Performance of Diketopyrrolopyrrole(DPP)-Based Polymers with Extended πConjugation. J. Phys. Chem. C
+2013 ,117, 9550−9557.
+(51) Guo, X.; Zhou, N.; Lou, S. J.; Smith, J.; Tice, D. B.; Hennek, J.
+W.; Ortiz, R. P.; Navarrete, J. T. L.; Li, S.; Strzalka, J.; Chen, L. X.;
+Chang, R. P. H.; Facchetti, A.; Marks, T. J. Polymer Solar Cells withEnhanced Fill Factors. Nat. Photonics 2013 ,7, 825−833.
+(52) Ye, L.; Zhang, S.; Ma, W.; Fan, B.; Guo, X.; Huang, Y.; Ade, H.;
+Hou, J. From Binary to Ternary Solvent: Morphology Fine-tuning of
+D/A Blends in PDPP3T-based Polymer Solar Cells. Adv. Mater. 2012 ,
+24, 6335−6341.
+(53) Ye, L.; Zhou, C.; Meng, H.; Wu, H.-H.; Lin, C.-C.; Liao, H.-H.;
+Zhang, S.; Hou, J. Toward Reliable and Accurate Evaluation of
+Polymer Solar Cells Based on Low Band Gap Polymers. J. Mater.
+Chem. C 2015 ,3, 564
+−569.
+(54) Ye, L.; Jing, Y.; Guo, X.; Sun, H.; Zhang, S.; Zhang, M.; Huo, L.;
+Hou, J. Remove the Residual Additives toward Enhanced Efficiency
+with Higher Reproducibility in Polymer Solar Cells. J. Phys. Chem. C
+2013 ,117, 14920 −14928.ACS Applied Materials & Interfaces Forum Article
+DOI: 10.1021/acsami.5b07311
+ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXXI
+Downloaded by UNIV OF CAMBRIDGE on September 12, 2015 | http://pubs.acs.org 
+ Publication Date (Web): September 11, 2015 | doi: 10.1021/acsami.5b07311
+

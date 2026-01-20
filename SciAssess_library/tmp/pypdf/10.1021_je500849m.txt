@@ -1,0 +1,286 @@
+Solubility of Methane in Propylene Carbonate
+Fang-Yuan Jou and Alan E. Mather *
+Department of Chemical and Materials Engineering University of Alberta Edmonton, Alberta T6G 2G6 Canada
+Kurt A. G. Schmidt
+Schlumberger-Abingdon Technology Center Abingdon, OX14 1UJ, United Kingdom
+ABSTRACT: The solubility of methane in propylene carbonate was
+measured at the temperatures (244.26, 248.14, 255.37.37, 266.48, 273.15,298.15, 333.15, and 373.15) K. Pressures ranged from (101 to 11200) kPa.The Peng −Robinson equation of state was used to correlate the data over
+the full temperature and pressure range. A linearly temperature dependentbinary interaction parameter was found to correlate the experimental datathe best. The correlation reproduces the experimental data with an overallaverage percent deviation in the mole fraction of 6.9 %. The Krichevsky −
+Ilinskaya equation combined with the Peng −Robinson equation of state
+was used to obtain Henry ’s constants of methane in propylene carbonate.
+■INTRODUCTION
+The removal of the acid gases (H 2S and CO 2) from gas streams
+is often accomplished by absorption in a liquid solvent. Twogeneral classes of solvents are used physical and chemical
+solvents. In the latter there is a chemical reaction with the acidgases, while in the former no reaction between the solvent andthe acid gases takes place. A number of organic liquids havebeen used as physical solvents. One of these is propylenecarbonate. Propylene carbonate has two bene ﬁcial physical
+properties, which allow the absorption process to operate at
+low temperatures. In addition the amount of methane dissolvedin the propylene carbonate is relatively low compared withother physical solvents. Recent applications of the propylenecarbonate process have been presented by Mak et al.
+1
+The solubility of methane dissolved in the propylene
+carbonate is important as it represents a loss of hydrocarbonsin the process and results in hydrocarbon emissions to theatmosphere. Only four data sets for the methane −propylene
+carbonate binary system are extant. Rusz
+2measured the
+solubility of methane in propylene carbonate at four temper-atures (283.15, 293.15, 303.15, and 313.15) K and Shakhova
+and Zubchenko3measured the solubility of methane at elevated
+pressures at (298.15 and 303.15) K. Lenoir et al.4and Parcher
+et al.5determined the Henry ’s constant by gas chromatography.
+■EXPERIMENTAL SECTION
+The apparatus that was used is similar to that described by Jou
+et al.6The experimental procedure is the same as that given by
+Jou and Mather.7The provenance and purity of the methane,
+CAS No. 74-82-8, and the propylene carbonate (PC), CAS No.108-32-7, samples are given in Table 1. The relative standarduncertainty in the liquid phase compositional (mole fraction)
+analyses is estimated to be ±3% .
+■RESULTS AND DISCUSSION
+The solubility of methane in propylene carbonate was
+measured at the temperatures of (244.26, 248.15, 255.37,266.48, 273.15, 298.15, 333.15, and 373.15) K at pressures upto 11200 kPa. The experimental data are presented in Table 2.The equilibrium data were correlated in the manner describedby Jou et al.
+8The isothermal ﬂash routine algorithm presented
+by Whitson and Brule ́11was used to calculate the solubility of
+methane at each temperature and pressure of interest. In this
+calculation approach the temperature and pressure are set as
+inputs. The Peng −Robinson9equation (EOS) of state was
+used. The equation of state parameters a22and b2of methane
+(solute) were obtained from the equation of state parameters(T
+c,Pc, andω) presented in Rowley et al.10The parameters a11
+and b1for propylene carbonate (solvent) were obtained over
+the complete temperature range from the vapor pressure and
+Received: September 14, 2014
+Accepted: February 18, 2015
+Published: February 26, 2015Table 1. Sample Description
+chemical name source minimum stated purity
+propylene carbonateaAldrich 99.3 %b
+methane Praxair 99.99 %b
+a4-Methyl-1,3-dioxolan-2-one.bNo further puri ﬁcation was attempted.Article
+pubs.acs.org/jced
+© 2015 American Chemical Society 1010 DOI: 10.1021/je500849m
+J. Chem. Eng. Data 2015, 60, 1010 −1013
+liquid density correlations presented in the compilation of
+Rowley et al.10The resulting parameters a11and b1for
+propylene carbonate, and a22and b2for methane at each
+temperature of interest are presented in Table 3.
+The binary interaction parameter, k12, which appears in the
+mixing rule of the equation of state:
+=−a aa k() ( 1 )12 11 221/2
+12 (1)was regressed from the experimental data. The objective
+function, in this case, was based on the deviation of thecalculated liquid mole fraction from the experimental value.
+Values of k
+12were found to have a slight dependence with
+the temperature and were correlated by a linear relationship:
+=·−· Κ−−kT 8.00 10 3.88 10 ( / )1224(2)
+The Peng −Robinson equation of state, with the parameters
+in Table 3 and the optimal binary interaction parameter (eq 2)was able to correlate the experimental data to within an overallaverage percent deviation in the mole fraction of 6.9 %,somewhat greater than the experimental uncertainty. Theexperimental data and the correlated values from the Peng −
+Robinson equation of state are compared in Figure 1. The
+experimental data of Rusz
+2and Shakhova and Zubchenko3are
+compared with the results calculated from the Peng −Robinson
+equation of state in Figure 2. The calculated solubilities agree(some di ﬀerences at higher pressures) with the experimental
+data of Shakhova and Zubchenko.3The data of Rusz2appear to
+be inconsistent with both the data and calculations obtained inthis investigation and those of Shakhova and Zubchenko.3The
+binary interaction parameter obtained calculates the datadetermined by Shakhova and Zubchenko3to within 8.8 %,
+somewhat greater than the estimated error (5 %) presented inClever and Young.12
+Bender et al.13have shown the connection between the
+Peng−Robinson EOS, and the Krichevsky −Ilinskaya equation.
+This connection allows for the calculation of the threeparameters, Henry ’s constant (at the vapor pressure of the
+solvent), H
+21, the partial molar volume at in ﬁnite dilution, v̅2∞,
+and the Margules parameter, A, in the Krichevsky −Ilinskaya
+equation from the Peng −Robinson equation of state
+parameters of the solute and solvent ( a22,b2,a11, and b1) and
+the binary interaction parameter. The Krichevsky −Ilinskaya
+equation is described by Prausnitz et al.14and is
+=+̅ −+−∧ ∞
+fx HvP P
+RTA
+RTx ln( / ) ln()(1 )s
+2 22 121
+12
+(3)Table 2. Solubility of Methane (2) in Propylene Carbonate
+(1)a
+P/kPa x2·103P/kPa x2·103P/kPa x2·103
+T/K = 244.26 T/K = 248.15 T/K = 255.37
+10342 49.3 10350 49.5 10342 49.9
+6895 37.0 7600 40.0 6895 37.43447 21.9 4800 27.2 3447 21.5
+3450 22.32320 15.01880 12.2
+940 6.9
+b
+330 2.9b
+330 2.5b
+120 0.95b
+T/K = 266.48 T/K = 273.15 T/K = 298.15
+10342 51.6 11000 50.2 10500 52.0
+8000 41.1 8000 41.3 10342 51.86895 37.5 5100 29.1 7700 40.05450 31.5 2400 15.1 6895 41.93970 23.9 1010 7.3
+b2500 15.1
+2540 16.7 707 5.1b600 4.3b
+305 2.3b300 2.3b
+120 0.95b105 0.83b
+T/K = 333.15 T/K = 373.15
+10600 54.8 11200 59.8
+7960 43.2 7700 43.85600 31.8 6110 36.02400 14.8 4170 25.2
+900 6.4
+b1850 11.9b
+400 3.0b1850 11.8b
+200 1.6b920 7.0b
+102 0.87b300 2.4b
+207 1.7b
+101 0.84b
+aStandard uncertainties are u(T) = 0.1 K, ur(P) = 0.1 %, ur(x2)=3% .
+bValue obtained by gas chromatography.
+Table 3. Equation of State Parameters
+propylene carbonate
+(1) methane (2)
+T/K a 11ab1ba22ab2bk12
+244.26 5.98 76.9 0.22 26.8 −0.015
+248.15 5.95 77.1 0.21 26.8 −0.016
+255.37 5.91 77.3 0.21 26.8 −0.019
+266.48 5.83 77.7 0.20 26.8 −0.023
+273.15 5.79 78.0 0.20 26.8 −0.026
+298.15 5.64 78.9 0.19 26.8 −0.036
+333.15 5.46 80.2 0.17 26.8 −0.049
+373.15 5.26 81.7 0.16 26.8 −0.065
+aUnits of aare Pa ·m6·mol−2.bUnits of bare cm3·mol−1.
+Figure 1. Experimental data for the propylene carbonate (1) +
+methane (2) system compared with correlated values using the Peng −
+Robinson equation of state. Experimental data: ●, 244.3 K; ○, 248.2
+K;⧫, 255.7 K; ◊, 266.5 K; ▲, 273.2 K; △, 298.2 K; ■, 333.2 K; □,
+373.2 K; Peng −Robinson equation of state: solid black line, 244.3 K;
+round dot black line, 248.2 K; square dot black line, 255.7 K; brownsolid line, 266.5 K; round dot brown line, 273.2 K; square dot brown
+line, 298.2 K; solid blue line, 333.2 K; round dot blue line, 373.2 K.Journal of Chemical & Engineering Data Article
+DOI: 10.1021/je500849m
+J. Chem. Eng. Data 2015, 60, 1010 −10131011
+The equations originally presented in Bender et al.13and
+Deshmukh and Mather15were corrected by Schmidt.16The
+corrected equations were used to calculate H21,v̅2∞, and Aat
+each temperature. These parameters are given in Table 4. The
+Henry ’s constant for methane in propylene carbonate is plotted
+in Figure 3 for comparison with those obtained by Lenoir et al.4
+and Parcher et al.5As illustrated in Figure 3 the calculated
+Henry ’s constants are nearer to those obtained by Parcher etal.5than to those of Lenoir et al.4The average absolute percent
+deviations between the model and the reported results are 4.1% and 8.4 % respectively.
+The solubility of methane has a minimum around 333 K as
+evidenced by the Henry ’s constant reaching a maximum value
+at this temperature. At lower pressures ( P< 7 MPa) the
+solubility of methane in propylene carbonate is almostindependent of temperature. At higher pressures, the solubilityof methane increases with increasing temperature. Enthalpiesand entropies of solution were calculated from the dependenceof the Henry ’s constant with temperature according to eq 4 and
+eq 5
+14and the generalized smoothing equation of Clarke and
+Glew.17
+∂
+∂=Δ̅ ⎛
+⎝⎜⎞
+⎠⎟H
+Th
+Rln
+(1/ )P2
+(4)
+∂
+∂=−Δ̅⎜⎟⎛
+⎝⎞
+⎠H
+Ts
+Rln
+lnP2
+(5)
+The calculated enthalpies and entropies of solution of
+methane in propylene carbonate are presented in Table 5.
+Table 5 shows that the dissolution of methane in propylene
+carbonate results in negative enthalpies and entropies ofsolution up to a temperature around 333 K after which thechanges in enthalpy are accompanied by a positive value. Thechange in sign of the enthalpy of solution also indicates that thesolubility of methane increases up to a temperature of about333 K and then decreases after this temperature.
+■AUTHOR INFORMATION
+Corresponding Author
+*E-mail: alan.mather@ualberta.ca.
+Funding
+The authors are grateful to the Natural Sciences and
+Engineering Research Council of Canada for ﬁnancial support
+of this research.
+Notes
+The authors declare no competing ﬁnancial interest.■NOMENCLATURE
+a= parameter in the Peng −Robinson equation, Pa ·m6/mol2
+A= Margules parameter, J/mol
+b= parameter in the Peng −Robinson equation, cm3/mol
+f̂i= fugacity of component i in a mixture, MPa
+Δh21= enthalpy of solution, J/mol
+H21= Henry ’s constant of solute 2 in solvent 1 at P1s, MPa
+k12= binary interaction parameter in the Peng −Robinson
+equation
+Figure 2. Experimental data for the propylene carbonate (1) +
+methane (2) system of Rusz2and Shakhova and Zubchenko3
+compared with correlated values using the Peng −Robinson equation
+of state. Experimental data: ▲, 298.2 K (Shakhova and Zubchenko3);
+△, 323.2 K, (Shakhova and Zubchenko3);●, 283.2 K (Rusz2);○,
+303.2 K (Rusz2);⧫313.2 K (Rusz2;)◊, 293.2 K (Rusz2); Peng −
+Robinson equation of state: solid black line, 283.2 K; round dot black
+line, 293.2 K; square dot black line, 298.2 K; brown solid line, 313.2 K;round dot brown line, 323.2 K.
+Table 4. Parameters of the Krichevsky −Ilinskaya Equation
+T/K H 21/MPa v̅2∞/cm3mol−1A/RT
+244.26 135.0 33.2 0.833
+248.15 135.9 33.4 0.816255.37 137.2 33.7 0.788266.48 139.1 34.3 0.749273.15 139.9 34.7 0.727298.15 142.4 36.1 0.661333.15 143.7 38.5 0.597373.15 142.5 41.9 0.553
+Figure 3. Temperature dependence of the Henry ’s law constants for
+methane (2) in propylene carbonate (1). ●, this investigation; ⧫,
+Lenoir et al.;4◊, Parcher et al.;5solid line, Peng −Robinson equation of
+state.Table 5. Calculated Enthalpies and Entropies of Solution of
+Methane in Propylene Carbonate
+T/K Δh̅2/kJ mol−1Δs̅2/J mol−1K−1
+244.26 −0.77 −63.0
+248.15 −0.74 −62.9
+255.37 −0.70 −62.7
+266.48 −0.63 −62.4
+273.15 −0.57 −62.2
+298.15 −0.37 −61.5
+333.15 −0.02 −60.4
+373.15 0.47 −59.0Journal of Chemical & Engineering Data Article
+DOI: 10.1021/je500849m
+J. Chem. Eng. Data 2015, 60, 1010 −10131012
+P1s= vapor pressure of component i, MPa
+P= pressure, MPa
+Pc= critical pressure, MPa
+R= gas constant, J/mol ·K
+Δs21= entropy of solution, J/mol ·K
+T= absolute temperature, K
+Tc= critical temperature, K
+̅∞v2= partial molar volume at in ﬁnite dilution, cm3/mol
+xi= mole fraction of component i in the liquid phase
+yi= mole fraction of component i in the vapor phase
+ω= acentric factor■REFERENCES
+(1) Mak, J.; Nielsen, D.; Schulte, D. An Update of the Fluor Solvent
+Process . Proceedings of the Laurance Reid Gas Conditioning
+Conference, Norman, OK, February 25 −28, 2007.
+(2) Rusz, L. Gas Absorption Studies XX. The Decarbonatization of
+the Synthesis Gas with Propylene Carbonate on High Pressures. Veszp.
+Veg. Egy. Ko ̋z.1968 ,11, 169−180.
+(3) Shakhova, S. F.; Zubchenko, Yu. P. Solubility of Methane and
+Argon in Organic Solvents. Khim. Prom. 1973 ,49, 595−596.
+(4) Lenoir, J.-Y.; Renault, P.; Renon, H. Gas Chromatographic
+Determination of Henry ’s Constants of 12 Gases in 19 Solvents. J.
+Chem. Eng. Data 1971 ,16, 340−342.
+(5) Parcher, J. F.; Bell, M. L.; Lin, P. J.; Giddings, J. G. Determination
+of the Solubility of Gases in Liquids by Gas −Liquid Chromatography.
+Adv. Chromatogr. 1984 ,24, 227−246.
+(6) Jou, F.-Y.; Carroll, J. J.; Mather, A. E.; Otto, F. D. The Solubility
+of Nitrous Oxide in Water at High Temperatures and Pressures. Zeit.
+Phys. Chem. 1992 ,177, 225−239.
+(7) Jou, F.-Y.; Mather, A. E. Solubility of Ethane in Aqueous
+Solutions of 2-(2-Aminoethoxy)ethanol. J. Chem. Eng. Data 2010 ,55,
+5846−5847.
+(8) Jou, F.-Y.; Deshmukh, R. D.; Otto, F. D.; Mather, A. E. Solubility
+of H 2S, CO2and CH4inn-Formyl Morpholine. J. Chem. Soc., Faraday
+Trans. I 1989 ,85, 2675−2682.
+(9) Peng, D.-Y.; Robinson, D. B. A New Two-Constant Equation of
+State. Ind. Eng. Chem. Fundam. 1976 ,15,5 9−64.
+(10) Rowley, R. L.; Wilding, W. V.; Oscarson, J. L.; Yang, Y.; Zundel,
+N. A.; Daubert, T. E.; Danner, R. P. DIPPR Data Compilation of Pure
+Component Properties ; Design Inst. Phys. Prop.: New York, 2003.
+(11) Whitson, C. H.; Brule ́,M .R . Phase Behavior, SPE Monograph
+Series 20 ; Soc. Petroleum Eng.: Richardson, TX, 2000.
+(12) Clever, H. L.; Young, C. L. Eds. Methane ; IUPAC Solubility
+Data Series, Vol. 27/28 ; Pergamon Press: New York, 1987.
+(13) Bender, E.; Klein, U.; Schmitt, W. Ph.; Prausnitz, J. M.
+Thermodynamics of Gas Solubility: Relation between Equation-of-State and Activity-Coefficient Models. Fluid Phase Equilib. 1984 ,15,
+241−255.
+(14) Prausnitz, J. M.; Lichtenthaler, R. N.; de Azevedo, E. G.
+“Molecular Thermodynamics of Fluid-Phase Equilibria ”3rd ed., Prentice-
+Hall: Englewood Cli ﬀs, NJ, 1999.
+(15) Deshmukh, R. D.; Mather, A. E. Letter to the Editor. Fluid Phase
+Equilib. 1987 ,35, 313−314.
+(16) Schmidt, K. A. G. Letter to the Editor. Fluid Phase Equilib. 2005 ,
+236, 268−269.
+(17) Clarke, E. C. W.; Glew, D. N. Evaluation of Thermodynamic
+Functions from Equilibrium Constants. Trans. Faraday Soc. 1966 ,62,
+539−545.Journal of Chemical & Engineering Data Article
+DOI: 10.1021/je500849m
+J. Chem. Eng. Data 2015, 60, 1010 −10131013

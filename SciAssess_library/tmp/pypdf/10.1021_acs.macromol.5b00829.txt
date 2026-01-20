@@ -1,0 +1,433 @@
+Highly E ﬃcient Photovoltaic Polymers Based on Benzodithiophene
+and Quinoxaline with Deeper HOMO Levels
+Delong Liu,†,‡Wenchao Zhao,†Shaoqing Zhang,†Long Ye,†,‡Zhong Zheng,†,‡Yong Cui,†Yu Chen,†,‡
+and Jianhui Hou *,†,‡
+†Beijing National Laboratory for Molecular Sciences, State Key Laboratory of Polymer Physics and Chemistry, Institute of Chemistry,
+Chinese Academy of Sciences, Beijing 100190, China
+‡University of Chinese Academy of Sciences, Beijing 100049, China
+*SSupporting Information
+ABSTRACT: We present the synthesis and photovoltaic application of four
+conjugated polymers composed of benzo[1,2- b:4,5-b′]dithiophene (BDT)-based
+and 2,3-diphenyl-5,8-di(thiophen-2-yl)quinoxaline (DTQx)-based units. Fluorina-tion of the DTQx units and the conjugated side groups of the BDT unit showssynergistic e ﬀect on molecular energy level modulation of the polymers, and as a
+result, the polymer PBQ-4 exhibits the deepest HOMO and LUMO levels in thesefour polymers. The characterizations of the photovoltaic properties of the polymersolar cells (PSCs) based on these four polymers reveal that the ﬂuorination has little
+inﬂuence on short-circuit current density ( J
+SC) and ﬁll factor (FF) but is very helpful
+to enhance open-circuit voltage ( VOC) of the devices. Bene ﬁting from the synergistic
+eﬀect of the ﬂuorination, the device based on PBQ-4 shows a high VOCof 0.90 V,
+which is 0.26 V higher than the polymer without ﬂuorine and ca. 0.10 V higher than
+the other two polymers with less ﬂuorine. As a result, a power conversion e ﬃciency (PCE) of 8.55% was recorded in the PBQ-4
+based device, which is much higher than those of the other three polymers and also the highest one for the BDT-Qx-basedpolymers.
+1. INTRODUCTION
+Polymer solar cells (PSCs) with bulk heterojunction structure(BHJ) have shown great potentials in making large area andﬂexible solar cell panels through roll-to-roll solution coating
+process.
+1−5In this type of solar cell, conjugated polymers and
+fullerene derivatives have been widely used as the electron
+donor and acceptor materials, respectively. As is well-known,
+open-circuit voltage ( VOC) of the BHJ PSCs is directly
+proportional to the gap between the highest occupiedmolecular orbital (HOMO) level of donor and the lowest
+unoccupied molecular orbital (LUMO) level of acceptor in
+their active layers.6,7Therefore, new conjugated polymers with
+deeper HOMO levels are favorable to get higher VOCand thus
+to promote power conversion e ﬃciency (PCE). In fact,
+molecular energy level modulation has become one of the
+most important topics for molecular design of conjugatedpolymers in PSCs.
+In the past decade, various methods have been successfully
+developed and adopted to modulate molecular energy levels of
+conjugated polymers, and these methods can be classi ﬁed into
+two types. First, molecular energy levels of conjugated polymerscan be tuned by changing their conjugated backbones. Forexample, benzo[1,2- b:4,5-b′]dithiophene (BDT) is an impor-
+tant and broadly used conjugated building block in photovoltaic
+polymers; when 4,8-bis(alkyloxy)-BDT units were copolymer-ized with di ﬀerent conjugated building blocks like 2,1,3-
+benzothiadiazole (BT), thiophene, thieno[3,4- b]pyrazine(TPZ), and so on, the HOMO and LUMO levels of the
+BDT-based polymers can be varied from −4.56 to −5.16 eV
+and from −2.66 to −3.46 eV, respectively, while the BDT-
+polymers with varied conjugated backbones often showeddiﬀerent optical band gaps.
+8−20Second, molecular energy levels
+of conjugated polymers can be modulated by changing the
+substituents on their backbones. For instance, for theconjugated polymers based on 4,8-bis(2-ethylhexyloxy)-BDT
+and thieno[3,4- b]thiophene (TT), when the substituents on
+their TT units were changed from carboxylate to ketone group,the HOMO level of the polymer can be reduced from −5.01 to
+−5.12 eV due to the enhanced electron-withdrawing e ﬀect of
+the functional group.
+21,22Moreover, according to the reported
+works, it can be concluded that although both types of methods
+mentioned above can be utilized for molecular energy level
+modulation, the ﬁrst one has a few disadvantages. When the
+backbone of a conjugated polymer is changed, its band gap and
+absorption spectrum can be changed; meanwhile, the targetpolymer often shows di ﬀerent morphological properties
+compared to the starting polymer, and hence its photovoltaic
+properties will be changed distinctly. Therefore, from the pointof view of molecular energy level ﬁne-tune, i.e., modulating
+molecular energy level without changing other properties of
+Received: April 20, 2015
+Revised: July 12, 2015Article
+pubs.acs.org/Macromolecules
+© XXXX American Chemical Society A DOI: 10.1021/acs.macromol.5b00829
+Macromolecules XXXX, XXX, XXX −XXX
+conjugated polymers, the second method mentioned above
+shows great superiority and thus has attracted particularattention in recent years.
+The introduction of ﬂuorine onto backbone of conjugated
+polymer has been proven to be an e ﬀective method to reduce
+HOMO and LUMO levels. For example, when ﬂuorine was
+introduced onto TT unit in the polymer PBDTTT-C, theHOMO and LUMO levels of the target polymer (PBDTTT-CF) could be tuned from −5.12 to −5.22 eV and −3.35 to
+−3.45 eV so V
+OCof the corresponding PSC device was
+improved from 0.70 to 0.76 V.21As reported by You and co-
+workers in 2011, for the polymer based on BnDT and HTAZ,when ﬂuorine was introduced onto the HTAZ unit, HOMO
+and LUMO levels of the polymer were reduced from −5.29 to
+−5.36 eV and −2.87 to −3.05 eV, respectively, and hence V
+OC
+of the corresponding devices can be improved from 0.70 to
+0.79 V.23More recently, more and more polymers with deeper
+HOMO and LUMO levels were designed and synthesized bytheﬂuorination of their backbones, and consequently,
+enhanced V
+OCand thus higher PCE in PSC devices were
+realized.24−28On the other hand, since ﬂuorine is a very small
+functional group, the introduction of ﬂuorine has little in ﬂuence
+on steric hindrance between the conjugated buildingblocks.29,30Therefore, developing new methods to utilize the
+ﬂuorination more e ﬀectively is of great importance to design
+conjugated polymer for the applications in PSCs.
+In this contribution, following our recent work that the
+ﬂuorination e ﬀect on molecular energy level modulation,31four
+conjugated polymers based on thiophene-substituted BDT(BDT-T) and 2,3-diphenyl-5,8-di(thiophen-2-yl)quinoxaline(DTQx) building blocks were synthesized, characterized, andapplied in PSCs. As shown in Scheme 1 , from the polymer
+PBQ-1 to PBQ-2 or to PBQ-3, ﬂuorine atoms were introduced
+onto the two conjugated side groups of BDT-T or to the DTQxunit. Then, ﬂuorine atoms were introduced onto both BDT-T
+and DTQx blocks to derive the polymer PBQ-4. Thecomparisons among PBQ-1, PBQ-2, and PBQ-3 demonstratethe eﬀects of ﬂuorination position on photovoltaic properties,
+and the investigation of PBQ-4 shows the synergistic e ﬀect of
+theﬂuorination. The polymers were characterized by UV −vis
+absorption spectroscopy, electrochemical cyclic voltammetry(CV), ultraviolet photoelectron spectroscopy (UPS), and soon, and also the photovoltaic and morphological properties ofthe blends based on these polymers and PC
+71BM were carefully
+investigated. The results clearly demonstrate that theﬂuorination on BDT-T and DTQx building blocks has a
+synergistic e ﬀect on molecular energy level modulation, and as
+a result, the polymer PBQ-4 showed the deepest HOMO levelin these polymers and the device based on PBQ-4:PC
+71BM
+exhibited a high VOCof 0.90 V and a high PCE of 8.55%.
+2. RESULTS AND DISCUSSION
+2.1. Synthesis of the Polymers. As shown in Scheme 1 ,
+the polymers were prepared by Stille coupling polycondensa-tion reaction between the bis(trimethyltin)-substituted BDT-Tmonomer (BDT-T or BDT-T-2F) and the dibromo-DTQxmonomer (DTQx or DTQx-2F). These four polymers weresynthesized with the same conditions, i.e., using toluene assolvent and Pd(PPh
+3)4as catalyst; the polymerizations were
+carried out under re ﬂuxing temperature. The molecular weight
+of the polymers was estimated by gel permeation chromatog-raphy (GPC) using chloroform as the eluent at 40 °C and
+monodispersed polystyrene as the standard. For PBQ-1, PBQ-2, PBQ-3, and PBQ-4, the number-average molecular weight(M
+n) is 68.5, 10.2, 18.3, and 22.7 kDa, and the polydispersity
+index (PDI) is 3.07, 2.27, 3.58, and 2.40, respectively. Thereason why the M
+nof PBQ-1 is higher than for the other three
+materials probably is that the reactivity of the tin monomers is
+diﬀerent.32,33According to the results obtained from
+thermogravimetric analysis (TGA), the decomposition onsettemperatures ( T
+d) of these polymers are all above 330 °C (see
+Figure S1 in Supporting Information ). Moreover, the
+crystallinity of the polymers was investigated by the X-raydiﬀraction (XRD) method, and no re ﬂection peak can beScheme 1. Molecular Structures and Synthesis Method of the Polymers
+Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00829
+Macromolecules XXXX, XXX, XXX −XXXB
+distinguished from the XRD analysis for all of these four
+polymers (see Figure S2 ), indicating that they are all
+amorphous.
+2.2. Optical Absorption Properties. UV−vis absorption
+spectra of the polymers in dilute chloroform solution and thin
+ﬁlm are shown in Figures 1 a and 1b. In order to make clear
+comparisons, the detailed results obtained from the UV −vis
+absorption measurements are collected in Table 1 . In solution
+state, PBQ-1, PBQ-2, and PBQ-3 display very similarabsorption spectra with absorption edges at ca. 725 nm, while
+the absorption edge of PBQ-4 locates at 710 nm. In solid thin
+ﬁlms, the absorption edges of PBQ-1, PBQ-2, PBQ-3, and
+PBQ-4 are 755, 745, 737, and 716 nm, corresponding to optical
+band gaps ( E
+gopt) of 1.64, 1.66, 1.68, and 1.73 eV, respectively.
+The extinction coe ﬃcients of the polymers in solution ( εsoln)
+and thin ﬁlm ( εfilm) were measured and are listed in Table 1 .
+The εsolnof PBQ-1, PBQ-2, PBQ-3, and PBQ-4 are 4.54 ×104,
+4.77×104, 5.15 ×104, and 6.17 ×104M−1cm−1, respectively.
+As regards polymers thin ﬁlms, PBQ-4 showed the highestextinction coe ﬃcient ( εfilm= 8.59 ×104cm−1), while the
+polymer PBQ-1 showed the lowest extinction coe ﬃcient ( εfilm
+= 5.45 ×104cm−1); for PBQ-2 and PBQ-3, a similar εfilmof ca.
+7.30×104cm−1was recorded. The improvement of extinction
+coeﬃcient is probably due to the auxochromic e ﬀect of ﬂuorine
+atom. The results obtained from the absorption measurements
+show that the band gap of the polymer will be slightly enlarged
+by the ﬂuorination on both BDT-T and DTQx units, and the
+extinction coe ﬃcient of the polymer ﬁlm can be slightly
+enhanced by introducing the ﬂuorine atoms.
+2.3. Molecular Energy Levels. We used three methods to
+evaluate the HOMO and LUMO levels of the four polymers,including quantum chemistry calculation, CV, and UPS
+methods. For quantum chemistry calculation, the density
+functional theory (DFT) method using Gaussian 09 package
+at the B3LYP/6-31G(d,p) level was adopted. In order to
+simplify the calculation, all the alkyls were replaced by methylgroups, and the dimers were used for the calculations (see
+Figure 2 ). Electrochemical CV measurements were carried out
+Figure 1. Normalized UV −vis absorption spectra of the polymers in chloroform solutions (a) and thin ﬁlms (b).
+Table 1. Optical Parameters and Physical Propriety of the Polymers
+polymersoln λmax
+(nm)soln λedge
+(nm)ﬁlmλmax
+(nm)ﬁlmλedge
+(nm)Egopt
+(eV)εsoln(104)
+(M−1cm−1)εfilm(104)
+(cm−1)Mn
+(kDa) PDITda
+(°C)
+PBQ-1 598 725 636 755 1.64 4.54 5.45 68.5 3.07 349
+PBQ-2 593 725 619 745 1.66 4.77 7.30 10.2 2.27 357
+PBQ-3 613 725 600 737 1.68 5.15 7.31 18.3 3.58 354PBQ-4 618 710 583 716 1.73 6.17 8.59 22.7 2.40 365
+aDecomposition temperature at 5% weight loss.
+Figure 2. Theoretical calculations of the dimers of the four polymers by density functional theory (DFT) at the B3LYP/6-31G(d,p) level.
+Table 2. Electrochemical Parameters of Polymers
+polymer HOMOa(eV) LUMOa(eV) HOMOb(eV) LUMOb(eV) HOMOc(eV) LUMOc(eV)
+PBQ-1 −5.05 −3.29 −4.66 −2.95 −4.74 −2.42
+PBQ-2 −5.19 −3.46 −4.86 −3.15 −4.86 −2.51
+PBQ-3 −5.19 −3.43 −4.92 −3.21 −4.77 −2.51
+PBQ-4 −5.35 −3.55 −5.05 −3.3 −4.9 −2.61
+aEnergy levels were determined by CV.bEnergy levels were determined by UPS.cEnergy levels were determined by theoretical calculation.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00829
+Macromolecules XXXX, XXX, XXX −XXXC
+by the well-known method; i.e., glassy carbon electrode,
+saturated calomel electrode, and Pt wire were used as theworking electrode, reference electrode, and counter electrode,respectively, and 0.1 mol/L tetrabutylammonium hexa ﬂuor-
+ophosphate (Bu
+4NPF6) solution in acetonitrile (CH3CN) was
+used as the electrolyte.34−39For the UPS measurements, the
+samples were prepared and characterized referring to a recent
+work.40UPS was identi ﬁed as an e ﬀective means to measure the
+work function. The HOMO and LUMO levels obtained fromthese three methods are listed in Table 2 .
+As shown in Figure 2 , the HOMO surfaces of these four
+polymers are well delocalized along their backbones, while theirLUMO surfaces are mainly localized onto the DTQx units.Since these four polymers show very similar HOMO andLUMO surfaces in shape, it can be concluded that the
+introduction of ﬂuorine onto BDT-T or/and DTQx units has
+little in ﬂuence on delocalization properties of the π-electrons.
+According to the theoretical calculations, PBQ-2 and PBQ-3show lower HOMO and LUMO levels compared to PBQ-1,while PBQ-4 shows the lowest HOMO and LUMO levels inthese four polymers. In CV and UPS measurements, a similartrend as obtained in theoretical calculations can be con ﬁrmed.
+For example, as shown in Figure 3 a, the onset potentials of the
+p-doping processes of PBQ-2 and PBQ-3 are at ca. 0.79 V,which corresponds to a HOMO level of −5.19 eV and is 0.14
+eV lower compared to that of PBQ-1; for PBQ-4, the HOMOlevel is at −5.35 eV, which is 0.30 eV lower than that of PBQ-1.
+For the UPS measurements, as shown in Figure 3 b,c, the
+HOMO levels of PBQ-1, PBQ-2, PBQ-3, and PBQ-4 are at−4.66,−4.86,−4.92, and −5.05 eV, respectively. Overall,
+although the HOMO levels for these polymers obtained from
+these three methods are di ﬀerent, these values demonstrate the
+same trend; i.e., the HOMO level of PBQ-1 can be reduced byintroducing ﬂuorine atoms onto the BDT-T or DTQx units,
+and also the ﬂuorination on these two building blocks has a
+synergistic e ﬀect on reducing the HOMO level.
+2.4. Photovoltaic Properties. PSC devices with an
+architecture of indium tin oxide (ITO)/poly(3,4-ethylenedioxythiophene):po ly(styrenesulfonate) (PE-
+DOT:PSS)/BHJ blend/Ca/Al were fabricated and character-
+ized to investigate photovoltaic properties of these fourpolymers. Herein, PC
+71BM was selected as the electron
+acceptor material, and o-dichlorobenzene ( o-DCB) was used
+as the processing solvent for fabricating the active layers. Firstof all, three di ﬀerent compositions of the polymer:PC
+71BM
+blends (1:1, 1:1.5, and 1:2; polymer:PC71BM, w/w) were
+scanned to get the optimal D/A ratio. Taking the blends of
+PBQ-1:PC 71BM as an example, as shown in Figure 4 a, when
+Figure 3. CV curves (a) of the polymers on glassy carbon electrodes measured in 0.1 mol/L Bu 4NPF 6acetonitrile solutions at a scan rate of 20 mV/
+s. UPS spectra of the onset (b) and the secondary edge region (c) of the polymers.
+Figure 4. J−Vcurves of PSCs based on PBQ-1:PC 71BM with di ﬀerent D/A ratios (a) and varied amount of DIO (b).Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00829
+Macromolecules XXXX, XXX, XXX −XXXD
+the D/A ratios were changed from 1:1 to 1:1.5 and then to 1:2,
+VOCof the corresponding devices reduced from 0.75 to 0.74 V
+and then to 0.72 V. The trend was coincident with the reportedworks, which may be caused by the increased permittivity orthe lowering of e ﬀective LUMO level.
+41−43Overall, the device
+with a D/A ratio of 1:1.5 showed an optimal PCE of 5.24%.Second, a trace amount of 1,8-diiodooctane (DIO) was used asthe additive. As shown in Figure 4 b and Table 3 , 1%, 3%, 5%,
+and 8% (DIO/o-DCB, v/v) of DIO were scanned, and it was
+found that after the addition of DIO, V
+OCof the device reduced
+from 0.74 to 0.64 V, while the ﬁll factor (FF) improved 0.58 to
+0.70; as a result, the device processed with 5% DIO showed aPCE of 5.63%. The same methods were used to get the optimalD/A ratios and DIO amount for the other three polymers.Interestingly, for the devices based on the other three polymers,
+the optimal D/A ratio is 1:1.5 and the optimal volume ratio of
+DIO is 5%.
+Then, the PSC devices of these four polymers were
+compared under the same and optimal conditions. In Figure
+5a, the current density −voltage ( J−V) curves of the four types
+of devices are shown, and the corresponding photovoltaicparameters are listed in Table 4 . The devices of PBQ-2 and
+PBQ-3 showed V
+OCof 0.76 and 0.80 V, respectively, and both
+these two values are higher than that of the device of PBQ-1(0.64 V); the device of PBQ-4 showed a VOCof 0.90 V, which is
+the highest one in these four devices. The results clearly
+conﬁrm that the introduction of ﬂuorine onto BDT-T and
+DTQx units has a synergistic e ﬀect on enhancing output
+voltages in device. Moreover, in comparison to the device basedon PBQ-1, the device based on PBQ-4 showed a slightly higherJ
+SC(13.58 mA/cm2) and similar FF (0.70). As a result, a PCE
+of 8.55% was obtained for the device of PBQ-4, which is the
+highest one in these four devices and also the highest one for
+the PSCs based on BDT-Qx-based conjugated polymers.
+The external quantum e ﬃciencies (EQE) of the PSCs
+fabricated under the optimal condition were measured, and theplots are shown in Figure 5 b. According to the results of EQE
+measurements, the PBQ-3-based device showed broaderresponse range but lower EQE than the PBQ-4-based device,
+so the integral current densities obtained from the EQE
+measurements are quite similar, which is coincident with theresults observed in the J−Vmeasurements. The devices based
+on PBQ-4 showed slightly narrower photovoltaic response inlong wavelength range but comparatively higher quantumeﬃciency than the devices based on PBQ-2 and PBQ-3, which
+is coincident with the trends obtained in UV −vis absorption
+spectra; i.e., PBQ-4 possess broader optical band gaps but
+higher extinction coe ﬃcient than the other polymers.Table 3. Device Performance of the PSCs Based on PBQ-1:PC 71BM with Di ﬀerent D/A Ratios and Di ﬀerent Additive Amounts
+PCE (%)
+processing solvent D/A (w/w) VOCa(V) JSCa(mA/cm2)F Fa(%) av max thicknessb(nm)
+DCB 1:1 0.75 12.07 55.57 5.03 5.14 80
+1:1.5 0.73 12.14 58.65 5.20 5.24 821:2 0.71 9.63 63.17 4.32 4.53 85
+DCB + 1% DIO 1:1.5 0.69 8.35 56.92 3.26 3.28 80
+DCB + 3% DIO 1:1.5 0.65 11.02 65.30 4.67 4.79 85DCB + 5% DIO 1:1.5 0.63 12.39 69.81 5.40 5.63 80DCB + 8% DIO 1:1.5 0.63 12.55 66.37 5.25 5.44 82
+aAverage data obtained from six devices.bThe thickness of active layer in optimal device.
+Figure 5. J−Vcurves (a) and EQE curves (b) of PSCs based on polymer:PC71BM (1:1.5, w/w) using 5% DIO as additive under standard solar
+illumination conditions.
+Table 4. Optimized Photovoltaic Performances of Devices Based on Polymer:PC 71BM (1:1.5, w/w) Using 5% DIO as Additives
+under Standard Solar Illumination Conditions
+PCE (%)
+polymer VOCa(V) JSCa(mA/cm2) JSCb(mA/cm2)F Fa(%) av max EQE thicknessc(nm)
+PBQ-1 0.63 12.39 11.94 69.81 5.40 5.63 5.35 80
+PBQ-2 0.75 12.96 11.78 63.14 6.13 6.25 5.67 80PBQ-3 0.79 13.46 12.92 67.58 7.19 7.39 7.00 82PBQ-4 0.90 13.52 12.60 70.02 8.52 8.55 7.97 85
+aAverage data obtained from six devices.bCalculated from the EQE spectra shown in Figure 6 b.cThe thickness of active layer in optimal device.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00829
+Macromolecules XXXX, XXX, XXX −XXXE
+2.5. Morphological Properties of the Polymer:PC 71BM
+Blends. Atomic force microscopy (AFM) and transmission
+electron microscopy (TEM) were used to investigate themorphological properties of the blend ﬁlms processed by using
+pure DCB and the mixture of DCB and 5% DIO.44,45Since the
+optimal device fabrication conditions for these four blend ﬁlms
+are the same, the blend of PBQ-4:PC 71BM is taken as the
+example, and the AFM and TEM images of the blend ﬁlms
+based on other three polymers are provided in Figure S3 .
+As shown in Figures 6 a and 6b, when pure DCB was used as
+the processing solvent, the blend ﬁlm of PBQ-4:PC 71BM shows
+large size aggregations in AFM measurement, and also the largesize aggregations (>100 nm) can be observed in TEM image(see Figure 6 c). However, when 5% DIO was used as the
+additive, the morphological properties of the blend ﬁlm
+changed signi ﬁcantly. As shown in Figure 6 e, the size of the
+aggregations in the blend ﬁlm is reduced, and also this
+phenomenon can be con ﬁrmed in the TEM image shown in
+Figure 6 f. Meanwhile, after the use of DIO, the surface of the
+blend ﬁlm became smoother, i.e., the mean square surface
+roughness ( R
+q) of the blend ﬁlm reduced from 1.85 nm (see
+Figure 6 a) to 1.57 nm (see Figure 6 d). According to the
+morphological properties of the PBQ-4:PC71BM blend ﬁlms, it
+can be concluded that the use of DIO prevents the formation oflarge size aggregation in the blend ﬁlm so the blend ﬁlm
+processed by the mixture of DCB and DIO shows enhancedphotovoltaic properties.
+3. CONCLUSION
+In this work, four conjugated polymers based on BDT andDTQx building blocks were synthesized and applied in PSCs.The results clearly show that the ﬂuorination on the BDT or
+Qx units of PBQ-1 has little in ﬂuence on thermal stabilities and
+optical absorption properties of the polymer, but the molecularenergy levels of PBQ-1 can be e ﬀectively reduced. More
+importantly, we found that the ﬂuorination of the Qx units andthe conjugated side groups of the BDT units shows a
+synergistic e ﬀect on molecular energy level modulation of the
+polymer, and as a result, the polymer PBQ-4 exhibits the lowestHOMO and LUMO levels in these four polymers. Character-izations of the PSCs based on these four polymers reveal thattheﬂuorination has little in ﬂuence on J
+SCand FF but is very
+helpful to enhance VOC. Bene ﬁting from the synergistic e ﬀect of
+theﬂuorination, the device based on PBQ-4 showed a high VOC
+of 0.90 V, which is 0.26 V higher than the polymer without
+ﬂuorine and ca. 0.1 V higher than the other two polymers with
+lessﬂuorine. As a result, a PCE of 8.55% was recorded in the
+PBQ-4-based device, which is the highest one for the polymersbased on BDT and Qx building blocks.
+■ASSOCIATED CONTENT
+*SSupporting Information
+1H NMR and/or13C NMR spectra for monomers and
+polymers, TGA plots, X-ray di ﬀraction patterns, tapping
+mode AFM topography, phase and TEM images, and detailsof the photovoltaic data for polymers. The SupportingInformation is available free of charge on the ACS Publications
+website at DOI: 10.1021/acs.macromol.5b00829 .
+■AUTHOR INFORMATION
+Corresponding Author
+*E-mail hjhzlz@iccas.ac.cn ; Tel +86-10-82615900 (J.H.).
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+The authors acknowledge the ﬁnancial support from National
+Basic Research Program 973 (2014CB643501), NSFC (Nos.51173189, 21325419, and 91333204), and the ChineseAcademy of Science (No. XDB12030200).
+Figure 6. Taping mode AFM topography, phase, and TEM images of (a −c) PBQ-4:PC71BMﬁlms (1:1.5 processed by o-DCB) and (d −f) PBQ-
+4:PC71BMﬁlms (1:1.5 processed by o-DCB with 5% DIO as additive).Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00829
+Macromolecules XXXX, XXX, XXX −XXXF
+■REFERENCES
+(1) Yu, G.; Gao, J.; Hummelen, J. C.; Wudl, F.; Heeger, A. J. Science
+1995 ,270, 1789−1791.
+(2) Liu, Y.; Zhao, J.; Li, Z.; Mu, C.; Ma, W.; Hu, H.; Jiang, K.; Lin,
+H.; Ade, H.; Yan, H. Nat. Commun. 2014 ,5, 5293.
+(3) You, J.; Dou, L.; Yoshimura, K.; Kato, T.; Ohya, K.; Moriarty, T.;
+Emery, K.; Chen, C. C.; Gao, J.; Li, G.; Yang, Y. Nat. Commun. 2013 ,
+4, 1446.
+(4) Ye, L.; Zhang, S.; Zhao, W.; Yao, H.; Hou, J. Chem. Mater. 2014 ,
+26, 3603−3605.
+(5) Krebs, F. C. Sol. Energy Mater. Sol. Cells 2009 ,93, 1636−1641.
+(6) Braun, S.; Salaneck, W. R.; Fahlman, M. Adv. Mater. 2009 ,21,
+1450−1472.
+(7) Zhang, H.; Ye, L.; Hou, J. Polym. Int. 2015 ,64, 957−962.
+(8) Chen, Z. H.; Cai, P.; Chen, J. W.; Liu, X. C.; Zhang, L. J.; Lan, L.
+F.; Peng, J. B.; Ma, Y. G.; Cao, Y. Adv. Mater. 2014 ,26, 2586−2591.
+(9) Albrecht, S.; Janietz, S.; Schindler, W.; Frisch, J.; Kurpiers, J.;
+Kniepert, J.; Inal, S.; Pingel, P.; Fostiropoulos, K.; Koch, N.; Neher, D.J. Am. Chem. Soc. 2012 ,134, 14932 −14944.
+(10) Zhou, H.; Yang, L.; Stuart, A. C.; Price, S. C.; Liu, S.; You, W.
+Angew. Chem., Int. Ed. 2011 ,50, 2995−2998.
+(11) Nielsen, C. B.; Ashraf, R. S.; Treat, N. D.; Schroeder, B. C.;
+Donaghey, J. E.; White, A. J. P.; Stingelin, N.; McCulloch, I. Adv.
+Mater. 2015 ,27, 948−953.
+(12) Lee, W.; Kim, G.-H.; Ko, S.-J.; Yum, S.; Hwang, S.; Cho, S.;
+Shin, Y.-H.; Kim, J. Y.; Woo, H. Y. Macromolecules 2014 ,47, 1604−
+1612.
+(13) Hou, J.; Park, M.-H.; Zhang, S.; Yao, Y.; Chen, L.-M.; Li, J.-H.;
+Yang, Y.
+Macromolecules 2008 ,41, 6012−6018.
+( 1 4 )Y u a n ,M . - C . ;C h i u ,M . - Y . ;C h i a n g ,C . - M . ;W e i ,K . - H .
+Macromolecules 2010 ,43, 6270−6277.
+(15) Cabanetos, C.; ElLabban, A.; Bartelt, J. A.; Douglas, J. D.;
+Mateker, W. R.; Fre ́chet, J. M. J.; McGehee, M. D.; Beaujuge, P. M. J.
+Am. Chem. Soc. 2013 ,135, 4656−4659.
+(16) Ye, L.; Zhang, S.; Huo, L.; Zhang, M.; Hou, J. Acc. Chem. Res.
+2014 ,47, 1595−1603.
+(17) Zhang, M.; Fan, H.; Guo, X.; He, Y.; Zhang, Z.-G.; Min, J.;
+Zhang, J.; Zhao, G.; Zhan, X.; Li, Y. Macromolecules 2010 ,43, 8714−
+8717.
+(18) Dang, D.; Chen, W.; Himmelberger, S.; Tao, Q.; Lundin, A.;
+Yang, R.; Zhu, W.; Salleo, A.; Mu ̈ller, C.; Wang, E. Adv. Energy Mater.
+2014 ,4, 1400680.
+(19) Wang, M.; Ma, D.; Shi, K. L.; Shi, S. W.; Chen, S.; Huang, C. J.;
+Qiao, Z.; Zhang, Z. G.; Li, Y. F.; Li, X. Y.; Wang, H. Q. J. Mater. Chem.
+A2015 ,3, 2802−2809.
+(20) Kim, J. H.; Song, C. E.; Kim, H. U.; Grimsdale, A. C.; Moon, S.
+J.; Shin, W. S.; Choi, S. K.; Hwang, D. H. Chem. Mater. 2013 ,25,
+2722−2732.
+(21) Chen, H. Y.; Hou, J. H.; Zhang, S. Q.; Liang, Y. Y.; Yang, G. W.;
+Yang, Y.; Yu, L. P.; Wu, Y.; Li, G. Nat. Photonics 2009 ,3, 649−653.
+(22) Hou, J.; Chen, H.-Y.; Zhang, S.; Chen, R. I.; Yang, Y.; Wu, Y.;
+Li, G. J. Am. Chem. Soc. 2009 ,131, 15586 −15587.
+(23) Price, S. C.; Stuart, A. C.; Yang, L. Q.; Zhou, H. X.; You, W. J.
+Am. Chem. Soc. 2011 ,133, 4625−4631.
+(24) Deng, Y.; Liu, J.; Wang, J.; Liu, L.; Li, W.; Tian, H.; Zhang, X.;
+Xie, Z.; Geng, Y.; Wang, F. Adv. Mater. 2014 ,26, 471−476.
+(25) He, R.; Yu, L.; Cai, P.; Peng, F.; Xu, J.; Ying, L.; Chen, J.; Yang,
+W.; Cao, Y. Macromolecules 2014 ,47, 2921−2928.
+(26) Kroon, R.; Gehlhaar, R.; Steckler, T. T.; Henriksson, P.; Mu ̈ller,
+C.; Bergqvist, J.; Hadipour, A.; Heremans, P.; Andersson, M. R. Sol.
+Energy Mater. Sol. Cells 2012 ,105, 280−286.
+(27) Chen, H. C.; Chen, Y. H.; Liu, C. C.; Chien, Y. C.; Chou, S. W.;
+Chou, P. T. Chem. Mater. 2012 ,24, 4766−4772.
+(28) Wang, M.; Ma, D.; Shi, K.; Shi, S.; Chen, S.; Huang, C.; Qiao,
+Z.; Zhang, Z.-G.; Li, Y.; Li, X.; Wang, H. J. Mater. Chem. A 2015 ,3,
+2802−2814.
+(29) Liao, S. H.; Jhuo, H. J.; Cheng, Y. S.; Chen, S. A. Adv. Mater.
+2013 ,25, 4766−4771.(30) Stuart, A. C.; Tumbleston, J. R.; Zhou, H. X.; Li, W. T.; Liu, S.
+B.; Ade, H.; You, W. J. Am. Chem. Soc. 2013 ,135, 1806−1815.
+(31) Zhang, M. J.; Guo, X.; Zhang, S. Q.; Hou, J. H. Adv. Mater.
+2014 ,26, 1118−1123.
+(32) Segelstein, B. E.; Butler, T. W.; Chenard, B. L. J. Org. Chem.
+1995 ,60,1 2−13.
+(33) Farina, V.; Krishnan, B.; Marshall, D. R.; Roth, G. P. J. Org.
+Chem. 1993 ,58, 5434−5444.
+(34) Sun, Q. J.; Wang, H. Q.; Yang, C. H.; Li, Y. F. J. Mater. Chem.
+2003 ,13, 800−806.
+(35) Li, Y. F.; Cao, Y.; Gao, J.; Wang, D. L.; Yu, G.; Heeger, A. J.
+Synth. Met. 1999 ,99, 243−248.
+(36) Cardona, C. M.; Li, W.; Kaifer, A. E.; Stockdale, D.; Bazan, G. C.
+Adv. Mater. 2011 ,23, 2367−2371.
+(37) Hendriks, K. H.; Li, W. W.; Wienk, M. M.; Janssen, R. A. J. Am.
+Chem. Soc. 2014 ,136, 12130 −12136.
+(38) Hou, J. H.; Che n, H. Y.; Zhang, S. Q.; Li, G.; Yang, Y. J. Am.
+Chem. Soc. 2008 ,130, 16144 −16145.
+(39) Zhang, S. Q.; Ye, L.; Wang, Q.; Li, Z. J.; Guo, X.; Huo, L. J.;
+Fan, H. L.; Hou, J. H. J. Phys. Chem. C 2013 ,117, 9550−9557.
+(40) Zhang, S. Q.; Ye, L.; Zhao, W. C.; Liu, D. L.; Yao, H. F.; Hou, J.
+H.Macromolecules 2014 ,47, 4653−4659.
+(41) Guo, X.; Zhang, M.; Tan, J.; Zhang, S.; Huo, L.; Hu, W.; Li, Y.;
+Hou, J. Adv. Mater. 2012 ,24, 6536−6541.
+(42) Veldman, D.; I ̇pek, O ̈.; Meskers, S. C. J.; Sweelssen, J.; Koetse,
+M. M.; Veenstra, S. C.; Kroon, J. M.; Bavel, S. S. v.; Loos, J.; Janssen,
+R. A. J. J. Am. Chem. Soc. 2008 ,130, 7721−7735.
+(43) Vandewal, K.; Gadisa, A.; Oosterbaan, W. D.; Bertho, S.;
+Banishoeib, F.; Van Severen, I.; Lutsen, L.; Cleij, T. J.; Vanderzande,
+D.; Manca, J. V. Adv. Funct. Mater. 2008 ,18, 2064−2070.
+(44) Ye, L.; Jing, Y.; Guo, X.; Sun, H.; Zhang, S. Q.; Zhang, M. J.;
+Huo, L. J.; Hou, J. H. J. Phys. Chem. C 2013 ,117, 14920 −14928.
+(45) Peet, J.; Kim, J. Y.; Coates, N. E.; Ma, W. L.; Moses, D.; Heeger,
+A. J.; Bazan, G. C. Nat. Mater. 2007 ,6, 497−500.Macromolecules Article
+DOI: 10.1021/acs.macromol.5b00829
+Macromolecules XXXX, XXX, XXX −XXXG

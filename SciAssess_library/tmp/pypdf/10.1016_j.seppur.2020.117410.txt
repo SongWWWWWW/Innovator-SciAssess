@@ -1,0 +1,870 @@
+Contents lists available at ScienceDirect
+Separation and Puri ﬁcation Technology
+journal homepage: www.elsevier.com/locate/seppur
+Membrane electrolysis for the removal of Na+from brines for the
+subsequent recovery of lithium salts
+César H. Díaz Nietoa, Korneel Rabaeyb,c, Victoria Flexera,⁎
+aCentro de Investigación y Desarrollo en Materiales Avanzados y Almacenamiento de Energía de Jujuy-CIDMEJu (CONICET-Universidad Nacional de Jujuy), Av.
+Martijena S/N, Palpalá 4612, Argentina
+bCenter for Microbial Ecology and Technology (CMET), Faculty of Bioscience Engineering, Ghent University, Belgium
+cCAPTURE, Coupure Links 653, 9000 Ghent, Belgium
+ARTICLE INFO
+Keywords:
+Sustainable miningRaw materialsMembrane-electrolysisSodium carbonateLithium recoveryABSTRACT
+Lithium-rich continental brines are highly saline solutions with total dissolved solids in the order 300 g L−1, but
+Li+concentrations around 1% only. A drastic increase in the ratio of Li+to other cations ’concentration is a
+must for an eﬃcient lithium recovery. Here we present results on the use of membrane electrolysis coupled to
+crystallization as a new methodology to separate a large share of Na+present in a real brine sample. In a 3-
+compartment reactor, cations selectively migrate from the middle compartment through a cation exchangemembrane to the cathodic compartment, where water electrolysis produces alkalinisation, and through CO
+2
+spurging sodium bicarbonate precipitation is triggered. By following the real time concentrations in middle and
+cathodic compartments, we were able to prove the proposed methodology, and recover a solid with a purity of
+99.5%. A coulombic eﬃciency of (95 ± 5)% was calculated, and the separation coe ﬃcients showed a pre-
+ferential migration in the order K+>N a+>L i+. The methodology produces fresh water as a by-product,
+with total salinity 2 orders of magnitude lower than the feed. 3 di ﬀerent applied current density values were
+tested. At 10 A m−2, 331.3 kWh are needed to treat 1 m3of brine.
+1. Introduction
+Lithium is a fundamental raw material in the production of re-
+chargeable batteries, ceramics, glass, lubricating greases, casting and
+alloy industries, air conditioning, and aluminium, amongst others [1].
+The battery industry is currently the largest user. It has expanded at anamazing speed in recent years and is still driving the need for increasing
+lithium carbonate production from 167′ 700 Tons in 2015 to 410′ 000
+Tons in 2019 [2]. According to the European Union, lithium exceeds
+the threshold for economic importance and is very close to the
+threshold of supply risk [3], while it is listed as a critical element in the
+USA [4]. Lithium can be extracted from either hard rock minerals and
+brines: geothermal, oil ﬁeld and continental brines. The latter are highly
+saline solutions, with total dissolved solids (TDS) in the range170–330 g L
+−1, containing typically large quantities of Na+, and lower
+concentrations of Li+,K+,M g2+, and Ca2+. Anions are principally Cl−
+with minor amounts of SO 42−, HCO 3−, and di ﬀerent borates [5]. The
+largest lithium ’s worldwide resources are found in continental brines,
+or salt lakes, the two terms been used almost indistinctly. Technically,salt lake refers to the whole deposit, including the solid crust. Lithium
+rich brines are pumped from beneath the crust of the salt lake [3]. Li-
+thium salts recovery from brines is the easiest and least expensivemethodology [1,3,6] . Most lithium resources in continental brines are
+found in a small region in South America, often referred to as the Li-thium Triangle (Argentina, Chile, Bolivia). Smaller deposits are found
+in China, and the USA [3].
+Three important points are at the core of any attempt of lithium
+recovery from continental brines. Firstly, Li
++is very diluted in brines:
+1.5% in the best scenario, going down until 0.3 –0.5%. Secondly, Li+is
+dissolved with much larger amounts of other ions, notably around
+8–13% Na+[5]. Finally, the chemistry of the ﬁrst three alkaline ele-
+ments (Li+,N a+, and K+) is quite similar, and most salts of these
+elements are highly water soluble [7]. Thus, most attempts to directly
+precipitate Li+salts from brine will also precipitate large amounts of
+Na+and K+salts. The currently applied industrial methodology for
+lithium recovery from brines is known as the evaporitic technology .
+Brieﬂy, it involves the concentration of brines by evaporation for
+12–24 months in large and shallow open-air evaporation ponds. Wind
+https://doi.org/10.1016/j.seppur.2020.117410
+Received 2 April 2020; Received in revised form 29 June 2020; Accepted 29 June 2020⁎Corresponding author.
+E-mail address: vﬂexer@unju.edu.ar (V. Flexer).
+URL: http://www.capture-resources.be (K. Rabaey).Separation and Purification Technology 252 (2020) 117410
+Available online 20 July 2020
+1383-5866/ © 2020 Published by Elsevier B.V.
+T
+and solar evaporation is the easiest and most cost-e ﬀective technology
+developed so far. In the ponds the brine gets concentrated and a large
+share of NaCl and KCl precipitates as halite (NaCl) and sylvinite
+(NaCl.KCl). When Li+reaches a concentration of about 6000 ppm,
+recovery of Li 2CO3takes place by carbonation with soda ash [3,5,8] .
+Other processing to reach battery grade lithium carbonate involves the
+removal of Mg2+,C a2+, and boron compounds. Over 90% of the water
+originally contained in the brine is evaporated and lost. This is not aminor issue, since evaporation takes place in highly desertic regions
+[3,9] . On average, for every ton of Li
+2CO3, 0.4 million litres of brine are
+evaporated and 115 tons of waste are left to be land ﬁlled[3]. From an
+economic perspective, the technology is relatively ine ﬃcient, requiring
+over a year for brine concentration in the ponds [3,5] .
+To replace solar evaporation, various prospective technologies have
+been reported for lithium recovery from brines. These include absorp-tion [10–12], solvent extraction [12–15], liquid membrane [16,17] ,
+nanoﬁltration [18,19] , electrochemical lithium insertion [20–24], and
+membrane related technologies [25]. Adsorption methods rely on ex-
+tremely large eluent volumes, usually fresh water, which is extremelyscarce around mining facilities [3,26,27] . Similarly, the high-volume
+usage of organic solvents as extractants not only corrodes the processequipment but also may cause damages to the local environment [25].
+Leakage of organic solvents and the necessity to use chemical reagentsfor desorption are the limitation of liquid membranes [25,28] . Elec-
+trochemical lithium insertion shows recovery capacities in the order of7 g Li/150 g insertion electrode. Thus, extremely large area electrodes
+would be required to process large brine volumes [29–31].
+Membrane processes, mostly nano ﬁltration and electricity driven,
+have shown great capabilities for the selective separation of mono-valent from divalent ions from brines [32–34]. However, to the best of
+our knowledge, there are still no proposals as to how to achieve theselective recovery of Li
++ions from a solution containing larger amounts
+of both K+and Na+. Promising work has shown some degree of se-
+paration. For example, 9.14% separation e ﬃciency between Na+/Li+has been reported [34]. The same authors managed to achieve 15.91%
+separation e ﬃciency between K+/Li+. A selectivity ratio of 1.26 for
+Li+/Na+was reported for another membrane [35]. Alternatively, the
+successful precipitation of lithium carbonate has been achieved de-parting from arti ﬁcial brines with Li
++/Na+concentrations ’ratio that
+are unrealistic if compared to real brines. For example, Jiang et al.propose an electrodialysis-related technology, but there is neither Na
++,
+nor K+in their departing solutions [36]. Yuan et al. studied the com-
+petitive migration of Li+,N a+,K+,C a2+, and Mg2+across monovalent
+cation exchange membranes, although no lithium salts were crystal-lized [37–40]. In our view, amongst the few membrane-processes that
+successfully separate Li
++from other monovalent ions, are those em-
+ploying Li+selective electrodes, with the above mentioned limitations
+[22,41] . Very recently, Lee et al. have proposed the use of membrane
+distillation for the successful concentration, and thus increase in Li+/
+Na+ratio, of an arti ﬁcial Li+rich brine [42].
+In the perspective of a circular economy we believe that lithium-rich
+continental brines should be considered as a potential source of severalraw materials. Indeed, even before the lithium boom, continental brines
+have been exploited for decades as a source of potassium, sodium,
+calcium salts, and borates, amongst other industrial minerals [5,43,44] .
+However, usually only one industrial mineral, or two of them at themost were jointly recovered at each deposit. NaCl is the most con-
+centrated salt that could be recovered. Na
+2CO3is used in the manu-
+facture of soda-lime glass, ﬁberglass, pulp and paper, soaps and de-
+tergents, for metal re ﬁning, ﬂue gas desulphurization, synthesis of a
+large list of chemicals and for water treatment [45]. In 2019, the total
+global production of Na 2CO3was estimated to be about 58 million
+metric tons [46].
+Electro-membrane processes have been known for decades and have
+been applied to diverse separation processes in the chemical industry.
+The extraction via membrane electrolysis is an interesting alternative
+among the di ﬀerent technologies available and this method would be
+potentially easy to scale up. We propose an overall membrane
+Fig. 1. Schematic of the overall membrane-electrolysis concept for the recovery of Li 2CO3, together with other industrial minerals contained in real brines. In the red
+rectangle, in the centre, Stage II of the process, studied in this work.C.H. Díaz Nieto, et al. Separation and Purification Technology 252 (2020) 117410
+2
+electrolysis concept as a new potential methodology for the joint re-
+covery of at least 5 brine components, including fresh water. The pro-
+posed methodology consists of 3 independent stages (see Fig. 1). In the
+ﬁrst stage, Mg2+and Ca2+are removed as Mg(OH) 2and Ca(OH) 2[47].
+In the second stage, that is the focus of work presented here, brine
+deprived from Mg2+and Ca2+is fed into a three-compartment water
+electrolyzer with an attached side-crystallizer, and Na+is recovered as
+NaHCO 3. Lithium carbonate is recovered in the last stage of the process
+[48]. Here we show at proof-of-concept level that NaHCO 3, which is
+later transformed into Na 2CO3, can be precipitated with high purity
+from a real brine, and thus no valuable Li+ions are lost in the process.
+In this way, a selective depletion in Na+concentration can be achieved.
+Thus a solution with a much increased Li+/Na+concentration ratio is
+obtained, which is much better suited for Li 2CO3recovery in a suc-
+cessive stage. Water with a reduced salinity is obtained as a by-product.Theﬁnal total salinity content depends on the extent of the electrolysis,
+and the consequent energy investment. The di ﬀerential ion migration is
+studied, and the separation coe ﬃcients, ion transport numbers and
+migration rates are evaluated. The new method is faster, independentfrom weather conditions, and potentially much easier to adapt to brines
+of diﬀerent compositions.
+2. Materials and methods
+2.1. Electrochemical cells
+Three-compartments electrochemical cells were designed and made
+in house based on a previously described design [47,49] . Three acrylic
+frames were used as anode, middle and cathode compartments (internal
+dimensions: 5 × 20 × 2 cm). Anode and middle compartments were
+separated by an anion exchange membrane (AEM) (AMI-7001CR,
+Membrane International Inc., USA). Middle and cathode compartments
+were separated by a cation exchange membrane (CEM) (CMI-7000S,
+Membrane International Inc., USA). Membrane speci ﬁcations are given
+inTable S1 . The frames were bolted together between two rectangular
+acrylic plates. The total volume for each compartment was 200 mL. The
+anode used was titanium (Ti) mesh electrode coated with an iridium-
+based mixed metal oxide (IrO
+2/TiO 2; 65/35%), with a centrally at-
+tached, perpendicular current collector (dimensions: 4.8 × 19.8 cm;1 mm thickness, Magneto Special Anodes, The Netherlands). The
+cathode was a stainless steel wire mesh with a stainless steel current
+collector. The distance between electrodes was 23 mm. Between the
+surface of the electrodes and the membranes, two plastic meshes are
+placed to avoid direct contact between the electrodes and the mem-
+brane. Experiments were run in constant current mode using a DC/CC
+regulated power supply (V&A instrument, China). Di ﬀerent batch runs
+were carried out at varying current density values (in each run thecurrent density was kept constant). The current densities are reported
+with respect to the projected surface area of the membrane in contact
+with the solutions (100 cm
+2). The cell voltage was monitored directly
+from the digital screen in the power supply.
+All electrochemical experiments were run at least in triplicate. In all
+ﬁgures and numerical results, the average of at least three replicates is
+always reported. In between replicates, results were never beyond 10%
+of each other (cell potential vs. circulated charge at constant current
+density, and concentrations vs. circulated charge). Experiments were
+run in batch mode at room temperature (22 ± 3 °C). The anodic
+compartment was connected to a 2 L Schott-bottle, the middle com-
+partment was connected to either a 0.5 or 1 L Schott-bottle, while the
+cathodic compartment was connected to a 0.5 L Schott-bottle, thatacted as a crystallizer. Considering electrochemical cell + connected
+vessel, the total volume for the anolyte, middle and catholyte solutions,
+were 2 L, 0.5 L (or 1 L), and 0.5 L, respectively. These volumes were
+constantly recirculated through the cell compartments using a peri-
+staltic pump ( ﬂow rate = 27 L h
+−1, Oem Bm 127, Argentina).
+Recirculation also assured stirring of the solutions.Real brine without Mg2+and Ca2+was added to the middle com-
+partment (see Section 2.3). In the anodic compartment, 1 M carbonate/bicarbonate (industrial grade) bu ﬀer solution, pH = 10, was added. In
+these proof-of-concept experiments, we are focused in the transfer ofcations from the middle to the cathodic compartment. Thus, we pur-
+posely chose to keep a pH around 10 in the anodic compartment to
+avoid chlorine gas formation. At pH above 7, Cl
+2disproportionates into
+Cl−and ClO−[7]. In the cathodic compartment, 400 mg L−1NaHCO 3
+(p.a, Cicarelli) solution was used. All solutions were prepared with de-
+ionized water. CO 2was bubbled in the Schott-bottle connected to the
+cathodic compartment, working as a crystallizer. In order to keep7 < pH < 9 an electro valve (Intor, Argentina) and a pH-meter were
+connected to an Arduino UNO R3 card. The Arduino controlled the CO
+2
+bubbling, i.e.opening and closing the electro valve if pH is > 9 or < 7,
+respectively. After each batch run, the reactor and the membrane were
+rinsed with de-ionized water. When not in use, the membranes were
+kept in NaCl 5% solution. While CO 2bubbling in the crystallizer pro-
+duced that most of the solid was formed outside of the cathodic com-partment, a minor amount of solid was still formed in that compartment
+in this non-optimized reactor setup, although this happened mostly
+towards the end of the batch run. At the end of the batch runs the
+precipitates recovered were vacuum ﬁltered at 0 °C (to minimize re-
+dissolution), washed with de-ionized water, also at 0 °C, and dried in alaboratory oven at 110 °C for 24 h.
+2.2. Data analysis
+•Current e ﬃciency
+The current e ﬃciency, η, was calculated as:
+∫=−∗∗ ηnn F
+itd t()
+()100to
+t
+0 (1)
+where ntand noare the total number of moles of cations
+(Na++K++L i+) at time t, and time zero in the middle compartment,
+respectively. F,iand tare Faraday constant, the applied current (A),
+and elapsed electrolysis time (s), respectively.
+•Electrochemical energy consumption per volume of treated brine
+(Wh L−1)
+The energy consumption was calculated according to:
+∫=EEi d t
+Vtsource
+00 (2)
+whereEsource(V) is the voltage drop in the cell. And V0is the initial
+brine volume introduced in the middle compartment.
+•Separation coe ﬃcients
+The separation coe ﬃcient ( −FMM12) refers to the ratio of con-
+centrations in the middle compartment of coexisting cations at time t
+divided by the initial ratio of concentrations.
+=−Fcc
+cc(/)
+(/)MMMM t
+MM 01212
+12 (3)
+wherecMiis the concentration of cation i.I fF M-Li> 1, it means that
+lithium passes through the CEM preferentially. Conversely, if F M-
+Li< 1, it indicates that the coexisting cation passes through the CEM
+preferentially.
+•Ion transport number
+The calculation of the transport number ( tim) is based on the amount
+of a counter-ion transported through the electrochemical cell (HittorfC.H. Díaz Nieto, et al. Separation and Purification Technology 252 (2020) 117410
+3
+method).
+=tzF n
+itΔ
+im
+(4)
+where Δn denotes the moles of cations transported through the mem-
+brane, z is the valence of the ion, and tthe duration of the electro-
+dialysis experiment.
+•Migration rate
+The migration rate ( vM)i sd e ﬁned as the number of moles trans-
+ferred in a certain period of time divided by the membrane area.
+=vcV
+AtΔ( )
+MMt Mt,,
+(5)
+wherecMt,andVMt,are the cation concentrations (mol L−1) and the
+volume (L) in the middle compartment, respectively. tis the elapsed
+electrolysis time (min), and Ais the e ﬀective area of membrane (m2).
+2.3. Brine
+All experiments were conducted with real brines directly pumped by
+a mining company at Salar del Hombre Muerto (northwest Argentina).
+The as received real brine was pre-treated to remove Mg2+and Ca2+.
+These were removed by means of membrane electrolysis in a twocompartment reactor as schematically shown in Fig. 1 (Stage I), and
+described in detail in our previous article [47]. The full depletion of
+Mg
+2+and Ca2+was shown by both complexometric titration and ICP-
+OES analysis (detection limit: < 0.05 mg L−1)[47]. Cations that were
+not removed in Stage I are concentrated because of a small water loss
+during electrolysis. Anions concentrations (particularly sulphate) de-
+creased during stage I because of transferring through the AEM. Com-
+positions of the real brine, and the pre-treated brine fed to the middle
+compartment of the electrochemical reactor are shown in Table 1.
+2.4. Analysis
+Cl−concentration was determined by Mohr ’s method. The titrant
+solution used was 0.02 M AgNO 3(p.a, Biopack). 5% wt. K 2CrO 4(p.a,
+Cicarelli) was used as colorimetric indicator to determine the endpoint.A gravimetric method, using BaCl
+2(Cicarelli, p.a.), was used to de-
+termine SO 42−concentrations. Acid-base titration was used to de-
+termine−CO32and−HCO3concentrations in re-dissolved solids. The ti-
+trant solution was 0.15 M HCl (Biopack). The endpoint was determinedwith phenolphthalein and methyl orange solutions. All analysis were
+run in triplicate, with standard deviations never falling beyond 2%. The
+pH was registered with a pH-meter (Hanna) and by universal pH test
+paper strips.
+Na
++,K+and Li+compositions were determined by ﬂame photo-
+metry (BWB technologies, UK). XRD di ﬀractograms were measured on a
+SIEMENS D5000 powder di ﬀractometer, with Cu-K αradiation
+λ= 1.54056 Å. The spectra were recorded over a 2 θrange from 15° to
+90° with a step of 0.02° and a count time of 1 s/point.
+The conductivity was measured with a Hanna conductivity probe.
+The conductivity measurements plotted in Fig. 2 correspond to diluted
+brine samples (dilution factor = 200). The brine presents a con-ductivity that is outside the range of the conductivity probe. For the
+three most conducting solutions in Table 4, the conductivity of the
+diluted brine was measured, and it was extrapolated to the non-dilutedsolution using literature data [50]. Brine density was measured by
+weighing 1.000 mL of brine on an analytical balance.
+3. Results and discussion
+3.1. Evolution of physico-chemical characteristics of the solutions
+The electrochemical cell is schematically shown in Fig. 1 (Stage II of
+the overall concept), together with the expected reactions at the elec-
+trodes and directions of movement for the ions. When a current is ap-
+plied, it is expected that at the anode, water is oxidized to oxygen
+(reaction (6)), and/or chloride to chlorine gas (reaction (7)). Con-
+comitantly, in the cathodic compartment, water is reduced to H
+2, with
+the simultaneous production of OH−(reaction (8)):
+→+ ++−HO O H e24 422 (6)
+→+− −Cl Cl e22 2 (7)
++→ +−−HO e H O H22 222 (8)
+The applied current and the need to maintain electroneutrality in all
+three compartments require a net transport of anions from the middleto the anodic compartment, and of cations from the middle to the
+cathodic compartment, respectively. The migration of other species in
+opposite directions cannot be fully avoided, although the calculated
+current e ﬃciency, Section 3.4, shows that this does not happen to a
+major extent. Simultaneously, CO
+2is bubbled in a crystallizer con-
+nected to the cathodic compartment. In the basic catholyte (pH 7 –9), it
+is quickly transformed into bicarbonate anions (pK a= 6.4, reaction (9))
+[7], which can trigger the precipitation of NaHCO 3(pK SP= 2.9, re-
+action (10)).
++⇄− −CO OH HCO2 3 (9)
++⇆ ↓−+HCO Na NaHCO3 3 (10)
+Due to cations ’migration from the middle to the cathodic com-
+partment, and anions ’migration from the middle to anodic compart-
+ment, the total amount of ions in the middle compartment decreases as
+the process progresses. Therefore, this impacts in the conductivity
+(Fig. 2 a), and density ( Fig. 2b) of the solution in the middle compart-
+ment. Both parameters decrease with the extent of the electrolysis andtend towards those of pure water (see Section 3.3).
+We chose to plot all variables vs. circulated charge per brine volume
+unit (L). This is obviously related to the elapsed electrolysis time. On
+the other hand, it is a useful unit to compare the e ﬀect of applied
+current density on the ion transfer across the membrane. Fig. 3a –c
+shows the concentration of Na
++,K+and Li+vs. circulated charge in
+the middle and cathodic compartments. As expected, the cations ’con-
+centrations in the middle compartment decreases, while concomitantly
+cations ’concentrations increase in the cathodic compartment. Fig. 3 d-f
+shows the ratio of concentrations to the initial concentrations in the
+middle compartment. These panels show the amount of removed ca-
+tions at a given electrolysis time. For example, at 300,000 C L−1and
+300 A m−250% Na+, 75% K+, and 20% Li+have been removed from
+the solution. Fig. 3g –i shows the variation in the net amount of moles of
+cations in the middle compartment with the extent of the electrolysis.These three panels clearly show that at a certain circulated charge
+value, both the net amount of cations transferred and the individual
+chemical identity of those cations are the same regardless the applied
+current density value. In other words, the current density value does not
+Table 1
+Composition (mg L−1) of brines used in this study.
+Brine Li+Na+K+Ca2+Mg2+BC l−SO42−
+Real brine 1268 103,239 14,209 685 3090 1619 182,850 11,155
+Pre-treated for Mg2+and Ca2+removal (fed to middle compartment) 1300 114,660 16,376 0 0 1834 174,295 3087C.H. Díaz Nieto, et al. Separation and Purification Technology 252 (2020) 117410
+4
+seem to have an e ﬀect on the relative transfer capacity of the cations.
+In a batch experiment such as reported here, the ﬁnal concentra-
+tions of Na+,K+, and Li+in the middle and cathodic compartments
+can be chosen, because these depend on the extent of electrolysis. In the
+perspective of recovering Li 2CO3, stopping the electrolysis too early will
+mean that a non-negligible amount of Li+might be left in the middle
+compartment. Thus, the electrolysis should be pursued until only a very
+minor proportion of Li+ions remain in the middle compartment. Theprecise value should be determined from the equilibrium situation be-tween avoiding the loss of valuable Li
++, and a ﬀording the higher costs
+of electricity when the conductivity in the middle compartment islower. The more sluggish movement of Li
++ions across the membrane
+with respect to other cations (see below) is an issue in terms of the totalamount of charge needed to complete the electrolysis without a large
+amount of Li
++remaining in the middle compartment ( i.e.if we would
+be willing to recover K+instead of Li+, we could stop the electrolysisFig. 2. Dependence of the conductivity (a) and density (b) of the middle compartment. The conductivity measure corresponds to a dilute solution of brine at a given
+time (dilute factor was 200). j = 10 ( ▴), 50 (●) and 300 ( ■)Am−2.
+Fig. 3. (a–c) Concentration changes with the extent of the electrolysis in the middle (solid line and full symbols) and cathodic (dashed line and empty symbols)
+compartments. (d –f) The ratio of concentrations to the initial concentration with the extent of the electrolysis for cations in middle compartment. (g –i) Net amount of
+ions (moles) with the extent of the electrolysis in the middle compartment. j = 10 ( ▴,△), 50 (●,○) and 300 ( ■,□)Am−2.C.H. Díaz Nieto, et al. Separation and Purification Technology 252 (2020) 117410
+5
+much earlier). However, this sluggish movement also represents an
+advantage. Because Li+concentration increases more slowly in the
+cathodic compartment, we are able to precipitate a larger share ofNaHCO
+3without observing Li 2CO3precipitation, which we wish to
+avoid at this stage.
+Interestingly, we observe that in Figs. 2 and 3a –f the cations ’con-
+centrations, conductivity and density in the middle compartment forexperiments at 10 A m
+−2decrease much faster than for the other
+current density values. The answer seems to be in the volume variationof the solutions in the middle and cathodic compartments, which are
+plotted in Fig. 4.
+The volume variation for the solution in the anodic compartment
+(see Fig. S1 ) has a similar behaviour than that of the cathodic com-
+partment. The volume of the solutions in the middle compartment de-creases considerably, while the volume of the solution in the cathodic
+and anodic compartments increases for experiments at 50 and 300 A
+m
+−2, with larger variations for the latter. However, the behaviour is
+exactly the opposite for the experiment at 10 A m−2. Water molecules
+can be transported through the ion-exchange membranes by osmosis
+and by electro-osmosis [51–53]. Osmotic water transport occurs due to
+concentration di ﬀerences, and it occurs from the more diluted towards
+the more concentrated solution ( i.e.from anodic and cathodic com-
+partments, to the middle compartment, throughout most of the ex-periment). Osmosis water transport depends on the time of operation,
+thus it increases when a low current density is used [52]. Electro-os-
+mosis refers to the water transported in the hydration shell of the ionsmigrating through the membranes due to electrical potential gradient
+[51],i.e.each ion is surrounded by n molecules of H
+2O. The co-
+ordination number of ions depends mostly on the relative size of theion, the hydration energy, how the solvent molecules are arranged
+around the ion [54], and the total salts concentration [51]. Moreover,
+electro-osmosis is proportional to the applied current density and in-dependent of the concentration gradient across the membrane [52].
+Thus, in our experiments, osmosis and electro-osmosis e ﬀects are ex-
+actly the opposite. Our results show that for the faster experiments,performed at higher current density values, electro-osmosis is the pre-
+dominant phenomena, and its e ﬀect is more marked at 300 A m
+−2, than
+at 50 A m−2. Conversely, for the experiment at 10 A m−2the osmotic
+water transport exceeds electroosmotic e ﬀects. Thus, the faster ionic
+concentration decrease in the middle compartment vs. circulatedcharge in the experiment at 10 A m
+−2is explained by the increasing
+volume of the solution in the middle compartment, which produces adilution of all ions. The dilution e ﬀect is cancelled out when absolute
+amount of ions (moles) are plotted in Fig. 3 g–i.
+Fig. 5 shows the separation coe ﬃcients between di ﬀerent cations.
+FNa-Liand F K-Li(Fig. 5 a, b) are less than 1 for all current density values
+tested, indicating that Na+and K+migrate through the CEM pre-
+ferentially as compared to Li+.FNa-K>1 , i.e.K+will pass through the
+CEM preferentially with respect to Na+. This is a result that will have
+important consequences in the design of a separation process, where we
+eventually aim at the recovery of Li 2CO3. It is known that cations ’
+mobility through CEM is inversely correlated to cation ’s hydration free
+energy, i.e.more negative hydration free energy results in slower
+membrane transport [55]. The hydration free energy increases in the
+order K+<N a+<L i+[54]. These correlations can be rationalized
+with steric e ﬀects in the CEM. In order to partially remove the water
+molecules in the hydration shell, energy is required. Lower hydration
+free energy allows ions to reduce the number of water molecules in
+their hydration shells easier [54,55] . Therefore, this di ﬀerence in mi-
+gration rate allows a certain selectivity in the separation of cations. K+
+and Na+migrate preferentially as compared to Li+, and K+migrates
+preferably as compared to Na+.
+Fig. 6 shows the migration rate for the di ﬀerent cations vs. applied
+Fig. 4. Volume variation of the solutions in the middle (solid line and full
+symbols) and cathodic (dashed line and empty symbols) compartments. j = 10
+(▴,△), 50 (●,○) and 300 ( ■,□)Am−2.
+Fig. 5. Separation coe ﬃcients (a) F Na-Li, (b) F K-Liand (c) F Na-K.j=1 0( ▴), 50
+(●) and 300 ( ■)Am−2.C.H. Díaz Nieto, et al. Separation and Purification Technology 252 (2020) 117410
+6
+current density. Interestingly, Na+migration rate is much larger than
+K+and Li+migration rate. The migration rate should not be mistaken
+with the separation coe ﬃcients. The migration rate is not only related
+to the capacity to transfer across the membrane, but also to the con-
+centration of the di ﬀerent species in solution. While K+transfers faster
+than Na+, for each K+cation that can migrate there are 12 Na+cations
+that can migrate. Statistically, there are many more Na+cations that
+can transfer charge than any other species. The cation migration rate isalso dependent of current density. Membrane transport numbers of
+cations at 300 A m
+−2were 0.831, 0.116 and 0.025 for Na+,K+and
+Li+, respectively.
+3.2. Solid formation
+The amount of solid precipitate obtained depends on the volume
+ratio between middle and cathodic compartments. Our strategy is to
+precipitate as much Na+as NaHCO 3in order to achieve a ﬁnal solution
+where the Li+/Na+ratio has been largely increased with respect to that
+of the feed solution. Unfortunately, NaHCO 3, the same as most Na+
+salts, has a relatively large solubility in aqueous solutions. Thus, a de-crease in the total volume of the solution in the cathodic compartment,
+vs. the total initial volume is desirable. Experiments were the initial
+solution volume in the cathodic compartment was half of that of the
+middle compartment yielded larger solid masses than those where the
+initial volumes were equal. In addition, experiments performed at a
+current density of 10 A m
+−2, where osmosis reduced the solution vo-
+lume in the cathodic compartment also yielded larger solid masses.While a detail engineering of a potential industrial process is beyond
+the scope of work presented here, we can advance that the larger the
+diﬀerence in volumes between the middle and cathodic compartments,
+the better. A volume ratio much larger than used here (limited in a lab-scale experimental setup) would be ideal. Because of the relatively large
+solubility of NaHCO
+3, it would be best to concentrate ions in the
+cathodic compartment as much as possible.
+At temperatures above 80 °C, sodium bicarbonate gradually de-
+composes into sodium carbonate, water, and carbon dioxide (Eq. (11)).
+The decomposition of NaHCO 3becomes quite rapid at about
+120–130 °C [56]. At temperature > 109 °C sodium anhydrous carbo-
+nate is obtained and at T < 109 °C sodium carbonate monohydrate can
+be obtained [57]. In order to obtain a single solid, we decided to dry the
+precipitate, beyond 109 °C. This will convert all bicarbonate into car-bonate, which would also be desirable in an industrial process, since itwould allow us to recycle a large part of the CO
+2back into the process.
+→+ + NaHCO Na CO CO H O2 ss g g3( ) 2 3( ) 2( ) 2 ( ) (11)
+Fig. 7 shows the X-ray di ﬀractograms for solids obtained in two
+diﬀerent experiments (obtained at current densities of 300 A m−2, solida), and 10 A m−2, solid b), together with the reference di ﬀractogram
+for Na 2CO3(Reference code: 96-901-1306). It can be observed that
+there are no di ﬀerences between the di ﬀractograms, showing that our
+products were composed mostly of Na 2CO3. The crystal structure of
+Na2CO3obtained in this work correspond to γ-Na 2CO3that was studied
+by Dusek et al. [58]. To further con ﬁrm the identity of our solid pre-
+cipitates, the solids were re-dissolved and results are summarized in
+Table 2 .
+Remarkably considering that these experiments were performed on
+complex real brines, results show that the solids consists of Na 2CO3
+with a purity > 99.5%. Most importantly, most of the contamination isdue to K
++, not to Li+, which is relevant considering that we would like
+to diminish Li+loss in this step. Also, the presence of either chloride or
+sulphate anions is extremely minimal (0.001 and 0.004% respectively),
+while boron compounds were not detected, showing that the CEM is
+highly e ﬃcient and selective to cations only. Finally, it is important to
+remember that all experiments were performed on brines that had beenpre-treated to remove divalent ions. In the absence of the pre-treatment,
+MgCO
+3and CaCO 3would have been the very ﬁrst salts to precipitate,
+according to solubility products ( Table 3) [7].
+A careful reader might wonder why we did not attempt to pre-
+cipitate Na 2CO3directly, instead of NaHCO 3. The answer is in the re-
+lative solubilities of the compounds that could potentially precipitate
+(see Table 3 ). Neither potassium, nor lithium precipitate as bicarbo-
+nates. Hence, if the predominant species in solution is bicarbonate,contamination of the solid with potassium, and most importantly the
+loss of Li
++ions are avoided. In turn, the three alkaline elements do
+precipitate as carbonates, and Na 2CO3is 16 times more soluble than
+Li2CO3. Also, Na 2CO3is more soluble than NaHCO 3. Thus, our choice to
+deplete the large Na+concentration by precipitating NaHCO 3.L i2CO3
+preferential precipitation over Na 2CO3is our strategy for the selective
+recovery of Li+ions in stage III of the overall concept ( Fig. 1). Thus, our
+experimental setup that automatically controls the pH around the pHvalue where bicarbonate is the predominant species as compared to
+carbonate (7 < pH < 9) is paramount to guarantee the e ﬃciency of
+Fig. 6. Ionic migration rates for Na+(○), K+(□) and Li+(△)a td i ﬀerent
+current density values. The inset shows values for K+and Li+in greater detail.Fig. 7. X-ray di ﬀractograms for (a) precipitated solid obtained at 300 A m−2,
+(b) precipitated solid obtained at 10 A m−2, and (c) Na 2CO3reference pattern.
+Table 2
+Composition of the solids recovered from the decanter (after washing anddrying).
+Solid 1 Solid 2
+Na+99.45% 99.58%
+CO32−99.7% 99.5%
+K+0.50% 0.38%
+Li+0.05% 0.04%
+−HCO3 N/D N/D
+Cl−0.001% 0.001%
+−SO42 0.002% 0.004%
+B N/D N/D
+*N/D no detected.C.H. Díaz Nieto, et al. Separation and Purification Technology 252 (2020) 117410
+7
+the overall concept.
+3.3. Side-production of low salinity water
+Table 4 compares data for the concentrated brine that was fed to the
+middle compartment and the solution coming out of that same com-
+partment when the electrolysis is pursued for di ﬀerent time intervals/
+total circulated charge. We can observe a dramatic decrease in the
+amount of total dissolved solids, conductivity, and solution density
+when comparing the original feed, and any of the possible outcomes.
+Because the ﬁnal aim of the overall concept (full Fig. 1 ) is the recovery
+of Li 2CO3, it is in our interest to transport the largest proportion of
+cations from the original feed to the cathodic compartment. However,
+as in any desalination process, a larger proportion of ions transferred
+across the membranes will come at a higher energy input. As the so-
+lution in the middle compartment becomes more diluted, particularly
+towards the last 5% of the electrolysis, the conductivity in the middle
+compartment becomes lower ( Fig. 2 a), and as a consequence there is an
+important increase in the cell voltage, with an increase in power con-sumption per amount of cations recovered in the cathodic compartment
+(see Fig. 8b). In addition, we should note that the amounts of water
+potentially recoverable through this process are huge. These amountsare certainly much larger than the industrial water volumes that are
+needed in the whole process. Thus, we could envision that the excess
+water could be provided to parallel activities, such as irrigation of the
+desertic land with agricultural purposes, requiring a certain amount of
+TDS.
+3.4. Preliminary assessment of techno-economic aspects
+The highest operational costs associated to electro-membrane pro-
+cesses are membrane replacement and electricity. A detailed membrane
+ageing study was not performed. However, all experiments presented in
+this work, including replicates, were performed with the same AEM and
+CEM membranes, which were used for over 3000 h. In the last batchrun, the cell potential was reproducible with respect to the ﬁrst ex-
+periment with the new membrane and at equal current density. This is astrong suggestion of the absence of serious membrane fouling. One of
+the possible reasons could be CO
+2is bubbled in the decanter, promoting
+most of the precipitation away from the membrane. Moreover, themembrane is very close to the electrode. Thus, the pH in the vicinity of
+the membrane is higher than in the decanter and most of the carbon
+species are present as carbonate anions, instead of bicarbonate. We
+have to admit, however, that our experiments were performed in a non-
+optimized reactor setup. In order to proceed with a pilot-scale im-
+plementation, an optimized reactor should be designed with, amongst
+other considerations, full avoidance of solid formation within the
+cathodic compartment.
+The calculated current e ﬃciency to obtain low salinity water was
+(95 ± 5) %, i.e.ions seem to be transferring almost exclusively due to
+the applied electric ﬁeld.Fig. 3g –i had shown that there were no ap-
+parent e ﬀects of the applied current density on the net transfer of ions.
+Titration of chloride showed the continuous decrease of Cl
+−in the
+middle compartment ( Fig. S2 ), while we could not detect the presence
+of chloride in neither the catholyte, nor the precipitated solid. Thus, it isreasonable to exclude ionic transfer in either direction of the CEM due
+to other phenomena.
+In all our experiments, the applied current density was kept con-
+stant. The arising cell voltage, E
+source, was maintained mostly constant
+(within 3% variation), except for the ﬁrst and last part of the electro-
+lysis. Higher values at the beginning of the batch run were attributed to
+the lower conductivity in the cathodic compartment (initial con-
+centration 0.4 g L−1NaHCO 3). As cations traversed the CEM, and
+oxydriles and bicarbonate anions were generated, the conductivity in-creased, and hence the cell voltage decreased. The sharp increase in
+voltage towards the end of the run was attributed to a sharp decrease in
+the conductivity of the middle compartment ( Fig. 2a). Fig. 8a is a plot of
+E
+source (constant value excluding start and ﬁnal values) vs. the applied
+current density, showing a linear relationship. This linearity and thehigh voltage values (above the thermodynamic voltage for water
+splitting of 1.23 V) imply that ohmic drops due to electrolytes and the
+resistance of the two membranes are the main reasons for the voltage
+evolution with current. The value of the E/I slope provides an internal
+resistance of 1.95 Ω.
+While increasing the current density accelerates the process, this
+also carries out an increase in the power consumption, and hence costs.
+This is shown in Fig. 8b. Because the process is based on ionic transport,
+the electricity cost will be proportional to the total cationic composi-tion, and hence, will change according to brine composition. For a brine
+with composition as shown in Table 1, 1122.7, 458.9 and 331.3 kWh
+m
+3for 300 A m−2,5 0Am−2and 10 A m−2respectively, are needed to
+transfer over 99.9% of the ions present in 1 m3of brine, and to obtain
+low salinity water ( Table 4 ). Those values have been obtained by in-
+tegrating the E source values obtained in the non-optimized cell con ﬁg-
+uration that was used to run the experiments reported here. An opti-mized cell should be designed in order to limit the ohmic drop across
+the electrodes, i.e.using less resistive exchange membranes, and, most
+importantly, decreasing the distance between electrodes (currently at23 mm). Evidently, decreasing the applied current density, while
+slowing down the process, has an enormous advantage in terms of costs.Table 3
+Water solubility at 25 °C for di ﬀerent salts that could
+potentially precipitate in the cathodic compartment/side
+crystallizer. Because most salts show relatively large so-
+lubilities, handbooks quote solubility values instead of
+solubility product constants [7].
+Compound Solubility/mol L−1
+NaHCO 3 1.23
+Na2CO3 2.90
+Li2CO3 0.18
+K2CO3 8.04
+MgCO 3 0.02
+CaCO 3 6.6 × 10−5*
+NaOH 25
+LiOH 5.23
+KOH 21.61
+Mg(OH) 2 1.2 × 10−4*
+Ca(OH) 2 0.02*
+* Solubility values at 20 °C.
+Table 4
+Composition the solution coming out of the middle compartment as a function of the extent of the electrolysis. Experiment conducted at a constant current value of
+300 A m−2.
+Circulated Charge/C L−1Na+/mg L−1K+/mg L−1Li+/mg L−1Conductivity/mS cm−1Density/g mL−1Total Dissolved Solids/g L−1
+0 114,660 16,376 1300 249.7 1.1763 310
+458,640 19,860 1160 700 76.7 1.0695 53
+481,500 5560 180 300 23.9 1.0342 12.8
+495,180 120 40 0 0.032 1.0082 0.41
+522,720 12 0 0 0.0025 1.0060 0.0016C.H. Díaz Nieto, et al. Separation and Purification Technology 252 (2020) 117410
+8
+The current evaporitic process takes at least a year to concentrate the
+brine. Therefore, the proposed methodology will be considerably faster
+than evaporation, even if working at lower current densities than ap-
+plied here. Those energy requirements correspond only to the elec-
+tricity consumption needed to drive the electro-membrane process. In a
+real system, the cost of CO 2, solution pumping, drying of the pre-
+cipitate, etc. should also be taken into account.
+The proposed system is certainly energy intensive, and the fact that
+most of the electric charge is used to transfer K+and Na+ions across
+the membrane could be considered an ineﬃ ciency. Moreover, the stage
+of the process considered here is by far the most energy consuming, if
+compared to 62 KWh m−3and 70.6 KWh m−3, respectively for the ﬁrst
+and third stages of the overall process proposed in Fig. 1 [47,48] . While
+the costs might seem excessive, we should recall that the regions where
+lithium-rich continental brine deposits are located are on average at
+3500 m above sea level, and are thus exposed to extremely high sun
+irradiation. The total annual radiation levels are in the order of 2200
+kWh m−2[59–61], which makes these ideal locations for solar energy
+harvesting. Overall, only a full techno-economic assessment, includinga life cycle analysis, which is beyond the scope of work presented here,
+will indicate whether the energy costs are justi ﬁable in terms of overall
+sustainability and technical e ﬃciency. To the best of our knowledge,
+only processes involving at some point evaporation in open air ponds
+with associated large water losses, have been shown fully successful to
+concentrate real brines and/or radically reduce Na
++concentration to
+an extent where Li 2CO3could be attempted. In this light, new propo-
+sals, even if energy intensive, should be analysed.
+This new methodology is proposed as part of an integral membrane-
+electrolysis concept which includes a previous step to deplete divalent
+cations, and a subsequent step to recover lithium carbonate. However,
+we could also envision that the process described here could be coupled
+to other strategies for those tasks, such as addition of lime for magne-
+sium precipitation [5]. Once the concentrations of Na+and Li+have
+reached the same order of magnitude, precipitation of Li 2CO3could be
+produced by either classical addition of soda ash, or one of many pro-
+spective technologies [36,39] . Membrane electrolysis as proposed here
+would be used to avoid the use of solar evaporation ponds, savingprecious time. Finally, because this methodology is totally independent
+of weather conditions and land cost, we could also envision that it could
+be applied to other aqueous lithium sources, such as wastewater from
+the oil industry, or geothermal brines.
+4. Conclusions
+We propose a membrane-electrolysis strategy for increasing the
+Li
++/Na+ratio in lithium rich brines. That change is needed in order to
+recover Li 2CO3at a later stage. Under the experimental conditions
+applied here, the ionic migration rate across the CEM decreases in the
+order Na+>K+>L i+. Sodium bicarbonate is produced by thereaction of gaseous CO 2in alkaline medium, thus the method has the
+potential of being considered a CO 2sequestration strategy. After
+heating and conversion of bicarbonate to carbonate, solid samples withpurities of 99.5% of Na
+2CO3were obtained departing from real brine
+samples.
+With our proposed methodology fresh water can be recovered. This
+could cause a huge impact on local communities in the vicinity of li-thium mining facilities. The ﬁnal composition of the fresh water thus
+recovered is acceptable to be used for intensive irrigation. While theproposed methodology is energy intensive and thus costly, prices for
+renewable energy are steadily going down, and the price of Li
+2CO3is
+maintained at around 12,000 US$ ton−1. With the raw numbers
+available from these proof-of-concept experiments, producing Li 2CO3,
+and additional industrial minerals through this methodology would still
+be economically pro ﬁtable. Finally, other variables should be taken into
+account, such as potentially much lower environmental impact, sidewater production, a much faster process, and the possibility to rapidly
+adjust production to sudden changes in demand.
+CRediT authorship contribution statement
+César H. Diaz Nieto: Conceptualization, Formal analysis,
+Investigation, Methodology, Writing - original draft. Korneel Rabaey:
+Conceptualization, Funding acquisition. Victoria Flexer:
+Conceptualization, Formal analysis, Methodology, Writing - original
+draft, Writing - review & editing, Supervision, Funding acquisition.
+Declaration of Competing Interest
+The authors declare that they have no known competing ﬁnancial
+interests or personal relationships that could have appeared to inﬂ u-
+ence the work reported in this paper.Acknowledgments
+CHDN and VF are permanent research fellows from CONICET. This
+work was supported by the ERA-MIN2 call, an ERA-NET Cofund scheme
+under Horizon 2020 [Li + WATER project], ANPCyT, AR [grant PICT
+0522-2017]. Some consumables and electrodes were generously do-
+nated by Minera Santa Rita (Argentina). XRD analysis were performed
+at INQUIMAE (UBA-CONICET). We also thank Dr. Jose Luis Zacur from
+Universidad Nacional de Jujuy, Argentina, who kindly helped to con-
+ductﬂame photometric determinations.
+Appendix A. Supplementary material
+Supplementary data to this article can be found online at https://
+doi.org/10.1016/j.seppur.2020.117410 .
+Fig. 8. (a) Cell voltage (E source) vs. applied
+current density for brine electrolysis. E source
+is roughly constant for most of the electro-
+lysis, except for the beginning and end of the
+experiment (less than 5% initial and ﬁnal
+circulated charge). The constant E source
+value is the plotted value. (b) Power con-sumption vs. electrolysis time for di ﬀerent
+applied current densities, j = 10 ( ▴), 50 (●)
+and 300 ( ■)Am
+−2.C.H. Díaz Nieto, et al. Separation and Purification Technology 252 (2020) 117410
+9
+References
+[1]F. Meng, J. McNeice, S.S. Zadeh, A. Ghahreman, Review of lithium production and
+recovery from minerals, brines, and lithium-ion batteries, Miner. Process. Extr.
+Metall. Rev. (2019) 1 –19.
+[2] U.S. Geological Survey, Lithium Statistics and Information, https://www.usgs.gov/
+centers/nmic/lithium-statistics-and-information (accessed 28th February 2020).
+[3]V. Flexer, C.F. Baspineiro, C.I. Galli, Lithium recovery from brines: A vital rawmaterial for green energies with a potential environmental impact in its mining andprocessing, Sci. Total Environ. 639 (2018) 1188 –1204 .
+[4]N. Supanchaiyamat, A.J. Hunt, Conservation of critical elements of the periodictable, ChemSusChem 12 (2019) 397 –403.
+[5]D.E. Garrett, Handbook of Lithium and Natural Calcium Chloride, Elsevier Science,2004 .
+[6]S.E. Kesler, P.W. Gruber, P.A. Medina, G.A. Keoleian, M.P. Everson, T.J. Wallington,
+Global lithium resources: Relative importance of pegmatite, brine and other de-
+posits, Ore Geol. Rev. 48 (2012) 55 –69.
+[7]D.R. Lide, CRC Handbook of Chemistry and Physics, 84th ed., CRC Press, 2003 .
+[8]B. Swain, Recovery and recycling of lithium: A review, Sep. Purif. Technol. 172
+(2017) 388 –403.
+[9]C.F. Baspineiro, J. Franco, V. Flexer, Potential water recovery during lithium
+mining from high salinity brines, Sci. Total Environ. 720 (2020) 137523 .
+[10] N. Heidari, P. Momeni, Selective adsorption of lithium ions from Urmia Lake ontoaluminum hydroxide, Environ. Earth Sci. 76 (2017) 551 .
+[11] M.P. Paranthaman, L. Li, J. Luo, T. Hoke, H. Ucar, B.A. Moyer, S. Harrison,Recovery of lithium from geothermal brine with lithium-aluminum layered doublehydroxide chloride sorbents, Environ. Sci. Technol. 51 (2017) 13481 –13486 .
+[12] P. Meshram, B.D. Pandey, T.R. Mankhand, Extraction of lithium from primary andsecondary sources by pre-treatment, leaching and separation: A comprehensive
+review, Hydrometallurgy 150 (2014) 192 –208.
+[13] L. Zhang, L. Li, D. Shi, X. Peng, F. Song, F. Nie, Kinetics and mechanism study of
+lithium extraction from alkaline solution by HFTA and TOPO and stripping process
+using Lewis cell technique, Sep. Purif. Technol. 211 (2019) 917 –924.
+[14] H.-F. Li, L.-J. Li, L.-M. Ji, X.-W. Peng, W. Li, The extraction ability and mechanismin extraction lithium by several organic extractants, Chem. Phys. Lett. 733 (2019)
+136668 .
+[15] S. Yang, G. Liu, J. Wang, L. Cui, Y. Chen, Recovery of lithium from alkaline brine bysolvent extraction with functionalized ionic liquid, Fluid Phase Equilib. 493 (2019)129–136.
+[16] G. Zante, M. Boltoeva, A. Masmoudi, R. Barillon, D. Trébouet, Lithium extractionfrom complex aqueous solutions using supported ionic liquid membranes, J.
+Membr. Sci. 580 (2019) 62 –76.
+[17] B. Swain, Separation and puri ﬁcation of lithium by solvent extraction and sup-
+ported liquid membrane, analysis of their mechanism: a review, J. Chem. Technol.Biotechnol. 91 (2016) 2549 –2562 .
+[18] X. Wu, H. Liu, Y. Wei, Y. Fei, H. Qi, Negatively charged organic –inorganic hybrid
+silica
+nanoﬁltration membranes for lithium extraction, Chin. J. Chem. Eng. (2019) .
+[19] S.-Y. Sun, L.-J. Cai, X.-Y. Nie, X. Song, J.-G. Yu, Separation of magnesium and li-thium from brine using a Desal nano ﬁltration membrane, J. Water Process Eng. 7
+(2015) 210 –217.
+[20] M.S. Palagonia, D. Brogioli, F. La Mantia, Lithium recovery from diluted brine bymeans of electrochemical ion exchange in a ﬂow-through-electrodes cell,
+Desalination 475 (2020) 114192 .
+[21] V.C.E. Romero, M. Tagliazucchi, V. Flexer, E.J. Calvo, Sustainable electrochemical
+extraction of lithium from natural brine for renewable energy storage, J.Electrochem. Soc. 165 (2018) A2294 –A2302 .
+[22] M.-Y. Zhao, Z.-Y. Ji, Y.-G. Zhang, Z.-Y. Guo, Y.-Y. Zhao, J. Liu, J.-S. Yuan, Study onlithium extraction from brines based on LiMn2O4/Li1-xMn2O4 by electrochemical
+method, Electrochim. Acta 252 (2017) 350 –361.
+[23] X. Zhao, G. Li, M. Feng, Y. Wang, Semi-continuous electrochemical extraction oflithium from brine using CF-NMMO/AC asymmetric hybrid capacitors, Electrochim.
+Acta 331 (2020) 135285 .
+[24] X. Zhao, H. Yang, Y. Wang, Z. Sha, Review on the electrochemical extraction of
+lithium from seawater/brine, J. Electroanal. Chem. 850 (2019) 113389 .
+[25] X. Li, Y. Mo, W. Qing, S. Shao, C.Y. Tang, J. Li, Membrane-based technologies forlithium recovery from water lithium resources: A review, J. Membr. Sci. 591 (2019)
+117317 .
+[26] R. Chitrakar, Y. Makita, K. Ooi, A. Sonoda, Lithium recovery from salt lake brine by
+H2TiO3, Dalton Trans. 43 (2014) 8933 –8939 .
+[27] W.-J. Chung, R.E.C. Torrejos, M.J. Park, E.L. Vivas, L.A. Limjuco, C.P. Lawagon,K.J. Parohinog, S.-P. Lee, H.K. Shon, H. Kim, G.M. Nisola, Continuous lithium
+mining from aqueous resources by an adsorbent ﬁlter with a 3D polymeric nano-
+ﬁber network infused with ion sieves, Chem. Eng. J. 309 (2017) 49 –62.
+[28] Z. Zhao, G. Liu, H. Jia, L. He, Sandwiched liquid-membrane electrodialysis: Lithiumselective recovery from salt lake brines with high Mg/Li ratio, J. Membr. Sci. 596
+(2020) 117685 .
+[29] M. Pasta, A. Battistel, F. La Mantia, Batteries for lithium recovery from brines,Energy Environ. Sci. 5 (2012) 9487 –9491 .
+[30] R. Trócoli, C. Erinmwingbovo, F. La Mantia, Optimized lithium recovery from
+brines by using an electrochemical ion-pumping process based on λ-MnO2 and
+nickel hexacyanoferrate, ChemElectroChem 4 (2017) 143 –149.
+[31] F. Marchini, D. Rubi, M. Del Pozo, F.J. Williams, E.J. Calvo, Surface chemistry and
+lithium-ion exchange in LiMnO4 for the electrochemical selective extraction of LiCl
+from natural salt lake brines, J. Phys. Chem. C 120 (2016) 15875 –15883.
+[32] Y. Zhao, C. Zhou, J. Wang, H. Liu, Y. Xu, J.W. Seo, J. Shen, C. Gao, B. Van derBruggen, Formation of morphologically con ﬁned nanospaces via self-assembly of
+graphene and nanospheres for selective separation of lithium, J. Mater. Chem. A 6(2018) 18859 –18864 .
+[33] Y.
+Zhao, Y. Liu, C. Wang, E. Ortega, X. Wang, Y.F. Xie, J. Shen, C. Gao, B. Van der
+Bruggen, Electric ﬁeld-based ionic control of selective separation layers, J. Mater.
+Chem. A 8 (2020) 4244 –4251 .
+[34] Y. Zhao, W. Shi, B. Van der Bruggen, C. Gao, J. Shen, Tunable nanoscale interlayerof graphene with symmetrical polyelectrolyte multilayer architecture for lithium
+extraction, Adv. Mater. Interfaces 5 (2018) 1701449 .
+[35] A. Razmjou, G. Eshaghi, Y. Orooji, E. Hosseini, A.H. Korayem, F. Mohagheghian,Y. Boroumand, A. Noorbakhsh, M. Asadnia, V. Chen, Lithium ion-selective mem-
+brane with 2D subnanometer channels, Water Res. 159 (2019) 313 –323.
+[36] C. Jiang, Y. Wang, Q. Wang, H. Feng, T. Xu, Production of lithium hydroxide from
+lake brines through electro-electrodialysis with bipolar membranes (EEDBM), Ind.
+Eng. Chem. Res. 53 (2014) 6103 –6112 .
+[37] Q.-B. Chen, Z.-Y. Ji, J. Liu, Y.-Y. Zhao, S.-Z. Wang, J.-S. Yuan, Development ofrecovering lithium from brines by selective-electrodialysis: E ﬀect of coexisting ca-
+tions on the migration of lithium, J. Membr. Sci. 548 (2018) 408 –420.
+[38] Z.Y. Guo, Z.Y. Ji, Q.B. Chen, J. Liu, Y.Y. Zhao, F. Li, Z.Y. Liu, J.S. Yuan,Prefractionation of LiCl from concentrated seawater/salt lake brines by electro-
+dialysis with monovalent selective ion exchange membranes, J. Cleaner Prod. 193
+(2018) 338 –350.
+[39] H. Wang, Y. Zhong, B. Du, Y. Zhao, M. Wang, Recovery of both magnesium andlithium from high Mg/Li ratio brines using a novel process, Hydrometallurgy 175(2018) 102 –108.
+[40] L.M. Zhao, Q.B. Chen, Z.Y. Ji, J. Liu, Y.Y. Zhao, X.F. Guo, J.S. Yuan, Separating andrecovering lithium from brines using selective-electrodialysis: Sensitivity to tem-
+perature, Chem. Eng. Res. Des. 140 (2018) 116 –127.
+[41] X. Liu, X. Chen, Z. Zhao, X. Liang, E ﬀect of Na+ on Li extraction from brine using
+LiFePO4/FePO4 electrodes, Hydrometallurgy 146 (2014) 24 –28.
+[42] S.H. Park, J.H. Kim, S.J. Moon, J.T. Jung, H.H. Wang, A. Ali, C.A. Quist-Jensen,
+F. Macedonio, E. Drioli, Y.M. Lee, Lithium recovery from arti ﬁcial brine using en-
+ergy-e ﬃcient membrane distillation and nano ﬁltration, J. Membr. Sci. 598 (2020) .
+[43] S. Valdez, A. Orce, H. Flores, L. Mattenella, Sodium sulfate recovery from boric acid
+liquors, Int. J. Miner. Process. 133 (2014) 23 –28.
+[44] D.E. Garrett, Borates_ Handbook of Deposits, Processing, Properties, and Use,
+Academic Press, 1998 .
+[45] NSW Department of Primary Industries: Sodium Compounds, https://www.
+resourcesandgeoscience.nsw.gov.au/__data/assets/pdf_ ﬁle/0006/238209/Sodium.
+pdf(accessed 28th June 2020).
+[46] Soda ash production worldwide from 2010 to 2019, https://www.statista.com/
+statistics/1013480/sodium-carbonate-production-worldwide-by-type/#
+statisticContainer (accessed 25th March 2020.
+[47] C.H. Díaz Nieto, N.A. Palacios, K. Verbeeck, A. Prévoteau, K. Rabaey, V. Flexer,Membrane
+electrolysis for the removal of Mg2+ and Ca2+ from lithium rich
+brines, Water Res. 154 (2019) 117 –124.
+[48] W.R. Torres, C.H. Diaz Nieto, A. Prevoteau, K. Rabaey, V. Flexer, Lithium carbonate
+recovery from brines using membrane electrolysis, J. Membr. Sci. (2020), https://
+doi.org/10.1016/j.memsci.2020.118416 .
+[49] S. Maes, W.-Q. Zhuang, K. Rabaey, L. Alvarez-Cohen, T. Hennebel, Concomitant
+leaching and electrochemical extraction of rare earth elements from monazite,
+Environ. Sci. Technol. 51 (2017) 1654 –1661 .
+[50] A.H. Galama, N.A. Hoog, D.R. Yntema, Method for determining ion exchange
+membrane resistance for electrodialysis systems, Desalination 380 (2016) 1 –11.
+[51] Properties, Characterization and Microstructure of Ion Exchange Membranes, in: T.
+Sata (Ed.), Ion Exchange Membranes: Preparation, Characterization, Modiﬁ cation
+and Application, The Royal Society of Chemistry, 2004, pp. 89 –134.
+[52] A.H. Galama, M. Saakes, H. Bruning, H.H.M. Rijnaarts, J.W. Post, Seawater pre-
+desalination with electrodialysis, Desalination 342 (2014) 61 –69.
+[53] A.H. Galama, D.A. Vermaas, J. Veerman, M. Saakes, H.H.M. Rijnaarts, J.W. Post,
+K. Nijmeijer, Membrane resistance: The e ﬀect of salinity gradients over a cation
+exchange membrane, J. Membr. Sci. 467 (2014) 279 –291.
+[54] B. Tansel, Signi ﬁcance of thermodynamic and physical characteristics on permea-
+tion of ions during membrane separation: Hydrated radius, hydration free energyand viscous e ﬀects, Sep. Purif. Technol. 86 (2012) 119 –126.
+[55] S. Zhu, R.S. Kingsbury, D.F. Call, O. Coronell, Impact of solution composition on the
+resistance of ion exchange membranes, J. Membr. Sci. 554 (2018) 39 –47.
+[56] M. Hartman, K. Svoboda, M. Poho řelý, M. Šyc, Thermal decomposition of sodium
+hydrogen carbonate and textural features of its calcines, Ind. Eng. Chem. Res. 52
+(2013) 10619 –10626 .
+[57] M. Mahmoudkhani, D.W. Keith, Low-energy sodium hydroxide recovery for CO2capture from atmospheric air —thermodynamic analysis, Int. J. Greenhouse Gas
+Control 3 (2009) 376 –384.
+[58] G. Chapuis, M. Dusek, M. Meyer, V. Petricek, Sodium carbonate revisited, ActaCrystallogr. Sect. B 59 (2003) 337 –352.
+[59] F. Carmona, P.F. Orte, R. Rivas, E. Wolfram, E. Kruse, Development and analysis ofa new solar radiation atlas for Argentina from ground-based measurements andCERES_SYN1deg data, Egypt. J. Remote Sens. Space Sci. 21 (2018) 211 –217.
+[60] N. Sarmiento, S. Belmonte, P. Dellicompagni, J. Franco, K. Escalante, J. Sarmiento,A solar irradiation GIS as decision support tool for the Province of Salta, Argentina,
+Renew. Energy 132 (2019) 68 –80.
+[61] R.D.
+Piacentini, A. Cede, H. Bárcena, Extreme solar total and UV irradiances due to
+cloud e ﬀect measured near the summer solstice at the high-altitude desertic plateau
+Puna of Atacama (Argentina), J. Atmos. Sol. Terr. Phys. 65 (2003) 727 –731.C.H. Díaz Nieto, et al. Separation and Purification Technology 252 (2020) 117410
+10

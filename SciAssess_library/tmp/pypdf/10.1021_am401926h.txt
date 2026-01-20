@@ -1,0 +1,804 @@
+High-Crystalline Medium-Band-Gap Polymers Consisting of
+Benzodithiophene and Benzotriazole Derivatives for Organic
+Photovoltaic Cells
+Ji-Hoon Kim,†Chang Eun Song,‡Nara Shin,⊥Hyunbum Kang,▽Sebastian Wood,¶In-Nam Kang,§
+Bumjoon J. Kim,▽BongSoo Kim,⊥Ji-Seon Kim,¶Won Suk Shin,∥and Do-Hoon Hwang *,†
+†Department of Chemistry and Chemistry Institute for Functional Materials, Pusan National University, Busan 609-735, Republic of
+Korea
+‡Department of Materials Science and Engineering, Korea Advanced Institute of Science and Technology, Daejeon 305-701, Republic
+of Korea
+§Department of Chemistry, The Catholic University of Korea, Bucheon 420-743, Republic of Korea
+⊥Photo-electronic Hybrids Research Center, Korea Institute of Science and Technology (KIST), Seoul 136-791, Republic of Korea
+∥Korea Research Institute of Chemical Technology, 100 Jang-dong, Yuseong-gu, Daejeon 305-343, Republic of Korea
+¶Department of Physics and Centre for Plastic Electronics, Imperial College London, London SW7 2AZ, United Kingdom
+▽Department of Chemical and Biomolecular Engineering, Korea Advanced Institute of Science and Technology, Daejeon 305-701,
+Republic of Korea
+*SSupporting Information
+ABSTRACT: Two semiconducting conjugated polymers were synthesized via
+Stille polymerization. The struct ures combined unsubstituted or
+(triisopropylsilyl)ethynyl (TIPS)-substituted 2,6-bis(trimethylstannyl)benzo[1,2-b:4.5- b′]dithiophene (BDT) as a donor unit and benzotriazole with a
+symmetrically branched alkyl side chain (DTBTz) as an acceptor unit. Weinvestigated the e ﬀects of the di ﬀerent BDT moieties on the optical,
+electrochemical, and photovoltaic properties of the polymers and the ﬁlm
+crystallinities and carrier mobilities. The optical-band-gap energies were measuredto be 1.97 and 1.95 eV for PBDT-DTBTz and PTIPSBDT-DTBTz, respectively.Bulk heterojunction photovoltaic devices were fabricated and power conversioneﬃciencies of 5.5% and 2.9% were found for the PTIPSBDT-DTBTz- and PBDT-
+DTBTz-based devices, respectively. This di ﬀerence was explained by the more
+optimal morphology and higher carrier mobility in the PTIPSBDT-DTBTz-baseddevices. This work demonstrates that, under the appropriate processing conditions, TIPS groups can change the molecularordering and lower the highest occupied molecular orbital level, providing the potential for improved solar cell performance.
+KEYWORDS: organic photovoltaic device, medium-band-gap polymer, (triisopropylsilyl)ethynyl-substituted benzodithiophene,
+2D-GIXS, resonant Raman spectroscopy
+■INTRODUCTION
+In recent years, bulk-heterojunction (BHJ) photovoltaic cells
+have become one of the most promising solutions to our
+increasing need for alternatives to oil-based energy sources.Their ability to be manufactured at low cost, in addition to their
+ﬂexibility and lightweight properties, a ﬀords them great
+potential in the ﬁeld of renewable energy generation.
+1−5By
+developing novel polymers and device structures and improvingprocessing methods for high-performance BHJ photovoltaic
+cells, researchers have achieved power conversion e ﬃciencies
+(PCEs) exceeding 9.0% from single organic photovoltaic(OPV) cells.
+6−10Most recent research has focused on the
+design and synthesis of low-band-gap (typically, Eg< 1.7 eV)
+donor polymers11in order to enable utilization of a widerregion of the solar spectrum. At the same time, it has been
+essential to keep the highest occupied molecular orbital(HOMO) level of the polymers deep and the lowestunoccupied molecular orbital (LUMO) of the acceptors high,allowing large open-circuit voltages ( V
+oc) and e ﬃcient exciton
+separation, respectively, to be achieved. However, medium-band-gap polymers ( E
+g= 1.7−2.0 eV) have been generally
+overlooked despite them being an important class of OPVmaterials that are able to produce a higher V
+octhan low-band-
+gap polymers owing to their deep HOMO energy levels.12−15
+Received: May 21, 2013
+Accepted: August 1, 2013Research Article
+www.acsami.org
+© XXXX American Chemical Society A dx.doi.org/10.1021/am401926h |ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX
+In particular, they can play a signi ﬁcant role in the development
+of OPV tandem cells that consist of two (or more) stacked
+cells. Each photoactive layer in each stacked cell absorbs a
+speciﬁc range of the solar spectrum.10
+Blouin et al. reported the synthesis of one of most
+representative medium-band-gap polymers, poly[ N-9′-heptade-
+canyl-2,7-carbazole- alt-5,5-(4 ′,7′-di-2-thienyl-2 ′,1′,3′-benzothia-
+diazole)] (PCDTBT; Eg≈1.9 eV).16The photovoltaic devices
+fabricated using PCDTBT exhibited the maximum PCE of
+3.6%. The PCE of the PCDTBT device was much improved up
+to 6.9% by further optimization of the devices.17Price et al. also
+reported the synthesis of a medium-band-gap polymer,
+poly[4,8-(3-hexylundecyl)benzo[1,2- b:4,5- b′]dithiophene- alt-
+4,7-bis(thiophen-2-yl)-2-(2-butyloctyl)-5,6-di ﬂuoro-2 H-benzo-
+[d][1,2,3]triazole] (PBnDT-FTAZ), which showed the max-
+imum PCE of 7.1%.18For the bottom cell component of the
+tandem OPVs, poly(3-hexylthiophene) (P3HT) has been the
+state of the art of medium-band-gap polymers because of its
+reliable and high photovoltaic performances.10Its PCE has
+been shown to be typically in the range of 3.0 −4.0% when
+blended with [6,6]-phenyl C 61-butyric acid methyl ester
+(PC61BM) and was further improved up to 5.0% by various
+processing optimizations and device modi ﬁcations.3,19How-
+ever, its absorption in the long-wavelength range usually
+overlaps with the short-wavelength absorption region of low-
+band-gap polymer cells. Thi s spectral overlapping is a
+disadvantage for tandem solar cell PCEs. Thus, the develop-
+ment of new highly e ﬃcient medium-band-gap polymers with
+the absorption blue-shifted to some degree compared to P3HTis emerging as a promising method by which to improve the
+PCEs of tandem solar cells.
+10Unfortunately, the reported
+eﬃciencies of medium-band-gap polymers are still low, being
+typically ∼3.0%,20with the exception of a recently reported
+value of 5.04%.21Therefore, new medium-band-gap polymerswith high PCEs and a simple device fabrication process are
+desirable.
+In this study, we prepared novel medium-band-gap
+copolymers consisting of benzotriazole (BTz) moieties
+substituted with symmetrically branched alkyl side chains as
+an electron-accepting part and aromatic fused systems
+substituted with (triisopropylsilyl)ethynyl (TIPS) groups as
+an electron-donating part. Recently, we reported an e ﬀective
+method for enhancing the interchain interaction between
+conjugated polymer chains, whereby a symmetrically branched
+alkyl side chain was introduced on the center nitrogen atom in
+the BTz unit. This D −A-type polymer exhibited a deeper
+HOMO level and higher hole mobility than those with the
+same backbone but with linear alkyl side chains.22To utilize
+these bene ﬁts and ensure polymer solubility, in the present
+study, we introduced the same symmetrically branched alkyl
+side chains to the electron-accepting BTz unit.
+It is well-known that bulky TIPS groups on acene derivatives
+not only improve the solubility, crystallinity, and oxidative
+stability of the semiconductors but also promote π-orbital
+overlap between conjugated molecules.23,24TIPS-function-
+alized acenes have thus gained importance in the design of
+highly soluble, air-stable, high-performance p-type organic
+semiconductors. TIPS-substituted small molecules have been
+used as electron donors in OPV cells, with the highest reported
+PCE values being up to 2.25%.25,26Li and co-workers reported
+that the conjugated polym er PBDTTT-TIPS containing
+benzodithiophene (BDT) substituted with TIPS groups gave
+a high Vocof 0.89 V and a PCE of 4.33%. This work
+demonstrated the potential of TIPS groups in comparison to
+linear alkyl chains for use in OPVs.27,28
+In this study, we synthesized two new medium-band-gap
+copolymers, PBDT-DTBTz and PTIPSBDT-DTBTz, by
+combining unsubstituted BDT or TIPS-substituted BDT
+(TIPSBDT) as a donor unit and BTz with a symmetricallyScheme 1. Synthetic Routes and Chemical Structures of DTBTz Monomers
+Scheme 2. Synthetic Routes and Chemical Structures of Electron-Donating Monomers
+ACS Applied Materials & Interfaces Research Article
+dx.doi.org/10.1021/am401926h |ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX B
+branched alkyl side chain [4,7-bis(5-bromothiophen-2-yl)-2-
+(heptadecan-9-yl)-2 H-benzo[ d][1,2,3]triazole (DTBTz)] as an
+acceptor unit. The optical, electrochemical, and photovoltaic
+properties were investigated, in addition to the mobility and
+crystallinity. It was found that although the TIPS groups didnot change the optical gaps, they lowered the HOMO level
+eﬀectively and enhanced hole transport via increased
+crystallinity. BHJ photovoltaic devices constructed usingPTIPSBDT-DTBTz/PC
+71BM blends gave a high PCE of
+5.5%, while PBDT-DTBTz/PC71BM-based devices exhibited a
+moderate PCE of 2.9%. The photovoltaic di ﬀerence could be
+attributed to the more optimal morphology and higher carriermobility in the PTIPSBDT-DTBTz/PC
+71BM-based devices.
+Overall, this work demonstrates that the TIPS group is a
+potentially important polymer backbone substituent for thedevelopment of high-performance solar cells.
+■RESULTS AND DISCUSSION
+Polymer Synthesis and Characterization. The mono-
+mers were synthesized according to methods previouslyreported in the literature (Schemes 1 and 2).29The two
+polymers, PBDT-DTBTz and PTIPSBDT-DTBTz, were
+synthesized using Stille cross-coupling polymerization in thepresence of a Pd(PPh
+3)4catalyst (Scheme 3).29All of the
+polymers were found to have good solubility in common
+organic solvents such as chloroform, chlorobenzene, andtoluene and were able to be formed into uniform thin ﬁlms
+using spin coating. The number-average molecular weights
+(M
+n) and polydispersity indices (PDIs) of the polymers were
+determined using gel permeation chromatography (GPC)analysis with a polystyrene standard calibration. The M
+nvalues
+for PBDT-DTBTz and PTIPSBDT-DTBTz were found to be
+15000 and 23000 g mol−1, with corresponding PDIs of 2.6 and
+2.5, respectively (Table 1).
+The thermal stability of the polymers was investigated using
+thermogravimetric analysis (TGA), which revealed that the 5%
+weight loss ( Td) temperatures of PBDT-DTBTz and
+PTIPSBDT-DTBTz were 425 and 413 °C, respectively (Figure
+S1 in the Supporting Information). This indicates that thethermal stability of both polymers was su ﬃcient for application
+to optoelectronic devices.
+Optical Properties. Parts a and b of Figure 1 show the
+UV−visible absorption spectra measured for PBDT-DTBTz
+and PTIPSBDT-DTBTz in a chloroform solution and in theﬁlm state, respectively. The two solution spectra can be seen to
+have similar pro ﬁles with two major peaks owing to π−π*
+transitions of the conjugated polymer backbones. However, theabsorption band and peak maximum for PTIPSBDT-DTBTzare red-shifted by approximately 20 nm compared with those ofPBDT-DTBTz, even though the absorption edges of the twopolymers are similar. This red shift was attributed to extensionof the e ﬀective π-conjugation length by the acetylene units in
+TIPS groups in PTIPSBDT-DTBTz.
+The spectra from the polymer thin ﬁlms had a trend to
+similar that found for the solutions (Figure 1b); however, theabsorption bands were shifted toward the longer-wavelengthregion because of the stronger interactions between thepolymer chains in the solid state. Interestingly, the shoulderabsorption peaks in the longer-wavelength region becamestronger and sharper than those in the corresponding polymer
+solutions, indicating that a highly ordered structure is present in
+the polymer ﬁlms.
+30Compared to the absorption spectrum of a
+P3HT ﬁlm ( Eg∼1.9 eV; Figure 1b), the shapes of the
+absorption bands from the polymer ﬁlms synthesized in the
+present study are quite similar, but as intended, they are slightlyblue-shifted. The optical band gaps ( E
+gopt) of the polymer thin
+ﬁlms were determined from their UV −visible absorption edgesScheme 3. Synthetic Routes and Chemical Structures of PBDT-DTBTz and PTIPSBDT-DTBTz
+Table 1. Average Molecular Weights and Thermal Properties
+of the Synthesized Polymers
+polymerpolymer yield
+(%)Mna
+(g mol−1)Mwa
+(g mol−1) PDIaTdb
+(°C)
+PBDT-DTBTz 55 15000 40000 2.1 425
+PTIPSBDT-
+DTBTz54 23000 57000 2.5 413
+aMn,Mw, and PDIs of the polymers were determined by GPC using
+polystyrene standards in CHCl3.bTemperature at 5% weight loss with
+a heating rate of 10 °C min−1under nitrogen.ACS Applied Materials & Interfaces Research Article
+dx.doi.org/10.1021/am401926h |ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX C
+to be 627 nm (1.97 eV) for PBDT-DTBTz and 635 nm (1.95
+eV) for PTIPSBDT-DTBTz.
+Theoretical Calculations. To obtain information on the
+HOMO/LUMO energy levels and electronic density distribu-tions of the polymers, molecular calculation was conducted. Forthe calculations, we designed two D −A−D−A structured
+model compounds, (BDT-DTBTz)
+2and (TIPSBDT-DTBTz) 2.
+The model compounds were analyzed using density functionaltheory (DFT) with DMol3 software.22,31,32Parts a and b of
+Figure 2 show the structures of the model compounds and theirsimulated front-view structures, and Figure 2c shows theHOMO/LUMO energy levels and the electron distributions ofmodel compounds.
+Several important observations were made. First, the
+conformation of the molecular backbone was quite ﬂat and
+almost independent of the substitution with the TIPS groups.Second, the electronic density in the HOMO of (BDT-DTBTz)
+2was well distributed along the conjugated main chain,
+while that in the LUMO was localized near the electron-accepting DTBTz unit, that is, between the electron-donatingBDT units. The electron density distribution in the HOMO of(TIPSBDT-DTBTz)
+2was similar to that in the HOMO of
+(BDT-DTBTz)2. However, the electron density in the LUMO
+of (TIPSBDT-DTBTz)2was better spread out along the main
+chain than that in the LUMO of (BDT-DTBTz)2because of
+the relatively electronegative sp-hybridized carbon atoms in theTIPS unit. As a result, the band-gap energy of the (TIPSBDT-
+DTBTz)
+2model compound was slightly smaller than that of
+(BDT-DTBTz) 2. This characteristic is consistent with the
+values of Egoptmeasured for the polymers. Lastly, the HOMO/
+LUMO energy levels of (TIPSBDT-DTBTz) 2were slightly
+deeper than those corresponding to (BDT-DTBTz) 2because
+of the contribution of the electronegative sp-hybridized carbonatoms in the TIPS groups.Electrochemical Properties. The HOMO energy levels
+were determined from the oxidation onsets ( E
+ox) of the
+polymer ﬁlms by cyclic voltammetry (CV).27,33The obtained
+CV curves of the polymers are shown in Figure S2 in theSupporting Information. In the anodic scan, the onsets ofoxidation for PBDT-DTBTz and PTIPSBDT-DTBTz occurred
+at 0.55 and 0.69 V, corresponding to ionization potential values
+of−5.26 and −5.40 eV, respectively. The lower HOMO level
+observed for PTIPSBDT-DTBTz could be attributed to theelectron-withdrawing TIPS units, as described above. Ingeneral, the large di ﬀerence between the HOMO level of a
+donor polymer and the LUMO level of an acceptor increasestheV
+ocvalues of OPVs.11In this regard, higher Vocvalues can
+be expected for the polymers synthesized in this studycompared to those found for P3HT-based devices ( ∼0.6 V)
+because both polymers displayed lower HOMO levels than
+those of P3HT ( −4.6 to −5.1 eV).34,35
+The LUMO levels of the polymers were determined from the
+HOMO levels obtained from the CV measurements and theE
+goptvalues obtained from the UV −visible absorption edges.
+The LUMO levels of PBDT-DTBTz and PTIPSBDT-DTBTzwere estimated to be −3.29 and −3.45 eV, respectively,
+providing a large enough o ﬀset between their LUMO levels and
+that of PC
+71BM to ensure e ﬃcient exciton separation.24,36It
+should be noted that the basic HOMO/LUMO trend isconsistent with that predicted using the theoretical calculations,demonstrating the utility of the model compounds forexplaining the experimental data. Accordingly, the HOMOand LUMO energy levels of the polymers are illustrated inFigure 2d. The optical and electrochemical properties of thepolymers are summarized in Table 2.
+Two-Dimensional Grazing Incidence X-ray Scattering
+(2D-GIXS) and Structural Properties. 2D-GIXS measure-
+ments were conducted to probe the crystallinity and crystalorientation of the polymer ﬁlms. The samples were prepared by
+spin-coating polymer solutions onto PEDOT:PSS (40 −50
+nm)-coated silicon wafers.
+37Parts a and b of Figure 3 show the
+2D-GIXS images of the PBDT-DTBTz and PTIPSBDT-
+DTBTz ﬁlms, respectively. Figure 3a shows a more resolved
+lamellar peak at qy= 0.36 Å−1(d= 17.5 Å) in the in-plane
+direction than in the out-of-plane direction. In addition, a weakpeak is evident at q
+z=∼1.73 Å−1(d= 3.63 Å) in the out-of-
+plane direction, corresponding to π−πstacking between
+polymer chains. These two observations suggest that PBDT-DTBTz is weakly crystalline with a mainly face-on orientationwith respect to the substrate. In contrast, Figure 3b shows that,while PTIPSBDT-DTBTz exhibited similar features, the
+crystalline peaks are more pronounced. That is, both the
+lamellar peak at q
+y= 0.25 Å−1(d= 25.1 Å) in the in-plane
+direction and the π−π-stacking peak at qz=∼1.72 Å−1(d=
+3.65 Å) in the out-of-plane direction are clearer. Thisobservation indicates that the bulky TIPS groups induce amore crystalline lamellar structure by promoting polymerinterchain stacking. This has several important implications: (i)the face-on orientation of the polymer ﬁlms is desirable for
+photovoltaic devices, where holes move in the vertical directiontoward the anodic electrode, (ii) the small π−π-stacking
+distance of ∼3.65 Å compared to typical semiconducting
+polymers would facilitate hole transport, and (iii) the increasedcrystallinity of PTIPSBDT-DTBTz compared to PBDT-DTBTz explains its 5 times higher hole mobility (see below).
+Organic Thin-Film Transistor (OTFT) Characteristics.
+The ﬁeld-eﬀect carrier mobilities of the polymers were
+Figure 1. Normalized UV −visible absorption spectra of (a) polymers
+in a chloroform solution and (b) in thin ﬁlms.ACS Applied Materials & Interfaces Research Article
+dx.doi.org/10.1021/am401926h |ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX D
+measured using a TFT test bed with a bottom-contact
+geometry using an OTS-treated SiO 2dielectric and gold
+source/drain electrodes. Figure 4 shows the transfer curves forthe TFTs of the polymers, where it can be seen that theyexhibited typical p-channel TFT characteristics. The TFT
+mobilities were calculated in the saturation region using the
+following equation:
+=μ −I WC L V V(/ 2 ) ( )ds i G T2
+where Idsis the drain/source current in the saturated region, W
+and Lare the channel width (120 μm) and length (12 μm),
+respectively, μis the ﬁeld-eﬀect mobility, Ciis the capacitance
+per unit area of the insulation layer (SiO2, 300 nm), and VGand
+VTare the gate and threshold voltages, respectively.38,39TheOTFTs fabricated using PBDT-DTBTz and PTIPSBDT-
+DTBTz showed hole mobilities of 7.4 ×10−4and 3.8 ×10−3
+cm2V−1s−1, respectively. It should be noted that these are
+comparable to, or exceed, the value of 10−3cm2V−1s−1that has
+been proposed to be necessary in order to reduce the
+photocurrent loss and obtain high-performance OPV devices.40
+The higher mobility of PTIPSBDT-DTBTz is attributed to its
+higher crystallinity compared to PBDT-DTBTz, as revealed by
+2D-GIXS analysis.
+Resonant Raman Spectroscopy. Figure 5a shows the
+Raman spectra measured for thin ﬁlms of PBDT-DTBTz and
+PTIPSBDT-DTBTz using a 785 nm excitation laser. The
+frequency range displayed is that corresponding to thevibrational stretching modes of the conjugated polymer
+backbone. All of the spectra are background-corrected and
+Figure 2. (a) Chemical structures of the model compounds, (b) calculated molecular structures (front views), (c) calculated energy levels and the
+electronic distributions of the HOMO/LUMO frontier orbitals of the model compounds, and (d) energy level diagram of the synthesized polymers
+P3HT, PC 71BM, ITO, and aluminum electrodes.
+Table 2. Optical and Electrochemical Properties of the Synthesized Polymers
+solutionaﬁlmb
+polymer λmax,abs (nm) λmax(nm) λedge(nm) optical Egopt(eV)cEonsetox HOMO (eV)dLUMO (eV)e
+PBDT-DTBTz 526 535, 573 627 1.97 −0.55 −5.26 −3.29
+PTIPSBDT-DTBTz 544 548, 592 635 1.95 −0.69 −5.40 −3.45
+a1×10−5M in anhydrous chloroform.bPolymer ﬁlm on a quartz plate by spin coating from a solution in chloroform at 1500 rpm for 30 s.
+cCalculated from the UV −visible absorption edge of the polymer ﬁlms, Eg= 1240/ λedge.dHOMO = −e(Eonsetox+ 4.70) (eV).eLUMO = Egopt+
+HOMO (eV).ACS Applied Materials & Interfaces Research Article
+dx.doi.org/10.1021/am401926h |ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX E
+normalized to the 1410 cm−1peak, which exhibits minimal
+variation in the peak shape and position. The vibrational modesresponsible for the observed peaks were identi ﬁed usingfrequency analysis of geometrically optimized polymer back-
+bone segments using the Gaussian09 software.41Calculations
+were made at the B3LYP level using the 6-311G *basis set.42−44
+The 1424 −1470 cm−1band of the peaks was assigned to C C
+stretches in the thiophene (T) unit; the 1410 cm−1peak was
+assigned to a vibration on the BTz unit with a strongcomponent on the triazole part; the 1485 cm
+−1mode was
+identi ﬁed as a C C symmetric stretching mode of the fused
+thiophene ring in the BDT unit; the mode at 1555 cm−1is
+identi ﬁed as a ring stretch of the BTz unit, while the smaller
+modes on either side (centered around 1535 and 1575 cm−1)
+are ring stretches of the BDT unit associated strongly with thebonds adjacent to the site where the TIPS unit was attached.These assignments are also indicated in Figure 5c,d.PTIPSBDT-DTBTz shows an additional peak at 1545 cm
+−1,
+which belongs to a delocalized backbone vibrational mode withstrong components on both the BTz and BDT rings. Furtherdiscussion of these modes is provided in the SupportingInformation.
+The di ﬀerences between the spectra in Figure 5a are
+attributed to the addition of the TIPS unit because this is themain di ﬀerence between the two polymers. This comparison
+shows that adding the TIPS unit resulted in a shift of the BDTring stretching mode at 1537 cm
+−1by 6 cm−1to lower energy.
+This can be understood as a reduction in the force constant ofthe bonds in the BDT ring caused by the addition of a bulky,
+Figure 3. 2D-GIXS images of (a) PBDT-DTBTz and (b) PTIPSBDT-
+DTBTz ﬁlms.
+Figure 4. Transfer characteristics of OTFTs fabricated using the
+copolymers as the active layer at a constant source/drain voltage of
+−80 V: (a) PBDT-DTBTz; (b) PTIPSBDT-DTBTz.
+Figure 5. (a) Normalized nonresonant Raman spectra of polymer thin
+ﬁlms measured at 785 nm excitation. (b) Ratio of peak intensities for
+the fused-thiophene C C mode (1485 cm−1) over the bridging
+thiophene C C mode (1440 cm−1) as a function of the excitation
+wavelength. Normalized Raman spectra of thin ﬁlms for (c) PBDT-
+DTBTz and (d) PTIPSBDT-DTBTz measured at a range of excitation
+wavelengths.ACS Applied Materials & Interfaces Research Article
+dx.doi.org/10.1021/am401926h |ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX F
+electron-withdrawing group. Adding the TIPS units also results
+in a measured increase in the relative intensities of the peaks at1440 and 1485 cm
+−1as well as a small shift to lower energies.
+These peaks are localized on the thiophene and fused-thiophene units, while the spectra are normalized to the 1410cm
+−1BTz peak. The increased relative intensity of the 1440 and
+1485 cm−1modes and the shifts to lower energies are indicative
+of increased delocalization of the πelectrons on the C C
+bonds between the thiophene and fused-thiophene units,suggesting a reduction in the interunit bond dihedral anglebetween these units.
+45In summary, the addition of the bulky
+TIPS units causes a lengthening of the neighboring bonds inthe BDT unit and results in a reduced dihedral torsion betweenthe T and BDT units. These interpretations are supported byDFT geometry optimization results (see the SupportingInformation).
+Further insight into the polymer ﬁlm morphology can be
+gained by considering the changes in Raman spectra underdiﬀerent excitation conditions. In this study, four wavelengths
+were used (785, 514, 488, and 457 nm). Comparing thesewavelengths with the absorption spectra of the thin ﬁlms shown
+Figure 1b revealed that 785 nm lies below the absorption onset
+and so excites the polymer nonresonantly, whereas the shorter
+wavelengths fall within the absorption bands of both polymersand so selectively excite particular parts of the polymercorresponding to electronic transitions.
+46Parts c and d of
+Figure 5 show how the Raman spectra of PBDT-DTBTz andPTIPSBDT-DTBTz vary for di ﬀerent excitation wavelengths.
+The most pronounced e ﬀect is enhancement of the BTz ring
+stretching mode at 1555 cm
+−1in PBDT-DTBTz including the
+1545 cm−1mode in PTIPSBDT-DTBTz. There is also a
+decrease in the relative intensity of the modes at 1440 and 1485
+cm−1. Because the spectra are normalized to the 1410 cm−1
+BTz mode, we can say that the 1410 cm−1mode shows a
+moderate resonant enhancement relative to the 1440 and 1485cm
+−1modes, while the 1555 and 1545 cm−1modes show a
+strong resonant enhancement over all of the other modes. Theresonant enhancement is associated with the electronicstructure of the excited state in which the πelectrons are
+located, and so enhancement of the BTz Raman modes (1410,1545, and 1555 cm
+−1) indicates that the electronic transitions
+corresponding to these excitation wavelengths are localized on
+the BTz unit and, in particular, on the main conjugated
+backbone benzene ring. This correlates well with localization ofthe calculated HOMO/LUMO transition shown in Figure 2c.
+The 1485 and 1440 cm
+−1modes also show di ﬀerent resonant
+enhancements relative to one another. This is seen most clearly
+in Figure 5b, showing the ratio of the peak intensities for these
+modes at di ﬀerent excitation wavelengths. For PBDT-DTBTz,
+we observe a strong resonant enhancement of the 1485 cm−1
+fused-thiophene (BDT) mode relative to the 1440 cm−1
+thiophene (T) mode. In PTIPSBDT-DTBTz, however, these
+modes have similar intensities for all excitation wavelengths andso there is minimal resonant enhancement. This suggests thatthe excited-state molecular orbital in PTIPSBDT-DTBTz ismore delocalized between the BDT and T units, which isconsistent with an increased planarity of the BDT-T interunit
+dihedral.
+On the basis of these observations, it is considered that the
+addition of the TIPS side group results in a more planarbackbone conformation of the polymer and so encouragesordered packing between neighboring molecular chains. Thisinterpretation is consistent with the 2D-GIXS results anddevice characteristics, which indicate that adding the TIPS unit
+encouraged more ordered molecular packing.
+Photovoltaic Properties. OPV cells were fabricated from
+PBDT-DTBTz or PTIPSBDT-DTBTz as the electron donorand PC
+71BM as the electron acceptor, with a device structure of
+ITO/PEDOT:PSS/polymer:PC 71BM/Ca/Al. The performance
+of the prepared OPVs was strongly a ﬀected by the processing
+parameters, including the choice of solvent, blend ratio of thepolymer and PC
+71BM, and processing additive e ﬀect. The
+performances of the OPV materials were investigated under avariety of conditions. The active layers were spin-coated from achlorobenzene solution of the donor polymers and acceptor,with 1,8-diiodooctane (DIO) used as a processing additive foroptimizing the morphology of the active layer. The fabricateddevices showed the best performances at a donor-to-acceptor
+composition ratio of 1:1, as summarized in Table 3, with those
+of devices produced using alternative fabrication conditions,
+including di ﬀerent ratios, additives, solvents, and annealing
+conditions, summarized in Tables S1 −S6 in the Supporting
+Information.
+Parts a and b of Figure 6 shows the current J−Vcurves of the
+OPVs based on the polymer:PC
+71BM (1:1, w/w) with and
+without the DIO processing additive. In the absence of theadditive, the devices exhibited low PCEs of 1.63 and 2.04% forPBDT-DTBTz and PTIPSBDT-DTBTz, respectively, with V
+oc
+values of 0.77 and 0.85 V, respectively, which is commensurate
+with the measured HOMO levels of the polymers mentionedabove. The PBDT-DTBTz and PTIPSBDT-DTBTz devicesexhibited their J
+scvalues as 4.93 and 5.50 mA cm−2, respectively.
+It has been reported that the Jscand FF of OPV devices could
+be much improved by using additives such as 1,8-diiodooctane(DIO) or 1-chloronaphthalene by forming better BHJmorphology of the active layer.
+47,48When we used 3 vol %
+DIO as the processing additive, the Jscand FF values of both
+PBDT-DTBTz:PC71BM (1:1) and PTIPSBDT-
+DTBTz:PC71BM (1:1) devices increased dramatically. This
+prominent PCE improvement was likely a result of a signi ﬁcant
+increase in the Jscvalues, i.e., from 4.93 to 7.87 mA cm−2for
+PBDT-DTBTz:PC71BM (1:1) device and from 5.50 to 12.69
+mA cm−2for PTIPSBDT-DTBTz:PC71BM (1:1). The
+PTIPSBDT-DTBTz:PC71BM (1:1) device showed the highest
+PCEs among the fabricated devices up to 5.53%.
+Parts c and d of Figure 6 show the external quantum
+eﬃciency (EQE) curves of OPVs fabricated under the same
+optimized conditions as those used for the J−Vmeasurements.
+The EQEs of the devices with DIO can be seen to be muchhigher than those without DIO, with the DIO-containingdevices fabricated using PTIPSBDT-DTBTz exhibiting higherTable 3. Comparison of the Photovoltaic Properties of theOPVs Based on Polymer:PC
+71BM without or with a DIO
+Additive under Illumination of AM 1.5 G, 100 mW cm−2
+polymerratio
+[w/w]DIO [3
+vol %]Voca
+[V]Jsca
+[mA cm−2]F FaPCEa
+[%]
+PBDT-DTBTz 1:1 no 0.77 4.93 0.43 1.63
+1:1 yes 0.77 7.87 0.48 2.88
+PTIPSBDT-
+DTBTz1:1 no 0.85 5.50 0.44 2.04
+1:1 yes 0.80 12.69 0.55 5.53
+aPhotovoltaic properties of polymer:PC 71BM-based devices spin-
+coated from a chlorobenzene solution with a device con ﬁguration of
+ITO/PEDOT:PSS/polymer:PC71BM (1:1)/Ca/Al.ACS Applied Materials & Interfaces Research Article
+dx.doi.org/10.1021/am401926h |ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX G
+Figure 6. J−Vcurves of the OPVs based on (a) PBDT-DTBTz:PC 71BM (1:1, w/w) and (b) PBDTTPS-DTBTz:PC 71BM (1:1, w/w) with and
+without DIO, measured under the illumination of AM 1.5 G, 100 mW cm−2. EQE curves of the OPVs based on (c) PBDT-DTBTz:PC71BM (1:1, w/
+w) and (d) PTIPSBDT-DTBTz:PC71BM (1:1, w/w) with and without DIO.
+Figure 7. AFM tapping-mode height images of the blend ﬁlms of (a) PBDT-DTBTz:PC71BM (1:1) without DIO, (b) PTIPSBDT-DTBTz:PC71BM
+(1:1) without DIO, (c) PBDT-DTBTz:PC71BM (1:1) with DIO, and (d) PTIPSBDT-DTBTz:PC71BM (1:1) with DIO.ACS Applied Materials & Interfaces Research Article
+dx.doi.org/10.1021/am401926h |ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX H
+EQEs than those using PBDT-DTBTz. In addition, the spectral
+responses of the OPV devices showed that photons within therange 350 −700 nm contributed signi ﬁcantly to the EQE, with a
+maximum EQE of 50% (at 412 and 511 nm) and 70% (at 411
+and 527 nm) for the PBDT-DTBTz and PTIPSBDT-DTBTzdevices, respectively.
+The morphologies of the polymer:PC
+71BM active layers were
+also investigated using atomic force microscopy (AFM) and
+transmission electron microscopy (TEM). For the ﬁlms
+produced without DIO, the AFM topographic images reveal
+severe phase segregation for both polymers (Figure 7a,b). The
+dark regions in the TEM images of Figure 8a,b correspond tolarge PC
+71BM domains, which are far bigger than typical
+exciton di ﬀusion lengths ( ∼10 nm). This would result in poor
+exciton dissociation and low current density. In contrast,signiﬁcantly more homogeneous morphologies were found for
+PBDT-DTBTz:PC
+71BM and PTIPSBDT-DTBTz:PC71BM
+ﬁlms processed with DIO, as shown in Figures 7c,d and 8c,d.
+The observed nanoscale phase separation and bicontinuous
+interpenetrating networks would result in more e ﬃcient charge
+separation and transport, leading to the much higher Jscvalues
+observed. Interestingly, as can be clearly seen in Figures 7d and
+8d, the formation of nanoscale networks was markedly
+enhanced in the PTIPSBDT-DTBTz:PC 71BMﬁlm,49which
+explains the di ﬀerences in the photovoltaic performance
+between the PBDT-DTBTz:PC71BM and PTIPSBDT-
+DTBTz:PC 71BMﬁlms processed with DIO. It is evident that
+the DIO additive promoted optimal phase separation between
+the polymer and PC71BM and induced the formation of a
+ﬁbrillar structure. It should be noted that we do not rule out
+other factors that could be responsible for the superior
+performance of the PTIPSBDT-DTBTz:PC71BM device
+because Jscis known to be a ﬀected by other things such as
+the absorption strength of the active layer and charge-carrier
+mobility. The attributes of the wider absorption spectrum,
+stronger shoulder peak, and higher hole mobility ofPTIPSBDT-DTBTz are likely to have contributed to the
+higher J
+scvalues compared to the PBDT-DTBTz:PC71BM
+device. Further studies are underway in order to clarify thecontributions of each di ﬀerent factor.■CONCLUSIONS
+In conclusion, we successfully synthesized two novel π-
+conjugated alternating copolymers via Stille coupling. Thepolymers were composed of unsubstituted or electron-donatingTIPS-substituted BDT units and electron-accepting BTz unitscarrying symmetrically branched alkyl side chains. The twopolymers exhibited medium band gaps ( ∼1.95 eV) and strong
+π−π-stacking shoulder peaks in the acquired UV −visible
+absorption spectra. The HOMO energy levels of the polymerswere found to be relatively low compared to those of P3HT.The results demonstrate that the photovoltaic devices prepared
+using the polymers, in combination with fullerene derivatives,
+had good oxidative stability and high V
+ocvalues. Upon blending
+with PC71BM and using DIO as a solvent additive, devices
+fabricated from PBDT-DTB Tz and PTIPSBDT-DTBTz
+aﬀorded PCEs of 2.88 and 5.53%, respectively. We believe
+that PTIPSBDT-DTBTz has a band gap similar to that ofP3HT but shows signi ﬁcantly improved V
+ocand PCE; thus, it is
+a good candidate as a medium-band-gap material for tandemOPV cells.
+■EXPERIMENTAL SECTION
+Materials. All organic starting materials were purchased from
+Aldrich, Alfa Aesar, or TCI Korea and were used without further
+puriﬁcation. The palladium catalysts were purchased from Strem, and
+the phenyl C71-butyric acid methyl ester (PC71BM) was purchased
+from EM-index. Solvents were dried and puri ﬁed by fractional
+distillation over sodium/benzophenone and handled in a moisture-free
+atmosphere. Column chromatography was performed using silica gel
+(Merck, Kieselgel 60 63-200 MYM SC). 4,7-Dibromo-2 H-benzo-
+[1,2,3]triazole was synthesized according to methods described inprevious reports.224,8-Dihydrobenzo[1,2- b:4,5- b′]dithiophen-4,8-
+dione, benzo[1,2- b:4,5-b′]dithiophene, and 4,7-dibromo-2-(heptade-
+can-9-yl)-2 H-benzo[ d][1,2,3]triazole were prepared using previously
+described methods.22
+Measurements.1H and13C NMR spectra were recorded using a
+Varian Mercury Plus 300 MHz spectrometer, and the chemical shifts
+were recorded in units of ppm with chloroform as the internal
+standard. Elemental analysis was carried out using a Vario Micro Cubein the Korea Basic Science Institute (Busan, Korea). Mass spectra were
+obtained from the Agilent GC/MSD 5975C mass spectrometer. The
+absorption spectra were measured using a JASCO JP/V-570 model.
+Figure 8. TEM images of polymer:PC 71BM blends (1:1 w/w) cast from chlorobenzene: (a) PBDT-DTBTz:PC 71BM (1:1) without DIO; (b)
+PTIPSBDT-DTBTz:PC71BM (1:1) without DIO; (c) PBDT-DTBTz:PC71BM (1:1) with DIO; (d) PTIPSBDT-DTBTz:PC71BM (1:1) with DIO.ACS Applied Materials & Interfaces Research Article
+dx.doi.org/10.1021/am401926h |ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX I
+The molecular weights of the polymers were determined by GPC
+analysis relative to a polystyrene standard using a Waters high-pressureGPC assembly (model M590). TGA was carried out on a Mettler-Toledo TGA/SDTA 851
+eunder a dinitrogen atmosphere with a
+heating and cooling rate of 10 °C/min. CV was performed on a CH
+Instruments electrochemical analyzer. The CV measurements werecarried out in acetonitrile solutions containing 0.1 M tetrabutylammo-nium tetra ﬂuoroborate (TBABF
+4) as the supporting electrolyte, Ag/
+AgNO 3as the reference electrode, a platinum wire as the counter
+electrode, and platinum as the working electrode. The polymer ﬁlms
+were coated on the platinum working electrode.
+2D-GIXS Experiments. 2D-GIXS measurements were performed
+on Beamline 4C-2 at the Pohang Accelerator Laboratory (SouthKorea). X-rays with a wavelength of 1.1179 Å (11.09 keV) were used.The incidence angle (0.28 °) was chosen to allow for complete
+penetration of the X-rays into the polymer ﬁlm. A thin layer (40 −50
+nm) of PEDOT:PSS was spin-coated onto silicon substrates, with the
+polymer thin ﬁlms subsequently spin-coated on top.
+Fabrication of Field-E ﬀect Transistor Devices. The hole
+mobilities of the synthesized polymers were measured by fabricating
+OTFTs using the same fabrication conditions as those described in the
+previous report.
+24
+Resonant Raman Spectroscopy. Thin- ﬁlm samples were
+prepared by spin-coating from 10 mg/mL chloroform solutions onto
+Spectrosil 2000 substrates to a thickness of 50 nm. Raman spectra
+were measured with a Renishaw inVia Raman microscope using a 50 ×
+objective. Excitation conditions were as follows: 785 nm, 100 mW,exposure time 60 s; 514 nm, 0.7 mW, exposure time 60 s; 488 nm, 90μW, exposure time 40 s; 457 nm, 110 μW, exposure time 50 s. For 488
+and 457 nm excitation, the laser beam was defocused to a diameter of∼10μm to minimize photodegradation. The spectral resolution is 1
+cm
+−1.
+Fabrication of Photovoltaic Devices. The devices were
+fabricated with the structure ITO/PEDOT:PSS/polymer:PC71BM/
+Ca/Al. The procedure for cleaning the ITO surface includedsonication and rinsing in distilled H
+2O, methanol, and acetone. The
+hole-transporting PEDOT:PSS layer (45 nm) was spin-coated ontoeach ITO anode from a solution purchased from Heraeus (Clevios P).Each polymer:PC
+71BM solution was then spin-coated onto the
+PEDOT:PSS layer. The polymer solution for spin coating was
+prepared by dissolving the polymer (8 mg/mL) in chlorobenzene/
+DIO (97:3). Calcium and aluminum contacts were formedsequentially by vacuum deposition at a pressure of <3 ×10
+−6Torr,
+providing an active area of 0.09 cm2. The thickness of the active layer
+was measured by using a KLA Tencor Alpha-step IQ surfaceproﬁlometer with an accuracy of ±1 nm. The current density −voltage
+(J−V) characteristics of all of the polymer photovoltaic cells were
+determined by illuminating the cells with simulated solar light (AM 1.5G) with an intensity of 100 mW/cm
+2using an Oriel 1000 W solar
+simulator. Electronic data were recorded using a Keithley 236 source-measure unit, and all characterizations were carried out in an ambientenvironment. The illumination intensity was calibrated by employing a
+standard silicon photodiode detector from PV measurements Inc.,
+which was calibrated at the National Renewable Energy Laboratory.The EQE was measured as a function of the wavelength in the range360−800 nm using a halogen lamp as the light source, and the
+calibration was performed by using a silicon reference photodiode. Allof the characterization steps were carried out in an ambient laboratoryatmosphere.
+Synthesis of Monomers and Polymers. Synthesis of 2-
+(Heptadecan-9-yl)-4,7-bis(thiophen-2-yl)-2H-benzo[d][1,2,3]triazole
+(1).N-Tripropyl(thiophen-2-yl)stannane (1.60 g, 4.85 mmol) was
+added to a stirred solution of 4,7-dibromo-2,1,3-benzothiadiazole (1.00g, 1.90 mmol) and bis(triphenylphosphine)palladium(II) dichloride(95 mg, 0.06 mmol) in toluene (50 mL). The mixture was re ﬂuxed
+overnight and then extracted with ethyl acetate. The organic layer waswashed with NaHCO
+3and brine and then dried over anhydrous
+MgSO 4. The solvent was removed, and the crude product was puri ﬁed
+using column chromatography on silica with hexane as the eluent, to
+yield 2(1.5 g, 58%) as a pale-yellow solid.1H NMR (300 MHz, CDCl3):δ8.05 (d, 2H), 7.65 (s, 2H), 7.31 (d,
+2H), 7.23 (t, 2H), 4.90 (m, 1H), 2.35 (m, 2H), 2.01 (m, 2H), 1.31 −
+1.21 (m, 22H), 1.08 −0.96 (m, 2H), 0.86 (t, 6H).13C NMR (75 MHz,
+CDCl 3):δ147.8, 140.2, 132.8, 130.5, 129.2, 125.0, 69.54, 35.59, 31.75,
+29.22, 29.14, 29.01, 26.05, 22.62, 14.16. Anal. Calcd for C31H43N3S2:
+C, 71.35; H, 8.31; N, 8.05; S, 12.29. Found: C, 70.88; H, 8.25; N, 7.98;
+S, 12.11.
+Synthesis of 4,7-Bis(5-bromothiophen-2-yl)-2-(heptadecan-9-yl)-
+2H-benzo[d][1,2,3]triazole (DTBTz). N-Bromosuccinimide (1.02 g,
+4.79 mmol) was added to a stirred solution of compound 2(1.00 g,
+1.92 mmol) in N,N-dimethylformamide (DMF; 25 mL) in the absence
+of light. The mixture was stirred at room temperature for 4 h, and a
+bright-yellow solid precipitate was formed. The mixture was ﬁltered
+and washed thoroughly with methanol. The solid was then washed
+once with cold diethyl ether and puri ﬁed by ﬂash chromatography to
+give DTBTz (1.80 g, 80%).1H NMR (300 MHz, CDCl 3):δ7.81 (d,
+2H), 7.50 (s, 2H), 7.11 (d, 2H), 4.90 (m, 1H), 2.35 (m, 2H), 2.01 (m,2H), 1.31 −1.21 (m, 22H), 1.08 −0.96 (m, 2H), 0.86 (t, 6H).
+13C
+NMR (75 MHz, CDCl3):δ147.5, 144.2, 140.5, 135.5, 133.1, 128.0,
+115.6, 70.32, 38.61, 35.15, 30.28, 30.10, 29.52, 27.11, 26.32, 12.18.
+Anal. Calcd for C 31H41Br2N3S2: C, 54.79; H, 6.08; N, 6.18; S, 9.44.
+Found: C, 55.01; H, 6.00; N, 5.99; S, 8.74. MS (GC, C31H41Br2N3S2):
+calcd, 679.6; found, 679.3.
+Synthesis of 2,6-Bis(trimethyl stannyl)benzo[1,2-b:4.5-b ′]-
+dithiophene (BDT). A total of 1.00 g (2.6 mmol) of benzo[1,2-
+b;4,5-b′]dithiophene was dissolved in anhydrous tetrahydrofuran
+(THF; 20 mL) under an argon atmosphere. The mixture was cooled
+to−78°C, and then a 1.6 M solution of n-butyllithium (8.2 mL, 6.6
+mmol) in hexane was added, forming a white precipitate. After 2 h at
+−78°C, trimethyltin chloride (3.10 g, 7.80 mmol) was added. The
+solution was left in a cold bath to warm to room temperature
+overnight. Diethyl ether (50 mL) was then added to the solution, andit was extracted with brine and H
+2O. The organic solvent was
+evaporated, and the residue was recrystallized from acetonitrile three
+times, yielding the product (1.58 g, 59%) as colorless platelets.1H
+NMR (300 MHz, CD 2Cl2):δ8.30 (s, 2H), 7.46 (s, 2H), 0.46 (s,
+18H).13C NMR (75 MHz, CD2Cl2):δ142.7, 141.9, 139.2, 131.5,
+115.5, −8.1. Anal. Calcd for C 16H22S2Sn2: C, 37.25; H, 4.30; S, 12.43;
+Sn, 46.02. Found: C, 37.20; H, 4.21; S, 12.39. MS (GC, C16H22S2Sn2):
+calcd, 515.9; found, 516.0.
+Synthesis of 4,8-Bis[(triisopropylsilyl)ethynyl]benzo[1,2-b:4,5-b ′]-
+dithiophene ( 2).An oven-dried 500 mL round-bottomed ﬂask
+equipped with a stirbar was cooled to 0 °C. Under an argon
+atmosphere, THF (50 mL) and (triisopropylsilyl)acetylene (6.7 mL,
+29.9 mmol) were added, followed by the dropwise addition of a 1.6 M
+solution of n-buyllithium (19.3 mL, 32.7 mmol) in hexane. This
+mixture was stirred for 2 h, and then THF (120 mL) and benzo[1,2-
+b:4,5-b′]dithiophene-4,8-dione (5 g, 13.7 mmol) were added. The
+mixture was stirred at room temperature for 24 h and then quenchedwith H
+2O. The resulting mixture was poured into a saturated NH4Cl
+solution and extracted with ethyl acetate. The organic layer was
+washed with brine and dried over anhydrous MgSO4. The solvent was
+evaporated, the residue was dissolved in THF (120 mL), and then
+SnCl2·2H2O (15.3 g, 68.1 mmol, in 50 mL 50% acetic acid) was added
+dropwise. The mixture was stirred at room temperature overnight,
+then poured into H2O, and extracted with ethyl acetate. The organic
+layer was washed with NaHCO3and brine and then dried over
+anhydrous MgSO4. The organic solvent was removed, and the crude
+product was puri ﬁed using column chromatography on silica with
+hexane as the eluent, to yield 2(3.6 g, 48%) as a pale-green solid.1H
+NMR (300 MHz, CDCl3):δ7.61 (d, 2H), 7.56 (d, 2H), 1.23 (m,
+42H).13C NMR (75 MHz, CDCl 3):δ140.86, 138.51, 128.28, 123.14,
+112.18, 102.63, 101.62, 18.78, 11.33. Anal. Calcd for C36H46S2Si2:C ,
+69.75; H, 8.41; S, 11.64. Found: C, 69.71; H, 8.40; S, 11.63.
+Synthesis of 2,6-Bis(trimethyltin)-4,8-bis[(triisopropylsilyl)-
+ethynyl]benzo[1,2-b:4,5-b ′]dithiophene (TIPSBDT). Under an argon
+atmosphere, a 1.6 M solution of n-butyllithium (5.1 mL, 8.1 mmol) in
+hexane was added dropwise via syringe to compound 3(1.5 g, 2.7
+mmol) and tetramethylethylenediamine (1.2 mL, 8.1 mmol) in THF
+(30 mL), which was cooled to −78°C. After stirring at thisACS Applied Materials & Interfaces Research Article
+dx.doi.org/10.1021/am401926h |ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX J
+temperature for 30 min, a 1 M solution of trimethyltin chloride (10.8
+mL, 10.8 mmol) in THF was added in one portion After being allowedto warm to room temperature overnight, the reaction mixture was
+poured into H
+2O (50 mL), and then ethyl acetate (50 mL) was added.
+The organic layer was washed twice with H2O (50 mL) and dried with
+anhydrous MgSO 4. The organic layer was evaporated, and the product
+was then dried in a vacuum oven to a ﬀord the product (1.9 g, 80%) as
+a pale-yellow solid.1H NMR (300 MHz, CDCl3):δ7.69 (s, 2H), 1.23
+(m, 42H), 0.47 (s, 18H).13C NMR (75 MHz, CDCl3):δ144.68,
+143.51, 139.10, 110.36, 103.33, 100.64, 19.06, 11.39, −8.3. Anal. Calcd
+for C 38H62S2Si2Sn2: C, 52.06; H, 7.13; S, 7.32. Found: C, 52.09; H,
+7.11; S, 7.29. MS (GC, C38H62S2Si2Sn2): calcd, 876.6; found, 876.4.
+General Polymerization Procedure. All polymers were synthe-
+sized by Stille polymerization, as shown in Scheme 3. The BDT,
+TIPSBDT, and DTBTz monomers were synthesized according to
+previous reports.24A mixture of tetrakis(triphenylphosphine)palla-
+dium in a mixed solvent of anhydrous toluene (12 mL) and anhydrous
+DMF (3 mL) was stirred at 120 °C under dinitrogen for 2 days, then
+excess 2-bromothiophene and triisopropyl(thiophen-2-yl)stannane
+were added and dissolved in anhydrous toluene (1 mL), and the
+reaction was continued for 12 h. After completion of polymerization,the reaction mixture was cooled to approximately 50 °C and methanol
+(200 mL) was added slowly with vigorous stirring. The precipitated
+polymers were collected by ﬁltration, dissolved in chloroform, and
+reprecipitated in methanol and then acetone. The polymers were
+further puri ﬁed by washing for 2 days in a Soxhlet apparatus, with
+acetone used to remove oligomers and catalyst residues. The
+reprecipitation in chloroform/methanol was then repeated several
+times. The resulting polymers were found to be soluble in commonorganic solvents.
+Poly{benzo[1,2-b:4,5-b ′]dithiophene-alt-2-(heptadecan-9-yl)-4,7-
+bis(thiophen-2-yl)-2H-benzo[d][1,2,3]triazole} (PBDT-DTBTz). 2,6-
+Bis(trimethylstannyl)benzo[1,2- b:4.5-b′]dithiophene (400 mg, 0.78
+mmol) was mixed with DTBTz (526 mg, 1.0 equiv), tetrakis-
+(triphenylphosphine)palladium (3.0 mg, 2.6 μmol), toluene (12 mL),
+and DMF (3 mL) for polymerization.
+1H NMR (300 MHz, CD2Cl2):
+δ8.30−7.59 (br, 4H), 7.48 −7.25 (br, 4H), 7.23 −7.21 (br, 2H), 4.98
+(br, 1H), 2.42 −1.90 (br, 4H), 1.40 −0.90 (br, 24H), 0.84 −0.81 (br,
+6H). Anal. Calcd: C, 69.35; H, 6.67; N, 5.92; S, 18.06. Found: C,
+69.89; H, 6.95; N, 5.30; S, 18.60.
+Poly{4,8-Bis[(triisopropylsilyl)ethynyl)benzo[1,2-b:4,5-b ′]-
+dithiophene-alt-2-(heptadecan-9-yl)-4,7-bis(thiophen-2-yl)-2H-benzo[d][1,2,3]triazole} (PTIPSBDT-DTBTz). TIPSBDT (400 mg, 0.78
+mmol) was mixed with DTBTz (310 mg, 1.0 equiv), tetrakis-(triphenylphosphine)palladium (3.0 mg, 2.6 μmol), toluene (12 mL),
+and DMF (3 mL) for polymerization.
+1H NMR (300 MHz, CD2Cl2):
+δ7.90−7.66 (br, 4H), 7.50 −7.21 (br, 2H), 7.19 −7.11 (br, 2H), 4.95
+(br, 1H), 2.45 −1.95 (br, 4H), 1.42 −0.89 (br, 66H), 0.83 −0.80 (br,
+6H). Anal. Calcd: C, 70.66; H, 8.19; N, 3.92; S, 11.98. Found: C,71.20; H, 8.42; N, 4.28; S, 10.69.
+■ASSOCIATED CONTENT
+*SSupporting Information
+MS spectra, TGA, CV curves, and OPV parameter data. This
+material is available free of charge via the Internet at http://pubs.acs.org.
+■AUTHOR INFORMATION
+Corresponding Author
+*Tel.: +82 51 510 2232. Fax: +82 51 516 7421. E-mail:
+dohoonhwang@pusan.ac.kr.
+Notes
+The authors declare no competing ﬁnancial interest.■ACKNOWLEDGMENTS
+This work was supported by a grant (Grant 2012055225) from
+the Center for Advanced Soft Electronics under the GlobalFrontier Research Program of the Ministry of Education,Science and Technology, Korea, and a grant from New and
+Renewable Energy Program of the Korea Institute of Energy
+Technology Evaluation and Planning funded by the Ministry of
+Knowledge Economy (Grant 20113010010030) and alsosupported by the World Class University program in Korea(Grant R32-10051).
+■REFERENCES
+(1) Li, J.; Zhao, Y.; Tan, H. S.; Guo, Y.; Di, C.-A.; Yu, G.; Liu, Y.; Lin,
+M.; Lim, S. H.; Zhou, Y.; Su, H.; Ong, B. S. Sci. Rep. 2012 ,2, 754.
+(2) Chen, H.; Guo, Y.; Yu, G.; Zhao, Y.; Zhang, J.; Gao, D.; Liu, H.;
+Liu, Y. Adv. Mater. 2012 ,24, 4618−4622.
+(3) He, Z.; Zhong, C.; Su, S.; Xu, M.; Wu, H.; Cao, Y. Nat. Photonics
+2012 ,6, 591−595.
+(4) Li, G.; Zhu, R.; Yang, Y. Nat. Photonics 2012 ,6, 153−161.
+(5) Guenes, S.; Neugebauer, H.; Sariciftci, N. S. Chem. Rev. 2007 ,
+107, 1324−1338.
+(6) Chen, H. Y.; Hou, J. H.; Zhang, S. Q.; Liang, Y. Y.; Yang, G. W.;
+Yang, Y.; Yu, L. P.; Wu, Y.; Li, G. Nat. Photonics 2009 ,3, 649−653.
+(7) Liang, Y. Y.; Xu, Z.; Xia, J. B.; Tsai, S. T.; Wu, Y.; Li, G.; Ray, C.;
+Yu, L. P. Adv. Mater. 2010 ,22, E135 −E138.
+(8) You, J. B.; Li, X. H.; Xie, F. X.; Sha, W. E. I.; Kwong, J. H. W.; Li,
+G.; Choy, W. C. H.; Yang, Y. Adv. Energy Mater. 2012 ,2, 1203−1207.
+(9) Li, X. H.; Choy, W. C. H.; Huo, L. J.; Xie, F. X.; Sha, W. E. I.;
+Ding, B. F.; Guo, X.; Li, Y.; Hou, J. H.; You, J. B.; Yang, Y. Adv. Mater.
+2012 ,24, 3046−3052.
+(10) He, Z. C.; Zhong, C. M.; Su, S. J.; Xu, M.; Wu, H. B.; Cao, Y.
+Nat. Photonics 2012 ,6, 591−596.
+(11) Li, Y. Acc. Chem. Res. 2012 ,45, 723−733.
+(12) Scharber, M. C.; Mu ̈hlbacher, D.; Koppe, M.; Denk, P.;
+Waldauf, C.; Heeger, A. J.; Brabec, C. J. Adv. Mater. 2006 ,18, 789−
+794.
+(13) Wong, W.-Y.; Ho, C.-L. Acc. Chem. Res. 2010 ,43, 1246−1256.
+(14) Cui, C.; Min, J.; Ho, C.-L.; Ameri, T.; Yang, P.; Zhao, J.; Brabec,
+C. J.; Wong, W.-Y. Chem. Commun. 2013 ,49, 4409−4411.
+(15) Ye, D.; Li, X.; Yan, L.; Zhang, W.; Hu, Z.; Liang, Y.; Fang, J.;
+Wong, W.-Y.; Wang, X. J. Mater. Chem. A 2013 ,1, 7622−7629.
+(16) Blouin, N.; Michaud, A.; Gendron, D.; Wakim, S.; Blair, E.;
+Neagu-Plesu, R.; Belletete, M.; Durocher, G.; Tao, Y.; Leclerc, M. J.
+Am. Chem. Soc. 2008 ,130, 732−742.
+(17) Moon, J. S.; Jo, J.; Heeger, A. J. Adv. Energy Mater. 2012 ,2,
+304−308.
+(18) Price, S. C.; Stuart, A. C.; Yang, L.; Zhou, H.; You, W. J. Am.
+Chem. Soc. 2011 ,133, 4625−4631.
+(19) He, Y.; Chen, H. Y.; Hou, J.; Li, Y. J. Am. Chem. Soc. 2010 ,132,
+1377−1382.
+(20) Zhao, X.; Yang, D.; Lv, H.; Yin, L.; Yang, X. Polym. Chem 2013 ,
+4,5 7−60.
+(21) Min, J.; Zhang, Z.-G.; Zhang, S.; Zhang, M.; Zhang, J.; Li, Y.
+Macromolecules 2011 ,44, 7632−7638.
+(22) Kim, J.-H.; Kim, H. U.; Song, C. U.; Shin, W. S.; Lee, J.-K.;
+Kang, I.-N.; Lee, J.-K.; Hwang, D.-H. Sol. Energy Mater. Sol. Cells 2013 ,
+108, 113−125.
+(23) Anthony, J. E. Chem. Rev. 2006 ,106, 5028−5048.
+(24) Anthony, J. E. Angew. Chem., Int. Ed. 2008 ,47, 452−483.
+(25) Chung, D. S.; Park, J. W.; Yun, W. M.; Cha, H.; Kim, Y.-H.;
+Kwon, S.-K.; Park, C. E. ChemSusChem 2010 ,3, 742−748.
+(26) Winzenberg, K. N.; Kemppinen, P.; Fanchini, G.; Bown, M.;
+Collis, G. E.; Forsyth, C. M.; Hegedus, K.; Singh, T. B.; Watkins, S. E.
+Chem. Mater. 2009 ,21, 5701−5703.
+(27) Park, J.-H.; Chung, D. S.; Lee, D. H.; Kong, H.; Jung, I. H.; Park,
+M.-J.; Cho, N. S.; Park, C. E.; Shim, H.-K. Chem. Commun. 2010 ,46,
+1863−1865.
+(28) Shi, Q.; Fan, H.; Liu, Y.; Hu, W.; Li, Y.; Zhan, X. Macromolecules
+2011 ,44, 9173−9179.
+(29) Bathula, C.; Song, C. E.; Badgujar, S.; Hong, S.-J.; Kang, I.-N.;
+Moon, S.-J.; Lee, J.; Cho, S.; Shim, H.-K.; Lee, S. K. J. Mater. Chem.
+2012 ,22, 22224 −22232.ACS Applied Materials & Interfaces Research Article
+dx.doi.org/10.1021/am401926h |ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX K
+(30) Delley, B. J. J. Chem. Phys. 1990 ,92, 508−517.
+(31) Perdew, J. P.; Wang, Y. Phys. Rev. B 1992 ,45, 13244 −13249.
+(32) Perdew, J. P.; Burke, K.; Ernzerhof, M. Phys. Rev. Lett. 1996 ,77,
+3865−3868.
+(33) Kim, J.-H.; Lee, S.; Kang, I.-N.; Park, M.-J.; Hwang, D.-H. J.
+Polym. Sci., Part A: Polym. Chem. 2012 ,50, 3415−3424.
+(34) Hou, J.; Tan, Z.; Yan, Y.; He, Y.; Yang, C.; Li, Y. J. Am. Chem.
+Soc.2006 ,128, 4911−4916.
+(35) Zhou, H.; Yang, L.; You, W. Macromolecules 2012 ,45, 607−632.
+(36) Clarke., T. M.; Durrant, J. R. Chem. Rev. 2010 ,110, 6736−6767.
+(37) Cho, H.-H.; Kang, T. E.; Kim, K.-H.; Kang, H.; Kim, H. J.; Kim,
+B.Macromolecules 2012 ,45, 6415−6417.
+(38) Shaw, J. M.; Seidler, P. F. IBM J. Res. Dev. 2001 ,45,3−9.
+(39) Dimitrakopoulos, C. D.; Mascaro, D. J. IBM J. Res. Dev. 2001 ,
+45,1 1−27.
+(40) Coakley, K. M.; McGehee, M. D. Chem. Mater. 2004 ,16, 4533−
+4542.
+(41) Frisch, M. J.; Trucks, G. W.; Schlegel, H. B.; Scuseria, G. E.;
+Robb, M. A.; Cheeseman, J. R.; Scalmani, G.; Barone, V.; Mennucci,
+B.; Petersson, G. A.; Nakatsuji, H.; Caricato, M.; Li, X.; Hratchian, H.
+P.; Izmaylov, A. F.; Bloino, J.; Zheng, G.; Sonnenberg, J. L.; Hada, M.;
+Ehara, M.; Toyota, K.; Fukuda, R.; Hasegawa, J.; Ishida, M.; Nakajima,
+T.; Honda, Y.; Kitao, O.; Nakai, H.; Vreven, T.; Montgomery, J. A., Jr.;Peralta, J. E.; Ogliaro, F.; Bearpark, M.; Heyd, J. J.; Brothers, E.; Kudin,
+K. N.; Staroverov, V. N.; Kobayashi, R.; Normand, J.; Raghavachari, K.;
+Rendell, A.; Burant, J. C.; Iyengar, S. S.; Tomasi, J.; Cossi, M.; Rega,
+N.; Millam, J. M.; Klene, M.; Knox, J. E.; Cross, J. B.; Bakken, V.;
+Adamo, C.; Jaramillo, J.; Gomperts, R.; Stratmann, R. E.; Yazyev, O.;
+Austin, A. J.; Cammi, R.; Pomelli, C.; Ochterski, J. W.; Martin, R. L.;
+Morokuma, K.; Zakrzewski, V. G.; Voth, G. A.; Salvador, P.;
+D a n n e n b e r g ,J .J . ;D a p p r i c h ,S . ;D a n i e l s ,A .D . ;F a r k a s ,O ̈.;
+Foresman, J. B.; Ortiz, J. V.; Cioslowski, J.; Fox, D. J. Gaussian09 ,
+revision A.1; Gaussian, Inc.: Wallingford, CT, 2009.
+(42) Kohn, W.; Becke, A. D.; Parr, R. G. J. Phys. Chem. 1996 ,100,
+12974−12980.
+(43) Becke, A. Phys. Rev. A 1988 ,38, 3098−3100.
+(44) Lee, C.; Yang, W.; Parr, R. G. Phys. Rev. B 1988 ,37, 785−789.
+(45) Tsoi, W. C.; James, D. T.; Kim, J. S.; Nicholson, P. G.; Murphy,
+C. E.; Bradley, D. D. C.; Nelson, J.; Kim, J.-S. J. Am. Chem. Soc. 2011 ,
+133, 9834−9843.
+(46) Reish, M. E.; Nam, S.; Lee, W.; Woo, H. Y.; Gordon, K. C. J.
+Phys. Chem. C 2012 ,116, 21255 −21266.
+(47) Kim, J.-H.; Song, C. E.; Kang, I.-N.; Shin, W. S.; Hwang, D.-H.
+Chem. Commun. 2013 ,49, 3248−3250.
+(48) Hou, J.; Park, M. H.; Zhang, S.; Yao, Y.; Chen, L. M.; Li, J. H.;
+Yang, Y. Macromolecules 2008 ,41, 6012−6018.
+(49) Kim, J.-H.; Song, C. E.; Kim, H. U.; Grimsdale, A. C.; Moon, S.-
+J.; Shin, W. S.; Choi, S. K.; Hwang, D.-H. Chem. Mater. 2013 ,25,
+2722−2732.ACS Applied Materials & Interfaces Research Article
+dx.doi.org/10.1021/am401926h |ACS Appl. Mater. Interfaces XXXX, XXX, XXX −XXX L

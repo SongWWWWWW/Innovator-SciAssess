@@ -1,0 +1,768 @@
+Location and Number of Selenium Atoms in Two-Dimensional
+Conjugated Polymers A ﬀect Their Band-Gap Energies and
+Photovoltaic Performance
+Jian-Ming Jiang,†Putikam Raghunath,‡Hsi-Kuei Lin,†Yu-Che Lin,†M. C. Lin,‡,§and Kung-Hwa Wei *,†
+†Department of Materials Science and Engineering, National Chiao Tung University, 300 Hsinchu, Taiwan
+‡Center for Interdisciplinary Molecular Science, Department of Applied Chemistry, National Chiao Tung University, 300 Hsinchu,
+Taiwan
+§Department of Chemistry, Emory University, Atlanta, Georgia 30322, United States
+*SSupporting Information
+ABSTRACT: We synthesized and characterized a series of novel two-
+dimensional Se-atom-substituted donor (D) −π-acceptor (A) conjugated
+polymers PBDTTTBO, PBDTTTBS, PBDTTSBO, PBDTSTBO,
+PBDTTSBS, PBDTSTBS, PBDTSSBO, and PBDTSSBS featuring benzo-
+dithiophene (BDT) as the donor, thiophene (T) as the π-bridge, and 2,1,3-
+benzooxadiazole (BO) as the acceptor with di ﬀerent number of Se atoms at
+diﬀerent π-conjugated locations, including the π-bridge, side chain, and
+electron-withdrawing units. We then systematically investigated the e ﬀect of
+diﬀerent locations and the number of Se atoms in these two-dimensional
+conjugated polymers on the structural, optical, and electronics such as band-gap energies of the resulting polymers, as determined through quantum-chemical calculations, UV −vis absorption spectra, and grazing-incidence X-
+ray di ﬀraction. We found that through the rational structural modi ﬁcation of
+the 2-D conjugated Se-substituted polymers the resulting PCEs could varyover 3-fold (from 2.4 to 7.6%), highlighting the importance of careful selection of appropriate chemical structures such as thelocation of Se atoms when designing e ﬃcient D −π-A polymers for use in solar cells. Among these tested BO-containing
+polymers, PBDTSTBO that has moderate band gaps and good open-circuit voltages (up to 0.86 V) when mixed with PC
+71BM
+(1:2, w/w) provided the highest power conversion e ﬃciency (7.6%) in a single-junction polymer solar cell, suggesting that these
+polymers have potential applicability as donor materials in the bulk heterojunction polymer solar cells.
+■INTRODUCTION
+Harvesting unlimited renewable energy from sunlight to
+produce electricity through photovoltaic devices is a promisingmeans of addressing growing global energy needs whileminimizing detrimental e ﬀects on the environment. Thin- ﬁlm
+polymer solar cells (PSCs) based on bulk heterojunction (BHJ)structures, incorporating con jugated polymers possessing
+delocalized πelectrons and fullerene derivatives, are being
+studied extensively because they allow the fabrication oflightweight, large-area, ﬂexible devices using low-cost solution
+processing methods.
+1−3Tremendous e ﬀorts have been made
+toward improving the power conversion e ﬃciencies (PCEs) of
+polymer BHJ devices that incorporate conjugated polymers andfullerene derivatives as their electron-donating and -acceptingcomponents, respectively.
+4−8
+To obtain even higher PCEs, the search continues for
+optimized structures exhibiting high absorption coe ﬃcients
+with broad solar absorption, thereby improving the harvestingof solar light and, hence, resulting in higher short-circuit currentdensities ( J
+sc). Nevertheless, an improvement in PCE requires
+not only a greater value of Jscbut also suitable energy levels thatare needed to ensure a high open-circuit voltage ( Voc) and a
+well-de ﬁned morphology that is needed to ensure a reasonable
+ﬁll factor (FF). The ability to increase light harvesting while
+maintaining a deep highest occupied molecular orbital(HOMO) and high solubility remains challenging when
+designing new conjugated polymers as materials for polymer
+photovoltaic applications.
+9In attempts to harvest more photons
+and to tune the energy levels, several polymers have been
+developed featuring conjugated electron donor/acceptor (D/
+A) units in their main chain10−25or two-dimensional (2-D)
+conjugated con ﬁgurations.26−38At present, the e ﬃciencies of
+PSCs are now reaching beyond 10% as a result of our better
+understanding of the photon-to-electron conversion mecha-
+nism and the development of novel materials and tandem
+device architectures.39−42
+Thiophene-containing polymers are among the materials
+most investigated for use in BHJ PSCs because of their π-
+Received: August 21, 2014
+Revised: September 17, 2014Article
+pubs.acs.org/Macromolecules
+© XXXX American Chemical Society A dx.doi.org/10.1021/ma501720k |Macromolecules XXXX, XXX, XXX −XXX
+conjugated character and high synthetic versatility; accordingly,
+an eﬀective method to modify the optical and electronic
+properties of such polymers is to replace the sulfur (S) atomswithin their aromatic rings with selenium (Se) atoms.Selenophene is a chalcogenophene homologue that haschemical and physical properties similar to those of thiophene;
+the relatively lower aromaticity of selenophene increases the
+ground-state quinoid resonance character of its resultingpolymers, leading to improved planarity, increased e ﬀective
+conjugation length, and lower band-gap energy. The Se atom ismuch larger and less electronegative than the S atom; thus, Se-containing polymers are generally more e ﬀective at extending
+the absorption spectrum toward the infrared region. Inaddition, the Se-containing units are more polarizable thantheir S-containing analogues, often resulting in greater charge
+mobility of the polymer as a result of interchain Se ···Se
+interactions. Indeed, Se-based conjugated polymers provide theopportunity to enhance the interchain interactions and thecarrier transport phenomena because the heteroaromaticinteractions of Se atoms are generally stronger than those ofS atoms, favorable for applications in organic ﬁeld e ﬀect
+transistors (OFETs).
+43−45Similarly, the conductivity and
+charge mobility of selenophene-based polymers are greaterthan those of corresponding thiophene-based polymers becauseof greater π-overlap resulting from the larger π-orbitals of Se
+atoms.
+46
+Recently, it was reported that replacing the S atoms with Se
+atoms in the π-bridges of conjugated polymers can decrease the
+band-gap energy and enhance the charge transport propertiesin OFETs.44,45The photovoltaic performance of these Se-
+containing polymers was, however, lower than that of
+corresponding polymers containing thiophene π-bridges,
+primarily a result of higher HOMO energy levels and, thus,lower values of V
+ocfor the photovoltaic devices.47−52
+Nevertheless, a low-band-gap polymer containing selenophene
+π-bridges that provided a promising PCE of 7.2%, signi ﬁcantly
+higher than that (5.01%) of the corresponding polymerincorporating thiophene π-bridges, was reported.53Another
+useful Se-containing electron-de ﬁcient building block is
+benzoselenadiazole (BS), a benzothiadiazole (BT) analogue
+in which the S atom has been replaced by a Se atom.54−57
+When BS-based polymers have been used in PSCs, however,
+they have generally provided unsatisfactory PCEs (up to only2.5%) because of relatively low values of V
+ocand poorer
+morphologies than their corresponding BT-based polymers.54
+Nevertheless, Tajima et al. reported a low-band-gap, BS-basedpolymer that provided PCEs (up to 5.18%) that were slightlyhigher than that (5.01%) of the corresponding BT-basedanalogue.
+58Furthermore, some Se-substituted D −π-A copoly-
+mers in which the Se atoms were located in the side chain or in
+the electron-donating building block have also providedunsatisfactory PCEs.59−62Promising results have been
+obtained, however, when using selenolo[3,2- b]thiophene, a
+new electron-rich building block; its polymers have providedsimilar values of V
+ocand FF and higher values of Jscthan those
+of its corresponding S-based derivatives, with the deviceeﬃciencies increasing from 5.6 to 6.8%.63The seemingly
+contradictory results detailed above suggest that there is a needto develop novel Se-based D −A-type copolymers while further
+investigating the e ﬀects of Se-atom substitution.
+The incorporation of Se atoms into polymers decreases PCEs
+primarily because of higher HOMO energy levels47−52,54−57
+and limited solubility,54,55thereby leading to lower values of Vocand less-appropriate nanomorphologies of their PCBM-blended
+thinﬁlms. Nevertheless, the questions remain on how and why
+the performances of such organic electronic devices di ﬀer so
+greatly. Elucidating the relationship between structure-manip-ulated molecular aggregates and device performance isfundamentally important for both device optimization andthe structural design of new copolymers. In this study, we chosebenzo[1,2- b:4,5- b′]dithiophene (BDT), a weak electron
+donor,
+64,65as the electron-rich unit; it is attractive for use as
+an electron-donating unit because of its structural symmetry
+and rigid fused aromatic system features that can enhance
+electron delocalization and improve charge mobility.66To
+improve the solubility of polymers containing the Se-containingversions of this heterocycle, we added two alkoxy groups to theelectron-de ﬁcient moieties to form benzooxadiazole (BO) as
+the acceptor; we also used thiophene as the π-bridge for
+mitigating the torsion angle between the BDT and BO units.To investigate the e ﬀect of the Se atom substitution, we
+synthesized eight 2-D conjugated D −π-A copolymers having
+diﬀerent modes of Se substitution on the side chain, the π-
+bridge, and the electron-de ﬁcient building block. We would like
+to probe the e ﬀects of their structures on their absorption
+spectra, energy levels, hole mobility in their ﬁlms, and
+photovoltaic performance. Morphological studies, quantum-chemical calculations, and grazing-incidence wide-angle X-ray
+(GIWAX) di ﬀraction patterns have provided a greater insight
+into their di ﬀerent properties.
+■EXPERIMENTAL SECTION
+Materials and Synthesis. 4,7-Bis(5-bromothiophen-2-yl)-5,6-
+bis(octyloxy)benzo[ c][1,2,5]oxadiazole ( M1),674,7-bis(5-bromothio-
+phen-2-yl)-5,6-bis(octyloxy)benzo[ c][1,2,5]selenadiazole ( M2),54−57
+4,7-bis(5-bromoselenophen-2- yl)-5,6-bis(octyloxy)benzo[ c][1,2,5]-
+oxadiazole ( M3),524,7-bis(5-bromoselenophen-2-yl)-5,6-bis-
+(octyloxy)benzo[ c][1,2,5]selenadiazole ( M4),52,53{4,8-bis[5-(2-
+ethylhexyl)thiophen-2-yl]benzo[1,2- b:4,5-b′]dithiophene-2,6-diyl}bis-
+(trimethylstannane) ( M5),68and {4,8-bis[5-(2-ethylhexyl)selenophen-
+2-yl]benzo[1,2- b:4,5- b′]dithiophene-2,6-diyl} bis(trimethylstannane)
+(M6)59were prepared according to reported procedures. [6,6]-
+Phenyl-C71-butyric acid methyl ester (PC71BM) was purchased from
+Nano-C. All other reagents were used as received without further
+puriﬁcation, unless stated otherwise. The general procedures for Stille
+polymerization of the either 2-D polymers are given in the Supporting
+Information.
+1H NMR spectra were recorded using a Varian UNITY 300 MHz
+spectrometer. Thermogravimetric analysis (TGA) was performed
+using a TA Instruments Q500 apparatus; the thermal stabilities of the
+samples were determined under a N2atmosphere by measuring their
+weight losses while heating at a rate of 20 °C min−1. Size exclusion
+chromatography (SEC) was performed using a Waters chromatog-
+raphy unit interfaced with a Waters 1515 di ﬀerential refractometer;
+polystyrene was the standard, the temperature of the system was set at45°C, and CHCl
+3was the eluent. UV −vis spectra of dilute solutions
+(1×10−5M) of samples in dichlorobenzene (DCB) were recorded at
+room temperature (ca. 25 °C) using a Hitachi U-4100 spectropho-
+tometer. Solid ﬁlms for UV −vis spectroscopic analysis were obtained
+by spin-coating the polymer solutions onto a quartz substrate. Cyclic
+voltammetry (CV) of the polymer ﬁlms was performed using a BAS
+100 electrochemical analyzer operated at a scan rate of 50 mV s−1; the
+solvent was anhydrous MeCN, containing 0.1 M tetrabutylammonium
+hexaﬂuorophosphate (TBAPF6) as the supporting electrolyte. The
+potentials were measured against a Ag/Ag+(0.01 M AgNO3) reference
+electrode; the ferrocene/ferrocenium ion (Fc/Fc+) pair was used as
+the internal standard (0.09 V). The onset potentials were determined
+from the intersection of two tangents drawn at the rising and
+background currents of the cyclic voltammograms. HOMO energyMacromolecules Article
+dx.doi.org/10.1021/ma501720k |Macromolecules XXXX, XXX, XXX −XXX B
+levels were estimated relative to the energy level of the ferrocene
+reference (4.8 eV below vacuum level). Topographic and phase imagesof the polymer:PC
+71BMﬁlms (surface area: 5 ×5μm2) were obtained
+using a Digital Nanoscope III atomic force microscope operated in thetapping mode under ambient conditions. The thickness of the active
+layer of the device was measured using a Veeco Dektak 150 surface
+proﬁler. GIWAXs experiments were performed at the National
+Synchrotron Radiation Research Center.
+Fabrication and Characterization of Photovoltaic Devices.
+Indium tin oxide (ITO)-coated glass substrates were cleaned stepwisein detergent, water, acetone, and isopropyl alcohol (ultrasonication; 20min each) and then dried in an oven for 1 h; the substrates were thentreated with UV ozone for 30 min prior to use. A thin layer (ca. 20
+nm) of polyethylenedioxythioph ene:polystyrenesulfonate (PE-
+DOT:PSS, Baytron P VP AI 4083) was spin-coated (5000 rpm)onto the ITO substrates. After baking at 140 °C for 20 min in air, the
+substrates were transferred to a N
+2-ﬁlled glovebox. The polymer and
+PCBM were codissolved in DCB at various weight ratios, but at a ﬁxed
+total concentration of 2 −3 wt % (20 −30 mg mL−1). The blend
+solutions were stirred continuously for 12 h at 80 °C and then ﬁltered
+through a PTFE ﬁlter (0.2 μm); the photoactive layers were obtained
+by spin-coating (600 −2000 rpm, 60 s) the blend solutions onto the
+ITO/PEDOT:PSS surfaces. The thickness of each photoactive layer
+was approximately 90 −120 nm. The devices were ready for
+measurement after thermal deposition (pressure: ca. 1 ×10−6mbar)
+of a 20 nm thick ﬁlm of Ca and then a 100 nm thick Al ﬁlm as the
+cathode. The e ﬀective layer area of one cell was 0.04 cm2. The current
+density −voltage ( J−V) characteristics were measured using a Keithley
+2400 source meter. The photocurrent was measured under simulatedAM 1.5 G illumination at 100 mW cm
+−2using a Xe-lamp-based
+Newport 66902 150 W solar simulator. A calibrated Si photodiode
+with a KG-5 ﬁlter was employed to con ﬁrm the illumination intensity.
+External quantum e ﬃciencies (EQEs) were measured using an SRF50
+system (Optosolar, Germany). A calibrated monosilicon diodeexhibiting a response at 300 −800 nm was used as a reference. For
+hole mobility measurements, hole-only devices were fabricated havingthe structure ITO/PEDOT:PSS/polymer/Au. The hole mobility wasdetermined by ﬁtting the dark J−Vcurve into the space-charge-limited
+current (SCLC) model,
+27,69based on the equationεεμ=JV
+L9
+80r h2
+3
+where ε0is the permittivity of free space, εris the dielectric constant of
+the polymer (assumed to be 3.0 for the conjugated polymers), μhis the
+hole mobility, Vis the voltage drop across the device, and Lis the
+thickness of the active layer.
+■RESULTS AND DISCUSSION
+Synthesis and Characterization of Polymers. Scheme 1
+outlines our design concept for the preparation of the 2-Dconjugated polymers; Scheme S1 outlines our syntheses of thedesigned 2-D conjugated polymers. To ensure good solubilityof the Se- and O-containing heterocyclic derivatives M1−M4,
+we positioned two neighboring octyloxy chains on the BO orBS rings, as reported previously. We synthesized M1,
+67
+M2,54−57M3,52M4,52,53M5,68and M659using methods
+reported in the literature. From Stille couplings of M1−M4
+with M5andM6in the presence of Pd 2dba 3as the catalyst in
+CB at 130 °C for 48 h, we obtained the polymers PBDTTTBO
+(P1), PBDTTTBS ( P2), PBDTTSBO ( P3), PBDTSTBO
+(P4), PBDTTSBS ( P5), PBDTSTBS ( P6), PBDTSSBO ( P7),
+and PBDTSSBS ( P8), respectively, in yields of 60 −80%. Table
+1 lists the number-average ( Mn) and weight-average ( Mw)
+molecular weights of these polymers, as determined throughSEC, against polystyrene standards, in CHCl
+3as the eluent.
+Physical and Thermal Stability. Table 1 summarizes the
+physical characteristics of all of the copolymers prepared in thisstudy. They all exhibited high polymerization yields (60 −80%)
+and high molecular weights ( M
+n= 31.2−67.3 kg mol−1) after a
+series of Soxhlet extractions, a result of the good solubilities ofthe copolymers after adding the alkyl chains to both the D andA moieties. It has been reported previously that solubilizingalkyl chains can have a very signi ﬁcant in ﬂuence on the
+polymerization yields and molecular weights of D −A
+copolymers.
+70,71Heteroatom substitution on these D −AScheme 1. Positions for Substitution with Se Atoms on the Side Chains, π-Bridges, and Electron-De ﬁcient Building Blocks 
+in the 2-D Conjugated Polymers
+Macromolecules Article
+dx.doi.org/10.1021/ma501720k |Macromolecules XXXX, XXX, XXX −XXX C
+copolymers slightly a ﬀected their polymerization yields and
+molecular weights, due to the same polymer backbone beingshared by the S- and Se-containing copolymers. All of thecopolymers had 5% weight-loss temperatures ( T
+d) of over 300
+°C (Figure. 1), indicating their good thermal stability. In
+addition, copolymers having the same polymer backbone
+exhibited similar values of Td. We ascribe this behavior to the
+thermal decomposition of the copolymers beginning at theirsoft parts (alkyl chains), which were identical for the same typeof copolymer.
+Optical Properties. We recorded normalized optical UV −
+vis absorption spectra of dilute solutions of the polymers inDCB at room temperature and of their ﬁlms spin-coated onto
+quartz substrates. Figure 2a displays the absorption spectra ofsolutions of P1−P8in DCB at room temperature; each
+absorption spectrum, recorded from a dilute DCB solution,featured two absorption bands: one at 300 −500 nm, which we
+assign to localized π−π*transitions, and the other, a broad
+band from 500 to 750 nm (i.e., in the long wavelength region)
+corresponding to intramolecular charge transfer (ICT) between
+the D and A units. The absorption spectra of the eightpolymers in the solid state were similar to their correspondingsolution spectra, with only slight red-shifts of their absorptionmaxima, suggesting the presence of a few intermolecularinteractions in the solid state. This behavior is in contrast tothat of many conjugated polymers, in which a greater red-shiftoccurs upon proceeding from solution to the solid state, due to
+the aggregation of the polymer chains in the latter. Table 2
+summarizes the optical data, including the absorption peak
+wavelengths ( λ
+max,abs ), absorption edge wavelengths ( λonset), and
+optical band gaps ( Egopt) of the eight polymers. Notably,
+although the absorption pro ﬁles of the Se-substituted polymers
+were similar to that of the thiophene analogue, PBDTTTBO(P1), the absorption onsets of the Se-substitution polymersTable 1. Molecular Weights and Thermal Properties of the
+Polymers
+polymer MnaMwaPDIaTdb
+PBDTTTBO ( P1) 60.2K 246.8K 4.1 334
+PBDTTTBS ( P2) 45.1K 157.9K 3.5 326
+PBDTTSBO ( P3) 56.9K 221.9K 3.9 313
+PBDTSTBO ( P4) 67.3K 275.9K 4.1 328
+PBDTTSBS ( P5) 38.7K 119.9K 3.1 315
+PBDTSTBS ( P6) 47.2K 160.5K 3.4 328
+PBDTSSBO ( P7) 52.1K 197.9K 3.8 317
+PBDTSSBS ( P8) 31.2K 87.4K 2.8 314
+aValues of Mn,Mw, and PDI of the polymers were determined through
+GPC (in CHCl3, using polystyrene standards).bThe 5% weight-loss
+temperature ( °C) in air.
+Figure 1. TGA thermograms of the copolymers P1−P8, recorded at a
+heating rate of 20 °C min−1under a N2atmosphere.
+Figure 2. UV−vis absorption spectra of the polymers P1−P8as (a)
+dilute solutions (1 ×10−5M) in DCB and (b) solid ﬁlms.
+Table 2. Optical Properties of the Polymers
+λmax,abs (nm)λonset(nm)fwhm
+(nm)
+solution ﬁlm ﬁlm ﬁlmEgopt
+(eV)
+PBDTTTBO
+(P1)576 588, 626 697 163 1.78
+PBDTTTBS ( P2) 612 616, 664 732 176 1.69
+PBDTTSBO
+(P3)608, 646 610, 650 732 223 1.69
+PBDTSTBO
+(P4)594, 624 590, 630 697 207 1.78
+PBDTTSBS ( P5) 645 645 792 236 1.56
+PBDTSTBS ( P6) 610 618, 656 732 179 1.69
+PBDTSSBO ( P7) 614, 644 614, 624 732 207 1.69
+PBDTSSBS ( P8) 640 645 792 236 1.56Macromolecules Article
+dx.doi.org/10.1021/ma501720k |Macromolecules XXXX, XXX, XXX −XXX D
+were red-shifted signi ﬁcantly (by 40 −100 nm). The absorption
+onset is red-shifted by 40 nm when Se-substitution replaced thechalcogenophene units of the 2-D conjugated polymer in a
+single moiety, such as the π-bridges or electron-de ﬁcient
+building blocks. Furthermore, when we replaced both the π-
+bridge and electron-de ﬁcient building block with Se atoms
+simultaneously, the absorption onset red-shifted by 100 nm. In
+contrast, modifying the sid e-chain groups, by changing
+thiophene to selenophene units, did not a ﬀect the absorption
+edge but did enhance the absorption coe ﬃcient (Figure. 2b).
+Replacing the thiophene moieties with selenophene units
+decreased the optical band gaps as a result of the increasedquinoid character of the polymer backbone. A closer look at the
+ﬁlm absorptions revealed that the full widths at half-maximum
+(FWHMs, Table 2) of the Se-substituted polymers were widerthan that of PBDTTTBO ( P1), the result of characteristic
+strong intermolecular Se ···Se interactions, which could
+potentially increase the value of J
+scfurther.
+Electrochemical Properties. We used CV to characterize
+the HOMO energy levels of the eight polymers in the form ofthinﬁlms in dry MeCN containing 0.1 M Bu
+4NPF6as the
+electrolyte. The cyclic voltammograms of the polymers in
+Figure S1 clearly indicate a partially reversible oxidationprocess. Table 3 lists the onset oxidation potentials (vs Ag/
+Ag
++) for P1−P8; from these values, we estimated the HOMO
+energy levels, according to the energy level of the ferrocenereference (4.8 eV below vacuum level).
+72−74Figure 3 provides
+the energy level diagrams of the eight polymers; we can dividethe HOMO energy levels into three types. First, when we
+replaced the side chain group from thiophene to selenophene(e.g., P1↔P4,P2↔P6,P3↔P7,P5↔P8), the HOMO
+energy levels did not drift. Second, when a selenophene moiety
+replaced a thiophene unit in the 2-D conjugated polymer in theπ-bridge, the HOMO energy level increases slightly, from
+−5.46 to −5.4 eV (e.g., P3and P7). Third, when the Se-
+containing units replaced the electron-de ﬁcient building blocks,
+the BS moiety dominated, increasing the HOMO energy levelto−5.29 eV (e.g., P2,P5,P6, and P8). Thus, by replacing S
+atoms with Se atoms, the HOMO energy levels increased
+slightly, while those of the lowest unoccupied molecular orbitals(LUMOs) decreased slightly. The narrowing of the band gap
+arose mainly through the electron-stabilizing e ﬀect of the
+selenophene moieties because Se is a more polarizable atomthan either an S or O atom.
+Theoretical Calculation. We used density functional
+theory (DFT) to calculate the geometrical structures and
+absorption spectra of two repeating units (dimer-like structure)of each of the eight polymers (Scheme 1). We replaced all ofthe side-chain substituents (C
+8H17and EH) of the polymer
+units with CH 3groups for computational simpli ﬁcation,
+presumably with minor e ﬀects on the electronic properties.
+Geometric optimization of these molecules was performed at
+the B3LYP/6-31G(d)75,76level using the Gaussian 09
+simulation package,77with vibrational analysis undertaken at
+the same level to ensure no negative frequencies. Only the
+lowest energy conformations are reported herein. We alsoTable 3. Electrochemical Properties of the Polymers
+Eonsetox(V) HOMOa(eV) Egopt(eV) LUMOb(eV) HOMOc(eV) LUMOc(eV)
+PBDTTTBO ( P1) 0.66 −5.46 1.78 −3.68 −4.82 −2.71
+PBDTTTBS ( P2) 0.49 −5.29 1.69 −3.60 −4.67 −2.67
+PBDTTSBO ( P3) 0.60 −5.40 1.69 −3.71 −4.79 −2.75
+PBDTSTBO ( P4) 0.66 −5.46 1.78 −3.68 −4.81 −2.72
+PBDTTSBS ( P5) 0.49 −5.29 1.56 −3.73 −4.65 −2.71
+PBDTSTBS ( P6) 0.49 −5.29 1.69 −3.60 −4.66 −2.67
+PBDTSSBO ( P7) 0.60 −5.40 1.69 −3.71 −4.79 −2.75
+PBDTSSBS ( P8) 0.49 −5.29 1.56 −3.73 −4.64 −2.71
+aHOMO energy levels determined from the onsets of the CV curves, using the equation HOMO = −(4.8 + Eonsetox) eV.bLUMO energy levels
+determined using the equation ELUMO =EHOMO +Egopt.cHOMO and LUMO energy levels calculated using DFT.
+Figure 3. Energy level diagram for P1−P8.Macromolecules Article
+dx.doi.org/10.1021/ma501720k |Macromolecules XXXX, XXX, XXX −XXX E
+calculated the frontier molecular orbitals (HOMO, LUMO) at
+the same level of theory. We investigated the electronic natureof the absorption bands through TDDFT
+78calculations at the
+B3LYP/6-31G(d) level in vacuo media, up to 10 excited states.
+Table S1 summarizes the main geometric parameters for the
+ground states in terms of various dihedral angles in the mainbackbones and side chains. The torsion angle θ
+1of the side
+chain thiophene group of the polymer PBDTTTBO was 56.8 °;
+in its conjugated backbone, the dihedral angle θ2between the
+π-bridge thiophene and the acceptor unit of BS was 6.9 °; these
+values suggest a high planarity of the π-conjugated systems.
+After Se atoms had been substituted into the BS acceptor units
+in the main chains, the polymers P2andP6exhibited larger
+values for their dihedral angles θ2, up to 9.2 °. In the case of Se
+substitution in both the π-bridge and the BS acceptor unit, the
+dihedral angles in the polymers P5andP8increased slightly (to
+7.5°) relative to that (6.9 °) in the unsubstituted polymer
+PBDTTTBO. Particularly, when we substituted Se atoms in the
+π-bridge on both sides of the BS units, giving the polymers P3
+and P7, the torsion angle decreased by 1.3 °relative to P1.
+Finally, for the polymer P4, in which the Se atoms appeared
+only on the side chains, we calculated no change in the dihedralangle in the main backbone. Indeed, for all the polymers withSe atoms substituted into the side chain thiophene units, thetorsion angles remained unchanged.
+Next, we investigated the changes that occurred upon
+substituting Se atoms into various groups in the two repeating
+units of PBDTTTBO ( P1) and examined the properties of the
+frontier orbitals; Table S2 lists the HOMO and LUMO energylevels and the HOMO −LUMO gaps (HLGs) calculated at the
+B3LYP/6-31G(d) level. The HOMO and LUMO energy levelsofP1were−4.82 and −2.71 eV, respectively, giving an HLG of
+2.11 eV. Substitution with Se atoms in the BS acceptor units of
+theπ-bridges of polymers P2,P5,P6, and P8increased the
+energies of the HOMOs by 0.15 eV relative to that of P1;
+notably, the LUMO energy levels of polymers P2and P6
+increased by 0.04 eV, while those of P5and P8remained
+unchanged. Accordingly, the HLGs for these four polymersdecreased considerably (by ca. 0.18 eV). After substituting Seatoms on both sides of the BS units in the π-bridges of the
+polymers P3andP7, the HOMO and LUMO energy levels
+increased slightly, to −4.79 and −2.75 eV, respectively. In the
+case of PBDTSTBO ( P4), where Se atoms were substituted in
+the side-chain thiophene units, we calculated no signi ﬁcant
+changes in the HOMO and LUMO energy levels. Thecalculated HOMO and LUMO energy levels of all of thesemolecules are consistent with the experimental values in Table
+3. Table S1 also displays the frontier molecular orbitals
+(FMOs), the HOMOs and LUMOs, of the P1−P8dimers,
+calculated at the B3LYP/6-31G(d) level. The calculationsreveal that the molecular orbitals of the HOMO are of πnature,
+with electron density delocalized mainly over the whole mainchain. On the other hand, the electron densities of the LUMOsare concentrated mainly on the central part of the BS acceptor
+unit. In both the HOMO and LUMO, the side chains
+contributed no electron density. The large torsion angles
+(>56 °) between the side-chain groups and the backbone units
+in all of the polymers resulted in ine ﬀective electron
+conjugation length over the electron-donating side chains,thereby providing similar HOMO energy levels, even thoughthiophene and selenophene moieties have di ﬀerent electron-
+donating abilities.Electronic Absorption Spectra. We used quantum-chemical
+calculations to analyze the absorption spectra and the nature ofthe electronic transitions for each of the eight polymers. Wecalculated the electronic absorption properties using the TD-DFT method at the B3LYP/6-31G(d) level. From thesecalculations, we predicted (Table S2) the absorption wave-
+lengths ( λ
+abs), oscillator strengths ( f), and ground state dipole
+moments ( μg) and their transitions, along with the ground-to-
+excited state transition dipole moments ( μge). In the case of the
+unsubstituted polymer PBDTTTBO ( P1), the absorption
+maximum appeared near 684 nm with an oscillator strengthof 2.116; its S
+0→S1transition resulted mainly from the
+HOMO →LUMO transition, which contributed more than
+96%. For all of the polymers, the S 2state was contributed
+mainly by the H →L+1c o n ﬁguration with a low oscillator
+strength. The ground state dipole moments for all the
+molecules were less than 1.0 D. The calculated transitiondipole moment ( μ
+ge) for P1was 16.58 D. Our results reveal
+that the ground-to-excited state transition dipole moments forall of these molecules, based on the Cartesian coordinatesystem, were oriented in the XY-plane, with charge transfer
+being dominant mainly on the X-axis and perpendicular to the
+dipole moments, lying on the backbones of the molecules. Aftersubstituting Se atoms in the BS acceptor units of P2andP6
+and in both the π-bridge and BS groups of P5andP8, the
+absorption maxima ( λ
+abs) increased by approximately 51 and 78
+nm, respectively, relative to that in the unsubstitutedPBDTTTBO ( P1). These four polymers ( P2,P5,P6,P8)
+have high torsional angles, signi ﬁcantly smaller oscillator
+strengths (ca. 1.5), and lower transition dipole momentswhen compared with those of P1. In the polymers P3andP7,
+the substitutions with Se atoms in the π-bridges led to increased
+conjugation and, thus, an increase in the absorption maxima(λ
+abs) by 22 nm, relative to that of P1. These two polymers
+have high transition dipole moments ( μge= 18.51 D) and high
+oscillator strengths (ca. 2.287). According to our calculations,Se atom substitutions in the side chains of the polymer P4had
+no eﬀect on its dihedral angles or HOMO/LUMO energy
+levels, but the oscillator strengths and transition dipoles didincrease. The absorption maximum and oscillator strength ofP4were 689 nm and 2.108, respectively; its transition dipole
+moment ( μ
+ge) was also quite large (17.55 D) along the X-axis
+of the main molecule. As a consequence, from the ground stateto the vertical excited state, as the transition dipole moment
+(μ
+ge) increased, the oscillator strength ( f) also increased. Based
+on our calculations, the predicted HOMOs, LUMOs, andabsorption properties of all of these polymers were consistentwith the experimental data (cf. Tables 2 and 3 and Figure 3).
+Hole Mobility. Figure 4 displays the hole mobilities of
+devices incorporating the polymer/PC
+71BM blends at a blend
+ratio of 1:2 (w/w). The hole mobilities, determined betweenthe voltage drop of 0.8 −1.5 V, for blends of the polymers P1−
+P8with PC
+71BM were 1.3 ×10−3, 4.4 ×10−3, 9.7 ×10−3, 8.2 ×
+10−3, 2.6 ×10−3, 3.9 ×10−3, 7.4 ×10−3, and 1.7 ×10−3cm2
+V−1s−1, respectively; Table 4 summarizes the data.
+Photovoltaic Properties and Active Layer Morphology. We
+investigated the photovoltaic properties of the polymers in BHJsolar cells having the sandwich structure ITO/PEDOT:PSS/polymer:PC
+71BM (1:2, w/w)/Ca/Al, with the photoactive
+layers having been spin-coated from DCB solutions of thepolymer and PC
+71BM. After testing several compositions, we
+found that the optimized weight ratio of the polymer andPC
+71BM was 1:2.Macromolecules Article
+dx.doi.org/10.1021/ma501720k |Macromolecules XXXX, XXX, XXX −XXX F
+Figure 5 presents the J−Vcurves of these PSCs; more than
+10 devices were fabricated, and their average PCEs aresummarizes in Table 4. The devices prepared from the blendsofP1−P8with PC
+71BM exhibited open-circuit voltages ( Voc)
+of 0.85, 0.66, 0.79, 0.86, 0.67, 0.67, 0.78, and 0.66 V,respectively, corresponding to the di ﬀerences between the
+HOMO energy levels of the polymers and the LUMO energylevel of PC
+71BM.79The short-circuit current densities ( Jsc)o f
+the devices incorporating blends of P1−P8and PC71BM were
+11.8, 10.1, 11.9, 13.9, 9.5, 11.4, 10.0, and 8.3 mA cm−2,
+respectively. Figure 6 displays the EQE curves of the devicesincorporating the polymer:PC
+71BM blends at weight ratios of
+1:2. The theoretical short-circuit current densities obtainedfrom integrating the EQE curves of the P1−P8blends were
+11.3, 9.9, 11.2, 13.4, 9.2, 10.9, 9.5, and 8.0 mA cm
+−2values
+that agree reasonably with the measured (AM 1.5 G) valueswith discrepancies of less than 5%. The highest value of J
+sc
+( 1 3 . 9m Ac m−2) was that for the device incorporating
+PBDTSTBO ( P4), presumably because of its large absorption
+coeﬃcient and high hole mobility (8.2 ×10−3cm2V−1s−1).
+Although PBDTTSBS ( P5) and PBDTSSBS ( P8) had, among
+the eight polymers, the broadest absorption ranges andFWHMs from 500 to 800 nm, their devices exhibited thelowest values of J
+sc(9.5 and 8.3 mA cm−2, respectively),
+presumably because of their low absorption coe ﬃcients.
+The highest FF was that of the device incorporating
+PBDTSTBO ( P4) in the active layer, most likely as a result
+of its high hole mobility. In the 2D GIWAX images of thepolymer P4in Figure 7, we observe evidence for strong π−πstacking [ d(010) = 3.63 Å] along the out-of-plane direction,
+indicating an isotropic structure with a slight preference for the
+face-on orientation. In contrast, the image for PBDTSSBS ( P8)
+suggested an ordered structure with arc-shaped lamellarscattering [ d(100) = 18.9 Å] and a π−πstacking [ d(010) =
+3.91 Å] along the out-of-plane direction, indicating both face-on and edge-on orientations. Such a face-on orientationenhances vertical charge carrier transport in PSC devices.
+80−82
+When exploring the decisive factors a ﬀecting the e ﬃciencies
+of PSCs, we must consider not only the absorption behaviorand energy levels of the polymers but also the surfacemorphologies of their blends. Figure 8 displays the surfacemorphologies of our blend systems, determined using AFM.We prepared samples of these polymer/PC
+71BM blends using
+Figure 4. Dark J−Vcurves of hole-dominated carrier devices
+incorporating the polymers P1−P8blended with PC71BM [blend
+ratio, 1:2 (w/w)].
+Table 4. Photovoltaic Properties of PSCs Incorporating the Polymers
+polymer/PC 71BM (1:2) Voc(V) Jsc(mA cm−2) PCE max(PCE average )a(%) FF (%) mobility (cm2V−1s−1) thickness (nm)
+PBDTTTBO ( P1) 0.85 11.8 5.9 (5.76) 59 1.3 ×10−396
+PBDTTTBS ( P2) 0.66 10.1 3.3 (3.25) 50 4.4 ×10−395
+PBDTTSBO ( P3) 0.79 11.9 4.7 (4.61) 50 9.7 ×10−397
+PBDTSTBO ( P4) 0.86 13.9 7.6 (7.52) 64 8.2 ×10−3104
+PBDTTSBS ( P5) 0.67 9.5 3.0 (2.87) 49 2.6 ×10−396
+PBDTSTBS ( P6) 0.67 11.4 4.0 (3.88) 52 3.9 ×10−3109
+PBDTSSBO ( P7) 0.78 10.0 3.3 (3.26) 42 7.4 ×10−398
+PBDTSSBS ( P8) 0.66 8.3 2.4 (2.38) 44 1.7 ×10−3105
+aMore than 10 devices were fabricated.
+Figure 5. J−Vcharacteristics of PSCs incorporating P1−P8/PC71BM
+blends [blend ratio, 1:2 (w/w)].
+Figure 6. EQE curves of PSCs incorporating polymer:PC 71BM blends.Macromolecules Article
+dx.doi.org/10.1021/ma501720k |Macromolecules XXXX, XXX, XXX −XXX G
+procedures identical to those we employed to fabricate the
+active layers of the devices. In each case, we observed a smoothmorphology for the blends of P1−P8with PC
+71BM, with root-
+mean-square (rms) roughnesses of 1.2, 1.3, 1.2, 1.3, 0.8, 1.6,
+1.9, and 0.7 nm, respectively. Notably, the blends of
+PBDTTSBS ( P5) and PBDTSSBS ( P8) had the lowest
+roughnesses (0.8 and 0.7, respectively); their overly smoothmorphologies might have been caused by homogeneous
+separation of the polymers and the fullerene. Such homoge-
+neous blends might lead to insu ﬃcient phase separation and
+result in fragmented electron channels.The e ﬀect of the molecular weight of the polymers on their
+photovoltaic performances depends on whether the number-average molecular weight ( M
+n) reaches their critical values. For
+some polymers that have Mnbetween 2 and 30 kg mol−1, the
+PCEs of the BHJ solar cells can have large variations from 1.2
+to 5.9% as reported in the literature.83,84When the Mnof the
+polymers is larger than 30 kg mol−1, the e ﬀect of the molecular
+weight on the PCEs of the BHJ solar cells is minimized; in fact,
+much higher Mnresults in a slight decrease in the PCEs of the
+BHJ solar cells such as in the case of the PTzBT-14HDpolymers.
+85For understanding the e ﬀect of the molecular
+Figure 7. GIWAXS images of pure ﬁlms of P1−P8: (a) 2-D images of each pure ﬁlm; (b) X-ray di ﬀraction of pure ﬁlms in the out-of-plane direction.
+Figure 8. Topographic AFM images of polymer:PC71BM (1:2, w/w) blends incorporating (a) PBDTTTBO, (b) PBDTTTBS, (c) PBDTTSBO, (d)
+PBDSTBO, (e) PBDTTSBS, (f) PBDTSTBS, (g) PBDTSSBO, and (h) PBDTSSBS.Macromolecules Article
+dx.doi.org/10.1021/ma501720k |Macromolecules XXXX, XXX, XXX −XXX H
+weight of our synthesized polymers on their photovoltaic
+devices ’performances, we chose P4, which has the highest Mn
+among the molecular weights of these 2-D conjugated Se-atom-
+substituted polymers, for varying its molecular weight forcomparing the resulting devices ’photovoltaic properties. Table
+S3 summarizes the molecular weight characteristics of P4and
+the resulting photovoltaic devices ’PCEs; Figure S2 presents the
+J−Vcurves of these PSCs. The devices incorporating the blends
+of diﬀerent molecular weight P4with PC
+71BM [1:2 (w/w)]
+exhibited an almost constant Vocof 0.86 V, despite their
+molecular weight variations. Whereas, the Jscof the devices
+incorporating blends of PC71BM and P4[2:1 (w/w)] with Mn
+of 35.6K, 51.8K, and 67.3K was 13.3, 13.4, and 13.9 mA cm−2,
+respectively. As a result, the PCEs of photovoltaic device of P4
+with Mnof 35.6K, 51.8K, and 67.3K were 7.1, 7.4, and 7.6%,
+respectively, indicating that the dependence of photovoltaic
+properties of the devices on the molecular weight of polymerincorporated is mitigated when the number-averaged molecularweight ( M
+n) exceeds 50 000. Moreover, in our present study, all
+Mnvalues except two are close to or greater than 50 kg mol−1
+(the MnofP1,P2,P3,P4,P5,P6, P7, and P8was 60.2, 45.1,
+56.9, 67.3, 38.7, 47.2, 52.1, and 31.2 kg mol−1, respectively),
+and thus the e ﬀect of Mnon the PCEs is not substantial. As a
+result, the substitutions of the selenium atoms in these two-dimensional conjugated polymers are the main e ﬀect on their
+band gaps and power conversion e ﬃciency of their BHJ solar
+cells.
+■CONCLUSION
+We have synthesized eight 2-D conjugated D −π-A copolymers
+in which we varied the positions and the numbers ofsubstituting Se atoms to optimize the performance of thesecopolymers in polymer solar cells. To explore the potential ofthe Se-substituted polymers as e ﬃcient active materials in solar
+cells, we systematically investigated the in ﬂuence of the
+diﬀerent Se-substitution patterns on the structural, optical,
+electrochemical, and photovoltaic properties of the polymers.Mobility measurements, morphological studies, quantum-chemical calculations, and grazing-incidence X-ray di ﬀraction
+patterns have provided us with a greater insight into thediﬀerent behavior of the polymers. Through rational structural
+modiﬁcation of the 2-D conjugated Se-substituted polymers,
+the resulting power conversion e ﬃciency could vary over 3-fold
+(from 2.4 to 7.6%), highlighting the importance of carefulselection of appropriate chemical structures when designingeﬃcient D −π-A polymers for use in solar cells. Among these
+polymers, the device incorporating PBDTSTBO ( P4) exhibited
+the highest power conversion e ﬃciency of 7.6% the highest
+value obtained to date for a polymer containing BO moietiesthrough a simple fabrication con ﬁguration. With its high value
+ofV
+oc(0.86 V) and medium band gap, the polymer P4appears
+to be a promising candidate material for use in tandem solarcells.
+■ASSOCIATED CONTENT
+*SSupporting Information
+General procedures for Stille polymerization of the either 2-Dpolymers, cyclic voltammograms,
+1H NMR spectra, simulated
+HOMO and LUMO electron density distributions and HOMOand LUMO energy levels, HLGs, absorption maxima, oscillatorstrengths, of the copolymers determined through DFTcalculations, various molecular weight of P4and photovoltaic
+properties of P4with various M
+nare show in Scheme S1,Figures S1, S2, and Tables S1, S2, S3, S4. This material is
+available free of charge via the Internet at http://pubs.acs.org.
+■AUTHOR INFORMATION
+Corresponding Author
+*E-mail: khwei@mail.nctu.edu.tw (K.-H.W.).
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+We thank Shang-Che Lan and Chih-Ming Liu for the help in
+organic synthesis and X-ray characterization, respectively, andthe National Science Council, Taiwan, for ﬁnancial support
+(NSC 102-3113-P-009-002).
+■REFERENCES
+(1) Yu, G.; Gao, J.; Hummelen, J. C.; Wudl, F.; Heeger, A. J. Science
+1995 ,270, 1789.
+(2) Wienk, M. M.; Koon, J. M.; Verhees, W. J. H.; Knol, J.;
+Hummelen, J. C.; Van Hal, P. A.; Janssen, R. A. J. Angew. Chem., Int.
+Ed.2003 ,42, 3371.
+(3) Dennler, G.; Scharber, M. C.; Brabec, C. J. Adv. Mater. 2009 ,21,
+1323.
+(4) Su, Y. W.; Lan, S. C.; Wei, K. H. Mater. Today 2012 ,15, 554.
+(5) Jiang, J. M.; Yuan, M. C.; Dinakaran, K.; Hariharan, A.; Wei, K. H.
+J. Mater. Chem. A 2013 ,1, 4415.
+(6) Vandewal, K.; Himmelberger, S.; Salleo, A. Macromolecules 2013 ,
+46, 6379.
+(7) Kouijzer, S.; Michels, J. J.; Berg, M. V. D.; Gevaerts, V. S.;
+Turbiez, M.; Wienk, M. M.; Janssen, R. A. J. J. Am. Chem. Soc. 2013 ,
+135, 12057.
+(8) Li, Y. F. Acc. Chem. Res. 2012 ,45, 723.
+(9) Walker, B.; Lin, J.; Kim, C.; Welch, G. C.; Park, J. K.; Lin, J.;
+Zalar, P.; Proctor, C. M.; Seo, J. H.; Bazan, G. C.; Nguyen, T. Q.
+Energy Environ. Sci. 2013 ,6, 952.
+(10) Amb, C. M.; Chen, S.; Graham, K. R.; Subbiah, J.; Small, C. E.;
+So, F.; Reynolds, J. R. J. Am. Chem. Soc. 2011 ,133, 10062.
+(11) Duan, R.; Ye, L.; Guo, X.; Huang, Y.; Wang, P.; Zhang, S.;
+Zhang, J. P.; Hou, L.; Hou, J. H. Macromolecules 2012 ,45, 3032.
+(12) Huang, Y.; Guo, X.; Liu, F.; Huo, L.; Chen, Y.; Russell, T. P.;
+Han, C. C.; Li, Y.; Hou, J. Adv. Mater. 2012 ,24, 3383.
+(13) Qian, D.; Ye, L.; Zhang, M.; Liang, Y.; Li, L.; Huang, Y.; Guo,
+X.; Zhang, S.; Tan, Z. A.; Hou, J. Macromolecules 2012 ,45, 9611.
+(14) Guo, X.; Zhou, N.; Lou, S. J.; Hennek, J. W.; Ortiz, R. P.; Butler,
+M. R.; Boudreault, P. L. T.; Strzalka, J.; Morin, P. O.; Leclerc, M.;
+Navarrete, J. T. L.; Ratner, M. A.; Chen, L. X.; Chen, R. P. H.;
+Facchetti, A.; Marks, T. J. J. Am. Chem. Soc. 2012 ,134, 18427.
+(15) Xu, Y. X.; Chuen, C. C.; Yip, H. L.; Ding, F. Z.; Li, Y. X.; Li, C.
+Z.; Li, X.; Chen, W. C.; Jen, A. K. Y. Adv. Mater. 2012 ,24, 6356.
+(16) Meager, I.; Ashraf, R. S.; Rossbauer, S.; Bronstein, H.;
+D o n a g h e y ,J .E . ;M a r s h a l l ,J . ;S c h r o e d e r ,B .C . ;H e e n e y ,M . ;
+Anthopoulous, T. D.; McCulloch, I. Macromolecules 2013 ,46, 5961.
+(17) Meager, I.; Ashraf, R. S.; Mollinger, S.; Schroeder, B. C.;
+Bronstein, H.; Beatrup, D.; Vezie, M. S.; Kirchartz, T.; Salleo, A.;Nelson, J.; McCulloch, I. J. Am. Chem. Soc. 2013 ,135, 11537.
+(18) Intemann, J. J.; Yao, K.; Yip, H. L.; Xu, Y. X.; Li, Y. X.; Liang, P.
+W.; Ding, F. Z.; Li, X.; Jen, A. K. Y. Chem. Mater. 2013 ,25, 3188.
+(19) Li, Y.; Zou, J.; Yip, H. L.; Li, C. Z.; Zhang, Y.; Chueh, C. C.;
+Intemann, J.; Xu, Y.; Liang, P. W.; Chen, Y.; Jen, A. K. Y.Macromolecules 2013 ,46, 5497.
+(20) Chen, G. Y.; Chen, Y. H.; Chou, Y. J.; Su, M. S.; Chen, C. M.;
+Wei, K. H. Chem. Commun. 2011 ,47, 5064.
+(21) Yuan, M. C.; Chiu, M. Y.; Chain, C. M.; Wei, K. H.
+Macromolecules 2010 ,43, 6270.
+(22) Bronstein, H.; Fregoso, E. C.; Hadipour, A.; Soon, Y. W.;
+Huang, Z.; Dimitrov, S. D.; Ashraf, R. S.; Rand, B. P.; Watkins, S. E.;Macromolecules Article
+dx.doi.org/10.1021/ma501720k |Macromolecules XXXX, XXX, XXX −XXX I
+Tuladhar, P. S.; Meager, I.; Durrant, J. R.; McCulloch, I. Adv. Funct.
+Mater. 2013 ,23, 5647.
+(23) Ma, Z. F.; Sun, W.; Himmelberger, S.; Vandewal, K.; Tang, Z.;
+Borgqvist, J.; Scalleo, A.; Andreasen, J. W.; Inganas, O.; Andersson, M.
+R.; Muller, C.; Zhang, F. L.; Wang, E. Energy Environ. Sci. 2014 ,7, 361.
+(24) Intemann, J. J.; Yao, K.; Li, Y. X.; Yip, H. L.; Xu, Y. X.; Liang, P.
+W.; Chueh, C. C.; Ding, F. Z.; Yang, X.; Li, X.; Chen, Y.; Jen, A. K. Y.
+Adv. Funct. Mater. 2014 ,24, 1465.
+(25) Xu, T.; Ly, L. Y.; Zheng, T.; Szarko, J. M.; Schneider, A.; Chen,
+L. X.; Yu, L. P. Adv. Funct. Mater. 2014 ,24, 3432.
+(26) Chang, Y. T.; Hsu, S. L.; Su, M. H.; Wei, K. H. Adv. Mater.
+2009 ,21, 2093.
+(27) Huang, F.; Chen, K. S.; Yip, H. L.; Hau, S. K.; Acton, O.; Zhang,
+Y.; Luo, J.; Jen, A. K. Y. J. Am. Chem. Soc. 2009 ,131, 13886.
+(28) Kuo, C. Y.; Huang, Y. C.; Hsion, C. Y.; Yang, Y. W.; Huang, C.
+I.; Rwei, S. P.; Wang, H. L.; Wang, L. Macromolecules 2013 ,46, 5985.
+(29) Wang, N.; Chen, Z.; Wei, W.; Jiang, Z. H. J. Am. Chem. Soc.
+2013 ,135, 17060.
+(30) Wang, Y.; Liu, Y.; Chen, S. J.; Peng, R.; Ge, Z. Y. Chem. Mater.
+2013 ,25, 3196.
+(31) Fang, L.; Zhou, Y.; Yao, Y. X.; Diao, Y.; Lee, W. Y.; Appleton, A.
+L.; Allen, R.; Reinspach, J.; Mannsfeld, S. C. B.; Bao, Z. N. Chem.
+Mater. 2013 ,25, 4874.
+(32) Liu, P.; Zhang, K.; Liu, F.; Jin, T. C.; Liu, S.; Russell, T. P.; Yip,
+H. L.; Huang, F.; Cao, Y. Chem. Mater. 2014 ,26, 3009.
+(33) Kim, J. H.; Song, C. E.; Kim, B. S.; Kang, I. N.; Shin, W. S.;
+Hwang, D. H. Chem. Mater. 2014 ,26, 1234.
+(34) Zhang, M. J.; Guo, X.; Zhang, S. Q.; Hou, J. H. Adv. Mater.
+2014 ,26, 1118.
+(35) Guo, X.; Zhang, M. J.; Ma, W.; Ye, L.; Zhang, S. Q.; Liu, S. J.;
+Ade, H.; Huang, F.; Hou, J. H. Adv. Mater. 2014 ,26, 4043.
+(36) Cui, C. H.; Wong, W. Y.; Li, Y. F. Energy Environ. Sci. 2014 ,7,
+2276.
+(37) Hou, J. H.; Tan, Z.; Yan, Y.; He, Y.; Yang, C. H.; Li, Y. F. J. Am.
+Chem. Soc. 2006 ,128, 4911.
+(38) Hou, L. J.; Zhang, S.; Guo, Z.; Xu, F.; Li, Y. F.; Hou, J. H.
+Angew. Chem., Int. Ed. 2011 ,50, 9697.
+(39) You, J.; Dou, L.; Yoshimura, K.; Kato, T.; Ohya, K.; Moriarty,
+T.; Emery, K.; Chen, C. C.; Gao, J.; Li, G.; Yang, Y. Nat. Commun.
+2013 ,4, 1446.
+(40) You, J.; Chen, C. C.; Hong, Z.; Yoshimura, K.; Ohya, K.; Xu, R.;
+Ye, S.; Gao, J.; Li, G.; Yang, Y. Adv. Mater. 2013 ,25, 3973.
+(41) Li, K.; Li, Z.; Feng, K.; Xu, X.; Wang, L.; Peng, Q. J. Am. Chem.
+Soc.2013 ,135, 13549.
+(42) Li, W.; Furlan, A.; Hendriks, K. H.; Wienk, M. M.; Janssen, R. A.
+J.J. Am. Chem. Soc. 2013 ,135, 5529.
+(43) Ha, J. S.; Kim, K. H.; Choi, D. H. J. Am. Chem. Soc. 2013 ,133,
+10364.
+(44) Shashid, M.; McCarthy-Ward, T.; Labram, J.; Rossbuer, S.;
+Domingo, E. B.; Watkins, S. E.; Stingelin, N.; Anthopoulous, T. D.;Heeney, M. Chem. Sci. 2012 ,3, 181.
+(45) Kronemeijier, A. J.; Gili, E.; Schahid, M.; Pirnay, J.; Salleo, A.;
+Heeney, M.; Sirrighans, H. Adv. Mater. 2012 ,24, 1558.
+(46) Crouch, D. J.; Skabra, P. J.; Lohr, J. E.; McDouall, J. J. W.;
+Heeney, M.; McCulloch, I.; Sparrowe, D.; Shkunov, M.; Coles, S. J.;Horton, P. N.; Hursthouse, M. B. Chem. Mater. 2005 ,17, 6567.
+(47) Shahid, M.; Ashraf, R. S.; Huang, Z.; Kronemeijer, A. J.;
+McCarthy-Ward, T.; McCulloch, I.; Durrant, J. R.; Sirringhaus, H.;Heeney, M. J. Mater. Chem. 2012 ,22, 12817.
+(48) Kim, B.; Yeom, H. R.; Yun, M. H.; Kim, J. Y.; Yang, C.
+Macromolecules 2012 ,45, 8658.
+(49) Huang, J.; Zhao, Y.; He, W. W.; Jia, H.; Lu, Z. H.; Jiang, B.;
+Zhan, C. L.; Pei, Q.; Liu, Y. Q.; Yao, J. Polym. Chem. 2012 ,3, 2832.
+(50) Chen, H. Y.; Yeh, S. C.; Chen, C. T. J. Mater. Chem. 2012 ,22,
+21549.
+(51) Alghamdi, A. A. B.; Watters, D. C.; Yi, H.; Solyman, A. F.;
+Almeatag, M. S.; Coles, D.; Kingsley, J.; Lidzey, D. G.; Iraqi, A. J.
+Mater. Chem. A 2013 ,1, 5165.(52) Rycel, L. U.; Liang, Y.; Wentao, L.; Wei, Y. Macromolecules
+2014 ,47, 2289.
+(53) Dou, L.; Chang, W. H.; Gao, J.; Chen, C. C.; You, J. B.; Yang, Y.
+Adv. Mater. 2013 ,25, 825.
+(54) Zhao, W.; Cai, W.; Xu, R.; Yang, W.; Gong, X.; Wu, H. B.; Cao,
+Y.Polymer 2010 ,51, 3196.
+(55) Shin, S. A.; Park, J. B.; Kim, J. H.; Hwang, D. H. Synth. Met.
+2013 ,172, 54.
+(56) Li, Y.; Pan, Z.; Miao, L.; Xing, Y.; Li, C.; Chen, Y. Polym. Chem.
+2014 ,5, 330.
+(57) Shen, P.; Bin, H. J.; Zhang, Y.; Li, Y. F. Polym. Chem. 2014 ,5,
+507.
+(58) Zhou, E.; Cong, J.; Hashimoto, K.; Tajima, K. Macromolecules
+2013 ,46, 763.
+(59) Warnan, J.; Labban, A. E.; Cabanetos, C.; Hoke, E. T.; Shukla, P.
+K.; Risko, C.; Bredas, J. L.; McGehee, M. D.; Beaujuge, P. M. Chem.
+Mater. 2014 ,26, 2299.
+(60) Lin, H. W.; Lee, W. Y.; Lu, C.; Lin, C. J.; Wu, H. C.; Lin, Y. W.;
+Ahn, B.; Rho, Y.; Ree, M.; Chen, W. C. Polym. Chem. 2012 ,3, 767.
+(61) Lee, W. H.; Son, S. K.; Kim, K.; Lee, S. K.; Shin, W. S.; Moon, S.
+J.; Kang, I. N. Macromolecules 2012 ,45, 1303.
+(62) Chang, C. C.; Chen, C. P.; Chou, H. H.; Liao, C. Y.; Chan, S.
+H.; Cheng, C. H. J. Polym. Sci., Part A: Polym. Chem. 2013 ,51, 4550.
+(63) Saadeh, H. A.; Lu, L.; Bullock, J. E.; Wang, W.; Carsten, B.; Yu,
+L. P. ACS Macro Lett. 2012 ,1, 361.
+(64) Zhou, H.; Yang, L.; Stoneking, S.; You, W. ACS Appl. Mater.
+Interfaces 2010 ,2, 1377.
+(65) Zhang, S. Q.; Ye, L.; Zhao, W. C.; Liu, D.; Yao, H. F.; Hou, J. H.
+Macromolecules 2014 ,47, 4653.
+(66) Pan, H.; Li, Y.; Wu, Y.; Liu, P.; Ong, B. S.; Zhu, S.; Xu, G. J. Am.
+Chem. Soc. 2007 ,129, 4112.
+(67) Jiang, J. M.; Yang, P. A.; Chen, H. C.; Wei, K. H. Chem.
+Commun. 2011 ,47, 8877.
+(68) Jiang, J. M.; Lin, H. K.; Lin, Y. C.; Chen, H. C.; Lan, S. C.;
+Chang, C. K.; Wei, K. H. Macromolecules 2014 ,47, 70.
+(69) Voroshazi, E.; Vasseur, K.; Aernouts, T.; Heremans, P.;
+Baumann, A.; Deibel, C.; Xue, X.; Herring, A. J.; Lada, T. A.;Richter, H.; Rand, B. P. J. Mater. Chem. 2011 ,21, 17345.
+(70) Price, S. C.; Stuar, A. C.; You, W. Macromolecules 2010 ,43,
+4609.
+(71) Zhou, H.; Yang, L.; Xiao, S.; Liu, S.; You, W. Macromolecules
+2010 ,43, 811.
+(72) Zhou, E.; Wei, Q.; Yamakawa, S.; Zhang, Y.; Tajima, K.; Yang,
+C.; Hashimoto, K. Macromolecules 2010 ,43, 821.
+(73) Pommerehne, J.; Vestweber, H.; Guss, W.; Mahrt, R. F.; Bassler,
+H.; Porsch, M.; Daub, J. Adv. Mater. 1995 ,7, 551.
+(74) Liang, Y.; Feng, D.; Wu, Y.; Tsai, S. T.; Li, G.; Ray, C.; Yu, L. P.
+J. Am. Chem. Soc. 2009 ,131, 7792.
+(75) Becke, A. D. Phys. Rev. A 1988 ,38, 3098.
+(76) Lee, C.; Yang, W.; Parr, R. G. Phys. Rev. B 1988 ,37, 785.
+(77) Frisch, M. J.; Trucks, G. W.; Schlegel, H. B.; Scuseria, G. E.;
+Robb, M. A.; Cheeseman, J. R.; Jr. Montgomery, J. A.; Vreven, T.;Kudin, K. N.; Burant, J. C.; Millam, J. M.; Iyengar, S. S.; Tomasi, J.;Barone, V.; Mennucci, B.; Cossi, M.; Scalmani, G.; Rega, N.;
+Petersson, G. A.; Nakatsuji, H.; Hada, M.; Ehara, M.; Toyota, K.;
+Fukuda, R.; Hasegawa, J.; Ishida, M.; Nakajima, T.; Honda, Y.; Kitao,O.; Nakai, H.; Klene, M.; Li, X.; Knox, J. E.; Hratchian, H. P.; Cross, J.B.; Adamo, C.; Jaramillo, J.; Gomperts, R.; Stratmann, R. E.; Yazyev,O.; Austin, A. J.; Cammi, R.; Pomelli, C.; Ochterski, J. W.; Ayala, P. Y.;M o r o k u m a ,K . ;V o t h ,G .A . ;S a l v a d o r ,P . ;D a n n e n b e r g ,J .J . ;Zakrzewski, V. G.; Dapprich, S.; Daniels, A. D.; Strain, M. C.;Farkas, O.; Malick, D. K.; Rabuck, A. D.; Raghavachari, K.; Foresman,J. B.; Ortiz, J. V.; Cui, Q.; Baboul, A. G.; Cli ﬀord, S.; Cioslowski, J.;
+Stefanov, B. B.; Liu, G.; Liashenko, A.; Piskorz, P.; Komaromi, I.;
+Martin, R. L.; Fox, D. J.; Keith, T.; Al-Laham, M. A.; Peng, C. Y.;
+Nanayakkara, A.; Challacombe, M.; Gill, P. M. W.; Johnson, B.; Chen,W.; Wong, M. W.; Gonzalez, C.; Pople, J. A. Gaussian 09, Revision
+C.01; Gaussian: Wallingford, CT, 2010.
+(78) Bauernschmitt, R.; Ahlrichs, R. Chem. Phys. Lett. 1996 ,256, 454.Macromolecules Article
+dx.doi.org/10.1021/ma501720k |Macromolecules XXXX, XXX, XXX −XXX J
+(79) Brabec, C. J.; Cravino, A.; Meissner, D.; Sariciftci, N. S.;
+Fromherz, T.; Rispens, M. T.; Sanchez, L.; Hummelen, J. C. Adv.
+Funct. Mater. 2001 ,11, 374.
+(80) Chen, M. S.; Niskala, J. R.; Unruh, D. A.; Chu, C. K.; Lee, O. P.;
+Frechet, M. J. Chem. Mater. 2013 ,25, 4088.
+(81) Lee, W.; Kim, G. H.; Ko, S. J.; Yum, S.; Hwang, S.; Cho, S.;
+Shin, Y. H.; Kim, J. Y.; Woo, H. Y. Macromolecules 2014 ,47, 1604.
+(82) Chiu, M. Y.; Jeng, U. S.; Liang, K. S.; Su, C. H.; Wei, K. H. Adv.
+Mater. 2008 ,20, 2573.
+(83) Coffin, R. C.; Peet, J.; Rogers, J.; Bazan, G. C. Nat. Chem. 2009 ,
+1, 657.
+(84) Tong, M.; Chu, S.; Rogers, J. T.; Schmidt, K.; Hsu, B. Y.; Moses,
+D.; Coffin, R. C.; Kramer, E. J.; Bazan, G. C.; Heeger, A. J. Adv. Funct.
+Mater. 2010 ,20, 3959.
+(85) Osaka, I.; Saito, M.; Mori, H.; Koganezawa, T.; Takimiya, K.
+Adv. Mater. 2012 ,24, 425.Macromolecules Article
+dx.doi.org/10.1021/ma501720k |Macromolecules XXXX, XXX, XXX −XXX K

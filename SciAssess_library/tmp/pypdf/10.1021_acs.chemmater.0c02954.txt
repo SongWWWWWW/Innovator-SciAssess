@@ -1,0 +1,664 @@
+Controlling Ion Coordination Structure and Di ﬀusion Kinetics for
+Optimized Electrode-Electrolyte Interphases and High-Performance
+Si Anodes
+Haiping Jia, Peiyuan Gao, Lianfeng Zou, Kee Sung Han, Mark H. Engelhard, Yang He, Xin Zhang,
+Wengao Zhao, Ran Yi, Hui Wang, Chongmin Wang, Xiaolin Li, *and Ji-Guang Zhang *
+Cite This: Chem. Mater. 2020, 32, 8956 −8964 Read Online
+ACCESS Metrics & More Article Recommendations *sıSupporting Information
+ABSTRACT: The cycling performance of batteries is largely
+determined by the electrode-electrolyte interphase associated with the
+chemical and electrochemical properties of electrolyte salts and solvents.
+In this work, the correlations between the electrode (cathode/anode)-electrolyte interphase, ion coordination structure, and di ﬀusion kinetics
+were analyzed systematically using localized high-concentration electro-lytes (LHCEs) as a model system. The fundamental mechanism behindthe enhanced cycling stability of silicon (Si)-based lithium (Li)-ionbatteries using optimized LHCEs is investigated. Among all the LHCEstested, 1.8 M lithium bis( ﬂuorosulfonyl)imide with carbonate solvents
+andﬂuorinated diluents (1:2 molar ratio) had the highest proportion of
+solvent-separated ion pairs and contact ion pairs and the fastest iondiﬀusion. This LHCE formed the most stable electrode-electrolyte interphase and hence had the best Si anode performance. These
+results reveal the fundamental mechanism behind the stability of LHCEs and provide guidance on the new electrolyte design for Sianodes and other battery systems.
+■INTRODUCTION
+Lithium-ion batteries (LIBs) have enabled a high energydensity rechargeable world with the state-of-the-art LIBs withgraphite anodes and lithium transition metal oxide cathodes(LiNi
+xMn yCo1‑x‑yO2, LiNi xCo yAl(1‑x‑y)O2, LiCoO 2, LiMn 2O4,
+etc.).1,2To date, these batteries have eventually reached their
+practical limits on energy densities after more than threedecades of development.3To break this bottleneck, silicon
+(Si)-based anodes have been considered as one of the mostpromising candidates to replace graphite anodes in the nextgeneration of LIBs. The theoretical capacity of Si is 4200 mA hg
+−1, which is ten times higher than that of graphite. However,
+poor service life, a large volume change of Si upon lithiation,and high initial irreversible capacity have greatly hindered itslarge-scale applications.
+4−7
+Tremendous e ﬀorts have been devoted to mitigate the
+volume change of Si through the reduction of Si particle size,the development of nanostructured materials,8−13and the use
+of binders with tailored functionalities.14−16It is a general
+understanding that the electrode-electrolyte interphase plays akey role on the cycle life of the batteries. Therefore, improvingthe solid-electrolyte interphase (SEI) of Si anodes with surfacecoating/modi ﬁcation and electrolyte/electrolyte additives has
+attracted great attention.
+17−24Conventional LIB electrolytes,
+such as lithium hexa ﬂuorophosphate (LiPF6) in ethylene
+carbonate (EC) and ethyl methyl carbonate (EMC) and/ordiethyl carbonate (DEC), work well for graphite anodes.25
+However, they cannot form a stable SEI layer on Si particles
+during repeated cycling due to the large volume change ofSi.
+25,26Fluoroethylene carbonate (FEC) has been proposed as
+an eﬀective electrolyte additive that can signi ﬁcantly enhance
+the stability of the SEI, and it has been proven to be aneﬀective additive to extend the service life of Si anodes.
+27−29In
+the presence of FEC, which decomposes before EC and EMC
+(or DEC), a denser, more conformal, and robust SEI is formed
+on the surface of Si.27This SEI, to a certain degree, can
+suppress the decomposition of EC/EMC or EC/DEC.However, FEC will be consumed, and the decomposition ofEC/EMC or EC/DEC cannot be fully controlled becausethere is a large amount of free/uncoordinated EC and EMC
+(DEC) molecules in the conventional electrolytes.
+Recently, our group developed localized high-concentration
+electrolytes (LHCEs), which can signi ﬁcantly improve the
+quality of the SEI on Li metal anodes that also exhibits large
+Received: July 15, 2020
+Revised: September 28, 2020
+Published: September 29, 2020
+Article pubs.acs.org/cm
+© 2020 American Chemical Society
+8956https://dx.doi.org/10.1021/acs.chemmater.0c02954
+Chem. Mater. 2020, 32, 8956 −8964
+Downloaded via UNIV TOWN OF SHENZHEN on December 14, 2022 at 08:58:46 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+volume expansion. The LHCEs are electrolytes prepared by
+adding diluents, such as bis(2,2,2-tri ﬂuoroethyl) ether (BTFE)
+or 1,1,2,2-tetra ﬂuoroethyl-2,2,3,3-tetra ﬂuropropyl ether (TTE)
+into high-concentration electrolytes (HCEs).30−33The diluent
+usually is intermixable with the solvents, while it has no
+solubility toward the salts nor involves itself in the formation ofLi
++-solvent/additive pairs. The LHCEs, with extra volume
+introduced by the diluent, can have a salt concentrationcomparable to or slightly higher than that of conventionalelectrolytes. LHCEs not only can retain the excellentelectrochemical stability of HCEs against Li metal and Sianodes but also exhibit much lower cost and viscosity than thecorresponding HCEs. These LHCEs can retain the advantagesof HCEs (e.g., a stable SEI layer formed by preferentialdecomposition of a Li salt prior to solvent decomposition anda wide electrochemical window) but can avoid disadvantages
+of HCEs (e.g., low conductivity, high viscosity, and high cost).
+Recently, we adopted the non ﬂammable LHCE used in Li
+metal batteries and demonstrated good performance for Si-graphite (Si-Gr) composite electrodes.
+19The Si anodes in full
+cells with a LiNi 1/3Mn 1/3Co1/3O2cathode demonstrated ∼90%
+capacity retention over 600 cycles. However, the cells with thiselectrolyte still su ﬀer from higher overvoltage, and the
+fundamental mechanism for LHCE design/optimization forhigh-performance Si anodes is still not well understood.
+Similar to the case of Li metal anodes, lithiated Si anodes
+experience a large volume change and are highly reactive withthe electrolyte. However, unlike in the case of Li metal anodes
+where 2 −3 times of excess Li is typically used, no excess Li
+source is available in Si anodes. To accelerate the application ofSi-based anode materials, it is critical to develop novelelectrolytes that can form a stable SEI and enable highCoulombic e ﬃciency (CE) (ideally >99.9%) cycling of Si
+anodes. In this work, a series of LHCEs based on EC/EMCcarbonate solvents have been developed for Si anodes.Electrolytes with di ﬀerent salt concentrations and carbonate
+solvents to ﬂuorinated diluent molar ratios are screened for
+optimized performance. The correlation between the elec-trode-electrolyte interphase and ion coordination structure anddiﬀusion kinetics were revealed. The results indicate that the
+salt concentration and the solvent-to-diluent molar ratio have
+optimized values for the best performance of the next-generation Si-Gr ||NMC532 cells. The LHCE with 1.8 M
+LiFSI concentration and a 1:2 molar ratio of carbonatesolvents and ﬂuorinated diluents has the highest proportion of
+solvent-separated ion pairs and contact ion pairs and fastest iondiﬀusion among all the LHCEs. It enables a stable electrode-
+electrolyte interphase in both the Si anode and high-voltagecathode (NMC532 at 4.5 V). These stable interphases exhibitgood ionic conductivity and low overvoltage and lead to highCE (≈99.8%) cycling of Li ||NMC532 cells at 4.5 V. This work
+also presents an in-depth understanding of LHCEs and reveals
+fundamental mechanisms behind the optimization of electro-lyte composition.■RESULTS AND DISCUSSION
+Table 1 shows the electrolytes investigated in this work
+prepared according to the methods described in theExperimental Section . The salt concentrations and relevant
+physical properties of these electrolytes such as viscosities at 25°C as well as the conductivities at 30 °C are also listed in the
+table. A conventional electrolyte, 1.2 M LiPF
+6in EC/EMC
+(3:7, by weight) with 10 wt % FEC, has been widely used forSi anodes and was denoted as E-baseline. E-101 is an HCEwith 6 M LiFSI in EC/EMC and 5 wt % FEC without BTFE.E-102, E-104, and E-106 are the LHCEs prepared by addingBTFE to E-101 with EC/EMC to BTFE molar ratios of 1:1,1:2, and 1:3, respectively. Si-Gr ||NMC532 full cells were used
+to screen the electrolyte for optimized performance.
+All cells were tested under standard protocols described in
+theExperimental Section .Figure 1 a shows the cells ’capacity
+retention and Coulombic e ﬃciency (CE) with cycling. The
+cells using E-104 have the highest speci ﬁc discharge capacity,
+∼155 mA h g
+−1at a low rate of 0.05C and an initial CE of
+∼75%, which is better than the E-baseline and other
+electrolytes. E-104 also has the best cycling stability amongall the electrolytes. Figure 1 b shows the speci ﬁc capacity of the
+cells after the 4th cycle and after 50 cycles. The cells with E-104 exhibit the highest speci ﬁc capacity, ∼118 mA h g
+−1at a
+0.33C rate, and the capacity retention is ∼95% after 50 cycles.
+In the study, the cycling stabilities of the full cells with di ﬀerent
+electrolytes were, ordered from the highest stability to thelowest, E-104 > E-101 > E-102 > E-106 > E-baseline. A closeexamination of the charge −discharge curves of E-104 and E-
+baseline shows very similar pro ﬁles at both low and high rates
+(Figure 1 c). Particularly, the ﬁrst charge curves in E-104 and E-Table 1. Viscosities and Conductivity of the Baseline Electrolyte and LiFSI-Based Concentration Electrolytes
+samples electrolytes molarity (mol L−1) viscosity (cP, 25 °C) conductivity (mS cm−1,3 5 °C)
+E-baseline 1.2 M LiPF 6in EC/EMC (3:7 by weight) + 10 wt % FEC 1.13 3.08 9.68
+E-101 6 M LiFSI in EC/EMC (3:7, by weight) + 5 wt % FEC 5.96 175.0 0.68E-102 2.9 M LiFSI in EC/EMC (3:7, by weight)-1BTFE + 5 wt % FEC 2.85 11.3 1.96E-104 1.8 M LiFSI in EC/EMC (3:7, by weight)-2BTFE + 5 wt % FEC 1.76 3.8 1.64E-106 1.2 M LiFSI in EC/EMC (3:7, by weight)-3BTFE + 5 wt % FEC 1.17 2.61 1.59
+Figure 1. Electrochemical performance of Si-Gr ||NMC532 full cells in
+diﬀerent electrolytes. (a) Cycling performance and CE of Si-Gr ||
+NMC532 cells. (b) Capacity retention and speci ﬁc capacity of the
+cells in (a). (c) Voltage pro ﬁle of Si-Gr ||NMC532 full cells in the
+baseline electrolyte and E-104. (d) Long-term cycling performance of
+a Si-Gr ||NMC532 full cell in E-104.Chemistry of Materials pubs.acs.org/cm Article
+https://dx.doi.org/10.1021/acs.chemmater.0c02954
+Chem. Mater. 2020, 32, 8956 −89648957
+
+baseline almost overlap with each other. The higher discharge
+capacity of the cell with E-104 than that with E-baseline can beattributed to less Li loss from the SEI formation and Si anodefading. As a result, the cell with E-104 continues to show highcharge and discharge capacities after switching to a rate of0.33C. Figure 1 d demonstrates the superior long-term cycling
+performance of the full cell with the E-104 electrolyte. Thecapacity retention is ∼81.8% after 200 cycles. The speci ﬁc
+capacity is ∼95 mA h g
+−1at the end of 200 cycles, which is
+superior to those obtained in the E-baseline and other LHCEs.
+To evaluate the compatibility of E-104 and a standard
+cathode, the electrolyte was tested in Li ||NMC532 half cells
+with various charge cuto ﬀvoltages. Figure 2 a shows the
+charge/discharge curves of Li ||NMC532 cells with E-104 when
+charged to 4.2, 4.3, and 4.5 V. Similar voltage pro ﬁles were also
+obtained with higher speci ﬁc capacity when the cuto ﬀvoltage
+was increased from 4.2 to 4.5 V. Figure 2 b shows the cycling
+stability and CE of the Li ||NMC532 cells with E-104 and E-
+baseline at various charge cuto ﬀvoltages. The Li ||NMC532 cell
+with E-104 exhibited very stable cycling behavior up to 4.5 V,while the capacity of the Li ||NMC532 cell with E-baseline
+faded quickly when the cell was charged to >4.3 V. Thecapacity retention of the E-104 cell at 4.5 V cuto ﬀis 92.7%,
+and the cycling CE is ∼99.8%, much higher than those of the
+E-baseline cell. These results indicate that E-104 not onlyimproves the performance of the Si anode but also improvesthe stability of NMC532 cathodes at higher voltages.
+As the battery performance is largely a ﬀected by the
+electrode-electrolyte interphase, both the cycled cathode-electrolyte interphase (CEI) and anode-electrolyte interphase(SEI) in a Si-Gr ||NMC532 full cell were characterized after
+they were cycled for 100 cycles in di ﬀerent electrolytes. Figure
+3a−d shows the high-resolution F 1s X-ray photoelectron
+spectroscopy (XPS) spectra obtained at the NMC532 cathodesurface after cycling 100 times in E-101, E-102, E-104, and E-106, respectively. All CEIs contain both inorganic LiF andorganic ﬂuorine compounds. The relative ratio between the
+LiF signal and the C −F organic ﬂuorine in the CEI follows the
+trend of E-104 > E-101 > E-102 ≈E-106. As E-101 has no
+BTFE, the ﬂuorine source of the CEI comes from the
+decomposition of FSI
+−anions in the LiFSI salt and FEC. For
+E-102, E-104, and E-106, di ﬀerent amounts of BTFE have
+been added to the electrolyte. The F signal may come fromFSI
+−anions, FEC, and BTFE depending on the decomposition
+preference. Considering that the ﬂuorinated ether is known to
+have high oxidization voltage and the fact that the CEI formedin E-101 has the second highest LiF ratio, it is reasonable toassume that FSI
+−ions and FEC play an important role in theformation of the CEI. Scanning transmission electron
+microscopy high-angle annular dark- ﬁeld (STEM-HAADF)
+imaging has been carried out to study the CEI thickness andstructure. Figure 3 e shows an amorphous CEI of ∼2 nm thick,
+while Figure 3 f−h presents a partially crystalline CEI with an
+average thickness of ∼2−3 nm. The cathode cycled in E-104
+has a thicker CEI than that cycled in E-102, while a similarthick CEI was formed on the cathode cycled in E-106. Thecathode cycled in E-104 is more crystallized, which isconsistent with the largest ratio of LiF in the XPScharacterization ( Figure 3 a−d). LiF is known to have a high
+oxidative stability (6.4 V versus Li/Li
++).34Therefore, the LiF-
+enriched CEI layers could be favorable in inhibiting the sidereactions between the active cathode surface and electrolytes.
+Similarly, the SEI on all the Si anodes contains signi ﬁcant
+amounts of LiF and organic ﬂuorine compounds ( Figure 3 i−l).
+In the case of E-101, which does not contain any BTFE, theﬂuorine source of the SEI comes from the decomposition of
+the FSI
+−anion in the LiFSI salt and FEC. LiF has a relatively
+low percentage in the total F signal as seen in Figure 3 . The
+SEIs from the BTFE containing electrolytes E-102, E-104, andE-106 all have increased LiF-to-organic ﬂuorine compound
+ratios. When compared to the LiF ratio in the SEI formed in E-101, it is reasonable to conclude that the SEIs from LHCEshave more inorganic composition with the introduction ofBTFE. Further analysis reveals that the SEI formed in E-104has the closest F 1s spectrum to that from E-101 but with amuch higher LiF ratio. The SEIs formed in E-102 and E-106have similar LiF ratios, which is higher than that formed in E-
+104. Considering the cycling stability trend E-104 > E-101 > E-
+102 > E-106, we believe that an optimized LiF ratio isimportant to the anode performance, and most of the F signalat the anode in E-104 is from the reduction of FEC and FSI
+−
+ions. Our study indicates that there is an optimized electrolytecomposition (such as E-104), which can lead to a CEI/SEIlayer with an optimized LiF-to-organic compound ratio and
+Figure 2. Electrochemical performance of Li ||NMC532 half cells at
+diﬀerent charge cuto ﬀvoltages. (a) Voltage pro ﬁle of Li ||NMC532 at
+diﬀerent upper voltage limits in E-104. (b) Cycling stability of Li ||
+NMC532 in both baseline and E-104 electrolytes.
+Figure 3. Characterization of the CEI/SEI, cathode surface structure,
+and anode swelling in di ﬀerent electrolytes. (a −d) high-resolution F
+1s XPS spectra of the CEI formed on NMC532 cathodes after 100
+cycles in Si-Gr ||NMC532 full cells. (e −h) STEM-HAADF images of
+the surface of NMC532 cathodes. (i −l) high-resolution F 1s XPS
+spectra of the SEI formed on Si-Gr anodes after 100 cycles in Si-Gr ||
+NMC532 full cells. (m −p) Cross-sectional SEM images of Si-Gr
+anodes after 100 cycles in Si-Gr ||NMC532 full cells.Chemistry of Materials pubs.acs.org/cm Article
+https://dx.doi.org/10.1021/acs.chemmater.0c02954
+Chem. Mater. 2020, 32, 8956 −89648958
+
+the best electrochemical performance. Too little (E-101 and E-
+102) or too large (E-106) amount of BTFE in the electrolyteswill reduce the amount of LiF formed in the CEI layer (see the
+left panel of Figure 3 ) and poor electrochemical performance
+of the cells (see Figure 1 ). On the other hand, an SEI layer
+formed in Si anodes needs to have a better ﬂexibility, which
+requires a signi ﬁcant amount of organic components. An
+LHCE with a tunable ﬂuorinate recipe is a versatile approach
+to control the ratio of the organic to LiF amount in the SEI
+formed on Si anodes. Theoretical computation studies, which
+will be discussed in detail below, reveal that the mechanismbehind the high performance obtained with an optimized
+amount of BTFE is related to the electrolyte ion coordination
+structure and ion di ﬀusion kinetics in the electrolytes.
+The improved cycling performance and SEI stability also are
+reﬂected in the Si-Gr anode end-of-life (EOL) swelling study.
+The Si-Gr anodes were evaluated after 100 cycles by a cross-sectional scanning electron microscopy (SEM) study, and a
+clear di ﬀerence was observed among di ﬀerent electrolytes. The
+pristine Si-Gr anode ( Figure S1 ) has an average thickness of
+∼28.6μm [38.6 μm (the thickness of the entire electrode) −
+10μm (the thickness of Cu foil)]. Figure 3 m−p and Figure S1
+show that the average anode thickness after the 100th cycle
+was∼45.6μm (55.6 μm−10μm) in E-101, ∼42.6μm (52.6
+μm−10μm) in E-102, ∼40μm (50 μm−10μm) in E-104,
+and∼46μm (56 μm−10μm) in E-106, which are thinner
+than that in E-baseline [ ∼54.3μm (64.3 μ
+m−10μm)]. The
+EOL swelling was calculated to be ∼59.4% [(45.6 −28.6)/
+28.6] in E-101, 48.9% [(42.6 −28.6)/28.6] in E-102, 40%
+[(40−28.6)/28.6] in E-104, and 60.8% [(46 −28.6)/28.6] in
+E-106. These LHCE samples all lead to a smaller EOL swellingthan that obtained in E-baseline ( ∼89.8%). Among all these
+samples, E-104 leads to the smallest EOL anode swelling.
+To understand the mechanisms for the formation of the CEI
+and SEI layers and cell performance, Li-ion coordination
+structure, di ﬀusion kinetics, and chemical and electrochemical
+properties of salts and solvents in LHCEs were furtherinvestigated. Table 1 shows the actual salt concentrations, the
+viscosities at 25 °C, and the conductivities at 30 °C. LHCEs
+(E-102, E-104, and E-106) have viscosities more than oneorder of magnitude lower than HCE (E-101), and the viscositydecreases as the EC/EMC-to-BTFE molar ratio increases. E-
+104 has a viscosity very close to that of the E-baseline. LHCEs(E-102, E-104, and E-106) have higher ionic conductivities
+than HCE (E-101). As shown in Figure S2 , E-102, E-104, and
+E-106 all have lower ionic conductivities than the E-baseline(Table 1 andFigure S2 ) but higher than E-101. The ionic
+conductivity of the LHCEs at 30 °C follows the order of E-102
+> E-104 > E-106> > E-101.
+An all-atom molecular dynamics (MD) simulation was
+performed to investigate the Li-ion coordination structure in
+E-101, E-102, E-104, and E-106. Detailed information aboutthe MD simulation and electrolyte systems is described in
+Table S1 and the Supporting Information . MD snapshots of
+the four electrolytes systems are shown in Figure 4 a, which
+show the formation of LiFSI-EC/EMC-FEC clusters with or
+without the continuous BTFE phase. The percentage of small
+LiFSI clusters increases as the proportion of BTFE increasesfrom E-101 to E-106. Analyses of the 1st solvation shell of Li
+ions ( Figure 4 b and Table S2 ) reveal that the proportion of the
+solvent-separated ion pairs (SSIPs) and contact ion pairs(CIPs, 1 FSI anion coordinating 1 Li ion) does not linearly
+increase with an increase in the amount of BTFE. E-101, with
+no BTFE, has a very low proportion of SSIP and CIP. Most of
+the Li ions form clusters with FSI
+−anions. E-104 has the
+highest proportion of SSIPs and CIPs ( Figure 4 c).
+The electrolyte structure and Li-ion solvation ( Figure 5 a)
+were corroborated by natural abundance17O nuclear magnetic
+resonance (NMR). As shown in Figure 5 a, all17O NMR
+resonances for HCE (E-101) became invisible as a result ofline broadening due to the slowing down of the molecular
+m o b i l i t yi nt h ep r e s e n c eo fal a r g ea m o u n to fF S I
+−
+clusters.35−37When the (EC-EMC)/BTFE molar ratio
+increases from 1:3 (E-106) to 1:2 (E-104) and then to 1:1
+(E-102), the17O signal of oxygen atoms in FSI−anions
+gradually shifts from 159.1 to 157.7 and then to 154.6 ppm.
+This is due to the enhanced ion-dipole interactions between Li
+ions and O atoms in FSI−anions when the LiFSI
+concentration increases. No free solvents of EC and EMC
+peaks were observed for E-102, E-104, and E-106, which
+indicates that almost all EC and EMC solvent molecules wereconsumed for the solvation of Li
++-EC and Li+-EMC. This is
+Figure 4. MD simulation of the electrolyte coordination structure and ion di ﬀusion kinetics. (a) Snapshots of MD simulation of di ﬀerent LHCEs at
+303 K. (b) Schematics of the 1st solvation shell structure of Li ions and percentage of CIPs and SSIPs. (c) Percentage of SSIPs and CIPs in
+diﬀerent electrolyte systems.Chemistry of Materials pubs.acs.org/cm Article
+https://dx.doi.org/10.1021/acs.chemmater.0c02954
+Chem. Mater. 2020, 32, 8956 −89648959
+
+also consistent with the MD simulation that sharp peaks of the
+Li-O EC, Li-O EMC, and Li-O FECpairs are identi ﬁed at 0.18 nm,
+indicating that LiFSI salts are surrounded by solvent moleculesas shown in Figures S3 and S4 .
+19F NMR ( Figure S5 ) was performed to con ﬁrm the
+solvation structure and determine if there is a free solvent ofFEC left in the electrolyte. A dilute electrolyte of 1.2 M LiFSIin EC/EMC (3:7, by weight) plus 0.5 wt % BTFE and 1 wt %
+FEC was prepared as a reference for comparison. As shown inFigure S5 , the intensity of FSI
+−anions decreases, while the
+intensity of BTFE increases. For E-101 that contains 5 wt %FEC and no BTFE, the FEC intensity is slightly higher than
+that of the reference electrolyte (1 wt % FEC), which indicates
+the existence of both coordinated Li
++-FEC and free solvent of
+the FEC additive. Comparing E-102, E-104, and E-106, theamount of the free FEC additive gradually increases whenmore BTFE is added, and the amount of free FEC in E-104 issimilar to that of E-106. The uncoordinated FEC willdecompose and passivate the anode surface by forming LiF,similar to the literature reports.
+18,38The peak associated to Li-
+OBTFE pairs was not observed in E-102, E-104, and E-106
+(Figure S4 ), which clearly indicates that the addition of dilute
+solvent of BTFE has no obvious e ﬀect on the LiFSI-EC, LiFSI-
+EMC, and LiFSI-FEC pairs in the LHCEs. This is consistentwith MD simulation results.
+Based on the di ﬀerent structures of the electrolytes, the Li-
+ion di ﬀusion in these electrolytes has three modes of di ﬀusion
+including hopping di ﬀusion, carrier di ﬀusion, and cluster
+diﬀusion. For hopping di ﬀusion, the subdi ﬀusion of Li ions
+between caves formed by FSI
+−anions occurs, and as shown in
+Figure S6 , the subdi ﬀusion coe ﬃcient is very small. In order to
+show the e ﬀect of cluster size on cluster di ﬀusion, a cluster of
+30 LiFSI molecules was used as an example. Figure S7 shows
+that the di ﬀusion of the larger clusters is slow .The average
+carrier (SSIPs or CIPs) di ﬀusion coe ﬃcients of the solvents
+(EC, EMC, and BTFE) are directly correlated with the
+coordination of Li ions (1st solvation shell) in the electrolyte
+Figure 5. NMR characterization of the solvents and electrolytes. (a)
+Natural abundance17O NMR spectra of di ﬀerent solvents and
+electrolytes at 60 °C. (b) Di ﬀusion coe ﬃcients for hopping, carrier
+diﬀusion, and cluster di ﬀusion. (c) Percent of Li ions for carrier
+diﬀusion in di ﬀerent electrolytes.
+Figure 6. Characterization of the cell resistance. DRT analysis for corresponding impedance spectra of the Si-Gr ||NMC532 full cells with di ﬀerent
+electrolytes obtained in di ﬀerent cycles. Black, red, blue, and green curves correspond to the 1st, 10th, 20th and 50th cycles, respectively.Chemistry of Materials pubs.acs.org/cm Article
+https://dx.doi.org/10.1021/acs.chemmater.0c02954
+Chem. Mater. 2020, 32, 8956 −89648960
+
+system ( Figure S8 ).Figure 5 b summarizes the total di ﬀusion
+coeﬃcient of Li ions in these three di ﬀusion modes: The
+carrier di ﬀusion mode in the electrolyte is the fastest di ﬀusion
+mode (please refer to the Supporting Information for details
+about the three di ﬀusion modes of Li ions in electrolytes). The
+proportion sum of the SSIPs and CIPs in di ﬀerent electrolytes
+is shown in Figure 5 c. E-101 has the lowest proportions of
+SSIP and CIP, and hence, the main di ﬀusion mode of Li ions
+in the E-101 system is hopping. The E-104 system has thehighest proportion of the SSIP and CIP; therefore, it isexpected that the di ﬀusion of Li ions in E-104 is the fastest.
+The proportion of Li ions in carrier mode from the MDsimulation shows the same trend as measured by the pulsed-ﬁeld gradient nuclear magnetic resonance (PFG-NMR) as
+shown in Figure S9 . E-104 exhibits the highest di ﬀusion
+coeﬃcient for each electrolyte component (Li ion, EC, EMC,
+etc.).
+The formation of the SEI/CEI relies on the decomposition
+of the electrolyte at the cathode/anode surface at appropriatepotentials. E-101 has a very low ion di ﬀusion coe ﬃcient. The
+decomposition mainly comes from LiFSI salts and FEC-EC/
+EMC solvents close to the electrode surface. In contrast, the
+existence of a large amount of BTFE, a ﬂuorinated ether
+contained in E-102, E-104, and E-106, mitigated the contact ofLiFSI-EC/EMC-FEC with the electrode surface. Hence, thespecies decomposed to form CEI/SEI layers in E-102, E-104,and E-106, which not only depends on the electrolytecomponents near the electrode surface but it is also a ﬀected
+by the ion coordination structure and di ﬀusion kinetics. It is
+natural to expect the variation of the LiF ratio in the CEI/SEI
+with di ﬀerent electrolyte compositions. E-104 has the highest
+proportion of SSIP and CIP and the fastest di ﬀusion via carrier
+diﬀusion. Therefore, the electrolyte decomposition at the
+electrode surface mainly comes from the SSIP and CIP speciesthat contain some BTFE. Hence, the composition of the CEI/SEI in E-104 and E-101 are similar, as is their performancewith E-104 having higher speci ﬁc capacity and rate perform-
+ance.
+The electrochemical impedance spectra (EIS) ( Figure S10 )
+of Si-Gr ||NMC532 cells were measured and further analyzed
+by distribution of relaxation time (DRT) analysis ( Figure 6 )t o
+corroborate the ion di ﬀusion kinetics. The numbers (1, 10, 20,
+and 50) marked in the left upper corner of each panel indicatesthe cycle number when the EIS were measured. As shown inFigure S10 , the cell impedance after the 1st cycle in the order
+from highest to lowest is E-101 > E-102 > E-baseline > E-104
+> E-106. After 50 cycles, the impedance from highest to lowestis E-baseline > E-101 > E-106 > E-102 > E-104. Therefore, weconclude that the electrolyte E-104 has a very low initialimpedance value and the lowest impedance increase, which isconsistent with the battery performance shown in Figure 1 .
+DRT analysis can e ﬀectively unveil the details of electro-
+chemical processes (i.e., new SEI/CEI and charge transfer atthe evolving interface) that the EIS spectra are unable to revealeasily. DRT spectra were calculated from the obtained
+impedance spectra to make a clear separation of electro-
+chemical processes with di
+ﬀerent time constants. As shown in
+Figure 6 , four distinct peaks are observed in the frequency
+range of 104to 0.1 Hz (e.g., the relaxation time range of 10−4
+to 10 s), which can be ascribed to Li-ion migration ( RSEI)i n
+two di ﬀerent SEIs (ca. 104−103Hz) and corresponding charge
+transfer processes of Rct(ca. 102−0.1 Hz). DRT analysis of the
+Si-Gr ||NMC532 full cells using the baseline electrolyte showeda substantial increase in the second peak of Rctand a higher Rct
+compared to that obtained in LHCEs. DRT analysis of the full
+cell using E-104 showed a clear decrease in the ﬁrstRctas well
+as smaller Rctand RSEIcompared to E-101 and E-102. It
+suggests that the di ﬀusion kinetics of Li ions in the E-104/
+electrode interphase increases as the amount of BTFEincreases. However, the full cell using E-106 exhibited anincrease in both peaks of R
+SEIandRctcompared to E-104 at the
+50th cycle, which means that the transport of Li ions becomesslower when the molar ratio of BTFE to solvent decreases to 3.This indicates that E-104 can protect both the cathode andanode. This is consistent with the remarkable improvement ofcycling performance and suppression of structure swelling ofthe Si anodes in Figures 1 and3.
+■CONCLUSION
+In this work, LIFSI-EC/EMC-FEC-BTFE-based LHCEs have
+been developed, and the formulation has been optimized forSi-based anodes. An LHCE with a controlled overall saltconcentration of 1.8 M and a molar ratio of 1:2 betweencarbonate solvents and ﬂuorinated diluents enables very good
+battery performance in terms of speci ﬁc capacity, cycle life, and
+electrode swelling. The LHCE has the highest proportion ofSSIPs and CIPs and the fastest ion di ﬀusion. The Li-ion
+coordination structure and di ﬀusion kinetics are closely related
+to the CEI and SEI quality and hence battery performance.Our work reveals a fundamental understanding on tuning theelectrolyte composition of LHCE systems and electrode-electrolyte interphases. It also provides guidance for futureelectrolyte design.
+■EXPERIMENTAL SECTION
+Preparation of Electrolytes and Electrodes. Battery grade
+LiPF 6, EC, EMC, and FEC were purchased from BASF. LiFSI of
+battery grade was obtained from Nippon Shokubai and dried
+overnight at 120 °C before use. BTFE (99%) was ordered from
+SynQuest Laboratories and dried with molecular sieves. The Si-Gr
+composite anode was provided by the CAMP facility. It was
+composed of 15 wt % nanosilicon (Paraclete Energy), 73% graphite
+(Hitachi MagE3) as an active material, 2 wt % C45 carbon (Timcal)
+as a conducting agent, and 10 wt % LiPAA (H2O solution, LiOH
+titrated) as a binder. The electrode disks with a diameter of 15 mm
+and an average mass loading of 3.0 mg cm−2were prepared and
+vacuum dried at 150 °C overnight. The cathode consisted of 90 wt %
+NMC532 (Toda), 5 wt % C45 carbon (Timcal), and a 5 wt % 5130
+polyvinylidene di ﬂuoride (PVDF, Solvay) binder provided by the
+CAMP facility. The electrodes with a diameter of 14 mm and a mass
+loading of 11.4 mg cm−2were punched and vacuum dried at 120 °C
+for 12 h. The LHCEs were prepared by the introduction of a dilutesolvent (e.g., BTFE) to HCE (6 M LiFSI in EC/EMC, 5 wt % FEC,
+named as E-101 in this work). The LHCEs with EC-EMC/BTFE
+molar ratios of 1:1 (denoted as E-102), 1:2 (denoted as E-104), and1:3 (denoted as E-106) have LiFSI concentrations ranging from 2.9 to
+1.2 M. The conventional electrolyte of 1.2 M LiPF
+6in EC/EMC (3:7
+by wt) with 10 wt % FEC, denoted as E-baseline, is also evaluated for
+comparison.
+Electrochemical Tests. Electrochemical tests were performed
+using CR2032-type coin cells on Land BT2000 battery testers at 30
+°C in environmental chambers. The electrolyte amount is controlled
+at 40 μL for all coin cell full cells. A ﬂooded electrolyte was used in
+half cell tests. Al-clad stainless-steel cans (purchased from MTI) with
+an additional Al foil disk (19 mm in diameter) were used to avoid the
+corrosion of stainless steel by LiFSI-based electrolytes when the cells
+were charged over 4.0 V. A polyethylene (PE) separator was used for
+the conventional carbonate electrolyte and LHCEs, while a Celgard3501 separator with big pores was used for the HCE for goodChemistry of Materials pubs.acs.org/cm Article
+https://dx.doi.org/10.1021/acs.chemmater.0c02954
+Chem. Mater. 2020, 32, 8956 −89648961
+
+wettability. The voltage window for full cell tests is 3.0 −4.1 V. The
+full cells were cycled at 0.05C for 3 cycles and then cycled at 0.33C(1C = 180 mA h/g). Electrochemical impedance spectroscopy (EIS)
+measurements were performed on a 1255B Solartron frequency
+response analyzer and a 1287 electrochemical workstation in thefrequency range from 100 kHz to 1 mHz. The perturbation amplitude
+is±5 mV. The DRT method was used to further analyze EIS data to
+separate information of the charge transfer and SEI. The DRT value
+from EIS data is a mathematically ill-posed problem. DRT data were
+interoperated by MatlabR2017a with a toolbox of DRTTOOLSdeveloped by Professor Francesco Ciucci ’s group.
+39DRTTOOLS is
+free to use and available under the GNU license from the website of
+https://sites.google.com/site/drttools/ .
+Characterization. The17O liquid-state NMR spectra of the
+solvents and electrolytes were collected using a 600 MHz NMR
+spectrometer (Agilent, USA) with a 5 mm HX probe (Doty Scienti ﬁc,
+USA) tuned to 81.27 MHz. All other NMR experiments including
+pulsed- ﬁeld gradient nuclear magnetic resonance (PFG-NMR) were
+performed with a 500 MHz NMR spectrometer (Agilent, USA) with a
+5 mm dual-broadband probe. The di ﬀusion coe ﬃcients of Li+, FSI−,
+and EC and EMC were measured using7Li,19F, and1H PFG-NMR,
+respectively, using a vendor-supplied PFG sequence (Dbppste in
+VNMRJ, Agilent, USA). The details for the PFG-NMR measurements
+can be found from previous reports.40The ionic conductivity was
+evaluated using a BioLogic MCS 10 system with cells, which is made
+of two parallel Pt electrodes. The electrolyte viscosity was measuredon a Brook ﬁeld DVII+ Pro viscometer, which was equipped with a
+circulating bath for temperature control. The cell constants were
+measured using standard solutions from Oakton. Morphologies of theSi anodes were performed on a Helios focused ion beam SEM at 5.0
+kV. The cross sections were obtained by cutting the electrodes with a
+razor blade. XPS analysis of the electrodes was performed on a
+Physical Electronic Quantera scanning X-ray microprobe with a
+focused monochromatic Al K αX-ray source. For the measurements of
+XPS and SEM, the cycled electrodes were washed with a pure
+dimethyl carbonate (DMC) solvent overnight to remove the
+remaining electrolytes and then dried naturally in a glovebox. Theelectrode samples were sealed in an airtight container in the glovebox
+before being transferred for XPS characterization.
+An FEI Helios Dual Beam system was used to prepare the NMC
+lamellar for TEM characterization. The beam is operated at 2 −30 kV.
+A randomly selected NMC secondary particle was coated with a Ptcapping layer of ∼2μm thick. The covered NMC cathode with a
+width of ∼3μm was then lift out and brought to the TEM grid. After
+that, the as-lifted out cubic was thinned to reach an electrontransparency thickness at an operation voltage of 30 kV. For the initial
+surface polish, the ion beam voltage was then reduced to 5 kV. After
+that, by using a 2 kV, the ﬁnal polishing was done to remove the
+surface damaged layers. After the 2 kV polishing, the thickness of
+surface damage was generally reduced to be less than 2 nm. The as-prepared NMC lamellar is ready for TEM measurements by a JEOL
+JEM-ARM200CF. For the STEM imaging, the convergence angle was
+set to be 20.6 mrad, and the signals were collected within the rangefrom 90 to 370 mrad for HAADF.
+Theoretical Calculation. All-atom MD simulations were carried
+out by GROMACS.
+41These systems were ﬁrst pre-equilibrated at 298
+K and 1 atm for 10 ns in an NPT ensemble. Then, 100 ns NVT
+simulations were performed at 298 K for data collection. The detailsabout theoretical calculation are described in the Supporting
+Information .
+■ASSOCIATED CONTENT
+*sıSupporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acs.chemmater.0c02954 .
+Results of SEM and NMR analysis, conductivity and
+impedance measurement, and the results of thesimulation ( PDF)■AUTHOR INFORMATION
+Corresponding Authors
+Xiaolin Li −Energy and Environment Directorate, Paci ﬁc
+Northwest National Laboratory, Richland, Washington 99354,United States;
+orcid.org/0000-0002-7728-0157 ;
+Email: Xiaolin.li@pnnl.gov
+Ji-Guang Zhang −Energy and Environment Directorate, Paci ﬁc
+Northwest National Laboratory, Richland, Washington 99354,United States;
+orcid.org/0000-0001-7343-4609 ;
+Email: Jiguang.zhang@pnnl.gov
+Authors
+Haiping Jia −Energy and Environment Directorate, Paci ﬁc
+Northwest National Laboratory, Richland, Washington 99354,United States
+Peiyuan Gao −Physical and Computational Sciences
+Directorate, Paci ﬁc Northwest National Laboratory, Richland,
+Washington 99354, United States
+Lianfeng Zou −Environmental Molecular Sciences Laboratory,
+Paciﬁc Northwest National Laboratory, Richland, Washington
+99354, United States
+Kee Sung Han −Environmental Molecular Sciences Laboratory,
+Paciﬁc Northwest National Laboratory, Richland, Washington
+99354, United States;
+orcid.org/0000-0002-3535-1818
+Mark H. Engelhard −Environmental Molecular Sciences
+Laboratory, Paci ﬁc Northwest National Laboratory, Richland,
+Washington 99354, United States; orcid.org/0000-0002-
+5543-0812
+Yang He −Environmental Molecular Sciences Laboratory, Paci ﬁc
+Northwest National Laboratory, Richland, Washington 99354,
+United States
+Xin Zhang −Physical and Computational Sciences Directorate,
+Paciﬁc Northwest National Laboratory, Richland, Washington
+99354, United States; orcid.org/0000-0003-2000-858X
+Wengao Zhao −Energy and Environment Directorate, Paci ﬁc
+Northwest National Laboratory, Richland, Washington 99354,United States
+Ran Yi −Energy and Environment Directorate, Paci ﬁc Northwest
+National Laboratory, Richland, Washington 99354, UnitedStates
+Hui Wang −Energy and Environment Directorate, Paci ﬁc
+Northwest National Laboratory, Richland, Washington 99354,United States
+Chongmin Wang −Environmental Molecular Sciences
+Laboratory, Paci ﬁc Northwest National Laboratory, Richland,
+Washington 99354, United States;
+orcid.org/0000-0003-
+3327-0958
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acs.chemmater.0c02954
+Author Contributions
+J.-G.Z. and X.L. proposed the research study. H.J. designed theexperiments. H.J. performed the electrochemical measure-ments with the help of R.Y. P.G. performed moleculardynamics simulations. L.Z. and C.W. carried out the STEMmeasurement. M.H.E. performed XPS measurements. X.Z.carried out the SEM measurement. K.S.H. conducted theNMR measurements. H.W. helped analyze the EIS data. X.L.participated in data analysis. H.J., X.L., and J.-G.Z. preparedthe manuscript with contributions from all other authors.
+Notes
+The authors declare no competing ﬁnancial interest.Chemistry of Materials pubs.acs.org/cm Article
+https://dx.doi.org/10.1021/acs.chemmater.0c02954
+Chem. Mater. 2020, 32, 8956 −89648962
+
+■ACKNOWLEDGMENTS
+This work was supported by the Vehicle Technologies
+Program, O ﬃce of Energy E ﬃciency and Renewable Energy,
+US Department of Energy. The microscopic measurements,XPS analysis, and NMR characterizations were conducted inthe William R. Wiley Environmental Molecular Sciences
+Laboratory (EMSL), a national scienti ﬁc user facility located
+at PNNL, which is sponsored by the DOE O ﬃce of Biological
+and Environmental Research (BER).
+■REFERENCES
+(1) Scrosati, B.; Hassoun, J.; Sun, Y. K. Lithium-ion batteries. A look
+into the future. Energy Environ. Sci. 2011 ,4, 3287−3295.
+(2) Schmuch, R.; Wagner, R.; Ho ̈rpel, G.; Placke, T.; Winter, M.
+Performance and cost of materials for lithium-based rechargeable
+automotive batteries. Nat. Energy 2018 ,3, 267−278.
+(3) Andre, D.; Kim, S.-J.; Lamp, P.; Lux, S. F.; Maglia, F.; Paschos,
+O.; Stiaszny, B. Future genera tions of cathode materials: an
+automotive industry perspective. J. Mater. Chem. A 2015 ,3, 6709−
+6732.
+(4) Obrovac, M. N.; Christensen, L. Structural changes in silicon
+anodes during lithium insertion/extraction. Electrochem. Solid State
+Lett. 2004 ,7, A93−A96.
+(5) Kasavajjula, U.; Wang, C.; Appleby, A. J. Nano- and bulk-silicon-
+based insertion anodes for lithium-ion secondary cells. J. Power Sources
+2007 ,163, 1003−1039.
+(6) Li, X.; Gu, M.; Hu, S.; Kennard, R.; Yan, P.; Chen, X.; Wang, C.;
+Sailor, M. J.; Zhang, J.-G.; Liu, J. Mesoporous silicon sponge as ananti-pulverization structure for high-performance lithium-ion batteryanodes. Nat. Commun. 2014 ,5,7 .
+(7) Chen, X.; Li, X.; Mei, D.; Feng, J.; Hu, M. Y.; Hu, J.; Engelhard,
+M.; Zheng, J.; Xu, W.; Xiao, J.; Liu, J.; Zhang, J.-G. ReductionMechanism of Fluoroethylene Carbonate for Stable Solid −Electrolyte
+Interphase Film on Silicon Anode. ChemSusChem 2014 ,7, 549−554.
+(8) Kim, H.; Seo, M.; Park, M. H.; Cho, J. A Critical Size of Silicon
+Nano-Anodes for Lithium Rechargeable Batteries. Angew. Chem., Int.
+Ed.2010 ,49, 2146−2149.
+(9) Chan, C. K.; Peng, H.; Liu, G.; McIlwrath, K.; Zhang, X. F.;
+Huggins, R. A.; Cui, Y. High-performance lithium battery anodesusing silicon nanowires. Nat. Nanotechnol. 2008 ,3,3 1−35.
+(10) Magasinski, A.; Dixon, P.; Hertzberg, B.; Kvit, A.; Ayala, J.;
+Yushin, G. High-performance lithium-ion anodes using a hierarchicalbottom-up approach. Nat. Mater. 2010 ,9, 461−461.
+(11) Liu, N.; Lu, Z.; Zhao, J.; McDowell, M. T.; Lee, H.-W.; Zhao,
+W.; Cui, Y. A pomegranate-inspired nanoscale design for large-
+volume-change lithium battery anodes.
+Nat. Nanotechnol. 2014 ,9,
+187−192.
+(12) Jia, H.; Li, X.; Song, J.; Zhang, X.; Luo, L.; He, Y.; Li, B.; Cai,
+Y.; Hu, S.; Xiao, X.; Wang, C.; Rosso, K. M.; Yi, R.; Patel, R.; Zhang,J.-G. Hierarchical porous silicon structures with extraordinary
+mechanical strength as high-performance lithium-ion battery anodes.
+Nat. Commun. 2020 ,11, 1474.
+(13) Jia, H.; Gao, P.; Yang, J.; Wang, J.; Nuli, Y.; Yang, Z. Novel
+Three-Dimensional Mesoporous Silicon for High Power Lithium-IonBattery Anode Material. Adv. Energy Mater. 2011 ,1, 1036−1039.
+(14) Choi, S.; Kwon, T. W.; Coskun, A.; Choi, J. W. Highly elastic
+binders integrating polyrotaxanes for silicon microparticle anodes inlithium ion batteries. Science 2017 ,357, 279.
+(15) Kovalenko, I.; Zdyrko, B.; Magasinski, A.; Hertzberg, B.;
+Milicev, Z.; Burtovyy, R.; Luzinov, I.; Yushin, G. A Major Constituent
+of Brown Algae for Use in High-Capacity Li-Ion Batteries. Science
+2011 ,334,7 5−79.
+(16) Liu, G.; Xun, S.; Vukmirovic, N.; Song, X.; Olalde-Velasco, P.;
+Zheng, H.; Battaglia, V. S.; Wang, L.; Yang, W. Polymers withTailored Electronic Structure for High Capacity Lithium BatteryElectrodes. Adv. Mater. 2011 ,23, 4679−4683.(17) Lin, Y.-M.; Klavetter, K. C.; Abel, P. R.; Davy, N. C.; Snider, J.
+L.; Heller, A.; Mullins, C. B. High performance silicon nanoparticle
+anode in fluoroethylene carbonate-based electrolyte for Li-ion
+batteries. Chem. Commun. 2012 ,48, 7268−7270.
+(18) Hou, T.; Yang, G.; Rajput, N. N.; Self, J.; Park, S.-W.; Nanda, J.;
+Persson, K. A. The influence of FEC on the solvation structure and
+reduction reaction of LiPF6/EC electrolytes and its implication for
+solid electrolyte interphase formation. Nano Energy 2019 ,64, 103881.
+(19) Jia, H.; Zou, L.; Gao, P.; Cao, X.; Zhao, W.; He, Y.; Engelhard,
+M. H.; Burton, S. D.; Wang, H.; Ren, X.; Li, Q.; Yi, R.; Zhang, X.;
+Wang, C.; Xu, Z.; Li, X.; Zhang, J.-G.; Xu, W. High-Performance
+Silicon Anodes Enabled By Nonflammable Localized High-Concen-tration Electrolytes. Adv. Energy Mater. 2019 ,9, 1900784.
+(20) Trask, S. E.; Pupek, K. Z.; Gilbert, J. A.; Klett, M.; Polzin, B. J.;
+Jansen, A. N.; Abraham, D. P. Performance of Full Cells Containing
+Carbonate-Based LiFSI Electrolytes and Silicon-Graphite Negative
+Electrodes. J. Electrochem. Soc. 2015 ,163, A345 −A350.
+(21) Nguyen, C. C.; Lucht, B. L. Comparative Study of
+Fluoroethylene Carbonate and Vinylene Carbonate for Silicon
+Anodes in Lithium Ion Batteries. J. Electrochem. Soc. 2014 ,161,
+A1933
+−A1938.
+(22) Philippe, B.; Dedryve ̀re, R.; Gorgoi, M.; Rensmo, H.; Gonbeau,
+D.; Edstro ̈m, K. Improved Performances of Nanosilicon Electrodes
+Using the Salt LiFSI: A Photoelectron Spectroscopy Study. J. Am.
+Chem. Soc. 2013 ,135, 9829−9842.
+(23) Gao, Y.; Yi, R.; Li, Y. C.; Song, J.; Chen, S.; Huang, Q.;
+Mallouk, T. E.; Wang, D. General Method of Manipulating
+Formation, Composition, and Mor phology of Solid-Electrolyte
+Interphases for Stable Li-Alloy Anodes. J. Am. Chem. Soc. 2017 ,
+139, 17359 −17367.
+(24) Jin, Y.; Li, S.; Kushima, A.; Zheng, X.; Sun, Y.; Xie, J.; Sun, J.;
+Xue, W.; Zhou, G.; Wu, J.; Shi, F.; Zhang, R.; Zhu, Z.; So, K.; Cui, Y.;
+Li, J. Self-healing SEI enables full-cell cycling of a silicon-majority
+anode with a coulombic efficiency exceeding 99.9%. Energy Environ.
+Sci.2017 ,10, 580−592.
+(25) Xu, K. Nonaqueous Liquid Electrolytes for Lithium-Based
+Rechargeable Batteries. Chem. Rev. 2004 ,104, 4303−4418.
+(26) Xu, K. Electrolytes and Interphases in Li-Ion Batteries and
+Beyond. Chem. Rev. 2014 ,114, 11503 −11618.
+(27) Xu, C.; Lindgren, F.; Philippe, B.; Gorgoi, M.; Bjo ̈refors, F.;
+Edstro ̈m, K.; Gustafsson, T. Improved Performance of the Silicon
+Anode for Li-Ion Batteries: Understanding the Surface Modification
+Mechanism of Fluoroethylene Carbonate as an Effective Electrolyte
+Additive. Chem. Mater. 2015 ,27, 2591−2599.
+(28) Etacheri, V.; Haik, O.; Goffer, Y.; Roberts, G. A.; Stefan, I. C.;
+Fasching, R.; Aurbach, D. Effect of Fluoroethylene Carbonate (FEC)on the Performance and Surface Chemistry of Si-Nanowire Li-Ion
+Battery Anodes. Langmuir 2012 ,28, 965−976.
+(29) Zhang, X.-Q.; Cheng, X.-B.; Chen, X.; Yan, C.; Zhang, Q.
+Fluoroethylene Carbonate Additives to Render Uniform Li Deposits
+in Lithium Metal Batteries. Adv. Funct. Mater. 2017 ,27, 1605989.
+(30) Chen, S.; Zheng, J.; Mei, D.; Han, K. S.; Engelhard, M. H.;
+Zhao, W.; Xu, W.; Liu, J.; Zhang, J.-G. High-Voltage Lithium-Metal
+Batteries Enabled by Localized High-Concentration Electrolytes. Adv.
+Mater. 2018 ,30
+, 1706102.
+(31) Zheng, J.; Chen, S.; Zhao, W.; Song, J.; Engelhard, M. H.;
+Zhang, J.-G. Extremely Stable Sodium Metal Batteries Enabled by
+Localized High-Concentration Electrolytes. ACS Energy Lett. 2018 ,3,
+315−321.
+(32) Ren, X.; Zou, L.; Cao, X.; Engelhard, M. H.; Liu, W.; Burton, S.
+D.; Lee, H.; Niu, C.; Matthews, B. E.; Zhu, Z.; Wang, C.; Arey, B. W.;
+Xiao, J.; Liu, J.; Zhang, J.-G.; Xu, W. Enabling High-Voltage Lithium-
+Metal Batteries under Practical Conditions. Joule 2019 ,3, 1662 −
+1676.
+(33) Ren, X.; Chen, S.; Lee, H.; Mei, D.; Engelhard, M. H.; Burton,
+S. D.; Zhao, W.; Zheng, J.; Li, Q.; Ding, M. S.; Schroeder, M.;
+Alvarado, J.; Xu, K.; Meng, Y. S.; Liu, J.; Zhang, J.-G.; Xu, W.
+Localized High-Concentration Sulfone Electrolytes for High-Effi-
+ciency Lithium-Metal Batteries. Chem 2018 ,4, 1877−1892.Chemistry of Materials pubs.acs.org/cm Article
+https://dx.doi.org/10.1021/acs.chemmater.0c02954
+Chem. Mater. 2020, 32, 8956 −89648963
+
+(34) Richards, W. D.; Miara, L. J.; Wang, Y.; Kim, J. C.; Ceder, G.
+Interface Stability in Solid-State Batteries. Chem. Mater. 2016 ,28,
+266−273.
+(35) Lee, J. H.; Han, K. S.; Lee, J. S.; Lee, A. S.; Park, S. K.; Hong, S.
+Y.; Lee, J.-C.; Mueller, K. T.; Hong, S. M.; Koo, C. M. Facilitated IonTransport in Smectic Ordered Ionic Liquid Crystals. Adv. Mater.
+2016 ,28, 9301−9307.
+(36) Park, S. K.; Han, K. S.; Lee, J. H.; Murugesan, V.; Lee, S. H.;
+Koo, C. M.; Lee, J. S.; Mueller, K. T. Evolution of Ion −Ion
+Interactions and Structures in Smectic Ionic Liquid Crystals. J. Phys.
+Chem. C 2019 ,123, 20547 −20557.
+(37) Han, K. S.; Chen, J.; Cao, R.; Rajput, N. N.; Murugesan, V.;
+Shi, L.; Pan, H.; Zhang, J.-G.; Liu, J.; Persson, K. A.; Mueller, K. T.Effects of Anion Mobility on Electrochemical Behaviors of Lithium −
+Sulfur Batteries. Chem. Mater. 2017 ,29, 9023−9029.
+(38) Shkrob, I. A.; Wishart, J. F.; Abraham, D. P. What Makes
+Fluoroethylene Carbonate Different? J. Phys. Chem. C 2015 ,119,
+14954−14964.
+(39) Wan, T. H.; Saccoccio, M.; Chen, C.; Ciucci, F. Influence of the
+Discretization Methods on the Distribution of Relaxation Times
+Deconvolution: Implementing Radial Basis Functions with DRTtools.
+Electrochim. Acta 2015 ,184, 483−499.
+(40) Han, K. S.; Rajput, N. N.; Wei, X.; Wang, W.; Hu, J. Z.;
+Persson, K. A.; Mueller, K. T. Diffusional motion of redox centers in
+carbonate electrolytes. J. Chem. Phys. 2014 ,141, 104509.
+(41) Abraham, M. J.; Murtola, T.; Schulz, R.; Pa ́ll, S.; Smith, J. C.;
+Hess, B.; Lindahl, E. GROMACS: High performance molecular
+simulations through multi-level parallelism from laptops to super-computers. SoftwareX 2015 ,1-2,1 9−25.Chemistry of Materials pubs.acs.org/cm Article
+https://dx.doi.org/10.1021/acs.chemmater.0c02954
+Chem. Mater. 2020, 32, 8956 −89648964
+

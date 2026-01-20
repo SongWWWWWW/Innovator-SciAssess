@@ -1,0 +1,879 @@
+ARTICLE
+Received 26 Mar 2015 |Accepted 2 Nov 2015 |Published 2 Dec 2015
+High-efﬁciency polymer solar cells with small
+photon energy loss
+Kazuaki Kawashima1,2,*, Yasunari Tamai3,*, Hideo Ohkita3,4, Itaru Osaka2,4& Kazuo Takimiya1,2
+A crucial issue facing polymer-based solar cells is how to manage the energetics of the
+polymer/fullerene blends to maximize short-circuit current density and open-circuit voltageat the same time and thus the power conversion efﬁciency. Here we demonstrate that the useof a naphthobisoxadiazole-based polymer with a narrow bandgap of 1.52 eV leads to highopen-circuit voltages of approximately 1 V and high-power conversion efﬁciencies of B9% in
+solar cells, resulting in photon energy loss as small as B0.5 eV, which is much smaller than
+that of typical polymer systems (0.7–1.0 eV). This is ascribed to the high external quantumefﬁciency for the systems with a very small energy offset for charge separation. Theseunconventional features of the present polymer system will inspire the ﬁeld of polymer-basedsolar cells towards further improvement of power conversion efﬁciencies with both highshort-circuit current density and open-circuit voltage.DOI: 10.1038/ncomms10085 OPEN
+1Department of Applied Chemistry, Graduate School of Engineering, Hiroshima University, 1-4-1 Kagamiyama, Higashi-Hiroshima, Hiroshima 739-852 7,
+Japan.2RIKEN Center for Emergent Matter Science (CEMS), 2-1 Hirosawa, Wako, Saitama 351-0198, Japan.3Department of Polymer Chemistry, Graduate
+School of Engineering, Kyoto University, Katsura, Kyoto 615-8510, Japan.4Precursory Research for Embryonic Science and T echnology (PRESTO), Japan
+Science and Technology Agency, T okyo 102-0075, Japan. * These authors contributed equally to this work. Correspondence and requests for materials s hould
+be addressed to H.O. (email: ohkita@photo.polym.kyoto-u.ac.jp) or to I.O. (email: itaru.osaka@riken.jp) or to K.T. (email: takimiya@riken.jp).
+NATURE COMMUNICATIONS | 6:10085 | DOI: 10.1038/ncomms10085 | www.nature.com/naturecommunications 1
+Polymer-based bulk-heterojunction solar cells (PSCs) that
+use semiconducting polymers and fullerene derivatives as
+p-type (hole-transport or electron donor) and n-type
+(electron-transport or electron acceptor) materials, respectively,
+are an emerging renewable energy technology that enables low-
+cost and low-environmental impact production and yields light-
+weight and ﬂexible devices1–3. Drastic improvements of the power
+conversion efﬁciency (PCE) made in the last decade4–9have
+resulted in PCEs surpassing 10% even in single-junction cells10,11.
+This has been achieved mainly by the development of new
+semiconducting polymers having donor–acceptor (D–A)
+backbones where electron-rich (donor; D) and electron-deﬁcient
+(acceptor; A) units are combined, owing to their narrow optical
+bandgap12,13. Such polymers also offer great potentials in p-type
+polymer/n-type polymer (all-polymer) solar cells, which are
+recently resulted in PCEs more than 5% (refs 14–16).
+To improve PCEs further, it is necessary to realize a high short-
+circuit current ( JSC) and a high open-circuit voltage ( VOC) at the
+same time. However, it is a well-known fact that there is a trade-
+off between those two parameters and thus, minimizing the trade-
+off is one of the most crucial issues. A key to resolving the issue in
+PSCs is to reduce the relatively large photon energy loss ( Eloss),
+which is deﬁned by Eg/C0eVOC, where Egis the optical bandgap of
+the semiconducting polymer evaluated from the absorption
+edge17–21. The Elossin recently reported high-efﬁciency PSCs is
+typically 0.7–1.0 eV (ref. 18), which is larger than those in
+inorganic solar cells and perovskite solar cells, which are around
+0.4–0.5 eV (refs 19,20). Very recently, some particular polymers
+were reported to have small Elossin PSCs when used in
+combination with [6,6]-phenyl-C 61-butyric acid methyl ester
+(PC 61BM) or [6,6]-phenyl-C 71-butyric acid methyl ester
+(PC 71BM). Bazan and co-workers demonstrated that the use of
+a pyridylthiadiazole-based polymer reduced Elossin the PSC to ca.
+0.6 eV, which leads to a relatively high VOCof 0.86 V even though
+the polymer has a narrow Egof 1.47 eV (ref. 18). Shortly
+thereafter Janssen and co-workers showed that the use of
+thiazole-linked diketopyrrolopyrrole (DPP-2Tz) polymers,
+having a Egof around 1.44–1.53 eV, reduced the Elossbelow0.55 eV, resulting in a high VOCgreater than 0.92 V (ref. 21).
+Although PSCs based on those polymers could potentially afford
+both high JSCandVOC, the JSCwas in fact relatively low and PCEs
+were limited to 5–6% because of the trade-off.
+The trade-off between JSCand VOCis also strongly related to
+the match of the molecular orbital energy levels between the
+polymer and fullerene. Given the fundamental working mechan-
+ism of PSCs, the realization of both high JSCand VOCrequires
+that the polymer must have both a narrower Egand a deeper
+highest occupied molecular orbital (HOMO) energy level22.
+However, this inevitably results in a deeper lowest unoccupied
+molecular orbital (LUMO) energy level, diminishing the energy
+offset of the LUMOs between the polymer and fullerene ( DEL),
+which is considered as a driving force for the photoinduced
+charge separation. This eventually causes a loss of the driving
+force, in turn being detrimental to the PCE improvement. In this
+regard, synthetic chemists face a formidable challenge: to create
+new semiconducting polymers to manage the energetics between
+polymers and fullerenes and thus to minimize the trade-off.
+Recently, we have reported23,24that a D–A narrow bandgap
+polymer (PNTz4T, Eg¼1.56 eV) based on quaterthiophene and
+naphtho[1,2-c:5,6-c0]bis[1,2,5]thiadiazole (NTz) as the D and A
+units, respectively, showed as high as 10.1% PCE with a high JSC
+of 19.4 mA cm/C02(ref. 25). On the other hand, VOCwas limited to
+0.71–0.74 V because of the moderately deep HOMO energy
+level of –5.14 eV. As a result, Eloss in this system was
+0.82–0.85 eV, which is typical of the semiconducting polymers.
+Naphtho[1,2-c:5,6-c0]bis[1,2,5]oxadiazole (NOz, ref. 24), which is
+a new fused heterocycle as an oxygen analogue of NTz and was
+also independently developed by Zhang et al.26, can deepen both
+the HOMO and LUMO energy levels compared with NTz while
+maintaining the Eg, most likely as a result of the stronger electron
+negativity of oxygen than sulfur.
+Here we highlight that the use of a D–A copolymer of
+quaterthiophene and NOz (PNOz4T, Fig. 1a)24, with a narrow Eg
+(1.52 eV) similar to that of PNTz4T and deeper HOMO and
+LUMO energy levels, affords high PCEs of up to 8.9% along with
+a remarkably high VOCofB1 V in inverted PSCs combined with
+PNTz4T
+PNOz4TPNTz4T
+PNOz4T
+400 500 600 700 800
+–3.46
+–5.14
+–5.48
+ca. –5.8–3.65–3.77ΔEL = 0.12
+LUMO
+HOMO900–2–1.5Current (a.u.)
+–1–0.500.511.5
+Wavelength (nm)
+E (eV)Potential (V vs Fc/Fc+)Absorbance (a.u.)PC61BM
+PC71BM
+PNTz4T
+PNOz4TPC61BM
+or
+PC71BMNSN
+N
+SNSSS
+SC12H25
+C12H25
+C12H25
+C12H25C10H21
+C10H21
+C10H21
+C10H21n
+PNTz4T
+NON
+N
+ONSSS
+S n
+PNOz4T
+Figure 1 | Structures and properties of the polymers. (a) Chemical structures of PNTz4T and PNOz4T. ( b) Ultraviolet–visible absorption spectra of PNTz4T
+and PNOz4T in the thin ﬁlm spin-coated from chlorobenzene solution. ( c) Cyclic voltammograms of PNTz4T, PNOz4T (in the thin ﬁlm), PC 61BM and PC 71BM
+(in the solution). ( d) Energy diagrams of PNTz4T, PNOz4T, PC 61BM and PC 71BM, where the values were estimated by cyclic voltammetry. a.u., arbitrary unit.ARTICLE NATURE COMMUNICATIONS | DOI: 10.1038/ncomms10085
+2 NATURE COMMUNICATIONS | 6:10085 | DOI: 10.1038/ncomms10085 | www.nature.com/naturecommunications
+PCBM (PC 61BM or PC 71BM). Most importantly, the Elossin this
+system is 0.52–0.56 eV, which is among the smallest values for
+PSCs and approaches the value for inorganic solar cells. We also
+note that, interestingly, the PNOz4T/PCBM system achieves suchhigh PCEs despite the fact that DE
+LisB0.1 eV, which is smaller
+than the empirical threshold of 0.3 eV. Furthermore, we ﬁnd that
+through the spectroscopic studies, the small DELwill not be a
+limiting factor in the charge separation process, and there may be
+still room for improving the PCE in this system. These results
+open doors for the solution of the trade-off issue and for the
+realization of PCEs exceeding 15%.
+Results
+Properties and energetics of the materials and the blend .
+PNOz4T was synthesized by polymerizing dibrominated dithie-
+nyl-NOz with long branched alkyl groups (2-decyltetradecyl) and
+distannylated bithiophene via the Stille coupling reaction
+(Supplementary Fig. 1 and Note 1)24. PNOz4T was soluble
+in hot chlorinated benzenes, such as chlorobenzene and
+o-dichlorobenzene. The number-average ( Mn) and weight-average
+(Mw) molecular weights evaluated by gel permeation
+chromatography at 140 /C176C were 57.2 and 417 kDa, respectively,
+and the polydispersity index (PDI) was 7.3 (Supplementary
+Fig. 2). The large PDI is likely due to the strong aggregation
+nature of the polymer. The absorption spectra of PNTz4T and
+PNOz4T in the thin ﬁlm are shown in Fig. 1b. PNOz4T provided
+a slightly red-shifted spectrum compared with PNTz4T. The
+absorption maximum ( lmax) was observed at 749 nm, and the
+absorption edge ( ledge) was determined to be 815 nm. Both were
+20–30 nm longer than those of PNTz4T ( lmax¼721 nm,
+ledge¼793 nm). Egof PNOz4T was calculated to be 1.52 eV
+from ledge, and was slightly smaller than that of PNTz4T
+(1.56 eV).
+Figure 1c depicts the cyclic voltammograms of PNTz4T,
+PNOz4T, PC 61BM and PC 71BM. The HOMO and LUMO energy
+levels ( EHand EL) were determined using the redox onset
+potential (vs Fc/Fcþ) of cyclic voltammograms, which were
+measured for ﬁve times for each material. EHandELof PNOz4T
+were estimated to be /C05.48 (±0.007) eV and /C03.65 (±0.014)
+eV, which were 0.34 eV and 0.19 eV deeper than those of PNTz4T
+(EH¼–5.14 (±0.022) eV, EL¼–3.46 (±0.022) eV). The results
+indicate the strong electron deﬁciency of PNOz4T, which is
+consistent with the computation (Supplementary Fig. 3). EHso f
+PC61BM and PC 71BM were –5.85 ( ±0.019) eV and –5.77
+(±0.016) eV, respectively. ELof –3.77 eV was obtained for both
+PC61BM and PC 71BM (s.d. were ±0.015 and ±0.024, respec-
+tively). The values for PCBMs agree well with the reported
+values27. Figure 1d displays the energy diagrams of PNTz4T,
+PNOz4T and PCBM blend system using EHs and ELs. It is noted
+that whereas DELfor PNTz4T (between PCBMs) is 0.31 eV, that
+for PNOz4T is 0.12 eV, which is much smaller than the widely
+referenced empirical threshold value of 0.3 eV (ref. 28). This
+indicates that the driving force of the photoinduced charge
+separation is reduced in the PNOz4T system compared with the
+PNTz4T system. Note that, however, the estimation of the
+energetics based on EHandELevaluated by the measurements on
+the isolated polymer and PCBMs is considered to neglect the
+inﬂuence of exciton binding energy and other interfacial
+effects29,30. Alternatively, the energy offset can be estimated by
+the difference of the excited state energy of the polymer and the
+charge transfer (CT) state energy ( ECT) of the polymer/PCBM
+blend17,31. Thus, we attempted to determine ECTof the blend
+ﬁlms by means of the electroluminescence measurement.
+However, for the PNOz4T/PC 71BM system, the emission
+band of the pure PNOz4T and the CT emission band of thePNOz4T/PC 71BM blend system measured by the electro-
+luminescence cannot be distinguished (Supplementary Fig. 4),
+and thus ECTcannot be evaluated. This suggests that the excited
+state of the polymer and the CT state of the blend areenergetically very close, and thereby the energy offset is very
+small32. This is consistent with the small DELfor the PNOz4T/
+PC71BM blend system measured by cyclic voltammetry. This will
+be further examined later in this paper.
+Solar cell properties . The solar cells were fabricated using an
+inverted architecture, indium–tin-oxide (ITO)/ZnO/PNOz4T:
+PCBM/MoO x/Ag, where the active layer was spin-coated from
+the blend solution in chlorobenzene, and the optimal active layer
+thickness was around 200 nm. Figure 2a,b depict the current
+density ( J)–voltage ( V) curves and the external quantum efﬁ-
+ciency (EQE) spectra of the cells, respectively, and Table 1
+summarizes the photovoltaic parameters. Although the driving
+force of photoinduced charge separation, DEL, is smaller than the
+empirical threshold, the PNOz4T cells exhibited fairly high PCEs.
+In the cells with the PNOz4T to PC 61BM weight (p/n) ratio of 1:1,
+a signiﬁcantly high VOCof 1.0 V was obtained ( JSC¼9.6 mA cm–2,
+FF¼0.59, PCE ¼5.6%). It should be mentioned that the VOCof
+1.0 V is difﬁcult to be achieved even with middle-to-wide band-
+gap polymers (Fig. 2c). With the increase of the PC 61BM ratio
+to 1:1.5–1:3, although VOCwas slightly decreased, a marked
+increase in JSCwas observed and PCE was as high as 8.8%
+(JSC¼14.6 mA cm–2,VOC¼0.97 V, FF ¼0.62) at the p/n ratio of
+1:3. The difference in PCE between the p/n ratios of 1:2 and 1:3
+was marginal. The maximum PCE in the PNOz4T cell was
+8.9% ( JSC¼14.5 mA cm–2,VOC¼0.96 V, FF ¼0.64), which was
+obtained when PC 71BM was used at the p/n ratio of 1:2. J–V
+curves of the PNOz4T/PC 71BM cells and the corresponding
+photovolataic parameters are summarized in Supplementary
+Fig. 5 and Table 1, respectively. The observed VOCso f
+0.96–1.0 V are higher by more than 0.2 V than those observed for
+the PNTz4T cells ( VOC¼0.71–0.74 V) (ref. 25), consistent with
+the difference in the HOMO energy level.
+Importantly, as Egof PNOz4T was 1.52 eV and VOCs of the
+PNOz4T-based cells were 0.96–1.0 V, Elosss of the PNOz4T/
+PCBM system were found to be 0.52–0.56 eV, which are
+signiﬁcantly reduced from that of the PNTz4T/PCBM system
+(0.82–0.85 eV) (refs 23,25) and are even smaller than 0.6 eV that
+has been referenced as the empirical limit for PSCs17. Figure 2c
+depicts the plots of eVOCagainst Egfor the PNTz4T and PNOz4T
+systems in comparison with various solar cell systems such as
+inorganic, perovskite, dye-sensitized (DSSC), small molecule-
+based organic and PSC solar cells, in which the lines of Eloss
+estimated by the Shockley–Queisser theory33and the empirically
+estimated limit (0.6 eV) are drawn. Egfor all the small molecular
+and polymer materials plotted here are deﬁned as the value at the
+onset of ﬁlm absorption (Supplementary Note 2). Figure 2d
+shows the plots of PCE against Elossfor the PNTz4T and PNOz4T
+systems along with other organic systems plotted in Fig. 2c. These
+plots were produced referring to the literatures by Bazan18and
+Janssen21, and the corresponding data are summarized in
+Supplementary Table 2. The red squares of a–e indicate the
+polymer systems with Elossr0.6 eV (refs 18,21,34,35). It is clear
+that the Elossof the PNOz4T system are among the lowest values
+reported so far for PSCs18,21, while the typical values for organic
+systems are 0.7–1.0 eV (Fig. 2c). It is noted that the Elossof the
+PNOz4T system approach the values for inorganic or perovskite
+solar cells, 0.4–0.5 eV (refs 19,20). More importantly, PCEs of the
+PNOz4T system are in fact the highest values among the organic
+systems having Elossr0.6 eV (Fig. 2d). Such small Eloss, as well as
+the fact that the high VOCare achievable even with the narrow EgNATURE COMMUNICATIONS | DOI: 10.1038/ncomms10085 ARTICLE
+NATURE COMMUNICATIONS | 6:10085 | DOI: 10.1038/ncomms10085 | www.nature.com/naturecommunications 3
+of 1.52 eV, observed in PNOz4T cells are attributed to the very
+smallDELof 0.12 eV.
+It has been known that the study of temperature-dependent
+VOCallows us to evaluate the effective bandgap ( Egeff) of the blend
+system that is a good measure of ECT(refs 36–38). Thus, by
+evaluating Egeff, the energy offset between the polymer excited
+state and the CT state, can be estimated. We measured the J–V
+characteristics of a PNOz4T/PC 71BM (1:2) cell in comparison
+with a PNTz4T/PC 71BM (1:2) cell by varying the temperature
+from 294 to 173 K (Supplementary Fig. 6). Figure 3 shows the
+plots of eVOCagainst temperature for both cells. Note that the
+VOCvalues were corrected by considering the temperature
+dependence in JSC. The data were ﬁtted by linear relation, and
+Egeffwas determined to be 1.38 and 1.07 eV for the PNOz4T and
+PNTz4T systems, respectively, from the intersection at 0 K. For
+the energy of the polymer-excited state, we use Egfollowing the
+previous studies by several groups17,32,39. Thus, the energy offset
+deﬁned as Eg/C0ECT(Egeff) is 0.14 eV for the PNOz4T system andTable 1 | Photovoltaic parameters of PNOz4T-based solar cells.
+PCBM p/n ratio Thickness (nm) * JSC(mA cm/C02)wJSCEQE(mA cm/C02)zVOC(V) FF PCE max(PCE ave) (%)y
+PC61BM 1:1 195 9.6 10.0 1.0 0.59 5.6 (5.4 ±0.22)
+1:1.5 185 12.5 12.3 0.99 0.66 8.1 (7.9 ±0.20)
+1:2 190 14.0 14.1 0.98 0.64 8.7 (8.4 ±0.25)
+1:3 210 14.6 14.7 0.97 0.62 8.8 (8.5 ±0.22)
+PC71BM 1:2 225 14.5 14.5 0.96 0.64 8.9 (8.5 ±0.20)
+EQE, external quantum efﬁciency; PCE, power conversion efﬁciency.
+*Thickness of the active layer.
+wShort-circuit current density observed from the J–Vmeasurement.
+zShort-circuit current density calculated from the EQE spectra.
+yPCE max: maximum power conversion efﬁciency, PCE ave: average power conversion efﬁciency with standard deviation from more than 20 devices.
+5 100
+80EQE (%)60
+40
+20
+0
+12
+10
+8PCE (%)6
+cc
+bb
+dd
+a
+ae e
+4
+2
+0
+0.4 0.6 0.8 1 1.2Organic (small molecule)
+Organic (polymer)
+PNTz4T
+PNOz4TOrganic (small molecule)DSSCPerovskiteInorganic
+Organic (polymer)
+PNTz4T
+PNOz4T
+1.4
+Eloss (eV)Eloss = 0.8 eV Eloss = 0.6 eV Eloss = 0.4 eV SQ limit
+Eg (eV)0.40.60.811.21.4eVoc (eV)
+2 1.8 1.6 1.4 1.2 1300 400 500 600 700 800 900
+Wavelength (nm)PC61BM 1:1
+PC61BM 1:1.5
+PC61BM 1:2
+PC61BM 1:3
+PC71BM 1:2PC61BM 1:1
+PC61BM 1:1.5
+PC61BM 1:2
+PC61BM 1:3
+PC71BM 1:20
+–5
+–10
+–15Current density (mA cm–2)
+–20
+–0.2 0 0.2 0.4 0.6 0.8 1 1.2
+Voltage (V)
+Figure 2 | Photovoltaic performance of the PNOz4T-based cells. (a)J–Vcurves of PNOz4T/PC 61BM cells with different polymer to PC 61BM weight (p/n)
+ratios and a PNOz4T/PC 71BM cell with a p/n ratio of 1:2. ( b) EQE spectra of PNOz4T/PC 61BM cells with different polymer to PC 61BM weight (p/n) ratios
+and a PNOz4T/PC 71BM cell with a p/n ratio of 1:2. ( c) Plots of eVOCagainst Eg, which is determined from the absorption onset, for various solar cell
+systems. The grey line and green dotted line show Elosscalculated from the Shockley–Queisser (SQ) theory and Eloss¼0.4, 0.6, and 0.8 eV. ( d) Plots of PCE
+against Eloss(¼Eg/C0eVOC) for organic solar cells (small molecules and polymers (PSCs)) extracted from c. (see Supplementary Table 2 for the detail of
+candd) The red open squares a–eindicate the polymer systems with Elossr0.6 eV.
+1.6
+1.4
+1.2PNOz4T/PC71BM
+PNTz4T/PC71BM
+1
+0.8
+0.6
+0 50 100 150 200 250 300
+Temperature (K)eVoc (eV)
+Figure 3 | Temperature dependent eVOCfor a PNOz4T/PC 71BM cell and a
+PNTz4T/PC 71BM cell. The p/n ratio is 1:2 for both cells.ARTICLE NATURE COMMUNICATIONS | DOI: 10.1038/ncomms10085
+4 NATURE COMMUNICATIONS | 6:10085 | DOI: 10.1038/ncomms10085 | www.nature.com/naturecommunications
+0.49 eV for the PNTz4T system. Note that since Egeffis determined
+at 0 K, ECTat room temperature is typically larger by 0.1–0.2 eV
+than Egeff(refs 36,37) and thus the actual Eg/C0ECTis presumed to
+be negligibly small ( B0 eV) for the PNOz4T system. This is
+consistent with our observation that the electroluminescence of
+the PNOz4T/PC 71BM blend system is almost the same as that
+of the PNOz4T neat ﬁlm as mentioned before. By considering
+the small DEL¼0.12 eV estimated by electrochemistry and the
+negligibly small Eg/C0ECTB0 eV, we can safely say that
+the driving force for the charge separation is quite small in the
+PNOz4T/PCBM system32,39.
+The PNOz4T cells showed EQEs surpassing 60% at the
+polymer lmaxregion, except for the cells that used PC 61BM with
+the p/n ratio of 1:1. The highest EQE of 66% was obtained when
+PC61BM was used with a p/n ratio of 1:3. These EQE values for
+the PNOz4T cells were lower than those for the PNTz4T cells
+(EQEB75% at lmax), which reﬂects the lower JSCdespite the fact
+that PNOz4T has an absorption range, that is, Eg, similar to that
+for PNTz4T. This issue will be further discussed later in this
+paper. We note here that, however, these EQE values are quite
+high for the polymer/PCBM systems with such a small energy
+offset, that is, DELorEg/C0ECT. For instance, although the system
+of DPP-2Tz polymers/PC 71BM was reported to have a small DEL
+of 0.09–0.21 eV and provide a high VOCof more than 0.9 V, it
+only showed low EQEs of 5–40%, which resulted in a low JSCof
+2.0–8.8 mA cm/C02(ref. 21). Similarly high EQEs with the small
+energy offset were previously reported by Vandewal and
+co-workers, in which isoindigo-based polymers with Eg/C0ECT
+ofB0.0 and 0.1 eV showed internal quantum efﬁciencies of
+B45% (EQE B30%) and 87% (EQE B60%) (ref. 32). However,
+in this case, PCEs were limited to 4.5% ( VOC¼0.91 V) (ref. 40)
+and 6.3% ( VOC¼0.70 V), respectively41. Therefore, to the best of
+our knowledge, in demonstrating high PCEs of B9% with a high
+VOCofB1V ,s m a l l Elossand a small energy offset at the same time,
+PNOz4T is regarded as quite a unique narrow bandgap polymer.
+Charge transport properties . The charge carrier mobility of
+PNOz4T was evaluated for hole-only devices (ITO/PEDOT:
+PSS/PNOz4T:PCBM/MoO x/Ag) by using the space-charge-
+limited current model, where the p/n ratios were 1:3 and 1:2 for
+PC61BM and PC 71BM, respectively (Supplementary Fig. 7a).
+Blend ﬁlms with PC 61BM and PC 71BM exhibited hole mobilities
+of 2.4 /C210–3cm2V/C01s/C01and 1.7 /C210–3cm2V/C01s/C01, respec-
+tively, which are high for semiconducting polymers. To conﬁrm
+the balance of the charge carrier transport between hole and
+electron, we also fabricated electron-only devices using the blend
+ﬁlms (ITO/ZnO/PNOz4T:PCBM/LiF/Al) with the same p/n
+ratios as the hole-only devices (Supplementary Fig. 7b). Electron
+mobility was also of order 10–3cm2V/C01s/C01; it was 2.6 /C210–3
+and 1.5 /C210–3cm2V/C01s/C01for the blend ﬁlms with PC 61BM
+and PC 71BM, respectively. These results indicate that the hole and
+electron transports are well-balanced in the PNOz4T/PCBM
+blend ﬁlms.
+Thin ﬁlm characterization . The ordering structure of PNOz4T
+in the thin ﬁlm blended with PC 71BM (p/n ratio ¼1:2) was
+investigated by grazing incidence wide-angle diffraction (GIXD)
+measurements (Fig. 4)42. The two-dimensional diffraction
+(2D GIXD) image provided diffractions corresponding to the
+lamellar structure, ( h00), and the p–pstacking structure, (010), at
+the small-angle region and the wide-angle region, respectively,
+which are typical of semiconducting polymers (Fig. 4a)43. Both
+the lamellar and the p–pstacking diffractions are present along
+both the qzandqxyaxes, indicative of the coexistence of edge-on
+and face-on orientations where the backbone plane stands andlies ﬂat on the substrate, respectively. The p–pstacking
+distance was determined to be 3.5 Å ( qB1.8 Å/C01) from the
+cross-sectional proﬁles of the 2D GIXD image (Fig. 4b), which is
+narrow for semiconducting polymers. The PNOz4T/PC 61BM thin
+ﬁlm displayed 2D GIXD image similar to that of the PNOz4T/
+PC71BM thin ﬁlm (Supplementary Fig. 8). The GIXD study
+suggests that PNOz4T forms a highly crystalline structure in the
+blend ﬁlm, which, together with the presence of face-on
+crystallites, is in good agreement with the high out-of-plane
+mobility and thus the high photovoltaic performance of PNOz4T.
+Transmission electron microscopy (TEM) and atomic force
+microscopy (AFM) images of PNTz4T/PC 71BM and PNOz4T/
+PC71BM blend ﬁlms with the p/n ratio of 1:2 are shown in Fig. 5.
+The TEM images revealed good phase separation with bicontin-
+uous networks for both polymer systems44. It is noted that the
+PNOz4T/PC 71BM ﬁlm gave relatively large domains compared
+with the PNTz4T/PC 71BM ﬁlm. The domain sizes (ﬁbril widths)
+of the PNTz4T/PC 71BM and PNOz4T/PC 71BM ﬁlms were
+roughly 15–30 and 20–60 nm, respectively. The AFM images in
+the inset revealed a texture with well phase-separated domains.
+Similar to the TEM images, the PNOz4T/PC 71BM ﬁlm gave
+slightly larger domains than the PNTz4T/PC 71BM ﬁlm. This is
+probably because PNOz4T has stronger aggregation property
+than PNTz4T.
+Photoluminescence quenching study . To study the charge gen-
+eration dynamics, we measured the photoluminescence spectra
+using the polymer neat ﬁlm and the PC 71BM blend ﬁlm with the
+p/n ratio of 1:2 for PNTz4T and PNOz4T. Figure 6a,d depict the
+photoluminescence spectra of the PNTz4T and PNOz4T systems,
+respectively. Whereas photoluminescence of PNTz4T was almost
+completely quenched in the blend ﬁlm (quenching efﬁciency
+495%), photoluminescence of PNOz4T was still observed, where
+2.0a
+(010)
+2.01.5
+1.51.0
+1.00.5
+0
+0 0.5
+qxy (Å–1)2.5Out of plane (~ qz)
+In-plane ( qxy)
+1.5 1102103104105Intensity (a.u.)
+2 0.5
+q (Å–1)~qz (Å–1)
+(200)
+(100)PC71BM(010)(200)(100)
+PC71BMb
+Figure 4 | 2D GIXD characterization of the PNOz4T/PC 71BM blend ﬁlm
+spun on the ZnO-coated glass/ITO substrate (1:2 wt ratio). (a) 2D GIXD
+image. ( b) Cross-sectional proﬁles of the 2D GIXD image along the qz(out
+of plane) and qxy(in-plane) axes. a.u., arbitrary unit.
+500 nm
+500 nm 500 nm500 nm
+Figure 5 | TEM images of the polymer/PC 71BM blend ﬁlm (1:2 wt ratio).
+(a) PNTz4T/PC 71BM thin ﬁlm. ( b) PNOz4T/PC 71BM thin ﬁlm. Inset displays
+the AFM images of the corresponding ﬁlms.NATURE COMMUNICATIONS | DOI: 10.1038/ncomms10085 ARTICLE
+NATURE COMMUNICATIONS | 6:10085 | DOI: 10.1038/ncomms10085 | www.nature.com/naturecommunications 5
+the photoluminescence quenching efﬁciency was as low as ca.
+66±7%. This indicates that the excitons generated in PNOz4T
+are not completely dissociated into charge carriers.
+Transient absorption spectroscopy . We also measured the time
+evolution of the transient absorption spectra within the picose-
+conds time range45using the polymer neat ﬁlm and the PC 71BM
+blend ﬁlm with a p/n ratio of 1:2 for PNTz4T and PNOz4T.
+Figure 6b,e depict transient absorption spectra of the PNTz4T
+and PNOz4T blend ﬁlms, respectively, together with those of the
+neat ﬁlms (Supplementary Fig. 9). In transient absorption
+measurements under relatively strong excitation intensities,
+bimolecular deactivation processes such as singlet–singlet
+exciton annihilation and non-geminate charge recombination
+can produce additional (and not essential in this time range under
+the 1 Sun condition) decay channnels and lead to a faster decay.
+To avoid these processes, measurements were carried out under a
+weak excitation intensity whenever possible. Immediately after
+the laser excitation, a transient absorption band was observed at
+around 1,100–1,400 nm for both PNTz4T and PNOz4T (black
+dots), which is ascribed to polymer singlet excitons. This exciton
+band decayed in 1 ns. Instead, a long-lived absorption band
+was observed at around 1,100 nm, which is ascribed to
+polymer polarons. The detailed assignments are described in
+Supplementary Note 3 and Figs 9–13. As shown in Fig. 6c,f, the
+time evolution of each transient species can be extracted from the
+spectral simulation using those absorption spectra. The polaron
+signal was observed even at 0 ps for both the PNTz4T and
+PNOz4T ﬁlms, indicative of the immediate charge generation on
+laser irradiation. In other words, exciton diffusion is negligible for
+such an immediate charge generation. This suggests that there
+exist regions in which the polymers and PC 71BM are well mixed,and/or that polymer crystalline domains are sufﬁciently small for
+excitons to contact the p/n interface46. The large population of
+polarons at 0 ps in the PNTz4T ﬁlm ( ca.0.6) compared with that
+in the PNOz4T ﬁlm ( ca.0.2) suggests that the PNTz4T ﬁlm has a
+larger fraction of mixed regions and/or small domains.
+For both blend ﬁlms, the singlet excitons decayed with the
+same time constant as the rise constant of polaron signals on a
+time scale of tens of picoseconds. This delayed charge generation
+is due to exciton diffusion in the relatively large cystalline
+domains of polymers. The time constant was 5.5 ps for the
+PNTz4T/PC 71BM ﬁlm, which is longer than that for typical high-
+performance D–A polymers47–49. Notably, the time constant was
+as long as 100 ps for the PNOz4T/PC 71BM ﬁlm, suggesting that
+the domain size of the polymer in the PNOz4T/PC 71BM ﬁlm is
+much larger than that in the PNTz4T/PC 71BM ﬁlm. This is
+consistent with the difference observed in the TEM images.
+Furthermore, this time constant is far longer than that reported
+for the regioregular poly(3-hexylthiophene) system, a familiar
+crystalline polymer, of around 10–30 ps46,50. Taking into account
+that the lifetime of the PNOz4T singlet exciton was 230 ps
+measured from the transient absorption decay of the neat ﬁlm,
+the exciton quenching efﬁciency was estimated to be B57%,
+which roughly agrees with the quenching efﬁciency ( B66%)
+obtained in the photoluminescence measurement. These results
+indicate that B1/3 of the generated excitons are deactivated
+before arriving at the polymer/fullerene interface.
+We note differences in charge recombination dynamics
+between PNTz4T and PNOz4T systems. For the PNTz4T/
+PC71BM ﬁlm, the polaron signal decayed after 100 ps, and the
+decay was independent of the excitation intensity (Supplementary
+Fig. 11). We, therefore, ascribe the polaron decay to the geminate
+recombination51. On the other hand, no polaron decay was
+observed for the PNOz4T/PC 71BM ﬁlm up to a few nanoseconds,
+1.2
+1.0
+0.8
+0.6
+0.4Normalized intensity0.2
+0.0
+Wavelength (nm)
+1.27008009001,0001,1001,2001,300
+700800 800 9001,000 1,000 1,1001,200 1,200 1,300 1,400 1,6008001,000 1,200 1,400 1,600
+1.2
+1.0
+0.8 0.81
+0.6
+0.4Normalized intensity
+Population (normalized)0.2
+0.00.6
+0.4
+0.2
+01.2
+0.81Population (normalized)0.6
+0.4
+0.2
+0
+00.511.52ΔmOD00.511.52ΔmOD
+Time (ps)Time (ps)
+Wavelength (nm) Wavelength (nm)Wavelength (nm)PNTz4T PNTz4T
+0 ps
+1 ps10 ps
+100 ps
+1,000 ps3,000 ps
+PNOz4T Singlet
+Polaron
+TotalSinglet
+Polaron
+Total
+0 ps
+1 ps10 ps
+100 ps
+1,000 ps3,000 psPNTz4T/PC71BM
+PNOz4T
+PNOz4T/PC71BM1,000100101
+1,000100101
+Figure 6 | Spectroscopic studies of the polymer and blend ﬁlms (1:2 wt ratio). (a,d) Normalized photoluminescence spectra; ( a) PNTz4T neat ﬁlm and
+PNTz4T/PC 71BM blend ﬁlm excited at 630 nm. ( d) PNOz4T neat ﬁlm and PNOz4T/PC 71BM blend ﬁlm excited at 700 nm. ( b,e) Femtosecond transient
+absorption spectra; ( b) PNTz4T neat ﬁlm measured at 0 ps (black dots shown as PNTz4T) and the PNTz4T/PC 71BM blend ﬁlm measured at 0–3,000 ps.
+(e) PNOz4T neat ﬁlm measured at 0 ps (black dots shown as PNOz4T) and the PNOz4T/PC 71BM blend ﬁlm measured at 0–3,000 ps. ( c,f) Normalized
+femtosecond transient absorption signals; ( c) PNTz4T/PC 71BM blend ﬁlm. ( f) PNOz4T/PC 71BM blend ﬁlm. Polaron signals were extracted by subtracting
+the signals of singlet excitons.ARTICLE NATURE COMMUNICATIONS | DOI: 10.1038/ncomms10085
+6 NATURE COMMUNICATIONS | 6:10085 | DOI: 10.1038/ncomms10085 | www.nature.com/naturecommunications
+indicative of negligible geminate recombination. The geminate
+recombination in the PNTz4T system is partly due to the large
+fraction of the mixed region, which would enhance the
+recombination. The negligible recombination loss suggests thatthe PNOz4T system has potential advantage over the PNTz4T
+system.
+Discussion
+We discuss the origin of the relatively low EQE ( B60%) and
+J
+SC(below 15 mA cm–2) of the PNOz4T/PCBM system in
+comparison with those of the PNTz4T/PCBM system. The
+photoluminescence spectrum of the PNOz4T/PC 71BM blend ﬁlm
+showed that the photoluminescence signal for PNOz4T was not
+completely quenched. This suggests that the exciton diffusion to
+and/or the charge transfer at the polymer/fullerene interface are
+the main limiting process for the low EQE. This is consistent with
+the delayed charge generation with a time constant of as long as
+100 ps observed in the transient absorption measurement.
+On the other hand, the TEM images clearly showed that the
+PNOz4T/PC 71BM blend ﬁlm exhibited larger phase-separated
+domains than the PNTz4T/PC 71BM blend ﬁlm. These ﬁndings
+suggest that the low efﬁciency of the PNOz4T system originates
+mainly from the exciton diffusion loss because of the large
+domain size. This is further supported by the observation of the
+polaron signals at 0 ps, which suggests that the energetical driving
+force for the charge separation is sufﬁcient. We note here that in
+the PNOz4T/PC 71BM ﬁlms, transient absorption was measured
+at an excitation wavelength of 800 nm, which is around ledgeof
+PNOz4T, to generate relaxed singlet excitons with no excess
+energy. In other words, charge generation via hot excitons can beruled out. We, therefore, believe that the small DE
+LandEg/C0ECT
+in this system would not be a limiting factor but be rather
+sufﬁcient for the photoinduced charge generation. This implies
+that further optimization of the phase separation structure can
+lead to the improvement of charge generation and thus overall
+PCE in this system.
+In summary, we have shown that the use of PNOz4T, an NOz-
+based polymer, demonstrates as high as 8.9% PCE in single-
+junction inverted cells, along with a remarkably high VOCof up to
+B1 V despite the fact that the polymer had a narrow bandgap
+of 1.52 eV. We primarily highlighted that the Elossin this system,
+0.52–0.56 eV, were found to be among the smallest values for
+PSCs, which were smaller than the empirical limit of 0.6 eV
+referenced to date, and were close to the values for inorganic solar
+cells. Another interesting feature is that, closely related to the
+small Eloss, the energy offset ( DELandEg/C0ECT) that is a driving
+force for the photoinduced charge separation is very small. In
+particular, DEL, a widely referenced important parameter in
+designing p-type semiconducting polymers, was 0.12 eV, which is
+much smaller than the empirical threshold value of 0.3 eV for
+efﬁcient photoinduced charge separation. Overall, to the best of
+our knowledge, PNOz4T is the highest performing narrow
+bandgap polymer in terms of having several unconventional
+aspects at the same time: VOCofB1 V and ElossofB0.5 eV (and
+almost negligible energy offset), which are among the highest and
+smallest values for PSCs reported so far, respectively. Our study of
+charge generation dynamics in comparison with the PNTz4T
+system revealed that the relatively low EQE ( B66%) of
+the PNOz4T system originates in the relatively large domain size
+of the blend ﬁlms and not in the small DEL. Thus, it is expected
+that further modiﬁcation of the polymer structure and/or
+optimization of the morphology of the blend ﬁlm can still
+improve EQE and thus JSC. Although further studies are necessary
+to understand why such a high performance is achievable even
+with a small energy offset, our results open the door to therealization of both high JSCandVOCat the same time, and thus
+the high PCE such as 15% in single-junction cells.
+Methods
+Materials .PC61BM and PC 71BM were purchased from Frontier Carbon. PNTz4T
+(ref. 23) and PNOz4T (ref. 24) were synthesized according to the literature.
+Ultraviolet–visible absorption spectroscopy and cyclic voltammetry .
+Ultraviolet–visible absorption spectra were measured on a Shimadzu UV-3600
+spectrometer. Cyclic voltammograms were recorded on an ALS electrochemical
+analyser Model 612D. Measurement of the polymers was carried out using ﬁlmsspun on the ITO glass in acetonitrile containing tetrabutylammonium hexa-
+ﬂuorophosphate (Bu4NPF
+6, 0.1 M) as supporting electrolyte at a scan rate of
+100 mV s/C01. Measurement of PCBMs was carried out in o-dichlorobenzene/
+acetonitrile (4/1) solution. ITO and Pt were used as the working electrode for
+polymers and PCBMs, respectively. The counter electrode was made of Pt, and thereference electrode was Ag/AgCl. All the potentials were calibrated with the
+standard ferrocene/ferrocenium redox couple (Fc/Fc þ:E
+1/2¼þ 0.45 V measured
+under identical conditions).
+Solar cell fabrication and measurements .ITO substrates were pre-cleaned
+sequentially by sonicating in a detergent bath, de-ionized water, acetone and
+isopropanol at room temperature, and in a boiled isopropanol bath, each for
+10 min. Then, the substrates were subjected to UV/ozone treatment at roomtemperature for 20 min. The pre-cleaned ITO substrates masked at the electrical
+contacts were coated with ZnO precursor by spin coating (3,000 r.p.m. for 30 s)
+a precursor solution prepared by dissolving zinc acetate dehydrate (0.5 g) and
+ethanolamine (0.14 ml) in 5 ml of 2-methoxyethanol. They were then baked in air
+at 200 /C176C for 30 min, rinsed with acetone and isopropanol, and dried in a glove
+box. The photoactive layers were deposited in a glove box (KOREA KIYON,
+KK-011AS-EXTRA) by spin coating: the chlorobenzene solution containing
+4–5 g l/C01of the polymer sample with respective amount of PC 61BM or PC 71BM
+was kept at 140 /C176C for 30 min, and the hot solution was directly spin-coated on the
+substrate at 600 r.p.m. for 20 s. The thin ﬁlms were transferred into a vacuum
+evaporator (ALS Technology, E-100 J) connected to the glove box. MoO x(7.5 nm)
+and Ag (100 nm) were deposited sequentially by thermal evaporation under B10–
+5Pa, where the active area of the cells was 0.16 cm2.
+J–Vcharacteristics of the cells were measured with a Keithley 2400 source
+measure unit in nitrogen atmosphere under 1 Sun (AM1.5G) conditions using a
+solar simulator (SAN-EI Electric, XES-40S1). The light intensity for the J–V
+measurements was calibrated with a reference PV cell (Konica Minolta AK-100
+certiﬁed by the National Institute of Advanced Industrial Science and Technology,
+Japan). Temperature dependence of the J–Vcharacteristics was measured with a
+direct-current voltage and current source/monitor (Advantest, R6243) in a vacuum
+prober system (ALS Technology, VPS3-50) under the illumination from a 100 W
+Xe lamp (Asahi Spectra, LAX-C100) equipped with a uniform illumination lens
+unit (Asahi Spectra, RLQL80-0.5). EQE spectra were measured with a spectral
+response measuring system (Soma Optics, Ltd., S-9241). The thickness of the activelayer was measured with an AlphaStep D-100 surface proﬁler (KLA Tencor).
+Thin ﬁlm characterization.GIXD experiments were conducted at the SPring-8 on
+beamline BL46XU. The samples were prepared in the same manner as actual
+devices on ZnO-coated ITO substrates. The samples were irradiated with an X-rayenergy of 12.39 keV ( l¼1 Å) at a ﬁxed incidence angle on the order of 0.12 /C176
+through a Huber diffractometer. The GIWAXD patterns were recorded with a 2D
+image detector (Pilatus 300 K). TEM measurements were performed using a JEOLJEM-1230 instrument. The blend ﬁlms for the TEM measurement were prepared in
+the same manner as actual devices but on PEDOT:PSS-coated ITO substrates.
+Then, the substrates were transferred to TEM grids using the contact ﬁlm-transfermethod
+52,53. AFM measurements were carried out with actual devices using a
+Nanocute scanning probe microsope system (SII Nanotechnology, Inc.).
+Photoluminescence spectroscopy .Photoluminescence spectra were measured
+with a ﬂuorescence spectrometer (Horiba Jobin Yvon, NanoLog) equipped witha photomultiplier tube (Hamamatsu, R928P) and a liquid-nitrogen-cooled InGaAs
+near-infrared array detector (Horiba Jobin Yvon, Symphony II) under ambient
+atmosphere. The excitation wavelength was set at 630 nm for PNTz4T/PC
+71BM
+and at 700 nm for PNOz4T/PC 71BM.
+Transient absorption spectroscopy .Femtosecond transient absorption data were
+collected with a pump and probe femtosecond transient spectroscopy system. This
+system consists of a regenerative ampliﬁed Ti:sapphire laser (Spectra-Physics,
+Hurricane) and a transient absorption spectrometer (Ultrafast systems, Helios).
+The ampliﬁed Ti:sapphire laser provided 800 nm fundamental pulses at a repetitionrate of 1 kHz with an energy of 0.8 mJ and a pulse width of 100 fs (full-width at
+half-maximum), which were split into two optical beams with a beam splitter to
+generate pump and probe pulses. One fundamental beam was converted intoNATURE COMMUNICATIONS | DOI: 10.1038/ncomms10085 ARTICLE
+NATURE COMMUNICATIONS | 6:10085 | DOI: 10.1038/ncomms10085 | www.nature.com/naturecommunications 7
+white-light pulses employed as probe pulses in the wavelength region from 400 to
+1,700 nm. The other fundamental beam was used as pump pulses at 800 nm (for
+PNOz4T/PC 71BM), at 760 nm (for PNTz4T/PC 71BM) or at 750 nm (for neat ﬁlms)
+after conversion with an ultrafast optical parametric amplifer (Spectra-Physics,
+TOPAS). The pump pulses were modulated mechanically at a repetition rate of500 Hz. Temporal evolution of the probe intensity was recorded with a CMOS
+linear sensor (Ultrafast Systems, SPEC-VIS) for visible measurements, and with an
+InGaAs linear diode array sensor (Ultrafast Systems, SPEC-NIR) for near-infraredmeasurements. Transient absorption spectra and decays were collected over the
+time range of /C00.5 ps to 3 ns. Typically, 2,500 laser shots were averaged at each
+delay time to obtain a detectable absorbance change as small as B10
+/C04. To cancel
+out orientation effects on the dynamics, the polarization direction of the linearly
+polarized probe pulse was set at the magic angle of 54.7 /C176with respect to that of the
+pump pulse. The sample ﬁlms were sealed in a quartz cuvette purged with N 2. Note
+that the transient absorption spectra and dynamics were highly reproducible even
+after several measurements. In other words, the laser irradiation had negligibleeffects on the sample degradation at least under those experimental conditions.
+Method for the microsecond transient absorption spectroscopy are described in
+Supplementary Methods.
+References
+1. Gu ¨nes, S., Neugebauer, H. & Sariciftci, N. S. Conjugated polymer-based organic
+solar cells. Chem. Rev. 107, 1324–1338 (2007).
+2. Peet, J., Heeger, A. J. & Bazan, G. C. ‘‘Plastic’’ solar cells: self-assembly of bulk
+heterojunction nanomaterials by spontaneous phase separation. Acc. Chem.
+Res. 42,1700–1708 (2009).
+3. Brabec, C., Dyakonov, V. & Scherf, U. Organic Photovoltaics: Materials, Device
+Physics, and Manufacturing Technologies (Wiley-VCH, 2008).
+4. Liang, Y. et al. For the bright future-bulk heterojunction polymer solar cells
+with power conversion efﬁciency of 7.4%. Adv. Mater. 22,E135–E138 (2010).
+5. Piliego, C. et al. Synthetic control of structural order in N-alkylthieno
+[3,4-c]pyrrole-4,6-dione-based polymers for efﬁcient solar cells. J. Am. Chem.
+Soc. 132, 7595–7597 (2010).
+6. Osaka, I., Kakara, T., Takemura, N., Koganezawa, T. & Takimiya, K.
+Naphthodithiophene–naphthobisthiadiazole copolymers for solar cells:alkylation drives the polymer backbone ﬂat and promotes efﬁciency.J. Am. Chem. Soc. 135, 8834–8837 (2013).
+7. He, Z. et al. Enhanced power-conversion efﬁciency in polymer solar cells using
+an inverted device structure. Nat. Photon. 6,591–595 (2012).
+8. Guo, X. et al. Polymer solar cells with enhanced ﬁll factors. Nat. Photon. 7,
+825–833 (2013).
+9. Park, S.-H. et al. Bulk heterojunction solar cells with internal quantum
+efﬁciency approaching 100%. Nat. Photon. 3,297–302 (2009).
+10. Liao, S.-H. et al. Single junction inverted polymer solar cell reaching power
+conversion efﬁciency 10.31% by employing dual-doped zinc oxide nano-ﬁlm ascathode interlayer. Sci. Rep. 4,6813 (2014).
+11. Liu, Y. et al. Aggregation and morphology control enables multiple cases of
+high-efﬁciency polymer solar cells. Nat. Commun. 5,5293 (2014).
+12. Facchetti, A. p-Conjugated polymers for organic electronics and photovoltaic
+cell applications. Chem. Mater. 23,733–758 (2011).
+13. Boudreault, P.-L. T., Najari, A. & Leclerc, M. Processable low-bandgap
+polymers for photovoltaic applications. Chem. Mater. 23,456–469 (2011).
+14. Facchetti, A. Polymer donor–polymer acceptor (all-polymer) solar cells. Mater.
+Today 16,123–132 (2013).
+15. Mori, D., Benten, H., Okada, I., Ohkita, H. & Ito, S. Highly efﬁcient charge-
+carrier generation and collection in polymer/polymer blend solar cells with a
+power conversion efﬁciency of 5.7%. Energy Environ. Sci. 7,2939–2943 (2014).
+16. Hwang, Y.-J., Earmme, T., Courtright, B. A. E., Eberle, F. N. & Jenekhe, S. A.
+n-Type semiconducting naphthalene diimide-perylene diimide copolymers:controlling crystallinity, blend morphology, and compatibility toward high-performance all-polymer solar cells. J. Am. Chem. Soc. 137, 4424–4434 (2015).
+17. Veldman, D., Meskers, S. C. J. & Janssen, R. A. J. The energy of charge-transfer
+states in electron donor–acceptor blends: insight into the energy losses inorganic solar cells. Adv. Funct. Mater. 19,
+1939–1948 (2009).
+18. Wang, M. et al. High open circuit voltage in regioregular narrow band gap
+polymer solar cells. J. Am. Chem. Soc. 136, 12576–12579 (2014).
+19. King, R. R. et al. Band gap-voltage offset and energy production in next-
+generation multijunction solar cells. Prog. Photovolt. 19,797–812 (2011).
+20. Green, M. A., Ho-Baillie, A. & Snaith, H. J. The emergence of perovskite solar
+cells. Nat. Photon. 8,506–514 (2014).
+21. Li, W., Hendriks, K. H., Furlan, A., Wienk, M. M. & Janssen, R. A. J. High
+quantum efﬁciencies in polymer solar cells at energy losses below 0.6 eV.J. Am. Chem. Soc. 137, 2231–2234 (2015).
+22. Thompson, B. C. & Fre ´chet, J. M. J. Polymer-fullerene composite solar cells.
+Angew. Chem. Int. Ed. 47,58–77 (2008).
+23. Osaka, I. et al. Synthesis, characterization, and transistor and solar cell
+applications of a naphthobisthiadiazole-based semiconducting polymer.J. Am. Chem. Soc. 134, 3498–3507 (2012).24. Kawashima, K., Osaka, I. & Takimiya, K. Effect of chalcogen atom on the
+properties of naphthobischalcogenadiazole-based p-conjugated polymers.
+Chem. Mater. 27,6558–6570 (2015).
+25. Vohra, V. et al. Efﬁcient inverted polymer solar cells employing favourable
+molecular orientation. Nat. Photon. 9,403–408 (2015).
+26. Zhang, Z. et al. A silole copolymer containing a ladder-type heptacylic arene
+and naphthobisoxadiazole moieties for highly efﬁcient polymer solar cells.
+Energy Environ. Sci. 8,552–557 (2015).
+27. Larson, B. W. et al. Electron afﬁnity of phenyl–C
+61–butyric acid methyl ester
+(PCBM). J. Phys. Chem. C 117, 14958–14964 (2013).
+28. Scharber, M. C. et al. Design rules for donors in bulk-heterojunction solar
+cells—towards 10% energy-conversion efﬁciency. Adv. Mater. 18,789–794
+(2006).
+29. Bre ´das, J.-L., Norton, J. E., Cornil, J. & Coropceanu, V. Molecular
+understanding of organic solar cells: the challenges. Acc. Chem. Res. 42,
+1691–1699 (2009).
+30. Bre ´das, J.-L. Mind the gap! Mater. Horiz. 1,17–19 (2014).
+31. Vandewal, K., Tvingstedt, K., Gadisa, A., Ingana ¨s, O. & Manca, J. V. On the
+origin of the open-circuit voltage of polymer-fullerene solar cells. Nat. Mater. 8,
+904–909 (2009).
+32. Vandewal, K. et al. Quantiﬁcation of quantum efﬁciency and energy losses in
+low bandgap polymer:fullerene solar cells with high open-circuit voltage.
+Adv. Funct. Mater. 22,3480–3490 (2012).
+33. Shockley, W. & Queisser, H. J. Detailed balance limit of efﬁciency of p–n
+junction solar cells. J. Appl. Phys. 32,510–519 (1961).
+34. Jung, J.-W., Liu, F., Russell, T. P. & Jo, W.-H. A high mobility conjugated
+polymer based on dithienothiophene and diketopyrrolopyrrole for organic
+photovoltaics. Energy Environ. Sci. 5,6857–6861 (2012).
+35. Jung, J.-W., Jo, J.-W., Liu, F., Russell, T. P. & Jo, W.-H. A low band-gap
+polymer based on unsubstituted benzo[1,2-b:4,5-b0]dithiophene for high
+performance organic photovoltaics. Chem. Commun. 48,6933–6935 (2012).
+36. Vandewal, K., Tvingstedt, K., Gadisa, A., Ingana ¨s, O. & Manca, J. V.
+Relating the open-circuit voltage to interface molecular properties of
+donor:acceptor bulk heterojunction solar cells. P h y s .R e v .B 81,125204
+(2010).
+37. Vandewal, K., Tvingstedt, K., Manca, J. V. & Ingana ¨s, O. Charge-transfer states
+and upper limit of the open-circuit voltage in polymer:fullerene organic solar
+cells. IEEE J. Sel. Top. Quantum Electron. 16,1676–1684 (2010).
+38. Cowan, S. R., Roy, A. & Heeger, A. J. Recombination in polymer-fullerene bulk
+heterojunction solar cells. Phys. Rev. B 82,245207 (2010).
+39. Faist, M. A. et al. Understanding the reduced efﬁciencies of organic solar cells
+employing fullerene multiadducts as acceptors. Adv. Energy Mater. 3,744–752
+(2013).
+40. Ma, Z., Wang, E., Vandewal, K., Andersson, M. R. & Zhang, F. Enhance
+performance of organic solar cells based on an isoindigo-based copolymer bybalancing absorption and miscibility of electron acceptor. Appl. Phys. Lett. 99,
+143302 (2011).
+41. Wang, E. et al. An easily accessible isoindigo-based polymer for high-
+performance polymer solar cells. J. Am. Chem. Soc. 133, 14244–14247 (2011).
+42. Rivnay, J., Mannsfeld, S. C. B., Miller, C. E., Salleo, A. & Toney, M. F.
+Quantitative determination of organic semiconductor microstructure from the
+molecular to device scale. Chem. Rev. 112, 5488–5519 (2012).
+43. Osaka, I. & Takimiya, K. Backbone orientation in semiconducting polymers.
+Polymer (Guildf) 59,A1–A15 (2015).
+44. Huang, Y., Kramer, E. J., Heeger, A. J. & Bazan, G. C. Bulk heterojunction solar
+cells: morphology and performance relationships. Chem. Rev. 114, 7006–7043
+(2014).
+45. Ohkita, H. et al. Charge carrier formation in polythiophene/fullerene blend
+ﬁlms studied by transient absorption spectroscopy. J. Am. Chem. Soc. 130,
+3030–3042 (2008).
+4 6 .G u o ,J . ,O h k i t a ,H . ,B e n t e n ,H .&I t o ,S .C h a r g eg e n e r a t i o na n dr e c o m b i -
+nation dynamics in poly(3-hexylthiophene)/fullerene blend ﬁlms with
+different regioregularities and morphologies. J. Am. Chem. Soc. 132,
+6154–6164 (2010).
+47. Yamamoto, S., Ohkita, H., Benten, H. & Ito, S. Role of interfacial charge
+transfer state in charge generation and recombination in low-bandgap polymer
+solar cell. J. Phys. Chem. C 116, 14804–14810 (2012).
+48. Tamai, Y., Tsuda, K., Ohkita, H., Benten, H. & Ito, S. Charge-carrier generation
+in organic solar cells using crystalline donor polymers. Phys. Chem. Chem. Phys.
+16,20338–20346 (2014).
+49. Szarko, J. M. et al. Photovoltaic function and exciton/charge transfer dynamics
+in a highly efﬁcient semiconducting copolymer. Adv. Funct. Mater. 24,
+10–26 (2014).
+50. Honda, S., Yokoya, S., Ohkita, H., Benten, H. & Ito, S. Light-harvesting
+mechanism in polymer/fullerene/dye ternary blends studied by transient
+absorption spectroscopy. J. Phys. Chem. C 115, 11306–11317 (2011).
+51. Ohkita, H. & Ito, S. Transient absorption spectroscopy of polymer-based
+thin-ﬁlm solar cells. Polymer (Guildf) 52,4397–4417 (2011).ARTICLE NATURE COMMUNICATIONS | DOI: 10.1038/ncomms10085
+8 NATURE COMMUNICATIONS | 6:10085 | DOI: 10.1038/ncomms10085 | www.nature.com/naturecommunications
+52. Wei, Q., Tajima, K. & Hashimoto, K. Bilayer ambipolar organic thin-ﬁlm
+transistors and inverters prepared by the contact-ﬁlm-transfer method. ACS
+Appl. Mater. Interfaces 1,1865–1868 (2009).
+53. Tada, A., Geng, Y., Wei, Q., Hashimoto, K. & Tajima, K. Tailoring organic
+heterojunction interfaces in bilayer polymer photovoltaic devices. Nat. Mater.
+10,450–455 (2011).
+Acknowledgements
+This research was supported by Grant-in-Aid for Scientiﬁc Research from The Ministry of
+Education, Culture, Sports, Science and Technology (Nos. 24685030 and 23245041),Precursory Research for Embryonic Science and Technology (PRESTO) from JapanScience and Technology Agency (JST) and Advanced Low Carbon Technology Researchand Development Program (ALCA) from JST. 2D GIXD experiments were performed at
+SPring-8 with the approval of the Japan Synchrotron Radiation Research Institute (JASRI)
+(Proposal No. 2014A1530). We also thank Dr T. Koganezawa for supporting the GIXDmeasurement. We thank T. Kikitsu and Dr D. Hashizume for the TEM measurement.
+Author contributions
+I.O. conceived, and I.O. and H.O. designed the project. I.O., H.O. and K.T. directed theproject. K.K. prepared the polymer sample, fabricated the solar cells and hole-only and
+electron-only devices and carried out the AFM and the GIXD measurements. H.O.designed and Y.T. conducted the E
+geffmeasurement, PL quenching and the transient
+absorption studies. K.K. and I.O. prepared the manuscript, and all authors discussed and
+commented on the manuscript.
+Additional information
+Supplementary Information accompanies this paper at http://www.nature.com/
+naturecommunications
+Competing ﬁnancial interests: The authors declare no competing ﬁnancial interests.
+Reprints and permission information is available online at http://npg.nature.com/
+reprintsandpermissions/
+How to cite this article: Kawashima, K. et al. High-efﬁciency polymer solar cells with
+small photon energy loss. Nat. Commun. 6:10085 doi: 10.1038/ncomms10085 (2015).
+This work is licensed under a Creative Commons Attribution 4.0
+International License. The images or other third party material in this
+article are included in the article’s Creative Commons license, unless indicated otherwisein the credit line; if the material is not included under the Creative Commons license,users will need to obtain permission from the license holder to reproduce the material.To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/NATURE COMMUNICATIONS | DOI: 10.1038/ncomms10085 ARTICLE
+NATURE COMMUNICATIONS | 6:10085 | DOI: 10.1038/ncomms10085 | www.nature.com/naturecommunications 9

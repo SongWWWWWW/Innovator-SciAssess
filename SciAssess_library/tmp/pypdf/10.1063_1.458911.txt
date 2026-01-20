@@ -1,0 +1,1235 @@
+Pressure dependence of the solubility of nitrogen, argon, krypton, and
+xenon in water
+Richard P. Kennan and Gerald L. Pollack 
+ 
+Citation: J. Chem. Phys. 93, 2724 (1990); doi: 10.1063/1.458911 
+View online: http://dx.doi.org/10.1063/1.458911 
+View Table of Contents: http://jcp.aip.org/resource/1/JCPSA6/v93/i4 
+Published by the American Institute of Physics. 
+ 
+Additional information on J. Chem. Phys.
+Journal Homepage: http://jcp.aip.org/ 
+Journal Information: http://jcp.aip.org/about/about_the_journal 
+Top downloads: http://jcp.aip.org/features/most_downloaded 
+Information for Authors: http://jcp.aip.org/authors 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions
+Pressure dependence of the solubility of nitrogen, argon, krypton, 
+and xenon in water 
+Richard P. Kennan and Gerald L. Pollack 
+Department of Physics and Astronomy, Michigan State University, East Lansing, Michigan 48824 
+(Received 23 April 1990; accepted 9 May 1990) 
+Measurements are reported for the pressure dependence of the Ostwald L and mole-fraction 
+X2 solubilities for nitrogen, argon, krypton, and xenon in water at 25.0 ·C. The approximate 
+pressure ranges were: N2, 44-116 atm; Ar, 22-101 atm; Kr, 33-81 atm; and Xe, 5-48 
+atm. Our experimental technique is a modified Van Slyke method which allows the 
+simultaneous determination of L, X2, and partial molar volume V2 of the solute gas in the 
+solvent. For N2, Ar, and Kr we observe deviations from Henry's Law, 12 = knX2 which vary 
+linearly with pressure. For example, the measured values of Henry's constant range from 
+kH (25 ·C, 44.6 atm) = 90 269 atm to kH (25 ·C, 115.8 atm) = 100 340 atm for N2 in water. 
+Extrapolation of the data to low pressure yields results for Land X2 which agree with 
+literature values. For Xe we observe a sharp increase in Henry's constant at pressures above 
+20 atm. The measured partial molar volume also changes sharply from 47 to -125 
+cm3/mol. This is attributed to the observed onset of ice-like clathrates at pressures above 20 
+atm. The solubility data are analyzed in terms of the Kirkwood-Buff solution theory, 
+and the role of hydrophobic interactions is discussed. For the Kr-water system, we compare 
+the experimental results to recent computer simulations. We also use statistical mechanics 
+arguments to introduce a new solubility parameter which is useful in understanding 
+high-pressure measurements. We conclude by discussing extensions of this work to other gas­
+liquid systems. 
+I. INTRODUCTION 
+This paper reports solubility measurements of the 
+gases nitrogen, argon, krypton, and xenon in water. For 
+each of these gases we measured, at 25.0 ·C, the depen­
+dence of gas solubility on partial pressure of the solute. The 
+data are analyzed, as far as possible, in terms of molecular 
+theories based on thermodynamics, and statistical mechan­
+ics. These experiments are an extension of previous work 
+on Xe solubility in organic liquids and aqueous solutions. 1,2 
+The study of gas solubility in liquids is an old and well 
+developed subject in chemistry and physics. For dilute so­
+lutions at sufficiently low pressure, the mole-fraction solu­
+bility X2 is well described by Henry's Law:3 
+(1) 
+where P2 is the partial pressure of the solute gas, and kH is 
+a constant of proportionality. Henry's constant kH is char­
+acteristic of the solute-solvent system at a given tempera­
+ture. At higher pressures Eq. (1) is modified to account for 
+nonideality of the vapor. Lewis4 introduced a new form of 
+Henry's Law in which the solute partial pressure is re­
+placed by its corresponding fugacity f2 = knX2' At yet 
+higher pressures the measured solubility fails to obey this 
+relation as well. By measuring deviations from Henry's 
+Law one can obtain information on the solvation process. 
+The importance of understanding the effects of pres­
+sure on gas solubility comes from many applications. At an 
+industrial level, extraction and separation processes are of­
+ten performed at elevated pressure. In biology and medi­
+cine, interactions of inert gases with living organisms are also important. For example, the gas mixtures breathed at 
+high pressure in deep sea diving consist mainly of inert 
+gases. Interactions between these gases and the diver are 
+responsible for decompression sickness and inert gas 
+narcosis.5,6 Solubility limited phenomena are also relevant 
+in marine biology. Several species of deep water fish have 
+swim bladders in which partial pressures of nitrogen up to 
+10 atm have been observed.7 In order to determine the 
+mechanisms used by the fish to inflate its swim bladder, it 
+is important to know the concentrations of dissolved gases 
+available at a given depth. 
+Another motivation for this research is to examine the 
+role of hydrophobic effects on gas solubility. Hydrophobic 
+effects are thought to playa key role in protein conforma­
+tion and enzyme specificity.8,9 Several experimental studies 
+have investigated the behavior of simple polar and nonpo­
+lar organic solutes in water.lO,11 Inert gases are in some 
+sense the prototypical hydrophobic solutes because their 
+interactions with water are very weak compared to those of 
+water with itself. 
+The inert gas elements have been studied extensively as 
+prototype solids,12,\3 liquids, and gases, so many of their 
+interactions are well known. The low pressure solubilities 
+of these gases in water have also been determined 
+accurately.14,15 With the advent of improved analytic16,17 
+and computational 18, 19 techniques it has become possible to 
+predict these solubilities with good accuracy. By providing 
+data in different ranges of temperature and pressure one 
+can test the robustness of these theoretical predictions and 
+make appropriate refinements. 
+2724 J. Chern. Phys. 93 (4),15 August 1990 0021-9606/90/162724-12$03.00 @ 1990 American Institute of PhysiCS 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions
+R. P. Kennan and G. L. Pollack: Solubility of gases in water 2725 
+Cal 
+To Vacuum Pump 
+Apparatus 
+--------- ...... -------, 
+To External 
+Gas Supply 
+Sample 
+Cell 
+Cbl 
+r.:;;===~F===;;r====;_i===~ ..... _s)= Analyzer ;; 
+Gas Supply o 
+';=~ ..... ~ Vent I ~ 
+Pump 
+Manometer 
+II. EXPERIMENTAL 
+The two most common units of gas solubility are the 
+Ostwald L and mole-fraction X2 solubilities. They are de­
+fined as 
+I I P2 P2 L=-g, and X2=~' (2) 
+P2 PI + P2 
+Ostwald solubility is the ratio, at equilibrium, of the con­
+centration (p~, in molecules/unit volume) of dissolved gas 
+molecules in the liquid solvent to their concentration 
+(~) in the gas phase. The mole-fraction solubility is the 
+equilibrium fraction of solute molecules in the solvent. As 
+is customary, sUbscripts 1 and 2 refer, respectively, to sol­
+vent and solute, so that p{ is the solvent number density in 
+the liquid. In recent literature measurements in terms of 
+the Ostwald solubility are characterized as being on the 
+number density scale. 20 
+Figure 1 shows a schematic of the experimental appa-Analyzer 
+Pressure 
+Transducer 
+To 
+Sample 
+Cell FIG. 1. (a) Schematic of high­
+pressure system with sample cell 
+and detachable gas volume J11). 
+(b) Low-pressure analysis system 
+with detachable gas volume V; and 
+mercury manometer. 
+ratus. The figure is divided into two parts to show each step 
+in the measurement process. First, the liquid is saturated 
+with the solute gas at high pressure as depicted in Fig. 
+1 (a). Once equilibrium is attained, the liquid is isolated 
+and the sample cell is transferred to the analysis system, 
+Fig. 1 (b), where the amount of dissolved solute in the 
+pressurized liquid is determined. Together, this constitutes 
+a modified Van Slyke method.21 The modification is that, 
+here, the sample volume is the entire liquid volume. Our 
+technique is different from Van Slyke's in that it allows us 
+to measure directly the mole-fraction solubility, Ostwald 
+solubility, and partial molar volume. 
+We briefly outline some experimental details below. 
+The sample cell is a 100 cm3 stainless-steel volume with a 
+ball valve to isolate the liquid and allow for easy transfer 
+between the equilibration and analysis stages of the exper­
+iment. The solute gases we used were obtained commer­
+cially. Their purities were: N2(99.99%), Ar(99.998%), 
+Kr(99.997%), and Xe(99.996%). N2, Kr, and Xe were 
+J. Chern. Phys., Vol. 93, No.4, 15 August 1990 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions
+2726 R. P. Kennan and G. L. Pollack: Solubility of gases in water 
+obtained from Linde Gas Products, and Ar was obtained 
+from Matheson Gas Products. 
+At the beginning of the experiment we load the sample 
+cell with twice-distilled water which has been degassed us­
+ing standard methods. The water is loaded under vacuum 
+to prevent air pockets from forming. The cell is weighed 
+and the mass of the water obtained after making proper 
+buoyancy corrections for the weight of displaced air, is 
+denoted mo. To help prevent gas spaces from developing in 
+the cell upon liquid compression we add some extra water 
+above the ball valve. The mass of the additional water is 
+am + . The cell is then connected to gas volume ViI) and 
+pressurized. Mixing is achieved with a specially designed 
+magnetic stirrer. Gas pressure is monitored with an accu­
+rate capacitive transducer (Setra Systems), and a pressure 
+gauge (Heise Inc.) for calibration. The sample cell and gas 
+volume are submerged throughout the entire experiment in 
+a constant temperature water bath at 25.0±0.1 ·C. 
+After some time, typically 2-3 days depending on stir­
+ring speed and solubility, the pressure readings reach a 
+steady state. To be sure that equilibrium is attained we 
+monitor the pressure for an extra 8-12 h. At this point we 
+record the final pressure of the solute gas P eq and the ball 
+valve on the sample cell is closed. The gas volume is then 
+slowly depressurized. Excess liquid above the ball valve is 
+collected and weighed. This mass is denoted am -. The 
+water remaining in the sample cell is now 
+mHp = mo + am + -am-. (3) 
+The analysis system as illustrated in Fig. 1 (b) consists 
+of a detachable gas volume V; with a pressure transducer 
+and mercury manometer. The gas volume is variable in the 
+sense that different sized cells can be attached to the side­
+arm of the analyzer. We choose the gas volume such that 
+the solute vapor pressure will be within the optimum range 
+of our sensing devices. This can be done by making a rough 
+calculation via Henry's Law with well known low-pressure 
+solubility data.14,15 For the solute gases and pressure 
+ranges in this experiment we used two analyzer volumes, 
+namely: = 180 cm3 (N2 and Xe) and =360 cm3 (Ar, Kr, 
+and Xe). To measure the amount of solute in the saturated 
+liquid we connect the sample cell to the analyzer and evac­
+uate the upper volume. The main valve is then opened thus 
+releasing the dissolved gas into V;. With stirring, a steady 
+value of pressure is usually reached within 2-6 h. The final 
+pressure of the solute gas in the analyzer, Pa' is found after 
+correcting for the vapor pressure of the water. 22 
+To calculate the mole-fraction and Ostwald solubilities 
+we must know the density of the solute gas, ~(P), at Pa 
+and P eq' Accurate virial expansions were used in the ap­
+propriate pressure ranges for N2,23 Ar,24 Kr,25 and Xe.26 
+One can then find the number of moles of gaseous solute in 
+the analyzer to be 
+(4) 
+where Vi2) is the extra gas volume that arises from the 
+decompression and outgassing of the pressurized liquid. 
+Assuming the liquid density at low pressure is that of pure 
+water we have Vi2)=Vcell-mH20IpH20 (25.0·C), (5) 
+where Vcell is the volume of the sample cell and mH 0 is 
+defined in Eq. (3). To find the total number of mol~s of 
+solute we must also account for solute molecules remaining 
+in the liquid. Adding this correction we find for the total 
+amount of solute in the sample cell at P eq: 
+n;=p~(Pa)[ (V; + Vi2» + LO(mHzolPH2o)], (6) 
+where LOis the low pressure limit of the Ostwald solubility 
+at 25.0 .c.14,15 The number of moles of water in the sample 
+cell, n{, is the mass of the water divided by the molecular 
+weight, i.e., n~ = mHp(g)/18.01534(g/mol). One can 
+then easily calculate the mole fraction solubility from Eq. 
+(2). 
+At equilibrium pressure Peq the liquid volume is fixed 
+to be that of the sample cell, therefore the number density 
+of solute molecules in the liquid is p~ = nV V cell' Dividing 
+this quantity by the gas number density at Peq one obtains 
+the Ostwald solubility L as given in Eq. (2). 
+One may also use this technique to obtain a rough 
+estimate of the solute molar volume by 
+Ii 2={Vcell-[mH201PHzo(25 ·C,l atm)] 
+Xexp[ -x(Peq-P a) ]}/n~, (7) 
+where x is the isothermal compressibility of pure water,27 
+x = 4.63x 10-5 atm-I, and n~ is given by Eq. (6). Essen­
+tially this expression says that if we take Vcelb the known 
+volume of the pressurized liquid, and subtract off a term 
+due to liquid compression, then the remaining volume, 
+which is in the braces of Eq. (7), is due to the solute molar 
+expansion. Dividing this by the amount of solute in the 
+liquid gives the molar expansion produced per mole of 
+solute added, i.e., Ii 2' Siilce our solutions are very dilute, 
+X2"'" 10-3, we assume that the liquid compressibility is the 
+same as for pure water. This assumption is also supported 
+by the fact that our results agree fairly well with literature 
+values.28,29 
+We stress that the strength of this technique is that by 
+fixing both the sample volume and mass, one may easily 
+find the Ostwald solubility and the molar volume. Other 
+methods usually sample only a known mass of saturated 
+liquid and therefore are limited in that they measure only 
+mole fraction directly. Separate measurements are then 
+needed to calculate the solubility on the number density 
+(Ostwald) scale. It has been argued that the number den­
+sity scale has certain advantages over the mole fraction 
+scale in analyzing results from a statistical-mechanics 
+perspective.3o The primary weakness of our current tech­
+nique is that the measurement is relatively slow. A better 
+alternative would be to use small samples of fixed volume 
+from a large reservoir of equilibrated liquid.3l,21 This is a 
+more traditional approach with the important addition 
+that we know the sample volume at Peq• 
+III. RESULTS 
+Our experimental results are shown in Table I. The 
+fourth and fifth columns tabulate solubilities on the mole 
+J. Chern. Phys., Vol. 93, No.4, 15 August 1990 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions
+R. P. Kennan and G. L. Pollack: Solubility of gases in water 2727 
+TABLE I. Results of solubility experiments for N2, Ar, Kr, and Xe in water at 25.0 ·C. 
+Mole Excess Partial 
+fraction Ostwald Solubility chemical molar 
+Pressureb FugacityC solubilityd solubility· parametel potentialg volumeh 
+Solute' P(atm) J2(atm) X2(104) L Y -RTln( y) (cal/mol) v".(cm3/mol) 
+N2 44.55 44.25 4.902 0.0\485 0.0150\ 2488 
+50.46 50.10 5.482 0.0\468 0.01484 2495 
+63.68 63.17 6.809 0.01448 0.01463 2503 
+77.28 76.63 8.100 0.01423 0.014355 2514 31±2 
+93.30 92.54 9.562 0.013 97 0.014045 2527 
+102.19 101.38 10.32 0.013 80 0.013 83 2536 
+115.80 114.99 11.46 0.013 60 0.013 56 2548 
+Ar 22.505 22.190 5.428 0.0322 0.033 1 2019 
+25.50 25.0\ 6.136 0.0321 0.0331 2019 
+38.12 37.24 8.993 0.0313 0.0327 2026 
+44.38 43.20 10.36 0.0309 0.0325 2030 
+55.95 54.11 12.81 0.0301 0.0321 2038 33± 1 
+68.88 66.15 15.41 0.0292 0.0316 2047 
+71.67 68.73 16.08 0.0293 0.0317 2044 
+79.19 75.65 17.43 0.D287 0.0313 2053 
+87.90 83.61 19.06 0.D282 0.0309 2059 
+101.27 95.70 21.59 0.0276 0.0306 2065 
+Kr 33.30 31.01 13.45 0.0508 0.0588 1679 
+40.64 37.26 15.91 0.0485 0.0579 1688 
+41.16 37.69 16.22 0.0481 0.0583 1683 
+52.14 46.64 20.03 0.0463 0.0582 1685 30±2 
+58.88 51.93 21.53 0.04345 0.05625 1705 
+69.73 60.08 25.13 0.0417 0.0567 1700 
+80.58 67.91 27.87 0.039 1 0.0556 1712 
+80.68 67.99 27.79 0.0389 0.0554 1714 
+Xe 4.791 4.669 3.592 0.0994 0.1041 1340 
+6.344 6.103 4.716 0.0982 0.1046 1338 
+8.151 7.800 5.979 0.0950 0.1038 1342 
+9.415 8.947 6.930 0.0950 0.104 8 1336 47±2 
+11.25 10.58 8.089 0.091 7 0.1034 1345 
+12.10 11.33 8.750 0.0915 0.104 5 1338 
+14.69 13.55 10.36 0.0880 0.1034 1345 
+15.74 14.44 11.035 0.0869 0.1034 1345 
+Xe 23.33 20.48 13.60 0.068 0.090 1428 44 
+32.78 27.19 17.48 0.057 0.0864 1451 117 
+33.29 27.52 17.62 0.057 0.0859 1454 125 
+47.89 35.99 21.17 0.040 0.079 1506 131 
+'The solutes. 
+~he solute partial pressure at equilibrium. 
+cThe corresponding fugacity. 
+d104 times the mole fraction of the solute in solution. 
+"The Ostwald solubility. 
+fThe solubility in terms of a new dimensionless parameter y. 
+gThe excess chemical potential of the solute in the liquid ~r/, in cal/mol, based on the number density scale; it is given by ~r' = -R TIn y. 
+hThe experimental average value of the partial molar volume Ii 2' in cm3/mol. 
+fraction and number density (Ostwald) scale, respectively. 
+The rightmost column shows the average value obtained 
+for partial molar volume of the solute. The sixth and sev­
+enth columns give the data in terms of a new, dimension­
+less, solubility parameter r which will be discussed later. 
+Judging from reproducibility and comparison with other 
+data 14,32 a conservative estimate of our fractional uncer­
+tainty in solubility is -I %-1.5%. The primary sources of 
+error are pressure detection (± 2.0 psi for high pressure, 
+±0.5 Torr for low pressure), volume measurement 
+( ± 0.1 % reproducibility), and microbubble formation in 
+the pressurized liquid. The first two terms lead to an un­
+certainty of less than 0.2% so it seems that the last term is 
+the main contributor. Fugacities were calculated from volumetric properties 
+of the real gas via33 
+f=pexP!R1r f: [V(P')-:~]dP'l· (8) 
+The integral in Eq. (8) measures the cumulative deviation 
+of the real gas volume v(p') from that ofthe corresponding 
+ideal gas at pressure p'. To obtain v(p') we used the virial 
+expansions referred to in the previous section.23-26 The 
+fugacity is related to the chemical potential of the gas by 
+(9) 
+J. Chern. Phys., Vol. 93, No.4, 15 August 1990 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions
+2728 R. P. Kennan and G. L. Pollack: Solubility of gases in water 
+120 I 0 I 
+N1trolen 
+100 - i -
+0 0 
+.-. 
+~ 80 -0 
+0 Arion -
+0 
+....., 
+N .... 60 -00 0 
+0 0 -t-. t) ., 
+40 f- aa 
+::I 0 0 • 0 0 
+0 
+0 III Krypton -
+rz. 0 
+20 r-
+0 + 0 0 -
+XX Xenon 
+X xX 
+X x x I I 
+0 0.001 0.002 0.003 
+Mole Fraction. xa 
+FIG. 2. Solute fugacity vs mole-fraction solubility at 25.0 'c for N2• Ar, 
+Kr, and Xe in water. The crosses represent N2 solubility data from Ref. 
+32. All other symbols are data from this experiment. 
+105000 I I 
+.-. a .... ., ....., 0 
+N 100000 I- -
+H 
+~ 0 ... 
+I~ 0 
+,.IIj 
+...; 95000 f-0 -
+d Nltrolen ., .... 0 III 
+d 
+0 0 
+t.l 90000 0 -
+III f-
+1>.. I.. d 
+III :z: 
+I I 85000 0 0.0005 0.001 0.0015 
+Mole Fraction. xa 
+45000 I I 
+.-. 
+S 0 .... >-- - ., 44000 ....., 0 .. H 
+~ 0 
+.... - II 43000 f- 0 = 0 ,.IIj 
+...; 
+~ 0 Arion - .... 42000 I-III d 0 
+0 t.l 0 
+III 41000 - -
+~ 00 
+III :z: I I 40000 0 0.001 0.002 0.003 
+Mole Fraction. xa where A = h/(21TmkT)1!2 is the thermal wavelength of 
+the solute. 34 
+Figure 2 shows a plot of the equilibrium fugacity vs 
+mole fraction solubility for our data. Also included are 
+data for N2 in water at 25.0·C from Ref. 32. As one can 
+see, the agreement with our measurements is good. The 
+data in Fig. 2 have the common feature that the mole­
+fraction solubility increases approximately linearly with 
+fugacity. Table I shows that the Ostwald solubility tends to 
+decrease with 12. If the solute-solvent systems were in 
+complete accord with Henry's Law we would expect the 
+quantity kH = 12/x2 to be constant for each gas. 
+Figures 3 (a)-3(d) show plots of kH = 12/x2 as ordi­
+nate vs solute concentration X2 as abscissa. For N2, Ar, and 
+Kr there is a clear increase in kH by as much as 7%-10% 
+in the concentration range studied. For xenon there ap­
+pears to be very little variation in kH. A problem that we 
+encountered with xenon was that above a pressure of 17 
+atm the solubility decreased rapidly and the molar volume 
+increased, ultimately to about 130 cm3/mol. The data 
+point at 23 atm, which appears near the bottom in Table I, 
+seems to be anomalous in the sense that the Ostwald sol-
+25000 I I 
+.-. a 24500 - 0- .... 
+~ 0 
+N 
+H 0 
+~ 24000 - -.... 0 
+II = ,.IIj 
+...; 23500 - -
+d 0 ., 0 0 .... 
+III 0 d 23000 f- Krypton -0 
+t.l 
+III 
+~ 22500 f- -
+III :z: 
+22000 I I 
+0 0.001 0.002 0.003 
+Mole Fraction. Xz 
+13200 I I 
+.-. a .... 
+~ x 13100 f- -eo 
+H x x 
+~ .... 
+II x = ,.IIj 
+...; 13000 r- x -
+d Xenon ., .... 
+III X x d 0 t.l X 
+III 12900 - -
+1>.. a III :z: 
+I I 12800 0 0.0005 0.001 0.0015 
+Mole Fraction. xa 
+FIG. 3. Henry's constant kH = f2/X2. vs mole-fraction solubility for (a) N2• (b) Ar. (c) Kr, (d) Xe. 
+J. Chern. Phys .• Vol. 93. No.4, 15 August 1990 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions
+R. P. Kennan and G. L. Pollack: Solubility of gases in water 2729 
+ubility has decreased sharply but we did not see a large 
+molar expansion. We associate this effect with the onset of 
+clathrate formation.35 
+This speculation was confirmed in separate experi­
+ments with xenon-water mixtures at P eq > 30 atm. Instead 
+of subjecting the equilibrated sample to analysis we would 
+quickly depressurize the cell and pour the liquid into a 
+beaker. Several ice-like crystals, as large as 5 mm in diam­
+eter, were observed. These melted within minutes. We have 
+included in Table I, at the bottom, the solubility measured 
+during the clathrate phase but we are not sure that the 
+results are reliable since it is known that this is a glassy 
+state which may require very long equilibration times.35 It 
+might be worthwhile to repeat our low pressure xenon 
+measurements because the pressure ranges we explored 
+were at the lower end of our sensor's accuracy. We have 
+developed a technique using radioactive tracers which 
+would be useful for this. 1,2,36 
+A. Pressure and concentration dependence 
+Deviations in Henry's Law, such as those shown by 
+our data, are best analyzed in terms of the solute chemical 
+potential. In our experiments the vapor pressure of the 
+solvent was small, P(H20, 25 ·C) =23.76 Torr, and can be 
+ignored. The chemical potential per mole of gaseous solute 
+can then written as 
+(10) 
+where J4( T) is the standard chemical potential of the gas 
+at temperature T and pressure P". The choice of reference 
+pressure is such that the gas behave ideally at P". We shall 
+follow the usual convention and set P" equal to 1 atm.33,37 
+This expression for J.L~ is essentially identical to Eq. (9) but 
+will be easier to work with in subsequent discussions. 
+The chemical potential of the solute in the liquid J.L~, is 
+completely described by the variables T, P, and X2' At 
+constant T one may express the differential change in J.L~ 
+as38 
+I (aJ.L~) (aJ.L~) (dJ.L2h= aX2 dX2 + ap dP. 
+P,T x2,T (11) 
+To understand how J.L~ depends on solute concentration we 
+use the Kirkwood-Buff (KB) solution theory.39 This is an 
+exact formal treatment in which the solution properties are 
+obtained from integrals over pair correlation functions. For 
+two components the KB integral is defined as 
+Gij= fooo 
+[gij(r) -1 14'm.2 dr, (12) 
+where giir) is the orientationally averaged pair correlation 
+function between species i and j, and depends only on in­
+termolecular separation r. To relate these quantities to 
+J.L~( T,P,X2) we use Eq. (22) of Ref. 39: where PI is the molar concentration of the solvent. For 
+dilute solutions Eq. (13) can be expressed in terms of the 
+infinite dilution limits of the molar volumes and solvent 
+isothermal compressibility XI:39,40 
+1 (aJ.L~ ) 1 1 0 0 0 
+RT -a =-+ '0 (-G22 + vl-2v2 + RTxl) 
+X2 P,T X2 VI 
+(14) 
+Throughout this paper we use the superscript zero to refer 
+to the infinite dilution limit. Integrating Eq. (14) and 
+keeping terms to first order in X2 yields41 
+J.L~(x2,T,P) =J.Lr:p( T,P) + RT In X2 
++ X2S( T) + O(x~), (15) 
+where 
+S( T) =RT( -G22 + v? -2v~ + kTx?)lv?, (15a) 
+and J.LCP( T,P) is a constant of integration. 
+The KB integral G22 plays an important role in deter­
+mining the concentration dependence of the chemical po­
+tential. It is a measure of correlations among solute parti­
+cles in solution. This can be illustrated by multiplying 
+G22 by the solute concentration P2: 
+P2G22= fooo 
+P2[g22(r) -1 141T? dr. (16) 
+This quantity reflects the total average excess (or defi­
+ciency) of solute molecules surrounding a fixed solute with 
+respect to a uniform distribution.1O For example, if G22 is 
+positive, the solute molecules are more correlated than if 
+they were distributed randomly. This sort of solvent­
+induced clustering in aqueous solutions is commonly re­
+ferred to as a hydrophobic interaction.8 An exaggerated 
+example of such a situation is micelle formation in deter­
+gent solutions.42 A driving force in this example is the fact 
+that the detergent has both polar and nonpolar regions 
+which compete to minimize the free energy. The resulting 
+conformation is that solute molecules cluster together with 
+polar regions in contact with the water and the nonpolar 
+regions in contact with each other. This sort of mechanism 
+plays a vital role in biological processes such as membrane 
+formation and protein conformation.43 It is not obvious 
+that such mechanisms should come into play for nonpolar 
+gases, particularly those we have studied, since these sol­
+utes have little structure, i.e.; the solutes are mono-or 
+diatomic and cannot be divided into polar and nonpolar 
+regions. It is known however that solvent induced interac­
+tions can lead to clustering in hard sphere mixtures where 
+there are no attractive interactions at all.44 
+A more familiar occurrence of G22 is through its rela­
+tion to the osmotic pressure of a solution. By analogy to 
+the virial expansion for real gases one can show that the 
+osmotic pressure (TI) obeys an equation of the form37 
+TIIRT=P2 + Brp~ + Brp~ + ... . (17) 
+The second osmotic virial coefficient of the dissolved solute 
+is34 
+J, Chem. Phys" Vol. 93, No.4, 15 August 1990 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions
+2730 R. P. Kennan and G. L. Pollack: Solubility of gases in water 
+B*-1G 2--222' (18) 
+The value of Bt is frequently used in statistical theories of 
+polymer configurations as a measure of the interactions 
+between segments along the polymer chain.45 
+The pressure dependence of the chemical potential is 
+described by the well known thermodynamic relation:33 
+(19) 
+where V2 is the partial molar volume of the solute in the 
+solvent. Applying this to Eq. (15) allows us to evaluate 
+J-L(j? as 
+J-Lr?= J: v2(P)dP + C( T), (20) 
+where C is an integration constant which depends only on 
+temperature. If the solution is well below the critical tem­
+perature of the solvent, the partial molar volume is weakly 
+dependent on pressure and can be taken outside the 
+integra1.46 We then substitute its value at infinite dilution 
+v~. Putting this result in Eq. (15) gives 
+J-L~=C( T) + Pv~ + RT In X2 + X2S( T) + O(x~). (21) 
+The equilibrium condition between the vapor and the 
+liquid is J-L! = J-L~. Using Eq. (10) for J-L! and Eq. (21) for 
+J-L~ gives 
+J-L~ (T) + R T In [/2~;;:) ] 
+=C( T) + Pv~ + X2S( T) + O(x~). (22) 
+In the limit of low pressure and infinite dilution the brack­
+eted term on the left-hand side of Eq. (22) reduces to 
+Henry's constant 111, so that one may evaluate 
+[C( T) -J-L~ ( T)] = R T In (k~). This leads to the desired 
+result: 
+[12 ( T,P)] 0 0 RTln xi¥P =RTln(k H) + Pv2 
++X2S(T) + O(x~). (23) 
+For convenience in analysis of the data we recast this into 
+the form 
+1n[ 12(T,P)lx2] -Pv~/RT 
+= In k~+ x2s(T)IRT + O'(x~),' 
+where we have set pP = 1. (23') 
+The observed deviations in (i2IX2) can be attributed to 
+increased Pv work in the liquid, and possible solute-solute 
+interactions. In the limit X2S( T) -+0 we obtain a well 
+known result in chemical engineering: 
+(24) 12.0 I 1 
+11.5 - -
+Hltrolen 
+~ ;;--11.0 f- -.. 
+6: 
+I 10.5 f-Arion _ 
+'Ol 
+H 
+"" 10.0 .:::. ~ 
+'" .,-~-
+d Krypton -
+9.5 Xenon -.. 
+9.0 I I 
+o 0.001 0.002 0.003 
+Yole Fraction. xa 
+FIG. 4. A graphical analysis of our solubility data using the Kirkwood­
+Buff theory of solutions. The ordinate is the quantity [In(j2Ix2P) 
+-Pv2IRT] and the abcissa is the mole-fraction solubility. We adopt the 
+standard convention that pi = I atm. The solid lines represent the best fit 
+to this data as discussed in the text. 
+Equation (24) is known as the Krichevsky-Kasarnovsky 
+equation.32,46 For the gas-liquid systems in this paper 
+(Pv?) is typically 20-100 times greater than (X2RT). 
+Therefore, by Eqs. (15a) and (23), the results will only be 
+sensitive to s( T) if G22 is significantly larger than the mo­
+lar volumes, i.e., seT) ~RT (C-G 22/v?), where C is of 
+order ( -3) for typical solute molar volumes. 
+B. Data analysis 
+Equation (23) can be used to obtain information on 
+the pressure and concentration dependence of gas solubil­
+ity. Figure 4 shows a plot of the quantity 
+[In (j2/x2PP) -Pv~/RT] vs X2 for each of our solutes. A 
+linear regression fit to the data gives for the ordinate axis 
+intercept the value of In(k~) and the slope determines 
+s(T)IRT. From s(T) and Eq. (15a) one may then find 
+G22• 
+The calculated slope was very sensitive to the choice of 
+partial molar volume so that reliable values of G22 are 
+difficult to determine. To illustrate this point, Table II lists 
+values of G22 and In(k~) obtained for each solute with 
+different assumed values of v~. The values of v~ are taken 
+from Ref. 28, in which standard literature values are com­
+piled, along with the authors' own direct measurements. 
+The values of v~ given in Table II represent the range of 
+generally acceptable data. A common way to obtain the 
+partial molar volume of gases in liquids is to use solubility 
+data in conjunction with Eq. (24). This obviously is not 
+appropriate to our analysis, which relies on Eq. (23), since 
+the resulting partial molar volume would give zero for 
+5" ( T). When possible we have used values of v~ which were 
+determined directly, and have indicated when otherwise. 
+For xenon the only direct measurement of partial molar 
+volume is by Biggerstaff et al. at elevated pressure.29 The 
+data on Fig. 4 were fitted using the following intermediate 
+J. Chern. Phys., Vol. 93, No.4, 15 August 1990 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions
+R. P. Kennan and G. L. Pollack: Solubility of gases in water 2731 
+TABLE II. Results of Kirkwood-Buff analysis of solubility data. Data above the dashed line are from this experiment. Data below the dashed line are 
+from previous solubility measurements as discussed in the text. 
+Temperature Partial molar volume' Kirkwood-buff integralb 
+Solute T("C) vz"( cm3/mol) 
+N2 25.0 33c 
+35.7c 
+Ar 25.0 32c 
+Kr 25.0 33c 
+31c 
+Xe 25.0 41d 
+46e 
+He 0.0 15.5f 
+(Ref. 48) 23f 
+29.i 
+He 25.0 15.5f 
+(Ref. 48) 23f 
+29f 
+N2 25.0 33c 
+(Ref. 32) 35.7c 
+N2 50.0 33c 
+(Ref. 32) 35.7c 
+H2 0.0 2()8 
+(Ref. 32) 25.2c 
+26.7c 
+H2 25.0 2()8 
+(Ref. 32) 25.2c 
+26.7c 
+H2 50.0 2()8 
+(Ref. 32) 25.2< 
+26.7c 
+CH4 25.0 34S 
+(Ref. 49) 37.4c 
+C2H6 37.8 51h 
+(Ref. 50) 53< 
+'Partial molar volumes used in Eq. (23). 
+bKirkwood-Buff integral of Eq. (15a). 
+cReference 28. 
+dReference 29. 
+eReference 16. 
+fSee the text. 
+gSolubility data of Ref. 32. 
+hSee the text. 
+values of partial molar volume; V~(N2) = 34.2 
+cm3/mol,47 v~(Ar) = 32 cm3/mol, v~(Kr) = 32 
+cm3/mol, and v~ (Xe, P< 17 atm) = 43.5 cm3/mol (the 
+average nitrogen value corresponds to a measured value in 
+Ref. 47). The corresponding values of s( T)IRT are 5.198, 
+-11.817, -5.071, and -15.812, respectively. 
+In Fig. 4 we have shown on the ordinate axis as filled 
+symbols the experimental values of In(k~) for each solute 
+at 25.0·C as given in Ref. 14, viz., k~(N2) = 85 251, 
+k~(Ar) = 39 746, k~(Kr) = 22 252, and k~(Xe) 
+= 12 885 atm. The intercepts of our graphs are much less 
+dependent on choice of partial molar volume than the 
+slopes and agree with the known results very well. Thus, 
+the values of k~ that one obtains from our plot are: 
+k~(N2) = 84 669, k~(Ar) = 39 875, k~(Kr) = 22 261, 
+and k~(Xe) = 12925 atm. We also found that the xenon 
+data at higher pressures could be fit to the same curve as Gn(cm3/mol) In (kHO) 
+-236 11.346 
+-27 11.347 
++ 169 10.5935 
++ 24 10.010 
++69 10.011 
++ 196 9.4668 
++240 9.4669 
+-157 11.791 
++ 927 11.801 
++ 1720 11.809 
+-22 11.874 
++ 998 11.881 
++ 1745 11.886 
+-4.5 11.360 
++ 345 11.369 
+-92 11.604 
++ 330 11.611 
+-18.5 10.953 
++ 262 10.958 
++ 343 10.960 
++7.0 11.170 
++ 314 11.173 
++403 11.174 
++3.0 11.242 
++ 305 11.245 
++ 392 11.245 
+-13 10.588 
++ 223 10.598 
++ 125 10.595 
++ 870 10.609 
+the lower pressure, preclathrate, data provided we used our 
+experimental value of v~(Xe,P > 20 atm) = 125 
+cm3/mol. 
+It is interesting to note what happens when v~ is treated 
+as a free parameter which can be varied to obtain the best 
+straight line fits by chi squared minimization. In every case 
+the optimum fit leads to I G221 < 50 cm3/mol. However 
+the resulting value of the "effective partial molar volume" 
+V~ff is often not in agreement with experiment. That is, we 
+obtain by this procedure: v~ff(N2) = 36 cm3/mol, 
+v~ff(Ar) = 26 cm3/mol, v2ff(Kr) = 28 cm3/mol, and 
+v~ff(Xe) = 10 cm3/mol. The value for Xe is certainly non­
+physical since Xe is known to have the largest partial mo­
+lar volume of the four gases studied. 
+Table II also shows the results obtained by application 
+of this analysis to data of other workers on high-pressure 
+gas solubility in water. These data appear below the dashed 
+horizontal line in Table II. The systems include He(25-
+J. Chern. Phys., Vol. 93, No.4, 15 August 1990 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions
+2732 R. P. Kennan and G. L. Pollack: Solubility of gases in water 
+1000 atm; 0 'C, 25 'C),48 H2(25-1000 atm; 0 'C, 25 'C, 
+50 'C),32 N2(25-1000 atm; 25 'C, 50 'C),32 CH4 (0-6000 
+psi; 25 'C),49 and C2H6 (0-10 000 psi; 37.8 'C).50 For H2 
+and N2(50 'C) the gas phase fugacities used were those of 
+Demming and Shupe. 51 For the remaining gases the fugac­
+ities were calculated in the manner described earlier; the 
+equation of state data we used to calculate 12 are taken 
+from Refs. 52, 23, 53, and 54 for He, N2, CH4, and 
+C2H6, respectively. Although ethane is not a spherical sol­
+ute we include it because of its similarity to Xe in aqueous 
+solutions; i.e., both gases have comparable solubilities at 1 
+atm14 and both form aqueous clathrates at 25.0 'c.35,55 The 
+analysis uses all the published solubility data except the 
+first point of the methane data (P=341 psia) for which 
+X2 seemed anomalously high. 
+Once again we see that the calculated values of G22 are 
+strongly dependent on the choice of partial molar volume. 
+Partial molar volume data are taken from Ref. 28 unless 
+otherwise indicated. For He there is no direct measure­
+ment of partial molar volume. Of the three quoted values 
+shown in Table II, two are obtained from solubility mea­
+surements (v~ = 15.5 cm3 Imol, v~ = 29.7 cm3/mol) 7,56 and 
+the other is an estimate from the pure liquid triple point 
+density.41 For ethane there is only one direct measurement 
+of partial molar volume. However we have included an 
+assumed value of 51 cm3/mol to further demonstrate the 
+sensitivity of G22 on V2' These data, also, have the general 
+feature that one can choose an effective partial molar vol­
+ume which leads to the best fit of the data. The effective 
+partial molar volumes that one obtains are: 
+v2ff(He) = 15.5 cm3/mol, v2ff(H2) = 20 cm3/mol, 
+V2ff(N2) = 33 cm3/mol, v2ff(CH4) = 34 cm3/mol, and 
+v2ff(C2H6) = 50 cm3/mol. All are close to the experimental 
+results with the exception of He and H2. 
+Watanabe and Andersen41 did molecular dynamics 
+simulations of the Kr-water system. Their results indi­
+cated that Kr solutes tend to undergo "hydrophobic repul­
+sion" in solution. By integrating the solute-solute correla­
+tion function, as evaluated from computer simulations, 
+they found that G22 (Kr) = -1004 A 3/molecule = -604 
+cm3/mol. This means the solutes tended to avoid one an­
+other in solution. In the Appendix of that paper they in­
+clude an analysis of solubility measurements which is sim­
+ilar to ours. They find a definite correlation between 
+In(k~) for a given solute and its corresponding second 
+osmotic-virial coefficient, Br of Eq. (18). The general ten­
+dency was that as In(k~) increased, Br decreased. By ex­
+trapolating experimental results they postulated that 
+G22(Xe) """ -775 cm3/mol, G22(Kr) """ -362 cm3/mol, 
+G22(Ar) """ + 16 cm3/mol, and G22(Ne) """ + 821 
+cm3/mol. They assert that the less soluble gases (large 
+k~) are less polarizable and tend to demonstrate hydro­
+phobic clustering. The more polarizable gases such as Kr 
+and Xe are relatively hydrophilic and prefer to be sur­
+rounded by water. We see no systematic variation of this 
+type. We believe that the systematic variation observed in 
+Ref. 41 for He, N2, H2, and CH4 is attributable to choice of 
+partial molar volume and selection of data. For example, 
+they neglect all nitrogen data above X2 = 0.003 at 25 'c and above X2 = 0.004 at 50 'c. Our results do not rule out the 
+kind of behavior they predict, but within the experimental 
+uncertainty of v~ we cannot support such findings. 
+It is necessary to point out that the Kr solutions of 
+Watanabe and Andersen's41 computer simulation were 5-
+10 times more concentrated than the solutions we made. It 
+is possible that at this higher concentration one would start 
+to see clathrate behavior for krypton such as we observed 
+for xenon. The ice-like cages57 which form around the sol­
+ute in the clathrate phase could provide a mechanism for 
+"hydrophobic repulsion" between solutes. 
+Our results are more consistent with the theoretical 
+calculations of Pratt and Chandler.17 They developed a 
+theory of the hydrophobic effect which is based on an in­
+tegral equation for the relevant pair-correlation functions 
+of the aqueous solution. The theory is more accurate than 
+previous analytic attempts because it utilizes the experi­
+mentally determined oxygen-oxygen correlation function 
+of pure water as an input parameter. Table V of Ref. 17 
+tabulates the calculated values of second osmotic virial co­
+efficient Br for hard spheres in water and in a hard sphere 
+solvent. Although Pratt and Chandler's model predicted 
+some hydrophobic clustering of the solutes, the resulting 
+values of G22 ranged only from -15 to 96 (cm3/mol). 
+Since a hard sphere is in some sense the limiting case of an 
+inert-gas solute with zero polarizability it might be reason­
+able to expect that G~~ would be the largest possible value 
+for the inert gases. Unfortunately no attempt was made by 
+the authors to calculate G22 for more polarizable gaseous 
+solutes. 
+To summarize briefly, we found that the solubility data 
+could be accurately fit by taking account only of pressure 
+effects on the solute chemical potential. The contribution 
+of solute-solute interactions expected at high concentra­
+tions is uncertain, since the partial molar volumes v~ are 
+not known accurately enough. 
+There is evidence, however, that solute concentration 
+effects may playa role in some aqueous systems. Figure 5 
+shows solubility data on the systems He-H20 and 
+N2-H20, both at 25.0 'C. In Fig. 5 the quantities plotted 
+are the same as those in Fig. 4, i.e., 
+In(f2/x2P) -Pv~/RT vs X2' We show curves representing 
+each value of molar volume listed in Table II. Although 
+the best fit for He is obtained with v~ = 15.5 cm3/mol, this 
+seems too low in relation to other values of the noble 
+gases.28 
+c. Number density scale 
+So far we have analyzed our results on the mole frac­
+tion scale. In this section we consider the thermodynamics 
+of solvation on the number density scale. This scale along 
+with its many advantages has been put forth by Ben­
+Naim.3o To illustrate this we write the chemical potential 
+(in the T,P,N ensemble) for the solute in the gas and 
+liquid phases: 
+!-l~ = R T In (p~A 3) + !-lTg, 
+!-l~ = R T In (p~A 3) + !-lT1, (25a) 
+(25b) 
+J. Chern. Phys., Vol. 93, No.4, 15 August 1990 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions
+R. P. Kennan and G. l. Pollack: Solubility of gases in water 2733 
+Eo< 
+II:: 
+~ I-c.. 
+I 
+'Ol 
+H 
+"'" .:::.. 
+.E 12.0 
+11.8 
+11.6 
+11.4 
+11.2 
+11.0 o He. vz· = 15.5 em'/mol. 
+Nz. VtO = 35.7 cm3/mole 
+0.001 0.002 0.003 0.004 0.005 0.006 
+Mole Fraction, x2 
+FIG. 5. Kirkwood-Buff analysis of He-water and Nrwater systems at 
+25.0·C for various assumed values of the solute partial molar volume. 
+The ordinate and abcissa are the same as in Fig. 4. The slope of each curve 
+determines the value of the solute-solute KB integral G22. The He data 
+are from Ref. 48 and the N2 data are from Ref. 32. The values for vg are 
+given in Table II. 
+where A is the thermal wavelength of the solute particle. 
+The first term on the right-hand sides of Eqs. (25a) and 
+(25b) represents the Gibbs free energy per mole of an ideal 
+gas at the specified solute density and temperature. The 
+second term Jlr represents the excess Gibbs free energy per 
+mole due to intermolecular interactions in the gas and liq­
+uid phases. Formally JLr should also include contributions 
+from the internal partition function of the solute. For sim­
+ple solutes like the inert gases these contributions are 
+mostly electronic and we assume that they do not change 
+when the solute goes into the solvent. The excess chemical 
+potential in phase i, Jlri, where i=l or g, can be interpreted 
+as the Gibbs free energy to take an extra mole of solute 
+from infinity and place it at a fixed position in phase i of the 
+assembled system. By equating Jl~ with Jl~ we find the equi­
+librium condition in terms of the Ostwald solubility L to be 
+aJlr = Jlrl-Jlrg= -RTln (L), (26) 
+where L = (pV~). 
+The key quantity that one wishes to understand in 
+developing a theory of solvation is the excess chemical 
+potential in the liquid, Jlr'. When the gas phase is at low 
+density it can be treated as ideal, i.e., Jlrg = O. For that case 
+Eq. (26) gives a direct measure of Jlf When the gas is at 
+a higher density one must account for its nonideality. To 
+do this one uses Eq. (9) to find the chemical potential in 
+terms of the solute fugacity. Equation (9) together with 
+the equilibrium condition gives for Jlr': 
+(/RT) Jlr'= -RT In ~2 = -RT In( y). (27) 
+Equation (27) introduces the new solubility parameter 
+y = p~RT/f2' In the low-pressure limit, y reduces to L. 
+Equation (27) is a general relation and also holds when the solvent vapor pressure is not negligible, as would pertain 
+near the critical temperature of the solvent. 
+Because our experimental technique allows for the di­
+rect measurement of p~ we can easily evaluate L and y. The 
+sixth column in Table I lists the results of our solubility 
+measurements in terms of y. Also included, in the seventh 
+column, are the values of Jlr' as given by Eq. (27). 
+The statistical mechanics of solute-solvent mixtures 
+starts with a standard partition function58,s9 from which 
+one may obtain the excess chemical potential for a single 
+solute molecule in the liquid solvent:2o 
+Jlr'= -kT In(exp( -BoIkT). (28) 
+The key quantity in Eq. (28), Bo, is the binding energy of 
+a single solute to a fixed configuration of the solute-solvent 
+system. The ensemble average of the exponential is taken 
+over all configurations. In practice Eq. (28) is difficult to 
+evaluate unless one performs some sort of weighted aver­
+age which neglects improbable configurations.60 
+Another way of writing Jlr' is to use a coupling param­
+eter approach: 
+Jlr'= Jol 
+U(A)dA, (29) 
+where the averaged interaction potential between the solute 
+and the liquid is a function of the coupling parameter 
+A.61,62 Normally one ignores solute-solute interactions 
+with this technique. If solute-solute interactions become 
+important the resulting chemical potential will be a func­
+tion of the solute concentration in the liquid. 
+The pressure and concentration dependence of Jlrl can 
+be evaluated in a manner analogous to our earlier deriva­
+tion. Starting from Eq. (21) of Ref. 39 one can easily show 
+for dilute solutions: 
+-RT In(y) = -RTln(Lo) + Pv~ + p~RT( -G22-V~ 
++RTxo)+O[(p~)2]. (30) 
+In Eq. (30) LO is the infinite dilution limit of the Ostwald 
+solubility. 
+The number density scale also offers advantages in 
+studying the temperature dependence of the solvation pro­
+cess. The excess molar enthalpy and entropy in the liquid 
+are, respectively: 
+(aJl*I) sr'= -a; ,and hr'=Jlr' + Tsr', 
+P,n (31) 
+where Jlrl is given by Eq. (27). 
+The excess Gibbs free-energy of solution is commonly 
+described on the mole fraction scale by Henry's constant 
+via; JLix = RT In(kH), where kH = (J2/X2)' In this case the 
+term excess refers to a hypothetical standard statel4 and 
+ideal solution.63 Henry's constant is related to our solubil­
+ity parameter y by 
+y= (p~ + p~)RT/kH 
+=p~RT/kH' (p~-+O), 
+wherewehaveusedpV x2 = (p~ + p~). (32a) 
+(32b) 
+J. Chern. Phys., Vol. 93, No.4, 15 August 1990 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions
+2734 R. P. Kennan and G. L. Pollack: Solubility of gases in water 
+The corresponding entropy and enthalpy evaluated on 
+the mole-fraction scale include terms which depend on the 
+thermal expansivity of the liquid. These terms are irrele­
+vant in the description of the solvation process on a 
+statistical-mechanical level. A more complete discussion of 
+this topic is found in Ref. 30. 
+In the limit that solute-solute interactions are negligi­
+ble Eqs. ( 30) and (31) yield a useful expression for the 
+solvation entropy at a given pressure P, viz.: 
+(avO) s*l(p)_~I(O)_p _2 
+2 - 2 aT' 
+P,n (33) 
+where s11(0) is the entropy associated with the infinite di­
+lution limit. This result seems reasonable since changes in 
+partial molar volume would be closely tied to solvent or­
+dering around the solute. 
+The new solubility parameter Y can be applied to the 
+case of gas solubility at temperatures near the solvent crit­
+ical point. This subject has become a source of great inter­
+est because of its applications in industrial power55 and the 
+study of geological processes.64 For dilute solutions ap­
+proaching the solvent critical temperature the gas pressure 
+is dominated by the solvent vapor. It has been experimen­
+tally observed, for water and nonaqueous solvents, that 
+Henry's constant kH passes through a maximum and then 
+declines as the temperature is raised from the triple point 
+h .. 1 . t 55 to t e cnhca pom. 
+In a recent article, Japas and Sengers65 have noted that 
+for X2 < 1 a linear relation exists between the solution den­
+sity PI and the quantity 11 = Tln(kHI.[f), whereff is the 
+fugacity of the pure solvent vapor at temperature T. For 
+nonpolar gases in water this correlation exists over a range 
+of more than 150 K below the steam critical point of 647 K 
+(see Figs. 2-6 of Ref. 65). We can understand this result 
+by using Eq. (32b) to convert from Henry's constant to y. 
+We can then solve for 11 in terms of Y to obtain 
+11= T In(kHl.rt) <;;;;t, T In(p~RT/.rrY2) = T In( YI/Y2), 
+(34) 
+whereYI = (p{RT/I I) andY2 = (p~RT/12)' We have also 
+assumed that for dilute solutions the solvent fugacity II is 
+equal to that of the pure solvent ff. This is probably jus­
+tified since X2 <;;;;t, 10-4. Multiplying Eq. (34) by R gives 
+RI1<;;;;t,RTln(YI) -RT In(Y2) = f.L!I-f.Lf (35) 
+Therefore the quantity 11 is proportional to the difference 
+in excess chemical potentials between the solvent and the 
+solute, both evaluated in the liquid phase. 
+The excess chemical potential can be expressed using a 
+1· h 59 coup mg parameter approac as 
+f.L!1=41TP~ fol fa'" u12(r)g12(r,A)d3r dA + O(p~) 
+<;;;;t,pi [INT-I2], (36a) 
+f.LTI=41TP~ fol fo'" ul1 (r)gl1 (r,g)d3r dg + O(p~) 
+<;;;;t,p~[INT-ll], (36b) where A and g are the solute-solvent and solvent-solvent 
+coupling parameters respectively, and [INT-I2] and [INT-
+11] represent 41T times the integrals appearing in Eqs. 
+(36a) and (36b). Using this result Eq. (35) can be written 
+as 
+l1<;;;;t,p~ ([INT-I2] -[INT-ll])/R. (37) 
+For dilute solutions the solvent density p{ is approximately 
+equal to the total solution density PI' It is then apparent 
+that the observed linear relation between 11 and PI is a 
+consequence ofEq. (37). This tells us that as we approach 
+the critical temperature of the solvent the integrals [INT-
+11] and [INT-12] become weakly dependent on the solu­
+tion density. Why this happens at high temperature is un­
+known and merits further study. 
+III. CONCLUSIONS 
+In conclusion we discuss briefly how this work can be 
+used to predict and understand solubility data and what 
+further experiments would be useful toward these ends. 
+We have found that the solubility of simple nonpolar 
+gases in water can be adequately predicted as a function of 
+pressure using Eq. (24). Although solute-solute effects 
+may play some role in the solvation process, the change in 
+chemical potential at increased pressure is primarily due to 
+the increased Pv work to place the solute in the solvent. 
+The possible exceptions to this are He, H2, and perhaps Xe. 
+The first two cases were discussed earlier. We include Xe in 
+this list because our experimental technique was not sensi­
+tive enough in the preclathrate range. The other reason to 
+study Xe is because it is the most polarizable inert gas 
+(excluding radon). By knowing as accurately as possible 
+the solvation properties of He and Xe one could set limits 
+on the range of expected hydrophobic behavior of the inert 
+gases. 
+It is known that gas solubility in nonaqueous liquids 
+can be dependent on concentration. For example, H2 in 
+NH3 shows large deviations from Eq. (24) at molar con­
+centrations near 10%.66 To account for these effects one 
+can use thermodynamic arguments based on a two suffix 
+Margules equation46 (a semiempirical form of the excess 
+Gibbs free-energy of solution) to show 
+o A 2 v~P 
+In(f2/x2PP)=ln(k H) + RT (xI-I) + RT' (38) 
+where XI is the mole-fraction concentration of the solvent. 
+This equation is known as the Kritchevsky-Ilinskaya 
+equation.67 It is often used in chemical engineering to 
+model solutions of light gases such as He or H2 in liquid 
+solvents where the solubility is appreciable.46 It is only 
+valid if the partial molar volume of the solute is indepen­
+dent of pressure and composition over the ranges studied. 
+If this assumption holds the constant A can be determined 
+by fitting solubility data. 
+Equation (38) can be understood from a statistical­
+mechanical level. If the solution is sufficiently dilute we 
+may substitute (xI -1) "'" -2x2• By comparison with Eq. 
+(23) the coefficient A is then identified as -!g(T). This 
+J. Chern. Phys., Vol. 93, No.4, 15 August 1990 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions
+R. P. Kennan and G. L. Pollack: Solubility of gases in water 2735 
+allows for convenient transformation of data in engineering 
+joumals.46 Further experiments with nonpolar liquids will 
+be useful for comparison with aqueous solutions. 
+We have also argued that the number density provides an 
+improved framework to analyze solubility data. For dilute 
+systems like those discussed in this paper it is fairly 
+straightforward to convert from the mole fraction to the 
+number density scale by Eq. (32b). However, for more 
+concentrated solutions one would need a separate measure­
+ment of the total solution density in order to extract the 
+relevant thermodynamic properties, particularly the 
+enthalpy and entropy. Our experimental technique auto­
+matically measures the saturated solution density by sam­
+pling a fixed volume of liquid. We feel that present exper­
+imental methods could easily be modified to include 
+density measurement. This may be especially valuable in 
+the study of gas-liquid mixtures near the solvent critical 
+point, where the solute partial molar volumes tend to in­
+crease rapidly.29,55,68 
+ACKNOWLEDGMENTS 
+The research reported here has been supported under 
+Office of Naval Research Contract No. NOOO14-88-K-0287 
+with funds provided by the Naval Medical Research and 
+Development Command. We thank H. C. Andersen, R. 
+Femandez-Prini, and J. M. H. Levelt Sengers for helpful 
+discussions. 
+I G. L. Pollack, R. P. Kennan, J. F. Hirnrn, and P. W. Carr, J. Chern. 
+Phys. 90, 6569 (1989). 
+2R. P. Kennan and G. L. Pollack, J. Chern. Phys. 88, 6529 (1988). 
+3W. Henry, Philos. Trans. 93, 29, 274 (1803). 
+4G. N. Lewis and M. Randall, revised by K. S. Pitzer and L. Brewer, 
+Thermodynamics (McGraw-Hili, New York, 1961). 
+5 The Physiology and Medicine of Diving and Compressed Air Work, 2nd 
+ed., edited by P. B. Bennett and D. H. Elliott (Bailliere Tindall, Lon­
+don, 1975), Chapt. 12, 17-20, and 23-26. 
+61n NOAA Diving Manual, edited by J. W. Miller (U.S. Dept. of Com­
+merce, U.S. GPO, Washington, D.C., 1979), Papers 2-18, 15-16, 16-
+20, 16-22, and Appendixes F and G. 
+7T. Enns, P. F. Scholander, and E. D. Bradstreet, J. Phys. Chern. 69, 389 
+(1965). 
+sw. Kauzrnann, Adv. Protein Chern. 14, 1 (1959). 
+9 A. Ben-Nairn, Hydrophobic Interactions (Plenum, New York, 1980). 
+10 A. Ben-Nairn, J. Chern. Phys. 67, 4884 (1977). 
+liE. Matteoli and L. Lepori, J. Chern. Phys. 80, 2856 (1984). 
+12G. L. Pollack, Rev. Mod. Phys. 36, 748 (1964). 
+I3 Rare Gas Solids, edited by M. L. Klein and J. A. Venables (Academic, 
+London, 1976-77), Vols. I and II. 
+14E. Wilhelm, R. Battino, and R. J. Wilcock, Chern. Rev. 77, 219 (1977). 
+15B. B. Benson and D. Krause, Ir., J. Chern. Phys. 64, 689 (1976). 
+16R. A. Pierotti, I. Phys. Chern. 69, 281 (1965). 
+17L. R. Pratt and D. Chandler, I. Chern. Phys. 67, 3683 (1977). 
+ISW. C. Swope and H. C. Andersen, J. Phys. Chern. 88, 6548 (1984). 
+19T. P. Straatsrna, H. J. C. Berendsen, and J. P. M. Postma, J. Chern. 
+Phys. 85, 6720 (1986). 
+20 A. Ben-Nairn, Solvation Thermodynamics (Plenum, New York, 1987). 
+21D. D. Van Slyke, J. BioI. Chern. 30,347 (1917). 
+22 AlP Handbook, 2nd ed. (McGraw-Hill, New York, 1963), Table 4k-7. 
+23 A. Michels, R. J. Lunbeck, and G. J. Wolkers, Physica 17, 801 (1951). 
+24 A. Michels, Hub. Wijker, and Hk. Wijker, Physica 15, 627 (1949). 
+25 I. A. Beattie, J. S. Brierley, and R. I. Barriault, I. Chern. Phys. 20, 1613 
+(1952). 26 A. Michels, T. Wassenaar, and L. Louwerse, Physica 20, 99 (1954). 
+27 Handbook of Chemistry and Physics, 69th ed. (Chemical Rubber, Boca 
+Raton, FL, 1988), page F-15. 
+2S J. C. Moore, R. Battino, T. R. Rettlich, Y. P. Handa, and E. Wilhelm, 
+J. Chern. Eng. Data 27, 22 (1982). 
+29D. R. Biggerstaff and R. H. Wood, I. Phys. Chern. 92,1988 (1988). 
+30 A. Ben-Nairn, J. Phys. Chern. 82, 792 (1978). 
+31L. A. Weber, J. Chern. Eng. Data 34,171 (1989). 
+321. R. Krichevsky and J. S. Kasarnovsky, J. Am. Chern. Soc. 57, 2168 
+(1935). 
+33R. S. Berry, S. A. Rice, and J. Ross, Physical Chemistry (Wiley, New 
+York, 1980). 
+34W. G. McMillan, Jr. and J. E. Mayer, J. Chern. Phys. 13, 276 (1945). 
+35E. M. Frost, Jr. and W. M. Deaton, Oil Gas J. 45, 170 (1946). 
+36G. L. Pollack, J. Chern. Phys. 75, 5975 (1981). 
+37D. Eisenberg and D. Crothers, Physical Chemistry with Applications to 
+the Life Sciences (Benjamin/Cummings, Menlo Park, CA, 1979). 
+3SI. Prigogine, The Molecular Theory of Solutions (North-Holland, Am­
+sterdam, 1957). 
+39 J. G. Kirkwood and F. P. Buff, J. Chern. Phys. 19, 774 (1951). 
+4OJ. F. Hirnrn, Ph.D. thesis, Department of Physics and Astronomy, 
+Michigan State University, 1986. 
+41 K. Watanabe and H. C. Andersen, I. Phys. Chern. 90, 795 (1986). 
+42 A. W. Adamson, Physical Chemistry of Surfaces, 4th ed. (Wiley, New 
+York, 1982), page 450. 
+43L. Stryer, Biochemistry (W. H. Freeman, San Francisco, 1975). 
+44 A. Ben-Nairn, J. Chern. Phys. 90, 7412 (1989). 
+45 P. J. Flory, Statistical Mechanics of Chain Molecules (Interscience, New 
+York, 1969). 
+46J. M. Prausnitz, R. N. Lichtenthaler, and E. G. de Azevedo, Molecular 
+Thermodynamics of Fluid Phase Equilibria. 2nd ed. (Prentice-Hall, In­
+glewood Cliffs, NJ, 1986). 
+47N. Bignell, J. Phys. Chern. 88, 5409 (1984). 
+4sR. Wiebe and V. L. Gaddy, J. Am. Chern. Soc. 57, 847 (1935). 
+490. L. Culberson and J. J. McKetta, Jr., Trans. Am. Inst. Min. Metall. 
+Pet. Eng. 192,223 (1951). 
+500. L. Culberson and J. J. McKetta, Jr., Trans. Am. Inst. Min. Metall. 
+Pet. Eng. 189, 319 (1950). 
+51W. E. Demming and L. Shupe, Phys. Rev. 37, 638 (1931); 40, 848 
+(1932). 
+52R. Weibe, V. L. Gaddy, and C. Heins, Jr., J. Am. Chern. Soc. 53, 1721 
+(1931 ). 
+53D. R. Douslin, R. H. Harrison, R. T. Moore, and J. P. McCullough, J. 
+Chern. Eng. Data 9, 358 (1964). 
+54H. H. Reamer, R. H. Olds, B. H. Sage, and W. N. Lacy, Ind. Eng. 
+Chern. Ind. Ed. 36, 956 (1944). 
+55R. Crovetto, R. Fernandez-Prini, and M. L. Japas, J. Chern. Phys. 76, 
+1077 (1982). 
+56D. D. Eley, Trans. Faraday Soc. 40, 184 (1944). 
+57 D. W. Davidson, in Water: A Comprehensive Treatise. edited by F. 
+Franks (Plenum, New York, 1973), Vol. 2, Chap. 3. 
+5sR. Fowler and E. A. Guggenheim, Statistical Thermodynamics (Cam­
+bridge University, Cambridge, England, 1939), Sec. 823. 
+59D. Chandler, Introduction to Modern Statistical Mechanics (Oxford 
+University, New York, 1987). 
+6OW. L. Jorgensen, J. F. Blake, and J. K. Buckner, J. Chern. Phys. 129, 
+193 (1989). 
+61T. L. Hill, Statistical Mechanics (McGraw-Hill, New York, 1956). 
+62L. Onsager, Chern. Rev. 13,73 (1933); J. G. Kirkwood, J. Chern. Phys. 
+3, 300 (1935). 
+63 I. H. Hildebrand, I. M. Prausnitz, and R. L. Scott, Regular and Related 
+Solutions (Van Nostrand Reinhold, New York, 1970). 
+MR. W. Potter and M. A. Clyne, I. Solid Chern. 7, 837 (1978). 
+MM. L. Japas and J. M. H. Levelt Sengers, AIChE I., 35, 705 (1989). 
+66R. Wiebe and V. L. Gaddy, I. Am. Chern. Soc. 59, 1984 (1937). 
+671. R. Krichevsky and A. A. Ilinskaya, Zh. Fiz. Khirn. USSR 19, 621 
+(1945). 
+6sR. Fernimdez-Prini and M. L. Iapas, I. Phys. Chern. 93,3802 (1989). 
+J. Chern. Phys., Vol. 93, No.4, 15 August 1990 
+Downloaded 12 Nov 2012 to 130.63.180.147. Redistribution subject to AIP license or copyright; see http://jcp.aip.org/about/rights_and_permissions

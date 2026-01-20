@@ -1,0 +1,861 @@
+Synthesis and characterizations of poly
+(3,6-thienophenanthrene) and poly(2,7-thienophenanthrene)and their applications in polymer light-emitting devicesand solar cells
+Jinchang Huanga,1, Biao Xiaob,1, Jun Wanga, Yinfei Wanga, Xiaohong Penga, Xinrui Miaoc,
+Qiwei Panc, Yueqi Moa,⇑, Wenli Dengc, Hongbin Wub,⇑, Yong Caob
+aKey Laboratory of Special Functional Materials, South China University of Technology, Guangzhou 510640, People’s Republic of China
+bInstitute of Polymer Optoelectronic Materials and Devices, State Key Laboratory of Luminescent Materials and Devices, South China University of
+Technology, Guangzhou 510640, People’s Republic of China
+cCollege of Materials Science and Engineering, South China University of Technology, Guangzhou 510640, People’s Republic of China
+article info
+Article history:
+Received 20 February 2014Received in revised form 6 May 2014Accepted 6 May 2014Available online 11 July 2014
+Keywords:Poly(36-thienophenanthrene)Poly(27-thienophenanthrene)Suzuki–Miyaura reaction
+Optoelectronic properties
+Polymer light-emitting devicesPolymer solar cellsabstract
+Here we report the synthesis of two novel phenylene-based polymers-poly(3,6-thienoph-
+enanthrene) (PTP36) and poly(2,7-thienophenanthrene) (PTP27) via base-free Suzuki–
+Miyaura reaction. The structure and electroluminescent properties of the meta-linkedPTP36 and para-linked PTP27 are fully characterized. The obtained polymers were found
+to be liquid-crystalline, with broad band gap of 2.72 eV and 2.49 eV, respectively, which
+are much smaller than those of corresponding polyphenanthrenes. On the basis of PTP36and PTP27, copolymers of 2,7-thienophenanthrene and 3,6-thienophenanthrene with
+5,6-bis(octyloxy)-4,7-di(thiophen-2-yl)benzothiadiazole (DBT), namely PTP36-DBT and
+PTP27-DBT were prepared and be investigated as a potential donor material for polymersolar cells. The preliminary data show that the maximal power conversion efﬁciencies(PCEs) of the PTP27-DBT- and PTP36-DBT-based polymer solar cells are 3.5% and 0.9%,
+respectively.
+/C2112014 Elsevier B.V. All rights reserved.
+1. Introduction
+Conjugated polymers are currently attracting a great
+deal of attention as they can be used as novel organic semi-
+conductors in many kinds of organic optoelectronics, such
+as polymer light-emitting devices (PLEDs), organicphotovoltaic cells (OPVs) and organic ﬁeld effect transis-
+tors (OFETs), organic lasers, and memory cells in recent
+years [1–6] . These polymer-based devices can be fabri-
+cated by solution-processed process, thus will continue
+to gain importance in view of their immense potential as
+promising, lightweight and low-cost lighting source,
+energy source or integrated circuits. Recent developments
+in the processing and patterning for active optical and
+optoelectronic devices via ink-jet printing, roll-to-roll
+manufacturing, and other soft lithography techniques have
+veriﬁed the potential of these devices as low-cost, large-
+area optoelectronic devices, while the development of
+novel semiconducting polymer continue to be the central
+issue towards the realization of high performance organic
+http://dx.doi.org/10.1016/j.orgel.2014.05.035
+1566-1199/ /C2112014 Elsevier B.V. All rights reserved.⇑Corresponding authors. Address: Institute of Polymer Optoelectronic
+Materials and Devices, State Key Laboratory of Luminescent Materials andDevices, South China University of Technology, Guangzhou 510640,People’s Republic of China. Tel.: +86 20 35902080; fax: +86 20 87110606.
+E-mail addresses: moyueqi@263.net (Y. Mo), hbwu@scut.edu.cn
+(H. Wu).
+1The two authors contributed equally.Organic Electronics 15 (2014) 2311–2321
+Contents lists available at ScienceDirect
+Organic Electronics
+journal homepage: www.else vier.com/locate/orgel
+
+optoelectronics. Among the material catalogs of conju-
+gated polymers, polyphenylene-based materials are one
+of the most intensively studied since the synthesis of
+poly-p-phenylenevinylene (PPV) can be tracked back to
+1968 (reported by Wessling and Zimmermanin) [7], espe-
+cially when polymer light-emitting diodes were invented
+in 1990 [8]. So far, poly-p-phenylenevinylene (PPV), in
+conjunction with polyﬂuorene (PF) [9], are the most
+famous conjugated polymers for PLEDs applications.
+However, heterocyclic polymers and fused-ring contain-
+ing polymers are becoming more and more important with
+the rapid development of applications in OPVs and OFETs.Typically, polyﬂuorenes (PFs), poly(2,7/3,6-phenanthryl-
+ene)s (PPAs) [10–12] and polypyrene (PP) [13] (as shown
+inScheme 1 ), are blue light-emitting polymers in common
+and thus unsuitable for the solar conversion purpose due to
+their relatively smaller absorption overlap with the solar
+spectrum. In order to broaden the absorption range of poly-
+phenylenes, the most straight-forward strategy is to intro-
+duce donor–acceptor moieties and form copolymers with
+low band-gap polymers. This strategy have been veriﬁed
+in a great volume of literatures including the early report
+of poly(9,9-dioctylﬂuorene-co-4,7-di-2-thienyl-2,1,3-ben-
+zothiadiazole) (PFO-DBT) with PCE of 2.24% in 2004 [14]
+and the recent reported poly [2,7-(5,5-bis-(3,7-dimethyloc-
+tyl)-5H-dithieno[3,2-b:2
+0,30-d]pyran)-alt-4,7-(5,6-diﬂuoro-
+2,1,3-benzothia diazole)] with a PCE of 10.6% in a tandem
+cells [15]. Usually, these two donor–acceptor copolymers
+are composed of electron-rich (thiophene and/or pheny-
+lene) and electron-deﬁcient (benzothiadiazole) units, and
+both of them determine the band gaps and energy levelsof the copolymers, eventually affect the PCEs of the result-
+ing solar cells. Although phenylene-based polymers are
+inferior to polythiophenes for OPVs at present in device
+performance, the PSCs from which usually exhibits higher
+open-circuit voltages ( Voc) than those from polythiophenes
+since Vocis thought to be associated with the differences
+between the HOMO (highest occupied molecular orbital)
+of the donor and the LUMO (lowest unoccupied molecular
+orbital) of the acceptor [16]. As polyphenylenes usually
+have lower HOMO level, it is expected that there is still
+some potential to get high PCEs with them [17].
+In order to fully exploit the competitive advantages of
+phenylene-based polymers and improve their photovoltaic
+properties, novel phenylene derivatives with broad absorp-
+tion range are highly desired. Therefore, it is essential to
+delocalize the psystems of the repeating units. Usually
+the bandgap of conjugated polymers decrease with the
+increasing numbers of fused rings in their repeating units,
+for example, the band gaps of polytriphenylenes and
+polyphenanthrylenes were reported to be 2.87–2.9 eV
+[18] and 3.1 eV [10–12] , respectively, as a results of having
+one more ring in triphenylene. To date, there is no report
+on the photovoltaic properties of these broad bandgap
+polymers, mainly due to unfavourable absorption for light
+harvest purpose. In order to extend the promising electron
+donor material catalog to phenylene-based polymers and
+decrease their band gap, we propose to combine a thio-
+phene ring with two long chain esters and phenanthrylene
+to form a novel monomer, namely thienophenanthrene,
+which is indeed a rarely studied repeating unit for electron
+polymers donors. Here we synthesized two homopolymers
+PBPAPP27C10H21 C10H21C10H21 C10H2
+1
+C10H21 C10H21
+nC12H25
+C12H25C10H21 C10H21
+n
+PPA36 PPA27
+polytriphenyleneAr ArC8H17 C8H17
+n
+Scheme 1. Structure of some phenylene-based polymers and polyanthracene (PBPA).2312 J. Huang et al. / Organic Electronics 15 (2014) 2311–2321
+with different linkages and investigated their basic opto-
+electronic properties. The photovoltaic performances of
+their copolymers with 5,6-bis(octyloxy)-4,7-di(thiophen-
+2-yl)benzothiadiazole (DBT) are also characterized and
+investigated in this study.
+2. Experimental section
+General information : All chemicals and reagents were
+used as received from Aldrich, TCI and Acros Chemical
+Co. unless speciﬁed otherwise. All solvents were carefully
+dried and puriﬁed before use. All manipulations involving
+air-sensitive reagents were performed under a dry argon
+atmosphere.1H NMR spectra were measured on Varian
+Unity 400 MHz spectrometer using CDCl 3oro-C6D4Cl2
+as solvent and tetramethylsilane as an internal reference.
+13C NMR (75 MHz) spectra were measured on Varian
+Unity 400 MHz spectrometer using CDCl 3oro-C6D4Cl2
+as solvent. C, H, N, S elemental analyses were performed
+on a Vario EL elemental analysis instrument (Elementar
+Co.) and Br elemental content was analyzed by chemical
+titration. Gel Permeation Chromatography (GPC) analysis
+was conducted with a Waters GPC 2410 in tetrahydrofu-
+ran (THF) using a calibration curve of polystyrene stan-
+dards. UV–visible absorption spectra were recorded on a
+HP 8453 UV–vis spectrophotometer. The photolumines-cent (PL) spectra were obtained with a Fluorolog JY
+luminescence spectrometer. Cyclic voltammetry (CV)
+was carried out on a Potentiostat/Galvanostat Model
+283 (Princeton Applied Research Co.) with a platinum
+working electrode and a Pt wire counter electrode at a
+scan rate of 100 mV s
+/C01against an Hg/HgCl reference
+electrode with a nitrogen-saturated anhydrous solution
+of 0.1 mol/L tetrabutylammonium hexaﬂuorophosphate
+(Bu4NPF6) in acetonitrile. The diffractometer was
+equipped with a solid-state detector (LynxExe 1D) that
+facilitated high count rates and short measuring time.
+Atomic force microscopy (AFM) experiments were carried
+out under ambient conditions by using a Veeco Multi
+Mode Nanoscope Ia system operating in tapping mode.
+Silicon cantilevers with a resonance frequency of around
+300 kHz were used.
+OLED fabrication and characterization : Polymers were
+dissolved in toluene and ﬁltered through a 0.45 lm PTFE
+ﬁlter. Patterned indium tin oxide (ITO) coated glass with
+a sheet resistance of 15–20 ohm/square were cleaned by
+a surfactant scrub, then underwent a wet-cleaning process
+inside an ultrasonic bath, beginning with deionized water,
+followed by acetone and isopropanol. After oxygen plasma
+cleaning for 4 min, a 40 nm-thick poly(3,4-ethylenedioxy-
+thiopene):poly(styrenesulfonate) (PEDOT:PSS) (Bayer Bay-
+tron 4083) anode buffer layer was spin-cast on the ITO
+substrate and then dried by baking in a vacuum oven at
+80/C176C overnight. Then the solution of the polymers in tolu-
+ene was spin coated on the top of the obtained substrates.
+The typical thickness of the emitting layer was 70-80 nm.
+Finally, 100 nm aluminum layer were evaporated with a
+shadow mask at a base pressure of 3 /C210/C04Pa. The thick-
+ness of the evaporated cathode was monitored by a quartzcrystal thickness/ratio monitor (Model: STM-100/MF,Sycon). The overlapping area between the cathode and
+anode deﬁned a pixel size of 16 mm2. Except for the depo-
+sition of the PEDOT layers, all the fabrication processes
+were carried out inside a controlled atmosphere of nitro-
+gen dry-box (Vacuum Atmosphere Co.) containing less
+than 10 ppm oxygen and moisture. The current density–
+luminance–voltage ( J–L–V) characteristic was measured
+using a Keithley 236 source-measurement unit and a cali-
+brated silicon photodiode. The forward-viewing luminance
+was calibrated by a spectrophotometer (SpectraScan PR-
+705, Photo Research) and the forward-viewing LE was cal-
+culated accordingly. Throughout the whole manuscript,reported value of luminance and LE are for forward-view-
+ing direction only. The external quantum efﬁciency (EQE)
+of electroluminescence (EL) was collected by measuring
+the total light output in all directions in an integrating
+sphere (IS-080, Labsphere). The EL spectra were collected
+by a PR-705 photometer.
+OPV fabrication and characterization : Patterned indium
+tin oxide (ITO)-coated glass with a sheet resistance of
+15–20 ohm/square were cleaned by a surfactant scrub,
+then underwent a wet-cleaning process inside an ultra-
+sonic bath, beginning with deionized water, followed by
+acetone and isopropanol. After oxygen plasma cleaning
+for 5 min, a 40 nm-thick poly(3,4-ethylenedioxythio-
+phene):poly(styrene sulfonate) (PEDOT:PSS) (Bayer Bay-
+tron 4083) anode buffer layer was spin-cast onto the ITO
+substrate and then dried by baking in a vacuum oven at
+80/C176C for overnight. The active layer, with a thickness in
+the 70–80 nm range, was then deposited on top of the PED-
+OT:PSS layer, by casting from a chlorobenzene solution.
+The PFN solution in methanol was spin-coated on the top
+of the obtained active layer at 2000 rpm for 30 s to form
+a thin interlayer of 5 nm. The thickness of the PEDOT:PSS
+and active layer were veriﬁed by a surface proﬁlometer
+(Tencor, Alpha-500). Finally, a 100 nm aluminium layer
+was thermally evaporated with a shadow mask at pressure
+of 3/C210/C04Pa. The overlapping area between the cathode
+and anode deﬁned a pixel size of 0.15 cm2. The thickness
+of the evaporated cathodes was monitored by a quartz
+crystal thickness/ratio monitor (Model: STM-100/MF,
+Sycon). The power conversion efﬁciencies of the resulting
+polymer solar cells were measured under 1 sun, AM 1.5G
+(air mass 1.5 global) spectrum from a solar simulator (Oriel
+model 91192) (100 mW cm/C02). The current density–volt-
+age ( J–V) characteristics were recorded with a Keithley
+2410 source unit.
+Synthesis of 3,6-dibromo-9,10-dicarboxylic acid di(20-eth-
+ylhexyl) ester thienophenanthrene ( 3): A mixture of 7.32 g
+(20 mmol) of 3,6-dibromophenanthrenedione and 1.6 g
+(9.0 mmol) of diethyl thiodiglycolate in 500 mL of benzene
+was heated to 70 /C176C for 30 min and cooled down. A solu-
+tion of 11.2 g (100 mmol) of t-BuOK in 40 mL of methanol
+was added to the mixture immersed in an ice bath. The
+resulting dark green solution was stirred under an atmo-
+sphere of dry nitrogen at 50 /C176C for 6 days and another three
+portion of diethyl thiodiglycolate (0.8 g, 4.5 mmol) was
+added on the 3rd, 4th, 5th day, respectively. The mixture
+was continued to be stirred for 2 days before hydrolyzed
+with NaOH aqueous water (3 g in 1 L of water) at 60 /C176C
+for 12 h. The two-phase mixture was concentrated andJ. Huang et al. / Organic Electronics 15 (2014) 2311–2321 2313
+ﬁltered to remove the unreacted phenanthrenedione.
+Acidiﬁcation of the ﬁltrate with hydrochloric acid afforded
+3.168 g of 2as an orange solid which was collected by
+ﬁltration and dried under vacuum.
+A mixture of 9.491 g of 2(19.77 mmol) and 1 mL of
+DMF was added 100 mL of thionyl chloride. This mixture
+was heated at 80 /C176C for 8 h and the excess thionyl chloride
+was removed by distillation under reduced pressure. Then,
+150 mL of ethylhexanol was added to the residue and
+stirred at 80 /C176C for 12 h. After cooled down, the excess of
+ethylhexanol was removed by distillation under reduced
+pressure. The residue was diluted by 100 mL of ethyl ace-tate, washed with H
+2O for 3times and dried over MgSO 4.
+After ﬁltered and concentrated, the cruder material was
+puriﬁed by column chromatography (silica gel, EtOAc:hex-
+ane = 1:20), recrystallized over methanol for several times
+to yield 3.71 g of yellowish powder of 3(total yield from 1
+to3is 27%). Anal. Calcd for C 34H40Br2O4S (%): C, 57.96; H,
+5.72; Br, 22.68; O, 9.08; S, 4.55. Found: C, 57.86; H, 5.73;
+Br, 22.48; S, 4.49.1H NMR (400 MHz, CDCl 3, ppm): 8.814
+(d,J= 8.8, 2H), 8.410 (d, J= 2.0, 2H), 7.611 (dd, J1= 8.8,
+J2= 1.2, 2H), 4.355 (m, 4H), 1.761 (m, 2H), 1.485 (m, 4H),
+1.422 (m, 4H), 1.348 (m, 8H), 0.974 (t, 6H), 0.912 (t, 6H).
+13C NMR (100 MHz, CDCl 3, ppm): 162.851, 136.739,
+131.515, 130.844, 129.461, 128.826, 127.954, 124.552,
+121.544, 68.941, 38.949, 30.569, 29.002, 24.011, 23.009,
+14.071, 11.13.
+Synthesis of 3,6-bis(4,4,5,5-tetramethyl-1-3-2-dioxaboro-
+lan-2-yl) -9,10-dicarboxylic acid di(20-ethylhexyl) ester thien-
+ophenanthrene ( 4): A mixture of potassium acetate
+(2.355 g, 24 mmol), dry dioxane (70 mL), PdCl 2(dppf)
+(0.716 g, 0.24 mmol), bis(pinacolato)diboron (3.084 g,
+12 mmol) and 3(2.816 g, 4 mmol) was stirred at 80 /C176C for
+24 h under argon. The reaction mixture was diluted with
+ethyl acetate, washed with water for 3times, dried over
+magnesium sulfate and concentrated in vacuo. The crude
+product was puriﬁed by column chromatography (silica
+gel, EtOAc:hexane = 1:10) and recrystallization from meth-
+anol for several times to yield boronate 4(2.2 g, 69%) as
+pale yellowish solid. Anal. Calcd for C 46H64B2O8S (%): C,
+69.18; H, 8.08; S, 4.01. Found: C, 69.01, H, 8.11, S, 3.95.
+1H NMR (400 MHz, CDCl 3, ppm): 8.987 (s, 2H), 8.771 (d,
+J= 8.0, 2H), 7.931 (d, J= 8.0, 2H), 4.368 (m, 4H), 1.752 (m,
+2H), 1.48–1.335 (m, 40H), 0.971 (t, 6H), 0.91 (t, 6H).13C
+NMR (100 MHz, CDCl 3, ppm): 163.811, 137.533, 135.111,
+134.165, 133.11, 128.502, 126.493, 122.802, 83.945,
+77.33, 77.012, 76.694, 68.67, 38.761, 30.473, 28.936,
+24.952, 23.842, 22.962, 14.03, 11.056.
+Synthesis of poly(9,10-dicarboxylic acid di(20-ethylhexyl)
+ester thienophenanthrene-3,6-diyl) (PTP36) : A mixture of
+3,6-dibromo-9,10-dicarboxylic acid di(20-ethylhexyl) ester
+thienophenanthrene ( 3) (0.142 g, 0.2 mmol), 3,6-bis
+(4,4,5,5-tetramethyl-1-3-2-dioxaborolan-2-yl)-9,10-dicar-
+boxylic acid di(20-ethylhexyl) ester thienophenanthrene ( 4)
+(0.160 g, 0.2 mmol), Pd(pph 3)4(3 mg, 0.0026 mmol), aliquat
+336 (0.1 g) and KF (94 mg, 1.6 mmol) in 2 mL of toluene and
+1m Lo fH 2O was stirred at 95 /C176C for 48 h under argon. 0.1 mL
+of bromobenzene was added to the mixture and stirred for
+another 12 h. The mixture was cooled down and dilute with
+5 mL of toluene, washed with H 2O for 3times. The solventwas removed under reduced pressure, and the crude
+polymer was reﬂuxed with 50 mg trithiocyanuric acid
+(TMT) and 5 g carbon black in 100 mL of THF for 24 hr, ﬁl-
+tered, concentrated and Soxhlet extracted with methanol,
+acetone, hexane and THF. The solvent was stripped off and
+the residue was puriﬁed by column chromatography (silica
+gel, toluene as eluent). After concentration followed by rep-
+recipitation twice from methanol, 40 mg of PTP36 can be
+obtained as a yellow powder (53 mg, yield 25%). Anal. Calcd
+for PTP36 (%): C 74.96, H, 7.40, S, 5.89. Found: C 74.76, H,
+7.42, S, 5.78.
+Synthesis of 2,7-dibromo-9,10-dicarboxylic acid di(20-eth-
+ylhexyl) ester thienophenanthrene ( 7):7was synthesized
+according to the similar procedure used for preparation
+of3in a yield of 28%. Anal. Calcd for C 34H40Br2O4S (%): C,
+57.96; H, 5.72; Br, 22.68; O, 9.08; S, 4.55. Found: C,
+57.83; H, 5.72; Br, 22.42; S, 4.41.1H NMR (400 MHz, CDCl 3,
+ppm):9.122 (d, J= 1.2, 2H), 8.162 (d, J= 8.8, 2H), 7.659 (dd,
+J1= 8.8, J2= 1.2, 2H), 4.385 (m, 4H), 1.779 (m, 2H), 1.488
+(m, 4H), 1.422 (m, 4H), 1.344 (m, 8H), 0.973 (t, 6H),
+0.902 (t, 6H).13C NMR (100 MHz, CDCl 3, ppm): 162.851,
+136.739, 131.515, 130.844, 129.461, 128.826, 127.954,
+124.552, 121.544, 68.941, 38.949, 30.569, 29.002, 24.011,
+23.009, 14.071, 11.13.
+Synthesis of 2,7-bis(4,4,5,5-tetramethyl-1-3-2-dioxaboro-
+lan-2-yl) -9,10-dicarboxylic acid di(20-ethylhexyl) ester thien-
+ophenanthrene ( 8):8was synthesized according to the
+similar procedure used for preparation of 4in a yield of
+68%. Anal. Calcd for C 46H64B2O8S (%): C, 69.18; H, 8.08; S,
+4.01. Found: C, 69.00, H, 8.10, S, 3.95.1H NMR (400 MHz,
+CDCl 3, ppm): 9.095(d, 2H), 8.428 (dd, 2H), 7.970 (dd, 2H),
+4.395 (m, 4H), 1.77–1.74 (m, 2H), 1.37 (s, 24H), 1.36–1.2
+(m, 16H), 0.971 (t, 6H), 0.91 (t, 6H).13C NMR (100 MHz,
+CDCl 3, ppm): 163.811, 137.533, 135.111, 134.165, 133.11,
+128.502, 126.493, 122.802, 83.945, 77.33, 77.012, 76.694,
+68.67, 38.761, 30.473, 28.936, 24.952, 23.842, 22.962,
+14.03, 11.056.
+Synthesis of poly(9,10-dicarboxylic acid di(20-ethyl-
+hexyl) ester thienophenanthrene-2,7-diyl) (PTP27): PTP27
+was synthesized according to the similar procedure used
+for preparation of PTP36 in a yield of 26%.
+Synthesis of 2,7-di-p-tolyl-9,10-dicarboxylic acid di(20-
+ethylhexyl) esterthienophenanthrene ( 9):9from 7and
+excess of phenylboronic acid was synthesized according
+to the similar procedure used for preparation of PTP36 ina yield of 99%.
+Synthesis of poly(9,10-dicarboxylic acid di(20-ethylhexyl)
+ester thienophenanthrene-3,6-diyl-alt-5,6-bis(octyloxy)-4,
+7-di(thiophen-2-yl)benzothiadiazole) (PTP36-DBT): PTP36-
+DBT using 5,6-bis(octyloxy)-4,7-di(5-bromo-thiophen-2-
+yl)benzothiadiazole and borate 4as monomers was
+synthesized according to the similar procedure used for
+preparation of PTP36 in a yield of 68%.
+Synthesis of poly(9,10-dicarboxylic acid di(20-ethylhexyl)
+ester thienophenanthrene-3,6-diyl-alt-5,6-bis(octyloxy)-4,
+7-di(thiophen-2-yl)benzothiadiazole) (PTP27-DBT): PTP27-
+DBT using 5,6-bis(octyloxy)-4,7-di(5-bromo-thiophen-2-
+yl)benzothiadiazole and borate 8as monomers was
+synthesized according to the similar procedure used for
+preparation of PTP36 in a yield of 82%.2314 J. Huang et al. / Organic Electronics 15 (2014) 2311–2321
+3. Results and discussion
+3.1. Synthesis and NMR analysis
+The synthesis of PTP36, PTP27, PTP36-DBT, PTP27-DBT
+and compound 9was shown in Scheme 2 . 3,6-dibromo-
+9,10-phenanthrenedione ( 1)[19] and 2,7-dibromo-9,10-
+phenanthrenedione ( 5)[20,21] were synthesized according
+to the literatures. A mixture of phenanthrenedione 1(or5),
+t-BuOK and diethyl thiodiglycolate in benzene were stirred
+at 50oC for 6 days and cool down, poured into water and
+stripped off benzene, ﬁltered to remove the unreacted
+phenanthrenedione. Acidiﬁcation of the ﬁltrate withhydrochloric acid afforded phenanthrenedione-9,10-dicar-
+boxylic acid 2(or6) as a yellow powder. 2(or6) was trea-
+ted with thionyl chloride, esteriﬁed with ethylhexylol to
+afford crude 3(or7). After puriﬁcation by column chroma-
+tography (silica gel, EtOAc:hexane = 1:20) and recrystalli-
+zation from methanol for several times, 3(or7) can be
+obtained as a pale yellow powder.
+The corresponding phenanthrenedione borate 4(or8)i s
+prepared via a classic Miyaura borylation reaction from 3
+(or7)[22]. With 3and 7and their corresponding borates
+4and 8, poly(3,6-thienophenanthrene) PTP36 and
+poly(2,7-thienophenanthrene) PTP27 can be synthesizedvia Suzuki polymerization. However, the ester groups in
+Scheme 2. Synthesis of PTP36, PTP27, PTP36-DBT, PTP27-DBT and compound 9.J. Huang et al. / Organic Electronics 15 (2014) 2311–2321 2315
+these monomers are readily hydrolyzed during the
+traditional Suzuki–Miyaura polycondensation if alkaline
+reagents such as Na 2CO3or K 3PO4were used. Fortunately,
+Reynolds’ group [23,24] found that ﬂuoride salts such as
+cesium ﬂuoride, sodium ﬂuoride and tetramethyl ﬂuoride
+can be used to activate the boronic ester to undergo the
+catalytic cycle and to form the new aryl-aryl bond without
+any hydrolysis of ester groups. Finally, we get PTP36 and
+PTP27 in toluene/DMF with Mn around 7000 g/mol
+(PDI = 2.0) via this base-free Suzuki polymerization.
+All monomers were well characterized by element anal-
+ysis, and NMR spectroscopy (Supporting Information).However, there is no strong peak found at the aromatic
+region in the NMR spectra of PTP27 and PTP36 in CDCl
+3
+even they are diluted to a concentration of 2 mg in0.5 mL of CDCl
+3.In fact, Müllen’s group reported similar
+cases in hexa- perihexabenzocoronene (HBC) derivatives
+[25], in pyrene-based [26] and in superphenalene-based
+polymers [27], where there is only a weak and broad reso-
+nance signal found at the aromatic region for these mate-
+rials, too. They explained it by the aggregation of the
+planar molecular structures induced by strong p-stacking
+and intercolumnar interactions, in other words, these
+materials are readily to self-assemble to form liquid crys-
+tals. After changing the solvent to 1,2-dichlorobenzene
+(o-C6D4Cl2), the signals of the aromatic units in PTP27
+increased ( Fig. 1 ), which may be due to the special solva-
+tion effect. In order to make sure that there is no decompo-
+sition occurring during the Suzuki coupling reaction, we
+synthesized 2,7-di- p-tolyl-9,10-dicarboxylic acid di(20-eth-
+ylhexyl) esterthienophenanthrene ( 9) using 3and
+4-tolylboronic acid as reactants and found that 9 can be
+obtained smoothly in a yield of close to 100%. The elemen-
+tal analysis of these two polymers also supports the com-
+position of PTP27 and PTP36. However, the aromatic
+signals of PTP36 in o-C6D4Cl2are still weak, which may
+be due to its stronger trend to form macrocyclic com-
+pounds or/and aggregation compared with PTP27. Anyway,
+it is deﬁnite that there is no side reaction such as hydroly-
+sis or decomposition happened during the polymerization
+of PTPs.
+3.2. X-ray diffraction (XRD) analysis
+XRD patterns of PTP36 and PTP27 are shown in Fig. 2 .
+These two powder-like polymers were used directly as
+XRD samples without special treatment. Generally, these
+polymers were obtained after puriﬁed with by column
+chromatography (silica gel, toluene as eluent), concen-
+trated, eventually precipitated from methanol. X-ray pow-
+der diffraction was always used to study the ordering of
+the samples. For PTP27, only a single broad peak at
+2h= 4.4 /C176(d= 2.00 nm) and a broad peak centred at
+2h= 21.3 /C176(d= 0.42 nm) could be seen, which was similar
+to the XRD pattern of the bphase of the as-cast poly(9,9-
+di-n-octyl-2,7-ﬂuorene) [28]. PTP36 has much higher
+ordering than PTP27. Three sharp and clear peaks at
+2h= 4.1, 7.5 and 24.6 /C176(corresponding to d-spacing value
+of 2.17, 1.25 and 0.36 nm, respectively) and a broad peak
+cantered at 2 h= 17.6 /C176(d= 0.50 nm) could be found. It is
+noticed that the diffraction pattern of PTP36 is differentfrom those of poly(9,9-di-n-octyl-2,7-ﬂuorene) [28] and
+poly(3-hexylthiophene) [29]. The ﬁrst and second peaks
+had a scattering vector ratio of 1 :ﬃﬃﬃ
+3p
+, indicating a hexago-
+nal array. However, the structure information supplied by
+X-ray powder diffraction is limited. The crystalline struc-ture of these two polymers need to be further studied.
+Fig. 1.1H NMR spectra of poly(9,10-dicarboxylic acid di(20-ethylhexyl)
+ester thienophenanthrene-2,7-diyl) (PTP27) in CDCl 3(a) and in o-C6D4Cl2
+(b).
+010002000300040005000
+0 5 10 15 20 25 30PTP36
+PTP27Intensity (a. u. )
+2-Theta (deg)
+Fig. 2. XRD patterns of the obtained polymer PTP36 and PTP27.2316 J. Huang et al. / Organic Electronics 15 (2014) 2311–2321
+The preliminary data indicate PTP36 and PTP27 should be
+liquid crystalline or mesomorphic polymers.
+3.3. Atomic force microscopy (AFM)
+The AFM images of PTP36 and PTP27 aggregations are
+shown in Fig. 3 . Samples were prepared by dropping the
+solutions of PTP36 and PTP27 at different concentrations
+in dichloromethane onto mica surfaces, respectively.
+Tapping-mode AFM images were recorded under ambient
+conditions after the solvent evaporated completely. The
+AFM image of the PTP36 aggregation obtained in a lowconcentration (10
+/C06M) displays uniform discrete round
+particles ( Fig. 3 a).Fig. 3 b, 3c show the aggregation of
+PTP36 at higher concentrations (>10/C04M), in which dense
+worm-like strings are formed. These entangled nanoﬁbers
+on the mica surface result in a highly porous ﬁlm. From
+the small-scale AFM image ( Fig. 3 c), we can ﬁnd that these
+nanoﬁbers are not smooth but composed of kinks. We can
+see that PTP27 has different morphology from PTP36. The
+morphology of PTP27 ﬁlm casting from its dilute solution
+(10/C06M) shows discrete irregular particles ( Fig. 3 d). When
+the solution concentration increases to 10/C03M, PTP27
+exhibits a dense ﬁlm with ﬂuctuant surface ( Fig. 3 e). Obvi-
+ously, PTP36 ﬁlm exhibits stronger self-assembly tendency
+than PTP27 ﬁlm, which is well coincide with the results
+from XRD analysis.
+3.4. UV–Vis absorption and energy level
+The UV–Vis absorption spectra of PTP36 and PTP27 in
+CHCl 3and their solid ﬁlms are shown in Fig. 4 . PTP36
+exhibits a well-resolved strong absorption in the ultravio-
+let region with two peaks at 300 nm and 390 nm in CHCl 3.
+The absorption edge of PTP36 in CHCl 3is at 440 nm. The
+spectrum shape of PTP36 ﬁlm is nearly identical to thatof PTP36 in CHCl 3except its absorption edge shows a red
+shift of 10 nm (at 450 nm).
+The absorption spectra of PTP27 in CHCl 3shows two
+absorption maximum at ca. 270 nm and 370 nm in the
+range 250–500 nm with an absorption edge at 467 nm.
+PTP27 ﬁlm also exhibits a wider absorption range (a red
+shift of 30 nm) compared with its dilute solution in CHCl 3.
+The broadening and red-shifting of the absorption spectra
+of conjugated polymers in ﬁlm compared with those in sol-
+vent are usually ascribed to the aggregation of conjugated
+polymer chains in the solid state [30,31] , which has been
+veriﬁed by XRD and AFM measurements demonstrated
+above.
+As it is well-known that the para-linked polyphenyl-
+enes have larger conjugation length than those of
+meta -linked polyphenylenes, it is not surprising that
+Fig. 3. Topography AFM images of PTP36 (a–c) and PTP27 (d and e) showing the formation process of aggregate by casting different concentration of PTPs
+on mica surface. (a) and (d): 10/C06M; (b and c) and (e): 10/C03M. Scan size: (a) 2.0 lm/C22.0lm; (b) 13 lm/C213lm; (c) 3.8 lm/C23.8lm; (d) and (e)
+4.1lm/C24.1lm.00.20.40.60.81
+200 300 400 500 600PTP36 in CHCl3
+PTP36 film
+PTP27 in CHCl3
+PTP27 filmAbsorption (a.u.)
+Wavelength (nm)
+Fig. 4. UV–vis absorption spectra of PTP36 and PTP27 in CHCl 3solution
+and in ﬁlm.J. Huang et al. / Organic Electronics 15 (2014) 2311–2321 2317
+PTP27 has wider absorption range than PTP36. We put
+more attention on the absorption of other phenylene-
+based polymers, such as polyphenanthrylenes, polypy-
+renylenes, poly(2,6-anthrylene)s (as shown in Scheme 1 ).
+Table 1 is a summary of the optical properties of PTP36,
+PTP27, poly(3,6-(9,10-dialkylphenanthrylene)) (PPA36),
+poly(2,7-(9,10-dialkylphenanthrylene)) (PPA27), poly(4,5,
+9,10-tetraphenylpyrene-2,7-diyl) (PP27), polytriphenyl-
+ene and poly[9,10-bis(p-dodecylphenyl)anthracen-2,6-
+diyl] (PBPA) [32]. We can see PPA27 and PP27 exhibit
+absorption edges below 400 nm, while the absorption
+edge of PTP27 ﬁlm is at 497 nm. The thiophene ringsshould respond for the increase of the conjugation
+extent of PTP27 compared with PPA27, PP27 and polytri-
+phenylene, so do for PTP36 compared with PPA36. How-
+ever, the absorption range of PTP27 is close to that of
+PBPA although anthracene has only 3 fused benzene
+rings while thienophenanthrene has one more thiophene
+ring. We suggest that both the different molecular struc-
+ture of repeat units and the linkage position determine
+the band gaps of the resulting polymers. Interestingly,
+the absorption spectra of PPA36 and PPA27 ﬁlms also
+show signiﬁcant red shift as compared with those in
+solution, which means the aggregation readily occurs
+in these fused-ring containing polymers. The large copla-
+nar molecules structures with strong
+p–pinteractions
+between the backbones should respond for the strong
+aggregation of PTPs.
+The electrochemical behavior of PTP36, PTP27 was
+investigated by cyclic voltammetry. We only record
+p-doping process of the copolymers. The onsets of oxida-
+tion processes of PTP36, PTP27 are ca. 1.30 and 1.00 V,
+respectively. The HOMO levels are estimated at /C05.70 eV
+and/C05.40 eV, respectively according to an empirical for-
+mula, EHOMO =/C0(Eox + 4.4) (eV) [33]. The LUMO levels of
+PTP36, PTP27 are calculated to be /C03.18 eV and /C02.91 eV,
+respectively from the HOMO levels and the optical band
+gaps.
+3.5. Photoluminescent and electroluminescent properties
+Photoluminescent and electroluminescent spectra of
+PTP36 and PTP27 are shown in Fig. 5 . In comparison withtheir absorption spectra in Fig. 4 , their emission spectra
+display signiﬁcant red shift, which is attributed to the typ-
+ical stocks shifts. The emission maximum in CHCl 3is at
+469 nm for PTP36 and at 534 nm for PTP27, which is
+understandable because PTP36 has a wider band gap than
+PTP27. The emission maximum of PTP36/PTP27 ﬁlm is at
+512 nm/554 nm, respectively. There is a 43 nm red-shift
+from PTP36 solution to its ﬁlm while a 20 nm red-shift
+from PTP27 (as shown in Fig. 5 ). The increasing interchain
+aggregation should respond for the great red shift, which is
+consistent with the previous XRD, AFM analysis and UV–
+vis absorption spectroscopy.
+To investigate the electroluminescent properties of the
+PTPs, single-active-layer devices with the conﬁguration
+ITO/PEDOT: PSS/PVK/PTP/Ba/Al have been fabricated,
+where poly(N-vinylcarbazole) (PVK) was used as hole
+transporting layer. The emission maximum of the devices
+from PTP36/PTP27 ﬁlm is at 520 nm/560 nm, respectively
+(as shown in Fig. 5 ). We can see there is a 43 nm red-shift
+from the PL spectrum of PTP36 solution to its ﬁlm, but only
+several nanometers of red shift from the PL spectrum of
+PTP36 ﬁlm to its EL spectrum. The corresponding red shift
+is 20 nm and 6 nm for PTP27. We suppose the aggregation
+increase from the dilute solution to solid ﬁlm, however, it
+develops only a little during the device working. Anyway,
+the EL spectra of the devices are nearly identical to that
+of the PL spectra of their solid ﬁlm, implying that EL and
+PL have the same origin. However, the efﬁciency of the
+device from PTP36 is as low as 0.049% (summarized in
+Table 2 ), which indicates it is not a good EL material.
+PTP27 have a moderate efﬁciency of 0.25%, in which the
+2,7-linkage may present higher charge mobilities. As there
+are carboxylic ester groups and thiophene ring within
+PTPs, it is not surprising that PTPs exhibit much inferior
+EL performance.
+3.6. Photovoltaic device from thienophenanthrene-based
+copolymers
+In order to expand the applications of thienophenanth-
+rene structure for photovoltaics, two thienophenanth-
+rene-based copolymers with 5,6-bis(octyloxy)-4,7-di
+(thiophen-2-yl)benzothiadiazole [34] were synthesized
+Table 1
+Optical properties of PTP36, PTP27, PPA36, PPA27, PP27 and PBPA.
+Materials kmax(nm), in solution kmax(nm), in ﬁlm Eg(eV)dRef.
+Absorption Emission Absorption Emission
+PTP36 300, 390 469 303, 395 512 2.76 This study
+PTP27 270, 370 534 270, 380 554 2.49 This studyPPA36
+a343 398, 425 351 417, 446 3.1 [10]
+PPA36b343, 357 403, 426 365, 378 424 3.08 [10]
+PPA27 306, 375 400 381 403 3.08 [10]
+PP27c334, 356, 376 429 333, 355, 374 442, 495, 522 /C243.10 [12]
+PBPA 462 482 467 487 /C242.53 [32]
+Polytriphenylene 396 418 398 424 /C242.9 [10]
+aSynthesized via Yamamoto reaction.
+bSynthesized via Suzuki reaction.
+cSynthesized via microwave assisted Yamamoto reaction.
+dCalculated from the absorption edge in the solid ﬁlm.2318 J. Huang et al. / Organic Electronics 15 (2014) 2311–2321
+via a base-free Suzuki polymerization reaction, namely
+PTP36-DBT and PTP27-DBT, as shown in Scheme 1 . Simi-
+larly to their homopolymers, there is no strong peak found
+at the aromatic region in the NMR spectra of PTP36-DBT
+and PTP27-DBT both in CDCl 3and in o-C6D4Cl2. The num-
+ber-average molecular weights of PTP36-DBT and PTP27-
+DBT are estimated to be around 8.5 and 20 kDa
+(PDI = 1.8). Their UV /C0vis absorption spectra in chloroform
+and solid ﬁlm are shown in Fig. 6 . All of these spectra exhi-
+bit two obvious absorption peaks, of which, PTP36-DBT in
+CHCl 3shows two peaks at ca. 350 nm and 500 nm, respec-
+tively, while the peaks of PTP27-DBT in CHCl 3arered-shifted by ca. 10 nm. On the other side, the absorption
+onsets of PTP36-DBT and PTP27-DBT in CHCl 3-are very
+close (at ca. 630 nm). Both of the shape of the absorptionspectra of the PTP36-DBT and PTP27-DBT ﬁlms are found00.20.40.60.81
+400 500 600 700 800PTP36 in CHCl3
+PTP36 film 
+PTP27 in CHCl3
+PTP27 film 
+PVK/PTP36
+PVK/PTP27PL, EL Intensity (a. u.)
+Wavelength (nm)
+Fig. 5. Photoluminescence spectra of PTP36 and PTP27 (PTP36 was
+excited at 340 nm while PTP27 was excited at 390 nm) and theelectroluminescence spectra of the corresponding devices.
+Table 2
+Device performance of the PLEDs based on PTP36 and PTP27.
+Materials Lemax (cd/A) EQE (%) Von (V) Lmax(cd/m2)
+PTP36 0.09 0.049 9.2 50
+PTP27 0.53 0.25 8.2 866
+Devices conﬁguration: ITO/PEDOT: PSS/PVK/PTPs/Ba/Al.
+00.20.40.60.81
+300 400 500 600 700 800PTP36-DBT in CHCl3
+PTP27-DBT in CHCl3PTP36-DBT film
+PTP27-DBT filmAbsorption (a. u.)
+Wavelength (nm)
+Fig. 6. UV–vis absorption spectra of PTP27-DBT and PTP36-DBTin CHCl 3
+solution and in ﬁlm at room temperature.-12-8-40
+PTP36-DBT
+PTP27-DBTCurrent Density (mA cm-2)
+Voltage (V)
+0204060-0.2 0 0.2 0.4 0.6 0.8 1
+400 500 600 700 800PTP36-DBT
+PTP27-DBTEQE (%)
+Wavelength (nm)
+10-310-210-1100101102103104
+10-210-1100101PTP27-DBT
+PTP36-DBTCurrent Density (mA cm-2)
+Vappl-VbiSlope=2
+Slope=2a
+b
+c
+Fig. 7. (a) Current density–voltage ( J/C0V) characteristics of the devices
+with the blends of PTP36-DBT or PTP27-DBT and PC 71BM (weight
+ratio = 1:1) under simulated AM 1.5G illumination (1000 W m/C02). (b)
+External quantum efﬁciency curve of the PTP36-DBT and PTP27-DBT-based devices. (c) ln Jvs. ln Vplots of the hole-only devices from the
+polymers.J. Huang et al. / Organic Electronics 15 (2014) 2311–2321 2319
+to be nearly the same with those in their dilute solution, but
+a red shift in the absorption onsets (at ca. 670 nm) is clearly
+observed. Although there is some difference in their
+absorption spectra between PTP36-DBT and PTP27-DBT,
+their optical band gaps (Eg) were determined to be
+1.85 eV, as calculated from their absorption edges of the
+solid ﬁlm.
+The photovoltaic properties of these copolymers were
+studied in polymer solar cells using PC 71BM as electron
+acceptor, with two devices conﬁgurations were used in this
+study, (1) ITO/poly(3,4-ethylenedioxythiophene) (PEDOT)
+(40 nm)/active layer ( /C2575 nm)/Al (100 nm); (2) ITO/PEDOT
+(40 nm)/active layer ( /C2575 nm)/PFN (5 nm)/Al (100 nm),
+where poly[(9,9-dioctyl-2,7-ﬂuorene)-alt -(9,9-bis(30-(N,
+N-dimethylamino)propyl)-2,7-ﬂuorene)] (PFN) was used
+as cathode interlayer [35,36] . The photovoltaic perfor-
+mances of the polymer solar cells based on the blend of
+PTPs-DBT:PC 71BM = 1:1 by weight, were investigated
+under illumination of AM1.5G simulated solar light with
+an power intensity of 100 mW cm/C02.J/C0Vcharacteristics
+of these polymer solar cells were shown in Fig. 7 and the
+device parameters, such as JSC,VOC, FF, and PCE are deduced
+from the J/C0Vcharacteristics and summarized in Table 3 .
+It is clear that the devices with PFN as the cathode inter-
+layer exhibited better photovoltaic properties, in good
+agreement with our previous study [35]. It is found that
+the PTP27-DBT: PC 71BM-based devices exhibit better pho-
+tovoltaic performance than PTP36-DBT: PC 71BM-based
+devices. A maximal PCE of 3.5% with an VOCof 0.82 V, a
+JSCof 10.2 mA cm/C02, and a FF of 41.0% was achieved for
+the PTP27-DBT:PC 71BM-based devices.
+We also note that the PCEs of the PTP36-DBT-based
+devices are only 20–30% of those of PTP27-DBT-baseddevices, mainly due to inferior JSCand FF in the PTP36-
+DBT devices. Consistent with the difference in JSC, the
+external quantum efﬁciency (EQE) curve of the PTP27-
+DBT-based device exhibited a stronger response in most
+of the visible region, with the EQE exceeding 50% in the
+spectral region from 380 to 600 nm, much higher than that
+of PTP36-DBT.
+To get insight into the origin of the observed lower FF in
+PTP36-DBT, hole mobility in the blend was measured by
+the space-charge-limited current (SCLC) method with a
+device structure of ITO/PEDOT:PSS (40 nm)/Active Layer
+(80 nm)/MoO 3(10 nm)/Al(100 nm). The results are plotted
+as ln Jvs. ln V, as shown in Fig. 7 c, where a slope of 2 can
+be clearly observed, as an indicative of the existence of
+SCLC. Thus, the hole mobility can be deduced by ﬁtting
+the curves using J¼9
+8eoerloðVappl/C0VbiÞ2
+d3, where Jstands for
+current density, dthe thickness of the device, V=V appl-
+/C0Vbi,Vapplis the applied potential, ere0is the dielectric per-
+mittivity of the active layer, and Vbiis the built-in potential
+across the devices that arise from asymmetric contact from
+the electrodes. The hole mobility in the blends from PTP27-
+DBT and PTP36-DBT are found to be 1.1 /C210/C04cm2V/C01s/C01
+and 1.1 /C210/C06cm2V/C01s/C01, respectively. Indeed, the lower
+FF in the PTP36-DBT devices can be attributed to its lower
+hole mobility as compared with PTP27-DBT, mainly owing
+to meta-linkage in PTP36-DBT.
+Apart from the difference in charge transporting prop-
+erties, we found that the ﬁlm morphology of the corre-
+sponding blends are very different from each other. Fig. 8
+shows the height images obtained by atomic force micros-
+copy for both photoactive layer. Surprisingly, the PTP36/
+PCBM ﬁlm shows a more favorable interpenetrating net-
+work, while PTP27/PCBM ﬁlm shows separate island fea-
+tures in a matrix of another phase can be clearly seen,
+although a reverse trend in JSCwas observed in Fig. 7 a, as
+mentioned above. Thus, we conclude that charge separa-
+tion rather than charge transportation is the major limiting
+factor determining the performance of the PTP27 device,
+while vice versa in PTP36 device.
+The preliminary data of these devices reported here
+reveal that PTP27-DBT can be promising donor materials
+for polymer solar cells. It is worthy to note that the rela-
+tively low JSC, FF also implied signiﬁcant potential for fur-
+ther enhancement. As PTPs are semi-crystallizedTable 3
+Device performance of the solar cell based on PTP36-DBT and PTP27-DBT.
+Donor Device structure Jsc(mA cm/C02)Voc(V) FF (%) PCE (%)
+PTP36-DBT 1 3.4 0.71 25.6 0.6
+PTP36-DBT 2 4.4 0.79 26.8 0.9PTP27-DBT 1 10.4 0.75 40.7 3.1
+PTP27-DBT 2 10.2 0.82 41 3.5
+Devices conﬁguration 1: ITO/PEDOT:PSS/active layer/Al; Devices conﬁg-
+uration 2: ITO/PEDOT:PSS/ active layer/PFN/Al.
+Fig. 8. Topography AFM images of PTP36/PCBM (a) and PTP27/PCBM (b) blend ﬁlms used for the devices. Scan size is 5 lm/C25lm for both images.2320 J. Huang et al. / Organic Electronics 15 (2014) 2311–2321
+polymers, JSCand FF of the devices are expected to limit by
+the morphologies of blend ﬁlms. Therefore, the blend
+ratios between the donor polymer and PC 71BM, the use
+of additive, thicknesses of the photoactive layer, and the
+annealing temperatures on the photovoltaic properties,
+and the used of novel inverted type device structure are
+expected to further bloom the device performance. The
+optimization is on the way and will be published else-
+where. Finally, the enhancement of the molecular weights
+of the polymers is essential to get higher photovoltaic
+performance.
+4. Conclusion
+Two novel phenylene-based polymers-poly(3,6-thien-
+ophenanthrene) (PTP36) and poly(2,7-thienophenanth-
+rene) (PTP27) were synthesized via base-free
+Suzuki–Miyaura reaction. Thienophenanthrene is a
+fused-ring compound with one more ring than phenan-
+threne and expected to have wider absorption range for
+its polymers than that of phenanthrene, which means
+poly thienophenanthrenes (PTPs) have potential applica-
+tion in organic photovoltaic cells (OPVs). Structure and
+opto-electronic properties of meta-linked PTP36 and
+para-linked PTP27 are fully characterized. XRD analysis
+of PTP36 and PTP27 shows that they are liquid crystalline
+polymers. Furthermore, PTP36 has higher orders than
+PTP27. AFM analysis also shows that PTP36 ﬁlm exhibitsstronger self-assembly tendency than PTP27 ﬁlm. The
+optical band gaps of PTP36 and PTP27 are 2.72 and
+2.49 eV, respectively, which are much smaller than those
+of corresponding polyphenanthrenes. The absorption
+spectra of PTPs ﬁlms exhibit obvious red shift compared
+with their dilute solution, so do the photoluminescent
+(PL) spectra of PTPs ﬁlms compared with their dilute
+solution. However, the electroluminescent (EL) spectra
+of PTPs show only slight red shift compared with their
+corresponding PL spectra in ﬁlm. The PL maxima of
+PTP36 ﬁlm and PTP27 ﬁlm are at 512 nm and 554 nm,
+respectively. EL devices from PTPs were fabricated with
+the external efﬁciencies of 0.049% for PTP36 and 0.25%
+for PTP27 with green to green-yellowish emission. In
+order to expand their application, thienophenanthrene-
+based copolymers with benzothiadiazole (DBT) were
+prepared and using as donor polymers in OPVs. The pre-
+liminary data show that the maximal power conversion
+efﬁciencies (PCEs) of the PTP27-DBT:PC
+71BM and PTP36-
+DBT:PC 71BM-based polymer solar cells are 3.5% and
+0.9%, respectively.
+Acknowledgement
+The authors sincerely thank the National Nature Sci-
+ence Foundation of China (Nos. 21174042, 21004022,51010003, 51225301 and 91333206) for the ﬁnancial
+support.
+References
+[1]F. Antonio, Chem. Mater. 23 (2011) 733 .
+[2]P. Reiss, E. Couderc, J. De Girolamo, A. Pron, Nanoscale 3 (2011) 446 .
+[3]A. Moliton, R.C. Hiorns, Polym. Int. 53 (2004) 1397 .
+[4]F.C. Krebs, Org. Electron. 10 (2009) 761 .
+[5]W.W. Li, A. Furlan, K.H. Hendriks, M.M. Wienk, R.A.J. Janssen, J. Am.
+Chem. Soc. 135 (2013) 5529 .
+[6]J.H. Zou, J. Liu, H.B. Wu, W. Yang, J.B. Peng, Y. Cao, Org. Electron. 10
+(2009) 843 .
+[7] R.A. Wessling, R.G. Zimmerman, U.S. Patent No. 3 401 152, 1968.
+[8]J.H. Burroughes, D.D.C. Bradley, A.R. Brown, R.N. Marks, K. Mackay,
+R.H. Friend, P.L. Burns, A.B. Holmes, Nature 347 (1990) 539 .
+[9]A.W. Grice, D.D.C. Bradley, M.T. Bernius, M. Inbasekaran, W.W. Wu,
+E.P. Woo, Appl. Phys. Lett. 73 (1998) 629 .
+[10] C.D. Yang, H. Scheiber, E.J.W. List, J. Jacob, K. Mullen,
+Macromolecules 39 (2006) 5213 .
+[11] R. Tokimitsu, T. Koizumi, T. Yamamoto, Chem. Lett. 40 (2011) 282 .
+[12] W. Vanormelingen, A. Smeets, E. Franz, I. Asselberghs, K. Clays, T.
+Verbiest, G. Koeckelberghs, Macromolecules 42 (2009) 4282 .
+[13] S.I. Kawano, C. Yang, M. Ribas, S. Baluschev, M. Baumgarten, K.
+Mullen, Macromolecules 41 (2008) 7933 .
+[14] Q.M. Zhou, Q. Hou, L.P. Zheng, X.Y. Deng, G. Yu, Y. Cao, Appl. Phys.
+Lett. 84 (2004) 1653 .
+[15] J.B. You, L.T. Dou, K. Yoshimura, T. Kato, K. Ohya, T. Moriarty, K.
+Emery, C.C. Chen, J. Gao, G. Li, Y. Yang, Nat. Commun. 4 (2013) 1446 .
+[16] R.A.J. Janssen, J. Nelson, Adv. Mater. 2013 (1847) 25 .
+[17] M.C. Scharber, D. Muhlbacher, M. Koppe, P. Denk, C. Waldauf, A.J.
+Heeger, C.L. Brabec, Adv. Mater. 18 (2006) 789 .
+[18] M. Saleh, M. Baumgarten, A. Mavrinskiy, T. Schafer, K. Mullen,
+Macromolecules 43 (2010) 137 .
+[19] H.J. Kim, E. Lee, H.S. Park, M. Lee, J. Am. Chem. Soc. 129 (2007) 10994 .
+[20] E.K. Unver, S. Tarkuc, Y.A. Udum, C. Tanyeli, L. Toppare, J. Polym. Sci.
+Pol. Chem. 48 (2010) 1714 .
+[21] B. He, H.K. Tian, Y.H. Geng, F.S. Wang, K. Müllen, Org. Lett. 10 (2008)
+773.
+[22] T. Ishiyama, M. Murata, N. Miyaura, J. Org. Chem. 60 (1995) 7508 .
+[23] S.W. Wright, D.L. Hageman, L.D. McClure, J. Org. Chem. 59 (1994)
+6095 .
+[24] R.N. Brookins, K.S. Schanze, J.R. Reynolds, Macromolecules 40 (2007)
+3524 .
+[25] J. Wu, M.D. Watson, K. Müllen, Angew. Chem., Int. Ed. 42 (2003)
+5329 .
+[26] Y. Fogel, L.J. Zhi, A. Rouhanipour, D. Andrienko, H.J. Rader, K. Müllen,
+Macromolecules 42 (2009) 6878 .
+[27] Z. Tomovic, M.D. Watson, K. Müllen, Angew. Chem., Int. Ed. 43
+(2004) 755 .
+[28] S.H. Chen, A.C. Su, C.H. Su, S.A. Chen, Macromolecules 38 (2005) 379 .
+[29] R.J. Kline, M.D. McGehee, E.N. Kadnikova, J. Liu, J.M.J. Frechet, M.F.
+Toney, Macromolecules 38 (2005) 3312 .
+[30] G. Zeng, W.L. Yu, S.J. Chua, W. Huang, Macromolecules 35 (2002)
+6907 .
+[31] T. Yasuda, T. Yamamoto, Macromolecules 36 (2003) 7513 .
+[32] W.B. Cui, Y. Zhao, H.K. Tian, Z.Y. Xie, Y.H. Geng, F.S. Wang,
+Macromolecules 42 (2009) 8021 .
+[33] J.L. Bredas, R. Silbey, D.S. Boudreaux, R.R. Chance, J. Am. Chem. Soc.
+105 (1983) 6555 .
+[34] R.P. Qin, W.W. Li, C.H. Li, C. Du, C. Veit, H.F. Schleiermacher, M.
+Andersson, Z.S. Bo, Z.P. Liu, O. Inganas, U. Wuerfel, F.L. Zhang, J. Am.
+Chem. Soc. 131 (2009) 14612 .
+[35] Z.C. He, C.M. Zhong, X. Huang, W.Y. Wong, H.B. Wu, L.W. Chen, S.J.
+Su, Y. Cao, Adv. Mater. 23 (2011) 4636 .
+[36] Z.C. He, C.M. Zhong, S.J. Su, M. Xu, H.B. Wu, Y. Cao, Nat. Photonics 6
+(2012) 591 .J. Huang et al. / Organic Electronics 15 (2014) 2311–2321 2321
